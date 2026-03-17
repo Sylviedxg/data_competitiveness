@@ -1,0 +1,118 @@
+{
+  "dealStatus": 1,
+  "task_id": "7da7b2ea-f28f-4cce-b07d-c5da78938a0c",
+  "text_id": "VT_tank_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "试验车12",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "bbc3e7a0a47ad3a3b28dbcf9e7d71b12",
+            "Name": "试验车12",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "西德",
+            "manufacturer": "基尔机械制造公司",
+            "length": "9.06米",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "质量": "43.5吨",
+              "宽度": "3.54米",
+              "高度": "2.04米",
+              "乘员": "3人",
+              "主武器": "2门105毫米火炮;或2门莱茵金属公司制造的120毫米火炮",
+              "发动机": "MTU弗里德里希斯哈芬生产的MB803 Ra500发动机",
+              "持续输出功率": "1,500马力(1,100千瓦)",
+              "短时峰值功率": "2,400马力(1,765千瓦)",
+              "功率重量比": "持续运行时为34.5马力/吨;短时运行时为55马力/吨",
+              "悬挂系统": "液压气动悬挂",
+              "最高时速": "70公里/小时(公路行驶);越野时速:40公里/小时",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/VT_tank_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "基尔机械制造公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "66b3d24440594676127cac5086ddff74",
+            "Name": "基尔机械制造公司",
+            "Country": "西德",
+            "FoundedYear": "",
+            "BusinessScope": "坦克设计与制造",
+            "KeyProducts": "VT 11和VT 12原型车",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/VT_tank_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MTU弗里德里希斯哈芬",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "59d7ad60d904b3c541fd3d0d2e73fddc",
+            "Name": "MTU弗里德里希斯哈芬",
+            "Country": "西德",
+            "FoundedYear": "",
+            "BusinessScope": "发动机制造",
+            "KeyProducts": "MB803 Ra500发动机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/VT_tank_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "莱茵金属公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "193a65750e07aa056d2d6753a3e25f24",
+            "Name": "莱茵金属公司",
+            "Country": "西德",
+            "FoundedYear": "",
+            "BusinessScope": "武器系统制造",
+            "KeyProducts": "120毫米火炮",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/VT_tank_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "试验车12",
+        "predicate": "制造",
+        "object": "基尔机械制造公司"
+      },
+      {
+        "subject": "试验车12",
+        "predicate": "使用",
+        "object": "MTU弗里德里希斯哈芬生产的MB803 Ra500发动机"
+      },
+      {
+        "subject": "试验车12",
+        "predicate": "使用",
+        "object": "莱茵金属公司制造的120毫米火炮"
+      }
+    ]
+  }
+}

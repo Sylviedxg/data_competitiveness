@@ -1,0 +1,81 @@
+{
+  "dealStatus": 1,
+  "task_id": "bc37ee69-2d24-49f9-91a6-ad47644c70cd",
+  "text_id": "x-65",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Aurora X65",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "7e6a58347b8ed206a2a847281fbc9d2c",
+            "Name": "Aurora X65",
+            "acquire_time": "2025 年 11 月 20 日",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "X65A",
+            "category_code": "飞行器",
+            "category_name": "飞行器",
+            "country_code": "美国",
+            "country_name": "美国",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "2025 年 11 月 20 日",
+            "image_url": "",
+            "ExtendInfo": {
+              "翼展": "9 米(30 英尺)",
+              "重量": "3200 千克(7000 磅)",
+              "最大飞行速度": "0.7 马赫(Mach 0.7)",
+              "设计特点": "采用串联式双翼结构(钻石形布局);配备两个垂直尾翼;由一台涡轮喷气发动机提供动力;采用模块化设计,便于更换流控装置或调整机翼形状",
+              "数据来源": "designation-systems_20251217/x-65"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Aurora Flight Sciences",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "0e8ee7604f419976565484586fe47ba7",
+            "Name": "Aurora Flight Sciences",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "飞行器设计与制造",
+            "KeyProducts": "X65A 飞行器",
+            "MajorCustomers": "DARPA",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/x-65"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Aurora Flight Sciences",
+        "predicate": "制造",
+        "object": "Aurora X65"
+      },
+      {
+        "subject": "DARPA",
+        "predicate": "发起",
+        "object": "CRANE(Control of Revolutionary Aircraft with Novel Effectors)"
+      },
+      {
+        "subject": "Aurora Flight Sciences",
+        "predicate": "参与",
+        "object": "CRANE(Control of Revolutionary Aircraft with Novel Effectors)"
+      }
+    ]
+  }
+}

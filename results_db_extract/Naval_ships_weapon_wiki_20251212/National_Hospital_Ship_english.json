@@ -1,0 +1,118 @@
+{
+  "dealStatus": 1,
+  "task_id": "7adfacc8-967d-4880-802e-d5a126230eaa",
+  "text_id": "National_Hospital_Ship_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "国家医院舰",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "e6a950661f12e8a4fc5fc813dfb516cc",
+            "Name": "国家医院舰",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "175米",
+            "width": "25米",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "国家医院舰",
+              "排水量": "17,000吨(长吨制)",
+              "推进系统": "双引擎",
+              "航程": "7,500海里",
+              "载员能力": "包括250名患者在内的600人",
+              "船员人数": "125人(含10名军官)",
+              "传感器及导航系统": "配备导航雷达",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/National_Hospital_Ship_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "HAL Dhruv",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "4efe239af4f0e8f0f7dbf4ff6ca3d7a6",
+            "Name": "HAL Dhruv",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "HAL Dhruv",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "印度航空航天研究组织(HAL)",
+              "描述": "轻型直升机",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/National_Hospital_Ship_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "印度海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "11ab9507580f058755568528dc980c08",
+            "Name": "印度海军",
+            "ServiceBranch": "海军",
+            "Country": "印度",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/National_Hospital_Ship_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "国家医院舰",
+        "predicate": "隶属",
+        "object": "印度海军"
+      },
+      {
+        "subject": "国家医院舰",
+        "predicate": "使用",
+        "object": "HAL Dhruv"
+      }
+    ]
+  },
+  "error_msg": ""
+}

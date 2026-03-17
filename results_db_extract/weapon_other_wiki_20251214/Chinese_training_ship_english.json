@@ -1,0 +1,115 @@
+{
+  "dealStatus": 1,
+  "task_id": "7ae715e2-5339-4b9f-90b4-7f4428909b86",
+  "text_id": "Chinese_training_ship_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "长春号",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "980cb78e3ecfd87dc886c4ef7ef61a45",
+            "Name": "长春号",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "120米",
+            "width": "18米",
+            "height": "",
+            "gross_tonnage": "10,160吨",
+            "deadweight": "",
+            "build_year": "1996年4月",
+            "service_status_code": "服役",
+            "service_status_name": "正式服役",
+            "registry_port": "中华人民共和国",
+            "country_code": "",
+            "country_name": "中华人民共和国",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "国防动员舰",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "军用",
+            "update_time": "1997年1月27日",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属军种": "海军",
+              "搭载平台": "直升机",
+              "数据来源": "weapon_other_wiki_20251214/Chinese_training_ship_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "秋新造船厂",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "4cf4736e5bc056cd1c42d24d874815d6",
+            "Name": "秋新造船厂",
+            "Country": "中华人民共和国",
+            "FoundedYear": "",
+            "BusinessScope": "舰船建造",
+            "KeyProducts": "长春号",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Chinese_training_ship_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "哈尔滨Z-9A型直升机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "099682358436bfeea906169f883944a5",
+            "Name": "哈尔滨Z-9A型直升机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "Z-9A",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "是",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家名称": "中华人民共和国",
+              "数据来源": "weapon_other_wiki_20251214/Chinese_training_ship_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "长春号",
+        "predicate": "制造",
+        "object": "秋新造船厂"
+      },
+      {
+        "subject": "长春号",
+        "predicate": "使用",
+        "object": "哈尔滨Z-9A型直升机"
+      }
+    ]
+  },
+  "error_msg": ""
+}

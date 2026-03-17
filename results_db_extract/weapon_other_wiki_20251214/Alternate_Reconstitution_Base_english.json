@@ -1,0 +1,153 @@
+{
+  "dealStatus": 1,
+  "task_id": "69fc6b04-d2c5-4e8d-8fae-029b9fd02df8",
+  "text_id": "Alternate_Reconstitution_Base_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "替代性宪法基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "a59783a96a5909e64b1ed32afdc960f6",
+            "Name": "替代性宪法基地",
+            "acquire_time": "",
+            "e_name": "Alternative Constitutional Base",
+            "c_name": "替代性宪法基地",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "为核轰炸机提供重新武装的设施",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "简称": "ARB",
+              "所属国家": "美国",
+              "所属军种": "空军",
+              "描述": "在核战争爆发后,主要的战略空军基地可能会被摧毁,返回的轰炸机将无法找到合适的地点来补充燃料或继续攻击其他目标",
+              "数据来源": "weapon_other_wiki_20251214/Alternate_Reconstitution_Base_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "克林顿-谢尔曼机场",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "753d6d6b17f6b41d6f2856b5fabcd026",
+            "Name": "克林顿-谢尔曼机场",
+            "acquire_time": "",
+            "icao": "",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "",
+            "apttype_name": "民用机场",
+            "country_code": "",
+            "country_name": "",
+            "state": "",
+            "city": "",
+            "full_name": "",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "",
+            "taf_elevation_m": "",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "airport_use": "",
+            "runways_count": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "克林顿-谢尔曼机场",
+              "描述": "最初也被用作战略空军基地;这些机场的跑道及相应的应急设施(如圣诞树式警报系统)都得到了维护,以便在核战争时可供战略空军部队再次使用",
+              "数据来源": "weapon_other_wiki_20251214/Alternate_Reconstitution_Base_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "战略空军司令部",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "21d8ce99a0c2df441273160f164c2244",
+            "Name": "战略空军司令部",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Alternate_Reconstitution_Base_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "移动式高频无线电设备",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "4856b21ee2bd6b355d4a5b4a870e840e",
+            "Name": "移动式高频无线电设备",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "高频",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "设备类型": "移动式高频无线电设备",
+              "描述": "战略空军司令部的多个通信中队会进行专门的训练:他们会在预先选定的地点安装移动式高频无线电设备,并建立相应的通信网络",
+              "数据来源": "weapon_other_wiki_20251214/Alternate_Reconstitution_Base_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "替代性宪法基地",
+        "predicate": "驻扎",
+        "object": "克林顿-谢尔曼机场"
+      },
+      {
+        "subject": "战略空军司令部",
+        "predicate": "使用",
+        "object": "移动式高频无线电设备"
+      },
+      {
+        "subject": "战略空军司令部",
+        "predicate": "驻扎",
+        "object": "替代性宪法基地"
+      }
+    ]
+  },
+  "error_msg": ""
+}

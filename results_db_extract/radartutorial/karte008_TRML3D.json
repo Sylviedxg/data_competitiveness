@@ -1,0 +1,94 @@
+{
+  "dealStatus": 1,
+  "task_id": "315dd5e5-0916-4623-8323-73ffd08b8dfc",
+  "text_id": "karte008_TRML3D",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "TRML3D",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "ce008c72fc408375e0e60e185dcf3a58",
+            "Name": "TRML3D",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "EADS公司",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "G波段",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "Peak Power",
+            "AveragePower": "Average Power",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "picimg0400802s.jpg",
+            "ExtendInfo": {
+              "探测范围": "130 NM",
+              "距离分辨率": "Range Resolution",
+              "精度": "Accuracy",
+              "波束宽度": "Beam Width",
+              "每次扫描可检测到的目标数量": "Targets Per Scan",
+              "天线旋转速度": "Antenna Rotation Speed",
+              "平均故障间隔时间": "MTBCF",
+              "平均修复时间": "MTTR",
+              "最大探测距离": "200公里",
+              "系统描述": "TRML3D是一款高度便携式的3D雷达系统,集成了二次雷达功能及操作员工作站,所有组件均安装在同一辆车上。该系统设计用于快速部署与移动,便于快速搭建或拆除临时营地。TRML3D属于全相干多模相控阵雷达,适用于短程至中程目标探测及防空任务。它能够检测跟踪并识别多种类型的目标,尤其擅长捕捉小型高速飞行的飞机导弹及悬停直升机。该雷达既可独立使用,也可与其他雷达及指挥控制系统协同工作,构成完整的防空网络。",
+              "安装平台": "六轴越野车",
+              "设置与拆卸时间": "约10分钟",
+              "操作人员数量": "两名操作员",
+              "雷达组件装卸方式": "液压装置",
+              "系统协同能力": "可与其他雷达及指挥控制系统协同工作",
+              "数据来源": "radartutorial/karte008_TRML3D"
+            }
+          }
+        ]
+      },
+      {
+        "name": "EADS公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "ceb0ed808a6ecb8eb81c0981bc57f472",
+            "Name": "EADS公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "TRML3D雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "EADS公司",
+              "数据来源": "radartutorial/karte008_TRML3D"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "TRML3D",
+        "predicate": "制造",
+        "object": "EADS公司"
+      },
+      {
+        "subject": "TRML3D",
+        "predicate": "使用",
+        "object": "六轴越野车"
+      }
+    ]
+  }
+}

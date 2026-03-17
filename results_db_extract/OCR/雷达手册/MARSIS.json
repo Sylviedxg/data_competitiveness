@@ -1,0 +1,130 @@
+{
+  "dealStatus": 1,
+  "task_id": "87c83eac-c5a0-46ba-981f-103196be558a",
+  "text_id": "MARSIS",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "MARSIS",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "d4e2a8f6246939c982b5da70d6d18d66",
+            "Name": "MARSIS",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "1MHz",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "40m",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "10W",
+            "AveragePower": "64W",
+            "RPM": "",
+            "Platform": "Mars Express",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "英文名称": "MARSIS",
+              "中文名称": "火星先进雷达",
+              "质量": "17kg",
+              "系统噪声底": "低于平均表面回波约50dB",
+              "有效足迹尺寸": "正交于航迹方向25km，航迹方向5km",
+              "天线增益": "2.1dB",
+              "天线类型": "偶极子天线",
+              "天线臂长度": "20m",
+              "天线打开时间": "履行使命之后两年",
+              "探测限制": "电离层限制，频率小于等离子体频率f0的无线电波无法传播到地面",
+              "电离层向阳面f0": "4MHz",
+              "电离层背阳面f0": "1MHz",
+              "信号延迟公式": "n = [1 - (f0/f)^2]^{1/2}",
+              "探测高度范围": "250~800km",
+              "探测目标": "表面下和电离层",
+              "技术特点": "多频率下视雷达，脉冲压缩前补偿色散，多普勒相干处理减少杂波影响，可见度改善10dB或更多",
+              "数据来源": "雷达手册/MARSIS"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Mars Express",
+        "type": "卫星",
+        "attributes": [
+          {
+            "ID": "31c4d132668792f9d52f7f596b3942c3",
+            "Name": "Mars Express",
+            "acquire_time": "",
+            "satellite_no": "",
+            "intl_code": "",
+            "e_name": "",
+            "satellite_altname": "",
+            "type_code": "",
+            "type_name": "",
+            "usage_code": "",
+            "usage_name": "",
+            "constellation": "",
+            "country_code": "",
+            "country_name": "欧洲空间局",
+            "object_type_code": "",
+            "object_type_name": "",
+            "object_status_code": "",
+            "object_status_name": "",
+            "classification": "",
+            "owner_code": "",
+            "owner_name": "",
+            "dry_mass": "",
+            "total_mass": "",
+            "length": "",
+            "diamet": "",
+            "span": "",
+            "shape": "",
+            "rcs_size": "",
+            "launch_date": "",
+            "lauch_site_code": "",
+            "lauch_site_name": "",
+            "decay_date": "",
+            "period": "",
+            "inclination": "",
+            "apogee": "",
+            "perigee": "",
+            "sat_desc": "运行在椭圆轨道上，轨道高度限制在250~800km",
+            "vehicle": "",
+            "application": "探测火星表面下和电离层",
+            "operator": "欧洲空间局",
+            "contractors": "",
+            "equipment": "MARSIS雷达",
+            "configuration": "",
+            "propulsion": "",
+            "sat_power": "",
+            "lifetime": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "雷达手册/MARSIS"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "MARSIS",
+        "predicate": "使用",
+        "object": "Mars Express"
+      }
+    ]
+  }
+}

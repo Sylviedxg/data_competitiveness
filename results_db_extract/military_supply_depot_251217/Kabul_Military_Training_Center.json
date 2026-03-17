@@ -1,0 +1,73 @@
+{
+  "dealStatus": 1,
+  "task_id": "cd0808bc-4f3b-4fc3-8e06-321465dda1aa",
+  "text_id": "Kabul_Military_Training_Center",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "阿富汗国民军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "090ccd6d9f0cecc947842ac4b6850ac9",
+            "Name": "阿富汗国民军",
+            "ServiceBranch": "国民军",
+            "Country": "阿富汗",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Kabul_Military_Training_Center"
+            }
+          }
+        ]
+      },
+      {
+        "name": "阿富汗武装部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "d01704f2336863a37926644d4603cc23",
+            "Name": "阿富汗武装部队",
+            "ServiceBranch": "",
+            "Country": "阿富汗",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Kabul_Military_Training_Center"
+            }
+          }
+        ]
+      },
+      {
+        "name": "喀布尔军事训练中心",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "e88610db3f714bdf98cc9e1810e71709",
+            "Name": "喀布尔军事训练中心",
+            "Location": "喀布尔郊外",
+            "Description": "阿富汗武装部队的重要基础训练基地,主要提供为期16周的步兵基础训练课程",
+            "FacilityType": "军事训练中心",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Kabul_Military_Training_Center"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "阿富汗国民军",
+        "predicate": "位于",
+        "object": "喀布尔军事训练中心"
+      },
+      {
+        "subject": "阿富汗武装部队",
+        "predicate": "位于",
+        "object": "喀布尔军事训练中心"
+      }
+    ]
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "dealStatus": 1,
+  "task_id": "a1c81664-fefc-4f60-817f-ce80686695d6",
+  "text_id": "karte026_Scout",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Scout",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "3428389be79b22fa450dc48a4fe6372b",
+            "Name": "Scout",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "J波段",
+            "Range": "24海里(约45公里)",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "3米",
+            "AzimuthAccuracy": "",
+            "PeakPower": "(采用FMCW技术)",
+            "AveragePower": "从3毫瓦(mW)到5瓦(W)不等",
+            "RPM": "10转/分钟20转/分钟或40转/分钟",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "logosThales.print.png",
+            "ExtendInfo": {
+              "波束宽度": "1.4度",
+              "探测距离": "24海里(约45公里)",
+              "距离分辨率": "6米",
+              "技术": "频率调制连续波(Frequency Modulated Continuous Wave, FMCW)",
+              "描述": "适用于短至中程范围的地面监视及战术导航雷达,具有极低的被截获概率(Low Probability of Interception, LPI)",
+              "天线结构": "双阵列天线",
+              "系统控制方式": "可通过无线电或有线方式实现远程操控",
+              "信号处理器": "使用了3641个距离测量单元",
+              "应用场景": "非常适合用于沿海地区的监视任务",
+              "数据来源": "radartutorial/karte026_Scout"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Thales",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "91860ed1323b38c24386cc31d9b52ddd",
+            "Name": "Thales",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "logosThales.print.png",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte026_Scout"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Scout",
+        "predicate": "制造",
+        "object": "Thales"
+      }
+    ]
+  }
+}

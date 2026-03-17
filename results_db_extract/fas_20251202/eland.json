@@ -1,0 +1,66 @@
+{
+  "dealStatus": 1,
+  "task_id": "32fd4266-9158-4c41-8440-9eec165ddede",
+  "text_id": "eland",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Eland MK7",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "9c5e3189480495b93747adda694cd312",
+            "Name": "Eland MK7",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Reumech OMC",
+            "length": "",
+            "weight": "",
+            "image_url": "elandREUOM05.jpg",
+            "ExtendInfo": {
+              "武器配置": "90毫米速射低压炮或60毫米后装迫击炮",
+              "数据来源": "fas_20251202/eland"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Reumech OMC",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "f23846ea7ced4ec482fb8644a39eb215",
+            "Name": "Reumech OMC",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "装甲车制造与改装",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Reunert Mechanical Systems",
+              "数据来源": "fas_20251202/eland"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Eland MK7",
+        "predicate": "制造",
+        "object": "Reumech OMC"
+      },
+      {
+        "subject": "Eland MK7",
+        "predicate": "使用",
+        "object": "通信系统"
+      }
+    ]
+  }
+}

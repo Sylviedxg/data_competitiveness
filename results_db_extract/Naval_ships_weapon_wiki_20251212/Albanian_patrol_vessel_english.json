@@ -1,0 +1,115 @@
+{
+  "dealStatus": 1,
+  "task_id": "e644f344-2e1a-48d5-9384-0847fa1a35be",
+  "text_id": "Albanian_patrol_vessel_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Oriku",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "df032c00e58fb44cc0c76214b7f04040",
+            "Name": "Oriku",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "42.8米(140英尺)",
+            "width": "7.1米(23英尺)",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "2011年",
+            "service_status_code": "现役",
+            "service_status_name": "现役",
+            "registry_port": "阿尔巴尼亚",
+            "country_code": "",
+            "country_name": "阿尔巴尼亚",
+            "ais_type_code": "巡逻舰",
+            "ais_type_name": "巡逻舰",
+            "vessel_class_code": "达门斯坦4207型",
+            "vessel_class_name": "巡逻舰",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "阿尔巴尼亚海军",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类别": "达门斯坦4207型巡逻舰(Damen Stan 4207 patrol vessel)",
+              "船员人数": "17人",
+              "海上呼号": "ZADU2",
+              "状态": "现役",
+              "所属国家": "阿尔巴尼亚",
+              "所属军种": "海军",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Albanian_patrol_vessel_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "达门集团",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "541393bf4ff2725e9a47947ff8adac4c",
+            "Name": "达门集团",
+            "Country": "荷兰",
+            "FoundedYear": "",
+            "BusinessScope": "舰船建造",
+            "KeyProducts": "达门斯坦4207型巡逻舰",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Albanian_patrol_vessel_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Pasha Liman造船厂",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "e467d7c588b9c26a8c15f771d17820d5",
+            "Name": "Pasha Liman造船厂",
+            "Location": "阿尔巴尼亚",
+            "Description": "",
+            "FacilityType": "造船厂",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Albanian_patrol_vessel_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Oriku",
+        "predicate": "制造",
+        "object": "Pasha Liman造船厂"
+      },
+      {
+        "subject": "Oriku",
+        "predicate": "隶属",
+        "object": "阿尔巴尼亚海军"
+      },
+      {
+        "subject": "Pasha Liman造船厂",
+        "predicate": "位于",
+        "object": "阿尔巴尼亚"
+      },
+      {
+        "subject": "达门集团",
+        "predicate": "制造",
+        "object": "Oriku"
+      }
+    ]
+  }
+}

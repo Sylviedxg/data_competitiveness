@@ -1,0 +1,116 @@
+{
+  "dealStatus": 1,
+  "task_id": "7c86fde3-6581-4cfa-9035-36e26cef189e",
+  "text_id": "Taiz_Air_Base",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "也门塔伊兹国际机场",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "8ebdf98f999044f9b69bda9eb0ff6a7e",
+            "Name": "也门塔伊兹国际机场",
+            "acquire_time": "",
+            "icao": "",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "",
+            "apttype_name": "",
+            "country_code": "",
+            "country_name": "",
+            "state": "",
+            "city": "",
+            "full_name": "",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "",
+            "taf_elevation_m": "",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "airport_use": "",
+            "runways_count": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "IATA机场代码": "TAI",
+              "ICAO机场代码": "OYTZ",
+              "机场类型": "公共机场",
+              "地理位置": "位于也门塔伊兹市",
+              "海拔高度": "4,838英尺(1,475米)",
+              "跑道信息": "- 跑道编号:0119 - 长度:10,040英尺(3,060米) - 铺设材料:沥青混凝土",
+              "机场概况": "塔伊兹国际机场是一座公共机场,坐落于也门塔伊兹市,该市是塔伊兹省的首府。",
+              "航空服务": "截至2021年,由于也门航空公司因地区冲突于2015年暂停了所有航班服务,该机场已不再提供任何定期航班服务。此前,该机场曾运营多条国内及国际航线。",
+              "军事用途": "该机场内设有塔伊兹空军基地,其中包括第8和第9直升机中队。",
+              "事故记录": "- 1969年3月19日:也门航空公司的一架道格拉斯C47 Skytrain飞机在起飞后不久坠毁,事故原因在于起落架配平机构的故障(该机构被错误组装,导致其功能与正常状态相反)。机上四名机组人员全部遇难。 - 1973年12月13日:也门航空公司的一架道格拉斯DC3飞机在飞行过程中受损严重,已无法修复",
+              "数据来源": "military_supply_depot_251217/Taiz_Air_Base"
+            }
+          }
+        ]
+      },
+      {
+        "name": "塔伊兹空军基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "00ddad2e4d0d593d51cb79bb80c587e3",
+            "Name": "塔伊兹空军基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "第8和第9直升机中队",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "位于也门塔伊兹国际机场内",
+              "数据来源": "military_supply_depot_251217/Taiz_Air_Base"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "也门塔伊兹国际机场",
+        "predicate": "位于",
+        "object": "也门塔伊兹市"
+      },
+      {
+        "subject": "也门塔伊兹国际机场",
+        "predicate": "设有",
+        "object": "塔伊兹空军基地"
+      },
+      {
+        "subject": "塔伊兹空军基地",
+        "predicate": "驻扎",
+        "object": "第8直升机中队"
+      },
+      {
+        "subject": "塔伊兹空军基地",
+        "predicate": "驻扎",
+        "object": "第9直升机中队"
+      }
+    ]
+  }
+}

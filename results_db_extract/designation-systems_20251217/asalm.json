@@ -1,0 +1,116 @@
+{
+  "dealStatus": 1,
+  "task_id": "c2601cac-d028-4021-9aaa-518c66610d5c",
+  "text_id": "asalm",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ASALM",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "6e953df5f1eff6520ab9f0935550a4a3",
+            "Name": "ASALM",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "马丁玛丽埃塔公司",
+            "length": "4.3米(14英尺)",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "飞行速度": "4.5马赫",
+              "射程": "480公里(300英里)",
+              "推进系统": "Marquardt公司开发的火箭-冲压发动机",
+              "弹头类型": "热核弹头(可能采用W69型,威力约200千吨)",
+              "更新日期": "2003年5月8日",
+              "数据来源": "designation-systems_20251217/asalm"
+            }
+          }
+        ]
+      },
+      {
+        "name": "马丁玛丽埃塔公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "6f6f8d3c81f67cd867910a3a39769712",
+            "Name": "马丁玛丽埃塔公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "导弹研发与制造",
+            "KeyProducts": "ASALM导弹",
+            "MajorCustomers": "美国空军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/asalm"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AGM-69 SRAM",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "a655cc326e8387ba0ea5790ee38a8136",
+            "Name": "AGM-69 SRAM",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "马丁玛丽埃塔公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/asalm"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AGM-86 ALCM",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "7b544320e0e558141b668f4ed296c622",
+            "Name": "AGM-86 ALCM",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/asalm"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "马丁玛丽埃塔公司",
+        "predicate": "制造",
+        "object": "ASALM"
+      },
+      {
+        "subject": "马丁玛丽埃塔公司",
+        "predicate": "制造",
+        "object": "AGM-69 SRAM"
+      },
+      {
+        "subject": "ASALM",
+        "predicate": "替代",
+        "object": "AGM-69 SRAM"
+      }
+    ]
+  }
+}

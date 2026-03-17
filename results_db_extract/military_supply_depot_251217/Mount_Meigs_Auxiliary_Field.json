@@ -1,0 +1,123 @@
+{
+  "dealStatus": 1,
+  "task_id": "36e19109-3daa-4b15-98b8-fc4d44d025b5",
+  "text_id": "Mount_Meigs_Auxiliary_Field",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "梅格斯山辅助机场",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "1cf44d200d7a8c944dcd7478f52d1bb1",
+            "Name": "梅格斯山辅助机场",
+            "acquire_time": "建于1941年后",
+            "icao": "",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "",
+            "apttype_name": "军事设施",
+            "country_code": "",
+            "country_name": "美国",
+            "state": "阿拉巴马州",
+            "city": "蒙哥马利市",
+            "full_name": "阿拉巴马州的蒙哥马利市",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "",
+            "taf_elevation_m": "",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "美国",
+            "friend_foe": "",
+            "airport_use": "被重新改造为农田",
+            "runways_count": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "梅格斯山辅助机场",
+              "数据来源": "military_supply_depot_251217/Mount_Meigs_Auxiliary_Field"
+            }
+          }
+        ]
+      },
+      {
+        "name": "冈特机场",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "2e349624740bf3ec6516ca2b57391b94",
+            "Name": "冈特机场",
+            "acquire_time": "",
+            "icao": "",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "",
+            "apttype_name": "邻近机场",
+            "country_code": "",
+            "country_name": "美国",
+            "state": "",
+            "city": "",
+            "full_name": "",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "",
+            "taf_elevation_m": "",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "airport_use": "",
+            "runways_count": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "冈特机场",
+              "数据来源": "military_supply_depot_251217/Mount_Meigs_Auxiliary_Field"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军航空队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "a1f3394f70dcf3bb9ec5339f75c310bd",
+            "Name": "美国陆军航空队",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Mount_Meigs_Auxiliary_Field"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "梅格斯山辅助机场",
+        "predicate": "隶属",
+        "object": "美国陆军航空队"
+      },
+      {
+        "subject": "梅格斯山辅助机场",
+        "predicate": "位于",
+        "object": "阿拉巴马州的蒙哥马利市"
+      },
+      {
+        "subject": "梅格斯山辅助机场",
+        "predicate": "作为配套设施使用",
+        "object": "冈特机场"
+      }
+    ]
+  }
+}

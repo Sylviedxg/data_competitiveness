@@ -1,0 +1,148 @@
+{
+  "dealStatus": 1,
+  "task_id": "8d063045-dcf9-4121-95aa-8195fa5d546d",
+  "text_id": "flage",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "SRHITFLAGE导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "52920ecf32272022c57b3d39831766e2",
+            "Name": "SRHITFLAGE导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "LTV公司",
+            "length": "3米(10英尺)",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "推进方式": "采用固体燃料火箭",
+              "最大速度": "约1公里/秒(3300英尺/秒)",
+              "制导系统": "毫米波雷达",
+              "拦截高度": "5公里(16400英尺)或更低",
+              "机动能力": "通过前端安装的216个小型固体火箭发动机实现高达100G的加速度机动",
+              "直径": "25厘米(10英寸)",
+              "速度": "1000米/秒(3300英尺/秒)",
+              "推进系统": "固体燃料火箭",
+              "弹头类型": "高爆炸药弹头",
+              "更新日期": "2003年10月13日",
+              "数据来源": "designation-systems_20251217/flage"
+            }
+          }
+        ]
+      },
+      {
+        "name": "LTV公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "ce8f5f5857397015e4414e7e2d9a49e6",
+            "Name": "LTV公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "导弹制造与测试",
+            "KeyProducts": "SRHITFLAGE导弹",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/flage"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ERINT导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "9e5492567188a40d06d35e1411557a75",
+            "Name": "ERINT导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/flage"
+            }
+          }
+        ]
+      },
+      {
+        "name": "爱国者(Patriot)反导系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "91e7fda1d7bf27667406c437528d6dfd",
+            "Name": "爱国者(Patriot)反导系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "PAC3",
+              "数据来源": "designation-systems_20251217/flage"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MGM-52型短程弹道导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "fd555e27916d98304c85c3894ecb89ca",
+            "Name": "MGM-52型短程弹道导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/flage"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "SRHITFLAGE导弹",
+        "predicate": "制造",
+        "object": "LTV公司"
+      },
+      {
+        "subject": "SRHITFLAGE导弹",
+        "predicate": "发展为",
+        "object": "ERINT导弹"
+      },
+      {
+        "subject": "ERINT导弹",
+        "predicate": "驻扎",
+        "object": "爱国者(Patriot)反导系统"
+      },
+      {
+        "subject": "SRHITFLAGE导弹",
+        "predicate": "测试拦截",
+        "object": "MGM-52型短程弹道导弹"
+      }
+    ]
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "dealStatus": 1,
+  "task_id": "5fc22e92-5d1c-4460-a574-057e9fbab580",
+  "text_id": "bnL009AA",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "XM7发射器",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "971b5af5cb322e2d03f0ff9dfbcc874f",
+            "Name": "XM7发射器",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "覆盖范围": "当使用XM304安装套件时,单个XM7发射器可提供60度的防护范围;当使用XM305安装套件时,4个XM7发射器可共同提供240度的防护范围",
+              "使用场景": "可用于军事警察部队所驾驶的M1025/M1026型HMMWV,作为执行战场任务时的自卫武器;也可安装在M996型HMMWV上,作为步兵牵引单位的自卫装备",
+              "发放标准": "步兵牵引单位每辆M996车辆配备1个XM7发射器;军事警察部队每辆M1025/M1026车辆配备4个XM7发射器",
+              "功耗要求": "由搭载该设备的车辆本身提供所需的电力支持",
+              "运输要求": "无需特殊运输措施",
+              "人员维护要求": "指定的机械师(63B部门)将根据培训要求对XM7发射器进行故障排除;无需专门的维修设施",
+              "特殊说明": "该装备符合AR 7113标准的要求,可被纳入相关武器配置中",
+              "数据来源": "fas_20251202/bnL009AA"
+            }
+          }
+        ]
+      },
+      {
+        "name": "XM304安装套件",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "e120000f04bb91bd7ecfed2831f54be5",
+            "Name": "XM304安装套件",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "覆盖范围": "单个XM7发射器可提供60度的防护范围",
+              "数据来源": "fas_20251202/bnL009AA"
+            }
+          }
+        ]
+      },
+      {
+        "name": "XM305安装套件",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "e69090f448b4ebb5ec23b3475589436e",
+            "Name": "XM305安装套件",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "覆盖范围": "4个XM7发射器可共同提供240度的防护范围",
+              "数据来源": "fas_20251202/bnL009AA"
+            }
+          }
+        ]
+      },
+      {
+        "name": "M1025/M1026型HMMWV",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "5fe13e13fe54f8bec8b8b772aa5608f5",
+            "Name": "M1025/M1026型HMMWV",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "使用场景": "军事警察部队所驾驶的车辆,作为执行战场任务时的自卫武器",
+              "数据来源": "fas_20251202/bnL009AA"
+            }
+          }
+        ]
+      },
+      {
+        "name": "M996型HMMWV",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "3e59ddd0eb8efcf3fe5f587daeae17c3",
+            "Name": "M996型HMMWV",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "使用场景": "步兵牵引单位的自卫装备",
+              "数据来源": "fas_20251202/bnL009AA"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "XM7发射器",
+        "predicate": "使用",
+        "object": "M1025/M1026型HMMWV"
+      },
+      {
+        "subject": "XM7发射器",
+        "predicate": "使用",
+        "object": "M996型HMMWV"
+      },
+      {
+        "subject": "XM7发射器",
+        "predicate": "使用",
+        "object": "XM304安装套件"
+      },
+      {
+        "subject": "XM7发射器",
+        "predicate": "使用",
+        "object": "XM305安装套件"
+      }
+    ]
+  }
+}

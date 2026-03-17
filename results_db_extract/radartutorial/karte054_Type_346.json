@@ -1,0 +1,165 @@
+{
+  "dealStatus": 1,
+  "task_id": "0fb55b9f-da99-4f0e-a9ce-b6488db965fd",
+  "text_id": "karte054_Type_346",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "346型雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "a916719a13652ef55aac029639914853",
+            "Name": "346型雷达",
+            "Model": "346",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "中国电子科技集团公司(China Electronics Technology Group Corporation)",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "picimg0705401s.jpg",
+            "ExtendInfo": {
+              "频率范围": "3.033.4 GHz;5.255.95 GHz",
+              "探测距离": "最大150海里(约280公里)",
+              "型号说明": "这是一款工作在F波段和G波段的双频多模雷达,被安装在中国的052C型旅洋II驱逐舰上。该雷达被舰方命名为Star of the Sea,北约代号为Dragons Eye。该雷达系统采用了四组固定相控阵天线,每组天线包含1524个收发模块,其设计原理与ANSPY-1雷达类似。F波段用于监视任务,G波段则用于导弹制导。",
+              "英文名称": "Star of the Sea",
+              "中文名称": "Dragons Eye",
+              "数据来源": "radartutorial/karte054_Type_346"
+            }
+          }
+        ]
+      },
+      {
+        "name": "346A型雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "6f95e5d84f1996f008874a1bbf39d719",
+            "Name": "346A型雷达",
+            "Model": "346A",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号说明": "被视为型号346的升级版本,配备了更多收发模块,天线口径也更大。预计其探测距离将进一步提升(可达400公里),同时对抗各种潜在威胁的能力也会得到增强。",
+              "数据来源": "radartutorial/karte054_Type_346"
+            }
+          }
+        ]
+      },
+      {
+        "name": "052C型旅洋II驱逐舰",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "04e44581e75b28a533bd5aa3162d6b50",
+            "Name": "052C型旅洋II驱逐舰",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "装备": "346型雷达",
+              "数据来源": "radartutorial/karte054_Type_346"
+            }
+          }
+        ]
+      },
+      {
+        "name": "中国电子科技集团公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "8a151744707c4048c824f7ab9de67f99",
+            "Name": "中国电子科技集团公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "雷达设备制造",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "中国电子科技集团公司(China Electronics Technology Group Corporation)",
+              "数据来源": "radartutorial/karte054_Type_346"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "346型雷达",
+        "predicate": "使用",
+        "object": "052C型旅洋II驱逐舰"
+      },
+      {
+        "subject": "346型雷达",
+        "predicate": "制造",
+        "object": "中国电子科技集团公司"
+      },
+      {
+        "subject": "346A型雷达",
+        "predicate": "升级版本",
+        "object": "346型雷达"
+      }
+    ]
+  }
+}

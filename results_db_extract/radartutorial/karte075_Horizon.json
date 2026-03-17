@@ -1,0 +1,96 @@
+{
+  "dealStatus": 1,
+  "task_id": "116c4ccb-dc82-47f2-8159-d31e5b6832bb",
+  "text_id": "karte075_Horizon",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Horizon雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "54b65d82e1ca912efe9d60b202f8a5e7",
+            "Name": "Horizon雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "X波段",
+            "Range": "150公里",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "-",
+            "AveragePower": "-",
+            "RPM": "",
+            "Platform": "Aerospatiale Super Puma直升机",
+            "Time": "",
+            "Status": "",
+            "image_url": "picimg0807501.jpg",
+            "ExtendInfo": {
+              "研发时间": "1992年",
+              "交付时间": "1996年夏季",
+              "设计基础": "Orchide战场雷达系统",
+              "功能": "战场监视及目标识别",
+              "控制方式": "自主运行或通过地面站远程控制",
+              "组件": "发射/接收单元、处理单元、控制单元",
+              "天线特征": "宽而扁平的天线，安装在直升机外部，飞行时垂直展开并随直升机旋转，着陆时折叠并固定在直升机尾部下方",
+              "数据来源": "radartutorial/karte075_Horizon"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Aerospatiale Super Puma直升机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "b54f5bf85307312cbe7816d50adeb3bb",
+            "Name": "Aerospatiale Super Puma直升机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载设备": "Horizon雷达",
+              "数据来源": "radartutorial/karte075_Horizon"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Horizon雷达",
+        "predicate": "使用",
+        "object": "Aerospatiale Super Puma直升机"
+      },
+      {
+        "subject": "Horizon雷达",
+        "predicate": "使用",
+        "object": "X波段"
+      }
+    ]
+  }
+}

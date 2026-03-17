@@ -1,0 +1,131 @@
+{
+  "dealStatus": 1,
+  "task_id": "2625fecc-eabf-4e65-8138-ddef56bb75e0",
+  "text_id": "m816",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "M816",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "333f812e3b0e3b10d59882e7901a0a56",
+            "Name": "M816",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "Thiokol",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "弹药重量": "4.04千克(8.9磅)",
+              "发光持续时间": "50秒",
+              "技术规格更新时间": "1994年7月",
+              "采购类型": "生产型(海军陆战队专用)",
+              "合同编号": "2",
+              "合同类型": "固定价格合同",
+              "生产数量": "8000发",
+              "数据来源": "fas_20251202/m816"
+            }
+          }
+        ]
+      },
+      {
+        "name": "M853A1",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "4b79d162909849dd4d4ee457d5e4025d",
+            "Name": "M853A1",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "Thiokol",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "弹药重量": "4.04千克(8.9磅)",
+              "发光持续时间": "50秒",
+              "技术规格更新时间": "1986年12月",
+              "采购类型": "生产型(海军陆战队专用)",
+              "合同编号": "2",
+              "合同类型": "固定价格合同",
+              "生产数量": "8000发",
+              "数据来源": "fas_20251202/m816"
+            }
+          }
+        ]
+      },
+      {
+        "name": "M252 81毫米迫击炮系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "051ec2c1c3fe984b4dbf4d95997b320a",
+            "Name": "M252 81毫米迫击炮系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "弹药类型": "M816/M853A1红外照明弹",
+              "数据来源": "fas_20251202/m816"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Thiokol",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a0c9145f227bddfd8cbc04e8685dada4",
+            "Name": "Thiokol",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "弹药制造",
+            "KeyProducts": "M816/M853A1红外照明弹",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/m816"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "M816",
+        "predicate": "使用",
+        "object": "M252 81毫米迫击炮系统"
+      },
+      {
+        "subject": "M853A1",
+        "predicate": "使用",
+        "object": "M252 81毫米迫击炮系统"
+      },
+      {
+        "subject": "M816",
+        "predicate": "制造",
+        "object": "Thiokol"
+      },
+      {
+        "subject": "M853A1",
+        "predicate": "制造",
+        "object": "Thiokol"
+      }
+    ]
+  }
+}

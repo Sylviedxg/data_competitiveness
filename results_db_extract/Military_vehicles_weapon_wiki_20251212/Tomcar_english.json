@@ -1,0 +1,131 @@
+{
+  "dealStatus": 1,
+  "task_id": "42b373c3-a0a1-4a4b-961e-278c1d678c4b",
+  "text_id": "Tomcar_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Tomcar",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "6c53c5d13f6033c98872cca47b37d3c0",
+            "Name": "Tomcar",
+            "Country": "以色列",
+            "FoundedYear": "1991年",
+            "BusinessScope": "生产非公路型多功能车辆",
+            "KeyProducts": "Tomcar TM, Tomcar TX",
+            "MajorCustomers": "美国海军陆战队, 英国武装部队",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Tomcar_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Tomcar TM",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "adc7d424d5ce484055ca2a3dd320aef8",
+            "Name": "Tomcar TM",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Tomcar",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "动力系统": "内燃机与电动",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Tomcar_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Tomcar TX",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "aa15c1baa33781f6ac136e1d9a3729bf",
+            "Name": "Tomcar TX",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Tomcar",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "离地间隙": "17英寸",
+              "悬挂系统": "独立悬挂系统",
+              "防撞装置": "铝制防撞板",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Tomcar_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军陆战队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "ca223e784a8b998a52c194968bc1a88c",
+            "Name": "美国海军陆战队",
+            "ServiceBranch": "海军陆战队",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Tomcar_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国武装部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "0c0e1902f8ab37c4217e08025532db62",
+            "Name": "英国武装部队",
+            "ServiceBranch": "陆军",
+            "Country": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Tomcar_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Tomcar",
+        "predicate": "制造",
+        "object": "Tomcar TM"
+      },
+      {
+        "subject": "Tomcar",
+        "predicate": "制造",
+        "object": "Tomcar TX"
+      },
+      {
+        "subject": "美国海军陆战队",
+        "predicate": "采购",
+        "object": "Tomcar"
+      },
+      {
+        "subject": "英国武装部队",
+        "predicate": "使用",
+        "object": "Tomcar"
+      }
+    ]
+  }
+}

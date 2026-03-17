@@ -1,0 +1,96 @@
+{
+  "dealStatus": 1,
+  "task_id": "e1f492c7-690a-4920-b304-39ffc25af48e",
+  "text_id": "Hawker_Duiker_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "霍克杜克尔",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "eef0a61c6fae7c4f87d9430b8435d5ca",
+            "Name": "霍克杜克尔",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "用途": "侦察机",
+              "制造商": "H.G. 霍克工程有限公司",
+              "生产数量": "仅制造1架",
+              "首飞时间": "1923年7月",
+              "机型类型": "单翼飞机",
+              "机翼结构": "伞翼式(Parasol-wing)",
+              "发动机": "最初使用阿姆斯特朗西德利捷豹(Armstrong Siddeley Jaguar)发动机,后更换为布里斯托尔朱庇特(Bristol Jupiter)IV型发动机",
+              "最大速度": "125英里/小时(201公里/小时)",
+              "巡航速度": "99英里/小时(159公里/小时)",
+              "续航里程": "340英里(550公里)",
+              "爬升率": "490英尺/分钟",
+              "技术难题与失败原因": "由于采用了伞翼式机翼结构,在当时双翼飞机仍占主导地位的航空技术背景下,该机型存在严重的稳定性问题(甚至在高速飞行时会导致机翼与机身分离)。许多关键部件由维克斯公司(Vickers)制造,该公司与霍克共享布鲁克兰兹机场,但双方在设计标准上存在分歧。",
+              "数据来源": "aircraft_weapon_wiki_20251212/Hawker_Duiker_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "维克斯公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a0b6648859e74cad70351a0cc5feaca8",
+            "Name": "维克斯公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "维克斯公司",
+              "备注": "与霍克共享布鲁克兰兹机场,但双方在设计标准上存在分歧",
+              "数据来源": "aircraft_weapon_wiki_20251212/Hawker_Duiker_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "霍克杜克尔",
+        "predicate": "制造",
+        "object": "H.G. 霍克工程有限公司"
+      },
+      {
+        "subject": "霍克杜克尔",
+        "predicate": "使用",
+        "object": "阿姆斯特朗西德利捷豹(Armstrong Siddeley Jaguar)发动机"
+      },
+      {
+        "subject": "霍克杜克尔",
+        "predicate": "使用",
+        "object": "布里斯托尔朱庇特(Bristol Jupiter)IV型发动机"
+      },
+      {
+        "subject": "霍克杜克尔",
+        "predicate": "涉及",
+        "object": "维克斯公司"
+      }
+    ]
+  }
+}

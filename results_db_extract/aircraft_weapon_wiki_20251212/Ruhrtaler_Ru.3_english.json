@@ -1,0 +1,157 @@
+{
+  "dealStatus": 1,
+  "task_id": "f8de6bd3-dab9-4ccd-b173-a6fa29add55b",
+  "text_id": "Ruhrtaler_Ru.3_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Ruhrtaler Ru.3",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "138bf537409911c8660f6daa89df1e64",
+            "Name": "Ruhrtaler Ru.3",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "先进单座教练机",
+              "国籍": "德国",
+              "制造商": "Ruhrtaler Maschinenfabrik",
+              "设计师": "Willy Fiedler",
+              "生产数量": "1架",
+              "首飞时间": "1936年秋季",
+              "设计背景": "专为培养战斗机飞行员而设计的先进单座教练机,旨在帮助飞行员达到作战标准",
+              "机体结构": "采用混合材料制造(木质框架胶合板覆盖)",
+              "动力系统": "配备一台Argus As 8B系列四缸发动机,输出功率为99千瓦(133马力),驱动双叶螺旋桨",
+              "飞行性能": "最大速度240公里/小时;巡航速度210公里/小时;升限4,600米",
+              "起落架": "传统式起落架,主轮安装在减震装置上",
+              "事故与结局": "1936年11月1日:在一场飞行演示中,汉斯施瓦茨因飞机失控(进入旋转状态)而不幸身亡,导致公司彻底退出航空制造业",
+              "最终选择": "经过竞争后,德国空军最终选择了Focke-Wulf Fw 56作为新型教练机的供应商",
+              "数据来源": "aircraft_weapon_wiki_20251212/Ruhrtaler_Ru.3_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Ruhrtaler Maschinenfabrik",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "942cd0342bf5e136701e657092acf78c",
+            "Name": "Ruhrtaler Maschinenfabrik",
+            "Country": "德国",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "Ruhrtaler Ru.3",
+            "MajorCustomers": "德国空军",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Ruhrtaler Maschinenfabrik",
+              "数据来源": "aircraft_weapon_wiki_20251212/Ruhrtaler_Ru.3_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Focke-Wulf Fw 56",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "f538b27a77848d999cae6918610047ec",
+            "Name": "Focke-Wulf Fw 56",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "新型教练机",
+              "数据来源": "aircraft_weapon_wiki_20251212/Ruhrtaler_Ru.3_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "汉斯施瓦茨",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "6bbbca31c276562f9640d1acb5bd0b39",
+            "Name": "汉斯施瓦茨",
+            "FullName": "汉斯施瓦茨",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "德国",
+            "BirthPlace": "",
+            "CurrentPosition": "Ruhrtaler Maschinenfabrik创始人",
+            "Organization": "Ruhrtaler Maschinenfabrik",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "事故": "1936年11月1日因飞机失控(进入旋转状态)而不幸身亡",
+              "数据来源": "aircraft_weapon_wiki_20251212/Ruhrtaler_Ru.3_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Ruhrtaler Ru.3",
+        "predicate": "制造",
+        "object": "Ruhrtaler Maschinenfabrik"
+      },
+      {
+        "subject": "Ruhrtaler Maschinenfabrik",
+        "predicate": "制造",
+        "object": "Ruhrtaler Ru.3"
+      },
+      {
+        "subject": "Ruhrtaler Maschinenfabrik",
+        "predicate": "隶属",
+        "object": "德国"
+      },
+      {
+        "subject": "Focke-Wulf Fw 56",
+        "predicate": "被选择",
+        "object": "德国空军"
+      },
+      {
+        "subject": "Ruhrtaler Ru.3",
+        "predicate": "设计背景",
+        "object": "德国空军"
+      }
+    ]
+  }
+}

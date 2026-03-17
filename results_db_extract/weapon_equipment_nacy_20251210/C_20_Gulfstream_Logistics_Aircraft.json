@@ -1,0 +1,109 @@
+{
+  "dealStatus": 1,
+  "task_id": "51a76b7e-bbc1-42c7-a506-ea4a51341140",
+  "text_id": "C_20_Gulfstream_Logistics_Aircraft",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "C20G",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "e0fe36ad6c886abe7089f72e772eac93",
+            "Name": "C20G",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "C20G是Gulfstream Aerospace公司制造的Gulfstream IV飞机的军用版本,专为军事及政府官员重要人物提供远程全球范围内的空运与后勤支持。目前有一架C20G正在接受改装;改装完成后,它将作为远程支援飞机(Range Support Aircraft)投入使用。",
+              "特点": "C20G具备全天候飞行能力,可实现远距离高速的跨洋飞行(无需中途停留)。该机型可根据需求配置为货运或客运用途,也可同时承担这两种功能。",
+              "承包商": "Gulfstream Aerospace(负责持续维护工作);M7 Aerospace(负责具体改装工作)",
+              "单位成本": "新型Gulfstream IV飞机的价格为3700万美元",
+              "动力系统": "配备两台Rolls-Royce Tay MK6118涡轮风扇发动机,配备推力反向装置",
+              "尺寸": "翼展:77.83英尺(23.72米);长度:88.40英尺(26.94米);高度:24.43英尺(7.44米)",
+              "重量": "最大起飞重量:73,200磅(33,203千克)",
+              "飞行速度": "最大时速0.85马赫",
+              "航程": "最大5,130海里(9,382公里)",
+              "机组人员": "由飞行员副驾驶乘务长组成;根据需要可额外配备空勤员或货物装卸人员",
+              "联系方式": "Naval Air Systems Command Public Affairs Department 地址:47123 Buse Road, B2272, Suite 162, Patuxent River, MD 20670 电话:(301) 757-1719",
+              "数据来源": "weapon_equipment_nacy_20251210/C_20_Gulfstream_Logistics_Aircraft"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Gulfstream Aerospace",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "f7814461b0b549e87517ae8ad02f046e",
+            "Name": "Gulfstream Aerospace",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "制造军用及民用飞机",
+            "KeyProducts": "Gulfstream IV, C20G",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Gulfstream Aerospace",
+              "数据来源": "weapon_equipment_nacy_20251210/C_20_Gulfstream_Logistics_Aircraft"
+            }
+          }
+        ]
+      },
+      {
+        "name": "M7 Aerospace",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "34b96093622006897a2b0d70c285e857",
+            "Name": "M7 Aerospace",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机改装",
+            "KeyProducts": "C20G改装",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "M7 Aerospace",
+              "数据来源": "weapon_equipment_nacy_20251210/C_20_Gulfstream_Logistics_Aircraft"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "C20G",
+        "predicate": "制造",
+        "object": "Gulfstream Aerospace"
+      },
+      {
+        "subject": "C20G",
+        "predicate": "改装",
+        "object": "M7 Aerospace"
+      },
+      {
+        "subject": "C20G",
+        "predicate": "联系",
+        "object": "Naval Air Systems Command Public Affairs Department"
+      }
+    ]
+  }
+}

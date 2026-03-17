@@ -1,0 +1,126 @@
+{
+  "dealStatus": 1,
+  "task_id": "723a5732-1db0-414c-84ce-8da77a16414f",
+  "text_id": "karte080_HTRS",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "HTRS",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "e337a00a6137e4f5601e76a422e59735",
+            "Name": "HTRS",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "ASELSAN与TBTAK",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "S波段",
+            "Range": "6080 或 100 海里(约 110150 或 180 公里)",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "Peak Power",
+            "AveragePower": "Average Power",
+            "RPM": "",
+            "Platform": "",
+            "Time": "2023年2月",
+            "Status": "",
+            "image_url": "logostubitaklogo.print.png",
+            "ExtendInfo": {
+              "频率": "2.72 GHz(S波段)",
+              "探测范围": "6080 或 100 海里(约 110150 或 180 公里)",
+              "最大连续工作时间": "40,000 小时",
+              "描述": "HTRS(Hava Trafik Radar Sistemi,即空中交通雷达系统)是一款工作在S波段的近程雷达设备,由ASELSAN与TBTAK合作开发,适用于军事及民用航空领域。其中,ASELSAN负责雷达硬件通信系统及数据记录系统的研发,而TBTAK则负责软件部分的开发。",
+              "英文名称": "HTRS",
+              "中文名称": "HTRS",
+              "数据来源": "radartutorial/karte080_HTRS"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ASELSAN",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "f1a5643a5e10a55f927a24beca9da736",
+            "Name": "ASELSAN",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "雷达硬件通信系统及数据记录系统的研发",
+            "KeyProducts": "HTRS雷达系统",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "ASELSAN",
+              "数据来源": "radartutorial/karte080_HTRS"
+            }
+          }
+        ]
+      },
+      {
+        "name": "TBTAK",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "d82b251168bad9637ddc23aa0a1f6ea7",
+            "Name": "TBTAK",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "软件部分的开发",
+            "KeyProducts": "HTRS雷达系统",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "TBTAK",
+              "数据来源": "radartutorial/karte080_HTRS"
+            }
+          }
+        ]
+      },
+      {
+        "name": "土耳其空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "07cdb2dd888aaa8fcbb4eb353a1a7eeb",
+            "Name": "土耳其空军",
+            "ServiceBranch": "空军",
+            "Country": "土耳其",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte080_HTRS"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "HTRS",
+        "predicate": "制造",
+        "object": "ASELSAN"
+      },
+      {
+        "subject": "HTRS",
+        "predicate": "制造",
+        "object": "TBTAK"
+      },
+      {
+        "subject": "HTRS",
+        "predicate": "驻扎",
+        "object": "土耳其空军"
+      }
+    ]
+  }
+}

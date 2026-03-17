@@ -1,0 +1,179 @@
+{
+  "dealStatus": 1,
+  "task_id": "375e122c-f5cb-4a3f-a84d-c0724884a2b5",
+  "text_id": "Naval_Support_Facility_Kamiseya",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "美国海军航空基地上濑谷通信设施",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "314600f366ac68d195f897ef8050b571",
+            "Name": "美国海军航空基地上濑谷通信设施",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "UIC代码": "0557A",
+              "数据来源": "military_supply_depot_251217/Naval_Support_Facility_Kamiseya"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军航空基地厚木基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "e95aedbcf536be516512d38e4da111b5",
+            "Name": "美国海军航空基地厚木基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "美国海军航空基地",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "关东平原地区",
+              "数据来源": "military_supply_depot_251217/Naval_Support_Facility_Kamiseya"
+            }
+          }
+        ]
+      },
+      {
+        "name": "三泽空军基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "ba2440226f55eee9ef7cac2629c90466",
+            "Name": "三泽空军基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "国家名称": "日本",
+              "数据来源": "military_supply_depot_251217/Naval_Support_Facility_Kamiseya"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "e7e3df5d2a4cd413a03601bd5533fc6f",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Naval_Support_Facility_Kamiseya"
+            }
+          }
+        ]
+      },
+      {
+        "name": "日本政府",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "5fa286d7021d355e0ff9537bef17f34f",
+            "Name": "日本",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Naval_Support_Facility_Kamiseya"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "美国海军航空基地上濑谷通信设施",
+        "predicate": "隶属",
+        "object": "美国海军航空基地厚木基地"
+      },
+      {
+        "subject": "美国海军航空基地厚木基地",
+        "predicate": "位于",
+        "object": "关东平原地区"
+      },
+      {
+        "subject": "美国海军航空基地厚木基地",
+        "predicate": "驻扎",
+        "object": "美国海军"
+      },
+      {
+        "subject": "美国海军航空基地上濑谷通信设施",
+        "predicate": "位于",
+        "object": "厚木基地"
+      },
+      {
+        "subject": "美国海军航空基地厚木基地",
+        "predicate": "交付",
+        "object": "日本政府"
+      },
+      {
+        "subject": "美国海军航空基地厚木基地",
+        "predicate": "驻扎",
+        "object": "第1巡逻与侦察联队"
+      },
+      {
+        "subject": "第1巡逻与侦察联队",
+        "predicate": "迁移",
+        "object": "三泽空军基地"
+      }
+    ]
+  }
+}

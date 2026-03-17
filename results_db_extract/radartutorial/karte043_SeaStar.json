@@ -1,0 +1,100 @@
+{
+  "dealStatus": 1,
+  "task_id": "25b173a8-fa28-442f-b69f-5e3cf46c360e",
+  "text_id": "karte043_SeaStar",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "SeaWatcher 100",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "bd1de0752daef384d1bedec37466790d",
+            "Name": "SeaWatcher 100",
+            "Model": "SeaWatcher 100",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "1千瓦(每个雷达面)",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "目前,仅有荷兰和比利时的军舰配备了这款雷达",
+            "Status": "",
+            "image_url": "picimg07204301s.jpg",
+            "ExtendInfo": {
+              "工作频率": "X波段",
+              "探测范围": "22海里(约40公里)",
+              "距离分辨率": "7.5米或35米",
+              "波束宽度": "1度",
+              "出口型号": "SeaStar",
+              "描述": "SeaWatcher 100(出口型号:SeaStar)是一款工作在X波段的非旋转式的主动相控阵雷达,专为海军水面监视与跟踪任务设计。该系统能够在各种天气条件下自动检测并追踪不对称形状的威胁目标以及非常小的物体(如游泳者潜望镜等)",
+              "数据来源": "radartutorial/karte043_SeaStar"
+            }
+          }
+        ]
+      },
+      {
+        "name": "HNLMS Holland(P840)",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "dd22516c56cce47d77c6b49393b94ed1",
+            "Name": "HNLMS Holland(P840)",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "picimg07204301s.jpg",
+            "ExtendInfo": {
+              "描述": "舰上的SeaWatcher 100雷达系统",
+              "数据来源": "radartutorial/karte043_SeaStar"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "HNLMS Holland(P840)",
+        "predicate": "使用",
+        "object": "SeaWatcher 100"
+      }
+    ]
+  }
+}

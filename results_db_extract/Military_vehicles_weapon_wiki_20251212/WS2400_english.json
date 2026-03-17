@@ -1,0 +1,126 @@
+{
+  "dealStatus": 1,
+  "task_id": "6c0e4fae-adf8-4abb-944f-01e422951ea0",
+  "text_id": "WS2400_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "WS2400",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "10f382a5c0c35af3d368cdb9136c153e",
+            "Name": "WS2400",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "中国",
+            "manufacturer": "万山特种车辆有限公司(Wanshan Special Vehicle)",
+            "length": "11.44米",
+            "weight": "19吨",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "WS2400",
+              "产地": "中国",
+              "用途": "作为中国人民解放军的机动式导弹运输/发射平台(Transporter-Erector-Launcher, TEL)",
+              "发动机": "戴姆勒(Deutz)柴油发动机,功率517马力(386千瓦)",
+              "尺寸": "长度11.44米,宽度3.05米,高度2.97米",
+              "乘员人数": "17人",
+              "最大行驶速度": "75公里/小时",
+              "最大续航里程": "装载武器后650公里(404英里)",
+              "技术特点": "WS2400属于8x8重型卡车,由自主研发并生产。该车型采用了德国制造的柴油发动机及传动系统,液压部件则由中国本土企业生产(技术来源包括ZF Friedrichshafen和Allison Transmission)。其最大载荷能力为22吨,因此被广泛用于搭载多种常规武器及弹道导弹(如DF11A100 MRL等)",
+              "应用背景": "由于中国拥有庞大的短程弹道导弹库存,WS2400在解放军中发挥着核心作用,是部署和发射这些导弹的主要移动平台之一",
+              "备注": "部分信息(如反向工程相关内容)的可靠性尚未得到官方确认(Wikipedia验证性标注)",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/WS2400_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "万山特种车辆有限公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "cfa820c70767ec55a779bc823701e7c4",
+            "Name": "万山特种车辆有限公司",
+            "Country": "中国",
+            "FoundedYear": "",
+            "BusinessScope": "特种车辆制造",
+            "KeyProducts": "WS2400",
+            "MajorCustomers": "中国人民解放军",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "万山特种车辆有限公司(Wanshan Special Vehicle)",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/WS2400_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "中国航天三江集团有限公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "f4e702314761cdfec722c6e5332f86b1",
+            "Name": "中国航天三江集团有限公司",
+            "Country": "中国",
+            "FoundedYear": "",
+            "BusinessScope": "航天及相关技术",
+            "KeyProducts": "WS2400",
+            "MajorCustomers": "中国人民解放军",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "中国航天三江集团有限公司(China Aerospace Sanjiang Group)",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/WS2400_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "中国航天科技工业集团公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "8b14f53ab255aa54a0b44cf5f4b04da3",
+            "Name": "中国航天科技工业集团公司",
+            "Country": "中国",
+            "FoundedYear": "",
+            "BusinessScope": "航天科技工业",
+            "KeyProducts": "WS2400",
+            "MajorCustomers": "中国人民解放军",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "中国航天科技工业集团公司(CASIC)",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/WS2400_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "WS2400",
+        "predicate": "制造",
+        "object": "万山特种车辆有限公司"
+      },
+      {
+        "subject": "万山特种车辆有限公司",
+        "predicate": "隶属",
+        "object": "中国航天三江集团有限公司"
+      },
+      {
+        "subject": "中国航天三江集团有限公司",
+        "predicate": "隶属",
+        "object": "中国航天科技工业集团公司"
+      },
+      {
+        "subject": "WS2400",
+        "predicate": "驻扎",
+        "object": "中国人民解放军"
+      }
+    ]
+  }
+}

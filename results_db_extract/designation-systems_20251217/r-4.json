@@ -1,0 +1,69 @@
+{
+  "dealStatus": 1,
+  "task_id": "cec12808-9626-4085-835b-71a30da01364",
+  "text_id": "r-4",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "RUR4A",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "a96140f039e5783777be7ab249dc033c",
+            "Name": "RUR4A",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "海军军械测试站(NOTS)",
+            "length": "32.4厘米",
+            "weight": "113公斤",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "MK 1 MOD 0、MK 2 MOD 0",
+              "最大射程": "730米",
+              "弹头外壳材料": "塑料",
+              "发射器": "MK 108发射器",
+              "发射器每分钟发射数量": "12枚",
+              "入水速度": "11.5米/秒",
+              "发动机性能": "MK 2型号略有提升",
+              "数据来源": "designation-systems_20251217/r-4"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MK 108发射器",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "c9fb1ec1e9b1b62816e34df5ab446407",
+            "Name": "MK 108发射器",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "外观": "类似标准的12.7厘米口径火炮炮塔",
+              "数据来源": "designation-systems_20251217/r-4"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "RUR4A",
+        "predicate": "使用",
+        "object": "MK 108发射器"
+      }
+    ]
+  }
+}

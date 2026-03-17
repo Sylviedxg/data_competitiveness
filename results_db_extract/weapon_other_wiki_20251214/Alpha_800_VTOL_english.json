@@ -1,0 +1,75 @@
+{
+  "dealStatus": 1,
+  "task_id": "67f718b9-5670-4bef-abeb-326a495975bd",
+  "text_id": "Alpha_800_VTOL_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Alpha Unmanned Systems",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "8f7e5d52ed1cec704edc1ede3958ccf6",
+            "Name": "Alpha Unmanned Systems",
+            "Country": "西班牙",
+            "FoundedYear": "2014年",
+            "BusinessScope": "小型无人机的设计研发与生产，飞行控制系统及载荷设备的集成服务",
+            "KeyProducts": "无人机地面控制站(UAV Ground Control Stations), 通信系统及相应的控制软件",
+            "MajorCustomers": "军事侦察(ISTAR任务)及非军事应用场景",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Alpha_800_VTOL_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Alpha 800直升机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "00aa6596cd11ec0934a2c4511f942ae0",
+            "Name": "Alpha 800直升机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属类别": "无人机",
+              "应用场景": "军事侦察(ISTAR任务), 公共安全(火情评估, 边境巡逻, 监控与检查), 民用领域(电力传输线路巡检)",
+              "数据来源": "weapon_other_wiki_20251214/Alpha_800_VTOL_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Alpha Unmanned Systems",
+        "predicate": "制造",
+        "object": "Alpha 800直升机"
+      },
+      {
+        "subject": "Alpha Unmanned Systems",
+        "predicate": "提供",
+        "object": "通信系统"
+      }
+    ]
+  },
+  "error_msg": ""
+}

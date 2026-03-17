@@ -1,0 +1,132 @@
+{
+  "dealStatus": 1,
+  "task_id": "5c5171ca-f9d7-478d-8415-667ca6f2dbe5",
+  "text_id": "karte030_RW31_Boena",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "RW31",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "811d3e909c79a068b34d48de3380852d",
+            "Name": "RW31",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "华沙的RAWAR无线电工厂",
+            "Comments": "该雷达的型号源自Radiolokacyjna Wysokociomierz;Boena是一个斯拉夫语中的女孩名字",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "800千瓦",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "1972年",
+            "Status": "",
+            "image_url": "picimg11503001s.jpg",
+            "ExtendInfo": {
+              "工作频率": "S波段",
+              "探测距离": "240公里",
+              "天线旋转速度": "每分钟4次",
+              "描述": "RW31 Boena是一款用于测量目标高度的雷达,工作于S波段。该雷达与一台二维监视雷达配合使用,能够精确测定目标的高度;同时它也支持全景模式或扇区模式,以探测低空飞行目标,并将回波信号传输至监视雷达的显示单元。其天线通过液压驱动系统实现每分钟4次的转动。雷达的电子系统采用了混合管技术与半导体技术的设计,配备了两个磁控管发射器。该雷达可通过3辆TATRA 148型卡车及两辆拖车进行运输。",
+              "数据来源": "radartutorial/karte030_RW31_Boena"
+            }
+          }
+        ]
+      },
+      {
+        "name": "RAWAR",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "2a419664b2e29e40e6b3d76ff988e0fb",
+            "Name": "RAWAR",
+            "Country": "波兰",
+            "FoundedYear": "",
+            "BusinessScope": "雷达设备生产",
+            "KeyProducts": "RW31雷达",
+            "MajorCustomers": "波兰防空部队",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "RAWAR无线电工厂",
+              "数据来源": "radartutorial/karte030_RW31_Boena"
+            }
+          }
+        ]
+      },
+      {
+        "name": "TATRA 148",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "50ad947a6e65a9f049cd9560933c7907",
+            "Name": "TATRA 148",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "用于运输RW31雷达的卡车型号",
+              "数据来源": "radartutorial/karte030_RW31_Boena"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波兰",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "2e5a9b3ddff484de30f1bb2262108dab",
+            "Name": "波兰",
+            "Code": "PL",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte030_RW31_Boena"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "RAWAR",
+        "predicate": "制造",
+        "object": "RW31"
+      },
+      {
+        "subject": "RW31",
+        "predicate": "驻扎",
+        "object": "波兰防空部队"
+      },
+      {
+        "subject": "RW31",
+        "predicate": "位于",
+        "object": "波兰军事技术博物馆"
+      },
+      {
+        "subject": "TATRA 148",
+        "predicate": "运输",
+        "object": "RW31"
+      }
+    ]
+  }
+}

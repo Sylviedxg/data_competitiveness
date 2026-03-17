@@ -1,0 +1,123 @@
+{
+  "dealStatus": 1,
+  "task_id": "9ae3be6c-1b4d-4a69-9005-195d8344fdee",
+  "text_id": "OAW_C.I_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "OAW C.I",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "c8d8003abad0789731f1aee25c6dd8aa",
+            "Name": "OAW C.I",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "侦察机",
+              "制造商": "Ostdeutsche Albatroswerke G.m.b.H",
+              "主要使用者": "德国空军(Luftstreitkrfte)",
+              "生产数量": "2架",
+              "首飞时间": "1915年",
+              "后续型号": "OAW C.II",
+              "设计特点": "OAW C.I 是德国在第一次世界大战期间研制的一款侦察机原型机。该飞机由位于皮亚(Pia)的 Albatros Flugzeugwerke 工厂制造,配备了一台功率为 150 马力(110 千瓦)的 Benz Bz.III 发动机。飞机设计可容纳两名机组人员一名飞行员和一名观察员",
+              "数据来源": "aircraft_weapon_wiki_20251212/OAW_C.I_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Albatros Flugzeugwerke",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a0d5941b9a1f75d06409de5b5ea47def",
+            "Name": "Albatros Flugzeugwerke",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "位于皮亚(Pia)的 Albatros Flugzeugwerke 工厂制造",
+              "数据来源": "aircraft_weapon_wiki_20251212/OAW_C.I_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Benz Bz.III",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "8f1ac43fe2867b789163c1be296db5eb",
+            "Name": "Benz Bz.III",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功率": "150 马力(110 千瓦)",
+              "数据来源": "aircraft_weapon_wiki_20251212/OAW_C.I_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "d043312fdfb1595f5f59e00dd710f3f8",
+            "Name": "德国空军",
+            "ServiceBranch": "空军",
+            "Country": "德国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/OAW_C.I_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "OAW C.I",
+        "predicate": "制造",
+        "object": "Albatros Flugzeugwerke"
+      },
+      {
+        "subject": "OAW C.I",
+        "predicate": "使用",
+        "object": "德国空军"
+      },
+      {
+        "subject": "OAW C.I",
+        "predicate": "使用",
+        "object": "Benz Bz.III"
+      }
+    ]
+  }
+}

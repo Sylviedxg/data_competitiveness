@@ -1,0 +1,152 @@
+{
+  "dealStatus": 1,
+  "task_id": "fec41b3e-3aee-4109-a7e8-fb7401dd5fb0",
+  "text_id": "BWP-2000_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "BWP2000",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "211c18f8404b32337f03d43a70a514ef",
+            "Name": "BWP2000",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "波兰(Poland)",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "质量": "30吨",
+              "乘员": "3人(包括驾驶员炮手和指挥官)",
+              "主武器": "60毫米Oto Melara自动炮",
+              "副武器": "7.62毫米同轴机枪(PK机枪或MG3机枪);12.7毫米防空重机枪(NSV机枪或类似型号)",
+              "反坦克武器": "2枚BGM71TOW反坦克导弹",
+              "发动机": "V466型12缸柴油发动机,功率780马力(582千瓦)",
+              "动力重量比": "26马力/吨",
+              "悬挂系统": "扭杆式悬挂",
+              "作战范围": "500公里",
+              "最高速度": "70公里/小时",
+              "备注": "BWP2000是一款原型步兵战车,开发始于20世纪90年代初,最终因技术问题被取消。其设计基础是波兰苏联和东德在20世纪80年代联合开发的MTS履带运输车。该车的研发工作主要由苏联的OKB40设计局(位于米蒂希)和波兰的OBRUM机械研究与发展机构(位于格利维采)共同完成。BWP2000采用了MTS运输车的底盘结构,并配备了Oto Melara公司的武器系统。目前,波兰军队正逐步用西方制造的装备取代这些旧式武器。",
+              "服役历史": "从未正式投入服役;未参与任何战争。",
+              "生产历史": "设计于20世纪90年代初,1999年完成初步设计,实际生产于1997年之前;共制造了2辆原型车。",
+              "后续发展": "虽然BWP2000从未正式投入批量生产,但曾计划对其进行现代化改造(例如安装意大利Oto Melara T6070A炮塔)。然而,由于相关武器系统的性能未能满足军方要求,该项目的现代化计划已被取消。目前,波兰陆军正在考虑采用新一代多用途履带平台(UPNGNG)来替换老旧的BMP1坦克,并作为新型轻型/中型坦克的基础。该平台由OBRUM公司负责研发,预计将于2015年前实现量产。",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/BWP-2000_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Oto Melara",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a308990aaf5441e47b178efe82c0b890",
+            "Name": "Oto Melara",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "武器系统",
+            "KeyProducts": "60毫米Oto Melara自动炮, T6070A炮塔",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/BWP-2000_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "OBRUM",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "48955d491e1d2a970a65941690067e8c",
+            "Name": "OBRUM",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "机械研究与发展",
+            "KeyProducts": "BWP2000步兵战车, UPNGNG履带平台",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/BWP-2000_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "OKB40设计局",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "12cbe64c78fbcb4219697551277b4402",
+            "Name": "OKB40设计局",
+            "Country": "苏联",
+            "FoundedYear": "",
+            "BusinessScope": "武器设计",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "位于米蒂希",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/BWP-2000_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "BWP2000",
+        "predicate": "制造",
+        "object": "OBRUM"
+      },
+      {
+        "subject": "BWP2000",
+        "predicate": "制造",
+        "object": "OKB40设计局"
+      },
+      {
+        "subject": "BWP2000",
+        "predicate": "使用",
+        "object": "Oto Melara自动炮"
+      },
+      {
+        "subject": "BWP2000",
+        "predicate": "使用",
+        "object": "Oto Melara T6070A炮塔"
+      },
+      {
+        "subject": "Oto Melara",
+        "predicate": "制造",
+        "object": "Oto Melara自动炮"
+      },
+      {
+        "subject": "Oto Melara",
+        "predicate": "制造",
+        "object": "T6070A炮塔"
+      },
+      {
+        "subject": "OBRUM",
+        "predicate": "制造",
+        "object": "BWP2000"
+      },
+      {
+        "subject": "OBRUM",
+        "predicate": "制造",
+        "object": "UPNGNG履带平台"
+      },
+      {
+        "subject": "OKB40设计局",
+        "predicate": "参与研发",
+        "object": "BWP2000"
+      }
+    ]
+  }
+}

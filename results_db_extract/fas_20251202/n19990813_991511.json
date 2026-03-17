@@ -1,0 +1,184 @@
+{
+  "dealStatus": 1,
+  "task_id": "cc57fbba-7290-4b00-80dd-b67f13b9aec0",
+  "text_id": "n19990813_991511",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "F22战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "14cf4b0022a24a4e281bc398a7a573f4",
+            "Name": "F22战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "F22",
+            "category_code": "",
+            "category_name": "猛禽战斗机",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/n19990813_991511"
+            }
+          }
+        ]
+      },
+      {
+        "name": "F15鹰",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "093b8e219db8073aa2cb2d8bf9f77f52",
+            "Name": "F15鹰",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "F15",
+            "category_code": "",
+            "category_name": "鹰",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/n19990813_991511"
+            }
+          }
+        ]
+      },
+      {
+        "name": "爱德华兹空军基地",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "3b9693d55b9c49c835db4410eaff2350",
+            "Name": "爱德华兹空军基地",
+            "acquire_time": "1999年8月13日",
+            "icao": "KEAD",
+            "e_name": "",
+            "c_name": "",
+            "iata": "EDW",
+            "apttype": "空军基地",
+            "apttype_name": "空军基地",
+            "country_code": "US",
+            "country_name": "美国",
+            "state": "加利福尼亚州",
+            "city": "爱德华兹",
+            "full_name": "爱德华兹空军基地",
+            "fltcat": "军事飞行",
+            "fltcat_name": "军事飞行",
+            "elevation": "1150",
+            "taf_elevation_m": "350",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "US",
+            "position_country_name": "美国",
+            "friend_foe": "",
+            "airport_use": "",
+            "runways_count": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/n19990813_991511"
+            }
+          }
+        ]
+      },
+      {
+        "name": "赖特帕特森空军基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "737a615eb1afd6063ff9cdb4b81a6daf",
+            "Name": "赖特帕特森空军基地",
+            "acquire_time": "1999年8月13日",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "US",
+            "country_name": "美国",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "US",
+            "position_country_name": "美国",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/n19990813_991511"
+            }
+          }
+        ]
+      },
+      {
+        "name": "普拉特惠特尼F119PW100发动机",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "420e5db1159adf0cd886bebfdc639259",
+            "Name": "普拉特惠特尼F119PW100发动机",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "普拉特惠特尼",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/n19990813_991511"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "F22战斗机",
+        "predicate": "测试",
+        "object": "爱德华兹空军基地"
+      },
+      {
+        "subject": "F22战斗机",
+        "predicate": "驻扎",
+        "object": "赖特帕特森空军基地"
+      },
+      {
+        "subject": "F22战斗机",
+        "predicate": "使用",
+        "object": "普拉特惠特尼F119PW100发动机"
+      },
+      {
+        "subject": "F22战斗机",
+        "predicate": "替代",
+        "object": "F15鹰"
+      }
+    ]
+  }
+}

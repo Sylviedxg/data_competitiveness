@@ -1,0 +1,137 @@
+{
+  "dealStatus": 1,
+  "task_id": "2430a3b6-077f-4be8-98e8-ee6dcc47f886",
+  "text_id": "Titan_II_ICBM_Launch_Complex_3745_Site",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "泰坦II型洲际弹道导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "2952cbef310d71fe8aa12093bce48f78",
+            "Name": "泰坦II型洲际弹道导弹",
+            "c_name": "",
+            "e_name": "Titan II ICBM",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "LGM-25C",
+              "数据来源": "military_supply_depot_251217/Titan_II_ICBM_Launch_Complex_3745_Site"
+            }
+          }
+        ]
+      },
+      {
+        "name": "3745号设施",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "cf1576d58dac346652dda3fc02ed90da",
+            "Name": "3745号设施",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "第374战略导弹中队",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "第308战略导弹联队",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "阿肯色州",
+              "建设时间": "1963年",
+              "占地面积": "约10英亩(4.0公顷)",
+              "装备时间": "1963年至1986年",
+              "现状": "退役并停止使用",
+              "描述": "该发射场为地下结构,主要包括导弹发射井及发射控制设施。地面入口已被填平或用钢板封闭,仅通过混凝土平台及土堆才能辨认其位置。现场还保留有直升机停机坪的遗迹经纬仪定位标记,以及从美国65号国道通往该设施的原始通道。",
+              "数据来源": "military_supply_depot_251217/Titan_II_ICBM_Launch_Complex_3745_Site"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第308战略导弹联队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "0ed77699330a91e64a0271d37a831a7a",
+            "Name": "第308战略导弹联队",
+            "ServiceBranch": "战略导弹",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Titan_II_ICBM_Launch_Complex_3745_Site"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第374战略导弹中队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "cd302461953b420c06d3198e39d0de03",
+            "Name": "第374战略导弹中队",
+            "ServiceBranch": "战略导弹",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Titan_II_ICBM_Launch_Complex_3745_Site"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "3745号设施",
+        "predicate": "驻扎",
+        "object": "泰坦II型洲际弹道导弹"
+      },
+      {
+        "subject": "第374战略导弹中队",
+        "predicate": "驻扎",
+        "object": "3745号设施"
+      },
+      {
+        "subject": "第308战略导弹联队",
+        "predicate": "隶属",
+        "object": "3745号设施"
+      },
+      {
+        "subject": "美国陆军工程兵团",
+        "predicate": "制造",
+        "object": "3745号设施"
+      },
+      {
+        "subject": "3745号设施",
+        "predicate": "位于",
+        "object": "斯普林希尔"
+      },
+      {
+        "subject": "3745号设施",
+        "predicate": "位于",
+        "object": "福克纳县"
+      }
+    ]
+  }
+}

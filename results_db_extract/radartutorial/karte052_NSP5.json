@@ -1,0 +1,144 @@
+{
+  "dealStatus": 1,
+  "task_id": "b3bdb660-1b12-4407-bb47-7c8299e00b6d",
+  "text_id": "karte052_NSP5",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "NSP5",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "50d4863035d202abea716c4ffae969ba",
+            "Name": "NSP5",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "IMSAR LLC",
+            "Comments": "NSP5是一款工作在Ku波段的多模雷达系统,具有体积小重量轻功耗低(SWaP特性),其最大探测距离非常适合战术应用。该雷达系统能够生成高分辨率的SAR图像,具备相干变化检测功能,并能识别地面移动目标。NSP5还被赋予了ANDPY2的代号。该雷达系统仅需电力和以太网连接即可正常运行;其安装方式包括通过IMSAR快速连接接口(支持盲配连接),或使用符合MILSpec标准的固定装置。",
+            "Country": "",
+            "Frequency": "Ku波段",
+            "Range": "102公里",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "-",
+            "AveragePower": "-",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "logosimsarlogo.png",
+            "ExtendInfo": {
+              "最大探测距离": "24公里",
+              "SAR成像能力": "最大探测距离为24公里",
+              "仪器有效探测范围": "102公里",
+              "英文名称": "ANDPY2",
+              "资料来源": "制造商数据手册, 制造商官方网站",
+              "发布者": "Christian Wolff",
+              "文本许可": "本文采用GNU自由文档许可证(GNU Free Documentation License)及Creative Commons Attribution-Share Alike 3.0 Unported许可证进行发布;可能适用其他附加条款",
+              "数据来源": "radartutorial/karte052_NSP5"
+            }
+          }
+        ]
+      },
+      {
+        "name": "IMSAR LLC",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "ad9e2559836962aa3a7d0ffe1471c6c0",
+            "Name": "IMSAR LLC",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "NSP5雷达系统",
+            "MajorCustomers": "美国海军陆战队(USMC)",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "IMSAR LLC",
+              "数据来源": "radartutorial/karte052_NSP5"
+            }
+          }
+        ]
+      },
+      {
+        "name": "RQ21ABlackjack",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "d80f69d7d6a57635dbd8ee3aef3bf44f",
+            "Name": "RQ21ABlackjack",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "IMSAR LLC",
+              "所属国家": "美国",
+              "装备时间": "已投入美国海军陆战队(USMC)运营",
+              "数据来源": "radartutorial/karte052_NSP5"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军陆战队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "34af9a4afa7892e535af6c6c9ef47952",
+            "Name": "美国海军陆战队",
+            "ServiceBranch": "海军陆战队",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte052_NSP5"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "NSP5",
+        "predicate": "驻扎",
+        "object": "RQ21ABlackjack"
+      },
+      {
+        "subject": "IMSAR LLC",
+        "predicate": "制造",
+        "object": "NSP5"
+      },
+      {
+        "subject": "IMSAR LLC",
+        "predicate": "制造",
+        "object": "RQ21ABlackjack"
+      },
+      {
+        "subject": "美国海军陆战队",
+        "predicate": "使用",
+        "object": "NSP5"
+      }
+    ]
+  }
+}

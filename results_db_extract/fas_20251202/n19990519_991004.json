@@ -1,0 +1,211 @@
+{
+  "dealStatus": 1,
+  "task_id": "a12d0c86-535d-407a-96f5-030c7ab1fba8",
+  "text_id": "n19990519_991004",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "联合直接攻击弹药",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "1207561c4ff4258b9773a467ca5bb2ae",
+            "Name": "联合直接攻击弹药",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "第509维护中队",
+            "length": "",
+            "weight": "2000磅",
+            "image_url": "",
+            "ExtendInfo": {
+              "命中目标精度": "极高",
+              "成本": "相对较低",
+              "投掷范围": "距离目标最远15英里",
+              "数据来源": "fas_20251202/n19990519_991004"
+            }
+          }
+        ]
+      },
+      {
+        "name": "B-2轰炸机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "f09f244eaa290ed441bef143e3ec0ebd",
+            "Name": "B-2轰炸机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "美国",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "友方",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/n19990519_991004"
+            }
+          }
+        ]
+      },
+      {
+        "name": "全球定位系统",
+        "type": "导航系统",
+        "attributes": [
+          {
+            "ID": "45ac72acfac55096e96560af1d295d85",
+            "Name": "全球定位系统",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "AidType": "GPS制导控制单元",
+            "Frequency": "",
+            "Channel": "",
+            "Range": "",
+            "Modulation": "",
+            "Azimuth": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/n19990519_991004"
+            }
+          }
+        ]
+      },
+      {
+        "name": "惯性导航系统",
+        "type": "导航系统",
+        "attributes": [
+          {
+            "ID": "be99c9b40ec45a00c75733185ad62237",
+            "Name": "惯性导航系统",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "AidType": "惯性导航系统",
+            "Frequency": "",
+            "Channel": "",
+            "Range": "",
+            "Modulation": "",
+            "Azimuth": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/n19990519_991004"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第509维护中队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "bc05fde0b03196f49d35526519dd0e7a",
+            "Name": "第509维护中队",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/n19990519_991004"
+            }
+          }
+        ]
+      },
+      {
+        "name": "怀特曼空军基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "29a24e399bec5d806ab4dca8bbb0bd94",
+            "Name": "怀特曼空军基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "密苏里州",
+              "国家名称": "美国",
+              "数据来源": "fas_20251202/n19990519_991004"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "联合直接攻击弹药",
+        "predicate": "使用",
+        "object": "惯性导航系统"
+      },
+      {
+        "subject": "联合直接攻击弹药",
+        "predicate": "使用",
+        "object": "全球定位系统"
+      },
+      {
+        "subject": "第509维护中队",
+        "predicate": "制造",
+        "object": "联合直接攻击弹药"
+      },
+      {
+        "subject": "B-2轰炸机",
+        "predicate": "使用",
+        "object": "联合直接攻击弹药"
+      },
+      {
+        "subject": "第509维护中队",
+        "predicate": "位于",
+        "object": "怀特曼空军基地"
+      }
+    ]
+  }
+}

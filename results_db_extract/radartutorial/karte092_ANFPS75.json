@@ -1,0 +1,134 @@
+{
+  "dealStatus": 1,
+  "task_id": "9d8127f2-6659-4fd3-bba7-0d4912339405",
+  "text_id": "karte092_ANFPS75",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANFPS75",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "bbe43411dcbdc7e05ea45077fe9dfb6a",
+            "Name": "ANFPS75",
+            "Model": "ANFPS75",
+            "Alias": "",
+            "Category": "空中监视与目标捕获雷达系统",
+            "Role": "",
+            "Manufacturer": "Raytheon",
+            "Comments": "基于ANFPS36型号进行改进,主要改进之处在于其电子脉冲调制(EPM,Electronic Pulse Modulation)功能,以及显示屏和用户界面的设计,使其能够与NIKE HERCULES导弹系统兼容。该雷达通常与NIKE HERCULES导弹配合使用,作为备用电池获取雷达(ABAR,Alternative Battery Acquisition Radar)系统,从而避免购买原制造商生产的HIPAR(高功率获取雷达),因为后者价格过于昂贵。",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "500 kW",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "logosRaytheon.logo.png",
+            "ExtendInfo": {
+              "频率": "12501350 MHz(L波段)",
+              "脉冲重复频率(PRF)": "325400 Hz",
+              "脉冲宽度": "2 s",
+              "探测范围": "200海里(约370公里)",
+              "波束宽度": "1.4",
+              "数据来源": "radartutorial/karte092_ANFPS75"
+            }
+          }
+        ]
+      },
+      {
+        "name": "NIKE HERCULES",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "527db4389c49b7c3ab8aa5355a78347a",
+            "Name": "NIKE HERCULES",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "与ANFPS75雷达配合使用",
+              "数据来源": "radartutorial/karte092_ANFPS75"
+            }
+          }
+        ]
+      },
+      {
+        "name": "HIPAR",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "49cd7656dc153a64873773ce943e54b5",
+            "Name": "HIPAR",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "高功率获取雷达，价格昂贵",
+              "数据来源": "radartutorial/karte092_ANFPS75"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "4247eeb9d8991e678139f1bce16771bc",
+            "Name": "Christian Wolff",
+            "FullName": "Christian Wolff",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "备注": "作者",
+              "数据来源": "radartutorial/karte092_ANFPS75"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANFPS75",
+        "predicate": "使用",
+        "object": "NIKE HERCULES"
+      },
+      {
+        "subject": "ANFPS75",
+        "predicate": "替代",
+        "object": "HIPAR"
+      }
+    ]
+  }
+}

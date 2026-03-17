@@ -1,0 +1,128 @@
+{
+  "dealStatus": 1,
+  "task_id": "274aff7d-09da-4bce-9b56-2b99e5908cd1",
+  "text_id": "karte001_ANSPQ9B",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANSPQ9B",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "6f72808c8695d5e6c665e6b9e0373eb1",
+            "Name": "ANSPQ9B",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "诺斯罗普格鲁曼公司的Norden Systems部门",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "X波段",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "1.2千瓦",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "l.png",
+            "ExtendInfo": {
+              "天线旋转速度": "2秒/圈",
+              "描述": "ANSPQ9B是一种地面监视与跟踪雷达,由诺斯罗普格鲁曼公司的Norden Systems部门(位于纽约州梅尔维尔市)研发。该雷达属于边扫描边跟踪(track-while-scan)类型,专为舰载武器控制系统(如MK86火控系统)设计。即使在复杂的环境中,它也能有效探测到掠海飞行的导弹,并同时实现对水面目标及信标信号的检测与跟踪功能。",
+              "升级信息": "新型SPQ9B采用了高分辨率的X波段脉冲多普勒雷达技术,能够更精确地探测亚音速及超音速掠海导弹。该系统新增了空中模式,具备低成本高效率的海上目标探测能力;同时,水面模式也提升了性能,为MK86火控系统提供更好的支持与导航辅助功能。",
+              "天线特性": "ANSPQ9B雷达配备三组波束:当主波束检测到空中目标时,两侧的辅助波束会用于确认目标位置并持续跟踪其运动轨迹,最终将相关信息传输至舰载武器系统。",
+              "来源": "www.fas.org",
+              "出版者": "Christian Wolff",
+              "版权信息": "本文采用GNU自由文档许可证(GNU Free Documentation License)及Creative Commons Attribution-Share Alike 3.0 Unported许可证进行发布;可能还适用其他附加条款",
+              "数据来源": "radartutorial/karte001_ANSPQ9B"
+            }
+          }
+        ]
+      },
+      {
+        "name": "USS Nimitz(CVN-68)",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "aa8bf589cf2d282126adb4f380f8ef81",
+            "Name": "USS Nimitz(CVN-68)",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "桅杆顶部的 ANSPQ9B 雷达天线(采用背靠背(Back-to-Back)槽阵列结构)",
+              "数据来源": "radartutorial/karte001_ANSPQ9B"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MK86火控系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "052333c7e499707779f55acd691088f8",
+            "Name": "MK86火控系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "ANSPQ9B雷达专为舰载武器控制系统(如MK86火控系统)设计",
+              "数据来源": "radartutorial/karte001_ANSPQ9B"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANSPQ9B",
+        "predicate": "使用",
+        "object": "USS Nimitz(CVN-68)"
+      },
+      {
+        "subject": "ANSPQ9B",
+        "predicate": "设计用于",
+        "object": "MK86火控系统"
+      }
+    ]
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "dealStatus": 1,
+  "task_id": "32b620fc-6492-43cd-a168-2384d0fb366b",
+  "text_id": "karte035_ANSPN6",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANSPN6",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "330715a08019f71644e2e99834b20a8a",
+            "Name": "ANSPN6",
+            "Model": "ANSPN6",
+            "Alias": "",
+            "Category": "雷达系统",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "探测范围",
+            "Altitude": "",
+            "Diameter": "抛物面反射器结构",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "500千瓦",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "picimg1113502s.jpg",
+            "ExtendInfo": {
+              "频率": "35503700 MHz(F波段)",
+              "脉冲重复频率(PRF)": "760 Hz",
+              "脉冲宽度": "0.33秒或1.25秒",
+              "波束宽度": "2度",
+              "天线旋转速度": "15转/分钟或30转/分钟",
+              "描述": "ANSPN6是一种专为中型及大型航空母舰设计的雷达系统,工作于F波段。该雷达采用磁控管作为射频功率源,并通过闸流管来控制磁控管的开关状态。用户可以选择两种不同的脉冲宽度和两种带宽设置。其天线采用抛物面反射器结构,通过水平极化的锥形馈源进行信号传输;天线具备倾斜调节功能,能够形成细长的雷达波束(垂直波束宽度仅为2.5度)。整个天线装置安装在一个四轴液压稳定的基座上。后来,ANSPN6被ANSPN43所取代,但仍然沿用了原有的稳定基座结构。",
+              "敌我类型": "无",
+              "更新日期": "无",
+              "数据来源": "radartutorial/karte035_ANSPN6"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ANSPN43",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "d4391473b6ae615067947686b345b09f",
+            "Name": "ANSPN43",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "ANSPN43取代了ANSPN6雷达，但沿用了原有的稳定基座结构。",
+              "敌我类型": "无",
+              "数据来源": "radartutorial/karte035_ANSPN6"
+            }
+          }
+        ]
+      },
+      {
+        "name": "USS FD Roosevelt(CVA42)",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "a472e96695d2a23b5d25294814b8ed70",
+            "Name": "USS FD Roosevelt(CVA42)",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "picimg1113502s.jpg",
+            "ExtendInfo": {
+              "描述": "1962年,USS FD Roosevelt(CVA42)舰上的ANSPN6雷达",
+              "数据来源": "radartutorial/karte035_ANSPN6"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "302d980818e26eb55cd3ebaf11a76d16",
+            "Name": "Christian Wolff",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "出版商",
+              "数据来源": "radartutorial/karte035_ANSPN6"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANSPN6",
+        "predicate": "使用",
+        "object": "USS FD Roosevelt(CVA42)"
+      },
+      {
+        "subject": "ANSPN6",
+        "predicate": "替代",
+        "object": "ANSPN43"
+      },
+      {
+        "subject": "ANSPN6",
+        "predicate": "制造",
+        "object": "Christian Wolff"
+      }
+    ]
+  }
+}

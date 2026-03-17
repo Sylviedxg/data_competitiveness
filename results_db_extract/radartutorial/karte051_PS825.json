@@ -1,0 +1,78 @@
+{
+  "dealStatus": 1,
+  "task_id": "ee262bf9-7495-4d7b-8eb1-d71121359dd5",
+  "text_id": "karte051_PS825",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ATCR22",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "1a1906382999e7b51b08fe76b678fab7",
+            "Name": "ATCR22",
+            "Model": "",
+            "Alias": "",
+            "Category": "途中雷达(EnRoute Radar)",
+            "Role": "",
+            "Manufacturer": "Selenia Rom",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "12401355 MHz(L波段)",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "13.768米",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "1.8 MW",
+            "AveragePower": "2.25 kW",
+            "RPM": "6转/分钟(6 rpm)",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "picimg1115102s.png",
+            "ExtendInfo": {
+              "探测距离": "200海里(约370公里)",
+              "系统功能": "ATCR22雷达属于L波段的途中雷达(EnRoute Radar)类型。该雷达由Selenia公司基于ATCR2TI雷达技术开发,并配备了尺寸为13.768米的抛物面形反射器。反射器的增大显著提升了天线的增益(达到3636.5 dB)。为减轻风荷载,反射器采用了由铝管构成的网状结构;不过该天线通常需要安装在防护性雷达罩内使用。天线配备了两个馈电装置(位于反射器的焦平面上),可在垂直平面内形成两个独立的波束图案(最终形成的波束形状为余割平方波束)",
+              "信号处理机制": "雷达的同步系统采用了六倍交错脉冲重复周期(6-fold staggered pulse repetition period)的设计,以避免出现速度测量误差或信号混淆现象。各脉冲重复周期的长度分别为1280 ms1600 ms1344 ms1536 ms1408 ms和1472 ms(按此顺序)",
+              "其他": "在瑞典皇家空军中,ATCR22雷达被命名为PS825",
+              "数据来源": "radartutorial/karte051_PS825"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Selenia Rom",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "7d1693bb86bdcfa47c03b47aacb7971b",
+            "Name": "Selenia Rom",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "雷达设备制造",
+            "KeyProducts": "ATCR22雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Selenia Rom",
+              "数据来源": "radartutorial/karte051_PS825"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ATCR22",
+        "predicate": "制造",
+        "object": "Selenia Rom"
+      }
+    ]
+  }
+}

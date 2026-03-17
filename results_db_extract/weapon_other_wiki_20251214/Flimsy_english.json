@@ -1,0 +1,120 @@
+{
+  "dealStatus": 1,
+  "task_id": "25eab8fd-1d33-4789-8844-9add3f6c0fd5",
+  "text_id": "Flimsy_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Petrol, Oil and Water Can",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "fd20c6703dde5437d003d922a4d07a62",
+            "Name": "Petrol, Oil and Water Can",
+            "c_name": "",
+            "e_name": "",
+            "category": "燃料储存装置",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "容量": "4英制加仑(约18升)或4.8美制加仑",
+              "密封性": "极差,容易泄漏",
+              "使用时期": "二战时期",
+              "所属国家": "英国",
+              "使用地点": "北非战役",
+              "问题": "接缝处存在焊接缺陷或变形,运输过程中容易破裂",
+              "数据来源": "weapon_other_wiki_20251214/Flimsy_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "班加西炉",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "aa5f205168081621558ddf64e4915db7",
+            "Name": "班加西炉",
+            "c_name": "",
+            "e_name": "",
+            "category": "简易炉具",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "使用材料": "废弃的燃料桶",
+              "使用方式": "将容器切成两半,下半部分填充浸过汽油的沙子,上半部分装满水",
+              "得名": "班加西市",
+              "数据来源": "weapon_other_wiki_20251214/Flimsy_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "卢卡机场",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "0eadfee2a1075891217acdab7880ad22",
+            "Name": "卢卡机场",
+            "acquire_time": "",
+            "icao": "",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "",
+            "apttype_name": "",
+            "country_code": "",
+            "country_name": "",
+            "state": "",
+            "city": "",
+            "full_name": "",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "",
+            "taf_elevation_m": "",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "airport_use": "",
+            "runways_count": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "马耳他",
+              "数据来源": "weapon_other_wiki_20251214/Flimsy_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Petrol, Oil and Water Can",
+        "predicate": "使用",
+        "object": "坦克"
+      },
+      {
+        "subject": "Petrol, Oil and Water Can",
+        "predicate": "位于",
+        "object": "卢卡机场"
+      },
+      {
+        "subject": "班加西炉",
+        "predicate": "使用",
+        "object": "Petrol, Oil and Water Can"
+      }
+    ]
+  },
+  "error_msg": ""
+}

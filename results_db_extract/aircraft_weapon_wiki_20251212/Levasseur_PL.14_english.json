@@ -1,0 +1,100 @@
+{
+  "dealStatus": 1,
+  "task_id": "a5adaeef-4e10-42bd-8e3d-301ba030c338",
+  "text_id": "Levasseur_PL.14_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "PL.14水上飞机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "baea51b035651104f369c1bd5262b889",
+            "Name": "PL.14水上飞机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "水上鱼雷轰炸机",
+              "国籍": "法国",
+              "制造商": "Levasseur",
+              "主要使用者": "法国海军航空队",
+              "生产数量": "30架",
+              "首飞时间": "1929年",
+              "机组人员": "3人",
+              "长度": "12.85米",
+              "翼展": "18.00米",
+              "高度": "4.90米",
+              "翼面积": "74.5平方米",
+              "空重": "3,000千克",
+              "总重": "4,250千克",
+              "动力装置": "1台HispanoSuiza 12N发动机(功率480千瓦/650马力)",
+              "最大速度": "165公里/小时",
+              "巡航速度": "132公里/小时",
+              "航程": "960公里",
+              "实用升限": "3,250米",
+              "武器配置": "后座驾驶舱内配备1挺可旋转的机枪;可携带400毫米或450毫米鱼雷",
+              "使用单位": "法国海军航空队",
+              "所属飞行中队": "Escadrille 7B2",
+              "数据来源": "aircraft_weapon_wiki_20251212/Levasseur_PL.14_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Escadrille 7B2",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "de075e22efa47143a20674b078de170b",
+            "Name": "Escadrille 7B2",
+            "ServiceBranch": "海军航空队",
+            "Country": "法国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Levasseur_PL.14_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "PL.14水上飞机",
+        "predicate": "隶属",
+        "object": "法国海军航空队"
+      },
+      {
+        "subject": "PL.14水上飞机",
+        "predicate": "驻扎",
+        "object": "Berrel'tang的海上飞机基地"
+      },
+      {
+        "subject": "PL.14水上飞机",
+        "predicate": "驻扎",
+        "object": "Barn号航空母舰"
+      },
+      {
+        "subject": "Escadrille 7B2",
+        "predicate": "隶属",
+        "object": "法国海军航空队"
+      }
+    ]
+  }
+}

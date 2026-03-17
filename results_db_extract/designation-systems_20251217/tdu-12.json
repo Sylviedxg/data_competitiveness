@@ -1,0 +1,163 @@
+{
+  "dealStatus": 1,
+  "task_id": "5859ccb0-33cd-4b20-8d52-d40129f31b68",
+  "text_id": "tdu-12",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Curtiss-Wright TDU12B Skydart",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "7a29efbb52f04fbd701ad667c1aa6f5c",
+            "Name": "Curtiss-Wright TDU12B Skydart",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "Curtiss-Wright公司",
+            "length": "2.03米(6英尺8英寸)",
+            "weight": "47千克(103磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "翼展": "52.8厘米(20.8英寸)",
+              "直径": "16.2厘米(6.4英寸)",
+              "最大飞行速度": "2马赫",
+              "有效飞行时间": "90秒",
+              "推进系统": "Grand Central-Hercules双推力固体燃料火箭发动机(推力分别为2.8千牛顿(2秒)和0.33千牛顿(44秒))",
+              "备注": "无制导型武器，尾部装有四个带有控制面的尾翼，用于实现升力和滚转控制；机头有小型固定翼用于引导飞行轨迹；尾部配备红外信号发射装置，有效载荷部分可安装应答器或遥测设备",
+              "数据来源": "designation-systems_20251217/tdu-12"
+            }
+          }
+        ]
+      },
+      {
+        "name": "F100 Super Sabre",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "b7a8917bc8740e808c5afe0a07d88d8b",
+            "Name": "F100 Super Sabre",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "友方",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/tdu-12"
+            }
+          }
+        ]
+      },
+      {
+        "name": "F104 Starfighter",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "2ec5ba97c8a2ceda375d7666ce01d811",
+            "Name": "F104 Starfighter",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "友方",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/tdu-12"
+            }
+          }
+        ]
+      },
+      {
+        "name": "GAR8 AIM9 Sidewinder",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "68e7cae35cd09e6d544347f26a728c95",
+            "Name": "GAR8 AIM9 Sidewinder",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制导方式": "热追踪型",
+              "数据来源": "designation-systems_20251217/tdu-12"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AIM4 Falcon",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "a5180db86d9837b8294f22769700478a",
+            "Name": "AIM4 Falcon",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制导方式": "红外制导型",
+              "数据来源": "designation-systems_20251217/tdu-12"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Curtiss-Wright TDU12B Skydart",
+        "predicate": "发射",
+        "object": "F100 Super Sabre"
+      },
+      {
+        "subject": "Curtiss-Wright TDU12B Skydart",
+        "predicate": "发射",
+        "object": "F104 Starfighter"
+      },
+      {
+        "subject": "GAR8 AIM9 Sidewinder",
+        "predicate": "协同",
+        "object": "Curtiss-Wright TDU12B Skydart"
+      },
+      {
+        "subject": "AIM4 Falcon",
+        "predicate": "协同",
+        "object": "Curtiss-Wright TDU12B Skydart"
+      }
+    ]
+  }
+}

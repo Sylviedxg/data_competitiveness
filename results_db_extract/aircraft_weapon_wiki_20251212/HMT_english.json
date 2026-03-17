@@ -1,0 +1,153 @@
+{
+  "dealStatus": 1,
+  "task_id": "4df143ef-3883-4e2e-b46a-83d4e66f1937",
+  "text_id": "HMT_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "HMT Svana",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "df44669d839470719ce118a41677e574",
+            "Name": "HMT Svana",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "建造者": "Smiths Dock Company",
+              "下水时间": "1930年7月30日",
+              "服役情况": "1940年4月被英国皇家海军接管,1942年4月8日在埃及亚历山大港附近被轰炸沉没",
+              "排水量": "268吨",
+              "所属": "英国皇家海军",
+              "建造公司": "South Georgia Co. Ltd.",
+              "运营公司": "Christian Salvesen 公司",
+              "数据来源": "aircraft_weapon_wiki_20251212/HMT_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Smiths Dock Company",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "89713697cf424788bdb0ca264edb2c41",
+            "Name": "Smiths Dock Company",
+            "Country": "英国",
+            "FoundedYear": "",
+            "BusinessScope": "舰船建造",
+            "KeyProducts": "HMT Svana",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/HMT_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国皇家海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "046f33a51b8254c8e56e957d80640a3d",
+            "Name": "英国皇家海军",
+            "ServiceBranch": "海军",
+            "Country": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/HMT_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "South Georgia Co. Ltd.",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "da8a4f48c5d29c441533cd6013f2106c",
+            "Name": "South Georgia Co. Ltd.",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "船舶运营",
+            "KeyProducts": "HMT Svana",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/HMT_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Salvesen 公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "956be8133fc0ffed30e4c136edd39216",
+            "Name": "Christian Salvesen 公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "船舶运营",
+            "KeyProducts": "HMT Svana",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/HMT_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "HMT Svana",
+        "predicate": "制造",
+        "object": "Smiths Dock Company"
+      },
+      {
+        "subject": "HMT Svana",
+        "predicate": "隶属",
+        "object": "英国皇家海军"
+      },
+      {
+        "subject": "HMT Svana",
+        "predicate": "运营",
+        "object": "Christian Salvesen 公司"
+      },
+      {
+        "subject": "HMT Svana",
+        "predicate": "制造",
+        "object": "South Georgia Co. Ltd."
+      }
+    ]
+  }
+}

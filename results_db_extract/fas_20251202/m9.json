@@ -1,0 +1,91 @@
+{
+  "dealStatus": 1,
+  "task_id": "74d9cf25-56c8-4c91-85ac-7342e365c266",
+  "text_id": "m9",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "M9贝雷塔手枪",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "bd314228de1379963cbf0c9487cd515c",
+            "Name": "M9贝雷塔手枪",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "贝雷塔公司",
+            "length": "8.54英寸(21.69厘米)",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "半自动手枪",
+              "宽度": "1.50英寸(3.81厘米)",
+              "高度": "5.51英寸(14厘米)",
+              "枪管长度": "4.92英寸(12.5厘米)",
+              "全负荷重量": "2.55磅(1.16千克)",
+              "口径": "9毫米",
+              "最大有效射程": "152.5英尺(50米)",
+              "弹匣容量": "15发",
+              "初速": "1200英尺/秒(365米/秒)",
+              "单位更换成本": "263美元",
+              "数据来源": "fas_20251202/m9"
+            }
+          }
+        ]
+      },
+      {
+        "name": "贝雷塔公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "3f2034f46173deafbcc17d879791d119",
+            "Name": "贝雷塔公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "武器装备制造",
+            "KeyProducts": "M9贝雷塔手枪",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "贝雷塔公司",
+              "数据来源": "fas_20251202/m9"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "dc225f5842e0f9a25207d353da5b7eec",
+            "Name": "美国陆军",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/m9"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "M9贝雷塔手枪",
+        "predicate": "制造",
+        "object": "贝雷塔公司"
+      },
+      {
+        "subject": "M9贝雷塔手枪",
+        "predicate": "使用",
+        "object": "美国陆军"
+      }
+    ]
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "dealStatus": 1,
+  "task_id": "bee55137-0d09-4bb8-8284-710f4d4fe5a7",
+  "text_id": "karte043_SK",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "SK雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "e3f4deebd78f96e64968eac548de985c",
+            "Name": "SK雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "通用电气(General Electric)",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "200250千瓦",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "logosGE.png",
+            "ExtendInfo": {
+              "频率": "200 MHz(VHF频段)",
+              "脉冲宽度": "5秒",
+              "探测范围": "162英里(300公里)",
+              "距离分辨率": "550米",
+              "精度": "90米",
+              "波束宽度": "10度",
+              "天线旋转速度": "4.5转/分钟",
+              "应用与部署": "部署在航空母舰、驱逐舰及护航舰上(极少用于战列舰),主要在太平洋战场使用",
+              "敌我识别": "通过主天线顶部的垂直极化天线实现敌我识别,采用国际通用的IFF标准信号格式(IFF Standard Mark)",
+              "显示方式": "Ascope显示器,PPI显示器",
+              "测距刻度": "15英里(24公里),75英里(120公里),375英里(600公里)",
+              "生产数量": "约250套",
+              "历史背景": "美国在第二次世界大战末期用于大型舰船上的空中搜索雷达系统,基于SC2雷达设计,配备直径更大的天线",
+              "数据来源": "radartutorial/karte043_SK"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德克萨斯号战列舰(BB35)",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "0db6c0ade3ed7a461e7fefae9aae532e",
+            "Name": "德克萨斯号战列舰(BB35)",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "picimg1114301s.jpg",
+            "ExtendInfo": {
+              "描述": "安装有SK型空中搜索雷达",
+              "数据来源": "radartutorial/karte043_SK"
+            }
+          }
+        ]
+      },
+      {
+        "name": "USS Leyte(CV32)",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "0ee006ca05d2b62b1f5428a273961f53",
+            "Name": "USS Leyte(CV32)",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "logosGE.png",
+            "ExtendInfo": {
+              "描述": "1946年安装有SK2雷达(配备大型抛物面天线)",
+              "数据来源": "radartutorial/karte043_SK"
+            }
+          }
+        ]
+      },
+      {
+        "name": "通用电气(General Electric)",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "f657a1292ee44200fa48b12d4632604a",
+            "Name": "通用电气(General Electric)",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "雷达设备制造",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "logosGE.png",
+            "ExtendInfo": {
+              "制造商": "通用电气(General Electric)",
+              "数据来源": "radartutorial/karte043_SK"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "SK雷达",
+        "predicate": "驻扎",
+        "object": "德克萨斯号战列舰(BB35)"
+      },
+      {
+        "subject": "SK雷达",
+        "predicate": "驻扎",
+        "object": "USS Leyte(CV32)"
+      },
+      {
+        "subject": "SK雷达",
+        "predicate": "制造",
+        "object": "通用电气(General Electric)"
+      }
+    ]
+  }
+}

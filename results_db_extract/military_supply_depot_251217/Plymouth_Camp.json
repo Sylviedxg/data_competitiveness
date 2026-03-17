@@ -1,0 +1,142 @@
+{
+  "dealStatus": 1,
+  "task_id": "58a4832d-a797-4710-871b-6611f6e443d0",
+  "text_id": "Plymouth_Camp",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "普利茅斯军营",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "01ede03624b3ab9da855769399dea191",
+            "Name": "普利茅斯军营",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "美国马萨诸塞州的普利茅斯市(Plymouth, Massachusetts)",
+              "存在时间": "1942年5月至1943年11月",
+              "描述": "曾是一处用于步兵及野战炮兵部队执行海岸防御任务的军事基地，内设有营房食堂以及各种补给设施",
+              "数据来源": "military_supply_depot_251217/Plymouth_Camp"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国第181步兵团",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "8017d4375ce2ab846aae22235d6100f0",
+            "Name": "美国第181步兵团",
+            "ServiceBranch": "步兵",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Plymouth_Camp"
+            }
+          }
+        ]
+      },
+      {
+        "name": "K连",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "6f9136ae0bc439b506fcce6987312c25",
+            "Name": "K连",
+            "ServiceBranch": "",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "隶属": "美国第181步兵团",
+              "数据来源": "military_supply_depot_251217/Plymouth_Camp"
+            }
+          }
+        ]
+      },
+      {
+        "name": "211野战炮兵营",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "45d0e0a0c0c466fcc0bd61fad289fdb5",
+            "Name": "211野战炮兵营",
+            "ServiceBranch": "野战炮兵",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "隶属": "东部防务司令部",
+              "数据来源": "military_supply_depot_251217/Plymouth_Camp"
+            }
+          }
+        ]
+      },
+      {
+        "name": "D炮兵连",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "9383f6c91759ca3330be8f5b17bdd690",
+            "Name": "D炮兵连",
+            "ServiceBranch": "",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "隶属": "211野战炮兵营",
+              "数据来源": "military_supply_depot_251217/Plymouth_Camp"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "K连",
+        "predicate": "驻扎",
+        "object": "普利茅斯军营"
+      },
+      {
+        "subject": "D炮兵连",
+        "predicate": "驻扎",
+        "object": "普利茅斯军营"
+      },
+      {
+        "subject": "K连",
+        "predicate": "隶属",
+        "object": "美国第181步兵团"
+      },
+      {
+        "subject": "D炮兵连",
+        "predicate": "隶属",
+        "object": "211野战炮兵营"
+      },
+      {
+        "subject": "211野战炮兵营",
+        "predicate": "隶属",
+        "object": "东部防务司令部"
+      }
+    ]
+  }
+}

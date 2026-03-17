@@ -1,0 +1,137 @@
+{
+  "dealStatus": 1,
+  "task_id": "8ca8639f-bbe9-420b-8c20-395467ff38ca",
+  "text_id": "Chinese_missile_warning_system",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "JL1A",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "f666079b3251623a656a6f6df08e21c0",
+            "Name": "JL1A",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "中国",
+            "manufacturer": "中国",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "研发时间": "2014年",
+              "数据来源": "radar_wikipedia_20251210/Chinese_missile_warning_system"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Vympel NPO",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "f3fa449531f06a171f896bedfa3778b6",
+            "Name": "Vympel NPO",
+            "Country": "俄罗斯",
+            "FoundedYear": "",
+            "BusinessScope": "武器制造",
+            "KeyProducts": "导弹预警系统技术支持",
+            "MajorCustomers": "中国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radar_wikipedia_20251210/Chinese_missile_warning_system"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Voronezh雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "4fd2af0fdc561d2310173d52e953fb3b",
+            "Name": "Voronezh雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "俄罗斯",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "先进雷达系统，持续升级改进",
+              "数据来源": "radar_wikipedia_20251210/Chinese_missile_warning_system"
+            }
+          }
+        ]
+      },
+      {
+        "name": "弗拉基米尔普京",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "dceff19c763d85379eda022dc9f8b047",
+            "Name": "弗拉基米尔普京",
+            "FullName": "弗拉基米尔普京",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "俄罗斯",
+            "BirthPlace": "",
+            "CurrentPosition": "俄罗斯总统",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "radar_wikipedia_20251210/Chinese_missile_warning_system"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "JL1A",
+        "predicate": "制造",
+        "object": "中国"
+      },
+      {
+        "subject": "Vympel NPO",
+        "predicate": "支援",
+        "object": "JL1A"
+      },
+      {
+        "subject": "Vympel NPO",
+        "predicate": "希望整合",
+        "object": "Voronezh雷达"
+      },
+      {
+        "subject": "弗拉基米尔普京",
+        "predicate": "表示支持",
+        "object": "JL1A"
+      }
+    ]
+  },
+  "error_msg": ""
+}

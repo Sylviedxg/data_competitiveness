@@ -1,0 +1,162 @@
+{
+  "dealStatus": 1,
+  "task_id": "2c8d5073-6ecf-41d4-b1b0-f4e1ec3714ef",
+  "text_id": "agm-62",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AGM62 Walleye",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "e452f78d955574cff3c8c9ac14fd033d",
+            "Name": "AGM62 Walleye",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "China Lake公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "AGM62 Walleye",
+              "别名": "Walleye",
+              "作用目标": "地面目标",
+              "特点": "高精度、数据链路支持、滑翔能力",
+              "版本": "Walleye I, Walleye I ERDL, Walleye II, Walleye II ERDL",
+              "数据链路系统": "传统模拟数据链路系统、差分相移键控数字数据链路系统",
+              "退役状态": "已退役",
+              "数据来源": "fas_20251202/agm-62"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Condor (AGM53)",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "2bb96039f0eca09e8dbba1104efcbd74",
+            "Name": "Condor (AGM53)",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "状态": "被取消",
+              "数据来源": "fas_20251202/agm-62"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Bulldog (AGM83)",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "ebc371c27466fc072a9222be5b3e52e4",
+            "Name": "Bulldog (AGM83)",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "服役时间": "1974年",
+              "状态": "被空军Maverick导弹取代",
+              "数据来源": "fas_20251202/agm-62"
+            }
+          }
+        ]
+      },
+      {
+        "name": "China Lake海军军械测试站",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "abf191d465b3f2ec3a0683a929d87007",
+            "Name": "China Lake海军军械测试站",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "China Lake",
+              "描述": "海军军械测试站",
+              "数据来源": "fas_20251202/agm-62"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Martin Marietta公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "fded75fcb8f6a852af749db217b2194f",
+            "Name": "Martin Marietta公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "武器系统生产",
+            "KeyProducts": "AGM62 Walleye",
+            "MajorCustomers": "美国军方",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/agm-62"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AGM62 Walleye",
+        "predicate": "制造",
+        "object": "China Lake公司"
+      },
+      {
+        "subject": "Martin Marietta公司",
+        "predicate": "制造",
+        "object": "AGM62 Walleye"
+      },
+      {
+        "subject": "AGM62 Walleye",
+        "predicate": "驻扎",
+        "object": "攻击机"
+      },
+      {
+        "subject": "China Lake海军军械测试站",
+        "predicate": "测试",
+        "object": "AGM62 Walleye"
+      }
+    ]
+  },
+  "error_msg": ""
+}

@@ -1,0 +1,156 @@
+{
+  "dealStatus": 1,
+  "task_id": "e3ef7331-010e-441a-a4ad-0e5d1217b119",
+  "text_id": "Seetakt",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Seetakt雷达系统",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "eb0455a9b8c2828d58bab66bc188aa1f",
+            "Name": "Seetakt雷达系统",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "7千瓦",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "研发时间": "1936年",
+              "雷达类型": "舰载水面搜索雷达",
+              "工作频率": "368 MHz(对应波长81.5厘米)",
+              "探测范围": "610海里(约1119公里;或6.91至11.5英里)",
+              "功率": "7千瓦",
+              "测距精度": "50米(160英尺)",
+              "角度测量精度": "约1度",
+              "波长": "81.5厘米",
+              "脉冲重复频率": "500赫兹",
+              "最大探测距离": "在良好条件下可达22公里(通常实际效果约为此值的一半)",
+              "对比优势": "相比当时的光学测距设备(精度约为200米),该雷达具有显著优势",
+              "实际应用": "被安装在Knigsberg巡洋舰格拉夫斯佩海军上将(Admiral Graf Spee)的袖珍战列舰以及两艘大型鱼雷艇上",
+              "后续改进版": "Dete 1雷达工作频率调整为7181.5厘米(368390 MHz),峰值功率为8千瓦,脉冲重复频率为500赫兹,最大探测距离提升至22公里",
+              "数据来源": "radar_wikipedia_20251210/Seetakt"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Knigsberg巡洋舰格拉夫斯佩海军上将(Admiral Graf Spee)",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "230dbe3a580adb1d1a46496bb61564aa",
+            "Name": "Knigsberg巡洋舰格拉夫斯佩海军上将(Admiral Graf Spee)",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "实际应用": "Seetakt雷达被安装在该舰上",
+              "数据来源": "radar_wikipedia_20251210/Seetakt"
+            }
+          }
+        ]
+      },
+      {
+        "name": "GEMA公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "9a3ba2bd1a2c34d99bebe50efaf8b68d",
+            "Name": "GEMA公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "开发商用船舶探测雷达系统",
+            "KeyProducts": "首套商用船舶探测雷达系统",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "成立背景": "由汉斯霍尔曼(Hans Hollmann)与汉斯卡尔冯威利森(Hans Karl von Willisen)共同创立",
+              "数据来源": "radar_wikipedia_20251210/Seetakt"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "8a1a99cff3e7f30216590411d87c682e",
+            "Name": "",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "起源国家": "德国",
+              "数据来源": "radar_wikipedia_20251210/Seetakt"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Seetakt雷达系统",
+        "predicate": "使用",
+        "object": "Knigsberg巡洋舰格拉夫斯佩海军上将(Admiral Graf Spee)"
+      },
+      {
+        "subject": "GEMA公司",
+        "predicate": "制造",
+        "object": "Seetakt雷达系统"
+      },
+      {
+        "subject": "德国",
+        "predicate": "制造",
+        "object": "Seetakt雷达系统"
+      }
+    ]
+  },
+  "error_msg": ""
+}

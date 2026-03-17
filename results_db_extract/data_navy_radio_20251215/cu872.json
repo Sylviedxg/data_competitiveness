@@ -1,0 +1,77 @@
+{
+  "dealStatus": 1,
+  "task_id": "e353ff35-5991-4615-8509-1c4346dd49fe",
+  "text_id": "cu872",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "CU-872/U",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "9eda7ce8f03955d4c16a77e88425d330",
+            "Name": "CU-872/U",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "CU-872/U",
+              "类别": "高频电子管式多路复用器",
+              "描述": "一种典型的高频电子管式多路复用器,其设计目的是实现单个天线与多达八个接收器之间的最佳信号耦合",
+              "数据来源": "data_navy_radio_20251215/cu872"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AN/FRD-10 CDAA",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "c8eb95052d6f7866f0babbb80a9fb861",
+            "Name": "AN/FRD-10 CDAA",
+            "Model": "AN/FRD-10 CDAA",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "data_navy_radio_20251215/cu872"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "CU-872/U",
+        "predicate": "连接",
+        "object": "天线"
+      },
+      {
+        "subject": "CU-872/U",
+        "predicate": "连接",
+        "object": "接收器"
+      }
+    ]
+  },
+  "error_msg": ""
+}

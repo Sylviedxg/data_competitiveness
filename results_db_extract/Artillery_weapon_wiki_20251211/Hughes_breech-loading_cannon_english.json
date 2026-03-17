@@ -1,0 +1,101 @@
+{
+  "dealStatus": 1,
+  "task_id": "d92fab10-6f69-4fe4-b47f-e195db684bbc",
+  "text_id": "Hughes_breech-loading_cannon_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "休斯后装式火炮",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "ae0fd05972cde971ae00726caba4c582",
+            "Name": "休斯后装式火炮",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "斯特里特亨格福德公司(Street Hungerford Company)",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "野战炮(Field Gun)",
+              "产地": "美国南部联盟(Confederate States of America)",
+              "服役历史": "1862-1865年",
+              "使用者": "美国南部联盟",
+              "应用战争": "美国内战(American Civil War)",
+              "设计时间": "1861年",
+              "生产数量": "1861年",
+              "炮管长度": "120.65厘米",
+              "口径": "38.1毫米",
+              "枪机类型": "无击针的后装式旋转栓机制(Breechloading mechanism with rotating bolt, without firing pin)",
+              "炮架结构": "采用箱式炮架(Box-type carriage)",
+              "独特设计特点": "虽然属于后装式火炮,但其枪机的运作方式类似于栓动式步枪(Bolt-action mechanism),但并未配备传统的击针(Firing pin)",
+              "数据来源": "Artillery_weapon_wiki_20251211/Hughes_breech-loading_cannon_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "斯特里特亨格福德公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "adcec3b4a6c44c408da0085a1f8c4139",
+            "Name": "斯特里特亨格福德公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "火炮制造",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "斯特里特亨格福德公司(Street Hungerford Company)",
+              "数据来源": "Artillery_weapon_wiki_20251211/Hughes_breech-loading_cannon_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国内战",
+        "type": "事件",
+        "attributes": [
+          {
+            "ID": "4085c010b53b63862441c7cfe0491335",
+            "Name": "美国内战",
+            "event_name": "美国内战(American Civil War)",
+            "event_type": "战争",
+            "occurrence_time": "1861-1865年",
+            "location": "美国",
+            "initiator": "",
+            "participant": "美国南部联盟",
+            "ExtendInfo": {
+              "数据来源": "Artillery_weapon_wiki_20251211/Hughes_breech-loading_cannon_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "休斯后装式火炮",
+        "predicate": "制造",
+        "object": "斯特里特亨格福德公司"
+      },
+      {
+        "subject": "休斯后装式火炮",
+        "predicate": "使用",
+        "object": "美国南部联盟"
+      },
+      {
+        "subject": "休斯后装式火炮",
+        "predicate": "参与",
+        "object": "美国内战"
+      }
+    ]
+  }
+}

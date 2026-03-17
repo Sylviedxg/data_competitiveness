@@ -1,0 +1,93 @@
+{
+  "dealStatus": 1,
+  "task_id": "3af10532-a2c2-414f-a956-5c012c1e0c3a",
+  "text_id": "Batar_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Batar",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "0d57bc8bc7fa85934ab0a18eff407d9e",
+            "Name": "Batar",
+            "c_name": "",
+            "e_name": "",
+            "category": "反坦克导弹",
+            "origin_country": "巴勒斯坦",
+            "manufacturer": "哈马斯(Izz ad-Din al-Qassam Brigades)",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "结构": "由一个发射管组成，发射管通过三脚架固定；导弹发射后，会射出一枚具有反坦克或反人员作战能力的弹头；导弹的后部连接着一根导线",
+              "数据来源": "weapon_other_wiki_20251214/Batar_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "哈马斯(Izz ad-Din al-Qassam Brigades)",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "084e70fe3566a3fd910cff27f65f55ad",
+            "Name": "哈马斯(Izz ad-Din al-Qassam Brigades)",
+            "ServiceBranch": "激进组织",
+            "Country": "巴勒斯坦",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Batar_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "阿德南古尔(Adnan al-Ghoul)",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "88c6a89a0641608abc427d831eb45c09",
+            "Name": "阿德南古尔(Adnan al-Ghoul)",
+            "FullName": "阿德南古尔",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "巴勒斯坦",
+            "BirthPlace": "",
+            "CurrentPosition": "导弹制造指导者",
+            "Organization": "哈马斯(Izz ad-Din al-Qassam Brigades)",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "指导制造Batar导弹",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Batar_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Batar",
+        "predicate": "制造",
+        "object": "哈马斯(Izz ad-Din al-Qassam Brigades)"
+      },
+      {
+        "subject": "Batar",
+        "predicate": "使用",
+        "object": "哈马斯(Izz ad-Din al-Qassam Brigades)"
+      },
+      {
+        "subject": "阿德南古尔(Adnan al-Ghoul)",
+        "predicate": "指导",
+        "object": "Batar"
+      }
+    ]
+  },
+  "error_msg": ""
+}

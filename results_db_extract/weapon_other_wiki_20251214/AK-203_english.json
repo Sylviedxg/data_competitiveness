@@ -1,0 +1,167 @@
+{
+  "dealStatus": 1,
+  "task_id": "eea40b8c-c44f-4121-918e-db54e82200fe",
+  "text_id": "AK-203_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AK203",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "d4be42e88193a91e3c2cadae7680b180",
+            "Name": "AK203",
+            "c_name": "",
+            "e_name": "",
+            "category": "突击步枪",
+            "origin_country": "",
+            "manufacturer": "卡拉什尼科夫集团",
+            "length": "折叠枪托时为880940毫米;展开枪托时为930毫米",
+            "weight": "3.8公斤",
+            "image_url": "",
+            "ExtendInfo": {
+              "枪管长度": "415毫米",
+              "口径": "7.62毫米",
+              "射速": "每分钟700发",
+              "初速": "715米/秒",
+              "有效射程": "400800米",
+              "供弹系统": "30发盒式弹匣或50发四列式弹匣",
+              "瞄准具": "铁制瞄准镜或Picatinny导轨(用于安装光学瞄准镜)",
+              "设计者": "米哈伊尔卡拉什尼科夫",
+              "设计时间": "20072010年",
+              "生产情况": "已生产118,000支(另有553,427支在订单中)",
+              "国家": "俄罗斯",
+              "使用情况": "印度武装部队使用",
+              "生产进展": "印度与俄罗斯的合资企业将共同生产AK203步枪",
+              "生产地点": "印度北方邦阿梅蒂区的科尔瓦军工厂",
+              "国产化程度": "50%",
+              "后续计划": "完全实现国产化后将被重新命名为Sher",
+              "交付情况": "印度陆军已接收118,000支AK203步枪",
+              "出口情况": "多个亚洲、中东和非洲国家对AK203表现出兴趣",
+              "数据来源": "weapon_other_wiki_20251214/AK-203_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "印度武装部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "2085eca927ae23afade6a2c81d36ad1a",
+            "Name": "印度武装部队",
+            "ServiceBranch": "陆军、空军",
+            "Country": "印度",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/AK-203_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "卡拉什尼科夫集团",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "d74595878ae910b69f98fba4d9aba801",
+            "Name": "卡拉什尼科夫集团",
+            "Country": "俄罗斯",
+            "FoundedYear": "",
+            "BusinessScope": "武器装备制造",
+            "KeyProducts": "AK203突击步枪",
+            "MajorCustomers": "印度武装部队",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/AK-203_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "IndoRussia Rifles",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e7030b224afad478866beaf00f392233",
+            "Name": "IndoRussia Rifles",
+            "Country": "印度",
+            "FoundedYear": "",
+            "BusinessScope": "AK203突击步枪生产",
+            "KeyProducts": "AK203突击步枪",
+            "MajorCustomers": "印度陆军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/AK-203_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "俄罗斯",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "48862d906c4472b33dbd3a384d021b56",
+            "Name": "俄罗斯",
+            "Code": "Russia",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "卡拉什尼科夫集团",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/AK-203_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "印度",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "2e04b23ba8c0eca19888bf0e6af498d5",
+            "Name": "印度",
+            "Code": "India",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "IndoRussia Rifles",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/AK-203_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AK203",
+        "predicate": "使用",
+        "object": "印度武装部队"
+      },
+      {
+        "subject": "AK203",
+        "predicate": "制造",
+        "object": "卡拉什尼科夫集团"
+      },
+      {
+        "subject": "AK203",
+        "predicate": "生产",
+        "object": "IndoRussia Rifles"
+      },
+      {
+        "subject": "卡拉什尼科夫集团",
+        "predicate": "供应",
+        "object": "印度武装部队"
+      },
+      {
+        "subject": "IndoRussia Rifles",
+        "predicate": "交付",
+        "object": "印度陆军"
+      }
+    ]
+  },
+  "error_msg": ""
+}

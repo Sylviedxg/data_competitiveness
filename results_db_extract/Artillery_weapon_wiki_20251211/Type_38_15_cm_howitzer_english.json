@@ -1,0 +1,146 @@
+{
+  "dealStatus": 1,
+  "task_id": "d8484166-d25a-4875-b563-8e535c0ba77d",
+  "text_id": "Type_38_15_cm_howitzer_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "三八式十五厘米榴弹炮",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "30c81b7496a0e146f837756a37441749",
+            "Name": "三八式十五厘米榴弹炮",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "日本",
+            "manufacturer": "日本大阪兵工厂",
+            "length": "",
+            "weight": "2,250公斤",
+            "image_url": "[![1922年演习中的Type 38型15厘米榴弹炮]( \"1922年演习中的Type 38型15厘米榴弹炮\")][![1922年演习中的Type 38型15厘米榴弹炮;其后坐力超过了后坐力系统的承受能力]( \"1922年演习中的Type 38型15厘米榴弹炮;其后坐力超过了后坐力系统的承受能力\")]",
+            "ExtendInfo": {
+              "设计年代": "约1905年",
+              "生产数量": "224门",
+              "炮管长度": "1.64米",
+              "口径": "149.1毫米",
+              "射程": "最大7,200米",
+              "射击仰角范围": "0至42.30度",
+              "初速": "290米/秒",
+              "数据来源": "Artillery_weapon_wiki_20251211/Type_38_15_cm_howitzer_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "大阪兵工厂",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "ca3c4ea62761c02168cac3206ee2fbd3",
+            "Name": "大阪兵工厂",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "武器制造",
+            "KeyProducts": "三八式十五厘米榴弹炮",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "大阪兵工厂",
+              "数据来源": "Artillery_weapon_wiki_20251211/Type_38_15_cm_howitzer_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "克虏伯公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "8db7e6fa3ca4db9fa0232f2f4f69fcde",
+            "Name": "克虏伯公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "武器制造",
+            "KeyProducts": "L12型榴弹炮",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "克虏伯公司",
+              "数据来源": "Artillery_weapon_wiki_20251211/Type_38_15_cm_howitzer_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "四式十五厘米自行火炮",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "0882aaf6a16c2c67c00594869b730848",
+            "Name": "四式十五厘米自行火炮",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "日本",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "改装来源": "三八式十五厘米榴弹炮",
+              "数据来源": "Artillery_weapon_wiki_20251211/Type_38_15_cm_howitzer_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "九七式中型坦克",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "635fcb8c3cfa6eb6e2384e003b0dc485",
+            "Name": "九七式中型坦克",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "日本",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "改装用途": "搭载四式十五厘米自行火炮",
+              "数据来源": "Artillery_weapon_wiki_20251211/Type_38_15_cm_howitzer_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "三八式十五厘米榴弹炮",
+        "predicate": "制造",
+        "object": "大阪兵工厂"
+      },
+      {
+        "subject": "三八式十五厘米榴弹炮",
+        "predicate": "基于设计",
+        "object": "克虏伯公司"
+      },
+      {
+        "subject": "四式十五厘米自行火炮",
+        "predicate": "改装来源",
+        "object": "三八式十五厘米榴弹炮"
+      },
+      {
+        "subject": "四式十五厘米自行火炮",
+        "predicate": "使用",
+        "object": "九七式中型坦克"
+      }
+    ]
+  }
+}

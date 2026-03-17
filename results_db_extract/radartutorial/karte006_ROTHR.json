@@ -1,0 +1,84 @@
+{
+  "dealStatus": 1,
+  "task_id": "e5fc214a-a223-4b8c-885a-31cbe67e7538",
+  "text_id": "karte006_ROTHR",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANTPS71",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "02943fa9e27df0802a644cdb2a72c331",
+            "Name": "ANTPS71",
+            "Model": "ANTPS71",
+            "Alias": "ROTHR",
+            "Category": "可移动式超视距雷达",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "528 MHz",
+            "Range": "9,262,963 公里",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "最多12个目标区域",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "200 kW",
+            "AveragePower": "",
+            "RPM": "最长49秒",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "探测范围": "9,262,963 公里",
+              "精度": "18英寸(4厘米)",
+              "描述": "ANTPS71(Relocatable Over-The-Horizon Radar,可移动式超视距雷达)是一种工作在高频段(HF频段)的战术性地面雷达系统,采用双站式工作模式(bistatic mode),通过电离层后向散射原理实现对空中目标和舰船的远程监视。该雷达专为支持国家重要区域的战术部队而设计,具备广泛的覆盖范围和强大的目标识别能力。根据操作需求,该系统可用于整个监测区域的全面监控与跟踪重点区域的目标定位,或评估敌对部队的飞机数量。其可移动特性体现在发射机接收机及操作控制中心的设计上这些设备均安装在可移动的防护设施内,可通过陆路海路或空中运输至新的部署位置。需要注意的是,发射天线与接收天线本身不具备移动功能,因此需要预先在指定地点铺设好相应的基础设施(天线与电缆)。ANTPS71系统能够持续适应不断变化的电离层环境。为实现这一目标,系统配备了准垂直入射(Quasi-Vertical Incidence, QVI)探测仪与后向散射探测仪,用于实时评估信号传播状况。无论昼夜或季节变化,该系统都能自动调整自身的工作参数以适应电离层的实际状态。",
+              "关键特点": "覆盖范围广:最大探测距离达9,262,963公里。高精度:目标定位精度可达18英寸(4厘米)。多目标处理能力:可同时扫描多个目标区域(最多12个),并通过波束指向技术将能量集中到特定区域(最长49秒)。灵活性强:支持手动干预(必要时可手动调整雷达工作参数)。可移动性:发射/接收设备均可通过陆路海路或空中运输至新位置。",
+              "应用": "国家安全与军事领域,适用于对空中目标及舰船的远程监视与跟踪任务",
+              "数据来源": "radartutorial/karte006_ROTHR"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "87b6fe9484217d916f0cf3b5176e92b1",
+            "Name": "Christian Wolff",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "出版雷达教程及相关技术文档",
+            "KeyProducts": "ROTH 雷达教程 雷达设备与战略雷达系统的卡片索引",
+            "MajorCustomers": "军事及科研机构",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "Christian Wolff",
+              "数据来源": "radartutorial/karte006_ROTHR"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANTPS71",
+        "predicate": "制造",
+        "object": "Christian Wolff"
+      },
+      {
+        "subject": "ANTPS71",
+        "predicate": "使用",
+        "object": "国家重要区域的战术部队"
+      }
+    ]
+  }
+}

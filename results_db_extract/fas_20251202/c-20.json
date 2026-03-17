@@ -1,0 +1,180 @@
+{
+  "dealStatus": 1,
+  "task_id": "5f4e2573-038b-4c89-a52d-617c5eb3057e",
+  "text_id": "c-20",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "C20A",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "9bef7c5d0f7a57426dfda5761816a643",
+            "Name": "C20A",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "主要用途": "作战支援运输任务",
+              "制造商": "Gulfstream Aerospace Corp.",
+              "部署时间": "1983年",
+              "现役数量": "10架",
+              "数据来源": "fas_20251202/c-20"
+            }
+          }
+        ]
+      },
+      {
+        "name": "C20B",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "259be78ab4b77b79df4c110cd7356786",
+            "Name": "C20B",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "主要用途": "执行特殊空中任务",
+              "制造商": "Gulfstream Aerospace Corp.",
+              "部署时间": "1983年",
+              "现役数量": "10架",
+              "数据来源": "fas_20251202/c-20"
+            }
+          }
+        ]
+      },
+      {
+        "name": "安德鲁斯空军基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "d4cc8927ca14694aba18b9ab565f166b",
+            "Name": "安德鲁斯空军基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "马里兰州安德鲁斯空军基地",
+              "数据来源": "fas_20251202/c-20"
+            }
+          }
+        ]
+      },
+      {
+        "name": "拉姆施泰因空军基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "706ffcf66abf82958967a471cb42260f",
+            "Name": "拉姆施泰因空军基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "德国拉姆施泰因空军基地",
+              "数据来源": "fas_20251202/c-20"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第89空运联队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "134afa7d165db3015fb2affcc85e979a",
+            "Name": "第89空运联队",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/c-20"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "C20A",
+        "predicate": "驻扎",
+        "object": "安德鲁斯空军基地"
+      },
+      {
+        "subject": "C20A",
+        "predicate": "转调",
+        "object": "拉姆施泰因空军基地"
+      },
+      {
+        "subject": "第89空运联队",
+        "predicate": "驻扎",
+        "object": "安德鲁斯空军基地"
+      }
+    ]
+  },
+  "error_msg": ""
+}

@@ -1,0 +1,124 @@
+{
+  "dealStatus": 1,
+  "task_id": "42c6305b-96c8-48fa-b204-55f16b9a84e9",
+  "text_id": "18L",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "TRS-L",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "b915193d0e631b2b12bae110d0df4ac0",
+            "Name": "TRS-L",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "针对 2m^{2} 目标的作用距离大约为 300km",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "服役",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "远程目标指示",
+              "体制": "3D",
+              "频段": "D(1GHz~2GHz)",
+              "研制厂商": "Daimler-Benz Aerospace AG",
+              "装备情况": "至 1995 年，TRS-L 雷达已在德国海军 F124 护卫舰上使用",
+              "装备舰型": "护卫舰",
+              "技术特点": "TRS-L 雷达是一种用于监视和武器分配的远程 3D 海用目标识别雷达，是具有有源多波束平面微带低副瓣阵列天线的全固态雷达。天线内有分布式收发组件。该雷达具有相参动目标检测信号处理和直升机分类能力。通过分离的空中和海上目标提取器/跟踪器通道以及一个共用相关处理器可执行多达 400 个空中和海上目标的自动目标检测。由于其模块化设计，TRS-L 能够根据用户的作用距离、分辨力和精度要求而作相应改变。",
+              "数据来源": "世界海用雷达手册/18L"
+            }
+          }
+        ]
+      },
+      {
+        "name": "F124 护卫舰",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "10d58b6f19c70d0c4702531365c8029a",
+            "Name": "F124 护卫舰",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "装备情况": "TRS-L 雷达已在德国海军 F124 护卫舰上使用",
+              "数据来源": "世界海用雷达手册/18L"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "6ac9707e211530684028492fadf882cf",
+            "Name": "",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "装备情况": "TRS-L 雷达已在德国海军 F124 护卫舰上使用",
+              "数据来源": "世界海用雷达手册/18L"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "TRS-L",
+        "predicate": "使用",
+        "object": "F124 护卫舰"
+      },
+      {
+        "subject": "F124 护卫舰",
+        "predicate": "位于",
+        "object": "德国"
+      }
+    ]
+  }
+}

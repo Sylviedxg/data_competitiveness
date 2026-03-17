@@ -1,0 +1,160 @@
+{
+  "dealStatus": 1,
+  "task_id": "6d044128-5f5c-4a34-9f64-88b3f5eb76ab",
+  "text_id": "aam-a-1",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "XAAMA1 Firebird",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "8eb12720f50261fe72999068ea5eed53",
+            "Name": "XAAMA1 Firebird",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "Ryan航空公司",
+            "length": "2.29米(7英尺6英寸)",
+            "weight": "120千克(260磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "助推器长度": "0.56米(1英尺10英寸)",
+              "翼展": "0.81米(2英尺8英寸)",
+              "直径": "20厘米(8英寸)",
+              "飞行速度": "马赫0.85",
+              "射程": "13公里(8英里)",
+              "推进系统": "液体燃料火箭发动机(推力2.7千牛顿/600磅力),固体燃料火箭助推器",
+              "控制方式": "十字形可动翼和固定尾翼",
+              "制导方式": "无线电指令系统引导,半主动雷达制导",
+              "弹头": "40千克高爆弹头",
+              "测试时间": "1947年10月至1949年底",
+              "特点与局限性": "作战能力仅限于白天晴朗天气条件下使用,未采用雷达波束制导技术",
+              "备注": "该项目被取消,但测试数据对后续GAR1/AIM-4导弹(Falcon)的研发有重要作用",
+              "数据来源": "designation-systems_20251217/aam-a-1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DF82C",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "fd588c7d937b7b73dd27577fd22bb0ca",
+            "Name": "DF82C",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "友方",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/aam-a-1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DB26B",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "757b995c288d4e945c80e5c9f890d59c",
+            "Name": "DB26B",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "友方",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/aam-a-1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "e728c2a0d7bbd6a7d80a94f4b985d25e",
+            "Name": "美国空军",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/aam-a-1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Ryan航空公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "54c1390f58c8483a41b622762d1e00ff",
+            "Name": "Ryan航空公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "航空器研发",
+            "KeyProducts": "XAAMA1 Firebird导弹",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/aam-a-1"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "XAAMA1 Firebird",
+        "predicate": "使用",
+        "object": "DF82C"
+      },
+      {
+        "subject": "XAAMA1 Firebird",
+        "predicate": "使用",
+        "object": "DB26B"
+      },
+      {
+        "subject": "美国空军",
+        "predicate": "制造",
+        "object": "XAAMA1 Firebird"
+      },
+      {
+        "subject": "Ryan航空公司",
+        "predicate": "制造",
+        "object": "XAAMA1 Firebird"
+      }
+    ]
+  }
+}

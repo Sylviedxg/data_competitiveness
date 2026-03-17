@@ -1,0 +1,114 @@
+{
+  "dealStatus": 1,
+  "task_id": "c29f24e8-8d72-40a5-a122-11efae1390cb",
+  "text_id": "CBT_BQM-1BR_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "BQM1 BR",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "cd9ce3a99d52d9dee1f5543c4c6b197b",
+            "Name": "BQM1 BR",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "巴西(Brazil)",
+            "manufacturer": "巴西拖拉机公司(Companhia Brasileira de Tratores)",
+            "length": "3.89米(12英尺9英寸)",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "无人驾驶飞行器(Unmanned Aerial Vehicle, UAV)",
+              "国家起源": "巴西(Brazil)",
+              "生产数量": "2架",
+              "翼展": "3.18米(10英尺5英寸)",
+              "高度": "1.28米(4英尺2英寸)",
+              "空重": "61千克(134磅)",
+              "最大起飞重量": "90.25千克(199磅)",
+              "动力系统": "1台Tiet JT2单级涡轮喷气发动机,推力为0.300千牛顿(67.5磅力)",
+              "最大速度": "560公里/小时(350英里/小时,300节)",
+              "实用升限": "6,000米(20,000英尺)",
+              "机翼设计": "双三角翼设计(dihedral wings)",
+              "前缘后掠角": "30度",
+              "机身结构": "传统的半硬壳结构(semi-monocoque fuselage)",
+              "尾部垂直尾翼结构": "悬臂式结构(cantilever design)",
+              "发动机制造商": "巴西拖拉机公司",
+              "用途": "执行多种侦察与监测任务,适用于军事及民用领域(包括侦察攻击飞机以及喷洒农药等用途)",
+              "研发背景": "该公司首次与巴西航空航天科技部门(Department of Aerospace Science and Technology)合作开发的远程控制飞行器",
+              "项目终止原因": "由于巴西当时的经济与政治因素,该项目最终被终止",
+              "数据来源": "aircraft_weapon_wiki_20251212/CBT_BQM-1BR_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "巴西拖拉机公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "8b84cf4e5e63b36a3c90ae98fca25f84",
+            "Name": "巴西拖拉机公司",
+            "Country": "巴西(Brazil)",
+            "FoundedYear": "",
+            "BusinessScope": "生产无人驾驶飞行器及涡轮喷气发动机",
+            "KeyProducts": "BQM1 BR无人机, Tiet JT2涡轮喷气发动机",
+            "MajorCustomers": "巴西空军(原计划)",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "巴西拖拉机公司(Companhia Brasileira de Tratores)",
+              "数据来源": "aircraft_weapon_wiki_20251212/CBT_BQM-1BR_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "巴西空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "9fe2652025fa50a0c78a72ac91175273",
+            "Name": "巴西空军",
+            "ServiceBranch": "空军",
+            "Country": "巴西(Brazil)",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/CBT_BQM-1BR_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "BQM1 BR",
+        "predicate": "制造",
+        "object": "巴西拖拉机公司"
+      },
+      {
+        "subject": "BQM1 BR",
+        "predicate": "研发合作",
+        "object": "巴西航空航天科技部门"
+      },
+      {
+        "subject": "巴西拖拉机公司",
+        "predicate": "制造",
+        "object": "Tiet JT2单级涡轮喷气发动机"
+      },
+      {
+        "subject": "巴西拖拉机公司",
+        "predicate": "制造",
+        "object": "BQM1 BR"
+      },
+      {
+        "subject": "巴西空军",
+        "predicate": "原计划采购",
+        "object": "BQM1 BR"
+      }
+    ]
+  }
+}

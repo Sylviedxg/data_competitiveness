@@ -1,0 +1,164 @@
+{
+  "dealStatus": 1,
+  "task_id": "7f345bc1-c783-4760-859a-d8391e5425ed",
+  "text_id": "Indian_Ocean_Station",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "印度洋监测站",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "7bbb49a001f491ac154844b08fdbe6c4",
+            "Name": "印度洋监测站",
+            "Location": "印度洋",
+            "Description": "美国空军卫星控制网络下属的一个跟踪站，由技术站点、发射机站点、接收机站点和员工住宿区组成，曾用于卫星遥测跟踪及指挥，后被改造成其他用途",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "satellite_station_20251217/Indian_Ocean_Station"
+            }
+          }
+        ]
+      },
+      {
+        "name": "技术站点",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "20740bc4607950c5ebfc7010ce62a23e",
+            "Name": "技术站点",
+            "Location": "拉米塞尔路附近",
+            "Description": "配备用于卫星遥测跟踪及指挥的60英尺长天线，天线安置在雷达罩内，外形类似巨大的高尔夫球，后增加一根类似天线用于通信，长期缺乏维护后被改造成阿拉伯联合酋长国总统谢赫哈利法的住所",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "satellite_station_20251217/Indian_Ocean_Station"
+            }
+          }
+        ]
+      },
+      {
+        "name": "发射机站点",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "c60539ce59e22f91d40aa126971f2852",
+            "Name": "发射机站点",
+            "Location": "大安斯以北",
+            "Description": "",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "satellite_station_20251217/Indian_Ocean_Station"
+            }
+          }
+        ]
+      },
+      {
+        "name": "接收机站点",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "6b66990787b6b8ac902eb1ec63b3954b",
+            "Name": "接收机站点",
+            "Location": "靠近Souvenir Estate地区",
+            "Description": "站点指挥官的住宅设在该区域附近",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "satellite_station_20251217/Indian_Ocean_Station"
+            }
+          }
+        ]
+      },
+      {
+        "name": "员工住宿区",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "fc54939d8d1326bce6a92e258850668b",
+            "Name": "员工住宿区",
+            "Location": "",
+            "Description": "为工作人员提供住房、餐饮及其他生活设施，后被改造成塞舌尔旅游学院的所在地",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "satellite_station_20251217/Indian_Ocean_Station"
+            }
+          }
+        ]
+      },
+      {
+        "name": "阿拉伯联合酋长国总统谢赫哈利法",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "fa14d81d74bb1ccd6941ed1231defda5",
+            "Name": "阿拉伯联合酋长国总统谢赫哈利法",
+            "FullName": "谢赫哈利法",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "阿拉伯联合酋长国",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "satellite_station_20251217/Indian_Ocean_Station"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "印度洋监测站",
+        "predicate": "位于",
+        "object": "印度洋"
+      },
+      {
+        "subject": "印度洋监测站",
+        "predicate": "隶属",
+        "object": "美国空军卫星控制网络"
+      },
+      {
+        "subject": "技术站点",
+        "predicate": "位于",
+        "object": "拉米塞尔路附近"
+      },
+      {
+        "subject": "发射机站点",
+        "predicate": "位于",
+        "object": "大安斯以北"
+      },
+      {
+        "subject": "接收机站点",
+        "predicate": "位于",
+        "object": "Souvenir Estate地区"
+      },
+      {
+        "subject": "员工住宿区",
+        "predicate": "位于",
+        "object": "印度洋监测站"
+      },
+      {
+        "subject": "阿拉伯联合酋长国总统谢赫哈利法",
+        "predicate": "居住",
+        "object": "技术站点"
+      },
+      {
+        "subject": "塞舌尔旅游学院",
+        "predicate": "位于",
+        "object": "员工住宿区"
+      }
+    ]
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "dealStatus": 1,
+  "task_id": "f506a34e-b1df-4570-ae52-e886f7da777f",
+  "text_id": "nike-iroquois",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "NikeIroquois火箭",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "643c62a1d0458029ed2b222b088d5776",
+            "Name": "NikeIroquois火箭",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "Aerojet General公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "长度(含载荷)": "6.53米",
+              "重量(含载荷)": "720公斤",
+              "有效载荷能力": "小型载荷(18公斤):约290公里;大型载荷(82公斤):约110公里",
+              "推进系统": "第一级:ABL M5型固体燃料火箭,推力为246千牛顿(持续3秒);第二级:Thiokol TEM388 Iroquois型固体燃料火箭,推力为24千牛顿(持续7.7秒)",
+              "应用领域": "大气物理学、等离子体物理学、电离层物理学",
+              "发射次数": "213枚",
+              "首次发射时间": "1964年11月27日",
+              "最后一次发射时间": "1979年2月26日",
+              "最大飞行高度": "载载18公斤时:290公里",
+              "各阶段直径": "第一级:41.9厘米;第二级:19.7厘米",
+              "数据来源": "designation-systems_20251217/nike-iroquois"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Aerojet General公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a54d49b15012eceabc1a89092b4ba707",
+            "Name": "Aerojet General公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "火箭制造",
+            "KeyProducts": "NikeIroquois火箭",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/nike-iroquois"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "988217720875ef09855bb07e0ae79335",
+            "Name": "美国空军",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/nike-iroquois"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国空军剑桥研究实验室",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "b09faa13fc866cc637fcdb77968badf9",
+            "Name": "美国空军剑桥研究实验室",
+            "Location": "",
+            "Description": "负责发射NikeIroquois火箭",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/nike-iroquois"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Aerojet General公司",
+        "predicate": "制造",
+        "object": "NikeIroquois火箭"
+      },
+      {
+        "subject": "美国空军",
+        "predicate": "使用",
+        "object": "NikeIroquois火箭"
+      },
+      {
+        "subject": "美国空军剑桥研究实验室",
+        "predicate": "驻扎",
+        "object": "NikeIroquois火箭"
+      }
+    ]
+  }
+}

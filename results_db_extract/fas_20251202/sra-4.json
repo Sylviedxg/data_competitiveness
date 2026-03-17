@@ -1,0 +1,73 @@
+{
+  "dealStatus": 1,
+  "task_id": "230a6edc-eeca-4292-ae60-e508104079a7",
+  "text_id": "sra-4",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Gulfstream IV SRA",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "0a222475b796e3644ae3ae2204925d1a",
+            "Name": "Gulfstream IV SRA",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "原产地": "美国",
+              "制造商": "Gulfstream Aerospace",
+              "用途": "海洋测绘",
+              "航程": "1,112公里(续航时间约46小时)",
+              "任务载荷": "1,950至4,173公斤",
+              "设备配置": "高清海面搜索雷达, 前视红外探测系统, 电子对抗措施(Electronic Support Measures), 导航通信与电子对抗控制台(Navigation/Communication and Electronic Support Systems consoles)",
+              "使用国家": "印度",
+              "数据来源": "fas_20251202/sra-4"
+            }
+          }
+        ]
+      },
+      {
+        "name": "印度",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "a2151245e7dfa84b3628f30fc7d05748",
+            "Name": "",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "使用国家": "Gulfstream IV SRA",
+              "数据来源": "fas_20251202/sra-4"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Gulfstream IV SRA",
+        "predicate": "使用",
+        "object": "印度"
+      }
+    ]
+  }
+}

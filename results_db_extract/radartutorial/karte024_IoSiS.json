@@ -1,0 +1,76 @@
+{
+  "dealStatus": 1,
+  "task_id": "4dd8ca6b-c157-4e61-b82a-6ca05b17cf22",
+  "text_id": "karte024_IoSiS",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "IoSiS 雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "bc0c2882498603e0f3350db124b017c2",
+            "Name": "IoSiS 雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "10.2 GHz(X波段)",
+            "Range": "探测距离",
+            "Altitude": "",
+            "Diameter": "9米",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "8 kW",
+            "AveragePower": "500 W",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "picimg0102401s.jpg",
+            "ExtendInfo": {
+              "距离分辨率": "34 mm",
+              "英文名称": "IoSiS",
+              "中文名称": "空间卫星成像系统",
+              "描述": "IoSiS是一种基于X波段的实验性雷达系统,专门用于对低地球轨道(LEO)上的卫星进行成像。该雷达配备了直径为9米的卡塞格林天线,既可用于目标跟踪,也可作为目标照明源,为多个被动式双站式接收天线提供信号。这些接收天线的反射器直径均为1.8米。雷达的发射信号由行波管(TWT)产生,其发射带宽约为4.4 GHz。该雷达的成功应用证明了使用ISAR(Inverse Synthetic Aperture Radar,逆向合成孔径雷达)技术进行卫星跟踪的可行性。",
+              "数据来源": "radartutorial/karte024_IoSiS"
+            }
+          }
+        ]
+      },
+      {
+        "name": "IoSiS 雷达站",
+        "type": "雷达站",
+        "attributes": [
+          {
+            "ID": "56cf0f612621e73ab9ac4b4e70aa7114",
+            "Name": "IoSiS 雷达站",
+            "Location": "德国魏尔海姆(Weilheim, Germany)",
+            "Operator": "",
+            "Description": "图 1:位于德国魏尔海姆(Weilheim, Germany)的 IoSiS 雷达站",
+            "image_url": "",
+            "ExtendInfo": {
+              "坐标": "北纬 475251.0,东经 110454.5",
+              "数据来源": "radartutorial/karte024_IoSiS"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "IoSiS 雷达",
+        "predicate": "位于",
+        "object": "IoSiS 雷达站"
+      }
+    ]
+  }
+}

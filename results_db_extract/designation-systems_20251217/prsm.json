@@ -1,0 +1,168 @@
+{
+  "dealStatus": 1,
+  "task_id": "f147fbbd-c1e4-4199-a5e2-509459910aa7",
+  "text_id": "prsm",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "PrSM导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "dc2fca6e32e4cc0d50c6f8210c176144",
+            "Name": "PrSM导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "洛克希德马丁公司",
+            "length": "3.96米(13英尺)",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "直径": "43厘米(17英寸)",
+              "射程": "最少500公里(310英里)",
+              "推进方式": "固体燃料火箭",
+              "弹头": "90公斤(200磅)的破片杀伤弹头",
+              "兼容发射平台": "M270A2多管火箭系统(MLRS)和M142高机动性火箭系统(HIMARS)",
+              "制导系统": "GPS制导系统",
+              "升级版本制导系统": "多模式制导系统",
+              "交付情况": "2023年底交付首批具备早期作战能力的PrSM导弹",
+              "订购数量": "至少300枚",
+              "替代对象": "MGM140 ATACMS",
+              "首次试飞时间": "2019年12月",
+              "更新日期": "2024年1月16日",
+              "数据来源": "designation-systems_20251217/prsm"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MGM140 ATACMS",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "8e8aeea1cec60a41da5ef9cb7d0924df",
+            "Name": "MGM140 ATACMS",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "替代对象": "PrSM导弹",
+              "数据来源": "designation-systems_20251217/prsm"
+            }
+          }
+        ]
+      },
+      {
+        "name": "洛克希德马丁公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "8b90d87dccde2192182acbcb102eab1d",
+            "Name": "洛克希德马丁公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "导弹研发与制造",
+            "KeyProducts": "PrSM导弹",
+            "MajorCustomers": "美国陆军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/prsm"
+            }
+          }
+        ]
+      },
+      {
+        "name": "雷神公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "1dac4368b94910e69c68dfebb09a2fe6",
+            "Name": "雷神公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "导弹研发与制造",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "参与项目": "远程精确火力(LRPF)项目",
+              "数据来源": "designation-systems_20251217/prsm"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波音公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "643203fd75fc85a0f7a7f7f49b564e56",
+            "Name": "波音公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "导弹研发与制造",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "参与项目": "远程精确火力(LRPF)项目",
+              "数据来源": "designation-systems_20251217/prsm"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "PrSM导弹",
+        "predicate": "制造",
+        "object": "洛克希德马丁公司"
+      },
+      {
+        "subject": "PrSM导弹",
+        "predicate": "替代",
+        "object": "MGM140 ATACMS"
+      },
+      {
+        "subject": "PrSM导弹",
+        "predicate": "兼容",
+        "object": "M270A2多管火箭系统(MLRS)"
+      },
+      {
+        "subject": "PrSM导弹",
+        "predicate": "兼容",
+        "object": "M142高机动性火箭系统(HIMARS)"
+      },
+      {
+        "subject": "雷神公司",
+        "predicate": "参与",
+        "object": "远程精确火力(LRPF)项目"
+      },
+      {
+        "subject": "波音公司",
+        "predicate": "参与",
+        "object": "远程精确火力(LRPF)项目"
+      },
+      {
+        "subject": "洛克希德马丁公司",
+        "predicate": "交付",
+        "object": "PrSM导弹"
+      },
+      {
+        "subject": "美国陆军",
+        "predicate": "采购",
+        "object": "PrSM导弹"
+      }
+    ]
+  }
+}

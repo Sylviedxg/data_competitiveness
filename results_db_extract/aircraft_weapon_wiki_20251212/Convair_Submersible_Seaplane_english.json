@@ -1,0 +1,120 @@
+{
+  "dealStatus": 1,
+  "task_id": "e11e9e05-4339-46b4-ba37-c8e5290a8c3b",
+  "text_id": "Convair_Submersible_Seaplane_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "康维尔潜水式水上飞机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "6f4dc4436e23039b0c0d46f15c7d408b",
+            "Name": "康维尔潜水式水上飞机",
+            "acquire_time": "1962年至1964年间",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "飞艇类型",
+            "category_name": "潜水式水上飞机",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "是",
+            "friend_foe": "军用",
+            "update_time": "1965年或1966年",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "康维尔潜水式水上飞机",
+              "英文名称": "Converair Submersible Seaplane",
+              "简称": "Subplane",
+              "所属国家": "美国",
+              "所属军种": "海军",
+              "制造国家": "美国",
+              "制造商": "康维尔公司",
+              "所属公司": "通用动力公司",
+              "设计目标": "反潜作战",
+              "应用场景": "波罗的海、黑海、里海等苏联周边海域打击敌方舰船",
+              "飞行时速": "220英里(350公里/小时)",
+              "水下行驶速度": "10节(19公里/小时)",
+              "最大潜深": "75英尺(23米)",
+              "续航时间": "10小时",
+              "海况要求": "浪高不超过1.8英尺(0.55米)",
+              "载荷能力": "227至680公斤",
+              "机组人员": "两名",
+              "武器系统": "鱼雷或水雷",
+              "设计特点": "窄体船身结构、压载舱、三台涡轮喷气发动机",
+              "数据来源": "aircraft_weapon_wiki_20251212/Convair_Submersible_Seaplane_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "康维尔公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "b2f3f0ee0c8b49693c79b8e4905cb4b3",
+            "Name": "康维尔公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机设计与开发",
+            "KeyProducts": "康维尔潜水式水上飞机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "康维尔公司",
+              "英文名称": "Convair",
+              "所属公司": "通用动力公司",
+              "数据来源": "aircraft_weapon_wiki_20251212/Convair_Submersible_Seaplane_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "通用动力公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "305b829085a42f9599364cd35b0479d8",
+            "Name": "通用动力公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "国防相关产品开发",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "通用动力公司",
+              "英文名称": "General Dynamics",
+              "数据来源": "aircraft_weapon_wiki_20251212/Convair_Submersible_Seaplane_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "康维尔潜水式水上飞机",
+        "predicate": "制造",
+        "object": "康维尔公司"
+      },
+      {
+        "subject": "康维尔公司",
+        "predicate": "隶属",
+        "object": "通用动力公司"
+      },
+      {
+        "subject": "康维尔潜水式水上飞机",
+        "predicate": "驻扎",
+        "object": "美国海军"
+      }
+    ]
+  }
+}

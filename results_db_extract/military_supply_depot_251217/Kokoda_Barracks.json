@@ -1,0 +1,136 @@
+{
+  "dealStatus": 1,
+  "task_id": "c4171e33-0180-4b06-b413-d217840d96a6",
+  "text_id": "Kokoda_Barracks",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "科科达军营",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "c833bc3e140983fb4ef819b2fa420d7a",
+            "Name": "科科达军营",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "澳大利亚陆军",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "科科达军营",
+              "地理位置": "昆士兰州境内威瑟伦附近的卡努恩格拉军事区域",
+              "名称来源": "第二次世界大战期间发生的科科达战役",
+              "数据来源": "military_supply_depot_251217/Kokoda_Barracks"
+            }
+          }
+        ]
+      },
+      {
+        "name": "澳大利亚陆军情报部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "2b3ce125b35c31bbbfc380bd50390aec",
+            "Name": "澳大利亚陆军情报部队",
+            "ServiceBranch": "陆军",
+            "Country": "澳大利亚",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Kokoda_Barracks"
+            }
+          }
+        ]
+      },
+      {
+        "name": "国防情报培训中心",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "cb3c69ab7b6eabda8371388f8b9d0b35",
+            "Name": "国防情报培训中心",
+            "Location": "科科达军营",
+            "Description": "澳大利亚陆军情报部队在该基地设立的训练设施",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Kokoda_Barracks"
+            }
+          }
+        ]
+      },
+      {
+        "name": "澳大利亚陆军陆战中心,卡努恩格拉分部",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "ffdbb0614bba0a11a30e67ecc977899a",
+            "Name": "澳大利亚陆军陆战中心,卡努恩格拉分部",
+            "Location": "科科达军营",
+            "Description": "澳大利亚陆军情报部队在该基地设立的训练设施",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Kokoda_Barracks"
+            }
+          }
+        ]
+      },
+      {
+        "name": "澳大利亚陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "52d862eaad9433467691f5884a1c8662",
+            "Name": "澳大利亚陆军",
+            "ServiceBranch": "陆军",
+            "Country": "澳大利亚",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Kokoda_Barracks"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "科科达军营",
+        "predicate": "隶属",
+        "object": "澳大利亚陆军"
+      },
+      {
+        "subject": "澳大利亚陆军情报部队",
+        "predicate": "位于",
+        "object": "科科达军营"
+      },
+      {
+        "subject": "国防情报培训中心",
+        "predicate": "位于",
+        "object": "科科达军营"
+      },
+      {
+        "subject": "澳大利亚陆军陆战中心,卡努恩格拉分部",
+        "predicate": "位于",
+        "object": "科科达军营"
+      }
+    ]
+  }
+}

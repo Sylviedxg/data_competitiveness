@@ -1,0 +1,80 @@
+{
+  "dealStatus": 1,
+  "task_id": "65dc7334-12b3-401c-81ab-5dd374e131a5",
+  "text_id": "karte030_PAGE",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "雷达设备",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "40b97f09c98f276a996c43696b162c5e",
+            "Name": "雷达设备",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "Ku波段",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "20瓦",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "picimg0403001.jpg",
+            "ExtendInfo": {
+              "探测距离": "20公里",
+              "距离分辨率": "100米",
+              "天线旋转速度": "1020转/分钟",
+              "产品说明": "该雷达属于便携式防空系统,可安装在三脚架上或车辆上使用,专为低空空中监视任务设计。它采用Ku波段进行通信,适用于需要结合高射炮与便携式防空装备的防空体系。该雷达属于频率调制连续波(FM-CW)类型;由于其极低的功率输出,几乎无法被电子侦察设备或雷达预警系统发现。",
+              "类型": "频率调制连续波(FM-CW)",
+              "使用场景": "低空空中监视任务",
+              "安装方式": "三脚架或车辆",
+              "数据来源": "radartutorial/karte030_PAGE"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Thales",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "382c6887bc4171c525d2d4126bfaad26",
+            "Name": "Thales",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "logosThales.print.png",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte030_PAGE"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "雷达设备",
+        "predicate": "制造",
+        "object": "Thales"
+      }
+    ]
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "dealStatus": 1,
+  "task_id": "9fe58a27-0f57-4c81-a54d-0998724acf8d",
+  "text_id": "starstreak",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Starstreak HVM高速导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "f4a4ea4bc420ec0a6b4f3a0a341023a0",
+            "Name": "Starstreak HVM高速导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "1.39米",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "直径": "0.27米",
+              "飞行速度": "3马赫",
+              "最大射程": "5公里",
+              "最小射程": "300米",
+              "数据来源": "fas_20251202/starstreak"
+            }
+          }
+        ]
+      },
+      {
+        "name": "防空警报系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "e35f3bbaf252a68bea67a2d2299b6b3a",
+            "Name": "防空警报系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "工作频率": "814微米",
+              "数据来源": "fas_20251202/starstreak"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Alvis Stormer装甲车",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "e94cb61457ea30c8c3cc1f1443e6c914",
+            "Name": "Alvis Stormer装甲车",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "装甲车",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/starstreak"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Starstreak HVM高速导弹",
+        "predicate": "使用",
+        "object": "Alvis Stormer装甲车"
+      },
+      {
+        "subject": "防空警报系统",
+        "predicate": "驻扎",
+        "object": "Alvis Stormer装甲车"
+      }
+    ]
+  }
+}

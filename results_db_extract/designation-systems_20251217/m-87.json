@@ -1,0 +1,129 @@
+{
+  "dealStatus": 1,
+  "task_id": "af2bc019-1250-4f3e-a678-644a88377380",
+  "text_id": "m-87",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AGM87 Focus",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "48acfb4eab850dbfb9008bb336aa3c42",
+            "Name": "AGM87 Focus",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "2.83米(111.5英寸)",
+            "weight": "70公斤(155磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "翼展": "0.56米(22英寸)",
+              "直径": "12.7厘米(5英寸)",
+              "推进系统": "Thiokol MK 17 MOD 3型固体燃料火箭",
+              "数据来源": "designation-systems_20251217/m-87"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AIM9响尾蛇",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "a51432cc243a0307544f30b89ce0953d",
+            "Name": "AIM9响尾蛇",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "AIM9B",
+              "数据来源": "designation-systems_20251217/m-87"
+            }
+          }
+        ]
+      },
+      {
+        "name": "通用电气",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "6806eccc153310bda7f1f338e46db244",
+            "Name": "通用电气",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "导弹改装与制造",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "通用电气",
+              "数据来源": "designation-systems_20251217/m-87"
+            }
+          }
+        ]
+      },
+      {
+        "name": "海军武器研究中心",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "416b0024f43f06fb458e4f672999a70c",
+            "Name": "海军武器研究中心",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "美国海军",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "中国湖(China Lake)",
+              "数据来源": "designation-systems_20251217/m-87"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "通用电气",
+        "predicate": "改装",
+        "object": "AIM9响尾蛇"
+      },
+      {
+        "subject": "海军武器研究中心",
+        "predicate": "升级",
+        "object": "AIM9响尾蛇"
+      },
+      {
+        "subject": "AIM9响尾蛇",
+        "predicate": "改装",
+        "object": "AGM87 Focus"
+      }
+    ]
+  }
+}

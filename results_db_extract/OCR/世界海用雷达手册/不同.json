@@ -1,0 +1,145 @@
+{
+  "dealStatus": 1,
+  "task_id": "e3b69986-1252-4e80-a9ac-fdfcfda661f1",
+  "text_id": "不同",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "IFF 4700",
+        "type": "敌我识别系统",
+        "attributes": [
+          {
+            "ID": "64bcbe7d3d3ee5c69e19bd6c5b5881dc",
+            "Name": "IFF 4700",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Mode": "",
+            "Crypto": "",
+            "ReplyDelay": "",
+            "Sensitivity": "",
+            "PeakPower": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "敌我识别",
+              "频段": "D(接收机： 1030 ± 0.5 MHz；发射机： 1090 ± 0.5 MHz)",
+              "研制厂商": "Raytheon Systems Ltd.",
+              "装备情况": "已装备米格-29 飞机",
+              "技术特点": "由 6 个基本模块构成，分别是 3 块印制板、1 个电源单元、1 个底盘和 1 个射频单元。不同型号提供的全分集敌我设备，可对符合北约标准协议4193 和 5017 的询问机及按照国际民航组织附件 10 建造的民用二次监视雷达做出应答。",
+              "模式": "模式 1，2，3/A，C，4",
+              "峰值功率(询问机)": "500W(额定)",
+              "工作比(询问机)": "1%(最大)",
+              "动态范围(接收机)": "55dB(最小)",
+              "灵敏度(应答机)": "(-75±3) dBm",
+              "接收机带宽": "7.5MHz 24MHz 50MHz",
+              "可靠性 MTBF": "1500h~2000h",
+              "工作温度": "通常 -40°C ~ +70°C；短时间： +95°C",
+              "电源及功耗": "+22V~+29V： 35W(标称)，70W(最大)",
+              "体积": "90mm × 194mm × 321mm (IFF 4700)",
+              "质量": "4.7kg(IFF 4700)",
+              "数据来源": "世界海用雷达手册/不同"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Raytheon IFF 4720",
+        "type": "敌我识别系统",
+        "attributes": [
+          {
+            "ID": "554b8c931f8679ce9038574b94abea0d",
+            "Name": "Raytheon IFF 4720",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Mode": "",
+            "Crypto": "",
+            "ReplyDelay": "",
+            "Sensitivity": "",
+            "PeakPower": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "适用场景": "适合于海用和机载",
+              "接口标准": "MIL-STD-1553B 数据总线",
+              "尺寸": "90 mm × 194 mm × 321 mm",
+              "质量": "4.7 kg",
+              "数据来源": "世界海用雷达手册/不同"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Raytheon IFF 4770",
+        "type": "敌我识别系统",
+        "attributes": [
+          {
+            "ID": "8b4c8f0131236399ad13a4b5f97e3361",
+            "Name": "Raytheon IFF 4770",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Mode": "",
+            "Crypto": "",
+            "ReplyDelay": "",
+            "Sensitivity": "",
+            "PeakPower": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "为操作员用的控制单元，支持 IFF 4700 系列应答机，提供 MK XII 控制，兼容 NVG",
+              "尺寸": "146 mm × 95 mm × 76 mm",
+              "质量": "1.2 kg",
+              "数据来源": "世界海用雷达手册/不同"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "IFF 4700",
+        "predicate": "使用",
+        "object": "米格-29 飞机"
+      },
+      {
+        "subject": "Raytheon IFF 4720",
+        "predicate": "兼容",
+        "object": "IFF 4700 系列应答机"
+      },
+      {
+        "subject": "Raytheon IFF 4770",
+        "predicate": "支援",
+        "object": "IFF 4700 系列应答机"
+      }
+    ]
+  }
+}

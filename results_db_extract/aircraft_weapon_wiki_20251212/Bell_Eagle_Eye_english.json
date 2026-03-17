@@ -1,0 +1,129 @@
+{
+  "dealStatus": 1,
+  "task_id": "df074808-d081-4849-be5e-27c49faa6271",
+  "text_id": "Bell_Eagle_Eye_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Eagle Eye",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "53abcfd5b9c56258519c5c0947289ae5",
+            "Name": "Eagle Eye",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "倾转旋翼无人机(Tiltrotor UAV)",
+              "国家起源": "美国",
+              "制造商": "贝尔直升机公司(Bell Helicopter)",
+              "首飞时间": "1998年3月6日",
+              "项目背景": "Eagle Eye 是一款由贝尔直升机公司开发的倾转旋翼无人机,曾参与美国海军的VTUAV(垂直起降无人机)项目竞标。",
+              "研发过程": "该项目始于1993年,最初使用TR911X原型机进行测试;其复合材料机身由加州公司Scaled Composites设计制造。",
+              "动力系统": "两架原型机均配备Allison Model 250涡轮轴发动机,每个机翼上的旋翼均可倾斜调节。",
+              "飞行测试": "第一架原型机在1998年3月6日完成首飞,随后进入地面测试阶段;第二架原型机成功完成了所有测试任务。",
+              "后续应用": "2002年:该无人机被纳入美国海岸警卫队的深水作业装备计划(Integrated Deepwater System Program),并升级为TR918型号(配备Pratt Whitney Canada PW200涡轮轴发动机)。",
+              "销售情况": "尽管贝尔直升机公司长期推广该产品,但未能找到买家;直到2002年夏季,美国海岸警卫队才订购了该无人机。",
+              "技术特点": "最大速度:225英里/小时(360公里/小时);续航时间:5.5小时;载荷能力:可携带200磅(91公斤)的有效载荷;飞行高度:最高可达20,000英尺(6,096米)",
+              "机组人员": "无",
+              "尺寸": "长度:18英尺3英寸(5.56米);翼展:24英尺2英寸(7.37米);高度:6英尺2英寸(1.88米)",
+              "重量": "空重:1,300磅(590公斤);总重:2,250磅(1,020公斤)",
+              "备注": "本文部分内容基于维基百科资料整理,具体技术参数可能需进一步核实",
+              "数据来源": "aircraft_weapon_wiki_20251212/Bell_Eagle_Eye_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "贝尔直升机公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "48987d5300ccf3f275b994d965badbe7",
+            "Name": "贝尔直升机公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "直升机制造",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "贝尔直升机公司",
+              "数据来源": "aircraft_weapon_wiki_20251212/Bell_Eagle_Eye_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海岸警卫队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "df1947538e43f0a5cce91ac7598e6c5c",
+            "Name": "美国海岸警卫队",
+            "ServiceBranch": "海岸警卫队",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Bell_Eagle_Eye_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Scaled Composites",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "9508c966cea7a3de9b146a42c2189e01",
+            "Name": "Scaled Composites",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "复合材料机身设计制造",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Scaled Composites",
+              "数据来源": "aircraft_weapon_wiki_20251212/Bell_Eagle_Eye_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Eagle Eye",
+        "predicate": "制造",
+        "object": "贝尔直升机公司"
+      },
+      {
+        "subject": "Eagle Eye",
+        "predicate": "驻扎",
+        "object": "美国海岸警卫队"
+      },
+      {
+        "subject": "Eagle Eye",
+        "predicate": "使用",
+        "object": "Scaled Composites"
+      }
+    ]
+  }
+}

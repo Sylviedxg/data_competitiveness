@@ -1,0 +1,151 @@
+{
+  "dealStatus": 1,
+  "task_id": "971f3d1d-93a4-4a17-8f3e-47ea2d8240fd",
+  "text_id": "DFW_C.I_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "C.I",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "38135e704e5c4008968063a33a6ddb66",
+            "Name": "C.I",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "侦察机",
+              "制造商": "德国飞机制造厂",
+              "用途": "用于执行侦察任务",
+              "首次试飞年份": "1915年",
+              "产量": "40架",
+              "座位位置": "飞行员位于前座舱",
+              "武器": "7.92毫米口径的Parabellum MG 14机枪(安装在环形支架上)",
+              "发动机": "水冷式的Benz Bz.III直列六缸发动机",
+              "发动机功率": "110千瓦",
+              "燃油箱位置": "机翼下方",
+              "散热器位置": "机翼前缘下方",
+              "服役时间": "1915年末至1917年8月31日",
+              "撤出原因": "机翼结构较为脆弱(尤其是翼梁部分)",
+              "重新投入使用": "经过维修后重新投入使用",
+              "数据来源": "aircraft_weapon_wiki_20251212/DFW_C.I_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "C.II",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "bb9f63b408830a08d1ac54819080c336",
+            "Name": "C.II",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "侦察机",
+              "制造商": "德国飞机制造厂",
+              "用途": "用于执行侦察任务",
+              "首次试飞年份": "1915年",
+              "产量": "约12架",
+              "座位位置": "观察员位于后座舱",
+              "取消结构": "前座舱周围的多余管道结构",
+              "服役时间": "少量参与实战",
+              "撤出原因": "未出现在定期的装备统计报告中",
+              "图片证据": "现有照片显示部分C.II型飞机确实曾被实际使用",
+              "数据来源": "aircraft_weapon_wiki_20251212/DFW_C.I_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国飞机制造厂",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "2e4eb4e985a8041b6cdfff2552bc5b8e",
+            "Name": "德国飞机制造厂",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "C.I、C.II侦察机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/DFW_C.I_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德意志帝国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "63703f5808eba944403606922e03257f",
+            "Name": "德意志帝国陆军",
+            "ServiceBranch": "航空部队",
+            "Country": "德意志帝国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/DFW_C.I_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "C.I",
+        "predicate": "制造",
+        "object": "德国飞机制造厂"
+      },
+      {
+        "subject": "C.II",
+        "predicate": "制造",
+        "object": "德国飞机制造厂"
+      },
+      {
+        "subject": "C.I",
+        "predicate": "驻扎",
+        "object": "德意志帝国陆军"
+      },
+      {
+        "subject": "C.II",
+        "predicate": "驻扎",
+        "object": "德意志帝国陆军"
+      }
+    ]
+  }
+}

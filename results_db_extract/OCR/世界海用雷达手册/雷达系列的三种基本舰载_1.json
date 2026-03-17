@@ -1,0 +1,178 @@
+{
+  "dealStatus": 1,
+  "task_id": "6993866c-69c7-491a-91dd-3ad8a23f7d75",
+  "text_id": "雷达系列的三种基本舰载_1",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Sea Giraffe 50HC",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "f4234378f369f82a8257d6c5fe0605cd",
+            "Name": "Sea Giraffe 50HC",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "服役",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "海面和对空搜索、目标指示",
+              "体制": "脉冲多普勒、频率捷变",
+              "频段": "G(5.4GHz~5.9GHz)",
+              "研制厂商": "Saab Systems AB",
+              "装备舰型": "巡逻艇、护卫舰、驱逐舰",
+              "数据来源": "世界海用雷达手册/雷达系列的三种基本舰载_1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Sea Giraffe 100",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "d8af0f9404ff365e92180bb640392d18",
+            "Name": "Sea Giraffe 100",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "80km(飞机), 30km(导弹)",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "服役",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "海面和对空搜索、目标指示",
+              "体制": "脉冲多普勒、频率捷变",
+              "频段": "G(5.4GHz~5.9GHz)",
+              "研制厂商": "Ericsson Microwave Systems 公司",
+              "装备舰型": "大型巡逻艇、护卫舰、驱逐舰",
+              "天馈线": "天线尺寸：2.5m×1.6m, 天线转速：60r/min，30r/min",
+              "发射机": "峰值功率：15kW, 平均功率：300W",
+              "电源及功耗": "8kV·A(50Hz~60Hz), 12kV·A(4000Hz)",
+              "质量": "600kg(桅杆上质量，包括稳定平台), 400kg(甲板下质量)",
+              "数据来源": "世界海用雷达手册/雷达系列的三种基本舰载_1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Saab Systems AB",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "0c5ae3b584df3106e767fab8dee7a574",
+            "Name": "Saab Systems AB",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "研制厂商": "Sea Giraffe 50HC",
+              "数据来源": "世界海用雷达手册/雷达系列的三种基本舰载_1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Ericsson Microwave Systems 公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "cefc9e70a09d534f57d1784c5cb9a528",
+            "Name": "Ericsson Microwave Systems 公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "研制厂商": "Sea Giraffe 100",
+              "数据来源": "世界海用雷达手册/雷达系列的三种基本舰载_1"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Saab Systems AB",
+        "predicate": "制造",
+        "object": "Sea Giraffe 50HC"
+      },
+      {
+        "subject": "Ericsson Microwave Systems 公司",
+        "predicate": "制造",
+        "object": "Sea Giraffe 100"
+      },
+      {
+        "subject": "Sea Giraffe 100",
+        "predicate": "使用",
+        "object": "大型巡逻艇"
+      },
+      {
+        "subject": "Sea Giraffe 100",
+        "predicate": "使用",
+        "object": "护卫舰"
+      },
+      {
+        "subject": "Sea Giraffe 100",
+        "predicate": "使用",
+        "object": "驱逐舰"
+      },
+      {
+        "subject": "Sea Giraffe 50HC",
+        "predicate": "使用",
+        "object": "巡逻艇"
+      },
+      {
+        "subject": "Sea Giraffe 50HC",
+        "predicate": "使用",
+        "object": "护卫舰"
+      },
+      {
+        "subject": "Sea Giraffe 50HC",
+        "predicate": "使用",
+        "object": "驱逐舰"
+      }
+    ]
+  }
+}

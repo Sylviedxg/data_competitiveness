@@ -1,0 +1,85 @@
+{
+  "dealStatus": 1,
+  "task_id": "df922f6d-3cf3-4394-a07a-ca4307d75ade",
+  "text_id": "bikini",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Bikini",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "ba011883fd846430adccdea1943ca8fb",
+            "Name": "Bikini",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "Republic公司",
+            "length": "1.93米(6英尺4英寸)",
+            "weight": "27公斤(60磅)",
+            "image_url": "图片说明: Bikini无人机并未获得任何官方的军事编号",
+            "ExtendInfo": {
+              "最大飞行高度": "3000米(10000英尺)",
+              "最大飞行距离": "16公里(10英里)",
+              "续航时间": "30分钟",
+              "飞行速度": "130公里/小时(80英里/小时)",
+              "任务载荷": "一台Fairchild品牌的70毫米照相机,可拍摄多达80张照片;此外,该系统还配备了胶片处理/查看设备以及放大/打印装置",
+              "数据来源": "designation-systems_20251217/bikini"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Republic公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "11ac5299f4fb99f4e764191fdc7144bb",
+            "Name": "Republic公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "开发轻型无人机侦察系统",
+            "KeyProducts": "Bikini无人机",
+            "MajorCustomers": "美国海军陆战队",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/bikini"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军陆战队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "450082d12824c2f4d80f95fb75d5af65",
+            "Name": "美国海军陆战队",
+            "ServiceBranch": "海军陆战队",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/bikini"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Republic公司",
+        "predicate": "制造",
+        "object": "Bikini"
+      },
+      {
+        "subject": "美国海军陆战队",
+        "predicate": "使用",
+        "object": "Bikini"
+      }
+    ]
+  }
+}

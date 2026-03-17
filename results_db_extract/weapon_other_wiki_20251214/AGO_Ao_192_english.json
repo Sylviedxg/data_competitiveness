@@ -1,0 +1,113 @@
+{
+  "dealStatus": 1,
+  "task_id": "65b19602-faa9-44f7-87e8-fd8d1b32a919",
+  "text_id": "AGO_Ao_192_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AGO Ao 192 Kurier",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "52967d36446bbb0c8f8d2c387793610b",
+            "Name": "AGO Ao 192 Kurier",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "轻型运输机",
+              "国籍": "德国",
+              "制造商": "AGO Flugzeugwerke",
+              "生产数量": "9架",
+              "发动机": "两台 Argus As 10E 发动机(每台功率 200 千瓦/270 马力)",
+              "航程": "1,360 公里",
+              "最大起飞重量": "2,950 公斤",
+              "升限": "5,200 米(双引擎时)/ 1,500 米(单引擎时)",
+              "续航时间": "3.86 小时",
+              "最大速度": "335 公里/小时(208 英里/小时)",
+              "巡航速度": "238 公里/小时",
+              "着陆距离": "275 米",
+              "起飞距离": "235 米",
+              "数据来源": "weapon_other_wiki_20251214/AGO_Ao_192_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AGO Flugzeugwerke",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "63e5d647c1bbca6c34e87d3a38b5808f",
+            "Name": "AGO Flugzeugwerke",
+            "Country": "德国",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "AGO Ao 192 Kurier",
+            "MajorCustomers": "德国空军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/AGO_Ao_192_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "b3567648ff6085f012c2522f24ead041",
+            "Name": "德国",
+            "Code": "GER.",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/AGO_Ao_192_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AGO Ao 192 Kurier",
+        "predicate": "制造",
+        "object": "AGO Flugzeugwerke"
+      },
+      {
+        "subject": "AGO Ao 192 Kurier",
+        "predicate": "使用",
+        "object": "Argus As 10E"
+      },
+      {
+        "subject": "AGO Ao 192 Kurier",
+        "predicate": "位于",
+        "object": "突尼斯"
+      },
+      {
+        "subject": "AGO Flugzeugwerke",
+        "predicate": "位于",
+        "object": "德国"
+      }
+    ]
+  },
+  "error_msg": ""
+}

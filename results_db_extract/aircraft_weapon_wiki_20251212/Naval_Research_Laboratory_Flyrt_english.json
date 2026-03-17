@@ -1,0 +1,74 @@
+{
+  "dealStatus": 1,
+  "task_id": "46507c92-dd72-4e20-8d58-071aac4730aa",
+  "text_id": "Naval_Research_Laboratory_Flyrt_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Flyrt",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "ac454ad9a13bbec981724f0b5ac08b7e",
+            "Name": "Flyrt",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "美国海军研究实验室(Naval Research Laboratory)",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "雷达诱饵无人机",
+              "国籍": "美国",
+              "主要用户": "美国海军(United States Navy)",
+              "生产数量": "13架",
+              "首飞时间": "1993年9月9日",
+              "全称": "Flying Radar Target",
+              "描述": "一种由美国海军研究实验室开发的小型电动无人机,主要用于为美国海军舰艇提供雷达防护。该无人机属于一次性使用的诱饵装置,无需在舰船上安装额外的防御系统即可有效拦截雷达制导的反舰导弹。",
+              "设计特点": "采用传统的飞行结构:可折叠的机翼十字形尾翼;发动机安装在机身前端,通过火箭助推器进行发射(该助推器属于Mark 36 SRBOC反舰导弹系统的组成部分,可提供1.6秒的推力)",
+              "发射方式": "通过Mark 36 SRBOC反舰导弹系统的发射器进行发射,其体积被设计得与标准的北约Mark 36箔条导弹相当。起飞后,尾翼会立即展开,机翼会在飞行过程中逐渐展开,发动机则在飞机到达弹道轨迹的远地点时启动。",
+              "功能": "内置无线电中继器(配备两根天线),用于干扰敌方雷达信号。",
+              "测试结果": "经过多次弹道测试后,Flyrt项目正式进入全面测试阶段,并于1993年9月9日完成了首次飞行。虽然该项目共制造了13架无人机,但最终并未投入批量生产。",
+              "技术规格": "载荷能力:25磅(11公斤);翼展:8英尺(2.4米);总重量:132磅(60公斤);最大速度:80英里/小时(130公里/小时)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Naval_Research_Laboratory_Flyrt_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Mark 36 SRBOC反舰导弹系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "aa84fa450bca3e2bd5f798e05a12cc5b",
+            "Name": "Mark 36 SRBOC反舰导弹系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "组成部分": "火箭助推器(用于Flyrt无人机发射,可提供1.6秒的推力)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Naval_Research_Laboratory_Flyrt_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Flyrt",
+        "predicate": "使用",
+        "object": "Mark 36 SRBOC反舰导弹系统"
+      }
+    ]
+  }
+}

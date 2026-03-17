@@ -1,0 +1,190 @@
+{
+  "dealStatus": 1,
+  "task_id": "a3f06326-c45a-4d20-8374-3ca5d1c44a0e",
+  "text_id": "Jane_260",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Sperry MK340",
+        "type": "导航系统",
+        "attributes": [
+          {
+            "ID": "4cb08531a706172ef531ea11d8dd4e3d",
+            "Name": "Sperry MK340",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "Sperry",
+            "Comments": "",
+            "Country": "",
+            "AidType": "",
+            "Frequency": "",
+            "Channel": "",
+            "Range": "",
+            "Modulation": "",
+            "Azimuth": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "导航、对海搜索",
+              "频段及频率": "I(导航)、E/F(对海搜索)",
+              "数据来源": "世界海用雷达手册/Jane_260"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Kelvin Hughes Type 1007",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "b4fd9619474aa9cda6c86a9d8237bf4b",
+            "Name": "Kelvin Hughes Type 1007",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "Kelvin Hughes",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "世界海用雷达手册/Jane_260"
+            }
+          }
+        ]
+      },
+      {
+        "name": "HALIFAX 级护卫舰",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "0a888439af3660237ce3e7c3f6b39fc7",
+            "Name": "HALIFAX 级护卫舰",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "装备时间": "曾装备 Sperry MK340，后被 Kelvin Hughes Type 1007 替代",
+              "数据来源": "世界海用雷达手册/Jane_260"
+            }
+          }
+        ]
+      },
+      {
+        "name": "LEONARD J COWLEY 级海岸多任务巡逻舰",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "d9bdd8ee95da9f7cb725b6803a49937b",
+            "Name": "LEONARD J COWLEY 级海岸多任务巡逻舰",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "装备舰型": "护卫舰、巡逻舰",
+              "数据来源": "世界海用雷达手册/Jane_260"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Sperry MK340",
+        "predicate": "使用",
+        "object": "HALIFAX 级护卫舰"
+      },
+      {
+        "subject": "Kelvin Hughes Type 1007",
+        "predicate": "替代",
+        "object": "Sperry MK340"
+      },
+      {
+        "subject": "HALIFAX 级护卫舰",
+        "predicate": "替代",
+        "object": "Kelvin Hughes Type 1007"
+      },
+      {
+        "subject": "LEONARD J COWLEY 级海岸多任务巡逻舰",
+        "predicate": "装备舰型",
+        "object": "护卫舰"
+      },
+      {
+        "subject": "LEONARD J COWLEY 级海岸多任务巡逻舰",
+        "predicate": "装备舰型",
+        "object": "巡逻舰"
+      }
+    ]
+  }
+}

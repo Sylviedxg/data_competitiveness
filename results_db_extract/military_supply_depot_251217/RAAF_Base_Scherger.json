@@ -1,0 +1,103 @@
+{
+  "dealStatus": 1,
+  "task_id": "c5fd764a-e08b-49b9-a126-7121586c0754",
+  "text_id": "RAAF_Base_Scherger",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "澳大利亚皇家空军谢尔格基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "df0d49d025f13da2df2cd0064b349a9b",
+            "Name": "澳大利亚皇家空军谢尔格基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "军事机场",
+              "所有者": "澳大利亚国防部(Department of Defence)",
+              "运营方": "澳大利亚皇家空军(Royal Australian Air Force)",
+              "地理位置": "澳大利亚昆士兰州的韦帕(Weipa)附近",
+              "数据来源": "military_supply_depot_251217/RAAF_Base_Scherger"
+            }
+          }
+        ]
+      },
+      {
+        "name": "澳大利亚皇家空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "f5db0c6d7b4c288d10da54c3cdfebe7b",
+            "Name": "澳大利亚皇家空军",
+            "ServiceBranch": "空军",
+            "Country": "澳大利亚",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/RAAF_Base_Scherger"
+            }
+          }
+        ]
+      },
+      {
+        "name": "KC-130J运输机",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "4e478a281cb627e6f539057b51c6f746",
+            "Name": "KC-130J运输机",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "洛克希德·马丁公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/RAAF_Base_Scherger"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "澳大利亚皇家空军谢尔格基地",
+        "predicate": "隶属",
+        "object": "澳大利亚国防部"
+      },
+      {
+        "subject": "澳大利亚皇家空军谢尔格基地",
+        "predicate": "运营方",
+        "object": "澳大利亚皇家空军"
+      },
+      {
+        "subject": "KC-130J运输机",
+        "predicate": "驻扎",
+        "object": "澳大利亚皇家空军谢尔格基地"
+      }
+    ]
+  }
+}

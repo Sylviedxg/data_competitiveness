@@ -1,0 +1,182 @@
+{
+  "dealStatus": 1,
+  "task_id": "d32ae6d8-df4a-4dae-b8aa-c4295a46d33b",
+  "text_id": "Landing_Zone_Leslie",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "莱斯利着陆区",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "8ad5ab870b253abd53531d0a3f037bf6",
+            "Name": "莱斯利着陆区",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "陆军基地",
+              "位置": "位于越南中部的昆南省海安市西南部的昆斯河谷",
+              "建设时间": "1967年",
+              "投入使用时间": "1967年",
+              "数据来源": "military_supply_depot_251217/Landing_Zone_Leslie"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军第1骑兵师第3旅",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "e49b0b996b9edc5cf02eaf521dedba51",
+            "Name": "美国陆军第1骑兵师第3旅",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Landing_Zone_Leslie"
+            }
+          }
+        ]
+      },
+      {
+        "name": "越南共和国军队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "51b4f11071afa826e6e2e908662ad74d",
+            "Name": "越南共和国军队",
+            "ServiceBranch": "",
+            "Country": "越南",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Landing_Zone_Leslie"
+            }
+          }
+        ]
+      },
+      {
+        "name": "越南人民军第2师第3团",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "952d2abd155c31be473d69e8687b7578",
+            "Name": "越南人民军第2师第3团",
+            "ServiceBranch": "",
+            "Country": "越南",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Landing_Zone_Leslie"
+            }
+          }
+        ]
+      },
+      {
+        "name": "越南战争",
+        "type": "事件",
+        "attributes": [
+          {
+            "ID": "2d97addfbf6fdb59850243577f3e3927",
+            "Name": "越南战争",
+            "event_name": "越南战争",
+            "event_type": "战争",
+            "occurrence_time": "1968年1月3日",
+            "location": "昆斯河谷",
+            "initiator": "越南人民军",
+            "participant": "美国陆军第1骑兵师第3旅, 越南共和国军队",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Landing_Zone_Leslie"
+            }
+          }
+        ]
+      },
+      {
+        "name": "罗斯火力基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "c122190226ca24fb3f5e9765379fbe7c",
+            "Name": "罗斯火力基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "位置": "昆斯河谷",
+              "数据来源": "military_supply_depot_251217/Landing_Zone_Leslie"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "莱斯利着陆区",
+        "predicate": "驻扎",
+        "object": "美国陆军第1骑兵师第3旅"
+      },
+      {
+        "subject": "莱斯利着陆区",
+        "predicate": "驻扎",
+        "object": "越南共和国军队"
+      },
+      {
+        "subject": "越南人民军第2师第3团",
+        "predicate": "打击",
+        "object": "莱斯利着陆区"
+      },
+      {
+        "subject": "越南人民军第2师第3团",
+        "predicate": "打击",
+        "object": "罗斯火力基地"
+      },
+      {
+        "subject": "越南战争",
+        "predicate": "发生于",
+        "object": "莱斯利着陆区"
+      },
+      {
+        "subject": "越南战争",
+        "predicate": "发生于",
+        "object": "罗斯火力基地"
+      }
+    ]
+  }
+}

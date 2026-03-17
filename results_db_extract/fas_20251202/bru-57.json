@@ -1,0 +1,154 @@
+{
+  "dealStatus": 1,
+  "task_id": "6959f4d2-01a9-47f8-bb09-6f007fe5d2e1",
+  "text_id": "bru-57",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "BRU55A",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "bd235857cbeaba9e07055567b2d22949",
+            "Name": "BRU55A",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "EMD公司",
+            "length": "70英寸(约177.8厘米)",
+            "weight": "240磅(约109公斤)",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/bru-57"
+            }
+          }
+        ]
+      },
+      {
+        "name": "BRU57A",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "0201c3d0b04d8f7631aec3533939976c",
+            "Name": "BRU57A",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "EMD公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/bru-57"
+            }
+          }
+        ]
+      },
+      {
+        "name": "EMD公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "2290dc53157a516a4479910570fd270c",
+            "Name": "EMD公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "武器装备研发与制造",
+            "KeyProducts": "BRU55A、BRU57A多挂载智能炸弹架",
+            "MajorCustomers": "美国空军、美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/bru-57"
+            }
+          }
+        ]
+      },
+      {
+        "name": "F-16战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "5c6471ef2e9d819136b2e3930c0dca6e",
+            "Name": "F-16战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "美国",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/bru-57"
+            }
+          }
+        ]
+      },
+      {
+        "name": "FA-18战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "d7534c2d7fb67c9402906e9fdd04779c",
+            "Name": "FA-18战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "美国",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/bru-57"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "BRU55A",
+        "predicate": "使用",
+        "object": "FA-18战斗机"
+      },
+      {
+        "subject": "BRU57A",
+        "predicate": "使用",
+        "object": "F-16战斗机"
+      },
+      {
+        "subject": "EMD公司",
+        "predicate": "制造",
+        "object": "BRU55A"
+      },
+      {
+        "subject": "EMD公司",
+        "predicate": "制造",
+        "object": "BRU57A"
+      }
+    ]
+  },
+  "error_msg": ""
+}

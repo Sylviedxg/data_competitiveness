@@ -1,0 +1,101 @@
+{
+  "dealStatus": 1,
+  "task_id": "4f842eb8-5647-4fbe-87f2-b145c747f3c3",
+  "text_id": "karte080_LIROD",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "LIROD",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "61f51058e9a30aa1605476b68a172062",
+            "Name": "LIROD",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "Hollandse Signaalapparaten BV (SIGNAAL)",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "35 GHz(K波段)",
+            "Range": "24 公里",
+            "Altitude": "",
+            "Diameter": "高度1米宽度0.4米",
+            "Azimuth": "较宽的方位角波束",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "100 W",
+            "AveragePower": "100 W",
+            "RPM": "",
+            "Platform": "",
+            "Time": "1981年起开始生产",
+            "Status": "1991年后进行了重大升级,推出了Mk 2版本,目前该版本由泰雷兹(Thales)公司负责生产",
+            "image_url": "picimg078001s.jpg",
+            "ExtendInfo": {
+              "技术规格": "- 脉冲重复频率(PRF): 6 kHz\n- 脉冲宽度: 0.4 s 或 16 s\n- 探测距离: 24 公里\n- 波束宽度: 1.5 或 0.55",
+              "描述": "LIROD属于K波段的雷达光电火控与监视系统,具备出色的隐身目标探测能力,适用于舰船防御及沿海环境中的作战任务。其天线阵列采用椭圆形抛物面结构(高度1米宽度0.4米),采用单脉冲技术;这种设计不仅能够实现高精度的低空目标探测(得益于狭窄的仰角波束),同时凭借较宽的方位角波束便于目标锁定。发射器采用行波管(Traveling Wave Tube)类型。",
+              "数据来源": "radartutorial/karte080_LIROD"
+            }
+          }
+        ]
+      },
+      {
+        "name": "泰雷兹",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "6a1d6607f1fb41e21d713c625f21e2d1",
+            "Name": "泰雷兹",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "雷达系统生产",
+            "KeyProducts": "LIROD Mk 2",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "泰雷兹",
+              "数据来源": "radartutorial/karte080_LIROD"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Hollandse Signaalapparaten BV (SIGNAAL)",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "2d1e1ae7342110bb916fe283f1598ad1",
+            "Name": "Hollandse Signaalapparaten BV (SIGNAAL)",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "LIROD",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Hollandse Signaalapparaten BV (SIGNAAL)",
+              "数据来源": "radartutorial/karte080_LIROD"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "LIROD",
+        "predicate": "制造",
+        "object": "Hollandse Signaalapparaten BV (SIGNAAL)"
+      },
+      {
+        "subject": "LIROD Mk 2",
+        "predicate": "制造",
+        "object": "泰雷兹"
+      }
+    ]
+  }
+}

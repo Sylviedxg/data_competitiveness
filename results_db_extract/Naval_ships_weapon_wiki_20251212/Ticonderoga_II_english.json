@@ -1,0 +1,169 @@
+{
+  "dealStatus": 1,
+  "task_id": "8524516c-f3cf-49fc-ae88-bf8c67d6e059",
+  "text_id": "Ticonderoga_II_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "LCI(L)1085",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "c30d26245d6859732ebba57c5b33cfbb",
+            "Name": "LCI(L)1085",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "158英尺5.5英寸(48.298米)",
+            "width": "23英尺3英寸(7.09米)",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "Lake George Steamboat Company",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "建造者": "Defoe Shipbuilding Company",
+              "建造地点": "密歇根州贝城",
+              "服役时间": "1944年8月26日",
+              "退役时间": "1947年",
+              "最终命运": "1947年被拆解",
+              "类别": "LCI(L)351级大型登陆艇",
+              "排水量": "246吨(空载), 264吨(装载货物时), 419吨(满载时)",
+              "动力系统": "2套通用汽车(General Motors)制造的柴油发动机,每套发动机配备1个驱动轴;总功率为1,600马力;螺旋桨采用双变量螺距设计",
+              "最大航速": "16节(30公里/小时)",
+              "续航程": "在满载状态下,以12节的速度行驶时可航行4,000英里;在15节的速度下,可航行500英里(燃料量为110吨)",
+              "载货能力": "75吨",
+              "人员编制": "军官:6名, 士兵:182名",
+              "武器装备": "5门20毫米奥利康(Oerlikon 20毫米)高射炮, 2挺.50口径勃朗宁机枪",
+              "防护措施": "炮塔指挥塔及驾驶室均配备了塑料防弹材料",
+              "用途": "客运船",
+              "运营地点": "纽约州的Lake George湖",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Ticonderoga_II_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Ticonderoga (II)",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "c60cb3202325fa8171a15aeca79d3848",
+            "Name": "Ticonderoga (II)",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "Lake George Steamboat Company",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类别": "LCI(L)351级大型登陆艇",
+              "建造时间": "第二次世界大战期间",
+              "运营地点": "纽约州的Lake George湖",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Ticonderoga_II_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Defoe Shipbuilding Company",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "bbb78a9e430835c5b0a4ad7b07e40d1b",
+            "Name": "Defoe Shipbuilding Company",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "舰船建造",
+            "KeyProducts": "LCI(L)1085",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Ticonderoga_II_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Lake George Steamboat Company",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "2c7369d81e589f962323343e47ab713a",
+            "Name": "Lake George Steamboat Company",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "客运船运营",
+            "KeyProducts": "Ticonderoga (II)",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Ticonderoga_II_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "LCI(L)1085",
+        "predicate": "制造",
+        "object": "Defoe Shipbuilding Company"
+      },
+      {
+        "subject": "LCI(L)1085",
+        "predicate": "位于",
+        "object": "密歇根州贝城"
+      },
+      {
+        "subject": "Ticonderoga (II)",
+        "predicate": "所有者",
+        "object": "Lake George Steamboat Company"
+      },
+      {
+        "subject": "Ticonderoga (II)",
+        "predicate": "位于",
+        "object": "纽约州的Lake George湖"
+      }
+    ]
+  }
+}

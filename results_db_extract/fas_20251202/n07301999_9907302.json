@@ -1,0 +1,143 @@
+{
+  "dealStatus": 1,
+  "task_id": "d68a0c2b-7bb8-42ac-90c9-e8b011c848fe",
+  "text_id": "n07301999_9907302",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "F22战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "e44cbac0c998b2dac8dc22f97e4624f0",
+            "Name": "F22战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造国家": "美国",
+              "制造商": "美国国防部",
+              "数据来源": "fas_20251202/n07301999_9907302"
+            }
+          }
+        ]
+      },
+      {
+        "name": "F15C鹰式战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "233a2ebe1082a5551ccecf59ffd7b7e9",
+            "Name": "F15C鹰式战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造国家": "美国",
+              "数据来源": "fas_20251202/n07301999_9907302"
+            }
+          }
+        ]
+      },
+      {
+        "name": "特伦特洛特",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "fe3ab45455d1690be500ec6cef39f629",
+            "Name": "特伦特洛特",
+            "FullName": "特伦特洛特",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "美国",
+            "BirthPlace": "",
+            "CurrentPosition": "参议院多数党领袖",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/n07301999_9907302"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "69eda374821d6fd820fb99ee26bd1448",
+            "Name": "美国",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/n07301999_9907302"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "美国国防部",
+        "predicate": "制造",
+        "object": "F22战斗机"
+      },
+      {
+        "subject": "参谋长联席会议",
+        "predicate": "使用",
+        "object": "F22战斗机"
+      },
+      {
+        "subject": "F22战斗机",
+        "predicate": "替代",
+        "object": "F15C鹰式战斗机"
+      },
+      {
+        "subject": "美国国防部",
+        "predicate": "敦促",
+        "object": "国会"
+      },
+      {
+        "subject": "参谋长联席会议",
+        "predicate": "撰写",
+        "object": "信件"
+      }
+    ]
+  },
+  "error_msg": ""
+}

@@ -1,0 +1,153 @@
+{
+  "dealStatus": 1,
+  "task_id": "d14f8951-a407-4835-a528-383672f2e83a",
+  "text_id": "karte007_Borap",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Borap",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "96def5355afc62914827f0b320b591f1",
+            "Name": "Borap",
+            "Model": "KRTP96M4",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "VTO Brno (现隶属于 VV 集团)",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "Peak Power",
+            "AveragePower": "Average Power",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "s.svg",
+            "ExtendInfo": {
+              "探测范围": "400 公里",
+              "工作频率": "118 GHz(标准配置)/ 0.140 GHz(可选配置)",
+              "部署方式": "由至少两个接收站(SRS4M)和一个评估站组成",
+              "接收站间距": "20 至 70 公里",
+              "天线尺寸": "1.853 米",
+              "桅杆高度": "7 米",
+              "移动版本组成": "三至四辆中型卡车(Tatra T815 型)及两辆半挂车",
+              "应用": "电子情报收集(ELINT)",
+              "目标数量": "200 个",
+              "方向精度": "0.2 至 0.4 度",
+              "参考资料": "James D. Taylor: Ultrawideband Radar 应用与设计(Applications and Design),CRC出版社,2012年出版,ISBN:978-1-4200-8986-8,第421页",
+              "资料来源": "制造商宣传手册,制造商官方网站,出版商:Christian Wolff YouTube频道",
+              "数据来源": "radartutorial/karte007_Borap"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SRS4M",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "b8c05c52bd060004756d2866c6e4430b",
+            "Name": "SRS4M",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "picimg02200701s.jpg",
+            "ExtendInfo": {
+              "部署单位": "捷克陆军第53侦察与电子战团(53rd Reconnaissance and Electronic Warfare Regiment)",
+              "接收站类型": "被动式接收站",
+              "工作频率": "118 GHz(标准配置)/ 0.140 GHz(可选配置)",
+              "覆盖范围": "约 120 度扇区",
+              "数据来源": "radartutorial/karte007_Borap"
+            }
+          }
+        ]
+      },
+      {
+        "name": "捷克陆军第53侦察与电子战团",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "326090af87db069964ab83499255c771",
+            "Name": "捷克陆军第53侦察与电子战团",
+            "ServiceBranch": "陆军",
+            "Country": "捷克",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte007_Borap"
+            }
+          }
+        ]
+      },
+      {
+        "name": "VTO Brno",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "97cadcfdc41152af569652833ceac045",
+            "Name": "VTO Brno",
+            "Country": "捷克",
+            "FoundedYear": "",
+            "BusinessScope": "军事研究",
+            "KeyProducts": "SRS4M 接收站",
+            "MajorCustomers": "捷克陆军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte007_Borap"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Borap",
+        "predicate": "驻扎",
+        "object": "捷克陆军第53侦察与电子战团"
+      },
+      {
+        "subject": "Borap",
+        "predicate": "制造",
+        "object": "VTO Brno"
+      },
+      {
+        "subject": "SRS4M",
+        "predicate": "驻扎",
+        "object": "捷克陆军第53侦察与电子战团"
+      },
+      {
+        "subject": "VTO Brno",
+        "predicate": "制造",
+        "object": "SRS4M"
+      }
+    ]
+  }
+}

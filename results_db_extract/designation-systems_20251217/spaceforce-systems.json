@@ -1,0 +1,113 @@
+{
+  "dealStatus": 1,
+  "task_id": "8a21c4b2-1029-47df-a016-528793125c82",
+  "text_id": "spaceforce-systems",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "BAE Systems",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "7f0e51ed352bad1451caebdff9f36feb",
+            "Name": "BAE Systems",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "微波天气监测系统",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "BAE Systems",
+              "备注": "开发了气象观测系统ML1",
+              "数据来源": "designation-systems_20251217/spaceforce-systems"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ML1",
+        "type": "卫星",
+        "attributes": [
+          {
+            "ID": "091c332ecfaab39e86c83af58bb540aa",
+            "Name": "ML1",
+            "acquire_time": "",
+            "satellite_no": "",
+            "intl_code": "",
+            "e_name": "",
+            "satellite_altname": "",
+            "type_code": "",
+            "type_name": "",
+            "usage_code": "",
+            "usage_name": "",
+            "constellation": "",
+            "country_code": "",
+            "country_name": "美国",
+            "object_type_code": "",
+            "object_type_name": "",
+            "object_status_code": "",
+            "object_status_name": "",
+            "classification": "",
+            "owner_code": "",
+            "owner_name": "",
+            "dry_mass": "",
+            "total_mass": "",
+            "length": "",
+            "diamet": "",
+            "span": "",
+            "shape": "",
+            "rcs_size": "",
+            "launch_date": "",
+            "lauch_site_code": "",
+            "lauch_site_name": "",
+            "decay_date": "",
+            "period": "",
+            "inclination": "",
+            "apogee": "",
+            "perigee": "",
+            "sat_desc": "微波天气监测系统",
+            "vehicle": "",
+            "application": "",
+            "operator": "",
+            "contractors": "",
+            "equipment": "",
+            "configuration": "",
+            "propulsion": "",
+            "sat_power": "",
+            "lifetime": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "ML1",
+              "类别名称": "气象观测系统",
+              "制造商": "BAE Systems",
+              "数据来源": "designation-systems_20251217/spaceforce-systems"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "BAE Systems",
+        "predicate": "制造",
+        "object": "ML1"
+      },
+      {
+        "subject": "ML1",
+        "predicate": "隶属",
+        "object": "气象观测系统"
+      },
+      {
+        "subject": "SPFI 16403",
+        "predicate": "规定",
+        "object": "美国太空军武器系统命名规则"
+      }
+    ]
+  }
+}

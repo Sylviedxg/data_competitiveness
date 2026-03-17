@@ -1,0 +1,170 @@
+{
+  "dealStatus": 1,
+  "task_id": "c7bf4ade-317b-4bbe-bdfe-e962899a8475",
+  "text_id": "karte001_ANAPG65",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANAPG65GY",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "2fa4bbb8712d42c40e5b195632d45f82",
+            "Name": "ANAPG65GY",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "德国DASA公司",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "X波段",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "Peak Power",
+            "AveragePower": "Average Power",
+            "RPM": "",
+            "Platform": "德国 Phantom F4F 战斗机",
+            "Time": "",
+            "Status": "",
+            "image_url": "logoshughes.png",
+            "ExtendInfo": {
+              "探测范围": "Instrumented Range",
+              "距离分辨率": "Range Resolution",
+              "精度": "Accuracy",
+              "天线旋转速度": "Antenna Rotation Speed",
+              "作用": "火控系统及AMRAAM导弹的制导任务",
+              "核心组件": "接收器, 发射器, 雷达数据处理器, 雷达信号处理器, 冷却单元",
+              "数据来源": "radartutorial/karte001_ANAPG65"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国 Phantom F4F 战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "2de493007402f147dcebcff5618a5e46",
+            "Name": "德国 Phantom F4F 战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "德国版Phantom F4F战斗机",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载": "ANAPG65GY雷达",
+              "数据来源": "radartutorial/karte001_ANAPG65"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国休斯飞机公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "7dd230b4efc938028fa2405fdb1f1a5a",
+            "Name": "美国休斯飞机公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "ANAPG65GY雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "美国休斯飞机公司",
+              "数据来源": "radartutorial/karte001_ANAPG65"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国DASA公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "0f297138da6d5658cf0d566bb82a59b5",
+            "Name": "德国DASA公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "ANAPG65GY雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "德国DASA公司",
+              "数据来源": "radartutorial/karte001_ANAPG65"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "e72a6cbd37262e096813cee8d34aef36",
+            "Name": "Christian Wolff",
+            "FullName": "Christian Wolff",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "作者",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte001_ANAPG65"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANAPG65GY",
+        "predicate": "使用",
+        "object": "德国 Phantom F4F 战斗机"
+      },
+      {
+        "subject": "美国休斯飞机公司",
+        "predicate": "制造",
+        "object": "ANAPG65GY"
+      },
+      {
+        "subject": "德国DASA公司",
+        "predicate": "制造",
+        "object": "ANAPG65GY"
+      },
+      {
+        "subject": "德国 Phantom F4F 战斗机",
+        "predicate": "使用",
+        "object": "ANAPG65GY"
+      }
+    ]
+  }
+}

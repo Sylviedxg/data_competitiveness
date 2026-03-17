@@ -1,0 +1,134 @@
+{
+  "dealStatus": 1,
+  "task_id": "b5c9c1cd-4e2c-4f3a-bec4-3b1aad957243",
+  "text_id": "ZIS-6_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ZIS6",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "b57e763d2904a15ca0e229b1f05ae88e",
+            "Name": "ZIS6",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "ZiL",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "生产时间": "1933-1941年",
+              "组装地点": "俄罗斯(莫斯科工厂)",
+              "车辆类型": "通用卡车",
+              "动力系统": "前置发动机,配备6缸发动机(ZIS5型号),输出功率为54千瓦(73马力)",
+              "传动系统": "4速手动变速箱,带2个分动箱",
+              "轴距": "3,360毫米(132.3英寸)",
+              "车身高度": "2,160毫米(85.0英寸)",
+              "整备质量": "4,230千克(9,326磅)",
+              "后续车型": "ZIS151",
+              "载重能力": "4吨",
+              "主要用途": "移动式雷达站无线电维修设备运输车,部队运输工具,火炮牵引车",
+              "应用实例": "搭载Katyusha火箭发射器的ZIS6车型(1938年科雷马公路建设项目)",
+              "现存情况": "如今仅存极少数ZIS6卡车;其中部分车辆被改装用于搭载37毫米自动防空炮(M1939型)",
+              "技术规格": "基于ZIS5车型设计",
+              "发动机参数": "缸径行程:101.6毫米 114.3毫米",
+              "轮胎规格": "860毫米 180毫米",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/ZIS-6_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Katyusha火箭发射器",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "40d14b0ec09cdfa0de7682c731dfc416",
+            "Name": "Katyusha火箭发射器",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "应用实例": "搭载于ZIS6车型",
+              "昵称": "斯大林的organ",
+              "后续平台": "美国生产的Studebaker车型",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/ZIS-6_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "M1939型自动防空炮",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "5448cf7112a21b6e794b117fb76cfe0a",
+            "Name": "M1939型自动防空炮",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "应用实例": "被改装用于搭载于ZIS6车型",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/ZIS-6_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ZiL工厂",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "908e1511f1936a28744d4dc634297b80",
+            "Name": "ZiL工厂",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "ZiL",
+              "组装地点": "俄罗斯(莫斯科工厂)",
+              "生产时间": "1933-1941年",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/ZIS-6_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ZIS6",
+        "predicate": "使用",
+        "object": "Katyusha火箭发射器"
+      },
+      {
+        "subject": "ZIS6",
+        "predicate": "使用",
+        "object": "M1939型自动防空炮"
+      },
+      {
+        "subject": "ZiL工厂",
+        "predicate": "制造",
+        "object": "ZIS6"
+      }
+    ]
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "dealStatus": 1,
+  "task_id": "fbd3181e-1cf6-411e-a299-45a1170163b9",
+  "text_id": "hystrike",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "HyStrike",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "e21e75a7648b414b5dcec7f28514626a",
+            "Name": "HyStrike",
+            "c_name": "高速打击导弹",
+            "e_name": "Fast Hawk",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "波音公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "速度": "超过4马赫",
+              "有效载荷": "700磅",
+              "射程": "700海里",
+              "最大打击深度": "12米",
+              "飞行原理": "通过可弯曲的弹体结构实现方向控制",
+              "技术特点": "无翼设计;弹体可弯曲;固定几何形状的环形进气口;滑出式助推冲压发动机",
+              "生存能力": "抗打击抗干扰能力",
+              "发射平台": "空中、水面或水下平台",
+              "合同金额": "800万美元",
+              "合同时间": "1997年3月25日",
+              "合同周期": "36个月",
+              "项目支持": "美国海军研究办公室",
+              "项目名称": "高超音速武器技术(HWT)、低成本导弹(LCM)",
+              "合作机构": "海军航空战中心(China Lake)",
+              "材料挑战": "高温问题(气动热效应),导弹表面温度可达约649摄氏度",
+              "材料需求": "新型钛合金和因科镍合金",
+              "数据来源": "fas_20251202/hystrike"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波音公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "ee3233f6ba56e386d4e2816f33c08be9",
+            "Name": "波音公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "导弹系统开发",
+            "KeyProducts": "Fast Hawk",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/hystrike"
+            }
+          }
+        ]
+      },
+      {
+        "name": "海军航空战中心(China Lake)",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "6a9623acc183e6e573f5ee87e561de15",
+            "Name": "海军航空战中心(China Lake)",
+            "Location": "加利福尼亚州China Lake",
+            "Description": "与波音公司合作开展Fast Hawk项目",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/hystrike"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "HyStrike",
+        "predicate": "制造",
+        "object": "波音公司"
+      },
+      {
+        "subject": "HyStrike",
+        "predicate": "支援",
+        "object": "美国海军研究办公室"
+      },
+      {
+        "subject": "波音公司",
+        "predicate": "协同",
+        "object": "海军航空战中心(China Lake)"
+      }
+    ]
+  },
+  "error_msg": ""
+}

@@ -1,0 +1,95 @@
+{
+  "dealStatus": 1,
+  "task_id": "fcb9b896-acb1-4485-a17c-715e14622e67",
+  "text_id": "Victoria_Barracks_Portsmouth",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "维多利亚军营",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "faec1fbb33629180a9e512a74fd4f1b1",
+            "Name": "维多利亚军营",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "军营",
+              "位置": "汉普郡境内",
+              "建造时间": "1886年",
+              "用途": "作为步兵部队的驻扎地,使用时间为1886年至1967年",
+              "历史背景": "该军营的建设始于1880年,由囚犯劳工完成。其设计初衷是为一个步兵团提供住宿设施。军营位于旧朴茨茅斯(Old Portsmouth)的南侧,地处当时的旧防御工事(Fortifications of Portsmouth)之外(这些防御工事后来被拆除)。军营由两排长条形建筑组成,两端通过拱廊(Arcade)相连,形成一个狭窄的四合院;西南侧还设有军官宿舍和餐厅。这座建筑群具有独特的风格既非传统英式建筑风格,又充满浪漫主义色彩(例如中央的钟楼锥形塔楼中的楼梯,以及位于后方类似大会堂风格的台球室)",
+              "战争影响": "第二次世界大战期间,军官宿舍的中央塔楼遭到炸弹袭击并严重受损;附近的警卫室也受到破坏,随后得以重建。战后,该军营被英国皇家海军(Royal Navy)接管,并作为新兵训练基地使用了七年。1967年,所有建筑被拆除,原址被开发为住宅区,现名为彭布罗克公园(Pembroke Park)",
+              "数据来源": "military_supply_depot_251217/Victoria_Barracks_Portsmouth"
+            }
+          }
+        ]
+      },
+      {
+        "name": "南兰开夏团",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "aa31fa291452f0250c0ee5bc74e9e869",
+            "Name": "南兰开夏团",
+            "ServiceBranch": "步兵团",
+            "Country": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Victoria_Barracks_Portsmouth"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国皇家海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "a36b7a154bc4ce8e6f8a160a6b89c2b7",
+            "Name": "英国皇家海军",
+            "ServiceBranch": "",
+            "Country": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Victoria_Barracks_Portsmouth"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "维多利亚军营",
+        "predicate": "驻扎",
+        "object": "南兰开夏团"
+      },
+      {
+        "subject": "维多利亚军营",
+        "predicate": "隶属",
+        "object": "英国皇家海军"
+      }
+    ]
+  }
+}

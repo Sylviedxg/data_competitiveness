@@ -1,0 +1,105 @@
+{
+  "dealStatus": 1,
+  "task_id": "9a14773c-d081-4791-9c2d-888a31fe49ec",
+  "text_id": "n-12",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Space Data PWN12 Super Loki ROBIN PWN12A",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "6db4d4f39be71bc50c102ffdd0344cc8",
+            "Name": "Space Data PWN12 Super Loki ROBIN PWN12A",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "总长度(含助推器):3.15米(10英尺4.5英寸);火箭主体部分长度:1.11米(43.7英寸)",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "推进系统": "使用Aero Dyne SR110AD1型固体燃料火箭发动机,推力为25千牛顿(5,520磅力),燃烧时间为2.1秒",
+              "最大飞行高度": "115公里(70英里/38,000英尺)",
+              "备注": "与那些仅配备简单遥测设备的和探空火箭不同,PWN12A需要依赖高精度雷达才能获取精确的气温数据。不过,PWN12A的最大飞行高度及温度测量范围确实优于其他同类探测器。这类火箭(也被称为Super Loki Inflatable Sphere)至少在2000年之前仍被NASA及军方机构广泛用于高海拔地区的大气观测任务。",
+              "数据来源": "designation-systems_20251217/n-12"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ROBIN",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "d3fc73a0b600c3b70519caa0bc614b0b",
+            "Name": "ROBIN",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "当火箭达到约115公里(70英里)的最高点时,会释放出一个由ML568AM金属薄膜制成的气球;该气球充气后的直径可达1米(3.3英尺),内部压力约为12毫巴。在气球缓慢返回地球的过程中,地面上的高精度雷达(例如ANFPS10)会对其进行实时跟踪。当气球下降到大约30公里(18英里)的高度时,由于外部气压的作用,气球会逐渐破裂。通过测量气球的质量和体积,可以利用雷达数据来计算大气参数(如风速风向及空气密度),进而推算出大气压强和温度。",
+              "数据来源": "designation-systems_20251217/n-12"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ANFPS10",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "736b1f1074920c6f5d1a48daba2c885e",
+            "Name": "ANFPS10",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "地面上的高精度雷达(例如ANFPS10)会对其进行实时跟踪。",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/n-12"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Space Data PWN12 Super Loki ROBIN PWN12A",
+        "predicate": "使用",
+        "object": "ROBIN"
+      },
+      {
+        "subject": "ANFPS10",
+        "predicate": "跟踪",
+        "object": "ROBIN"
+      }
+    ]
+  }
+}

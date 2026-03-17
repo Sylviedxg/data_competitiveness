@@ -1,0 +1,92 @@
+{
+  "dealStatus": 1,
+  "task_id": "e84b73ae-7791-46d1-b345-4629b3abcdba",
+  "text_id": "Apache_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Apache",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "b592c36c8584e28088f6a4a96369b1cd",
+            "Name": "Apache",
+            "c_name": "",
+            "e_name": "",
+            "category": "空射型反跑道巡航导弹",
+            "origin_country": "法国",
+            "manufacturer": "MBDA公司",
+            "length": "2.85米",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "弹头": "每枚弹头包含10枚Kriss反跑道子弹药,总重量为50公斤",
+              "发动机": "涡轮喷气发动机",
+              "最大飞行速度": "1000公里/小时",
+              "导航系统": "GPS与惯性导航(GPS-INS)结合",
+              "发射平台": "Mirage 2000Rafale战斗机",
+              "数据来源": "weapon_other_wiki_20251214/Apache_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SCALP EG",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "6eacd9bb47a90ee5cfd11d5d2448cbe0",
+            "Name": "SCALP EG",
+            "c_name": "",
+            "e_name": "",
+            "category": "基于Apache开发的衍生型号",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "弹头": "一枚高穿透力弹头",
+              "数据来源": "weapon_other_wiki_20251214/Apache_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MBDA公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "c454ee765cd64afb86d50354781255a8",
+            "Name": "MBDA公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "研制导弹",
+            "KeyProducts": "Apache导弹",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Apache_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Apache",
+        "predicate": "制造",
+        "object": "MBDA公司"
+      },
+      {
+        "subject": "SCALP EG",
+        "predicate": "基于",
+        "object": "Apache"
+      }
+    ]
+  },
+  "error_msg": ""
+}

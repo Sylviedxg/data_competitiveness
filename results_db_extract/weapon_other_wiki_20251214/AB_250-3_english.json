@@ -1,0 +1,82 @@
+{
+  "dealStatus": 1,
+  "task_id": "5cdefe2a-cd54-48f5-8b40-d08fa2b6e756",
+  "text_id": "AB_250-3_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AB 2503",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "e5b9675aadcbd9e26c4129589b2c4d33",
+            "Name": "AB 2503",
+            "c_name": "",
+            "e_name": "",
+            "category": "集束炸弹",
+            "origin_country": "纳粹德国",
+            "manufacturer": "",
+            "length": "1.63米(5英尺4英寸)",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "质量": "250公斤(550磅)",
+              "直径": "38厘米(1英尺3英寸)",
+              "弹头": "内置108枚SD 2型反人员炸弹",
+              "外壳材质": "低碳钢板",
+              "结构": "蚌壳式结构",
+              "尾部特征": "装有六片尾翼,每片尾翼之间通过铆接件连接",
+              "引信装置位置": "弹头的头部",
+              "外观特征": "外壳呈深绿色,尾部带有两条红色条纹",
+              "数据来源": "weapon_other_wiki_20251214/AB_250-3_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SD 2型反人员炸弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "0219f0552f0a9fef03841e576db6cb6a",
+            "Name": "SD 2型反人员炸弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "反人员炸弹",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数量": "108枚",
+              "状态": "关闭状态(引信未激活),打开状态(引信已激活,尾部尾翼已展开)",
+              "数据来源": "weapon_other_wiki_20251214/AB_250-3_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AB 2503",
+        "predicate": "搭载",
+        "object": "SD 2型反人员炸弹"
+      },
+      {
+        "subject": "AB 2503",
+        "predicate": "使用",
+        "object": "纳粹德国空军"
+      },
+      {
+        "subject": "AB 2503",
+        "predicate": "部署",
+        "object": "轰炸机"
+      }
+    ]
+  },
+  "error_msg": ""
+}

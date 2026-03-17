@@ -1,0 +1,118 @@
+{
+  "dealStatus": 1,
+  "task_id": "fd8fa32a-4329-431b-a354-180278b4cf70",
+  "text_id": "Bō-hiya_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Bo-hiya",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "af8d86d0e2e0de1661af440bd6ea187e",
+            "Name": "Bo-hiya",
+            "c_name": "",
+            "e_name": "",
+            "category": "火箭",
+            "origin_country": "日本",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "构造": "外形类似普通箭矢，拥有较大的尾翼木质箭杆和金属箭头",
+              "点火方式": "点燃缠绕在箭杆上的易燃防水绳索",
+              "发射方式": "通过大型火炮hiya-zutsu火绳枪或类似迫击炮的武器hiya-taihou发射",
+              "用途": "主要用于点燃敌舰",
+              "数据来源": "weapon_other_wiki_20251214/Bō-hiya_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "hiya-zutsu",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "8efab4eeb05b96b09ca13bd2e628aca3",
+            "Name": "hiya-zutsu",
+            "c_name": "",
+            "e_name": "",
+            "category": "火炮",
+            "origin_country": "日本",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "用途": "发射Bo-hiya火箭弹",
+              "数据来源": "weapon_other_wiki_20251214/Bō-hiya_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "hiya-taihou",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "6cdad8b4d7b9f39e086c7b4d77e732b8",
+            "Name": "hiya-taihou",
+            "c_name": "",
+            "e_name": "",
+            "category": "迫击炮",
+            "origin_country": "日本",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "用途": "发射Bo-hiya火箭弹",
+              "数据来源": "weapon_other_wiki_20251214/Bō-hiya_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Osprey Publishing",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "91f9397fcec80233270dc35c6a4597ab",
+            "Name": "Osprey Publishing",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "出版",
+            "KeyProducts": "相关军事历史书籍",
+            "MajorCustomers": "军事研究机构、历史爱好者",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Bō-hiya_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Bo-hiya",
+        "predicate": "发射",
+        "object": "hiya-zutsu"
+      },
+      {
+        "subject": "Bo-hiya",
+        "predicate": "发射",
+        "object": "hiya-taihou"
+      },
+      {
+        "subject": "Osprey Publishing",
+        "predicate": "出版",
+        "object": "Bo-hiya"
+      }
+    ]
+  },
+  "error_msg": ""
+}

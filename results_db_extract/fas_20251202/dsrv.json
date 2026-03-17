@@ -1,0 +1,141 @@
+{
+  "dealStatus": 1,
+  "task_id": "bb5486a9-d17b-4427-8fdf-658f15a29213",
+  "text_id": "dsrv",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Mystic(DSRV-1)",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "56091a8d9dcfaea7f8a6959b9a8ee430",
+            "Name": "Mystic(DSRV-1)",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "Mystic(DSRV-1)Avalon(DSRV-2)",
+              "作用": "营救被困在海底的潜艇船员",
+              "数据来源": "fas_20251202/dsrv"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Avalon(DSRV-2)",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "b67623eb859b289e338006a4578a4be0",
+            "Name": "Avalon(DSRV-2)",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "Mystic(DSRV-1)Avalon(DSRV-2)",
+              "作用": "营救被困在海底的潜艇船员",
+              "数据来源": "fas_20251202/dsrv"
+            }
+          }
+        ]
+      },
+      {
+        "name": "C-5型运输机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "c34f3915685d6e809710be38ce6cf0e0",
+            "Name": "C-5型运输机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "用途": "运输救援人员及专用设备",
+              "数据来源": "fas_20251202/dsrv"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Mystic(DSRV-1)",
+        "predicate": "驻扎",
+        "object": "母舰"
+      },
+      {
+        "subject": "Avalon(DSRV-2)",
+        "predicate": "驻扎",
+        "object": "母舰"
+      },
+      {
+        "subject": "C-5型运输机",
+        "predicate": "运输",
+        "object": "救援人员及专用设备"
+      }
+    ]
+  }
+}

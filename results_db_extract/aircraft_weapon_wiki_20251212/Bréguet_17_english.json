@@ -1,0 +1,103 @@
+{
+  "dealStatus": 1,
+  "task_id": "e0975790-1ea7-46ec-91c7-3f75e2b0ffd2",
+  "text_id": "Bréguet_17_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "布雷盖17",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "0d66113cf73554209d276639a06100f7",
+            "Name": "布雷盖17",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "重型战斗机",
+              "制造商": "布雷盖航空",
+              "主要使用者": "法国陆军",
+              "生产数量": "约100架",
+              "长度": "8.10米",
+              "翼展": "14.28米",
+              "高度": "3.42米",
+              "翼面积": "43.3平方米",
+              "重量": "1,840千克",
+              "动力系统": "1台雷诺12K1发动机(输出功率336千瓦/450马力)",
+              "最大速度": "218公里/小时(135英里/小时)",
+              "实用升限": "7,500米",
+              "爬升率": "5.8米/秒",
+              "武器配置": "2挺固定式前射7.7毫米维克斯机枪, 2挺可旋转式后射7.7毫米刘易斯机枪(安装在后座舱内), 1挺可旋转式下射7.7毫米刘易斯机枪(通过后座舱的活门进行操作)",
+              "机组人员": "2人(飞行员和机枪手)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Bréguet_17_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "布雷盖航空",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "0016550728a95ba6a36651f238f34406",
+            "Name": "布雷盖航空",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "航空器制造",
+            "KeyProducts": "布雷盖17",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Bréguet_17_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "法国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "7261958daeae26cc3b6c23d7f63ca0b7",
+            "Name": "法国陆军",
+            "ServiceBranch": "陆军",
+            "Country": "法国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Bréguet_17_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "布雷盖17",
+        "predicate": "制造",
+        "object": "布雷盖航空"
+      },
+      {
+        "subject": "布雷盖17",
+        "predicate": "使用",
+        "object": "法国陆军"
+      }
+    ]
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "dealStatus": 1,
+  "task_id": "592b385e-04d9-4a87-a966-043b58acd258",
+  "text_id": "Fokker_S.I_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "福克 S.I",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "7439f3ff01e3e1f10d00b383454f082b",
+            "Name": "福克 S.I",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "初级教练机",
+              "制造商": "福克(Fokker)",
+              "设计师": "莱因霍尔德普拉茨(Reinhold Platz)",
+              "主要使用者": "苏联空军(Soviet Air Force),美国陆军航空队(United States Army Air Service)",
+              "生产数量": "3架(外加1架原型机)",
+              "长度": "8.91米",
+              "翼展": "12.71米",
+              "最大起飞重量": "893千克",
+              "发动机": "配备67千瓦(90马力)的Curtiss OX5发动机",
+              "服役情况": "该机型曾在苏联空军及美国陆军航空队中服役,美国版本被命名为TW4",
+              "数据来源": "aircraft_weapon_wiki_20251212/Fokker_S.I_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "苏联空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "92ccfe9f1d64f5f3af5ceb0802bf3cca",
+            "Name": "苏联空军",
+            "ServiceBranch": "空军",
+            "Country": "苏联",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Fokker_S.I_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军航空队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "ee9d8b9c19151bedd93bfd62e5df72d8",
+            "Name": "美国陆军航空队",
+            "ServiceBranch": "陆军航空队",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Fokker_S.I_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "福克公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "c5a059fc6e528fd8972f5cae17ef377c",
+            "Name": "福克公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "福克 S.I",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Fokker_S.I_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "福克 S.I",
+        "predicate": "制造",
+        "object": "福克公司"
+      },
+      {
+        "subject": "福克 S.I",
+        "predicate": "服役",
+        "object": "苏联空军"
+      },
+      {
+        "subject": "福克 S.I",
+        "predicate": "服役",
+        "object": "美国陆军航空队"
+      }
+    ]
+  }
+}

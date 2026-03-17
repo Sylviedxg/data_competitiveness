@@ -1,0 +1,133 @@
+{
+  "dealStatus": 1,
+  "task_id": "1a1bc712-bf32-4a3c-877b-e0b51a207b20",
+  "text_id": "sprint",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Sprint导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "b4c6a466a52c48ea3a1bd38467578c42",
+            "Name": "Sprint导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "马丁玛丽埃塔公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "外形": "锥形",
+              "推进系统": "两级固体燃料火箭发动机",
+              "加速度": "发射后瞬间可达到超过100g的加速度",
+              "飞行速度": "最高可达10马赫(约11.2公里/秒)",
+              "热防护": "导弹头部需采用特殊的烧蚀防护材料(发射后不到一秒钟时头部就已变得通红)",
+              "制导方式": "通过地面控制系统的无线电指令进行导航",
+              "弹头类型": "配备W66型核弹头(当量1千吨)",
+              "发展时间": "20世纪60年代",
+              "部署时间": "1975年",
+              "测试次数": "约50次飞行测试",
+              "测试结果": "其中大部分测试成功",
+              "部署地点": "Safeguard基地",
+              "部署数量": "70枚",
+              "备注": "未获得正式的型号编号(如LIMnnn);可能预留的型号XLIM99A或XLIM100A原本是为Sprint设计的(但最终未被采用)",
+              "数据来源": "designation-systems_20251217/sprint"
+            }
+          }
+        ]
+      },
+      {
+        "name": "马丁玛丽埃塔公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "07712d1964c091df94f40560f313771a",
+            "Name": "马丁玛丽埃塔公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "导弹研发",
+            "KeyProducts": "Sprint导弹",
+            "MajorCustomers": "美国陆军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/sprint"
+            }
+          }
+        ]
+      },
+      {
+        "name": "白沙导弹靶场(WSMR)",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "d18ba5e4b8780f69287181cb8cbd05e4",
+            "Name": "白沙导弹靶场(WSMR)",
+            "Location": "",
+            "Description": "用于Sprint导弹的首次正式发射测试",
+            "FacilityType": "导弹测试场",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/sprint"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Safeguard基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "8caf366c4d670f092b7e1722f2d5669c",
+            "Name": "Safeguard基地",
+            "acquire_time": "1972年",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "US",
+            "country_name": "美国",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "Sprint导弹",
+            "runway_cnt": "",
+            "main_task": "反弹道防御",
+            "army_type": "",
+            "position_country_code2": "US",
+            "position_country_name": "美国",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/sprint"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "马丁玛丽埃塔公司",
+        "predicate": "制造",
+        "object": "Sprint导弹"
+      },
+      {
+        "subject": "Sprint导弹",
+        "predicate": "驻扎",
+        "object": "Safeguard基地"
+      },
+      {
+        "subject": "Sprint导弹",
+        "predicate": "测试",
+        "object": "白沙导弹靶场(WSMR)"
+      }
+    ]
+  }
+}

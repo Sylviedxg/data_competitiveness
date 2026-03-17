@@ -1,0 +1,109 @@
+{
+  "dealStatus": 1,
+  "task_id": "b7ea94bd-bae1-4c7c-b8c5-716eef8ee7b7",
+  "text_id": "Engineering_Division_CO-1_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "CO1",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "4ba26cc28dfa8d6be7254a00d49d2656",
+            "Name": "CO1",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "陆军观测机",
+            "category_name": "",
+            "country_code": "美国",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Gallaudet Aircraft Company",
+              "设计师": "Isaac Laddon",
+              "生产数量": "3架",
+              "首飞时间": "1922年7月22日",
+              "机体结构": "传统的单翼飞机,采用悬臂式布局",
+              "起落架": "配备固定式尾轮",
+              "动力系统": "1台Liberty L12液冷十二缸V型发动机(功率390马力/290千瓦)",
+              "材料": "整个机体采用硬铝制成,表面覆盖波纹状的硬铝板材",
+              "用途": "战场监视和炮兵定位任务",
+              "机组人员": "2人(飞行员观察员)",
+              "长度": "10.24米(33英尺7英寸)",
+              "翼展": "16.99米(55英尺9英寸)",
+              "高度": "3.15米(10英尺4英寸)",
+              "空重": "1,350公斤(2,977磅)",
+              "总重": "4,751公斤(10,474磅)",
+              "最大速度": "190公里/小时(118英里/小时)",
+              "航程": "829公里(515英里)",
+              "实用升限": "5,600米(18,400英尺)",
+              "爬升时间": "10.4分钟(升至2,000英尺)",
+              "武器配置": "4挺0.30英寸(7.6毫米)机枪",
+              "数据来源": "aircraft_weapon_wiki_20251212/Engineering_Division_CO-1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Gallaudet Aircraft Company",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "5ab89b6d00f60876e1987cf7c5072887",
+            "Name": "Gallaudet Aircraft Company",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "CO1",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Gallaudet Aircraft Company",
+              "数据来源": "aircraft_weapon_wiki_20251212/Engineering_Division_CO-1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军航空队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "a591f618c602f1c3c052867037bdcf45",
+            "Name": "美国陆军航空队",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Engineering_Division_CO-1_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "CO1",
+        "predicate": "制造",
+        "object": "Gallaudet Aircraft Company"
+      },
+      {
+        "subject": "CO1",
+        "predicate": "隶属",
+        "object": "美国陆军航空队"
+      }
+    ]
+  }
+}

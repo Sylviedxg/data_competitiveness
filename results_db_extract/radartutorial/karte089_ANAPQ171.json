@@ -1,0 +1,123 @@
+{
+  "dealStatus": 1,
+  "task_id": "28652234-785e-4ec0-89f2-13ace4208fd4",
+  "text_id": "karte089_ANAPQ171",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANAPQ171",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "3728cc2ee222767e323b7179124156c4",
+            "Name": "ANAPQ171",
+            "Model": "ANAPQ171",
+            "Alias": "",
+            "Category": "多模雷达",
+            "Role": "",
+            "Manufacturer": "General Dynamics公司",
+            "Comments": "属于ANAPQ128雷达的升级版本",
+            "Country": "",
+            "Frequency": "",
+            "Range": "12,000英尺(3.7公里)",
+            "Altitude": "",
+            "Diameter": "平面阵列设计,由148个独立的辐射单元组成",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "F111CFAardvark战斗机",
+            "Time": "",
+            "Status": "",
+            "image_url": "logostilogo.png",
+            "ExtendInfo": {
+              "频率": "Ku波段",
+              "探测范围": "12,000英尺(3.7公里)",
+              "平均无故障时间(MTBF)": "50小时",
+              "功能": "地形跟随、态势感知、地形规避、地面地图显示",
+              "数据来源": "radartutorial/karte089_ANAPQ171"
+            }
+          }
+        ]
+      },
+      {
+        "name": "F111D",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "6b7a1abb9fa3f8ab1eb54eacbfee64e9",
+            "Name": "F111D",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "战机",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "",
+            "image_url": "logostilogo.png",
+            "ExtendInfo": {
+              "型号": "F111D",
+              "数据来源": "radartutorial/karte089_ANAPQ171"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "945feed1cf3c811d81e25b2e642e8571",
+            "Name": "Christian Wolff",
+            "FullName": "Christian Wolff",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "发布者",
+            "Organization": "YouTube频道",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte089_ANAPQ171"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANAPQ171",
+        "predicate": "使用",
+        "object": "F111D"
+      },
+      {
+        "subject": "ANAPQ171",
+        "predicate": "制造",
+        "object": "General Dynamics公司"
+      },
+      {
+        "subject": "Christian Wolff",
+        "predicate": "发布",
+        "object": "ANAPQ171"
+      }
+    ]
+  }
+}

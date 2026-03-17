@@ -1,0 +1,103 @@
+{
+  "dealStatus": 1,
+  "task_id": "d4d31dba-6bee-43c8-ba3c-5fd7bdc93e40",
+  "text_id": "LOV-1_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "BVP LOV1",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "ca4a6c9b8f1a59f4dcf6320adee48143",
+            "Name": "BVP LOV1",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "克罗地亚(Croatia)",
+            "manufacturer": "Torpedo(位于里耶卡,Rijeka)",
+            "length": "5.89米",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "质量": "8,800公斤",
+              "宽度": "2.36米",
+              "高度": "2.10米",
+              "乘员人数": "2至8人",
+              "装甲材料": "78毫米厚钢板",
+              "主要武器": "1挺12.7毫米M2勃朗宁机枪(M2 Browning Machine Gun),配备1000发子弹",
+              "发动机": "Torpedo BT6L 912S柴油发动机,功率97千瓦(132马力)",
+              "续航里程": "500公里",
+              "最高时速": "85公里/小时",
+              "作战性能": "LOV1是一种轮式非两栖型的轻型装甲人员运输车",
+              "衍生型号": "LOV1基本型,LOV1-Z,LOV1-RZV,LOV1-ABK,LOV1-RAK,LOV1-UP1,LOV1-UP2,LOV1-ED,LOV1-T2",
+              "作战记录": "LOV1在克罗地亚独立战争中发挥了重要作用,尤其在Flash行动(Operation Flash)和Storm行动(Operation Storm)中参与了战斗",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/LOV-1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "克罗地亚",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "bf7c8f9c63d7c9d5cb50beea195b921f",
+            "Name": "克罗地亚",
+            "Code": "克罗地亚(Croatia)",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "Torpedo",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/LOV-1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Torpedo",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "3bce0909471570a170d39c8eab4818d7",
+            "Name": "Torpedo",
+            "Country": "克罗地亚(Croatia)",
+            "FoundedYear": "",
+            "BusinessScope": "制造装甲车辆",
+            "KeyProducts": "BVP LOV1",
+            "MajorCustomers": "克罗地亚军队",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/LOV-1_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "BVP LOV1",
+        "predicate": "制造",
+        "object": "Torpedo"
+      },
+      {
+        "subject": "Torpedo",
+        "predicate": "位于",
+        "object": "里耶卡,Rijeka"
+      },
+      {
+        "subject": "BVP LOV1",
+        "predicate": "隶属",
+        "object": "克罗地亚"
+      },
+      {
+        "subject": "克罗地亚",
+        "predicate": "拥有",
+        "object": "BVP LOV1"
+      }
+    ]
+  }
+}

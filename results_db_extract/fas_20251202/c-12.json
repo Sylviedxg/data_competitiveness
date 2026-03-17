@@ -1,0 +1,137 @@
+{
+  "dealStatus": 1,
+  "task_id": "361bfdf4-eb8e-4379-a5ab-e48e059c1520",
+  "text_id": "c-12",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "C12 Huron",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "3ef0ad12264cd9289048de425e8453b8",
+            "Name": "C12 Huron",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "主要用途": "客运及货运运输",
+              "制造商": "雷神飞机公司(Raytheon Aircraft,隶属于比奇公司,Beech)",
+              "单价": "200万美元",
+              "动力系统": "两台普拉特惠特尼(Pratt Whitney)PT6A42涡轮螺旋桨发动机,每台输出850轴马力",
+              "长度": "43英尺10英寸(13.3米)",
+              "高度": "15英尺(4.57米)",
+              "最大起飞重量": "15,000磅(6,750公斤)",
+              "巡航速度": "最大294节(每小时334英里/544公里)",
+              "升限": "35,000英尺(10,668米)",
+              "航程": "1,974海里(3,658公里)",
+              "机组人员": "2人",
+              "武器装备": "无",
+              "服役时间": "1994年",
+              "机型变体": "200(A1001A200A200CA200TA200C(UC12B)A200CTA200DA200FA200GA200HA200KA200P), B200CB200FB200MB200R, 1900C",
+              "数据来源": "fas_20251202/c-12"
+            }
+          }
+        ]
+      },
+      {
+        "name": "雷神飞机公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "57c1e2fe2784bf250c22c396d97a6fe3",
+            "Name": "雷神飞机公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "雷神飞机公司(Raytheon Aircraft,隶属于比奇公司,Beech)",
+              "数据来源": "fas_20251202/c-12"
+            }
+          }
+        ]
+      },
+      {
+        "name": "比奇公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "ea27a18f6bb776e1baf99cdf7d8a723d",
+            "Name": "比奇公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "比奇公司(Beech)",
+              "数据来源": "fas_20251202/c-12"
+            }
+          }
+        ]
+      },
+      {
+        "name": "普拉特惠特尼",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "c0aa26cab391b48513789627b7796d24",
+            "Name": "普拉特惠特尼",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "普拉特惠特尼(Pratt Whitney)",
+              "数据来源": "fas_20251202/c-12"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "C12 Huron",
+        "predicate": "制造",
+        "object": "雷神飞机公司"
+      },
+      {
+        "subject": "雷神飞机公司",
+        "predicate": "隶属",
+        "object": "比奇公司"
+      },
+      {
+        "subject": "C12 Huron",
+        "predicate": "使用",
+        "object": "普拉特惠特尼PT6A42涡轮螺旋桨发动机"
+      },
+      {
+        "subject": "C12 Huron",
+        "predicate": "参考",
+        "object": "美国联邦航空管理局"
+      }
+    ]
+  }
+}

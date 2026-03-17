@@ -1,0 +1,189 @@
+{
+  "dealStatus": 1,
+  "task_id": "65a925ea-25f8-473a-9ee1-b82f4685da4a",
+  "text_id": "T-Rex_tank_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "TRex",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "60042a131908333c81d51fe68f18a976",
+            "Name": "TRex",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "乌克兰",
+            "manufacturer": "",
+            "length": "6.57米",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "质量": "39吨",
+              "宽度": "3.56米",
+              "高度": "2.50米",
+              "乘员人数": "3人",
+              "武器系统": "配备1门125毫米主炮",
+              "发动机": "柴油发动机",
+              "主要竞争对手": "俄罗斯的T14 Armata主战坦克",
+              "设计特点": "采用概念性全新的火控系统及高水平的乘员防护措施;具备出色的机动性360度视野以及高效的反制攻击系统;基于苏联制造的T64和T72坦克的底盘进行设计;亚速营估计每月可升级多达20辆该型坦克",
+              "装甲系统": "结合了爆炸反应装甲(Explosive Reactive Armour, ERA)与双重反应装甲(Duplet Reactive Armour)技术",
+              "作战能力": "根据乌克兰媒体报道,其作战能力优于现有的T84和T64主战坦克,同时成本也更为经济实惠",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/T-Rex_tank_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "亚速营",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "c6b6748d876e4fb72be1bd3184a4d26b",
+            "Name": "亚速营",
+            "ServiceBranch": "隶属于Arey Engineering Group团队",
+            "Country": "乌克兰",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/T-Rex_tank_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Arey Engineering Group",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "bdf1de0c5abf57ea388dfb98594d4450",
+            "Name": "Arey Engineering Group",
+            "Country": "乌克兰",
+            "FoundedYear": "",
+            "BusinessScope": "坦克研发",
+            "KeyProducts": "TRex主战坦克",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/T-Rex_tank_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "T64",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "e4e240e79b4021a013596816e26d3bbc",
+            "Name": "T64",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "苏联",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/T-Rex_tank_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "T72",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "f3b8d0ce456a0a47fd18917631c16f19",
+            "Name": "T72",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "苏联",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/T-Rex_tank_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "T84",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "e65526ac43b35c443307c9f481f1b862",
+            "Name": "T84",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "乌克兰",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/T-Rex_tank_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "T14 Armata",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "cfc08aaf288dacb28dfaa2883ff58e39",
+            "Name": "T14 Armata",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "俄罗斯",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/T-Rex_tank_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "TRex",
+        "predicate": "制造",
+        "object": "Arey Engineering Group"
+      },
+      {
+        "subject": "Arey Engineering Group",
+        "predicate": "隶属",
+        "object": "亚速营"
+      },
+      {
+        "subject": "TRex",
+        "predicate": "基于",
+        "object": "T64"
+      },
+      {
+        "subject": "TRex",
+        "predicate": "基于",
+        "object": "T72"
+      },
+      {
+        "subject": "TRex",
+        "predicate": "竞争对手",
+        "object": "T14 Armata"
+      }
+    ]
+  }
+}

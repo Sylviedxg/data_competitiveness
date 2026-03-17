@@ -1,0 +1,130 @@
+{
+  "dealStatus": 1,
+  "task_id": "4d8abe98-f273-4bba-b004-dc26afaf0b2a",
+  "text_id": "AN_USQ-113",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AN/USQ-113通信干扰机",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "e9bc12f8bf4825a3b1bb943710256b8a",
+            "Name": "AN/USQ-113通信干扰机",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "AN/USQ-113",
+              "工作方式": "通信，C^{3}CM，ESM",
+              "干扰功率": "400W",
+              "频率范围": "20~500MHz",
+              "生产厂商": "BAE 系统北美公司信息和电子战系统子公司",
+              "研制年代": "1989年投产",
+              "概述": "AN/USQ-113机载通信干扰系统装备 EA-6B 电子战飞机，提供对通信设备的干扰能力。它是以美国空军模块化收发信机 AN/ARC-171 和 ARC-190 或 HF-9000 高频收发信机为基础研制的通信干扰系统。该系统将传统接收机/发射机技术与先进的软件结合起来，更易于操作，具有较强的 ESM/ECM 和通信能力。",
+              "性能参数": "频率范围20~500MHz，工作方式通信，C^{3}CM，ESM，干扰功率400W",
+              "目前状态": "年 9 月，BAE 系统北美公司在非重复工程和制造开发阶段接到开发 3 套预生产系统的合同，该合同还要求升级 30 套现役系统——计划从 1997 年 7 月开始，至 1998 年年底完成。在另一份 1998 年 10 月发布的合同中，桑德斯公司被要求提供 33 套 AN/USQ-1132 阶段 III(Phase III)系统和两套改进的操作员面板。该阶段 III 系统由新型接收机、功率放大器和发射机组成，它扩展了频率范围并更换了操作员显示器。新型显示器采用液晶显示屏，运行基于 Windows 操作系统的软件。另外，开发了一种信号识别装置插入于新型系统控制器中，利用该装置，机组人员可以分析所接收到的信号。此项升级形成了 EA-6B “徘徊者” 飞机 ICAP-III 升级的一部分。",
+              "搭载平台": "EA-6B 电子战飞机",
+              "功能": "通信干扰，监听敌方通信链路，破坏敌方指挥、控制链路，多目标干扰，创造高水平的破坏能力，噪声和标准欺骗干扰，通信模式插入虚假信息",
+              "数据来源": "世界航母雷达与电子战系统手册/AN_USQ-113"
+            }
+          }
+        ]
+      },
+      {
+        "name": "EA-6B",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "5d1a92f807b12970fc11466ea76cf340",
+            "Name": "EA-6B",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "电子战飞机",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "EA-6B",
+              "装备系统": "AN/USQ-113通信干扰机",
+              "数据来源": "世界航母雷达与电子战系统手册/AN_USQ-113"
+            }
+          }
+        ]
+      },
+      {
+        "name": "BAE 系统北美公司信息和电子战系统子公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "91f3996527472c8a4b974af529ea9891",
+            "Name": "BAE 系统北美公司信息和电子战系统子公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "电子战系统、信息战系统",
+            "KeyProducts": "AN/USQ-113通信干扰机",
+            "MajorCustomers": "美国空军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "世界航母雷达与电子战系统手册/AN_USQ-113"
+            }
+          }
+        ]
+      },
+      {
+        "name": "桑德斯公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "2d7747ec637aec97d2752b8da4981b1b",
+            "Name": "桑德斯公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "电子战系统升级",
+            "KeyProducts": "AN/USQ-1132 阶段 III 系统",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "世界航母雷达与电子战系统手册/AN_USQ-113"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AN/USQ-113通信干扰机",
+        "predicate": "使用",
+        "object": "EA-6B"
+      },
+      {
+        "subject": "BAE 系统北美公司信息和电子战系统子公司",
+        "predicate": "制造",
+        "object": "AN/USQ-113通信干扰机"
+      },
+      {
+        "subject": "桑德斯公司",
+        "predicate": "制造",
+        "object": "AN/USQ-1132 阶段 III 系统"
+      }
+    ]
+  }
+}

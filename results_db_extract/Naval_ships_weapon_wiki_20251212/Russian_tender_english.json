@@ -1,0 +1,142 @@
+{
+  "dealStatus": 1,
+  "task_id": "e71f8336-0406-4d35-8d3c-5dfbf39faaa6",
+  "text_id": "Russian_tender_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "大公康斯坦丁号",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "39a4c3fbdcb26cf17f4753d3d131529a",
+            "Name": "大公康斯坦丁号",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "73米",
+            "width": "8.5米",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "1877年",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "俄罗斯",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "排量": "2,500吨",
+              "武器装备": "4门9磅口径线膛炮, 1门152毫米迫击炮",
+              "服役经历": "在1877-1878年的俄土战争中发挥了重要作用。1877年6月18日,在黑海海域成功击沉了三至四艘奥斯曼帝国所属的快船,并救出了这些船只上的船员。历史上第一艘被鱼雷击沉的舰船是土耳其蒸汽轮船Intibah,这一事件发生在1878年1月16日的俄土战争期间,攻击者正是由斯捷潘马卡罗夫指挥的鱼雷艇。",
+              "备注": "大公康斯坦丁号最初被建造为客轮,但在改装后成为了一艘功能强大的鱼雷艇补给舰,为俄罗斯海军的作战行动提供了重要支持",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Russian_tender_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "斯捷潘马卡罗夫",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "be8de5cf372390bedab15b5837ff043b",
+            "Name": "斯捷潘马卡罗夫",
+            "FullName": "斯捷潘马卡罗夫",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "设计了大公康斯坦丁号,指挥了鱼雷艇击沉Intibah号",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Russian_tender_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Intibah",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "215d2f0c3dd8c40df230c58bd6a13031",
+            "Name": "Intibah",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "土耳其",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "历史上第一艘被鱼雷击沉的舰船,被斯捷潘马卡罗夫指挥的鱼雷艇击沉",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Russian_tender_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "大公康斯坦丁号",
+        "predicate": "制造",
+        "object": "斯捷潘马卡罗夫"
+      },
+      {
+        "subject": "大公康斯坦丁号",
+        "predicate": "驻扎",
+        "object": "俄罗斯海军"
+      },
+      {
+        "subject": "斯捷潘马卡罗夫",
+        "predicate": "指挥",
+        "object": "鱼雷艇"
+      },
+      {
+        "subject": "鱼雷艇",
+        "predicate": "打击",
+        "object": "Intibah"
+      }
+    ]
+  }
+}

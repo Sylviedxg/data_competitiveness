@@ -1,0 +1,110 @@
+{
+  "dealStatus": 1,
+  "task_id": "ecc6c5eb-0e6b-49ab-b75e-c04959523b9e",
+  "text_id": "Aries_rocket_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "白羊座",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "6adaa9ecb825fb813e99412f790da428",
+            "Name": "白羊座",
+            "c_name": "",
+            "e_name": "",
+            "category": "探空火箭及靶标火箭",
+            "origin_country": "美国",
+            "manufacturer": "Space Vector Corporation",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "高度": "10.62米(34.8英尺)",
+              "直径": "1.13米(3英尺8英寸)",
+              "质量": "7,150千克(15,760磅)",
+              "最大推力": "207千牛顿(47,000磅力)",
+              "燃烧时间": "62秒",
+              "推进剂类型": "固体燃料",
+              "最大载荷能力": "1,590千克(3,510磅)",
+              "飞行高度": "超过320公里(200英里)",
+              "最高轨道高度": "512公里(318英里)",
+              "服役时间": "1973年10月17日首次发射",
+              "使用场景": "搭载X射线望远镜、紫外线望远镜等重型科学仪器，反导导弹测试",
+              "发射次数": "超过50次靶标发射任务",
+              "数据来源": "weapon_other_wiki_20251214/Aries_rocket_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "LGM-30 Minuteman I",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "8a82713c862af5a18b27ecb15b2582a3",
+            "Name": "LGM-30 Minuteman I",
+            "c_name": "",
+            "e_name": "",
+            "category": "洲际弹道导弹",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "退役状态": "已退役",
+              "第一级推进器": "被用于白羊座火箭",
+              "数据来源": "weapon_other_wiki_20251214/Aries_rocket_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Space Vector Corporation",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "5b02f1e79c5bda977832969a094111e6",
+            "Name": "Space Vector Corporation",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "开发探空火箭及靶标火箭",
+            "KeyProducts": "白羊座(Aries)",
+            "MajorCustomers": "海军研究实验室",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Aries_rocket_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "白羊座",
+        "predicate": "使用",
+        "object": "X射线望远镜"
+      },
+      {
+        "subject": "白羊座",
+        "predicate": "使用",
+        "object": "紫外线望远镜"
+      },
+      {
+        "subject": "白羊座",
+        "predicate": "制造",
+        "object": "Space Vector Corporation"
+      },
+      {
+        "subject": "LGM-30 Minuteman I",
+        "predicate": "退役",
+        "object": "白羊座"
+      }
+    ]
+  },
+  "error_msg": ""
+}

@@ -1,0 +1,142 @@
+{
+  "dealStatus": 1,
+  "task_id": "811eeb79-b26e-4748-bbbc-26c3ddd3b5da",
+  "text_id": "karte020_ANSPQ2",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANSPQ2",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "72645573aa097ab1183e66efd3b26da9",
+            "Name": "ANSPQ2",
+            "Model": "ANSPQ2",
+            "Alias": "",
+            "Category": "制导雷达",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "切勿将ANSPQ2与体积小得多的意大利MMSPQ2D雷达混淆，后者工作在X波段",
+            "Country": "",
+            "Frequency": "",
+            "Range": "50海里(约92公里)",
+            "Altitude": "",
+            "Diameter": "8英尺(2.44米)",
+            "Azimuth": "圆锥形扫描模式",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "700 kW",
+            "AveragePower": "",
+            "RPM": "0.1667",
+            "Platform": "SSMN8A Regulus巡航导弹",
+            "Time": "1955年",
+            "Status": "被更先进的SLBM Polaris A1导弹所取代",
+            "image_url": "logosfairchild.png",
+            "ExtendInfo": {
+              "频率": "27002900 MHz(S波段)",
+              "脉冲重复频率(PRF)": "350850 Hz",
+              "脉冲宽度": "1 s",
+              "探测范围": "50海里(约92公里)",
+              "距离分辨率": "150米",
+              "精度": "15米",
+              "波束宽度": "3",
+              "天线旋转速度": "6分钟/圈",
+              "数据来源": "radartutorial/karte020_ANSPQ2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SSMN8A Regulus巡航导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "c2660d2d4923178f88b4fdaf83a27dc6",
+            "Name": "SSMN8A Regulus巡航导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载平台": "ANSPQ2",
+              "数据来源": "radartutorial/karte020_ANSPQ2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SLBM Polaris A1导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "26e89d820938d50eb08c2f036d640593",
+            "Name": "SLBM Polaris A1导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "取代ANSPQ2",
+              "数据来源": "radartutorial/karte020_ANSPQ2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "569aeddcba4d7c8b6e8e06939ac500b3",
+            "Name": "Christian Wolff",
+            "FullName": "Christian Wolff",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "角色": "发布者",
+              "数据来源": "radartutorial/karte020_ANSPQ2"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANSPQ2",
+        "predicate": "使用",
+        "object": "SSMN8A Regulus巡航导弹"
+      },
+      {
+        "subject": "ANSPQ2",
+        "predicate": "替代",
+        "object": "SLBM Polaris A1导弹"
+      },
+      {
+        "subject": "Christian Wolff",
+        "predicate": "发布",
+        "object": "ANSPQ2"
+      }
+    ]
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "dealStatus": 1,
+  "task_id": "281d052d-9896-48dc-8618-3aa102c25e58",
+  "text_id": "Cape_Kiglapait_Short_Range_Radar_Site",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "基格拉帕伊特角雷达站",
+        "type": "雷达站",
+        "attributes": [
+          {
+            "ID": "835d0e9ccc7d017928ff96519c133897",
+            "Name": "基格拉帕伊特角雷达站",
+            "Location": "",
+            "Operator": "",
+            "Description": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "短程雷达站",
+              "代码": "LAB3",
+              "位置": "位于基格拉帕伊特山脉(Kiglapait Mountains),距离纽芬兰与拉布拉多省的格湾(CFB Goose Bay)以北约268英里(431公里)",
+              "设施介绍": "该雷达站配备了ANFPS124型多普勒雷达设备,用于监测空中目标;该设备于1992年8月作为北美预警系统的组成部分被安装到位。此外,站点还包括雷达塔通信设施以及供人员使用的储藏设施和隧道建筑",
+              "数据来源": "military_supply_depot_251217/Cape_Kiglapait_Short_Range_Radar_Site"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ANFPS124型多普勒雷达设备",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "d530396db88a410f255168853ea3249c",
+            "Name": "ANFPS124型多普勒雷达设备",
+            "Model": "ANFPS124",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "1992年8月",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Cape_Kiglapait_Short_Range_Radar_Site"
+            }
+          }
+        ]
+      },
+      {
+        "name": "加拿大皇家空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "f241c18a87d7fc7b02e0235e3cc58ef1",
+            "Name": "加拿大皇家空军",
+            "ServiceBranch": "空军",
+            "Country": "加拿大",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Cape_Kiglapait_Short_Range_Radar_Site"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "基格拉帕伊特角雷达站",
+        "predicate": "隶属",
+        "object": "加拿大皇家空军"
+      },
+      {
+        "subject": "基格拉帕伊特角雷达站",
+        "predicate": "位于",
+        "object": "基格拉帕伊特山脉"
+      },
+      {
+        "subject": "基格拉帕伊特角雷达站",
+        "predicate": "隶属",
+        "object": "北美防空司令部"
+      },
+      {
+        "subject": "基格拉帕伊特角雷达站",
+        "predicate": "使用",
+        "object": "ANFPS124型多普勒雷达设备"
+      }
+    ]
+  }
+}

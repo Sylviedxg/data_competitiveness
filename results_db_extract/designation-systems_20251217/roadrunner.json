@@ -1,0 +1,164 @@
+{
+  "dealStatus": 1,
+  "task_id": "37a98ff9-c863-4837-87a0-fe7ee471bbe1",
+  "text_id": "roadrunner",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Roadrunner",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "7fad9c7437eeee7ac8005436d5d49357",
+            "Name": "Roadrunner",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Anduril",
+            "length": "1.5米(5英尺)",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "动力来源": "喷气发动机",
+              "部署时间": "2024年1月",
+              "更新日期": "2025年3月29日",
+              "数据来源": "designation-systems_20251217/roadrunner"
+            }
+          }
+        ]
+      },
+      {
+        "name": "RoadrunnerM",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "949a651d013053a4d3c45d7a529a0842",
+            "Name": "RoadrunnerM",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Anduril",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "配备": "高爆弹头",
+              "主要用途": "打击无人驾驶飞行器、攻击巡航导弹或低空飞行的有人驾驶飞机",
+              "部署时间": "2024年1月",
+              "更新日期": "2025年3月29日",
+              "数据来源": "designation-systems_20251217/roadrunner"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Anduril",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "2768aa993636bd6d2e7f0069ab544388",
+            "Name": "Anduril",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "无人机研发与制造",
+            "KeyProducts": "Roadrunner、RoadrunnerM",
+            "MajorCustomers": "美国五角大楼、美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/roadrunner"
+            }
+          }
+        ]
+      },
+      {
+        "name": "阿利伯克级驱逐舰",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "8c4cb4d1d9a7c1a8ff180e122744e3e6",
+            "Name": "阿利伯克级驱逐舰",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "装备": "RoadrunnerM及Coyote Block 2型对空拦截无人机",
+              "所属国家": "美国",
+              "数据来源": "designation-systems_20251217/roadrunner"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "8a45369b8d74d4d6b67eb7b0c26f23c5",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/roadrunner"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "RoadrunnerM",
+        "predicate": "驻扎",
+        "object": "阿利伯克级驱逐舰"
+      },
+      {
+        "subject": "Anduril",
+        "predicate": "制造",
+        "object": "Roadrunner"
+      },
+      {
+        "subject": "Anduril",
+        "predicate": "制造",
+        "object": "RoadrunnerM"
+      },
+      {
+        "subject": "美国五角大楼",
+        "predicate": "采购",
+        "object": "RoadrunnerM"
+      },
+      {
+        "subject": "美国海军",
+        "predicate": "计划配备",
+        "object": "RoadrunnerM"
+      }
+    ]
+  }
+}

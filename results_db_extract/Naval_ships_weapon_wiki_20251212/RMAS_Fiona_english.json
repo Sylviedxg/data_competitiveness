@@ -1,0 +1,134 @@
+{
+  "dealStatus": 1,
+  "task_id": "769d1f23-e426-4f86-af4c-41372f28c881",
+  "text_id": "RMAS_Fiona_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "RMAS Fiona",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "d168ee909fe35eb2b31a1f8877396cf3",
+            "Name": "RMAS Fiona",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "80吨",
+            "build_year": "1973年",
+            "service_status_code": "已出售",
+            "service_status_name": "被Macrae Marine公司购得",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "Felicity级",
+            "vessel_type_name": "水上拖拉机",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Hancocks公司",
+              "动力": "VoithSchneider公司生产的螺旋桨发动机",
+              "输出功率": "600马力",
+              "最大航速": "10节",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/RMAS_Fiona_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Hancocks公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "5c5ca8b1994088330d374c95af975e69",
+            "Name": "Hancocks公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "制造舰船",
+            "KeyProducts": "Felicity级水上拖拉机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/RMAS_Fiona_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "VoithSchneider公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "dcca26ebb1e365485061a443dfddfe1d",
+            "Name": "VoithSchneider公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "生产螺旋桨发动机",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/RMAS_Fiona_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Macrae Marine公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "b472e747c4f33e327a64d531f1908f9e",
+            "Name": "Macrae Marine公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "购入舰船",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/RMAS_Fiona_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "RMAS Fiona",
+        "predicate": "制造",
+        "object": "Hancocks公司"
+      },
+      {
+        "subject": "RMAS Fiona",
+        "predicate": "使用",
+        "object": "VoithSchneider公司生产的螺旋桨发动机"
+      },
+      {
+        "subject": "RMAS Fiona",
+        "predicate": "被出售",
+        "object": "Macrae Marine公司"
+      },
+      {
+        "subject": "RMAS Fiona",
+        "predicate": "被挂牌出售",
+        "object": "英国国防部的资产处置销售机构"
+      }
+    ]
+  }
+}

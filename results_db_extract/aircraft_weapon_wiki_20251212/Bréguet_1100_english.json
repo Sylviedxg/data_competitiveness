@@ -1,0 +1,98 @@
+{
+  "dealStatus": 1,
+  "task_id": "535aab2a-fd0a-4abd-b2e8-97afe7b16a9c",
+  "text_id": "Bréguet_1100_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Brguet 1100",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "8d3b5d5f0a6d3b96af49632cf79f988d",
+            "Name": "Brguet 1100",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "单座轻型战术战斗机及对地攻击机",
+              "国籍": "法国",
+              "制造商": "Brguet Aviation",
+              "生产数量": "1架",
+              "设计目的": "该机型专为法国军队设计,兼具战斗与对地攻击能力",
+              "首飞时间": "1957年3月31日",
+              "前身": "单引擎的Brguet 1001 Taon(专为北约快速对地攻击战斗机竞赛而设计)",
+              "特点": "Brguet 1100采用了双引擎布局,符合法国空军的要求(配备增压座舱);其翼展比Brguet 1001 Taon更大(约15),但量产型Taon后来采用了Brguet 1100的机翼设计",
+              "结构特点": "机体采用铝合金材料制造,包含大量蜂窝状结构;机翼后掠角较大(约15),进气口位于机身两侧",
+              "武器配置": "可选配备多种武器组合,包括4挺12.7毫米机枪2门30毫米火炮35枚无制导火箭或15枚68毫米火箭",
+              "最大速度": "海平面时1,128公里/小时(0.92马赫)",
+              "推力": "每台发动机推力为11.87千牛(2,668磅力,加力燃烧后推力为14.71千牛)",
+              "备注": "第二架原型机未完成制造;第三架海军化版本(Brguet 1100M)也未投入生产。由于政府削减开支,Brguet 1100项目于1959年中期被终止",
+              "数据来源": "aircraft_weapon_wiki_20251212/Bréguet_1100_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Brguet 1001 Taon",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "58b75f8b42c56b749b0b9efe021e601f",
+            "Name": "Brguet 1001 Taon",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "前身": "Brguet 1100",
+              "特点": "单引擎的Brguet 1001 Taon(专为北约快速对地攻击战斗机竞赛而设计)",
+              "结构特点": "量产型Taon后来采用了Brguet 1100的机翼设计",
+              "数据来源": "aircraft_weapon_wiki_20251212/Bréguet_1100_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Brguet 1100",
+        "predicate": "前身",
+        "object": "Brguet 1001 Taon"
+      },
+      {
+        "subject": "Brguet 1001 Taon",
+        "predicate": "后续机型",
+        "object": "Brguet 1100"
+      }
+    ]
+  }
+}

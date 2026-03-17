@@ -1,0 +1,198 @@
+{
+  "dealStatus": 1,
+  "task_id": "bd9aad93-76b1-4a23-9bb8-4bf02344624d",
+  "text_id": "n19991208_992202",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "F15C战机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "d15192801afc5327c1cea6f42de7587e",
+            "Name": "F15C战机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "友方",
+            "update_time": "1999年12月8日",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/n19991208_992202"
+            }
+          }
+        ]
+      },
+      {
+        "name": "APG-63(v)2主动电子扫描阵列雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "6f5d2d426f2f1b8daec850918de26620",
+            "Name": "APG-63(v)2主动电子扫描阵列雷达",
+            "Model": "APG-63(v)2",
+            "Alias": "",
+            "Category": "主动电子扫描阵列雷达",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "F15C战机",
+            "Time": "2000年12月前",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/n19991208_992202"
+            }
+          }
+        ]
+      },
+      {
+        "name": "敌我识别系统",
+        "type": "敌我识别系统",
+        "attributes": [
+          {
+            "ID": "680334f4c5504844dda2050de91e59bd",
+            "Name": "敌我识别系统",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Mode": "",
+            "Crypto": "",
+            "ReplyDelay": "",
+            "Sensitivity": "",
+            "PeakPower": "",
+            "Platform": "F15C战机",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "敌我识别": "AIFF人工智能识别系统",
+              "数据来源": "fas_20251202/n19991208_992202"
+            }
+          }
+        ]
+      },
+      {
+        "name": "埃尔门多夫空军基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "e2f71b2f6d292013adb98a53f5485d29",
+            "Name": "埃尔门多夫空军基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "F15C战机",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "阿拉斯加",
+              "数据来源": "fas_20251202/n19991208_992202"
+            }
+          }
+        ]
+      },
+      {
+        "name": "赖特-帕特森空军基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "0633d9fde9494edd48058726fce08b58",
+            "Name": "赖特-帕特森空军基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "F15系统项目办公室",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "俄亥俄州",
+              "数据来源": "fas_20251202/n19991208_992202"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "F15C战机",
+        "predicate": "使用",
+        "object": "APG-63(v)2主动电子扫描阵列雷达"
+      },
+      {
+        "subject": "F15C战机",
+        "predicate": "使用",
+        "object": "敌我识别系统"
+      },
+      {
+        "subject": "F15C战机",
+        "predicate": "驻扎",
+        "object": "埃尔门多夫空军基地"
+      },
+      {
+        "subject": "F15系统项目办公室",
+        "predicate": "位于",
+        "object": "赖特-帕特森空军基地"
+      }
+    ]
+  }
+}

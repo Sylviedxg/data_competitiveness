@@ -1,0 +1,121 @@
+{
+  "dealStatus": 1,
+  "task_id": "c6c9ca06-f9d3-45c2-8da1-a0591f4a6d7e",
+  "text_id": "Caudron_J_Marine_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "J型水上飞机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "48e21b0279e1bbe6d438a7a34a5a2262",
+            "Name": "J型水上飞机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "两座水陆两用侦察机",
+              "制造商": "卡德龙",
+              "设计师": "勒内卡德龙",
+              "主要使用者": "法国海军",
+              "生产数量": "3架",
+              "首飞时间": "1914年",
+              "设计特点": "该机型基于卡德龙公司的G型和F型水上飞机进行改进,采用了双翼结构单尾翼设计,并配备了浮筒与轮子(可在水上或陆地上起降)",
+              "发动机": "1台100马力(75千瓦)的安扎尼10缸径向发动机",
+              "最大速度": "95公里/小时(59英里/小时)",
+              "服役情况": "法国海军使用这三架J型水上飞机执行侦察及炮兵观测任务",
+              "变体": "初始版本:1913年推出的原型机,翼展15米,配备100马力的安扎尼10缸径向发动机;曾荣获1913年多维尔航空竞赛(Deauville Air Show)冠军。1914年量产版:翼展增至14.7米,法国海军共采购了3架该机型",
+              "数据来源": "aircraft_weapon_wiki_20251212/Caudron_J_Marine_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "法国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "0b90f141becb294f63aad8161fe98fa1",
+            "Name": "法国海军",
+            "ServiceBranch": "海军",
+            "Country": "法国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Caudron_J_Marine_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Foudre",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "8d683f38ade19e2435a9bc352ca2f5b5",
+            "Name": "Foudre",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "水上飞机母舰",
+              "描述": "1914年5月8日,勒内卡德龙亲自驾驶其中一架J型水上飞机在Foudre上进行了飞行演示",
+              "数据来源": "aircraft_weapon_wiki_20251212/Caudron_J_Marine_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "J型水上飞机",
+        "predicate": "隶属",
+        "object": "法国海军"
+      },
+      {
+        "subject": "J型水上飞机",
+        "predicate": "位于",
+        "object": "Foudre"
+      }
+    ]
+  }
+}

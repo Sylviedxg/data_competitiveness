@@ -1,0 +1,102 @@
+{
+  "dealStatus": 1,
+  "task_id": "8daac7e9-e6a1-44c3-a115-924c343701d8",
+  "text_id": "Perfectos_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Perfectos",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "f8c3a587fe7518b6ddbef069cb4fbf50",
+            "Name": "Perfectos",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "工作原理": "通过触发德国空军 FuG 25a Erstling 导航系统并接收其响应信号来确定敌方飞机的位置和距离",
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/Perfectos_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "FuG 25a Erstling",
+        "type": "导航系统",
+        "attributes": [
+          {
+            "ID": "f570612516b6b6946579447a2cf6160b",
+            "Name": "FuG 25a Erstling",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "AidType": "导航系统",
+            "Frequency": "",
+            "Channel": "",
+            "Range": "",
+            "Modulation": "",
+            "Azimuth": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "具备识别敌我目标的功能",
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/Perfectos_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国皇家空军(RAF)",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "f3a46684845cf96e7366b9720871d7eb",
+            "Name": "英国皇家空军(RAF)",
+            "ServiceBranch": "空军",
+            "Country": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/Perfectos_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Perfectos",
+        "predicate": "使用",
+        "object": "英国皇家空军(RAF)"
+      },
+      {
+        "subject": "Perfectos",
+        "predicate": "触发",
+        "object": "FuG 25a Erstling"
+      },
+      {
+        "subject": "FuG 25a Erstling",
+        "predicate": "使用",
+        "object": "德国空军"
+      }
+    ]
+  }
+}

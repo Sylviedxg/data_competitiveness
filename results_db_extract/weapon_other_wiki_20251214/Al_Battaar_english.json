@@ -1,0 +1,118 @@
+{
+  "dealStatus": 1,
+  "task_id": "4cefbe66-2702-428f-ba91-e0c731c2c65c",
+  "text_id": "Al_Battaar_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AlBattaar",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "c2d6db944ff38698497f6f9dcf62b8a5",
+            "Name": "AlBattaar",
+            "c_name": "",
+            "e_name": "",
+            "category": "激光制导炸弹(Laser-guided bomb)",
+            "origin_country": "巴基斯坦(Pakistan)",
+            "manufacturer": "Qaswa Industries公司(隶属于Air Weapons Complex集团)",
+            "length": "",
+            "weight": "240公斤(AlBattaar500)/ 900公斤(AlBattaar2000)",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "AlBattaar500, AlBattaar2000",
+              "有效射程": "14.8公里",
+              "弹头类型": "Mark 83或Mark 84炸弹",
+              "制导方式": "激光制导(Laser guidance)",
+              "精度": "圆概率误差(Circular Error Probable, CEP)10米",
+              "发射平台": "战斗机(Fighter jets)及无人作战飞机(UCAVs)",
+              "特点": "采用激光制导技术,具备极高的精确度和打击效果",
+              "核心组件": "计算机控制单元(Computer Control Group, CCG), 制导系统",
+              "依赖外部激光光源": "锁定目标这些激光源可来自发射平台上的瞄准装置其他飞机(包括无人机),或士兵/车辆携带的手持激光指示器",
+              "最大飞行高度": "25,000英尺",
+              "适配炸弹类型": "Mark 82或Mark 84",
+              "数据来源": "weapon_other_wiki_20251214/Al_Battaar_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "巴基斯坦空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "72789d2e824ca8e6f65beb58a6b8fc88",
+            "Name": "巴基斯坦空军",
+            "ServiceBranch": "空军",
+            "Country": "巴基斯坦(Pakistan)",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Al_Battaar_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "尼日利亚空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "bc66f0202a0f70c946ef179bf0e7fc66",
+            "Name": "尼日利亚空军",
+            "ServiceBranch": "空军",
+            "Country": "尼日利亚(Nigerian)",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Al_Battaar_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Qaswa Industries公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e1416623ce9f5638ffa4b94ff23ed347",
+            "Name": "Qaswa Industries公司",
+            "Country": "巴基斯坦(Pakistan)",
+            "FoundedYear": "",
+            "BusinessScope": "研发与生产武器装备",
+            "KeyProducts": "AlBattaar系列激光制导炸弹",
+            "MajorCustomers": "巴基斯坦空军(Pakistan Air Force), 尼日利亚空军(Nigerian Air Force)",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Al_Battaar_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AlBattaar",
+        "predicate": "制造",
+        "object": "Qaswa Industries公司"
+      },
+      {
+        "subject": "AlBattaar",
+        "predicate": "使用",
+        "object": "巴基斯坦空军"
+      },
+      {
+        "subject": "AlBattaar",
+        "predicate": "使用",
+        "object": "尼日利亚空军"
+      },
+      {
+        "subject": "AlBattaar",
+        "predicate": "打击",
+        "object": "博科圣地"
+      }
+    ]
+  },
+  "error_msg": ""
+}

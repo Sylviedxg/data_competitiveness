@@ -1,0 +1,84 @@
+{
+  "dealStatus": 1,
+  "task_id": "cbd6a346-b861-4de2-b013-a0e8acc7bebc",
+  "text_id": "ssm-a-5",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "诺斯罗普 SSMA5 Boojum导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "39e020c9e0def5255712429c8f6abb96",
+            "Name": "诺斯罗普 SSMA5 Boojum导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "26.0米(85英尺4英寸)",
+            "weight": "50,000千克(112,000磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "射程": "8,040公里(4,340海里)",
+              "最大飞行速度": "1.8马赫",
+              "推进系统": "2台涡轮喷气发动机(J47或J53型)",
+              "弹头类型": "核弹头",
+              "数据来源": "designation-systems_20251217/ssm-a-5"
+            }
+          }
+        ]
+      },
+      {
+        "name": "诺斯罗普公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "b75c151ad6fd937b4e0407c52821ab73",
+            "Name": "诺斯罗普公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "导弹研发与制造",
+            "KeyProducts": "SSMA3 Snark, Boojum",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/ssm-a-5"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军航空队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "0f7ac3a9fe14f1131d0cd1acf986fe5f",
+            "Name": "美国陆军航空队",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/ssm-a-5"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "美国陆军航空队",
+        "predicate": "制造",
+        "object": "诺斯罗普 SSMA5 Boojum导弹"
+      },
+      {
+        "subject": "诺斯罗普公司",
+        "predicate": "制造",
+        "object": "诺斯罗普 SSMA5 Boojum导弹"
+      }
+    ]
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "dealStatus": 1,
+  "task_id": "4fddb092-1417-4cc9-b511-c13f4304b378",
+  "text_id": "karte037_ANMPQ46",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANMPQ46",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "757b668d262e62ce59a3644149a5f4ac",
+            "Name": "ANMPQ46",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "EADS",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "-",
+            "AveragePower": "-",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "picHawk20hpir.jpg",
+            "ExtendInfo": {
+              "频率": "X波段",
+              "探测范围": "-",
+              "距离分辨率": "-",
+              "精度": "-",
+              "波束宽度": "-",
+              "每次扫描可检测到的目标数量": "-",
+              "天线旋转速度": "-",
+              "平均故障间隔时间(MTBCF)": "-",
+              "平均修复时间(MTTR)": "-",
+              "数据来源": "radartutorial/karte037_ANMPQ46"
+            }
+          }
+        ]
+      },
+      {
+        "name": "HiPIR",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "bc4595215b1293917f451ba33e2041b5",
+            "Name": "HiPIR",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "EADS",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "picHawk20hpir.jpg",
+            "ExtendInfo": {
+              "图片链接2": "picpic4252.jpg",
+              "数据来源": "radartutorial/karte037_ANMPQ46"
+            }
+          }
+        ]
+      },
+      {
+        "name": "EADS",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "9c7280291a4be5c223d5c6fb50dcf48f",
+            "Name": "EADS",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "EADS",
+              "数据来源": "radartutorial/karte037_ANMPQ46"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANMPQ46",
+        "predicate": "使用",
+        "object": "HiPIR"
+      },
+      {
+        "subject": "HiPIR",
+        "predicate": "制造",
+        "object": "EADS"
+      }
+    ]
+  }
+}

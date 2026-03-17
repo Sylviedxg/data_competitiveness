@@ -1,0 +1,168 @@
+{
+  "dealStatus": 1,
+  "task_id": "478f4e29-19bb-47bd-aa63-4a1b124d8dfb",
+  "text_id": "ASM-N-8_Corvus_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "XASMN8 Corvus导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "8303bc6dc345af1bbafa68f72f284b9c",
+            "Name": "XASMN8 Corvus导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "Temco Aircraft",
+            "length": "4.88米(16英尺)",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "质量": "790公斤(1750磅)",
+              "直径": "48厘米(19英寸)",
+              "翼展": "152厘米(5英尺)",
+              "弹头类型": "W40核裂变弹头(爆炸当量为10千吨)",
+              "推进系统": "Thiokol液体燃料火箭发动机",
+              "最大射程": "315公里(170海里)",
+              "最大飞行高度": "15,200米(50,000英尺)",
+              "最大速度": "3.75马赫",
+              "制导方式": "被动雷达制导",
+              "发射平台": "Douglas A4D Skyhawk战斗机",
+              "设计时间": "19551960年",
+              "服役历史": "被美国海军(United States Navy)使用",
+              "相关图片": "带有两枚XASMN8导弹的Douglas A4D2战斗机的艺术渲染图;XASMN8导弹安装在Douglas A3D2战斗机上的示意图;XASMN8导弹的作战任务流程图",
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/ASM-N-8_Corvus_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Douglas A4D Skyhawk战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "d652a75a4dea226af01026f7f06fd938",
+            "Name": "Douglas A4D Skyhawk战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "美国",
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/ASM-N-8_Corvus_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Temco Aircraft",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "885366da4bb44b58ffb5d8ed2458f430",
+            "Name": "Temco Aircraft",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "导弹设计及生产",
+            "KeyProducts": "XASMN8 Corvus导弹",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/ASM-N-8_Corvus_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "91a2c0e725f71e41e5198a69bc14b654",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/ASM-N-8_Corvus_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "fe93c30c2ee71dc64f396b706d994e87",
+            "Name": "美国空军",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/ASM-N-8_Corvus_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Thiokol",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "79e306e195a475fb1748a7061e54f9e2",
+            "Name": "Thiokol",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "液体燃料火箭发动机制造",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/ASM-N-8_Corvus_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "XASMN8 Corvus导弹",
+        "predicate": "制造",
+        "object": "Temco Aircraft"
+      },
+      {
+        "subject": "XASMN8 Corvus导弹",
+        "predicate": "使用",
+        "object": "美国海军"
+      },
+      {
+        "subject": "XASMN8 Corvus导弹",
+        "predicate": "使用",
+        "object": "Douglas A4D Skyhawk战斗机"
+      },
+      {
+        "subject": "XASMN8 Corvus导弹",
+        "predicate": "使用",
+        "object": "Thiokol液体燃料火箭发动机"
+      }
+    ]
+  }
+}

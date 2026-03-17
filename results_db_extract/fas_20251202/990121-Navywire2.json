@@ -1,0 +1,145 @@
+{
+  "dealStatus": 1,
+  "task_id": "2cdfaf67-24ef-4e68-ba7d-8d256d911eff",
+  "text_id": "990121-Navywire2",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "USS Atlanta号",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "ecdd55a696f2ba671d3172e22335da0c",
+            "Name": "USS Atlanta号",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "1982年3月6日",
+            "service_status_code": "退役",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "美国",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "核潜艇",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "友方",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属军种": "海军",
+              "服役时间": "近17年",
+              "任务经历": "六次前往地中海执行任务，三次前往西大西洋执行任务",
+              "装备": "MK48鱼雷，Harpoon导弹，Tomahawk导弹",
+              "功能": "第一艘被派往两栖作战部队提供直接支援的核潜艇",
+              "数据来源": "fas_20251202/990121-Navywire2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "诺福克海军基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "98936379bf48e6164342e5e714a9bd3e",
+            "Name": "诺福克海军基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "退役仪式举办地",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "美国",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "国家名称": "美国",
+              "数据来源": "fas_20251202/990121-Navywire2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "诺福克海军造船厂",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "b8c61a27d771cf18dc2567325a455326",
+            "Name": "诺福克海军造船厂",
+            "Location": "诺福克",
+            "Description": "USS Atlanta号退役后将被送往此处进行拆解处理",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/990121-Navywire2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "a0bb1b4a840830b3de439115ea39c5bc",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/990121-Navywire2"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "USS Atlanta号",
+        "predicate": "位于",
+        "object": "诺福克海军基地"
+      },
+      {
+        "subject": "USS Atlanta号",
+        "predicate": "退役",
+        "object": "诺福克海军基地"
+      },
+      {
+        "subject": "USS Atlanta号",
+        "predicate": "前往",
+        "object": "诺福克海军造船厂"
+      },
+      {
+        "subject": "USS Atlanta号",
+        "predicate": "隶属",
+        "object": "美国海军"
+      }
+    ]
+  }
+}

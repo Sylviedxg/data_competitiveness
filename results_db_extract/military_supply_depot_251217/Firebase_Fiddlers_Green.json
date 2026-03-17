@@ -1,0 +1,146 @@
+{
+  "dealStatus": 1,
+  "task_id": "e14bf705-8524-4b85-80fb-5ed5790798a2",
+  "text_id": "Firebase_Fiddlers_Green",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "菲德勒斯格林",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "66a56116be48ff8c67b4df4c1f711fb8",
+            "Name": "菲德勒斯格林",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "火力支援基地(Fire Support Base)",
+              "管理方": "阿富汗武装部队(Afghan Armed Forces)",
+              "建设时间": "2009年7月",
+              "使用时间": "2009年至2021年",
+              "地理位置": "赫尔曼德省(Helmand Province)的纳瓦-伊巴拉克扎伊区(Nawa-Ibarakzai District),靠近巴基斯坦边境",
+              "描述": "该基地地处605号公路(Route 605, Afghanistan)沿线,被海军陆战队视为塔利班活动的重要控制点",
+              "现状": "仍处于使用状态",
+              "数据来源": "military_supply_depot_251217/Firebase_Fiddlers_Green"
+            }
+          }
+        ]
+      },
+      {
+        "name": "阿富汗武装部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "790c4377e13bcdd2d050be74215a31bc",
+            "Name": "阿富汗武装部队",
+            "ServiceBranch": "武装部队",
+            "Country": "阿富汗",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Firebase_Fiddlers_Green"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军陆战队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "572a73d7e2b74bd38fe38885f9f7a4a5",
+            "Name": "美国海军陆战队",
+            "ServiceBranch": "海军陆战队",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Firebase_Fiddlers_Green"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第11海军陆战队第3营",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "c16cdc7073311a734d44351f5b58a9ec",
+            "Name": "第11海军陆战队第3营",
+            "ServiceBranch": "海军陆战队",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Firebase_Fiddlers_Green"
+            }
+          }
+        ]
+      },
+      {
+        "name": "剑之打击行动",
+        "type": "事件",
+        "attributes": [
+          {
+            "ID": "b1de7b0ae551670e9140256cc827172d",
+            "Name": "剑之打击行动",
+            "event_name": "剑之打击行动",
+            "event_type": "军事行动",
+            "occurrence_time": "2009年",
+            "location": "",
+            "initiator": "美国海军陆战队",
+            "participant": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Firebase_Fiddlers_Green"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "菲德勒斯格林",
+        "predicate": "驻扎",
+        "object": "阿富汗武装部队"
+      },
+      {
+        "subject": "菲德勒斯格林",
+        "predicate": "位于",
+        "object": "赫尔曼德省(Helmand Province)的纳瓦-伊巴拉克扎伊区(Nawa-Ibarakzai District)"
+      },
+      {
+        "subject": "菲德勒斯格林",
+        "predicate": "驻扎",
+        "object": "美国海军陆战队"
+      },
+      {
+        "subject": "第11海军陆战队第3营",
+        "predicate": "参与",
+        "object": "剑之打击行动"
+      },
+      {
+        "subject": "第11海军陆战队第3营",
+        "predicate": "建设",
+        "object": "菲德勒斯格林"
+      }
+    ]
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "dealStatus": 1,
+  "task_id": "45f3d755-d85a-4eb5-af4c-f7c836ece43e",
+  "text_id": "karte016_H2X",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANAPS15",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "df7154c6ef37b369f1d93329cde950ba",
+            "Name": "ANAPS15",
+            "Model": "ANAPS15",
+            "Alias": "H2X",
+            "Category": "导航与搜索雷达",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "X波段, 9375 MHz",
+            "Range": "100英里(160公里)",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "150米",
+            "AzimuthAccuracy": "",
+            "PeakPower": "40 kW",
+            "AveragePower": "50 W",
+            "RPM": "20转/分钟(20 rpm)",
+            "Platform": "B-17飞行堡垒轰炸机",
+            "Time": "第二次世界大战末期",
+            "Status": "",
+            "image_url": "picimg11401601.jpg",
+            "ExtendInfo": {
+              "英文名称": "ANAPS15",
+              "中文名称": "ANAPS15",
+              "描述": "该雷达属于X波段导航与搜索雷达,曾在第二次世界大战末期投入使用。它被安装在B-17飞行堡垒轰炸机上,用于执行轰炸任务,其昵称为Mickey。该雷达的天线采用抛物面反射器结构,通过Cutler馈电系统进行信号传输;反射器经过特殊改造(增加了额外的结构),从而在垂直方向上产生余割平方型(cosecant squared)波束。由于雷达被安装在一个倒置的雷达罩内(位于飞机机身下方),因此实际产生的波束图案为倒置的余割平方型(inverted cosecant squared pattern)",
+              "昵称": "Mickey",
+              "数据来源": "radartutorial/karte016_H2X"
+            }
+          }
+        ]
+      },
+      {
+        "name": "B-17飞行堡垒轰炸机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "d3b08c8c667ce24e3686f8d53f6cfb54",
+            "Name": "B-17飞行堡垒轰炸机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载平台": "ANAPS15",
+              "数据来源": "radartutorial/karte016_H2X"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Sperry 公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "99f79288d7f3a9d308c3ac5383cb4eb7",
+            "Name": "Sperry 公司",
+            "Country": "",
+            "FoundedYear": "1910-1986年",
+            "BusinessScope": "",
+            "KeyProducts": "ANAPS15雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte016_H2X"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "cdec568b28e79e2143e517050bd239dd",
+            "Name": "Christian Wolff",
+            "FullName": "Christian Wolff",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "出版者",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte016_H2X"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANAPS15",
+        "predicate": "使用",
+        "object": "B-17飞行堡垒轰炸机"
+      },
+      {
+        "subject": "ANAPS15",
+        "predicate": "制造",
+        "object": "Sperry 公司"
+      },
+      {
+        "subject": "Christian Wolff",
+        "predicate": "出版",
+        "object": "ANAPS15雷达教程"
+      }
+    ]
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "dealStatus": 1,
+  "task_id": "83735d29-a603-4711-84a5-bd198440c66b",
+  "text_id": "Jane_154",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "X-TAR 3D",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "696924d514161f225d3f490cacd083b7",
+            "Name": "X-TAR 3D",
+            "Model": "X-TAR 3D",
+            "Alias": "",
+            "Category": "3D搜索雷达",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "I/J波段",
+            "Range": "25km~50km",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "120W",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "巡逻快艇、滨海巡逻舰、大型军辅船",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "可靠性": "MTBF：35000h",
+              "研制厂商": "Oerlikon Contraves",
+              "敌我识别": "集成敌我识别天线，预留新一代IFF询问机安装接口",
+              "数据来源": "世界海用雷达手册/Jane_154"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Oerlikon Contraves",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "f0aa8fc1123f55770fdd332576d8bb73",
+            "Name": "Oerlikon Contraves",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "X-TAR 3D雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "世界海用雷达手册/Jane_154"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "X-TAR 3D",
+        "predicate": "制造",
+        "object": "Oerlikon Contraves"
+      },
+      {
+        "subject": "X-TAR 3D",
+        "predicate": "使用",
+        "object": "巡逻快艇"
+      },
+      {
+        "subject": "X-TAR 3D",
+        "predicate": "使用",
+        "object": "滨海巡逻舰"
+      },
+      {
+        "subject": "X-TAR 3D",
+        "predicate": "使用",
+        "object": "大型军辅船"
+      }
+    ]
+  }
+}

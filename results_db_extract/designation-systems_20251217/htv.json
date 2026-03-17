@@ -1,0 +1,94 @@
+{
+  "dealStatus": 1,
+  "task_id": "f0c59cb1-3bda-4784-9ed3-b88fc5b46320",
+  "text_id": "htv",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "高超音速试验飞行器(HTV)",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "f99c3eafc99912bf9e075fc2032a1b1f",
+            "Name": "高超音速试验飞行器(HTV)",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "Aerophysics Development Corp.",
+            "length": "3.93 米(12 英尺 11 英寸)",
+            "weight": "105 公斤(231 磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "第一级直径": "23 厘米(9 英尺)",
+              "最大速度": "马赫10(Mach 10)",
+              "推进系统": "第一级:7 枚固体燃料火箭; 第二级:4 枚 Wasp 型固体燃料火箭",
+              "备注": "HTV只是一个通用术语,并非指代该特定型号飞行器的专用名称; 这一术语也被用于描述其他多级火箭系统(最多可达6级),这些火箭由 NACA 和 NASA 负责研制",
+              "数据来源": "designation-systems_20251217/htv"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Aerophysics Development Corp.",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "c76be51ff673de4eb51c5ec1f1efa3f4",
+            "Name": "Aerophysics Development Corp.",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "制造高超音速试验飞行器",
+            "KeyProducts": "高超音速试验飞行器(HTV)",
+            "MajorCustomers": "美国空军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/htv"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "83ca07a20fbe29ad8551b7ab31700bf2",
+            "Name": "美国空军",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/htv"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Aerophysics Development Corp.",
+        "predicate": "制造",
+        "object": "高超音速试验飞行器(HTV)"
+      },
+      {
+        "subject": "美国空军",
+        "predicate": "使用",
+        "object": "高超音速试验飞行器(HTV)"
+      },
+      {
+        "subject": "NACA",
+        "predicate": "制造",
+        "object": "多级火箭系统"
+      },
+      {
+        "subject": "NASA",
+        "predicate": "制造",
+        "object": "多级火箭系统"
+      }
+    ]
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "dealStatus": 1,
+  "task_id": "32514da1-9e50-4e3a-ba6a-a66e8bf5c84b",
+  "text_id": "S-TEC_Sentry_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Sentry",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "1e32a160c6463a43e0fd1b8d7e1efaa4",
+            "Name": "Sentry",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "STEC Corporation(美国航空航天企业)",
+            "length": "8英尺0英寸(2.24米)",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "侦察型无人机(Reconnaissance UAV)",
+              "国籍": "美国",
+              "首飞时间": "1986年",
+              "设计背景": "Sentry是一款侦察型无人机,由位于德克萨斯州的STEC Systems公司(现隶属于DRS Unmanned Technologies)研发。其性能与BAI Dragon无人机相当,属于小型战场侦察装备。",
+              "结构特点": "采用碳纤维及凯夫拉尔材料制造,配备19.5千瓦(26马力)活塞发动机。",
+              "主要用途": "主要用于战场侦察任务。",
+              "载荷能力": "最大可携带60磅(27公斤)有效载荷",
+              "翼展": "11英尺0英寸(3.35米)",
+              "空重": "130磅(59公斤)",
+              "总重": "240磅(109公斤)",
+              "动力系统": "配备Herbrandson Dyad 290型发动机(输出功率26马力/20千瓦)",
+              "最大速度": "110英里/小时(175公里/小时)",
+              "续航时间": "8小时",
+              "最大飞行高度": "16,000英尺(4,900米)",
+              "武器系统": "可搭载BLU108传感器融合武器(BLU108 Sensor-Fused Weapon,反装甲弹药)。该武器在释放后通过小型降落伞稳定自身位置,随后向四个方向发射四枚子弹;子弹内置红外传感器,可在飞越装甲目标时自动锁定并穿透目标装甲。",
+              "市场合作": "STEC公司与美国TRW Corporation及以色列IAI公司合作,在国际市场上销售这款无人机产品。",
+              "备注": "该无人机未配备机组人员,完全由自动化系统控制",
+              "数据来源": "aircraft_weapon_wiki_20251212/S-TEC_Sentry_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "STEC Corporation",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e43a400f1b45f29c8c53e5a7694a22f0",
+            "Name": "STEC Corporation",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "航空航天",
+            "KeyProducts": "Sentry侦察型无人机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/S-TEC_Sentry_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DRS Unmanned Technologies",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "494d0893a16d2949239c7c34f0a89c85",
+            "Name": "DRS Unmanned Technologies",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "无人机研发与制造",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/S-TEC_Sentry_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "TRW Corporation",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "c53fccd23f4714484b601d6113d1eec9",
+            "Name": "TRW Corporation",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "与STEC公司合作销售Sentry无人机",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/S-TEC_Sentry_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "IAI公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a814b07f3ac78dfd65c0f1abed6a7fc4",
+            "Name": "IAI公司",
+            "Country": "以色列",
+            "FoundedYear": "",
+            "BusinessScope": "与STEC公司合作销售Sentry无人机",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/S-TEC_Sentry_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Sentry",
+        "predicate": "制造",
+        "object": "STEC Corporation"
+      },
+      {
+        "subject": "STEC Corporation",
+        "predicate": "隶属",
+        "object": "DRS Unmanned Technologies"
+      },
+      {
+        "subject": "STEC Corporation",
+        "predicate": "协同",
+        "object": "TRW Corporation"
+      },
+      {
+        "subject": "STEC Corporation",
+        "predicate": "协同",
+        "object": "IAI公司"
+      }
+    ]
+  }
+}

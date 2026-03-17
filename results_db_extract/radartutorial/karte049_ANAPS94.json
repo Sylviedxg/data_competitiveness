@@ -1,0 +1,140 @@
+{
+  "dealStatus": 1,
+  "task_id": "23674cc0-3411-4924-89f1-e173aa39f6e4",
+  "text_id": "karte049_ANAPS94",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANAPS94",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "f7056e80a831c6ea13d038a8b21ae298",
+            "Name": "ANAPS94",
+            "Model": "ANAPS94",
+            "Alias": "",
+            "Category": "侧视式机载雷达(Side-Looking Airborne Radar, SLAR)",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "50 海里(约 92 公里)",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "160 千瓦(kW)",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "OV1 Mohawk飞机",
+            "Time": "",
+            "Status": "",
+            "image_url": "l.print.png",
+            "ExtendInfo": {
+              "频率": "91009400 MHz(X波段)",
+              "脉冲重复频率(PRF)": "6948090000 Hz",
+              "脉冲宽度": "0.2 秒",
+              "探测范围": "50 海里(约 92 公里)",
+              "距离分辨率": "30 米",
+              "波束宽度": "0.45",
+              "描述": "ANAPS94是一款工作在X波段的侧视式机载雷达(Side-Looking Airborne Radar, SLAR)。该雷达装置安装在MOHAWK OV1D飞机的机身下方及右侧。飞行过程中生成的雷达图像数据会被记录在胶片上,飞机着陆后这些胶片会被送至地面的战术图像处理设施(Tactical Image Interpretation Facility, TIIF)进行进一步处理。 该雷达系统能够在驾驶舱内同时显示固定目标(PE模式)和移动目标(MTI模式)的信息",
+              "应用": "越南战争期间的应用: 在越南战争期间,ANAPS94是夜间探测地面车辆及沿海/内陆水域目标的主要工具,能够有效识别固定目标和移动目标,并监测关键区域的交通动态",
+              "数据来源": "radartutorial/karte049_ANAPS94"
+            }
+          }
+        ]
+      },
+      {
+        "name": "OV1 Mohawk",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "664f05f0002293788f15d6ca33f72b92",
+            "Name": "OV1 Mohawk",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "安装在OV1 Mohawk飞机的机身下方及右侧",
+              "型号": "OV1",
+              "数据来源": "radartutorial/karte049_ANAPS94"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Tactical Image Interpretation Facility",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "a8b4dadcbd0a52e79d73a0febb8903e7",
+            "Name": "Tactical Image Interpretation Facility",
+            "Location": "",
+            "Description": "地面的战术图像处理设施(Tactical Image Interpretation Facility, TIIF)进行进一步处理",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte049_ANAPS94"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "fb6e33ebe9283503705548701eb1cc4c",
+            "Name": "Christian Wolff",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "出版者: Christian Wolff",
+              "数据来源": "radartutorial/karte049_ANAPS94"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANAPS94",
+        "predicate": "使用",
+        "object": "OV1 Mohawk"
+      },
+      {
+        "subject": "ANAPS94",
+        "predicate": "驻扎",
+        "object": "Tactical Image Interpretation Facility"
+      },
+      {
+        "subject": "Christian Wolff",
+        "predicate": "制造",
+        "object": "ANAPS94"
+      }
+    ]
+  }
+}

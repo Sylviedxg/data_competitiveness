@@ -1,0 +1,84 @@
+{
+  "dealStatus": 1,
+  "task_id": "80f5d409-d087-408d-a3c0-58062ded7275",
+  "text_id": "St_Georges_Barracks_Sutton_Coldfield",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "St Georges Barracks",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "dff88b1d1c6fd9785225544340207aa7",
+            "Name": "St Georges Barracks",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "西米德兰兹郡(West Midlands)",
+              "所有者": "英国国防部(Ministry of Defence)",
+              "运营者": "英国陆军(British Army)",
+              "建造年份": "1942年",
+              "历史沿革": "该军营最初建于1942年,作为英国皇家空军(RAF)第216维护单位的驻地。1960年,其名称被正式改为St Georges Barracks,并成为步兵训练的中心。1972年起,这里还承担了英格兰威尔士和北爱尔兰地区军队人员的选拔工作。该选拔中心于1994年初关闭,大部分土地后来被出售用于住宅建设。目前,英国国防基础设施组织(Defence Infrastructure Organisation)仍在该军营内设有办公场所。",
+              "入口图片": "[St Georges House 的入口](...)",
+              "数据来源": "military_supply_depot_251217/St_Georges_Barracks_Sutton_Coldfield"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "b18d6528b39dfbcb8f6c7f5ad2225114",
+            "Name": "英国陆军",
+            "ServiceBranch": "陆军",
+            "Country": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/St_Georges_Barracks_Sutton_Coldfield"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "St Georges Barracks",
+        "predicate": "隶属",
+        "object": "英国国防部"
+      },
+      {
+        "subject": "St Georges Barracks",
+        "predicate": "运营者",
+        "object": "英国陆军"
+      },
+      {
+        "subject": "英国国防基础设施组织",
+        "predicate": "位于",
+        "object": "St Georges Barracks"
+      }
+    ]
+  }
+}

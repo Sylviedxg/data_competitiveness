@@ -1,0 +1,182 @@
+{
+  "dealStatus": 1,
+  "task_id": "44264fd5-9254-46f9-8e87-acaa72ebf6f3",
+  "text_id": "ratt-5806",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "舰载无线电电传系统",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "6487b63d8153432714d5c376cfa8a378",
+            "Name": "舰载无线电电传系统",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "舰载无线电电传系统",
+              "英文名称": "Radio Teletype Systems Afloat Carrier Frequency Shift Receiving System",
+              "描述": "载于BuShips Journal1958年6月刊。 返回海军无线电电传系统(RTTY/RATT)主页面:../rtty.htm 返回海军无线电系统主页面:../index.htm",
+              "数据来源": "data_navy_radio_20251215/ratt-5806"
+            }
+          }
+        ]
+      },
+      {
+        "name": "频率分集接收系统",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "ceb909104ecae5bb5de7ac0e781ace23",
+            "Name": "频率分集接收系统",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "在频率分集接收系统中,接收机被设置为在同一条信息的基础上,通过两个不同的无线电频率进行接收;这两个频率的信号强度会因大气条件而不断变化。因此,两个接收器输出的音频信号强度也会相应地产生差异。",
+              "数据来源": "data_navy_radio_20251215/ratt-5806"
+            }
+          }
+        ]
+      },
+      {
+        "name": "转换器-比较器组件",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "805aff558a99e166cf6246ef9a34d38b",
+            "Name": "转换器-比较器组件",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "在转换器-比较器组件中,只需通过操作面板上的两个开关进行简单的手动调节,即可将音频信号导入比较器中的选择单元。该选择单元会自动比较这两个信号,并仅将强度较高的那个信号传递给比较器的调制单元(keyer unit)。",
+              "数据来源": "data_navy_radio_20251215/ratt-5806"
+            }
+          }
+        ]
+      },
+      {
+        "name": "调制单元",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "0353d1ed4fd24faa139a0cb10049335a",
+            "Name": "调制单元",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "调制单元会将这些音频信号转换为直流脉冲(如图11所示)。",
+              "数据来源": "data_navy_radio_20251215/ratt-5806"
+            }
+          }
+        ]
+      },
+      {
+        "name": "电传打字机",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "052681a49037d94dd0c7ff7b6cb7811d",
+            "Name": "电传打字机",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "比较器的输出信号随后会被传输至电传打字机。",
+              "数据来源": "data_navy_radio_20251215/ratt-5806"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "舰载无线电电传系统",
+        "predicate": "使用",
+        "object": "频率分集接收系统"
+      },
+      {
+        "subject": "频率分集接收系统",
+        "predicate": "包含",
+        "object": "转换器-比较器组件"
+      },
+      {
+        "subject": "转换器-比较器组件",
+        "predicate": "连接",
+        "object": "调制单元"
+      },
+      {
+        "subject": "调制单元",
+        "predicate": "连接",
+        "object": "电传打字机"
+      }
+    ]
+  },
+  "error_msg": ""
+}

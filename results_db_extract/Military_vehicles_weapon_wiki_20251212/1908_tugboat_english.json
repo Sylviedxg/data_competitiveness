@@ -1,0 +1,162 @@
+{
+  "dealStatus": 1,
+  "task_id": "bc65720b-f82e-43e5-b243-0ee189705332",
+  "text_id": "1908_tugboat_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Essayons",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "525fdea0c0d3e11af0dd952bd6062973",
+            "Name": "Essayons",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "85英尺(26米)",
+            "width": "21英尺(6.4米)",
+            "height": "",
+            "gross_tonnage": "117吨",
+            "deadweight": "",
+            "build_year": "1908年",
+            "service_status_code": "已沉没",
+            "service_status_name": "沉没",
+            "registry_port": "德卢斯港(Duluth, Minnesota)",
+            "country_code": "US",
+            "country_name": "美国",
+            "ais_type_code": "拖船",
+            "ais_type_name": "拖船",
+            "vessel_class_code": "拖船",
+            "vessel_class_name": "拖船",
+            "vessel_type_code": "拖船",
+            "vessel_type_name": "拖船",
+            "owner": "Zenith Dredge公司",
+            "friend_foe": "非军事",
+            "update_time": "2009年",
+            "image_url": "",
+            "ExtendInfo": {
+              "净吨位": "42吨",
+              "排水量": "190吨",
+              "吃水深度": "11.5英尺(3.5米)",
+              "动力装置": "双膨胀式蒸汽机(输出功率450马力)",
+              "航速": "11.5节(约21.3公里/小时)",
+              "官方编号": "258278",
+              "船体材料": "钢板制造",
+              "舷窗玻璃厚度": "1.25英寸(3.2厘米)",
+              "船员编制": "2名军官及7名普通船员",
+              "建造商": "拉辛造船公司(Racine Boat Manufacturing Company)",
+              "所属单位": "美国陆军工程兵团(U.S. Army Corps of Engineers)",
+              "沉没地点": "明尼苏达州德卢斯港(Duluth, Minnesota)",
+              "沉没时间": "2009年",
+              "制造商": "拉辛造船公司(Racine Boat Manufacturing Company)",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/1908_tugboat_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Zenith Dredge公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "9c29722678fc19dadee31a86df6acfe5",
+            "Name": "Zenith Dredge公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "港口建设防波堤及码头施工以及疏浚工程",
+            "KeyProducts": "Essayons号拖船",
+            "MajorCustomers": "美国陆军工程兵团及私营企业",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/1908_tugboat_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德卢斯港",
+        "type": "港口",
+        "attributes": [
+          {
+            "ID": "0ce8d3512ab99f287132def333d2fe5c",
+            "Name": "德卢斯港",
+            "e_name": "",
+            "c_name": "",
+            "alt_name": "",
+            "country_code": "US",
+            "country_name": "美国",
+            "continent_e_name": "North America",
+            "continent_c_name": "北美洲",
+            "locode": "德卢斯",
+            "longitude": "",
+            "latitude": "",
+            "port_type": "港口",
+            "port_type_name": "港口",
+            "port_type_c_name": "港口",
+            "related_anch_id": "",
+            "related_anch_name": "",
+            "related_anch_c_name": "",
+            "area_code_name": "",
+            "area_name": "",
+            "area_c_name": "",
+            "anchorages": "",
+            "ports": "",
+            "terminals_cnt": "",
+            "berths_cnt": "",
+            "position_country_code2": "US",
+            "position_country_name": "美国",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/1908_tugboat_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Essayons",
+        "predicate": "隶属",
+        "object": "美国陆军工程兵团(U.S. Army Corps of Engineers)"
+      },
+      {
+        "subject": "Essayons",
+        "predicate": "制造",
+        "object": "拉辛造船公司(Racine Boat Manufacturing Company)"
+      },
+      {
+        "subject": "Essayons",
+        "predicate": "被收购",
+        "object": "Zenith Dredge公司"
+      },
+      {
+        "subject": "Zenith Dredge公司",
+        "predicate": "使用",
+        "object": "Essayons"
+      },
+      {
+        "subject": "Essayons",
+        "predicate": "沉没",
+        "object": "德卢斯港"
+      },
+      {
+        "subject": "Zenith Dredge公司",
+        "predicate": "制造",
+        "object": "USAV Essayons"
+      },
+      {
+        "subject": "Zenith Dredge公司",
+        "predicate": "制造",
+        "object": "Essayons(1982年)"
+      }
+    ]
+  }
+}

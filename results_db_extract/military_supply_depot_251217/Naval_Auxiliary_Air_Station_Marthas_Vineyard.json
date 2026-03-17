@@ -1,0 +1,142 @@
+{
+  "dealStatus": 1,
+  "task_id": "421feec2-d5c9-451a-b164-8ac40f2531b7",
+  "text_id": "Naval_Auxiliary_Air_Station_Marthas_Vineyard",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "埃德加敦机场",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "3da4fb5874758a2790e0f6b61343dafa",
+            "Name": "埃德加敦机场",
+            "acquire_time": "",
+            "icao": "",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "",
+            "apttype_name": "",
+            "country_code": "",
+            "country_name": "",
+            "state": "",
+            "city": "",
+            "full_name": "",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "",
+            "taf_elevation_m": "",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "airport_use": "",
+            "runways_count": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "美国马萨诸塞州的杜克斯县，同时隶属于埃德加敦和韦斯特蒂斯伯里地区",
+              "使用时间": "1943-1946年",
+              "所有权与运营方": "所有者为美国国防部，运营方为美国海军",
+              "使用情况": "该机场不对公众开放",
+              "建造时间": "1943年",
+              "最终用途": "转为民用设施",
+              "相关战役": "参与第二次世界大战期间的军事行动",
+              "驻军信息": "航母航空服务单位22曾驻扎于此，负责飞机的维护人员培训以及目标机的拖曳作业",
+              "其他设施": "机场内建有三条长度均为3,700英尺的跑道（铺设了沥青），设有救援船只及相应的救援人员；在埃德加敦机场附近设立了火箭发射场（该发射场在战争期间被关闭）；诺曼斯兰德靶场上设置了用于射击训练的目标设施",
+              "退役后的用途": "1946年5月27日正式退役后，由美国政府交由当地县政府管理并用于民用航空目的，如今作为(wikiMartha')继续投入使用",
+              "数据来源": "military_supply_depot_251217/Naval_Auxiliary_Air_Station_Marthas_Vineyard"
+            }
+          }
+        ]
+      },
+      {
+        "name": "诺曼斯兰德靶场",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "9b0dcef5d0e6a171d5e7e81d4d74e0f4",
+            "Name": "诺曼斯兰德靶场",
+            "Location": "埃德加敦机场附近",
+            "Description": "设置了用于射击训练的目标设施",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Naval_Auxiliary_Air_Station_Marthas_Vineyard"
+            }
+          }
+        ]
+      },
+      {
+        "name": "火箭发射场",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "4d90eeebf26d4fa991e73b452d2b5078",
+            "Name": "火箭发射场",
+            "Location": "埃德加敦机场附近（Edgartown Airfield）",
+            "Description": "该发射场在战争期间被关闭",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Naval_Auxiliary_Air_Station_Marthas_Vineyard"
+            }
+          }
+        ]
+      },
+      {
+        "name": "航母航空服务单位22",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "88087d9c4db1011a3b02ee0c01948a7d",
+            "Name": "航母航空服务单位22",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Naval_Auxiliary_Air_Station_Marthas_Vineyard"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "埃德加敦机场",
+        "predicate": "位于",
+        "object": "美国马萨诸塞州的杜克斯县"
+      },
+      {
+        "subject": "埃德加敦机场",
+        "predicate": "隶属",
+        "object": "埃德加敦"
+      },
+      {
+        "subject": "埃德加敦机场",
+        "predicate": "隶属",
+        "object": "韦斯特蒂斯伯里"
+      },
+      {
+        "subject": "航母航空服务单位22",
+        "predicate": "驻扎",
+        "object": "埃德加敦机场"
+      },
+      {
+        "subject": "诺曼斯兰德靶场",
+        "predicate": "位于",
+        "object": "埃德加敦机场附近"
+      },
+      {
+        "subject": "火箭发射场",
+        "predicate": "位于",
+        "object": "埃德加敦机场附近（Edgartown Airfield）"
+      }
+    ]
+  }
+}

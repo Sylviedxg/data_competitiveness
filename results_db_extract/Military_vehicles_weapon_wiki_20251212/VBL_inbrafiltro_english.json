@@ -1,0 +1,123 @@
+{
+  "dealStatus": 1,
+  "task_id": "a27381fb-4036-4333-8f0d-e270b0f6de32",
+  "text_id": "VBL_inbrafiltro_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "VBL Gladiador",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "9d0de8d4df637b98f166f4b1ced7f423",
+            "Name": "VBL Gladiador",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "巴西(Brazil)",
+            "manufacturer": "Grupo Inbra",
+            "length": "3.80米(4.00米长版本)",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "质量": "3.5吨",
+              "宽度": "2.02米",
+              "高度": "1.70米",
+              "乘员人数": "Gladiador I型:2人, Gladiador II型:5人",
+              "防护等级": "Gladiador I型:符合STANAG 1标准(可抵御7.6251毫米NATO弹药及弹片), Gladiador II型:符合STANAG 2标准(更高级别的防护性能)",
+              "主要武器": "具体武器配置因型号而异",
+              "发动机": "2.5升TDI柴油发动机(带中冷器),最大功率115马力(3800转/分钟),扭矩29.0牛米(1600转/分钟)",
+              "最大续航里程": "640公里(配备外部燃料箱后可延长至1000公里)",
+              "最高时速": "120公里/小时",
+              "离地间隙": "0.35米",
+              "应用": "适用于公路行驶及复杂地形(无需拖车或额外燃料箱)",
+              "最大载重": "约1600公斤",
+              "附加功能": "具备化学生物或放射性物质防护能力;低热信号特性;支持夜间作战;可通过巴西空军的C130运输机进行空运",
+              "车辆两侧": "装有烟雾弹发射器",
+              "最新版本": "2015年推出的Gladiador II型配备了STANAG 2级防护系统及远程控制武器(如REMAX 3)",
+              "研发成本": "2400万雷亚尔",
+              "用户单位": "帕拉纳州军事警察(至少拥有一辆测试用车), 其他地区军事警察部门(部分地区尚未正式采用该车型)",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/VBL_inbrafiltro_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "帕拉纳州军事警察",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "c8afe52812d68ce6710ee99bd7e701e4",
+            "Name": "帕拉纳州军事警察",
+            "ServiceBranch": "军事警察",
+            "Country": "巴西",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/VBL_inbrafiltro_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Grupo Inbra",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "d07de564caf7df2e2df7bab4bc99931c",
+            "Name": "Grupo Inbra",
+            "Country": "巴西",
+            "FoundedYear": "",
+            "BusinessScope": "设计和制造军事及警察用车辆",
+            "KeyProducts": "VBL Gladiador",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/VBL_inbrafiltro_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Iveco LMV",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "28fa5a4d629901dda45229e20520ca99",
+            "Name": "Iveco LMV",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/VBL_inbrafiltro_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "VBL Gladiador",
+        "predicate": "制造",
+        "object": "Grupo Inbra"
+      },
+      {
+        "subject": "帕拉纳州军事警察",
+        "predicate": "使用",
+        "object": "VBL Gladiador"
+      },
+      {
+        "subject": "VBL Gladiador",
+        "predicate": "被选中",
+        "object": "Iveco LMV"
+      }
+    ]
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "dealStatus": 1,
+  "task_id": "90212a25-8eaa-4026-b467-eda19b987c75",
+  "text_id": "Jane_99",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AN/SPS-66",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "01369a2dc8e4ac05e2ff5440c59c736e",
+            "Name": "AN/SPS-66",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "22.86km~74.08km",
+            "Altitude": "",
+            "Diameter": "0.76m(AN/SPS-66) 1.22m(AN/SPS-66)",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "5kW",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "服役，不再生产",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "导航和对海搜索",
+              "频段及频率": "I(9375±25)MHz",
+              "研制厂商": "Raytheon Marine Co.",
+              "装备情况": "AN/SPS-66 雷达广泛装备美国海军和海岸警卫队以及其他国家的海军，AN/SPS-66雷达装备美国海岸警卫队",
+              "技术特点": "AN/SPS-66 雷达是一种用于小型军舰的导航雷达。该雷达能够提供回波的精确方位，并通过选用具有数字化显示的 VRM 模式来对目标进行精确测量。 AN/SPS-66雷达装有一种完全防水的显示器。一种机内的警报系统使得可以在舰艇周围230.43m~12870km建立一个警戒地带。任何进入警戒地带的目标将使雷达发出警报声并标识目标。采用一种旋转开关，这样当俯仰角达到 80^{°} 及其以上时，雷达就可以自动关闭。",
+              "波束宽度": "方位 3.5^{°} (AN/SPS-66) 1.9° (AN/SPS-66) 仰角 29° (AN/SPS-66) 22° (AN/SPS-66)",
+              "数据来源": "世界海用雷达手册/Jane_99"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Raytheon Marine Co.",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "c3476f1bfa5cfa91712739d5fc2c90c4",
+            "Name": "Raytheon Marine Co.",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "雷达和电子战系统研制",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Raytheon Marine Co.",
+              "数据来源": "世界海用雷达手册/Jane_99"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AN/SPS-66",
+        "predicate": "制造",
+        "object": "Raytheon Marine Co."
+      },
+      {
+        "subject": "AN/SPS-66",
+        "predicate": "使用",
+        "object": "美国海军"
+      },
+      {
+        "subject": "AN/SPS-66",
+        "predicate": "使用",
+        "object": "美国海岸警卫队"
+      },
+      {
+        "subject": "AN/SPS-66",
+        "predicate": "使用",
+        "object": "其他国家的海军"
+      }
+    ]
+  }
+}

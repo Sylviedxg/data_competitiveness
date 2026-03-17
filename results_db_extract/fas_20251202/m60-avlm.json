@@ -1,0 +1,156 @@
+{
+  "dealStatus": 1,
+  "task_id": "bb7ecb01-b0c9-4fa6-908a-218ee88c0723",
+  "text_id": "m60-avlm",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "M60装甲车",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "85130e03d11885fccbcc7175c794c858",
+            "Name": "M60装甲车",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "美国",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/m60-avlm"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MICLIC",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "9af7e03794cf6ea2a2314656bcbcb096",
+            "Name": "MICLIC",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "美国",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/m60-avlm"
+            }
+          }
+        ]
+      },
+      {
+        "name": "M58型扫雷系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "f46122feb139c5c71bd598650a6cf1a9",
+            "Name": "M58型扫雷系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "美国",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/m60-avlm"
+            }
+          }
+        ]
+      },
+      {
+        "name": "推土坦克",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "d1c1b641e6d7fab5b1b070a5401607a4",
+            "Name": "推土坦克",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/m60-avlm"
+            }
+          }
+        ]
+      },
+      {
+        "name": "布拉德利步兵小队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "6c36d2336c9fec070482c1201a8caf15",
+            "Name": "布拉德利步兵小队",
+            "ServiceBranch": "陆军",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/m60-avlm"
+            }
+          }
+        ]
+      },
+      {
+        "name": "工兵排",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "ba40d2a0ebc954cbd11aa7079144b72f",
+            "Name": "工兵排",
+            "ServiceBranch": "陆军",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/m60-avlm"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "M60装甲车",
+        "predicate": "发射",
+        "object": "MICLIC"
+      },
+      {
+        "subject": "MICLIC",
+        "predicate": "清除",
+        "object": "障碍物"
+      },
+      {
+        "subject": "工兵排",
+        "predicate": "使用",
+        "object": "MICLIC"
+      },
+      {
+        "subject": "工兵排",
+        "predicate": "使用",
+        "object": "推土坦克"
+      },
+      {
+        "subject": "工兵排",
+        "predicate": "使用",
+        "object": "布拉德利步兵小队"
+      }
+    ]
+  },
+  "error_msg": ""
+}

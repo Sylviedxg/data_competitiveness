@@ -1,0 +1,139 @@
+{
+  "dealStatus": 1,
+  "task_id": "83f42976-c743-4c2f-9aab-ce248735a17c",
+  "text_id": "m-17",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "雷神导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "6024a8b73c5d11fa2ae934cf9586ebc7",
+            "Name": "雷神导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "道格拉斯公司",
+            "length": "",
+            "weight": "",
+            "image_url": "美国空军(USAF),波音公司(Boeing)",
+            "ExtendInfo": {
+              "结构": "单级火箭",
+              "推进系统": "主推进器为MB3型火箭发动机,辅助推进器为两台洛克达因LR101发动机",
+              "载荷能力": "可携带1.45吨当量的W49热核弹头",
+              "最大射程": "2400公里(1500英里)",
+              "制导精度": "惯性制导系统的定位误差在300米至3200米之间",
+              "存储方式": "导弹发射前需水平存放于防护设施中,发射前再竖立并加注燃料",
+              "反应时间": "约10分钟",
+              "总产量": "约225枚",
+              "最高部署数量": "60枚",
+              "后续用途": "退役后的雷神导弹被改装为反卫星武器",
+              "其他信息": "1962年被用于多项高空核试验,1963年被重新命名为PGM17系列,麦克唐纳道格拉斯公司将其发展为德尔塔(Delta)系列航天发射器",
+              "数据来源": "designation-systems_20251217/m-17"
+            }
+          }
+        ]
+      },
+      {
+        "name": "洛克达因公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "be2c50279cb9f6832905421d6ef156af",
+            "Name": "洛克达因公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "生产火箭发动机",
+            "KeyProducts": "S3D液体燃料发动机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-17"
+            }
+          }
+        ]
+      },
+      {
+        "name": "麦克唐纳道格拉斯公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "8cf475c3578c701945f0a6de94b09965",
+            "Name": "麦克唐纳道格拉斯公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "导弹制造与航天发射器开发",
+            "KeyProducts": "德尔塔(Delta)系列航天发射器",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-17"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国皇家空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "89081595a826a5fd4e46d04170977b88",
+            "Name": "英国皇家空军",
+            "ServiceBranch": "空军",
+            "Country": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-17"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波音公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e97134a38352aae9585b6b7bf3a1f90a",
+            "Name": "波音公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "航空航天制造",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-17"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "雷神导弹",
+        "predicate": "制造",
+        "object": "道格拉斯公司"
+      },
+      {
+        "subject": "雷神导弹",
+        "predicate": "使用",
+        "object": "洛克达因公司"
+      },
+      {
+        "subject": "雷神导弹",
+        "predicate": "驻扎",
+        "object": "英国皇家空军"
+      },
+      {
+        "subject": "麦克唐纳道格拉斯公司",
+        "predicate": "发展",
+        "object": "雷神导弹"
+      }
+    ]
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "dealStatus": 1,
+  "task_id": "31d13a91-af37-465a-bf74-142334446026",
+  "text_id": "2022_Jarqli_airstrikes",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "贾尔格利",
+        "type": "港口",
+        "attributes": [
+          {
+            "ID": "d7e5954f6bbbdb52edb8f19a463a9d12",
+            "Name": "贾尔格利",
+            "e_name": "",
+            "c_name": "",
+            "alt_name": "",
+            "country_code": "",
+            "country_name": "",
+            "continent_e_name": "",
+            "continent_c_name": "",
+            "locode": "",
+            "longitude": "",
+            "latitude": "",
+            "port_type": "",
+            "port_type_name": "",
+            "port_type_c_name": "",
+            "related_anch_id": "",
+            "related_anch_name": "",
+            "related_anch_c_name": "",
+            "area_code_name": "",
+            "area_name": "",
+            "area_c_name": "",
+            "anchorages": "",
+            "ports": "",
+            "terminals_cnt": "",
+            "berths_cnt": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "阿勒颇省(Aleppo Governorate)的贾尔格利(Jarqli)",
+              "数据来源": "military_supply_depot_251217/2022_Jarqli_airstrikes"
+            }
+          }
+        ]
+      },
+      {
+        "name": "叙利亚阿拉伯军队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "ab0ead236ac17ff6767b406cfc54dc6f",
+            "Name": "叙利亚阿拉伯军队",
+            "ServiceBranch": "陆军",
+            "Country": "叙利亚",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/2022_Jarqli_airstrikes"
+            }
+          }
+        ]
+      },
+      {
+        "name": "土耳其空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "f531ec220522d4b0c2b469a2f40a4abe",
+            "Name": "土耳其空军",
+            "ServiceBranch": "空军",
+            "Country": "土耳其",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/2022_Jarqli_airstrikes"
+            }
+          }
+        ]
+      },
+      {
+        "name": "叙利亚民主力量",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "7aa1765c32e6f3c5e7b0aeb4e4e8345b",
+            "Name": "叙利亚民主力量",
+            "ServiceBranch": "",
+            "Country": "叙利亚",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/2022_Jarqli_airstrikes"
+            }
+          }
+        ]
+      },
+      {
+        "name": "2022年对叙利亚的空袭贾尔格利(Jarqli)空袭事件",
+        "type": "事件",
+        "attributes": [
+          {
+            "ID": "fc9483c5fafca2c00c2c26085b2a9c30",
+            "Name": "2022年对叙利亚的空袭贾尔格利(Jarqli)空袭事件",
+            "event_name": "2022年对叙利亚的空袭贾尔格利(Jarqli)空袭事件",
+            "event_type": "空袭",
+            "occurrence_time": "2022年8月16日",
+            "location": "阿勒颇省(Aleppo Governorate)的贾尔格利(Jarqli)",
+            "initiator": "土耳其空军(Turkish Air Force)",
+            "participant": "叙利亚阿拉伯军队(Syrian Arab Army), 叙利亚民主力量(Syrian Democratic Forces)",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/2022_Jarqli_airstrikes"
+            }
+          }
+        ]
+      },
+      {
+        "name": "科班",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "30e83d2fc95d961791fe15cabee3461c",
+            "Name": "科班",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "科班(Koban)附近",
+              "数据来源": "military_supply_depot_251217/2022_Jarqli_airstrikes"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "土耳其空军(Turkish Air Force)",
+        "predicate": "驻扎",
+        "object": "2022年对叙利亚的空袭贾尔格利(Jarqli)空袭事件"
+      },
+      {
+        "subject": "叙利亚阿拉伯军队(Syrian Arab Army)",
+        "predicate": "位于",
+        "object": "科班(Koban)附近的军事基地"
+      },
+      {
+        "subject": "叙利亚民主力量(Syrian Democratic Forces)",
+        "predicate": "参与",
+        "object": "2022年对叙利亚的空袭贾尔格利(Jarqli)空袭事件"
+      }
+    ]
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "dealStatus": 1,
+  "task_id": "a7e9a621-ba6b-4071-9d74-c7daa06b2ad3",
+  "text_id": "tn342",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "TN-342/WRT",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "12f02acf80eb28326b7590a90d556bbe",
+            "Name": "TN-342/WRT",
+            "Model": "TN-342/WRT",
+            "Alias": "",
+            "Category": "发射天线调谐器",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "/images/P1010015.JPG, /images/P1010034.JPG",
+            "ExtendInfo": {
+              "作用": "实现AN/WRT-2高频发射机与天线之间的阻抗匹配",
+              "组成部分": "自动变压器及其驱动电机、配置开关、用于调节电感器参数的开关组件、风扇装置",
+              "维护记录": "初次使用后进行了彻底清洁",
+              "问题": "控制连接器已严重腐蚀,需要更换;设备内部有一些松动部件(如长螺丝等),需要进一步检查并修复",
+              "相关文档": "AN/WRT-2用户手册中下载TN-342的详细说明(文件大小:13 MB PDF格式)",
+              "数据来源": "data_navy_radio_20251215/tn342"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AN/WRT-2",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "b7966280f095937e721606305491e446",
+            "Name": "AN/WRT-2",
+            "Model": "AN/WRT-2",
+            "Alias": "",
+            "Category": "高频发射机",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "相关设备": "TN-342/WRT发射天线调谐器",
+              "数据来源": "data_navy_radio_20251215/tn342"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "TN-342/WRT",
+        "predicate": "使用",
+        "object": "AN/WRT-2"
+      },
+      {
+        "subject": "TN-342/WRT",
+        "predicate": "包含",
+        "object": "自动变压器及其驱动电机"
+      },
+      {
+        "subject": "TN-342/WRT",
+        "predicate": "包含",
+        "object": "配置开关"
+      },
+      {
+        "subject": "TN-342/WRT",
+        "predicate": "包含",
+        "object": "用于调节电感器参数的开关组件"
+      },
+      {
+        "subject": "TN-342/WRT",
+        "predicate": "包含",
+        "object": "风扇装置"
+      }
+    ]
+  },
+  "error_msg": ""
+}

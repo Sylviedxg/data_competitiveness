@@ -1,0 +1,206 @@
+{
+  "dealStatus": 1,
+  "task_id": "a9cbc58b-5d6e-435e-bcc3-31c33a370cf4",
+  "text_id": "Type_342_Radar",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Type 342雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "2430a7c04c5f9e9ed64d4219bdeab989",
+            "Name": "Type 342雷达",
+            "Model": "Type 342",
+            "Alias": "",
+            "Category": "火控雷达系统",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "厘米波段",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "053K型江东级护卫舰",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radar_wikipedia_20251210/Type_342_Radar"
+            }
+          }
+        ]
+      },
+      {
+        "name": "HQ-61型地对空导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "9853b6d4e07a518f0b568fcab43ccaf8",
+            "Name": "HQ-61型地对空导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "中国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radar_wikipedia_20251210/Type_342_Radar"
+            }
+          }
+        ]
+      },
+      {
+        "name": "053K型江东级护卫舰",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "b4c250484a827f78e99ca6f97452ba1c",
+            "Name": "053K型江东级护卫舰",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "中国",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载平台": "Type 342雷达",
+              "数据来源": "radar_wikipedia_20251210/Type_342_Radar"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Type 345雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "84fd00f00209512b471f81d0014a5394",
+            "Name": "Type 345雷达",
+            "Model": "Type 345",
+            "Alias": "",
+            "Category": "火控雷达系统",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "053H2G型护卫舰",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radar_wikipedia_20251210/Type_342_Radar"
+            }
+          }
+        ]
+      },
+      {
+        "name": "053H2G型护卫舰",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "98525c46067bbbe43602a0c9b87bc20c",
+            "Name": "053H2G型护卫舰",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "中国",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载平台": "Type 345雷达",
+              "数据来源": "radar_wikipedia_20251210/Type_342_Radar"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Type 342雷达",
+        "predicate": "使用",
+        "object": "053K型江东级护卫舰"
+      },
+      {
+        "subject": "Type 342雷达",
+        "predicate": "替代",
+        "object": "Type 345雷达"
+      },
+      {
+        "subject": "Type 345雷达",
+        "predicate": "使用",
+        "object": "053H2G型护卫舰"
+      },
+      {
+        "subject": "HQ-61型地对空导弹",
+        "predicate": "使用",
+        "object": "Type 342雷达"
+      }
+    ]
+  },
+  "error_msg": ""
+}

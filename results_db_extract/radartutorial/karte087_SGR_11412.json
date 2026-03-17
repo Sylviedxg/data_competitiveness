@@ -1,0 +1,156 @@
+{
+  "dealStatus": 1,
+  "task_id": "c52ed43c-0796-4a3b-adf3-f5cb2a51d121",
+  "text_id": "karte087_SGR_11412",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "LW02",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "aea79db9c8c03c3de2aacf13eb85d6a7",
+            "Name": "LW02",
+            "Model": "LW02",
+            "Alias": "SGR11412",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "Hollandse Signaalapparaten BV(SIGNAAL)",
+            "Comments": "本文档遵循GNU自由文档许可证(GNU Free Documentation License)及Creative Commons Attribution-Share Alike 3.0 Unported许可证。可能还存在其他适用条款",
+            "Country": "",
+            "Frequency": "L波段",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "600千瓦",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "logossignaal.png",
+            "ExtendInfo": {
+              "频率": "12201350 MHz(L波段)",
+              "探测范围": "140海里(约260公里)",
+              "天线旋转速度": "110转/分钟",
+              "工作频段": "L波段",
+              "用途": "长距离空中监视雷达",
+              "天线尺寸": "宽7.8米高4.25米,重量为0.95公吨",
+              "出口国家": "首先出口至瑞典,随后包括澳大利亚哥伦比亚和德国",
+              "数据来源": "radartutorial/karte087_SGR_11412"
+            }
+          }
+        ]
+      },
+      {
+        "name": "HNLMS Noord Brabant",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "a1a297b960e86bc69a9d7ef3bc653fb4",
+            "Name": "HNLMS Noord Brabant",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "logossignaal.png",
+            "ExtendInfo": {
+              "描述": "LW02 雷达装置安装在HNLMS Noord Brabant号舰船上",
+              "数据来源": "radartutorial/karte087_SGR_11412"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Hollandse Signaalapparaten BV(SIGNAAL)",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "5c3c9109822601e1f743c4794310f022",
+            "Name": "Hollandse Signaalapparaten BV(SIGNAAL)",
+            "Country": "荷兰",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "LW02雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Hollandse Signaalapparaten BV(SIGNAAL)",
+              "数据来源": "radartutorial/karte087_SGR_11412"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "509937e383d4b1605fab15a6b31d19ed",
+            "Name": "Christian Wolff",
+            "FullName": "Christian Wolff",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "视频来源: YouTube频道",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte087_SGR_11412"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "LW02",
+        "predicate": "使用",
+        "object": "HNLMS Noord Brabant"
+      },
+      {
+        "subject": "LW02",
+        "predicate": "制造",
+        "object": "Hollandse Signaalapparaten BV(SIGNAAL)"
+      },
+      {
+        "subject": "HNLMS Noord Brabant",
+        "predicate": "使用",
+        "object": "LW02"
+      }
+    ]
+  }
+}

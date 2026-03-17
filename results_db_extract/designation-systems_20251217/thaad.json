@@ -1,0 +1,160 @@
+{
+  "dealStatus": 1,
+  "task_id": "de5de601-4e09-4db5-a947-d6a00cf2d9cc",
+  "text_id": "thaad",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "THAAD导弹防御系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "64ef95752a01a8f5206abaa03f11d9c8",
+            "Name": "THAAD导弹防御系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "洛克希德马丁公司",
+            "length": "6.17米",
+            "weight": "900公斤",
+            "image_url": "",
+            "ExtendInfo": {
+              "最大飞行高度": "150公里",
+              "最大射程": "200公里",
+              "推进系统": "普拉特惠特尼(Pratt Whitney)固体燃料火箭发动机",
+              "弹头类型": "无爆炸性弹头(通过直接撞击摧毁目标)",
+              "别名": "Terminal High Altitude Area Defense",
+              "备注": "最初名为Theater High Altitude Area Defense,后于2004年更名为THAAD",
+              "数据来源": "designation-systems_20251217/thaad"
+            }
+          }
+        ]
+      },
+      {
+        "name": "洛克希德马丁公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "7ea0c0121113de58d469e9c4d2e82bd7",
+            "Name": "洛克希德马丁公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "导弹防御系统研发与制造",
+            "KeyProducts": "THAAD导弹防御系统",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/thaad"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ANTPY2型地面雷达(GBR)",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "69fbb8c08ff66cd458e67dbb11ef0b62",
+            "Name": "ANTPY2型地面雷达(GBR)",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "1000公里(600英里)",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "目标识别与跟踪",
+              "数据来源": "designation-systems_20251217/thaad"
+            }
+          }
+        ]
+      },
+      {
+        "name": "M1120型发射车",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "cd105ab5738b88be7ad52d8d36f12c53",
+            "Name": "M1120型发射车",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载数量": "8枚导弹",
+              "数据来源": "designation-systems_20251217/thaad"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Patriot PAC3导弹防御系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "ba4b8c2a8b8e26726b43f9b5ffc2414e",
+            "Name": "Patriot PAC3导弹防御系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "可与THAAD系统协同使用",
+              "数据来源": "designation-systems_20251217/thaad"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "THAAD导弹防御系统",
+        "predicate": "制造",
+        "object": "洛克希德马丁公司"
+      },
+      {
+        "subject": "THAAD导弹防御系统",
+        "predicate": "使用",
+        "object": "M1120型发射车"
+      },
+      {
+        "subject": "THAAD导弹防御系统",
+        "predicate": "使用",
+        "object": "ANTPY2型地面雷达(GBR)"
+      },
+      {
+        "subject": "THAAD导弹防御系统",
+        "predicate": "协同",
+        "object": "Patriot PAC3导弹防御系统"
+      }
+    ]
+  }
+}

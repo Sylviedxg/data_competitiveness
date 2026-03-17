@@ -1,0 +1,123 @@
+{
+  "dealStatus": 1,
+  "task_id": "09164e33-102c-44b9-9ff2-c36465fe01dc",
+  "text_id": "karte095_ANFPS71",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANFPS71",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "0d4faf05c77895332daafbec655ff160",
+            "Name": "ANFPS71",
+            "Model": "ANFPS71",
+            "Alias": "",
+            "Category": "空中监视与目标获取雷达",
+            "Role": "",
+            "Manufacturer": "Raytheon",
+            "Comments": "本文档遵循GNU自由文档许可证(GNU Free Documentation License)以及Creative Commons Attribution-Share Alike 3.0 Unported许可证。部分内容可能还受到其他附加条款的约束",
+            "Country": "",
+            "Frequency": "",
+            "Range": "200海里(约370公里)",
+            "Altitude": "",
+            "Diameter": "40英尺",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "5 MW",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "logosRaytheon.logo.png",
+            "ExtendInfo": {
+              "频率": "12201350 MHz(L波段)",
+              "脉冲重复频率(PRF)": "325400 Hz",
+              "脉冲宽度": "2 s",
+              "探测范围": "200海里(约370公里)",
+              "天线旋转速度": "6分钟/圈",
+              "波束宽度": "1.4",
+              "垂直波束宽度": "6.2",
+              "描述": "ANFPS71是一款工作在L波段的空中监视与目标获取雷达,被用于某些Nike导弹基地中,作为备用电池获取雷达(Alternative Battery Acquisition Radar, ABAR)。选择使用该雷达而非原计划中的HIPAR雷达,主要是出于成本考虑。该雷达采用了双曲面抛物面反射器结构,其反射器的最大开口宽度为40英尺;其垂直波束宽度为6.2。",
+              "英文名称": "ANFPS71",
+              "中文名称": "ANFPS71",
+              "数据来源": "radartutorial/karte095_ANFPS71"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Nike导弹基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "43c59685bc462a96cc167003d4e73be4",
+            "Name": "Nike导弹基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "被用于某些Nike导弹基地中,作为备用电池获取雷达(Alternative Battery Acquisition Radar, ABAR)",
+              "数据来源": "radartutorial/karte095_ANFPS71"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Raytheon",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "8af88478513db5c800248602397a5fcd",
+            "Name": "Raytheon",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "logosRaytheon.logo.png",
+            "ExtendInfo": {
+              "制造商": "Raytheon",
+              "数据来源": "radartutorial/karte095_ANFPS71"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANFPS71",
+        "predicate": "驻扎",
+        "object": "Nike导弹基地"
+      },
+      {
+        "subject": "ANFPS71",
+        "predicate": "制造",
+        "object": "Raytheon"
+      }
+    ]
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "dealStatus": 1,
+  "task_id": "7bd77c4c-90bf-4820-a143-cd0e27018109",
+  "text_id": "Friedrichshafen_G.II_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Friedrichshafen G.II",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "a0433947a4ce99e872f54ec42505eef2",
+            "Name": "Friedrichshafen G.II",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "轰炸机",
+              "制造商": "Flugzeugbau Friedrichshafen GmbH",
+              "生产数量": "Friedrichshafen公司制造了18架,Daimler Motoren Gesellschaft公司制造了30架",
+              "长度": "11.41米",
+              "上翼展": "19.7米",
+              "下翼展": "18.85米",
+              "高度": "3.65米",
+              "翼面积": "75平方米",
+              "空重": "1,930千克",
+              "总重": "3,171千克",
+              "动力系统": "2台Benz Bz.IV型六缸水冷活塞发动机,每台输出功率150千瓦(200马力)",
+              "武器配置": "3挺7.92毫米Parabellum MG14机枪",
+              "载弹量": "300千克",
+              "使用国家": "德国帝国",
+              "备注": "机组人员包括3名成员:后部机枪手飞行员以及兼任机头炮手的轰炸手。",
+              "数据来源": "aircraft_weapon_wiki_20251212/Friedrichshafen_G.II_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国帝国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "1c7081c7b1d7c6667dd6f7047e27f4c4",
+            "Name": "德国帝国空军",
+            "ServiceBranch": "空军",
+            "Country": "德国帝国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Friedrichshafen_G.II_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Flugzeugbau Friedrichshafen GmbH",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "ba81b47b72a7ef430e225dd6afad9521",
+            "Name": "Flugzeugbau Friedrichshafen GmbH",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "Friedrichshafen G.II轰炸机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Friedrichshafen_G.II_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Daimler Motoren Gesellschaft",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "eb357107331a0faa3467188e54243ad0",
+            "Name": "Daimler Motoren Gesellschaft",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "Friedrichshafen G.II轰炸机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Friedrichshafen_G.II_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国帝国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "76181ba39ea8d8cf2fb20d184c42d597",
+            "Name": "德国帝国",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Friedrichshafen_G.II_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Friedrichshafen G.II",
+        "predicate": "制造",
+        "object": "Flugzeugbau Friedrichshafen GmbH"
+      },
+      {
+        "subject": "Friedrichshafen G.II",
+        "predicate": "制造",
+        "object": "Daimler Motoren Gesellschaft"
+      },
+      {
+        "subject": "Friedrichshafen G.II",
+        "predicate": "使用",
+        "object": "德国帝国空军"
+      },
+      {
+        "subject": "德国帝国空军",
+        "predicate": "隶属",
+        "object": "德国帝国"
+      }
+    ]
+  }
+}

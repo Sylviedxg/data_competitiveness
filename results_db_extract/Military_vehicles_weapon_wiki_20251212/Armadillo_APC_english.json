@@ -1,0 +1,93 @@
+{
+  "dealStatus": 1,
+  "task_id": "7b832ca3-ba5d-4e17-a31e-3d5807d366fd",
+  "text_id": "Armadillo_APC_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "犰狳装甲运兵车",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "35e75062bac82ae9f8c7b0e671d95bba",
+            "Name": "犰狳装甲运兵车",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "危地马拉",
+            "manufacturer": "Servicio de Material de Guerra(SMG)",
+            "length": "6.13米",
+            "weight": "8.6吨",
+            "image_url": "",
+            "ExtendInfo": {
+              "宽度": "2.48米",
+              "高度": "2.60米",
+              "乘员": "2人(驾驶员和指挥官) 6名乘客",
+              "主武器": "1挺12.7毫米勃朗宁M2机枪(Browning M2),安装在车体顶部,采用弹链供弹方式(弹药箱容量为100发)",
+              "副武器": "1挺7.62毫米FN MAG机枪",
+              "发动机": "柴油发动机,功率260马力(190千瓦)",
+              "悬挂系统": "半椭圆形弹簧配减震器",
+              "行驶里程": "最大1200公里",
+              "最高时速": "100公里/小时",
+              "备注": "犰狳装甲运兵车是由危地马拉自主研发并专门用于本国军队的四轮装甲车辆。该车型设计于1981年,主要是由于当时国内内战导致无法从美国进口军事装备而被迫自行研制。其设计灵感来源于Cadillac Gage Commando装甲车",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Armadillo_APC_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "危地马拉武装部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "bf7e13ea79201e23d54a65cad2b1a355",
+            "Name": "危地马拉武装部队",
+            "ServiceBranch": "武装部队",
+            "Country": "危地马拉",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Armadillo_APC_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "危地马拉",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "d4e141cde15166a8fd96b64a82e23617",
+            "Name": "危地马拉",
+            "Code": "GT",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "Servicio de Material de Guerra(SMG)",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Armadillo_APC_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "犰狳装甲运兵车",
+        "predicate": "制造",
+        "object": "Servicio de Material de Guerra(SMG)"
+      },
+      {
+        "subject": "犰狳装甲运兵车",
+        "predicate": "驻扎",
+        "object": "危地马拉武装部队"
+      },
+      {
+        "subject": "犰狳装甲运兵车",
+        "predicate": "位于",
+        "object": "危地马拉"
+      }
+    ]
+  }
+}

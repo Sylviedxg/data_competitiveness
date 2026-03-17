@@ -1,0 +1,94 @@
+{
+  "dealStatus": 1,
+  "task_id": "6879d4e6-43a1-403f-9332-3102a5126119",
+  "text_id": "Argeș_flamethrower_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Arge",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "69f5ab92654feab70fb17558a0afa32e",
+            "Name": "Arge",
+            "c_name": "",
+            "e_name": "",
+            "category": "火焰喷射器",
+            "origin_country": "罗马尼亚",
+            "manufacturer": "罗马尼亚陆军的研究与实验实验室",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "装备时间": "1943年6月30日",
+              "备注": "作为燃烧剂,该武器可使用汽油石油,或一种名为H-E的特殊液体这种液体实际上是汽油与石油经过蒸馏后形成的混合物",
+              "数据来源": "weapon_other_wiki_20251214/Argeș_flamethrower_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "罗马尼亚陆军的研究与实验实验室",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a33fe1d6d7127a1165e336129cbf7c0b",
+            "Name": "罗马尼亚陆军的研究与实验实验室",
+            "Country": "罗马尼亚",
+            "FoundedYear": "",
+            "BusinessScope": "武器研发与实验",
+            "KeyProducts": "Arge火焰喷射器",
+            "MajorCustomers": "罗马尼亚陆军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Argeș_flamethrower_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Obor口罩工厂",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "02e9883198edd8a6d52821c1639c2be7",
+            "Name": "Obor口罩工厂",
+            "Location": "罗马尼亚",
+            "Description": "建筑物内设有罗马尼亚陆军的研究与实验实验室",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Argeș_flamethrower_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Arge",
+        "predicate": "制造",
+        "object": "罗马尼亚陆军的研究与实验实验室"
+      },
+      {
+        "subject": "罗马尼亚陆军的研究与实验实验室",
+        "predicate": "位于",
+        "object": "Obor口罩工厂"
+      },
+      {
+        "subject": "Arge",
+        "predicate": "使用",
+        "object": "汽油石油"
+      },
+      {
+        "subject": "Arge",
+        "predicate": "使用",
+        "object": "H-E特殊液体"
+      }
+    ]
+  },
+  "error_msg": ""
+}

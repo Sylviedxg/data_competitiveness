@@ -1,0 +1,165 @@
+{
+  "dealStatus": 1,
+  "task_id": "51be77d8-4a52-4faa-a48b-635ce22971fd",
+  "text_id": "karte027_ANFPS107",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANFPS7",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "992443945d40c643b361d2da42966e0c",
+            "Name": "ANFPS7",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "通用电气(General Electric)",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "270 海里(约 500 公里)",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "20 世纪 50 年代末至 60 年代初期",
+            "Status": "",
+            "image_url": "logosGE.png",
+            "ExtendInfo": {
+              "频率范围": "1250 至 1350 MHz",
+              "探测距离": "270 海里(约 500 公里)",
+              "地理位置": "新泽西州的高地地区",
+              "描述": "ANFPS7 雷达系统是首批同时具备搜索与高度测量功能的堆叠波束(stacked-beam)雷达系统之一。该雷达于 20 世纪 50 年代末至 60 年代初期投入使用,旨在取代原有的 ANCPS6 雷达。主要用于防空与空中交通管制。",
+              "升级型号": "ANFPS107",
+              "升级描述": "另一项改进措施是 ANFPS107 型号,该型号同样工作在 L 波段,由西屋公司制造。",
+              "数据来源": "radartutorial/karte027_ANFPS107"
+            }
+          }
+        ]
+      },
+      {
+        "name": "高地空军基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "37f365537052d5950948ed61e4754580",
+            "Name": "高地空军基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "新泽西州的高地地区",
+              "描述": "隶属于美国空军第 646 航空管制与预警中队(646th Air Control and Warning Squadron),从 1951 年 3 月持续运营至 1966 年 7 月。",
+              "数据来源": "radartutorial/karte027_ANFPS107"
+            }
+          }
+        ]
+      },
+      {
+        "name": "通用电气",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "7e784a83e9850983b9578ecb41b5e54c",
+            "Name": "通用电气",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "ANFPS7 雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "通用电气(General Electric)",
+              "数据来源": "radartutorial/karte027_ANFPS107"
+            }
+          }
+        ]
+      },
+      {
+        "name": "西屋公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "cf433e20c1b215519ef5283b9984e4a2",
+            "Name": "西屋公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "ANFPS107 雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte027_ANFPS107"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国空军第 646 航空管制与预警中队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "ea401be43b19ad164068628b44a509e5",
+            "Name": "美国空军第 646 航空管制与预警中队",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte027_ANFPS107"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANFPS7",
+        "predicate": "驻扎",
+        "object": "高地空军基地"
+      },
+      {
+        "subject": "ANFPS7",
+        "predicate": "制造",
+        "object": "通用电气"
+      },
+      {
+        "subject": "ANFPS107",
+        "predicate": "制造",
+        "object": "西屋公司"
+      },
+      {
+        "subject": "高地空军基地",
+        "predicate": "隶属",
+        "object": "美国空军第 646 航空管制与预警中队"
+      }
+    ]
+  }
+}

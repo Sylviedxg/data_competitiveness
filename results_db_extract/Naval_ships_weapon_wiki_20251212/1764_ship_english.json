@@ -1,0 +1,154 @@
+{
+  "dealStatus": 1,
+  "task_id": "1d783d8a-89ed-4a44-aaee-c8b5890b10a1",
+  "text_id": "1764_ship_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Earl of Inchiquin号",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "6caad8c8b5616f6b4097c4a7bad28884",
+            "Name": "Earl of Inchiquin号",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "130吨",
+            "build_year": "1764年",
+            "service_status_code": "被俘获",
+            "service_status_name": "被俘获",
+            "registry_port": "斯旺西",
+            "country_code": "",
+            "country_name": "英国",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "武装舰艇",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "武器装备": "配备6门火炮",
+              "所属军种": "皇家海军",
+              "主要客户": "英国皇家海军",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/1764_ship_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Button公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "8260e0a243fcc90317104a56a9576736",
+            "Name": "Button公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "船舶运营",
+            "KeyProducts": "Earl of Inchiquin号",
+            "MajorCustomers": "英国皇家海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/1764_ship_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Duc de Chartres",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "c83c4bd6e47ee453f119aa4cbb6ebcd3",
+            "Name": "Duc de Chartres",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "捕获舰船",
+            "service_status_name": "捕获舰船",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "法国",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/1764_ship_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "劳埃德船级社",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "1e45d12b91f52ad74abee7c012cc4d2e",
+            "Name": "劳埃德船级社",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "船舶注册与记录",
+            "KeyProducts": "船舶名录",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/1764_ship_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Earl of Inchiquin号",
+        "predicate": "隶属",
+        "object": "英国皇家海军"
+      },
+      {
+        "subject": "Earl of Inchiquin号",
+        "predicate": "被俘获",
+        "object": "Duc de Chartres"
+      },
+      {
+        "subject": "Earl of Inchiquin号",
+        "predicate": "运营",
+        "object": "Button公司"
+      },
+      {
+        "subject": "Button公司",
+        "predicate": "注册",
+        "object": "劳埃德船级社"
+      }
+    ]
+  },
+  "error_msg": ""
+}

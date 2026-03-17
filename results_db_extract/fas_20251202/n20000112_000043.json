@@ -1,0 +1,119 @@
+{
+  "dealStatus": 1,
+  "task_id": "1c94aaaf-56b1-4cdc-a35c-425b7559aa29",
+  "text_id": "n20000112_000043",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "F22战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "ac77518a575ee8b1d4eb910fbb09f11f",
+            "Name": "F22战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "友方",
+            "update_time": "2000年1月12日",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造国家": "美国",
+              "制造商": "洛克希德马丁公司",
+              "数据来源": "fas_20251202/n20000112_000043"
+            }
+          }
+        ]
+      },
+      {
+        "name": "洛克希德马丁公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a3942ce1bc3b79bd468c552d17258c48",
+            "Name": "洛克希德马丁公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "先进技术系统、产品与服务的研发与制造",
+            "KeyProducts": "F22战斗机",
+            "MajorCustomers": "美国及全球各国的军方机构",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/n20000112_000043"
+            }
+          }
+        ]
+      },
+      {
+        "name": "线性无链弹药处理系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "587acdd3fbbf29df43d06b72042dae55",
+            "Name": "线性无链弹药处理系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "通用动力武器系统公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/n20000112_000043"
+            }
+          }
+        ]
+      },
+      {
+        "name": "通用动力武器系统公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "27f867855945a658c8d0f9f43a77b132",
+            "Name": "通用动力武器系统公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "武器系统制造",
+            "KeyProducts": "线性无链弹药处理系统",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/n20000112_000043"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "F22战斗机",
+        "predicate": "使用",
+        "object": "线性无链弹药处理系统"
+      },
+      {
+        "subject": "洛克希德马丁公司",
+        "predicate": "制造",
+        "object": "F22战斗机"
+      },
+      {
+        "subject": "通用动力武器系统公司",
+        "predicate": "制造",
+        "object": "线性无链弹药处理系统"
+      }
+    ]
+  }
+}

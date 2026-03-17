@@ -1,0 +1,178 @@
+{
+  "dealStatus": 1,
+  "task_id": "ebaafd9f-f4dc-4003-8654-30d6616d9b58",
+  "text_id": "LTG_FD_1_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "LTG FD 1",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "c355c0c226c405328ded3704effa67af",
+            "Name": "LTG FD 1",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "国籍": "德国",
+              "制造商": "Luft Torpedo Gesellschaft",
+              "状态": "原型机",
+              "主要使用者": "德意志帝国海军(Imperial German Navy)",
+              "生产数量": "6架",
+              "类型": "水上飞机/战斗机(fighter aircraft)",
+              "机组人员": "1人",
+              "长度": "9.0米",
+              "翼展": "10.0米",
+              "高度": "3.55米",
+              "空重": "895千克",
+              "总重": "1,165千克",
+              "动力系统": "1台 Benz Bz.III 发动机(功率110千瓦)",
+              "最大速度": "145公里/小时",
+              "升空高度": "1,000米(3,300英尺),用时4分30秒",
+              "数据来源": "aircraft_weapon_wiki_20251212/LTG_FD_1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Luft Torpedo Gesellschaft",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "29201588bbf3219c2c04fd3ca88b5c99",
+            "Name": "Luft Torpedo Gesellschaft",
+            "Country": "德国",
+            "FoundedYear": "",
+            "BusinessScope": "研发可通过飞机投掷的鱼雷、飞机零部件的制造",
+            "KeyProducts": "LTG FD 1 水上战斗机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/LTG_FD_1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德意志帝国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "893902e43f10fe2bd4846d9b0bd8669a",
+            "Name": "德意志帝国海军",
+            "ServiceBranch": "海军",
+            "Country": "德国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/LTG_FD_1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Benz Bz.III",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "3181124132d03f0eec22dcdc577357f7",
+            "Name": "Benz Bz.III",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "德国",
+            "manufacturer": "Benz",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功率": "110千瓦",
+              "数据来源": "aircraft_weapon_wiki_20251212/LTG_FD_1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Johannisthal 机场",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "1b3a3827484c6c95d7e338abf290d178",
+            "Name": "Johannisthal 机场",
+            "acquire_time": "",
+            "icao": "",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "",
+            "apttype_name": "机场",
+            "country_code": "",
+            "country_name": "德国",
+            "state": "",
+            "city": "",
+            "full_name": "",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "",
+            "taf_elevation_m": "",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "airport_use": "",
+            "runways_count": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/LTG_FD_1_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "LTG FD 1",
+        "predicate": "制造",
+        "object": "Luft Torpedo Gesellschaft"
+      },
+      {
+        "subject": "LTG FD 1",
+        "predicate": "隶属",
+        "object": "德意志帝国海军"
+      },
+      {
+        "subject": "Luft Torpedo Gesellschaft",
+        "predicate": "制造",
+        "object": "LTG FD 1"
+      },
+      {
+        "subject": "LTG FD 1",
+        "predicate": "使用",
+        "object": "Benz Bz.III"
+      },
+      {
+        "subject": "LTG FD 1",
+        "predicate": "测试",
+        "object": "Johannisthal 机场"
+      }
+    ]
+  }
+}

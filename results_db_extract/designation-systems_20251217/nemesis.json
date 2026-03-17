@@ -1,0 +1,192 @@
+{
+  "dealStatus": 1,
+  "task_id": "feac6be8-50db-4cf4-a3e8-c911c5398a7a",
+  "text_id": "nemesis",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "PAN",
+        "type": "卫星",
+        "attributes": [
+          {
+            "ID": "a29e10b3fe9b47a7130856b2faf2e093",
+            "Name": "PAN",
+            "acquire_time": "",
+            "satellite_no": "",
+            "intl_code": "",
+            "e_name": "",
+            "satellite_altname": "PAN",
+            "type_code": "",
+            "type_name": "",
+            "usage_code": "",
+            "usage_name": "",
+            "constellation": "NEMESIS",
+            "country_code": "",
+            "country_name": "美国",
+            "object_type_code": "",
+            "object_type_name": "",
+            "object_status_code": "",
+            "object_status_name": "已部署",
+            "classification": "",
+            "owner_code": "",
+            "owner_name": "",
+            "dry_mass": "",
+            "total_mass": "",
+            "length": "",
+            "diamet": "",
+            "span": "",
+            "shape": "",
+            "rcs_size": "",
+            "launch_date": "2009年9月8日",
+            "lauch_site_code": "",
+            "lauch_site_name": "Atlas V(401)",
+            "decay_date": "",
+            "period": "",
+            "inclination": "",
+            "apogee": "",
+            "perigee": "",
+            "sat_desc": "PAN会主动调整自己的轨道,与目标卫星进入相同的轨道并持续跟踪其活动。到了2014年,这种从一个目标卫星切换到另一个目标卫星的行为停止了,因此PAN可能已经承担了新的任务。",
+            "vehicle": "",
+            "application": "窃听商业地球同步卫星在电话通信过程中传输的数据",
+            "operator": "",
+            "contractors": "",
+            "equipment": "",
+            "configuration": "",
+            "propulsion": "",
+            "sat_power": "",
+            "lifetime": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属公司全称": "洛克希德马丁公司",
+              "数据来源": "designation-systems_20251217/nemesis"
+            }
+          }
+        ]
+      },
+      {
+        "name": "CLIO",
+        "type": "卫星",
+        "attributes": [
+          {
+            "ID": "cb92cbc46f9031b3e4cd61f6eff2fc04",
+            "Name": "CLIO",
+            "acquire_time": "",
+            "satellite_no": "",
+            "intl_code": "",
+            "e_name": "",
+            "satellite_altname": "CLIO",
+            "type_code": "",
+            "type_name": "",
+            "usage_code": "",
+            "usage_name": "",
+            "constellation": "NEMESIS",
+            "country_code": "",
+            "country_name": "",
+            "object_type_code": "",
+            "object_type_name": "",
+            "object_status_code": "",
+            "object_status_name": "已部署",
+            "classification": "",
+            "owner_code": "",
+            "owner_name": "",
+            "dry_mass": "",
+            "total_mass": "",
+            "length": "",
+            "diamet": "",
+            "span": "",
+            "shape": "",
+            "rcs_size": "",
+            "launch_date": "2014年9月17日",
+            "lauch_site_code": "",
+            "lauch_site_name": "Atlas V(401)",
+            "decay_date": "",
+            "period": "",
+            "inclination": "",
+            "apogee": "",
+            "perigee": "",
+            "sat_desc": "与PAN一样,CLIO同样由洛克希德马丁公司制造,采用A2100卫星平台,但其所有者也未被公开披露。鉴于两者之间的相似性,人们普遍认为CLIO是NEMESIS项目的第二颗卫星。",
+            "vehicle": "",
+            "application": "窃听商业地球同步卫星在电话通信过程中传输的数据",
+            "operator": "",
+            "contractors": "",
+            "equipment": "",
+            "configuration": "",
+            "propulsion": "",
+            "sat_power": "",
+            "lifetime": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属公司全称": "洛克希德马丁公司",
+              "数据来源": "designation-systems_20251217/nemesis"
+            }
+          }
+        ]
+      },
+      {
+        "name": "洛克希德马丁公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "3e0fab23d798a7dc651d20727303cd83",
+            "Name": "洛克希德马丁公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "卫星制造",
+            "KeyProducts": "A2100卫星平台",
+            "MajorCustomers": "美国国家安全局（NSA）",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/nemesis"
+            }
+          }
+        ]
+      },
+      {
+        "name": "NEMESIS",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "3603ca8109f7821ed83eaccfa5a8e930",
+            "Name": "NEMESIS",
+            "Code": "NEMESIS",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "洛克希德马丁公司",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/nemesis"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "PAN",
+        "predicate": "隶属",
+        "object": "NEMESIS"
+      },
+      {
+        "subject": "CLIO",
+        "predicate": "隶属",
+        "object": "NEMESIS"
+      },
+      {
+        "subject": "PAN",
+        "predicate": "制造",
+        "object": "洛克希德马丁公司"
+      },
+      {
+        "subject": "CLIO",
+        "predicate": "制造",
+        "object": "洛克希德马丁公司"
+      }
+    ]
+  }
+}

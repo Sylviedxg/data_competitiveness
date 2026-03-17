@@ -1,0 +1,144 @@
+{
+  "dealStatus": 1,
+  "task_id": "ea0c444d-f1bc-4b9e-9ac4-2b23b064a765",
+  "text_id": "Jane_2",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "CEA-Ship",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "fd041f58d4ecf4f80a39c33b0d1a8999",
+            "Name": "CEA-Ship",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "舰船分类",
+              "研制厂商": "CEA Technologies Pty Ltd.",
+              "装备情况": "澳大利亚皇家海军 Anzac 护卫舰",
+              "技术特点": "用于在搜索时将所观测到的目标大致地分为感兴趣的类别。其中包括兼容的对海搜索/导航雷达、CEA 公司的模块化集成雷达监视系统跟踪器和相关信息融合与显示系统。CEA-Ship 系统处理和提取来自一个或更多个所选雷达的数据，并使用该数据自动读取与被观测舰船类似的类别，呈现出融于一体的目标跟踪、雷达和评估图像。在功能上，系统提取目标特性，然后采用贝叶斯定理和其他技术在这些特性的基础上进行分类。CEA-Ship 系统利用其已有特性，导出目标属于特殊类别的单次观测概率，然后根据重复观测完善概率集。据称，在目标丰富的环境下，应用该雷达能够快速地将注意力集中在感兴趣的目标上，而无需改变所用雷达的观测特性。",
+              "数据来源": "世界海用雷达手册/Jane_2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Anzac 护卫舰",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "29ac4733faf21d177fb5bc80ee0b7a77",
+            "Name": "Anzac 护卫舰",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "装备情况": "CEA-Ship 舰船分类雷达系统",
+              "现状": "服役",
+              "数据来源": "世界海用雷达手册/Jane_2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "CEA Technologies Pty Ltd.",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "b6205c4fa27e4d6737be660d5c195167",
+            "Name": "CEA Technologies Pty Ltd.",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "研制雷达系统",
+            "KeyProducts": "CEA-Ship 舰船分类雷达系统",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "世界海用雷达手册/Jane_2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "澳大利亚皇家海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "70c4438b291de9d0297262f0468f97b0",
+            "Name": "澳大利亚皇家海军",
+            "ServiceBranch": "海军",
+            "Country": "澳大利亚",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "世界海用雷达手册/Jane_2"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "CEA-Ship",
+        "predicate": "使用",
+        "object": "Anzac 护卫舰"
+      },
+      {
+        "subject": "CEA Technologies Pty Ltd.",
+        "predicate": "制造",
+        "object": "CEA-Ship"
+      },
+      {
+        "subject": "澳大利亚皇家海军",
+        "predicate": "使用",
+        "object": "Anzac 护卫舰"
+      }
+    ]
+  }
+}

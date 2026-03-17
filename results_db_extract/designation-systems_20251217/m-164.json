@@ -1,0 +1,176 @@
+{
+  "dealStatus": 1,
+  "task_id": "ec72bdf0-7fac-4994-97d4-490af2e170fd",
+  "text_id": "m-164",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "MGM164 ATACMS II",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "91629266368981f33a57ac6b35ff489a",
+            "Name": "MGM164 ATACMS II",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "洛克希德马丁公司",
+            "length": "4.0米(13英尺)",
+            "weight": "1480公斤(3270磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "直径": "0.61米(24英寸)",
+              "翼展": "1.4米(55英寸)",
+              "最大升限": "50公里(30英里)",
+              "射程": "140公里(87英里)",
+              "推进方式": "固体燃料火箭",
+              "弹头重量": "268公斤(592磅)(内含13枚BAT制导子弹)",
+              "备注": "可携带6枚BAT制导子弹，最大射程为300公里",
+              "数据来源": "designation-systems_20251217/m-164"
+            }
+          }
+        ]
+      },
+      {
+        "name": "BAT(Brilliant Anti-Tank)制导子弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "6a6d1a5853211aafec5fdd307b069b77",
+            "Name": "BAT(Brilliant Anti-Tank)制导子弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "诺斯罗普格鲁曼公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "原本为TSSAM导弹设计，后用于ATACMS导弹",
+              "数据来源": "designation-systems_20251217/m-164"
+            }
+          }
+        ]
+      },
+      {
+        "name": "TSSAM(TriService Standoff Attack Missile)",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "c2eab037f23a59c1e91c58fefeb8dd6e",
+            "Name": "TSSAM(TriService Standoff Attack Missile)",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "原计划使用BAT制导子弹，但项目于1993年初被取消",
+              "数据来源": "designation-systems_20251217/m-164"
+            }
+          }
+        ]
+      },
+      {
+        "name": "GBU44B Viper Strike",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "6a157f6b72a18413d17f8b9e5b8403c5",
+            "Name": "GBU44B Viper Strike",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "部分未完成生产的MGM164A导弹可能会被改装为使用该制导头",
+              "数据来源": "designation-systems_20251217/m-164"
+            }
+          }
+        ]
+      },
+      {
+        "name": "洛克希德马丁公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "9057d19fa5ac1d404a592dedf966286d",
+            "Name": "洛克希德马丁公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "导弹与火控系统",
+            "KeyProducts": "MGM164 ATACMS II",
+            "MajorCustomers": "美国陆军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-164"
+            }
+          }
+        ]
+      },
+      {
+        "name": "诺斯罗普格鲁曼公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "2e2eb5803963d1ea12442e2715286123",
+            "Name": "诺斯罗普格鲁曼公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "研发制导子弹",
+            "KeyProducts": "BAT制导子弹",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-164"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "MGM164 ATACMS II",
+        "predicate": "使用",
+        "object": "BAT(Brilliant Anti-Tank)制导子弹"
+      },
+      {
+        "subject": "MGM164 ATACMS II",
+        "predicate": "制造",
+        "object": "洛克希德马丁公司"
+      },
+      {
+        "subject": "BAT(Brilliant Anti-Tank)制导子弹",
+        "predicate": "使用",
+        "object": "TSSAM(TriService Standoff Attack Missile)"
+      },
+      {
+        "subject": "洛克希德马丁公司",
+        "predicate": "制造",
+        "object": "MGM164 ATACMS II"
+      },
+      {
+        "subject": "诺斯罗普格鲁曼公司",
+        "predicate": "制造",
+        "object": "BAT(Brilliant Anti-Tank)制导子弹"
+      },
+      {
+        "subject": "MGM164A",
+        "predicate": "使用",
+        "object": "GBU44B Viper Strike"
+      }
+    ]
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "dealStatus": 1,
+  "task_id": "3776a593-3988-4a9a-b51d-7a96e72a71df",
+  "text_id": "Tysons_Corner_Communications_Tower",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "泰森斯角军事通信塔",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "1e8b2a1ca8461b55df8238b4c14b3b6e",
+            "Name": "泰森斯角军事通信塔",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "已拆除了一些微波天线,功能可能已被光纤电缆系统取代",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "美国弗吉尼亚州(Tysons Corner, Virginia)",
+              "建造时间": "1952年",
+              "运营管理者": "美国陆军(U.S. Army)",
+              "维护协调者": "贝尔沃堡(Fort Belvoir)",
+              "用途": "确保在发生核攻击时,美国总统与各地军事基地及部队之间的指挥渠道能够保持畅通",
+              "连接设施": "沃伦顿训练中心(Warrenton Training Center)",
+              "数据来源": "military_supply_depot_251217/Tysons_Corner_Communications_Tower"
+            }
+          }
+        ]
+      },
+      {
+        "name": "贝尔沃堡",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "1e9b6d90b59ed53ba9a27d29cc5b8a98",
+            "Name": "贝尔沃堡",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "美国陆军(U.S. Army)",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "美国弗吉尼亚州",
+              "职责": "协调泰森斯角通信塔的运营和维护",
+              "数据来源": "military_supply_depot_251217/Tysons_Corner_Communications_Tower"
+            }
+          }
+        ]
+      },
+      {
+        "name": "沃伦顿训练中心",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "ece184a3ecfe46f6e6a23dc55a6098ad",
+            "Name": "沃伦顿训练中心",
+            "Location": "",
+            "Description": "既是政府应急通信设施,也是中央情报局的通信枢纽",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "连接设施": "泰森斯角军事通信塔",
+              "数据来源": "military_supply_depot_251217/Tysons_Corner_Communications_Tower"
+            }
+          }
+        ]
+      },
+      {
+        "name": "蒙特韦瑟应急行动中心",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "b4ede36cf349a28616c45f87d7327f1b",
+            "Name": "蒙特韦瑟应急行动中心",
+            "Location": "",
+            "Description": "接收来自泰森斯角通信塔的信号",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Tysons_Corner_Communications_Tower"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "泰森斯角军事通信塔",
+        "predicate": "位于",
+        "object": "美国弗吉尼亚州(Tysons Corner, Virginia)"
+      },
+      {
+        "subject": "泰森斯角军事通信塔",
+        "predicate": "运营管理者",
+        "object": "美国陆军(U.S. Army)"
+      },
+      {
+        "subject": "泰森斯角军事通信塔",
+        "predicate": "维护协调者",
+        "object": "贝尔沃堡(Fort Belvoir)"
+      },
+      {
+        "subject": "泰森斯角军事通信塔",
+        "predicate": "连接",
+        "object": "沃伦顿训练中心(Warrenton Training Center)"
+      },
+      {
+        "subject": "泰森斯角军事通信塔",
+        "predicate": "传输信号至",
+        "object": "蒙特韦瑟应急行动中心"
+      }
+    ]
+  }
+}

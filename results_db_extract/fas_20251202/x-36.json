@@ -1,0 +1,151 @@
+{
+  "dealStatus": 1,
+  "task_id": "8303e067-fd2b-4f3c-8105-bfe09c492bb5",
+  "text_id": "x-36",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "麦道公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "9c9f1206bc00a90c67fa4c90cf15f2a7",
+            "Name": "麦道公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "X36无尾式研究飞机",
+            "MajorCustomers": "美国国家航空航天局(NASA)",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/x-36"
+            }
+          }
+        ]
+      },
+      {
+        "name": "X36",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "9387744841b541499f692d2551647fd1",
+            "Name": "X36",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "X36",
+            "category_code": "",
+            "category_name": "无尾式研究飞机",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "非军用",
+            "update_time": "1996年夏季",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家名称": "美国",
+              "长度": "19英尺",
+              "宽度": "11英尺",
+              "高度": "3英尺",
+              "重量": "1300磅",
+              "推力": "700磅",
+              "制造商": "麦道公司",
+              "数据来源": "fas_20251202/x-36"
+            }
+          }
+        ]
+      },
+      {
+        "name": "威廉姆斯研究公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "25a9bb2f6f1638a67a7b58b063a9918a",
+            "Name": "威廉姆斯研究公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "发动机制造",
+            "KeyProducts": "F112发动机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/x-36"
+            }
+          }
+        ]
+      },
+      {
+        "name": "莫菲特机场",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "1f1a7daec08bf88d841c80eb660c3493",
+            "Name": "莫菲特机场",
+            "acquire_time": "",
+            "icao": "KMFF",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "",
+            "apttype_name": "研究机场",
+            "country_code": "",
+            "country_name": "美国",
+            "state": "",
+            "city": "加利福尼亚州",
+            "full_name": "",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "",
+            "taf_elevation_m": "",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "airport_use": "运营中",
+            "runways_count": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/x-36"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "麦道公司",
+        "predicate": "制造",
+        "object": "X36"
+      },
+      {
+        "subject": "麦道公司",
+        "predicate": "协同",
+        "object": "美国国家航空航天局"
+      },
+      {
+        "subject": "X36",
+        "predicate": "位于",
+        "object": "莫菲特机场"
+      },
+      {
+        "subject": "威廉姆斯研究公司",
+        "predicate": "制造",
+        "object": "F112发动机"
+      },
+      {
+        "subject": "麦道公司",
+        "predicate": "协同",
+        "object": "NASA艾姆斯研究中心"
+      }
+    ]
+  }
+}

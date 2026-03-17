@@ -1,0 +1,104 @@
+{
+  "dealStatus": 1,
+  "task_id": "2f6ba78f-f4b9-402c-9161-373a588a5f31",
+  "text_id": "karte004_Giraffe_AMB",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "长颈鹿(Giraffe)AMB雷达系统",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "fa23598634d9e38184ad24be8723afb1",
+            "Name": "长颈鹿(Giraffe)AMB雷达系统",
+            "Model": "AMB",
+            "Alias": "",
+            "Category": "脉冲多普勒搜索雷达及战斗控制系统",
+            "Role": "",
+            "Manufacturer": "爱立信公司",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "Peak Power",
+            "AveragePower": "Average Power",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "s.svg",
+            "ExtendInfo": {
+              "探测范围": "100 公里",
+              "工作频率": "5.4 GHz 至 5.9 GHz",
+              "应用范围": "瑞典以外的 18 个国家",
+              "部署数量": "约 450 套",
+              "技术": "堆叠波束(Stacked Beam)技术",
+              "描述": "该雷达采用堆叠波束(Stacked Beam)技术:通过一个宽波束进行发射,同时利用多个窄波束进行接收,从而实现每秒一次的目标更新率(在三维空间中)。所有目标的高度信息均通过单脉冲技术进行精确测量,确保了高质量的三维目标数据。天线的旁瓣水平被降至最低限度,使其具备出色的抗干扰能力。",
+              "数据来源": "radartutorial/karte004_Giraffe_AMB"
+            }
+          }
+        ]
+      },
+      {
+        "name": "瑞典哥德堡海岸外的雷达站",
+        "type": "雷达站",
+        "attributes": [
+          {
+            "ID": "ce5cc60fbdf4a33a25f666a3079aead1",
+            "Name": "瑞典哥德堡海岸外的雷达站",
+            "Location": "瑞典哥德堡海岸外",
+            "Operator": "",
+            "Description": "部署在瑞典哥德堡海岸外的雷达站",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte004_Giraffe_AMB"
+            }
+          }
+        ]
+      },
+      {
+        "name": "RBS 23 BAMSE 防空导弹系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "8eee96e153571c1de223b349ea6ac0c0",
+            "Name": "RBS 23 BAMSE 防空导弹系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "Giraffe AMB 监控雷达目前正用于瑞典的 RBS 23 BAMSE 防空导弹系统",
+              "数据来源": "radartutorial/karte004_Giraffe_AMB"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "长颈鹿(Giraffe)AMB雷达系统",
+        "predicate": "驻扎",
+        "object": "瑞典哥德堡海岸外的雷达站"
+      },
+      {
+        "subject": "长颈鹿(Giraffe)AMB雷达系统",
+        "predicate": "使用",
+        "object": "RBS 23 BAMSE 防空导弹系统"
+      }
+    ]
+  }
+}

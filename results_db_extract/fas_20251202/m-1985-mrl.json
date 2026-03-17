@@ -1,0 +1,95 @@
+{
+  "dealStatus": 1,
+  "task_id": "d22fae2c-8500-4b2d-a23c-aba2e06933f3",
+  "text_id": "m-1985-mrl",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "240毫米火箭发射器",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "84d03545773ea1e44281e55e8c8a093e",
+            "Name": "240毫米火箭发射器",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "朝鲜",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "m1985mrl.gif",
+            "ExtendInfo": {
+              "型号": "M1985M1991",
+              "服役时间": "M1985型:1985年;M1991型:1991年",
+              "数据来源": "fas_20251202/m-1985-mrl"
+            }
+          }
+        ]
+      },
+      {
+        "name": "M1985型",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "131943140af2edb7171bb46be8116dc1",
+            "Name": "M1985型",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "M1985",
+              "发射数量": "12枚火箭弹",
+              "发射装置结构": "两排各6个发射管,安装在该车辆的驾驶舱后方(发动机底盘之上)",
+              "数据来源": "fas_20251202/m-1985-mrl"
+            }
+          }
+        ]
+      },
+      {
+        "name": "M1991型",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "74f81ec4baab3304aaaa1ea82d84dd1a",
+            "Name": "M1991型",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "M1991",
+              "发射数量": "22枚火箭弹",
+              "发射装置结构": "直接安装在驾驶舱上",
+              "数据来源": "fas_20251202/m-1985-mrl"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "240毫米火箭发射器",
+        "predicate": "包含",
+        "object": "M1985型"
+      },
+      {
+        "subject": "240毫米火箭发射器",
+        "predicate": "包含",
+        "object": "M1991型"
+      }
+    ]
+  }
+}

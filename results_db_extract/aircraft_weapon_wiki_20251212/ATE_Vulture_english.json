@@ -1,0 +1,183 @@
+{
+  "dealStatus": 1,
+  "task_id": "7af5b14b-3e3e-4e4a-b7ec-9f7594a95e92",
+  "text_id": "ATE_Vulture_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ATE Vulture",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "64aa4bba90dbae4865285ffd70c0ca38",
+            "Name": "ATE Vulture",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "无人机",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "南非",
+              "巡航速度": "120公里/小时",
+              "飞行距离": "发射点60公里处",
+              "滞空时间": "约4小时",
+              "最大飞行高度": "5000米",
+              "武器系统": "一套通过C波段(NATO标准)进行数据传输的光电瞄准装置",
+              "制造商": "Advanced Technologies and Engineering公司(现为Paramount Group旗下的子公司Paramount Advanced Technologies)",
+              "所属部队": "南非陆军",
+              "用途": "目标识别与火控系统的操作",
+              "数据来源": "aircraft_weapon_wiki_20251212/ATE_Vulture_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Advanced Technologies and Engineering公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "00f61ff88887b84bc97239bcedb6f5a3",
+            "Name": "Advanced Technologies and Engineering公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "无人机设计与制造",
+            "KeyProducts": "ATE Vulture无人机",
+            "MajorCustomers": "南非陆军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/ATE_Vulture_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Paramount Group",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "365ab84fef0c8bffec202380b120fb50",
+            "Name": "Paramount Group",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "国防产品",
+            "KeyProducts": "Paramount Advanced Technologies",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/ATE_Vulture_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SAMIL卡车",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "3e39c6e98c02674d0a93f10e831559b1",
+            "Name": "SAMIL卡车",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "用途": "安装自动弹射装置用于发射ATE Vulture无人机",
+              "数据来源": "aircraft_weapon_wiki_20251212/ATE_Vulture_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Ysterplaat航空展",
+        "type": "事件",
+        "attributes": [
+          {
+            "ID": "c539673e3215a30c536f323559f63fb8",
+            "Name": "Ysterplaat航空展",
+            "event_name": "",
+            "event_type": "",
+            "occurrence_time": "",
+            "location": "开普敦",
+            "initiator": "",
+            "participant": "",
+            "ExtendInfo": {
+              "参与产品": "ATE Vulture无人机发射系统",
+              "数据来源": "aircraft_weapon_wiki_20251212/ATE_Vulture_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "南非陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "245ac6d0850af364a2085a7a979250c4",
+            "Name": "南非陆军",
+            "ServiceBranch": "陆军",
+            "Country": "南非",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/ATE_Vulture_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ATE Vulture",
+        "predicate": "制造",
+        "object": "Advanced Technologies and Engineering公司"
+      },
+      {
+        "subject": "Advanced Technologies and Engineering公司",
+        "predicate": "隶属",
+        "object": "Paramount Group"
+      },
+      {
+        "subject": "ATE Vulture",
+        "predicate": "驻扎",
+        "object": "南非陆军"
+      },
+      {
+        "subject": "SAMIL卡车",
+        "predicate": "使用",
+        "object": "自动弹射装置"
+      },
+      {
+        "subject": "自动弹射装置",
+        "predicate": "使用",
+        "object": "发射ATE Vulture无人机"
+      },
+      {
+        "subject": "ATE Vulture",
+        "predicate": "展示",
+        "object": "Ysterplaat航空展"
+      },
+      {
+        "subject": "Ysterplaat航空展",
+        "predicate": "位于",
+        "object": "开普敦"
+      }
+    ]
+  }
+}

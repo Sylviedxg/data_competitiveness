@@ -1,0 +1,185 @@
+{
+  "dealStatus": 1,
+  "task_id": "c7488d1b-ccb0-4c10-95b9-5489956a5802",
+  "text_id": "x-29",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "X29",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "07031fd856315897e1864cc5f9eb30e5",
+            "Name": "X29",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "X29",
+              "长度": "48.1英尺",
+              "翼展": "27.2英尺",
+              "发动机": "通用电气F404GE400",
+              "推力": "16,000磅",
+              "空重": "13,600磅",
+              "起飞重量": "17,600磅",
+              "最大飞行高度": "50,000英尺",
+              "最大速度": "马赫1.6",
+              "续航时间": "1小时",
+              "结构材料": "复合材料、铝材、钛合金",
+              "机翼类型": "前掠翼",
+              "机翼结构": "超临界翼型",
+              "控制方式": "电传操纵系统",
+              "研究目的": "验证前掠翼技术的可行性",
+              "飞行任务次数": "436次",
+              "所属机构": "美国国防高级研究计划局(DARPA)",
+              "制造商": "格鲁曼航空公司",
+              "研发时间": "1984年至1992年",
+              "飞行测试地点": "加利福尼亚州爱德华兹市的NASA艾姆斯-德莱顿飞行研究设施",
+              "研究内容": "前掠翼、复合材料、电传操纵系统、涡流控制技术",
+              "数据来源": "fas_20251202/x-29"
+            }
+          }
+        ]
+      },
+      {
+        "name": "格鲁曼航空公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "cda7d2315507eabc653ea5753416c072",
+            "Name": "格鲁曼航空公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "X29",
+            "MajorCustomers": "美国国防部",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/x-29"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德莱顿飞行研究中心",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "d2338a67c9a7ad6fd18f2a658c68c420",
+            "Name": "德莱顿飞行研究中心",
+            "Location": "加利福尼亚州爱德华兹市",
+            "Description": "负责飞行测试工作",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/x-29"
+            }
+          }
+        ]
+      },
+      {
+        "name": "赖特帕特森空军基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "9bd0907e8cca3344580112b0fb513a5d",
+            "Name": "赖特帕特森空军基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "俄亥俄州",
+              "描述": "负责X29项目管理",
+              "数据来源": "fas_20251202/x-29"
+            }
+          }
+        ]
+      },
+      {
+        "name": "通用电气",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "4c424a676a74c9300cd16bf9c9e60912",
+            "Name": "通用电气",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "航空发动机制造",
+            "KeyProducts": "F404GE400",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/x-29"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "X29",
+        "predicate": "制造",
+        "object": "格鲁曼航空公司"
+      },
+      {
+        "subject": "X29",
+        "predicate": "使用",
+        "object": "通用电气F404GE400"
+      },
+      {
+        "subject": "X29",
+        "predicate": "驻扎",
+        "object": "德莱顿飞行研究中心"
+      },
+      {
+        "subject": "X29",
+        "predicate": "研发资助",
+        "object": "美国国防高级研究计划局(DARPA)"
+      },
+      {
+        "subject": "X29",
+        "predicate": "项目管理",
+        "object": "空军系统司令部"
+      },
+      {
+        "subject": "X29",
+        "predicate": "项目实施",
+        "object": "赖特帕特森空军基地"
+      }
+    ]
+  },
+  "error_msg": ""
+}

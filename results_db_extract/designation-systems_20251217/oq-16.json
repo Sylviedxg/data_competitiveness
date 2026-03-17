@@ -1,0 +1,117 @@
+{
+  "dealStatus": 1,
+  "task_id": "7d2d56b9-7a2d-4870-885b-5b92a0e57ebd",
+  "text_id": "oq-16",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Frankfort OQ16TD3D",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "939f8a79f87953561184f8ae4382b38e",
+            "Name": "Frankfort OQ16TD3D",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "60公斤(135磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "OQ16TD3D",
+              "速度": "240公里/小时(150英里/小时)",
+              "最大飞行高度": "4600米(15000英尺)",
+              "续航时间": "60分钟",
+              "动力系统": "活塞发动机(可能是Righter O4535型号),输出功率为26千瓦(35马力)",
+              "数据来源": "designation-systems_20251217/oq-16"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军航空队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "2744559e684c28d260970fb68ae0932f",
+            "Name": "美国陆军航空队",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/oq-16"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "d0b994d670cb2840c3387b687627c290",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/oq-16"
+            }
+          }
+        ]
+      },
+      {
+        "name": "John M. Andrade",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "9215f03e15e39f0926cac65b2de68d0b",
+            "Name": "John M. Andrade",
+            "FullName": "John M. Andrade",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "美国",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "美国军用飞机型号与序列编号(1909-1979年)作者",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/oq-16"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Frankfort OQ16TD3D",
+        "predicate": "制造",
+        "object": "美国陆军航空队"
+      },
+      {
+        "subject": "Frankfort OQ16TD3D",
+        "predicate": "转移",
+        "object": "美国海军"
+      },
+      {
+        "subject": "美国海军",
+        "predicate": "赋予编号",
+        "object": "Frankfort OQ16TD3D"
+      },
+      {
+        "subject": "John M. Andrade",
+        "predicate": "撰写",
+        "object": "美国军用飞机型号与序列编号(1909-1979年)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "dealStatus": 1,
+  "task_id": "6a40640e-824f-4aef-b857-d413b91bc1ad",
+  "text_id": "Saur_1_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Saur 1",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "78d18fdce6cc797a1b88dee8076e8a7e",
+            "Name": "Saur 1",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Uzina Automecanica Moreni SA",
+            "length": "7.8米(25英尺7英寸)",
+            "weight": "13,500公斤",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "装甲轮式车辆",
+              "产地": "罗马尼亚",
+              "设计时间": "2006年",
+              "宽度": "2.9米(9英尺6英寸)",
+              "高度": "2.52米(8英尺3英寸)",
+              "乘员人数": "3至9人(符合STANAG 4569标准)",
+              "主要武器": "7.62毫米机枪",
+              "发动机": "康明斯柴油发动机(功率:275马力/205千瓦)",
+              "悬挂系统": "88轮式独立悬挂",
+              "续航里程": "700公里",
+              "最高时速": "100公里/小时",
+              "水上行驶速度": "10公里/小时",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Saur_1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Saur 2",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "4a3cca0c838f3d76480ff813b13594e5",
+            "Name": "Saur 2",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "发布年份": "2008年",
+              "发布地点": "布加勒斯特",
+              "展览名称": "Black Sea Defence Aerospace",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Saur_1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Piranha III型装甲车",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "b849063b50ad05e8a34d160c07b4a438",
+            "Name": "Piranha III型装甲车",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "瑞士MOWAG公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "订购数量": "31辆",
+              "交付时间": "2007年至2008年间",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Saur_1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ROMARM",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "98b0f4f22126bec2ba35476c283dc0e3",
+            "Name": "ROMARM",
+            "Country": "罗马尼亚",
+            "FoundedYear": "",
+            "BusinessScope": "研制装甲车辆",
+            "KeyProducts": "Saur 1",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Saur_1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Uzina Automecanica Moreni SA",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "f41f745f8344fff3acfaad4cd451fdef",
+            "Name": "Uzina Automecanica Moreni SA",
+            "Country": "罗马尼亚",
+            "FoundedYear": "",
+            "BusinessScope": "制造装甲车辆",
+            "KeyProducts": "Saur 1",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Saur_1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "瑞士MOWAG公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "fa8563b5d83dd0fc036a2a4ae253e078",
+            "Name": "瑞士MOWAG公司",
+            "Country": "瑞士",
+            "FoundedYear": "",
+            "BusinessScope": "制造装甲车辆",
+            "KeyProducts": "Piranha III型装甲车",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Saur_1_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Saur 1",
+        "predicate": "制造",
+        "object": "Uzina Automecanica Moreni SA"
+      },
+      {
+        "subject": "Saur 1",
+        "predicate": "设计",
+        "object": "ROMARM"
+      },
+      {
+        "subject": "瑞士MOWAG公司",
+        "predicate": "制造",
+        "object": "Piranha III型装甲车"
+      },
+      {
+        "subject": "罗马尼亚国防部",
+        "predicate": "采购",
+        "object": "Piranha III型装甲车"
+      },
+      {
+        "subject": "Saur 2",
+        "predicate": "改进自",
+        "object": "Saur 1"
+      }
+    ]
+  }
+}

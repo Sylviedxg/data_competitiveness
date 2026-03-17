@@ -1,0 +1,167 @@
+{
+  "dealStatus": 1,
+  "task_id": "22e8fde8-d3af-4fff-bcbf-5a2516385fae",
+  "text_id": "Adamoli-Cattani_fighter_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Adamoli-Cattani战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "eec27c4a829b2d1dbc062e853dc8cfef",
+            "Name": "Adamoli-Cattani战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "战斗机",
+              "国籍": "意大利",
+              "制造商": "Farina与Officine Moncenisio",
+              "设计者": "Signori Adamoli Cattani",
+              "生产数量": "1架",
+              "长度": "6.10米",
+              "翼展": "8.60米",
+              "空重": "470千克",
+              "总重": "675千克",
+              "动力系统": "1台Le Rhne M型9缸风冷旋转活塞发动机(额定功率150千瓦/200马力,实际输出功率119千瓦/160马力)",
+              "最大速度": "186公里/小时(116英里/小时)",
+              "续航里程": "2.25小时",
+              "武器配置": "2挺.303英寸(7.7毫米)机枪",
+              "数据来源": "weapon_other_wiki_20251214/Adamoli-Cattani_fighter_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Le Rhne M型发动机",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "e39e1f101b7fae1a6e6e7816a43531ca",
+            "Name": "Le Rhne M型发动机",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "法国",
+            "manufacturer": "Le Rhne",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功率": "150千瓦/200马力",
+              "数据来源": "weapon_other_wiki_20251214/Adamoli-Cattani_fighter_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Farina工厂",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "64380e6486d9c19a5416eb2c96a09f05",
+            "Name": "Farina工厂",
+            "Location": "都灵",
+            "Description": "负责原型机的制造工作",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Adamoli-Cattani_fighter_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Officine Moncenisio工厂",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "dce02185804aaa9038a98b7f69bb01ae",
+            "Name": "Officine Moncenisio工厂",
+            "Location": "",
+            "Description": "完成最终组装",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Adamoli-Cattani_fighter_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "意大利",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "dd2daa846919acdcb12f25c584a3678b",
+            "Name": "意大利",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "Farina与Officine Moncenisio",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Adamoli-Cattani_fighter_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "7505df25602ee83b870fbf0bcd51224b",
+            "Name": "德国",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Adamoli-Cattani_fighter_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Adamoli-Cattani战斗机",
+        "predicate": "制造",
+        "object": "Farina工厂"
+      },
+      {
+        "subject": "Adamoli-Cattani战斗机",
+        "predicate": "制造",
+        "object": "Officine Moncenisio工厂"
+      },
+      {
+        "subject": "Adamoli-Cattani战斗机",
+        "predicate": "使用",
+        "object": "Le Rhne M型发动机"
+      },
+      {
+        "subject": "Adamoli-Cattani战斗机",
+        "predicate": "隶属",
+        "object": "意大利"
+      }
+    ]
+  },
+  "error_msg": ""
+}

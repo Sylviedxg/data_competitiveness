@@ -1,0 +1,124 @@
+{
+  "dealStatus": 1,
+  "task_id": "4f07f31f-5f4f-47aa-8c5c-189bcbcdb8b9",
+  "text_id": "未识别型号_162",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "A-4 “天鹰”",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "5b038b992b1eed4a72bf83877c48b44b",
+            "Name": "A-4 “天鹰”",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "A-4 Skyhawk",
+            "category_code": "固定翼轻型攻击机",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "生产厂商": "麦道公司(McDonnell Douglas Corporation)",
+              "服役时间": "2001年7月",
+              "机长": "11.91m：12.21m",
+              "翼展": "8.38m：8.38m",
+              "机高": "4.57m：4.62m",
+              "最大起飞重量": "11 110kg：11 110kg",
+              "最大平飞速度": "1069km/h：1102km/h",
+              "实用升限": "14 935m：14 935m",
+              "航程": "1480km：1480km",
+              "武器配置": "两门 20mm MK12 机炮：炸弹 2268kg：两门 20mm MK12 机炮：炸弹 3719kg",
+              "所属国家": "巴西",
+              "所属军种": "海军",
+              "数据来源": "世界航母雷达与电子战系统手册/wsb_162"
+            }
+          }
+        ]
+      },
+      {
+        "name": "圣保罗号航母",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "20601b38c89e1654f590d2f13391b9ee",
+            "Name": "圣保罗号航母",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "巴西",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "军用",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属军种": "海军",
+              "数据来源": "世界航母雷达与电子战系统手册/wsb_162"
+            }
+          }
+        ]
+      },
+      {
+        "name": "麦道公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "2faf09f7f81ae983e5b87bac5edbadd4",
+            "Name": "麦道公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "生产A-4“天鹰”攻击机",
+            "KeyProducts": "A-4“天鹰”攻击机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "世界航母雷达与电子战系统手册/wsb_162"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "A-4 “天鹰”",
+        "predicate": "驻扎",
+        "object": "圣保罗号航母"
+      },
+      {
+        "subject": "A-4 “天鹰”",
+        "predicate": "制造",
+        "object": "麦道公司"
+      }
+    ]
+  }
+}

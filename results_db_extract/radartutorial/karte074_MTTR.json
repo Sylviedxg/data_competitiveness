@@ -1,0 +1,166 @@
+{
+  "dealStatus": 1,
+  "task_id": "742e07e5-2038-4da3-8a57-0df03ee805ff",
+  "text_id": "karte074_MTTR",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "SPS1",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "f6065ad0e182be7fb4c540b433eb03d9",
+            "Name": "SPS1",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "Hollandse Signaalapparaten BV (SIGNAAL)",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "S波段",
+            "Range": "240海里(约445公里)",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "logossignaal.png",
+            "ExtendInfo": {
+              "描述": "SPS1是一款功能复杂的S波段三维海上监视与目标捕获雷达。其天线系统包括: 1. 两个背靠背排列的抛物面反射器; 2. 两个线性相控阵天线(用于目标跟踪); 3. 一个额外的开槽波导天线; 4. 一个用于识别敌我目标的IFF(Identification Friend or Foe)天线; 所有这些天线均安装在一个大型塑料雷达罩内,并共同通过旋转平台进行旋转。",
+              "敌我识别": "IFF(Identification Friend or Foe)天线",
+              "数据来源": "radartutorial/karte074_MTTR"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Hollandse Signaalapparaten BV (SIGNAAL)",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "5f72e0d8c7f3344bcea6ac097fcff88c",
+            "Name": "Hollandse Signaalapparaten BV (SIGNAAL)",
+            "Country": "荷兰",
+            "FoundedYear": "",
+            "BusinessScope": "雷达设备制造",
+            "KeyProducts": "SPS1雷达",
+            "MajorCustomers": "荷兰皇家海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Hollandse Signaalapparaten BV (SIGNAAL)",
+              "数据来源": "radartutorial/karte074_MTTR"
+            }
+          }
+        ]
+      },
+      {
+        "name": "De Ruyter(F806号)",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "0a0d2128b704b5dfbc3f787df3c6c0f8",
+            "Name": "De Ruyter(F806号)",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "荷兰",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "护卫舰",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "荷兰",
+              "数据来源": "radartutorial/karte074_MTTR"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Tromp(F801号)",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "e9d5b00869ad1cb7c77238de1e881e69",
+            "Name": "Tromp(F801号)",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "荷兰",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "护卫舰",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "荷兰",
+              "数据来源": "radartutorial/karte074_MTTR"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "SPS1",
+        "predicate": "驻扎",
+        "object": "De Ruyter(F806号)"
+      },
+      {
+        "subject": "SPS1",
+        "predicate": "驻扎",
+        "object": "Tromp(F801号)"
+      },
+      {
+        "subject": "Hollandse Signaalapparaten BV (SIGNAAL)",
+        "predicate": "制造",
+        "object": "SPS1"
+      }
+    ]
+  }
+}

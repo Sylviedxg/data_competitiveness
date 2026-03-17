@@ -1,0 +1,112 @@
+{
+  "dealStatus": 1,
+  "task_id": "5e3a9d5c-ecb3-4669-851d-da1673082b53",
+  "text_id": "paveway-3",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "雷神公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "10f70ea684feba8649741be26804d60a",
+            "Name": "雷神公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "导弹制导系统开发",
+            "KeyProducts": "Paveway III导弹",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "雷神公司",
+              "数据来源": "designation-systems_20251217/paveway-3"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Paveway III导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "eb133024c4f0b8d05a9628df1353114e",
+            "Name": "Paveway III导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "雷神公司",
+            "length": "",
+            "weight": "",
+            "image_url": "详见附件中的图片文件:gbu24.jpggbu22.jpggbu23.jpggbu241.jpg等",
+            "ExtendInfo": {
+              "型号": "GBU21BGBU22BGBU23BGBU24BGBU27BGBU28BGBU33B",
+              "有效攻击距离": "超过18公里(10海里)",
+              "命中精度": "在理想条件下,Paveway III的命中精度可达1米",
+              "数据来源": "designation-systems_20251217/paveway-3"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Paveway II",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "3d06eefb1a8a42b4495e46dfa8180f3b",
+            "Name": "Paveway II",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "德州仪器公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/paveway-3"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MK-84炸弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "9adc3929408b83c04018e49a634590a3",
+            "Name": "MK-84炸弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "MK-84",
+              "装备时间": "1983年",
+              "数据来源": "designation-systems_20251217/paveway-3"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "雷神公司",
+        "predicate": "制造",
+        "object": "Paveway III导弹"
+      },
+      {
+        "subject": "Paveway III导弹",
+        "predicate": "使用",
+        "object": "MK-84炸弹"
+      }
+    ]
+  }
+}

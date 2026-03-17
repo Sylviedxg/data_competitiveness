@@ -1,0 +1,106 @@
+{
+  "dealStatus": 1,
+  "task_id": "358aec1b-8224-4388-aa2e-d8ceb0b20fe7",
+  "text_id": "Hall_XFH_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "XFH",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "218d8f53b3af4be4ce6378546c7eb957",
+            "Name": "XFH",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "战斗机",
+              "国籍": "美国",
+              "制造商": "霍尔铝业公司",
+              "设计师": "查尔斯W霍尔",
+              "生产数量": "1架",
+              "首飞时间": "1929年",
+              "特点": "采用了半硬壳式金属机身结构,这是当时首款采用这种结构的战斗机。该飞机采用双翼设计,机翼由钢制骨架支撑并覆盖织物;机身由钢管制成,外层覆有防水铝材,因此即使坠入海洋也能漂浮。为便于在水面或陆地上紧急降落,其起落架可被抛弃。",
+              "动力系统": "普拉特惠特尼Wasp径向发动机,输出功率为450马力(336千瓦)",
+              "测试结果": "1929年6月的试飞显示,该飞机的操控性和性能较差;在一次试飞中,上翼甚至从机体上脱落。经过修复后,XFH曾在航空母舰上进行过试飞。",
+              "用途": "该飞机虽未被正式投入现役,但主要用于研究新型金属制造技术。",
+              "技术参数": "一般参数:机组人员:1人;长度:22英尺6英寸(6.85米);翼展:32英尺0英寸(9.75米);高度:11英尺0英寸(3.35米);翼面积:255平方英尺(23.68平方米);空重:1,773磅(804千克);总重:2,514磅(1,140千克);动力装置:1台普拉特惠特尼Wasp发动机,输出功率450马力(336千瓦);性能指标:最大速度:153英里/小时(246公里/小时);航程:275英里(443公里);实用升限:25,300英尺(7,711米);爬升率:1,786英尺/分钟(9.07米/秒);武器配置:配备2挺0.30英寸(7.62毫米)机枪(实际未安装)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Hall_XFH_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "霍尔铝业公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "0d814ee46523fee86d65a7c1ed35aaff",
+            "Name": "霍尔铝业公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "制造战斗机",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "霍尔铝业公司",
+              "数据来源": "aircraft_weapon_wiki_20251212/Hall_XFH_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "普拉特惠特尼Wasp",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "d217b5887941ea69c2c81d1e839ea124",
+            "Name": "普拉特惠特尼Wasp",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "普拉特惠特尼",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "输出功率": "450马力(336千瓦)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Hall_XFH_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "XFH",
+        "predicate": "制造",
+        "object": "霍尔铝业公司"
+      },
+      {
+        "subject": "XFH",
+        "predicate": "使用",
+        "object": "普拉特惠特尼Wasp"
+      }
+    ]
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "dealStatus": 1,
+  "task_id": "1eba897f-faf1-4de2-ae55-098c5162401e",
+  "text_id": "karte070_ANZPY3_MFAS",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANZPY3 雷达系统",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "92c674ccef394e81394c5de4971e0708",
+            "Name": "ANZPY3 雷达系统",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "Northrop Grumman",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "X波段",
+            "Range": "200海里(约370公里)",
+            "Altitude": "",
+            "Diameter": "-",
+            "Azimuth": "360度",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "-",
+            "AveragePower": "-",
+            "RPM": "",
+            "Platform": "MQ-4C海鹰(BAMS)海上监视无人机",
+            "Time": "2015年",
+            "Status": "",
+            "image_url": "l.png",
+            "ExtendInfo": {
+              "英文名称": "ANZPY3 Radar System",
+              "中文名称": "ANZPY3 雷达系统",
+              "描述": "ANZPY3多功能主动传感器(MFAS): 该传感器工作在X波段,采用主动电子扫描阵列(AESA)技术,并通过360度的机械旋转来实现全方位的雷达覆盖。",
+              "数据来源": "radartutorial/karte070_ANZPY3_MFAS"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Northrop Grumman",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "8385d1e99a38b07b48467b1a5c7db9ed",
+            "Name": "Northrop Grumman",
+            "Country": "-",
+            "FoundedYear": "-",
+            "BusinessScope": "-",
+            "KeyProducts": "ANZPY3雷达系统",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Northrop Grumman",
+              "数据来源": "radartutorial/karte070_ANZPY3_MFAS"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MQ-4C海鹰(BAMS)海上监视无人机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "60d5abea2c8eefc6b9b1473a4e9aeea3",
+            "Name": "MQ-4C海鹰(BAMS)海上监视无人机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "-",
+            "update_time": "-",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "美国",
+              "数据来源": "radartutorial/karte070_ANZPY3_MFAS"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANZPY3 雷达系统",
+        "predicate": "使用",
+        "object": "MQ-4C海鹰(BAMS)海上监视无人机"
+      },
+      {
+        "subject": "ANZPY3 雷达系统",
+        "predicate": "制造",
+        "object": "Northrop Grumman"
+      }
+    ]
+  }
+}

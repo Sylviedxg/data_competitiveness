@@ -1,0 +1,152 @@
+{
+  "dealStatus": 1,
+  "task_id": "7bba8b87-0c9e-4e14-b229-92937851b505",
+  "text_id": "karte031_ANAPN133",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANAPN133",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "516e42788cb586d5f61d23f7e302d356",
+            "Name": "ANAPN133",
+            "Model": "ANAPN133",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "L波段(IEEE命名方式)或 D波段(NATO命名方式)",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "125 瓦",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "logosus.png",
+            "ExtendInfo": {
+              "语言支持": "德语(Deutsch) 英语(English) 西班牙语(Espaol) 法语(Franais) 意大利语(Italiano) 荷兰语 波兰语(Polska) 葡萄牙语(Portugus) 罗马尼亚语(Romn) 土耳其语(Trke)",
+              "频率": "16351645 MHz(L波段)",
+              "脉冲宽度": "49164 Hz 或 9830 Hz",
+              "接收时间": "0.124 秒或 0.144 秒",
+              "探测范围": "75,000 英尺(23 公里)",
+              "天线增益": "8 dBi",
+              "天线尺寸": "长度13英寸 宽度4英寸 高度23.4英寸",
+              "特性阻抗": "50",
+              "资料来源": "美国军事标准化手册(Military Standardization Handbook),雷达设备手册(Radar Equipment Manual),TM 11487C1,1965年,第787f页",
+              "出版者": "Christian Wolff YouTube频道",
+              "许可证": "GNU自由文档许可证(GNU Free Documentation License)及知识共享署名-相同方式共享3.0未本地化版本许可协议(Creative Commons Attribution-Share Alike 3.0 Unported License)",
+              "数据来源": "radartutorial/karte031_ANAPN133"
+            }
+          }
+        ]
+      },
+      {
+        "name": "C-130",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "225d3bc42ccf831b75056cec278367b0",
+            "Name": "C-130",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载平台": "ANAPN133",
+              "数据来源": "radartutorial/karte031_ANAPN133"
+            }
+          }
+        ]
+      },
+      {
+        "name": "C-135",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "9b4cf234a34aac923c06c57501b06ed8",
+            "Name": "C-135",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载平台": "ANAPN133",
+              "数据来源": "radartutorial/karte031_ANAPN133"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "94115f39237165ec81cb8a02ae3044b2",
+            "Name": "美国",
+            "Code": "American",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte031_ANAPN133"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANAPN133",
+        "predicate": "使用",
+        "object": "C-130"
+      },
+      {
+        "subject": "ANAPN133",
+        "predicate": "使用",
+        "object": "C-135"
+      },
+      {
+        "subject": "ANAPN133",
+        "predicate": "位于",
+        "object": "美国"
+      }
+    ]
+  }
+}

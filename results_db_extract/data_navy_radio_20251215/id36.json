@@ -1,0 +1,123 @@
+{
+  "dealStatus": 1,
+  "task_id": "dcdbd361-c528-47bf-b104-5a1bffaa6531",
+  "text_id": "id36",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "MASSACHUSETTS号战舰",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "0659fd0dc4342509609402238312e501",
+            "Name": "MASSACHUSETTS号战舰",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "其装甲指挥塔内设有三个用于连续波操作的遥控接口,以及一个用于无线电通话的遥控装置。",
+              "数据来源": "data_navy_radio_20251215/id36"
+            }
+          }
+        ]
+      },
+      {
+        "name": "TBS 类型的无线电设备",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "b77c380b0ae07047b2823cea31d09fd5",
+            "Name": "TBS 类型的无线电设备",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "配备了专用的遥控系统。",
+              "数据来源": "data_navy_radio_20251215/id36"
+            }
+          }
+        ]
+      },
+      {
+        "name": "二战时期的海军无线电系统",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "bc7fe37fffc6c633c01889c60c53f645",
+            "Name": "二战时期的海军无线电系统",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "支持远程控制功能。",
+              "数据来源": "data_navy_radio_20251215/id36"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "MASSACHUSETTS号战舰",
+        "predicate": "使用",
+        "object": "TBS 类型的无线电设备"
+      },
+      {
+        "subject": "MASSACHUSETTS号战舰",
+        "predicate": "使用",
+        "object": "二战时期的海军无线电系统"
+      }
+    ]
+  },
+  "error_msg": ""
+}

@@ -1,0 +1,135 @@
+{
+  "dealStatus": 1,
+  "task_id": "44cd252a-01be-41da-9d81-99013ec5a2ba",
+  "text_id": "jb",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "JB1",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "70d215cb8b40409a3e99142cc72ca40a",
+            "Name": "JB1",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "诺斯罗普公司",
+            "length": "3.21米(10英尺6.5英寸)",
+            "weight": "3210千克(7080磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "推进系统": "2台通用电气(General Electric)B1型涡轮喷气发动机",
+              "数据来源": "designation-systems_20251217/jb"
+            }
+          }
+        ]
+      },
+      {
+        "name": "JB10",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "9b2c84561d217ab55e07892986a4ba4a",
+            "Name": "JB10",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "诺斯罗普公司",
+            "length": "3.65米(11英尺11.6英寸)",
+            "weight": "3270千克(7210磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "推进系统": "1台福特PJ31F1脉冲喷气发动机",
+              "数据来源": "designation-systems_20251217/jb"
+            }
+          }
+        ]
+      },
+      {
+        "name": "通用电气",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "5b69b32f6e9b56ac98d90b623e4aa314",
+            "Name": "通用电气",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "制造涡轮喷气发动机",
+            "KeyProducts": "B1型涡轮喷气发动机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/jb"
+            }
+          }
+        ]
+      },
+      {
+        "name": "福特公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "fe484fa49bc12d269e0d87ddce3716e3",
+            "Name": "福特公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "制造脉冲喷气发动机",
+            "KeyProducts": "PJ31F1脉冲喷气发动机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/jb"
+            }
+          }
+        ]
+      },
+      {
+        "name": "诺斯罗普公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "2c4894c05c9ead906c2fcb48ce823e05",
+            "Name": "诺斯罗普公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "导弹研发与制造",
+            "KeyProducts": "JB1, JB10",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/jb"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "诺斯罗普公司",
+        "predicate": "制造",
+        "object": "JB1"
+      },
+      {
+        "subject": "诺斯罗普公司",
+        "predicate": "制造",
+        "object": "JB10"
+      },
+      {
+        "subject": "通用电气",
+        "predicate": "制造",
+        "object": "B1型涡轮喷气发动机"
+      },
+      {
+        "subject": "福特公司",
+        "predicate": "制造",
+        "object": "PJ31F1脉冲喷气发动机"
+      }
+    ]
+  }
+}

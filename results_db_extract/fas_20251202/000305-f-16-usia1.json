@@ -1,0 +1,123 @@
+{
+  "dealStatus": 1,
+  "task_id": "9205aafd-51aa-4ca2-be55-5d395f932790",
+  "text_id": "000305-f-16-usia1",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "F-16战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "952ccefeacdbcb9ae86585a629da224d",
+            "Name": "F-16战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造国家": "美国",
+              "制造商": "洛克希德马丁公司",
+              "数量": "80架",
+              "交易金额": "超过60亿美元",
+              "数据来源": "fas_20251202/000305-f-16-usia1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "洛克希德马丁公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "3dc10d3190bbce4b928667117eaf7278",
+            "Name": "洛克希德马丁公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "国防装备制造",
+            "KeyProducts": "F-16战斗机",
+            "MajorCustomers": "阿联酋",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/000305-f-16-usia1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "阿联酋",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "66f8aace1f2e756274b3ce3c887c103c",
+            "Name": "阿联酋",
+            "Code": "AE",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/000305-f-16-usia1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "戈尔",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "dba78890a54b7a8f1124a8d5178d4f6c",
+            "Name": "戈尔",
+            "FullName": "戈尔",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "副总统",
+            "Organization": "白宫",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/000305-f-16-usia1"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "洛克希德马丁公司",
+        "predicate": "制造",
+        "object": "F-16战斗机"
+      },
+      {
+        "subject": "阿联酋",
+        "predicate": "采购",
+        "object": "F-16战斗机"
+      },
+      {
+        "subject": "戈尔",
+        "predicate": "参与",
+        "object": "采购计划"
+      }
+    ]
+  }
+}

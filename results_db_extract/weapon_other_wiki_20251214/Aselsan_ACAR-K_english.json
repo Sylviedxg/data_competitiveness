@@ -1,0 +1,124 @@
+{
+  "dealStatus": 1,
+  "task_id": "cd216aed-98ae-4a15-a4f9-cd53a4703688",
+  "text_id": "Aselsan_ACAR-K_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ACAR",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "2386e5b41e5f19bcb9aa3da16f675d46",
+            "Name": "ACAR",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "加纳使用的ACAR雷达可能采用了与土耳其版本不同的配置或技术规格",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "主要功能": "对移动目标进行检测跟踪与分类，并可用于调整炮火攻击的方向（即根据目标的位置来修正炮弹的飞行轨迹）",
+              "应用方式": "既可以作为独立系统使用，也可以集成到车辆高架桅杆或塔架上",
+              "应用国家": "阿根廷、土耳其、乌拉圭、加纳",
+              "数据来源": "weapon_other_wiki_20251214/Aselsan_ACAR-K_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ASELSAN公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "37cd9287f7a2f591d4b941e80bff7220",
+            "Name": "ASELSAN公司",
+            "Country": "土耳其",
+            "FoundedYear": "",
+            "BusinessScope": "为土耳其武装部队提供各类电子系统",
+            "KeyProducts": "ACAR雷达",
+            "MajorCustomers": "土耳其武装部队",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Aselsan_ACAR-K_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "乌拉圭军方",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "a72d112635a3036b765c335acbe1f9a3",
+            "Name": "乌拉圭军方",
+            "ServiceBranch": "",
+            "Country": "乌拉圭",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Aselsan_ACAR-K_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Otokar Cobra装甲车",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "09d66904f1d304a004634d6a7980a4be",
+            "Name": "Otokar Cobra装甲车",
+            "c_name": "",
+            "e_name": "",
+            "category": "装甲车",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Aselsan_ACAR-K_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ACAR",
+        "predicate": "制造",
+        "object": "ASELSAN公司"
+      },
+      {
+        "subject": "ACAR",
+        "predicate": "驻扎",
+        "object": "乌拉圭军方"
+      },
+      {
+        "subject": "ACAR",
+        "predicate": "集成",
+        "object": "Otokar Cobra装甲车"
+      }
+    ]
+  },
+  "error_msg": ""
+}

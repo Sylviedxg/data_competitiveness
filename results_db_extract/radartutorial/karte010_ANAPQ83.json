@@ -1,0 +1,116 @@
+{
+  "dealStatus": 1,
+  "task_id": "4217068d-a59d-4015-9ff4-43c515d00ba3",
+  "text_id": "karte010_ANAPQ83",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANAPQ83",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "52dae3c33c99d71d47b135e67bbd1926",
+            "Name": "ANAPQ83",
+            "Model": "",
+            "Alias": "",
+            "Category": "导航与监视雷达",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "属于X波段导航与监视雷达,既可使用IEEE标准进行命名,也可使用北约标准进行命名。该雷达被安装在Vought F8B Crusader战斗机上,用于执行侦察与监视任务。它是对ANAPS67雷达的改进版本,配备了更大的天线以提升其角分辨率(此前该雷达的角分辨率较低)。由于性能提升的需要,Crusader战斗机的机头雷达罩也必须相应扩大。",
+            "Country": "",
+            "Frequency": "85,309,600 MHz(X波段)",
+            "Range": "公里",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "43千瓦",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "Vought F8B Crusader",
+            "Time": "",
+            "Status": "",
+            "image_url": "l.print.png",
+            "ExtendInfo": {
+              "英文名称": "ANAPQ83",
+              "中文名称": "ANAPQ83",
+              "数据来源": "radartutorial/karte010_ANAPQ83"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Vought F8B Crusader",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "f7ac854b35167dbd60f5043a8d0eabff",
+            "Name": "Vought F8B Crusader",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载平台": "ANAPQ83",
+              "数据来源": "radartutorial/karte010_ANAPQ83"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "2ce3c780d85e26f065afc738fc257d44",
+            "Name": "Christian Wolff",
+            "FullName": "Christian Wolff",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "作者",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte010_ANAPQ83"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANAPQ83",
+        "predicate": "使用",
+        "object": "Vought F8B Crusader"
+      },
+      {
+        "subject": "Vought F8B Crusader",
+        "predicate": "使用",
+        "object": "ANAPQ83"
+      }
+    ]
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "dealStatus": 1,
+  "task_id": "36cd2cd6-259a-44b0-b327-3cb58ced5c7f",
+  "text_id": "Fuzhou-class_tanker_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "沪东造船厂",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "90c9067702dc2d6230605a3ab13c0213",
+            "Name": "沪东造船厂",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "舰艇建造",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "沪东造船厂",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Fuzhou-class_tanker_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "中国人民解放军海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "1739e0f67c7e2fb7624faa8b8bdce9bc",
+            "Name": "中国人民解放军海军",
+            "ServiceBranch": "海军",
+            "Country": "中华人民共和国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Fuzhou-class_tanker_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "福州级油轮",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "16ced3014c27ef25d515782a509d708b",
+            "Name": "福州级油轮",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "63.5米",
+            "width": "12.6米",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "2,134吨",
+            "build_year": "1964年至1970年",
+            "service_status_code": "已退役",
+            "service_status_name": "全部退役",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "油轮",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "推进系统": "1台柴油发动机,单轴驱动;总输出功率为441千瓦(591马力)",
+              "航速": "11节(20公里/小时)",
+              "船员人数": "35人",
+              "武器装备": "2门25毫米双联装火炮, 2门14.5毫米双联装火炮",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Fuzhou-class_tanker_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "福州级油轮",
+        "predicate": "制造",
+        "object": "沪东造船厂"
+      },
+      {
+        "subject": "福州级油轮",
+        "predicate": "隶属",
+        "object": "中国人民解放军海军"
+      }
+    ]
+  },
+  "error_msg": ""
+}

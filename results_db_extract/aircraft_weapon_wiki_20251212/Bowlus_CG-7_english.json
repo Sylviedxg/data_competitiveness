@@ -1,0 +1,125 @@
+{
+  "dealStatus": 1,
+  "task_id": "ea71752a-e4b8-445d-875c-fa00b8a58726",
+  "text_id": "Bowlus_CG-7_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Bowlus CG7",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "1e815463c1e2e9c92f3e17848a204525",
+            "Name": "Bowlus CG7",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "运输滑翔机",
+              "国家起源": "美国",
+              "制造商": "Bowlus Sailplanes",
+              "生产数量": "1架",
+              "首飞时间": "1942年",
+              "制造国家": "美国",
+              "长度": "36英尺0英寸(10.97米)",
+              "翼展": "80英尺0英寸(24.38米)",
+              "翼面积": "600平方英尺(56平方米)",
+              "空重": "5,000磅(2,268千克)",
+              "最大起飞重量": "7,000磅(3,175千克)",
+              "巡航速度": "在牵引状态下为120英里/小时(190公里/小时,100节)",
+              "载客量": "7名全副武装的士兵",
+              "机组人员": "2人(飞行员副驾驶)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Bowlus_CG-7_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Bowlus Sailplanes",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "319175c784e0be063d5ac116a4680135",
+            "Name": "Bowlus Sailplanes",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "研制运输滑翔机",
+            "KeyProducts": "Bowlus CG7",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Bowlus_CG-7_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "XCG7",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "6a64e20e093135bfd9a61e477d0bfc80",
+            "Name": "XCG7",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "8座运输滑翔机原型机",
+              "制造数量": "1架",
+              "首飞时间": "1942年2月",
+              "测试地点": "赖特机场",
+              "测试结果": "结构强度测试失败",
+              "数据来源": "aircraft_weapon_wiki_20251212/Bowlus_CG-7_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Bowlus CG7",
+        "predicate": "制造",
+        "object": "Bowlus Sailplanes"
+      },
+      {
+        "subject": "XCG7",
+        "predicate": "隶属",
+        "object": "Bowlus CG7"
+      },
+      {
+        "subject": "XCG7",
+        "predicate": "测试",
+        "object": "赖特机场"
+      }
+    ]
+  }
+}

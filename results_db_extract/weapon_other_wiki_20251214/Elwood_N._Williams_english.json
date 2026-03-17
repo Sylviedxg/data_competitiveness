@@ -1,0 +1,102 @@
+{
+  "dealStatus": 1,
+  "task_id": "d2708b7a-415e-4e2c-b786-cd94fa3c7b02",
+  "text_id": "Elwood_N._Williams_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "埃尔伍德N威廉姆斯",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "98ef94f24b85739e83554867c50f5b13",
+            "Name": "埃尔伍德N威廉姆斯",
+            "FullName": "埃尔伍德N威廉姆斯",
+            "Gender": "",
+            "BirthDate": "1842年11月12日",
+            "Nationality": "",
+            "BirthPlace": "美国宾夕法尼亚州费城",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "因在美国内战期间的英勇表现而被授予荣誉勋章",
+            "ExtendInfo": {
+              "逝世日期": "1921年3月8日",
+              "享年": "78岁",
+              "安葬地": "美国宾夕法尼亚州巴拉-辛威德的西劳雷尔山公墓",
+              "所属军队": "美国陆军",
+              "参与战役": "席洛战役",
+              "获得的荣誉": "荣誉勋章",
+              "数据来源": "weapon_other_wiki_20251214/Elwood_N._Williams_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "荣誉勋章",
+        "type": "事件",
+        "attributes": [
+          {
+            "ID": "e971a01bbf2432be5315a3dd719e8751",
+            "Name": "荣誉勋章",
+            "event_name": "荣誉勋章",
+            "event_type": "勋章",
+            "occurrence_time": "",
+            "location": "",
+            "initiator": "",
+            "participant": "",
+            "ExtendInfo": {
+              "颁发时间": "1897年9月28日",
+              "颁发对象": "埃尔伍德N威廉姆斯",
+              "颁发原因": "在1862年4月6日于田纳西州席洛战役中的非凡英勇行为",
+              "数据来源": "weapon_other_wiki_20251214/Elwood_N._Williams_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "席洛战役",
+        "type": "事件",
+        "attributes": [
+          {
+            "ID": "03c3417c7b1fbf19adad910402c77f9c",
+            "Name": "席洛战役",
+            "event_name": "席洛战役",
+            "event_type": "",
+            "occurrence_time": "1862年4月6日",
+            "location": "田纳西州",
+            "initiator": "",
+            "participant": "埃尔伍德N威廉姆斯",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Elwood_N._Williams_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "埃尔伍德N威廉姆斯",
+        "predicate": "获得",
+        "object": "荣誉勋章"
+      },
+      {
+        "subject": "埃尔伍德N威廉姆斯",
+        "predicate": "参与",
+        "object": "席洛战役"
+      },
+      {
+        "subject": "荣誉勋章",
+        "predicate": "颁发于",
+        "object": "席洛战役"
+      }
+    ]
+  },
+  "error_msg": ""
+}

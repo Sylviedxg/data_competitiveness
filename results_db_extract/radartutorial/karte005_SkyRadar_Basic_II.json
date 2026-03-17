@@ -1,0 +1,133 @@
+{
+  "dealStatus": 1,
+  "task_id": "1c5df419-68cb-4207-84ed-766d1190d20e",
+  "text_id": "karte005_SkyRadar_Basic_II",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Skyradar Basic II",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "ef02b3ed2c08fcbb2357a0a2b1ad3bba",
+            "Name": "Skyradar Basic II",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "4 mW",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "s.svg",
+            "ExtendInfo": {
+              "语言支持": "德语英语西班牙语法语波兰语葡萄牙语罗马尼亚语土耳其语",
+              "频率": "24 GHz / 24.25 GHz(K波段)",
+              "探测距离": "超过300米",
+              "技术性能指标": "精度波束宽度等",
+              "设计特点": "采用先进的FMCW(Frequency Modulated Continuous Wave,频率调制连续波)雷达技术",
+              "天线": "标准卫星天线(直径60厘米)",
+              "安装方式": "安装在一个坚固的三角支架上",
+              "适用场景": "职业教育",
+              "外壳内装": "ST200 评估板",
+              "接口": "USB 2.0",
+              "馈电元件": "KMC1 收发器",
+              "工作波段": "K 波段",
+              "波束宽度": "约 2 度",
+              "发射功率": "远低于普通手机的发射功率",
+              "工作模式": "连续波(CW)模式、频移键控(FSK)模式、调频连续波(FMCW)模式",
+              "最大探测距离": "超过 200 米",
+              "探测距离(行人)": "50100 米",
+              "探测距离(人群或骑自行车者)": "100150 米",
+              "探测距离(汽车)": "250 米",
+              "探测距离(卡车)": "超过 300 米",
+              "配备天线类型": "简单的曲面抛物面天线(扇形波束)",
+              "配备天线探测距离": "约 70 米",
+              "销售商": "Kster Systemtechnik 公司",
+              "附带资料": "定制的培训资料",
+              "出版者": "Christian Wolff YouTube 频道",
+              "许可证": "GNU 自由文档许可证(GNU Free Documentation License)及 Creative Commons Attribution-ShareAlike 3.0 Unported 许可协议",
+              "数据来源": "radartutorial/karte005_SkyRadar_Basic_II"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Kster Systemtechnik",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "6f35b3ab0b8b8e3ffa59bb5ba4aa650b",
+            "Name": "Kster Systemtechnik",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "雷达设备销售",
+            "KeyProducts": "Skyradar Basic II",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte005_SkyRadar_Basic_II"
+            }
+          }
+        ]
+      },
+      {
+        "name": "RFbeam Microwave GmbH",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "108e467e5ba1601028c5bddf03d6d7e5",
+            "Name": "RFbeam Microwave GmbH",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "雷达信号处理软件开发",
+            "KeyProducts": "Skyradar Basic II 回波信号处理软件",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte005_SkyRadar_Basic_II"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Skyradar Basic II",
+        "predicate": "销售",
+        "object": "Kster Systemtechnik"
+      },
+      {
+        "subject": "Skyradar Basic II",
+        "predicate": "使用",
+        "object": "ST200 评估板"
+      },
+      {
+        "subject": "Skyradar Basic II",
+        "predicate": "使用",
+        "object": "KMC1 收发器"
+      },
+      {
+        "subject": "Skyradar Basic II",
+        "predicate": "开发软件",
+        "object": "RFbeam Microwave GmbH"
+      }
+    ]
+  }
+}

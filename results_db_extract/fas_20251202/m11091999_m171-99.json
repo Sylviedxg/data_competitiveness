@@ -1,0 +1,82 @@
+{
+  "dealStatus": 1,
+  "task_id": "ccf6a871-a90c-4714-888d-609440190da0",
+  "text_id": "m11091999_m171-99",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "TOMAHAWK Block III型地对地攻击导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "78585fb22a35c632d0e602cec2e1f451",
+            "Name": "TOMAHAWK Block III型地对地攻击导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "Raytheon Missile Systems公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/m11091999_m171-99"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Raytheon Missile Systems公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "aa058b09cec20d9a5963edf9dd704583",
+            "Name": "Raytheon Missile Systems公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "导弹系统研发与制造",
+            "KeyProducts": "TOMAHAWK Block III型地对地攻击导弹",
+            "MajorCustomers": "英国政府",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/m11091999_m171-99"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国政府",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "3456637078a7308dcf7b689a95acf777",
+            "Name": "英国",
+            "Code": "",
+            "Area": "",
+            "Capital": "伦敦",
+            "DefenceContractor": "Raytheon Missile Systems公司",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/m11091999_m171-99"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "英国政府",
+        "predicate": "采购",
+        "object": "TOMAHAWK Block III型地对地攻击导弹"
+      },
+      {
+        "subject": "Raytheon Missile Systems公司",
+        "predicate": "制造",
+        "object": "TOMAHAWK Block III型地对地攻击导弹"
+      }
+    ]
+  },
+  "error_msg": ""
+}

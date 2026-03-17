@@ -1,0 +1,149 @@
+{
+  "dealStatus": 1,
+  "task_id": "4941136e-70cd-42ea-9047-4c84bd93ab3a",
+  "text_id": "Glasgow_Army_Airfield_Norden_Bombsight_Storage_Vault",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "格拉斯哥陆军机场",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "5563fa1773a5dd2678375f6daaa9b000",
+            "Name": "格拉斯哥陆军机场",
+            "acquire_time": "",
+            "icao": "",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "",
+            "apttype_name": "",
+            "country_code": "",
+            "country_name": "",
+            "state": "",
+            "city": "",
+            "full_name": "",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "",
+            "taf_elevation_m": "",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "airport_use": "",
+            "runways_count": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "蒙大拿州格拉斯哥以北12英里处",
+              "数据来源": "military_supply_depot_251217/Glasgow_Army_Airfield_Norden_Bombsight_Storage_Vault"
+            }
+          }
+        ]
+      },
+      {
+        "name": "诺登式轰炸瞄准装置",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "a046ef2bc7817cfadd701f3b417837fc",
+            "Name": "诺登式轰炸瞄准装置",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "敌我类型": "军事",
+              "保密级别": "最高机密",
+              "数据来源": "military_supply_depot_251217/Glasgow_Army_Airfield_Norden_Bombsight_Storage_Vault"
+            }
+          }
+        ]
+      },
+      {
+        "name": "B-29轰炸机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "2d4c64468cefec26322999762eb936df",
+            "Name": "B-29轰炸机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "B-29轰炸机",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Glasgow_Army_Airfield_Norden_Bombsight_Storage_Vault"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国国家历史遗迹名录",
+        "type": "事件",
+        "attributes": [
+          {
+            "ID": "94fb2cb91dfeac3b8c6bd51487925648",
+            "Name": "美国国家历史遗迹名录",
+            "event_name": "美国国家历史遗迹名录",
+            "event_type": "",
+            "occurrence_time": "2011年11月",
+            "location": "",
+            "initiator": "",
+            "participant": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Glasgow_Army_Airfield_Norden_Bombsight_Storage_Vault"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "诺登式轰炸瞄准装置",
+        "predicate": "驻扎",
+        "object": "格拉斯哥陆军机场"
+      },
+      {
+        "subject": "诺登式轰炸瞄准装置",
+        "predicate": "使用",
+        "object": "B-29轰炸机"
+      },
+      {
+        "subject": "格拉斯哥陆军机场",
+        "predicate": "位于",
+        "object": "蒙大拿州格拉斯哥以北12英里处"
+      },
+      {
+        "subject": "诺登式轰炸瞄准装置储存库",
+        "predicate": "位于",
+        "object": "格拉斯哥陆军机场"
+      },
+      {
+        "subject": "诺登式轰炸瞄准装置储存库",
+        "predicate": "隶属",
+        "object": "美国国家历史遗迹名录"
+      }
+    ]
+  }
+}

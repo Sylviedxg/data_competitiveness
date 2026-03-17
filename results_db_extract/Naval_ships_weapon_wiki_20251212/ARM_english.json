@@ -1,0 +1,179 @@
+{
+  "dealStatus": 1,
+  "task_id": "4b0a1276-8317-4391-a169-3a2690680e2a",
+  "text_id": "ARM_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ARM Tormenta",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "6b5a3ed8a2153cd441f003462562fbf2",
+            "Name": "ARM Tormenta",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "61.7米",
+            "width": "7.62米",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "建造商": "Israel Shipyards Ltd.",
+              "服役日期": "2004年8月23日",
+              "现役状态": "正在服役中",
+              "舰级": "Saar 4.5级导弹艇(Aliya子类)",
+              "排水量": "498吨",
+              "吃水深度": "2.8米",
+              "推进系统": "4台MTU Friedrichshafen柴油发动机",
+              "航速": "巡航速度19节(35公里/小时),最高速度33节(61公里/小时)",
+              "船员编制": "53名军官及船员",
+              "武器装备": "4枚反舰导弹, 2门Oerlikon 20毫米机关炮, Phalanx CIWS(近防系统), 2挺M2 Browning机枪",
+              "雷达与电子系统": "Neptune(早期预警雷达), Orion(火控雷达), 雷达干扰装置(用于对抗雷达探测)",
+              "所属部队": "墨西哥海军的导弹艇",
+              "原名": "INS Geula",
+              "姊妹舰": "ARM Huracn",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/ARM_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "INS Geula",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "489b5c159c9921abdd35346f319023ab",
+            "Name": "INS Geula",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "原名": "INS Geula",
+              "所属部队": "以色列海军海军部队",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/ARM_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "墨西哥海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "9092ab150358ef327e51d88359d8eb47",
+            "Name": "墨西哥海军",
+            "ServiceBranch": "海军",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/ARM_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "以色列海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "0ee0af9c49f4c210034a2f0d137a526a",
+            "Name": "以色列海军",
+            "ServiceBranch": "海军",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/ARM_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Israel Shipyards Ltd.",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "7e5cf937709a353a0448f767907b28d1",
+            "Name": "Israel Shipyards Ltd.",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "舰船建造",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/ARM_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ARM Tormenta",
+        "predicate": "隶属",
+        "object": "墨西哥海军"
+      },
+      {
+        "subject": "ARM Tormenta",
+        "predicate": "原名",
+        "object": "INS Geula"
+      },
+      {
+        "subject": "INS Geula",
+        "predicate": "隶属",
+        "object": "以色列海军"
+      },
+      {
+        "subject": "ARM Tormenta",
+        "predicate": "制造",
+        "object": "Israel Shipyards Ltd."
+      }
+    ]
+  }
+}

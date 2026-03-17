@@ -1,0 +1,86 @@
+{
+  "dealStatus": 1,
+  "task_id": "d9709f79-6723-4ce1-bbf8-b55a29af2baa",
+  "text_id": "Naval_Aircraft_Factory_N2N_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "N2N",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "a613c08f5eb6a1b54bcd30c5af7db0ce",
+            "Name": "N2N",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "是",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "双翼教练机",
+              "国家起源": "美国",
+              "制造商": "y Naval Aircraft Factory",
+              "主要使用者": "y United States Navy",
+              "生产数量": "3架",
+              "机组人员": "2人",
+              "长度": "26英尺11英寸(8.20米)",
+              "翼展": "33英尺8英寸(10.26米)",
+              "动力系统": "1台[Lawrence J1]风冷径向活塞发动机,功率200马力(150千瓦)",
+              "最大速度": "106英里/小时(171公里/小时,92节)",
+              "实用升限": "16,900英尺(5,200米)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Naval_Aircraft_Factory_N2N_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Lawrence J1",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "b96c1cc19e389498ae00668736f0999c",
+            "Name": "Lawrence J1",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功率": "200马力(150千瓦)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Naval_Aircraft_Factory_N2N_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "N2N",
+        "predicate": "制造",
+        "object": "y Naval Aircraft Factory"
+      },
+      {
+        "subject": "N2N",
+        "predicate": "使用",
+        "object": "Lawrence J1"
+      }
+    ]
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "dealStatus": 1,
+  "task_id": "88f1c369-949a-40e2-80a0-6b343ca0c25a",
+  "text_id": "METİ_EOD_vehicle_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "MET",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "432f3f5ed3cee27b99e480d892347e5d",
+            "Name": "MET",
+            "c_name": "用于探测及清除地雷与简易爆炸装置的车辆",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "BMC公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "装备时间": "2021年",
+              "国家": "土耳其",
+              "搭载人数": "9名人员",
+              "防护能力": "能够有效抵御弹道导弹和地雷的攻击",
+              "功能": "电子对抗(包括无线电干扰和雷达干扰),灭火能力,监控难以进入区域,抓取或移动危险区域内的物品",
+              "机械臂功能": "检测隐藏的电缆,使用空气锤破坏坚硬的地面,用耙子松软土壤,用铲斗清除泥土,使用切割工具切断电缆",
+              "隶属": "土耳其宪兵总司令部",
+              "培训人数": "70名军官,635名士官,875名专业宪兵人员,345名技术人员",
+              "培训时长": "六周",
+              "成功处置爆炸物数量": "1,675枚",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/METİ_EOD_vehicle_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "BMC公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "80676377025357568732607adf5695d2",
+            "Name": "BMC公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "制造轮式装甲型爆炸物处理(EOD)车辆",
+            "KeyProducts": "MET",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "国家": "土耳其",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/METİ_EOD_vehicle_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "土耳其宪兵总司令部",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "8ad99b28f4c820e463e53cf61bc3cbf2",
+            "Name": "土耳其宪兵总司令部",
+            "ServiceBranch": "宪兵",
+            "Country": "土耳其",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/METİ_EOD_vehicle_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "MET",
+        "predicate": "制造",
+        "object": "BMC公司"
+      },
+      {
+        "subject": "MET",
+        "predicate": "隶属",
+        "object": "土耳其宪兵总司令部"
+      }
+    ]
+  }
+}

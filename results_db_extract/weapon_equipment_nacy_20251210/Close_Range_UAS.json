@@ -1,0 +1,166 @@
+{
+  "dealStatus": 1,
+  "task_id": "d6fa7b3d-56c8-4fde-9514-4041dcda4884",
+  "text_id": "Close_Range_UAS",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ScanEagle",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "d7cb68749041a36ee07f31a0110e608b",
+            "Name": "ScanEagle",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "波音公司(Boeing)及其子公司Insitu",
+            "length": "4.8英尺(约1.46米)",
+            "weight": "48.5磅(约22公斤)",
+            "image_url": "",
+            "ExtendInfo": {
+              "翼展": "10英尺(约3.05米)",
+              "速度": "4780节(约8032公里/小时)",
+              "续航时间": "20小时",
+              "最大飞行高度": "19,800英尺(约5,752米)",
+              "原始设备制造商": "Insitu Inc.",
+              "数据来源": "weapon_equipment_nacy_20251210/Close_Range_UAS"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Aerosonde",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "73675c66d1af3d212542b3044cfe0202",
+            "Name": "Aerosonde",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "Textron Systems Unmanned Systems",
+            "length": "7英尺(约2.13米)",
+            "weight": "75磅(约34公斤)",
+            "image_url": "",
+            "ExtendInfo": {
+              "翼展": "12英尺(约3.66米)",
+              "速度": "4065节(约7300公里/小时)",
+              "续航时间": "14小时",
+              "最大飞行高度": "15,000英尺(约4,572米)",
+              "原始设备制造商": "Textron Systems Unmanned Systems",
+              "数据来源": "weapon_equipment_nacy_20251210/Close_Range_UAS"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波音公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "79cc0876833e8b8aab2bccddb144ea9b",
+            "Name": "波音公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "航空航天与国防",
+            "KeyProducts": "ScanEagle无人机",
+            "MajorCustomers": "美国海军陆战队、美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_equipment_nacy_20251210/Close_Range_UAS"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Textron Systems Unmanned Systems",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "dbe08ab7d00ee624ef9518ed94b9c6fc",
+            "Name": "Textron Systems Unmanned Systems",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "无人机系统",
+            "KeyProducts": "Aerosonde无人机",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_equipment_nacy_20251210/Close_Range_UAS"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "21b541ec22788a2628e87a5ffa42717d",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_equipment_nacy_20251210/Close_Range_UAS"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军陆战队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "0193418ab1984f63d683bb2adb1c400b",
+            "Name": "美国海军陆战队",
+            "ServiceBranch": "海军陆战队",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_equipment_nacy_20251210/Close_Range_UAS"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ScanEagle",
+        "predicate": "制造",
+        "object": "波音公司"
+      },
+      {
+        "subject": "ScanEagle",
+        "predicate": "驻扎",
+        "object": "美国海军"
+      },
+      {
+        "subject": "ScanEagle",
+        "predicate": "驻扎",
+        "object": "美国海军陆战队"
+      },
+      {
+        "subject": "Aerosonde",
+        "predicate": "制造",
+        "object": "Textron Systems Unmanned Systems"
+      },
+      {
+        "subject": "Aerosonde",
+        "predicate": "驻扎",
+        "object": "美国海军"
+      },
+      {
+        "subject": "美国海军航空系统司令部",
+        "predicate": "位于",
+        "object": "马里兰州帕图森特河海军航空站"
+      }
+    ]
+  }
+}

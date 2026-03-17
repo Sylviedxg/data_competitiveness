@@ -1,0 +1,165 @@
+{
+  "dealStatus": 1,
+  "task_id": "46910e01-8fa4-4678-b11c-cffd9462b06d",
+  "text_id": "AEG_R.I_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AEG R.I",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "e840c9272ab545784aad45e5ae89b6df",
+            "Name": "AEG R.I",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "重型轰炸机",
+            "country_code": "",
+            "country_name": "德国",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "AEG(Allgemeine Elektricitts-Gesellschaft)",
+              "主要使用者": "德国帝国空军(Imperial German Air Service)",
+              "制造数量": "1架已完工,另有7架处于部分建造状态",
+              "长度": "19.5米",
+              "翼展": "36米",
+              "高度": "6.35米",
+              "翼面积": "260平方米",
+              "空重": "9,000千克",
+              "总重": "12,700千克",
+              "燃油容量": "2,750升",
+              "动力系统": "4台梅赛德斯D.IVa水冷六缸活塞发动机(每台功率190千瓦)",
+              "武器配置": "5挺7.92毫米机枪",
+              "数据来源": "aircraft_weapon_wiki_20251212/AEG_R.I_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国帝国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "e69deec718088ca28dead8373bcce81e",
+            "Name": "德国帝国陆军",
+            "ServiceBranch": "陆军",
+            "Country": "德国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/AEG_R.I_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国帝国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "5e112f7eaa88726218162b7fecbb162f",
+            "Name": "德国帝国空军",
+            "ServiceBranch": "空军",
+            "Country": "德国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/AEG_R.I_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AEG",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "35d6ff84258cda7bd62fcdc3fcd1958d",
+            "Name": "AEG",
+            "Country": "德国",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "AEG R.I",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/AEG_R.I_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Mercedes D.IVa",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "262f7dd5aaa8625624d6d4befabc997c",
+            "Name": "Mercedes D.IVa",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "德国",
+            "manufacturer": "梅赛德斯",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功率": "190千瓦",
+              "数据来源": "aircraft_weapon_wiki_20251212/AEG_R.I_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "b55c27a7cafe46f4a824e99e426e4f5e",
+            "Name": "德国",
+            "Code": "DE",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/AEG_R.I_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AEG R.I",
+        "predicate": "制造",
+        "object": "AEG"
+      },
+      {
+        "subject": "AEG R.I",
+        "predicate": "使用",
+        "object": "德国帝国空军"
+      },
+      {
+        "subject": "AEG R.I",
+        "predicate": "设计用于",
+        "object": "德国帝国陆军"
+      },
+      {
+        "subject": "Mercedes D.IVa",
+        "predicate": "使用",
+        "object": "AEG R.I"
+      }
+    ]
+  }
+}

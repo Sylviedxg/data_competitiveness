@@ -1,0 +1,163 @@
+{
+  "dealStatus": 1,
+  "task_id": "4006a6d3-083b-4f5f-89e7-ea0ab0e404ae",
+  "text_id": "c-160",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "C160 Transall",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "c59db5ab86cc085bea5edef97766b157",
+            "Name": "C160 Transall",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "法国德国",
+              "制造商": "Aerospatiale与DASA/MBB合作",
+              "首飞时间": "1981年4月",
+              "服役时间": "1989年",
+              "主要用户国家": "法国德国",
+              "主要用途": "运输货物运输(可搭载93名士兵及战术车辆)空投电子战(EW)监视空中指挥等",
+              "翼展": "40米",
+              "长度": "32.4米",
+              "高度": "11.67米",
+              "最大起飞重量": "51吨",
+              "燃油容量": "起飞时:19,500升;空中加油后:26,000升",
+              "动力系统": "Rolls-Royce Tyne 22涡轮螺旋桨发动机(每台功率5,665马力)",
+              "最大速度": "16,000英尺高度时可达515公里/小时",
+              "升限": "26,000英尺",
+              "武器配置": "通常不配备武器",
+              "特殊设备": "电磁情报收集装置惯性导航系统GPS通信系统等",
+              "机组人员": "14人(包括9名操作员)",
+              "北约互操作性": "支持",
+              "数据来源": "fas_20251202/c-160"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ThomsonCSF",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e5c83863bf82f80484190c8167352646",
+            "Name": "ThomsonCSF",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "电子情报系统、通信情报系统、电子情报(SIGINT)系统",
+            "KeyProducts": "电子情报(ELINT)系统、通信情报(COMINT)系统",
+            "MajorCustomers": "C160 Gabriel、DC8、Boeing 707、C130",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/c-160"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Aerospatiale",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "c5fafa6ef606ab42826af83528294ba9",
+            "Name": "Aerospatiale",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "联合研制运输机、电子情报系统",
+            "KeyProducts": "C160 Transall、New Transall",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/c-160"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DASA/MBB",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "28227aeb382f33168fd439d81e918384",
+            "Name": "DASA/MBB",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "联合研制运输机",
+            "KeyProducts": "C160 Transall",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/c-160"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Clermont-Ferrand航空工业公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e196eb8c8db8e5026f2e32316ff56ea3",
+            "Name": "Clermont-Ferrand航空工业公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "合作研制运输机",
+            "KeyProducts": "New Transall",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/c-160"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "C160 Transall",
+        "predicate": "制造",
+        "object": "Aerospatiale"
+      },
+      {
+        "subject": "C160 Transall",
+        "predicate": "制造",
+        "object": "DASA/MBB"
+      },
+      {
+        "subject": "C160 Transall",
+        "predicate": "使用",
+        "object": "ThomsonCSF"
+      },
+      {
+        "subject": "C160 Transall",
+        "predicate": "使用",
+        "object": "Aerospatiale"
+      },
+      {
+        "subject": "C160 Transall",
+        "predicate": "使用",
+        "object": "Clermont-Ferrand航空工业公司"
+      }
+    ]
+  },
+  "error_msg": ""
+}

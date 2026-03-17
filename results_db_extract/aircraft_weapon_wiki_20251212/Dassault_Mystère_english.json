@@ -1,0 +1,177 @@
+{
+  "dealStatus": 1,
+  "task_id": "af99c992-e236-438b-94f4-c2486062c067",
+  "text_id": "Dassault_Mystère_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "MD.452 Mystre",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "48b5771041a0ff4ce8e43e8cd7841fb8",
+            "Name": "MD.452 Mystre",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "战斗轰炸机",
+              "国籍": "法国",
+              "制造商": "达索航空(Dassault Aviation)",
+              "主要使用者": "法国空军(French Air Force)",
+              "生产数量": "171架",
+              "制造时间": "1951-1957年",
+              "首飞日期": "1951年2月23日",
+              "退役时间": "1963年(法国)",
+              "后续型号": "达索Mystre IV(Dassault Mystre IV)",
+              "长度": "11.7米(38英尺5英寸)",
+              "翼展": "13.1米(43英尺0英寸)",
+              "高度": "4.26米(14英尺0英寸)",
+              "翼面积": "30.3平方米(326平方英尺)",
+              "空重": "5,225千克(11,519磅)",
+              "最大起飞重量": "7,500千克(16,535磅)",
+              "动力装置": "1台SNECMA Atar 101轴流式涡轮喷气发动机(推力:29.4千牛顿/6,600磅力)",
+              "最大速度": "1,060公里/小时(660英里/小时,570节)",
+              "航程": "885公里(550英里,478海里)",
+              "升限": "15,250米(50,030英尺)",
+              "爬升率": "23米/秒(4,500英尺/分钟)",
+              "武器装备": "2门30毫米DEFA机炮",
+              "机组人员": "1人",
+              "数据来源": "aircraft_weapon_wiki_20251212/Dassault_Mystère_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "达索Mystre IV",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "71ab7df790a5291d2ec73120d6b9d5a8",
+            "Name": "达索Mystre IV",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "后续型号": "达索Mystre IV(Dassault Mystre IV)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Dassault_Mystère_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "达索航空(Dassault Aviation)",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "2f771a7a9454a0219b1cd8556f40b915",
+            "Name": "达索航空(Dassault Aviation)",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "航空器制造",
+            "KeyProducts": "MD.452 Mystre, Ouragan",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Dassault_Mystère_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "法国空军(French Air Force)",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "2f612e12f03d12b37fa08f4866c7ab9b",
+            "Name": "法国空军(French Air Force)",
+            "ServiceBranch": "空军",
+            "Country": "法国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Dassault_Mystère_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "法国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "8f207dc51a84c4fc010c80999c53dd8c",
+            "Name": "法国",
+            "Code": "FR",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "达索航空(Dassault Aviation)",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Dassault_Mystère_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "MD.452 Mystre",
+        "predicate": "制造",
+        "object": "达索航空(Dassault Aviation)"
+      },
+      {
+        "subject": "MD.452 Mystre",
+        "predicate": "使用",
+        "object": "法国空军(French Air Force)"
+      },
+      {
+        "subject": "达索Mystre IV",
+        "predicate": "后续型号",
+        "object": "MD.452 Mystre"
+      },
+      {
+        "subject": "达索航空(Dassault Aviation)",
+        "predicate": "制造",
+        "object": "MD.452 Mystre"
+      },
+      {
+        "subject": "达索航空(Dassault Aviation)",
+        "predicate": "制造",
+        "object": "Ouragan"
+      },
+      {
+        "subject": "法国空军(French Air Force)",
+        "predicate": "使用",
+        "object": "MD.452 Mystre"
+      }
+    ]
+  }
+}

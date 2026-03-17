@@ -1,0 +1,121 @@
+{
+  "dealStatus": 1,
+  "task_id": "2d4b4c31-a87e-4ae0-a37f-4ed3c5650b5f",
+  "text_id": "karte081_ANZPY2",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "MPRTIP",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "c99a0b7c21db6efcfde827f82b3df033",
+            "Name": "MPRTIP",
+            "Model": "ANZPY2",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "X波段",
+            "Range": "200海里(约370公里)",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "l.png",
+            "ExtendInfo": {
+              "探测范围": "200海里(约370公里)",
+              "英文名称": "MPRTIP",
+              "中文名称": "MPRTIP",
+              "设备组成": "天线、射频电子设备、雷达信号处理器",
+              "天线技术": "主动电子扫描阵列(AESA)",
+              "辐射单元数量": "1800个",
+              "工作模式": "地面移动目标指示(GMTI)、合成孔径雷达(SAR)、空中目标跟踪、高分辨率地面雷达模式",
+              "数据来源": "radartutorial/karte081_ANZPY2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Proteus",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "eb048b3a89ddf50fe213fb7fea5343cb",
+            "Name": "Proteus",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载平台": "MPRTIP",
+              "数据来源": "radartutorial/karte081_ANZPY2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "0d5aa7cb165b9b849170ace998a4cfe5",
+            "Name": "Christian Wolff",
+            "FullName": "Christian Wolff",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "发布相关内容于YouTube频道",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte081_ANZPY2"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "MPRTIP",
+        "predicate": "使用",
+        "object": "Proteus"
+      },
+      {
+        "subject": "Christian Wolff",
+        "predicate": "发布",
+        "object": "MPRTIP雷达教程"
+      }
+    ]
+  }
+}

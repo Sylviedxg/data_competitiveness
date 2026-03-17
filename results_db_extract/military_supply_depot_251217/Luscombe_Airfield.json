@@ -1,0 +1,121 @@
+{
+  "dealStatus": 1,
+  "task_id": "e62ae422-feb9-45e2-ba75-a459cbbe8ad5",
+  "text_id": "Luscombe_Airfield",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "卢斯科姆机场",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "9b5772f5ed9b90ffb084ba54c59276a0",
+            "Name": "卢斯科姆机场",
+            "acquire_time": "1966年12月5日",
+            "icao": "",
+            "e_name": "",
+            "c_name": "",
+            "iata": "Nui Dat Camp",
+            "apttype": "",
+            "apttype_name": "",
+            "country_code": "",
+            "country_name": "",
+            "state": "",
+            "city": "",
+            "full_name": "南越的努伊达特地区（现属于巴朗图省）",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "",
+            "taf_elevation_m": "",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "airport_use": "正式投入使用",
+            "runways_count": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "卢斯科姆机场",
+              "描述": "该机场由澳大利亚皇家工兵部队为驻扎在努伊达特的澳大利亚第一特遣队修建",
+              "数据来源": "military_supply_depot_251217/Luscombe_Airfield"
+            }
+          }
+        ]
+      },
+      {
+        "name": "澳大利亚皇家工兵部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "2c26ea739bbe7bb24554aa0b797875cf",
+            "Name": "澳大利亚皇家工兵部队",
+            "ServiceBranch": "工兵部队",
+            "Country": "澳大利亚",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Luscombe_Airfield"
+            }
+          }
+        ]
+      },
+      {
+        "name": "澳大利亚第一特遣队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "7ceadb8280dcfafe6d009f84f7b7527b",
+            "Name": "澳大利亚第一特遣队",
+            "ServiceBranch": "特遣队",
+            "Country": "澳大利亚",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Luscombe_Airfield"
+            }
+          }
+        ]
+      },
+      {
+        "name": "布莱恩卢斯科姆上尉",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "6ed19279273118d235ca05b0cf550ab2",
+            "Name": "布莱恩卢斯科姆上尉",
+            "FullName": "布莱恩卢斯科姆",
+            "Gender": "男",
+            "BirthDate": "",
+            "Nationality": "澳大利亚",
+            "BirthPlace": "",
+            "CurrentPosition": "上尉",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "在1952年6月5日的朝鲜战争中阵亡",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Luscombe_Airfield"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "澳大利亚皇家工兵部队",
+        "predicate": "制造",
+        "object": "卢斯科姆机场"
+      },
+      {
+        "subject": "澳大利亚第一特遣队",
+        "predicate": "驻扎",
+        "object": "卢斯科姆机场"
+      }
+    ]
+  }
+}

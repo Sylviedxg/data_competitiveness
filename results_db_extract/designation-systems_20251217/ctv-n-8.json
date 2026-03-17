@@ -1,0 +1,138 @@
+{
+  "dealStatus": 1,
+  "task_id": "b0e3c94b-b65f-43d3-88e6-880cbb816bc0",
+  "text_id": "ctv-n-8",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Bumblebee导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "c2acb51facdbea7b04606fdd7a5e03b2",
+            "Name": "Bumblebee导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "约翰霍普金斯大学的应用物理实验室(APL)",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/ctv-n-8"
+            }
+          }
+        ]
+      },
+      {
+        "name": "CTVN8",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "e0025a762bb1a2c5c39aa499587b2679",
+            "Name": "CTVN8",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "约翰霍普金斯大学的应用物理实验室(APL)",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "推进方式": "固体燃料火箭",
+              "数据来源": "designation-systems_20251217/ctv-n-8"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SAMN6RIM8 Talos",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "57aec8c1a7278318a25c985d3f2c3bdd",
+            "Name": "SAMN6RIM8 Talos",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/ctv-n-8"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SAMN7RIM2 Terrier",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "bc8e757971c96eb84e13a1286bd37903",
+            "Name": "SAMN7RIM2 Terrier",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/ctv-n-8"
+            }
+          }
+        ]
+      },
+      {
+        "name": "约翰霍普金斯大学的应用物理实验室(APL)",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "f6a6f312809e0b1f47f60494056ba564",
+            "Name": "约翰霍普金斯大学的应用物理实验室(APL)",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "导弹推进系统、制导系统研究",
+            "KeyProducts": "Bumblebee导弹、CTVN8试验飞行器",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/ctv-n-8"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Bumblebee导弹",
+        "predicate": "制造",
+        "object": "约翰霍普金斯大学的应用物理实验室(APL)"
+      },
+      {
+        "subject": "CTVN8",
+        "predicate": "用于验证",
+        "object": "Bumblebee导弹"
+      },
+      {
+        "subject": "CTVN8",
+        "predicate": "升级",
+        "object": "SAMN7RIM2 Terrier"
+      },
+      {
+        "subject": "约翰霍普金斯大学的应用物理实验室(APL)",
+        "predicate": "制造",
+        "object": "CTVN8"
+      }
+    ]
+  }
+}

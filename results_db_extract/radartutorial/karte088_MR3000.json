@@ -1,0 +1,166 @@
+{
+  "dealStatus": 1,
+  "task_id": "5b9124fb-1793-429a-8dfe-13618792131e",
+  "text_id": "karte088_MR3000",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "MR3000",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "337042372d8f0ccfe3e57f2ee512f490",
+            "Name": "MR3000",
+            "Model": "MR3000",
+            "Alias": "",
+            "Category": "机载雷达系统",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "X波段",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "138 瓦",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "1995 年",
+            "Status": "生产已于 2009 年停止",
+            "image_url": "l.png",
+            "ExtendInfo": {
+              "频率": "93,459,375 MHz(X波段)",
+              "脉冲重复频率(PRF)": "211 Hz482 Hz958 Hz 或 1900 Hz",
+              "脉冲宽度": "0.0532 秒",
+              "探测范围": "670 海里(约 1240 公里)",
+              "描述": "MR3000 MODAR 是一款工作在 X 波段的机载前视多普勒导航与天气雷达,专为民用及运输飞机设计。它能够提供全面的天气信息,并具备对微下击暴流和风切变的预警功能。其风切变检测技术源自 NASA 的研究成果。",
+              "数据来源": "radartutorial/karte088_MR3000"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MR4000",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "8bf4bd2485369dfdf6e12ac599c40668",
+            "Name": "MR4000",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "1995 年",
+            "Status": "生产已于 2009 年停止",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "军用版本(MR4000) 配备了地图绘制与信标识别功能,被安装在新型 C130 飞机上(型号代号:ANAPN241(V))。",
+              "数据来源": "radartutorial/karte088_MR3000"
+            }
+          }
+        ]
+      },
+      {
+        "name": "C130",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "af710329b921ba67ea25e5a92004a998",
+            "Name": "C130",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号代号": "ANAPN241(V)",
+              "描述": "新型 C130 飞机上安装了 MR4000 雷达",
+              "数据来源": "radartutorial/karte088_MR3000"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "3699ab561c0d98c96fef3f1f7f2ade60",
+            "Name": "Christian Wolff",
+            "FullName": "Christian Wolff",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "作者",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte088_MR3000"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "MR3000",
+        "predicate": "使用",
+        "object": "C130"
+      },
+      {
+        "subject": "MR4000",
+        "predicate": "使用",
+        "object": "C130"
+      },
+      {
+        "subject": "Christian Wolff",
+        "predicate": "作者",
+        "object": "MR3000"
+      },
+      {
+        "subject": "YouTube",
+        "predicate": "来源",
+        "object": "视频"
+      }
+    ]
+  }
+}

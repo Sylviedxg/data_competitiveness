@@ -1,0 +1,117 @@
+{
+  "dealStatus": 1,
+  "task_id": "40a19012-f4e7-495a-8c29-6b1fa11cbb99",
+  "text_id": "Samen_radar",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Samen",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "d32e2d7a532a2113f0b862a259279df1",
+            "Name": "Samen",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "其他名称": "Thamen",
+              "工作频率": "VHF频段",
+              "性能特点": "被归类为中程战术雷达;其显著功能之一便是能够探测到美国的Global Hawk无人机",
+              "雷达类型": "多级3D雷达",
+              "原产国": "伊朗",
+              "数据来源": "radar_wikipedia_20251210/Samen_radar"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Som Khordad防御系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "6ca44d384d0c858391fd483fa46fd749",
+            "Name": "Som Khordad防御系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "国家": "伊朗",
+              "数据来源": "radar_wikipedia_20251210/Samen_radar"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Global Hawk无人机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "f3ffeddc4ddae578aa59919a2d3480df",
+            "Name": "Global Hawk无人机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "国家": "美国",
+              "数据来源": "radar_wikipedia_20251210/Samen_radar"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Samen",
+        "predicate": "支援",
+        "object": "Som Khordad防御系统"
+      },
+      {
+        "subject": "Samen",
+        "predicate": "识别",
+        "object": "Global Hawk无人机"
+      }
+    ]
+  },
+  "error_msg": ""
+}

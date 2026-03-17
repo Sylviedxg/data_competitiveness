@@ -1,0 +1,141 @@
+{
+  "dealStatus": 1,
+  "task_id": "3e96690b-24f9-45b0-9b96-4e8c37535043",
+  "text_id": "c-2",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "C2A灰狗运输机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "5c18334a9e5fd6e7badda6c238ba3697",
+            "Name": "C2A灰狗运输机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "主要用途": "舰载货物运输",
+              "制造商": "Grumann Aerospace Corp.",
+              "单位造价": "3,896万美元",
+              "动力系统": "两台Allison T56A425涡轮螺旋桨发动机(每台输出4,600轴马力)",
+              "尺寸": "长度57英尺7英寸(17.3米),高度17英尺(5米)",
+              "最大载荷": "起飞时总重量为57,000磅(25,650公斤)",
+              "飞行性能": "最高巡航速度300节(每小时345英里/553公里),最大升限30,000英尺(9,100米),航程1,300海里(1,495英里)",
+              "机组人员": "由飞行员副驾驶货物管理员及辅助船员组成",
+              "数据来源": "fas_20251202/c-2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "VRC30中队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "5912778a1741f317a400170b9e925563",
+            "Name": "VRC30中队",
+            "ServiceBranch": "",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "驻扎": "加利福尼亚州北岛海军航空基地",
+              "负责区域": "太平洋及中太平洋地区执行运输任务",
+              "数据来源": "fas_20251202/c-2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "VRC40中队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "9f09ef78985e333561a857628c055cd1",
+            "Name": "VRC40中队",
+            "ServiceBranch": "",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "驻扎": "弗吉尼亚州诺福克海军航空基地",
+              "数据来源": "fas_20251202/c-2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "USS Kitty Hawk",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "698737ec084b90cc7cb1cd3111059905",
+            "Name": "USS Kitty Hawk",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载": "C2A运输机",
+              "数据来源": "fas_20251202/c-2"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "C2A灰狗运输机",
+        "predicate": "驻扎",
+        "object": "USS Kitty Hawk"
+      },
+      {
+        "subject": "VRC30中队",
+        "predicate": "驻扎",
+        "object": "加利福尼亚州北岛海军航空基地"
+      },
+      {
+        "subject": "VRC40中队",
+        "predicate": "驻扎",
+        "object": "弗吉尼亚州诺福克海军航空基地"
+      }
+    ]
+  }
+}

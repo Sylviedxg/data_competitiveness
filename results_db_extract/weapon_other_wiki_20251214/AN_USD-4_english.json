@@ -1,0 +1,131 @@
+{
+  "dealStatus": 1,
+  "task_id": "55b24c95-ea70-438b-97d2-53d1faa50cb1",
+  "text_id": "AN_USD-4_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "SD-4 Swallow",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "f4d443f226daf9a9c29e403b9b7676c8",
+            "Name": "SD-4 Swallow",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "侦察无人机",
+              "国籍": "美国",
+              "制造商": "Republic Aviation",
+              "主要用户": "美国陆军",
+              "生产数量": "0架",
+              "适用天气条件": "全天候运行",
+              "回收方式": "任务完成后通过降落伞回收",
+              "长度": "30英尺5英寸(9.27米)",
+              "翼展": "11英尺6英寸(3.51米)",
+              "最大起飞重量": "3,500磅(1,588千克)",
+              "动力系统": "1台Pratt Whitney J60-3涡轮喷气发动机(推力2,900磅力/13千牛)",
+              "最大速度": "1.5马赫",
+              "航程": "300英里(480公里)",
+              "升限": "60,000英尺(18,000米)",
+              "机组人员": "无",
+              "数据来源": "weapon_other_wiki_20251214/AN_USD-4_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Pratt Whitney J60-3",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "856cd512ad49ca7e49849a03181327e3",
+            "Name": "Pratt Whitney J60-3",
+            "c_name": "",
+            "e_name": "",
+            "category": "涡轮喷气发动机",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "推力": "2,900磅力/13千牛",
+              "数据来源": "weapon_other_wiki_20251214/AN_USD-4_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Republic Aviation",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "c0699e2bb46e561de035db62429d4626",
+            "Name": "Republic Aviation",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "航空器制造",
+            "KeyProducts": "SD-4 Swallow侦察无人机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/AN_USD-4_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "c38eb26e0e6b6f5e807f1ea6fd0d3a80",
+            "Name": "美国陆军",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/AN_USD-4_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "SD-4 Swallow",
+        "predicate": "制造",
+        "object": "Republic Aviation"
+      },
+      {
+        "subject": "SD-4 Swallow",
+        "predicate": "使用",
+        "object": "美国陆军"
+      },
+      {
+        "subject": "SD-4 Swallow",
+        "predicate": "使用",
+        "object": "Pratt Whitney J60-3"
+      }
+    ]
+  },
+  "error_msg": ""
+}

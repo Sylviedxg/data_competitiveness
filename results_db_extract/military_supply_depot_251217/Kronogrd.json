@@ -1,0 +1,179 @@
+{
+  "dealStatus": 1,
+  "task_id": "269f3362-5812-4964-a033-a28b917cd0bf",
+  "text_id": "Kronogrd",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "克罗诺格德",
+        "type": "卫星发射场",
+        "attributes": [
+          {
+            "ID": "d33252698a7e5a718bcfbb77b9027c13",
+            "Name": "克罗诺格德",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "operator_e_name": "",
+            "operator_c_name": "",
+            "country_code": "",
+            "country_name": "",
+            "status": "",
+            "launches_count": "",
+            "first_orbital_launch": "",
+            "human_launch_year": "",
+            "payload_dest": "",
+            "payload_incline": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "瑞典",
+              "描述": "用于发射探空火箭的设施，最初是皇家林业官员和猎人的驻地，20世纪50年代被改建为火箭发射场，主要用于发射Nike Cajun型火箭以研究高层大气，后被废弃，现仅剩一些小房屋和露营地",
+              "数据来源": "military_supply_depot_251217/Kronogrd"
+            }
+          }
+        ]
+      },
+      {
+        "name": "埃斯兰奇",
+        "type": "卫星发射场",
+        "attributes": [
+          {
+            "ID": "af3c7aee957f780300c27162e1fa258e",
+            "Name": "埃斯兰奇",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "operator_e_name": "",
+            "operator_c_name": "",
+            "country_code": "",
+            "country_name": "",
+            "status": "",
+            "launches_count": "",
+            "first_orbital_launch": "",
+            "human_launch_year": "",
+            "payload_dest": "",
+            "payload_incline": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "建成后导致克罗诺格德发射场被废弃",
+              "数据来源": "military_supply_depot_251217/Kronogrd"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Nike Cajun",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "571f882693b29ef1d8fb4aa674bc2f43",
+            "Name": "Nike Cajun",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "任务编号": "K621, K622, K623, K624, K625, K631, K632, K633, K634",
+              "发射结果": "成功",
+              "飞行距离": "69公里, 109公里, 111公里, 130公里",
+              "数据来源": "military_supply_depot_251217/Kronogrd"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Arcas IOM",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "7c1084ae49ae7b89765ed7849add150c",
+            "Name": "Arcas IOM",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "发射结果": "成功",
+              "飞行距离": "109公里",
+              "数据来源": "military_supply_depot_251217/Kronogrd"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Nike Apache",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "4b1b52ce36f30ed0136f7221201b12c1",
+            "Name": "Nike Apache",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "任务编号": "NASA",
+              "发射结果": "成功",
+              "飞行距离": "119公里, 122公里, 124公里, 125公里",
+              "数据来源": "military_supply_depot_251217/Kronogrd"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "克罗诺格德",
+        "predicate": "位于",
+        "object": "瑞典"
+      },
+      {
+        "subject": "克罗诺格德",
+        "predicate": "驻扎",
+        "object": "Nike Cajun"
+      },
+      {
+        "subject": "克罗诺格德",
+        "predicate": "驻扎",
+        "object": "Arcas IOM"
+      },
+      {
+        "subject": "克罗诺格德",
+        "predicate": "驻扎",
+        "object": "Nike Apache"
+      },
+      {
+        "subject": "埃斯兰奇",
+        "predicate": "导致",
+        "object": "克罗诺格德被废弃"
+      }
+    ]
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "dealStatus": 1,
+  "task_id": "14841d34-7a50-40f7-9b51-f55ab9ff9d94",
+  "text_id": "未识别型号_133",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "S120",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "cf8d8fc85e0125cc3454c9045dad542e",
+            "Name": "S120",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "370km(舰船)",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "对海警戒",
+              "体制": "地波超视距",
+              "频段及频率": "VHF(3MHz~30MHz)",
+              "研制厂商": "Alenia Maconi Systems",
+              "技术特点": "采用模块化设计、集装箱方式运输让用户按作战需求进行最佳选择。接收天线占地面积通常为 500m × 30m ~ 1000m × 30m ，发射天线占地面积为 100m × 100m ，收/发天线距离约 400m。天线安装在海边 200m 之内的沙滩平面上或悬崖顶上，径向地网用于低传导性的区域，以便使耦合到海洋表面的极化波达到最佳性能，发射机、接收机和天线在设计上还要特别关注控制整个系统的相位噪声。",
+              "工作频率范围": "3MHz~30MHz",
+              "覆盖范围": "方位：100°",
+              "天馈线": "极化形式：垂直极化",
+              "发射机": "峰值功率：40kW~200kW",
+              "数据来源": "世界海用雷达手册/wsb_133"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Alenia Maconi Systems",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "950e4b770c9faada62ecbb1a2ac87e25",
+            "Name": "Alenia Maconi Systems",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "研制厂商": "S120",
+              "数据来源": "世界海用雷达手册/wsb_133"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "66d591f384d649e6f411f43994bfe55f",
+            "Name": "英国",
+            "Code": "ENGLAND",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "世界海用雷达手册/wsb_133"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "S120",
+        "predicate": "制造",
+        "object": "Alenia Maconi Systems"
+      },
+      {
+        "subject": "Alenia Maconi Systems",
+        "predicate": "位于",
+        "object": "英国"
+      }
+    ]
+  }
+}

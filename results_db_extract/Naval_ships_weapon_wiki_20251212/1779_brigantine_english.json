@@ -1,0 +1,128 @@
+{
+  "dealStatus": 1,
+  "task_id": "b7fd95a9-d681-48a6-b325-1790da932c52",
+  "text_id": "1779_brigantine_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Defence号",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "85a2e99c1965cb5a7ba2080f5f4e282b",
+            "Name": "Defence号",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "安德鲁卡伯特(Andrew Cabot)与摩西布朗(Moses Brown)两位在贝弗利经营私掠船的商人",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "双桅纵帆船",
+              "武器装备": "16门6磅炮",
+              "建造地点": "马萨诸塞州贝弗利(Beverly, Massachusetts)",
+              "服役时间": "1779年下水,1779年8月13日退役",
+              "结局": "在远征后期被烧毁并沉没",
+              "船长": "约翰埃德蒙兹(John Edmonds)",
+              "沉没地点": "缅因州斯托克顿斯普林斯(Stockton Springs, Maine)港",
+              "历史意义": "标志着美国独立战争中的重要事件,也为后来的考古研究提供了宝贵的实物证据",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/1779_brigantine_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Penobscot Expedition",
+        "type": "事件",
+        "attributes": [
+          {
+            "ID": "e7c8903402ffa1c9f15c6d6911e57191",
+            "Name": "Penobscot Expedition",
+            "event_name": "Penobscot Expedition",
+            "event_type": "",
+            "occurrence_time": "1779年",
+            "location": "彭诺布斯科特湾(Penobscot Bay)内的卡斯廷(Castine)地区",
+            "initiator": "马萨诸塞州政府",
+            "participant": "Defence号",
+            "ExtendInfo": {
+              "结果": "所有船只要么被击沉要么被烧毁要么被俘",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/1779_brigantine_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "046bb8d30d7fdf17318449ca6f8db42d",
+            "Name": "美国",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/1779_brigantine_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Defence号",
+        "predicate": "隶属",
+        "object": "Penobscot Expedition"
+      },
+      {
+        "subject": "Defence号",
+        "predicate": "沉没",
+        "object": "Stockton Springs, Maine"
+      },
+      {
+        "subject": "Penobscot Expedition",
+        "predicate": "发生于",
+        "object": "Penobscot Bay"
+      },
+      {
+        "subject": "Penobscot Expedition",
+        "predicate": "涉及",
+        "object": "美国"
+      },
+      {
+        "subject": "Defence号",
+        "predicate": "隶属",
+        "object": "National Register of Historic Places"
+      },
+      {
+        "subject": "Defence号",
+        "predicate": "被保护",
+        "object": "美国国家历史保护协会(NRHP)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "dealStatus": 1,
+  "task_id": "b44eddec-fc01-498d-8cbd-1826086bfdc6",
+  "text_id": "rtv-a-3",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "RTVA3",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "6a703f119fbda751fbc8b7afaf256e49",
+            "Name": "RTVA3",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "北美公司",
+            "length": "4.06米(13英尺4英寸)",
+            "weight": "540千克(1200磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "翼展": "1.31米(4英尺3.5英寸)",
+              "直径": "46厘米(18英寸)",
+              "最大飞行速度": "3.2马赫",
+              "最大升限": "19公里(12英里)",
+              "射程": "65公里(40英里)",
+              "推进系统": "液体燃料火箭发动机(推力:11.6千牛顿/2600磅力)",
+              "数据来源": "designation-systems_20251217/rtv-a-3"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国空军(USAF)",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "c42f8214f459cf2585e8cf0f38ac5f6f",
+            "Name": "美国空军(USAF)",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "空军作战、训练、研发与维护",
+            "KeyProducts": "RTVA3导弹的飞行数据遥测装置",
+            "MajorCustomers": "北美公司",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/rtv-a-3"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国Wasserfall地对空导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "b696633f77732c547adf3f62fb3cc538",
+            "Name": "德国Wasserfall地对空导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "德国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/rtv-a-3"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "RTVA3",
+        "predicate": "制造",
+        "object": "北美公司"
+      },
+      {
+        "subject": "RTVA3",
+        "predicate": "使用",
+        "object": "液体燃料火箭发动机"
+      },
+      {
+        "subject": "RTVA3",
+        "predicate": "基于",
+        "object": "德国Wasserfall地对空导弹"
+      },
+      {
+        "subject": "美国空军(USAF)",
+        "predicate": "提供",
+        "object": "RTVA3导弹的飞行数据遥测装置"
+      }
+    ]
+  }
+}

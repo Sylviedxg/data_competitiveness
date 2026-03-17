@@ -1,0 +1,127 @@
+{
+  "dealStatus": 1,
+  "task_id": "52ca9257-3638-4ea8-a520-8da1675972aa",
+  "text_id": "karte034_ANSPS31",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANSPS31(XN1)",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "240faffce5972f7d8853784833f0a0c6",
+            "Name": "ANSPS31(XN1)",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "通用电气(General Electric)",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "2 MW",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "logosGE.png",
+            "ExtendInfo": {
+              "频率": "420430 MHz(UHF频段)",
+              "脉冲重复频率(PRF)": "290310 Hz",
+              "脉冲宽度": "5.46 或 6 秒",
+              "探测范围": "250 海里(约 460 公里)",
+              "波束宽度": "9.5",
+              "研发时间": "1956 年 6 月",
+              "部署平台": "USS Furse (DDR882)号军舰",
+              "后续型号": "ANSPS40",
+              "数据来源": "radartutorial/karte034_ANSPS31"
+            }
+          }
+        ]
+      },
+      {
+        "name": "USS Furse (DDR882)",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "6adc2618a995209e58fd6dc7808f82d1",
+            "Name": "USS Furse (DDR882)",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "部署设备": "ANSPS31(XN1) 雷达",
+              "数据来源": "radartutorial/karte034_ANSPS31"
+            }
+          }
+        ]
+      },
+      {
+        "name": "通用电气",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "53b79ae2530d1626b95d38e4acb4fef6",
+            "Name": "通用电气",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "ANSPS31(XN1) 雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "通用电气(General Electric)",
+              "数据来源": "radartutorial/karte034_ANSPS31"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANSPS31(XN1)",
+        "predicate": "驻扎",
+        "object": "USS Furse (DDR882)"
+      },
+      {
+        "subject": "ANSPS31(XN1)",
+        "predicate": "制造",
+        "object": "通用电气"
+      }
+    ]
+  }
+}

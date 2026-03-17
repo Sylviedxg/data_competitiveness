@@ -1,0 +1,114 @@
+{
+  "dealStatus": 1,
+  "task_id": "094f96e6-6bac-44f1-8379-e0d8f289f54f",
+  "text_id": "karte087_ANAPG8",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANAPG8",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "a6f4d8e6002f48ba58df118f867e8a44",
+            "Name": "ANAPG8",
+            "Model": "ANAPG8",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "通用电气(General Electric)",
+            "Comments": "该雷达最初于1943年研制完成,并通过使用低压磁控管(low-voltage magnetron)技术进行了进一步改进,最终发展为ANAPG8B型号;后续还经过升级,演变为ANAPG15型号",
+            "Country": "",
+            "Frequency": "2.427 GHz(S波段)",
+            "Range": "数百公里(NM)",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "B-29B轰炸机",
+            "Time": "",
+            "Status": "",
+            "image_url": "logosGE.png",
+            "ExtendInfo": {
+              "探测范围": "数百公里(NM)",
+              "英文名称": "ANAPG8",
+              "中文名称": "ANAPG8",
+              "工作频率": "S波段(IEEE命名方式)或E波段(北约命名方式)",
+              "技术": "圆锥扫描(conical scanning)技术",
+              "数据来源": "radartutorial/karte087_ANAPG8"
+            }
+          }
+        ]
+      },
+      {
+        "name": "B-29B轰炸机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "3c1651a49dc12d4adf25dfc77ce46e59",
+            "Name": "B-29B轰炸机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载平台": "ANAPG8",
+              "数据来源": "radartutorial/karte087_ANAPG8"
+            }
+          }
+        ]
+      },
+      {
+        "name": "通用电气",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "d8d847c6daa79dbe80151606fa34f67a",
+            "Name": "通用电气",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "ANAPG8雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "通用电气(General Electric)",
+              "数据来源": "radartutorial/karte087_ANAPG8"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANAPG8",
+        "predicate": "使用",
+        "object": "B-29B轰炸机"
+      },
+      {
+        "subject": "ANAPG8",
+        "predicate": "制造",
+        "object": "通用电气"
+      }
+    ]
+  }
+}

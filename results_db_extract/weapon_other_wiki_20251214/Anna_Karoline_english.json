@@ -1,0 +1,142 @@
+{
+  "dealStatus": 1,
+  "task_id": "098c91ea-ced3-45fe-a171-849c3bf5ebc7",
+  "text_id": "Anna_Karoline_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "安娜卡罗琳号",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "750e693c6b7841dba4a10c42b4f2e2dc",
+            "Name": "安娜卡罗琳号",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "1876年",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "北兰博物馆",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "建造商": "布拉塔克公司",
+              "船体建造方式": "砌块造船法",
+              "船型": "单桅开放式货船",
+              "所属类型": "北挪威型货船",
+              "历史用途": "运输鳕鱼、木材、鱼类加工、渔船、运输鸟粪及干鱼",
+              "现状": "作为博物馆船舶保存",
+              "地理位置": "博德镇(Bod)附近的博德延(Bodsjen)",
+              "维修记录": "1890年船体受损并修复;20世纪初船体外壳平整处理并加装新木制结构;1908年加装30马力发动机;1932年拆除帆装设备;1954年被北兰博物馆收购",
+              "历史变迁": "曾多次更换所有者,用于不同用途,包括渔业、运输、加工等",
+              "数据来源": "weapon_other_wiki_20251214/Anna_Karoline_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "北兰博物馆",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "b632d9d3d977886d6722c5d3844f1a76",
+            "Name": "北兰博物馆",
+            "Location": "博德镇(Bod)",
+            "Description": "收购并保存安娜卡罗琳号,计划建造展览馆以保护该船",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "挪威",
+              "数据来源": "weapon_other_wiki_20251214/Anna_Karoline_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "北兰县博物馆",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "94ff8352b39451880a25cf17f0a32198",
+            "Name": "北兰县博物馆",
+            "Location": "",
+            "Description": "现称为北兰博物馆,于1954年收购安娜卡罗琳号",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Anna_Karoline_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "布拉塔克公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "102fbce45086f0eb38561777e503085d",
+            "Name": "布拉塔克公司",
+            "Country": "挪威",
+            "FoundedYear": "",
+            "BusinessScope": "船舶建造",
+            "KeyProducts": "安娜卡罗琳号",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Anna_Karoline_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "安娜卡罗琳号",
+        "predicate": "制造",
+        "object": "布拉塔克公司"
+      },
+      {
+        "subject": "安娜卡罗琳号",
+        "predicate": "被收购",
+        "object": "北兰县博物馆"
+      },
+      {
+        "subject": "北兰县博物馆",
+        "predicate": "更名",
+        "object": "北兰博物馆"
+      },
+      {
+        "subject": "安娜卡罗琳号",
+        "predicate": "停靠",
+        "object": "博德延(Bodsjen)"
+      },
+      {
+        "subject": "北兰博物馆",
+        "predicate": "计划建造",
+        "object": "展览馆"
+      }
+    ]
+  },
+  "error_msg": ""
+}

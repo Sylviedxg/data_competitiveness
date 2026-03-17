@@ -1,0 +1,113 @@
+{
+  "dealStatus": 1,
+  "task_id": "c86205c2-df01-4c46-bf0f-6863206746b8",
+  "text_id": "Toyota_Mega_Cruiser_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "丰田Mega Cruiser",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "38c235d7498638ea193d84618f9c9941",
+            "Name": "丰田Mega Cruiser",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "日本",
+            "manufacturer": "丰田公司",
+            "length": "5,090毫米(200.4英寸)",
+            "weight": "2,850千克(6,283磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "宽度": "2,170毫米(85.4英寸)",
+              "高度": "2,075毫米(81.7英寸)",
+              "发动机": "4.1升直列四缸柴油发动机(配备涡轮增压器)",
+              "输出功率": "114千瓦(153马力)",
+              "扭矩": "382牛米(282磅英尺)",
+              "转速": "1,800转/分钟",
+              "传动系统": "爱信A443F四速自动变速箱",
+              "轴距": "3,395毫米(133.7英寸)",
+              "设计用途": "军事用途",
+              "生产数量": "3,000辆",
+              "民用市场销售数量": "133辆",
+              "推出时间": "1995年",
+              "停产原因": "车辆购置税较高以及日本道路狭窄导致销量低迷",
+              "特别版本": "BXD10版本(军事用途), BXD20版本(民用市场)",
+              "BXD10版本用途": "人员及装备运输",
+              "BXD10版本别称": "高机动车辆(High Mobility Vehicle, HMV)",
+              "BXD20版本车顶类型": "标准低矮型车顶及可选的高型车顶",
+              "使用单位": "日本自卫队(JSDF), 地方警察部门日本汽车联合会, 消防部门",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Toyota_Mega_Cruiser_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "日本自卫队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "08c967d8054552d04091b0786ebe1349",
+            "Name": "日本自卫队",
+            "ServiceBranch": "陆上自卫队、海上自卫队、航空自卫队",
+            "Country": "日本",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Toyota_Mega_Cruiser_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "东芝重工业公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e1d335570fec612c18ab97c43d2b384c",
+            "Name": "东芝重工业公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "生产军事装备",
+            "KeyProducts": "wikiType93s",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Toyota_Mega_Cruiser_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "丰田Mega Cruiser",
+        "predicate": "制造",
+        "object": "丰田公司"
+      },
+      {
+        "subject": "丰田Mega Cruiser",
+        "predicate": "使用",
+        "object": "日本自卫队"
+      },
+      {
+        "subject": "BXD10版本",
+        "predicate": "制造",
+        "object": "丰田公司"
+      },
+      {
+        "subject": "BXD10版本",
+        "predicate": "使用",
+        "object": "日本自卫队"
+      },
+      {
+        "subject": "BXD10版本",
+        "predicate": "使用",
+        "object": "东芝重工业公司"
+      }
+    ]
+  }
+}

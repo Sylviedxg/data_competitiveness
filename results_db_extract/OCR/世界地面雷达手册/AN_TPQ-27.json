@@ -1,0 +1,118 @@
+{
+  "dealStatus": 1,
+  "task_id": "b17fb1b0-3cb5-49a2-8943-88bf62acc2dd",
+  "text_id": "AN_TPQ-27",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AN/TPQ-27",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "e693e9235bc423cc31d5a966f53a3df9",
+            "Name": "AN/TPQ-27",
+            "Model": "AN/TPQ-27",
+            "Alias": "",
+            "Category": "航向引导雷达",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "1972年12月",
+            "Status": "生产，使用",
+            "image_url": "",
+            "ExtendInfo": {
+              "研制单位": "美国无线电公司政府系统部",
+              "研制时间": "1969年7月~1972年12月",
+              "作用": "航向引导",
+              "描述": "一种计算机控制、全天候、昼夜、精密飞行路线引导和轰炸控制系统。该系统能以精确的引导航线控制飞机，同时粗略指挥引导其他飞机。",
+              "改进方面": "多架飞机的同时控制，扩大了范围(粗和精引导)、提高了轰爆精度、提高了电子抗干扰能力和通讯能力。",
+              "价格": "160万美元",
+              "组成": "敌我识别雷达分系统，精密跟踪雷达分系统和指挥与控制分系统",
+              "数据来源": "世界地面雷达手册/AN_TPQ-27"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AN/TPA-9",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "404985768a4842a605e8e6cef533a0c3",
+            "Name": "AN/TPA-9",
+            "Model": "AN/TPA-9",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "与AN/TPQ-27联合工作",
+              "数据来源": "世界地面雷达手册/AN_TPQ-27"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AN/UYK-7",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "88800b950b72a9a41d6fdc6aa7836c59",
+            "Name": "AN/UYK-7",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "AN/UYK-7",
+              "描述": "带有操作程序控制AN/TPQ-27各系统和各种功能",
+              "数据来源": "世界地面雷达手册/AN_TPQ-27"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AN/TPQ-27",
+        "predicate": "协同",
+        "object": "AN/TPA-9"
+      },
+      {
+        "subject": "AN/UYK-7",
+        "predicate": "控制",
+        "object": "AN/TPQ-27"
+      }
+    ]
+  }
+}

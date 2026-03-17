@@ -1,0 +1,174 @@
+{
+  "dealStatus": 1,
+  "task_id": "cfae525e-a365-48c8-8db7-5ab099dd8e72",
+  "text_id": "Dewoitine_D.19_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "D.19",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "daf28477b27f5ce687383870d90cffc7",
+            "Name": "D.19",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "战斗机",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "杜威坦",
+              "生产数量": "5架",
+              "首飞时间": "1925年",
+              "数据来源": "weapon_other_wiki_20251214/Dewoitine_D.19_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "杜威坦",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "2412da08640360604497365626870bfd",
+            "Name": "杜威坦",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "研制战斗机",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Dewoitine_D.19_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "瑞士政府",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "46e33a8650c296d98a6a1fa5cb6a8d70",
+            "Name": "瑞士",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Dewoitine_D.19_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "比利时",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "2fe9a2775fe1b2997982c9ebc7d77ddd",
+            "Name": "比利时",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Dewoitine_D.19_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "EKW工厂",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "15482230c207e5818d456b94baf3de98",
+            "Name": "EKW工厂",
+            "Location": "",
+            "Description": "负责D.19战斗机的后续组装",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Dewoitine_D.19_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "法国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "4367b0946a164d0f5e7a0ddef9c847ef",
+            "Name": "法国空军",
+            "ServiceBranch": "空军",
+            "Country": "法国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Dewoitine_D.19_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "瑞士空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "69a729f32d5340b1da040f0bf8deb244",
+            "Name": "瑞士空军",
+            "ServiceBranch": "空军",
+            "Country": "瑞士",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Dewoitine_D.19_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "D.19",
+        "predicate": "制造",
+        "object": "杜威坦"
+      },
+      {
+        "subject": "D.19",
+        "predicate": "部署",
+        "object": "瑞士空军"
+      },
+      {
+        "subject": "D.19",
+        "predicate": "部署",
+        "object": "比利时"
+      },
+      {
+        "subject": "EKW工厂",
+        "predicate": "组装",
+        "object": "D.19"
+      },
+      {
+        "subject": "法国空军",
+        "predicate": "需求",
+        "object": "D.19"
+      }
+    ]
+  },
+  "error_msg": ""
+}

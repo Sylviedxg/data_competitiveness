@@ -1,0 +1,112 @@
+{
+  "dealStatus": 1,
+  "task_id": "02a9a347-fc20-4097-acce-027362473f5c",
+  "text_id": "Bratukhin_B-5_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "布拉图金B5直升机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "f44566ddb3cccf6cc7f60502a8e10a26",
+            "Name": "布拉图金B5直升机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "运输直升机",
+            "country_code": "",
+            "country_name": "苏联",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "布拉图金B5直升机",
+              "英文名称": "Bratukhin B5 Helicopter",
+              "制造商": "布拉图金设计局",
+              "生产数量": "共制造了3架(型号分别为B5B9和B10)",
+              "首飞时间": "1947年",
+              "型号": "B5B9和B10",
+              "动力系统": "2台伊夫琴科AI26GVF活塞发动机(每台429千瓦/575马力)",
+              "主旋翼直径": "21.00米",
+              "最大速度": "218公里/小时(135英里/小时)",
+              "航程": "440公里",
+              "空重": "3,019千克",
+              "最大起飞重量": "3,900千克",
+              "机组人员": "3人",
+              "载重能力": "可搭载3名乘客或额外设备",
+              "备注": "布拉图金B5直升机虽然曾展现出一定的技术潜力,但由于发动机问题及结构缺陷,最终未能实现大规模量产与应用",
+              "数据来源": "aircraft_weapon_wiki_20251212/Bratukhin_B-5_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "布拉图金设计局",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "548a2a786df714c2f5e5d75de25e957c",
+            "Name": "布拉图金设计局",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "直升机设计与制造",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "布拉图金设计局",
+              "制造商": "布拉图金设计局",
+              "数据来源": "aircraft_weapon_wiki_20251212/Bratukhin_B-5_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "伊夫琴科AI26GVF活塞发动机",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "faf0fdfbc3cbd9f1db65a5a0d30cb987",
+            "Name": "伊夫琴科AI26GVF活塞发动机",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "伊夫琴科",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "AI26GVF",
+              "动力": "429千瓦/575马力",
+              "数据来源": "aircraft_weapon_wiki_20251212/Bratukhin_B-5_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "布拉图金B5直升机",
+        "predicate": "制造",
+        "object": "布拉图金设计局"
+      },
+      {
+        "subject": "布拉图金B5直升机",
+        "predicate": "使用",
+        "object": "伊夫琴科AI26GVF活塞发动机"
+      }
+    ]
+  }
+}

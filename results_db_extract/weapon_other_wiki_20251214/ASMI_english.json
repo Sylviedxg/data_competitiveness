@@ -1,0 +1,123 @@
+{
+  "dealStatus": 1,
+  "task_id": "73f31280-34e2-445c-83f3-08bd289c6b59",
+  "text_id": "ASMI_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ASMI",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "00e0c6d7c641692996dc0b7833addf62",
+            "Name": "ASMI",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Lokesh Machines Limited",
+            "length": "",
+            "weight": "1.72千克",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "ASMI",
+              "口径": "9毫米帕拉贝鲁姆",
+              "类型": "冲锋枪",
+              "设计者": "Prasad Bansod中校(2020年完成设计)",
+              "服役时间": "2024年至今",
+              "生产数量": "已生产570支",
+              "单位成本": "约50,000美元",
+              "生产起始时间": "2024年8月",
+              "全长": "折叠枪托时:382毫米;伸展枪托时:612毫米",
+              "枪管长度": "7.2英寸(180毫米);6.5英寸(170毫米)",
+              "射速": "每分钟600发",
+              "有效射程": "100米",
+              "供弹系统": "Glock式33发弹匣",
+              "瞄准具": "反射式瞄准镜",
+              "弹药兼容性": "使用与印度陆军现有装备相同的9毫米帕拉贝鲁姆弹药,便于后勤保障",
+              "结构设计": "枪托可侧向折叠,便于携带;采用直后坐力设计(无缓冲装置)",
+              "射速控制": "射速较低,适合近距离战斗",
+              "制造工艺": "部分零件采用3D打印技术制造",
+              "应用场景": "主要适用于近战场景,可作为重型武器小分队坦克/飞机乘员驾驶员以及无线电/雷达操作员的个人防卫武器",
+              "数据来源": "weapon_other_wiki_20251214/ASMI_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Lokesh Machines Limited",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "b5275b5b58be49aea5b1fe50606bde38",
+            "Name": "Lokesh Machines Limited",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "ASMI冲锋枪",
+            "MajorCustomers": "印度陆军特种部队",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Lokesh Machines Limited",
+              "数据来源": "weapon_other_wiki_20251214/ASMI_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "印度陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "f0822cfdf390885c620c7272201298a9",
+            "Name": "印度陆军",
+            "ServiceBranch": "陆军",
+            "Country": "印度",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/ASMI_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "印度",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "367657b65414b931791811272c4af48f",
+            "Name": "印度",
+            "Code": "IND",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/ASMI_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ASMI",
+        "predicate": "制造",
+        "object": "Lokesh Machines Limited"
+      },
+      {
+        "subject": "Lokesh Machines Limited",
+        "predicate": "交付",
+        "object": "印度陆军"
+      },
+      {
+        "subject": "印度陆军",
+        "predicate": "使用",
+        "object": "ASMI"
+      }
+    ]
+  },
+  "error_msg": ""
+}

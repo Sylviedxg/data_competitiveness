@@ -1,0 +1,83 @@
+{
+  "dealStatus": 1,
+  "task_id": "9adf83f3-b4cd-479f-9054-347adae16ee6",
+  "text_id": "ALARM_chinese",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ALARM反辐射导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "41d4d508f19781b318979d5e8e8d4478",
+            "Name": "ALARM反辐射导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "英国",
+            "manufacturer": "英国宇航公司(British Aerospace)",
+            "length": "13.9英尺(约4.2米)",
+            "weight": "268公斤",
+            "image_url": "",
+            "ExtendInfo": {
+              "直径": "9.1英寸",
+              "服役时间": "1986年",
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/ALARM_chinese"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国宇航公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "fe58a00bb9a75e050de76f1c27c8ba19",
+            "Name": "英国宇航公司",
+            "Country": "英国",
+            "FoundedYear": "",
+            "BusinessScope": "导弹研发与制造",
+            "KeyProducts": "ALARM反辐射导弹",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/ALARM_chinese"
+            }
+          }
+        ]
+      },
+      {
+        "name": "沙特阿拉伯",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "540559d0162293805e3455215e4c91d3",
+            "Name": "沙特阿拉伯",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/ALARM_chinese"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ALARM反辐射导弹",
+        "predicate": "制造",
+        "object": "英国宇航公司"
+      },
+      {
+        "subject": "ALARM反辐射导弹",
+        "predicate": "出口",
+        "object": "沙特阿拉伯"
+      }
+    ]
+  }
+}

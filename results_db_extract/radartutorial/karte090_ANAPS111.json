@@ -1,0 +1,120 @@
+{
+  "dealStatus": 1,
+  "task_id": "19c5d782-456f-4a2c-99d1-58a4e06f056b",
+  "text_id": "karte090_ANAPS111",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANAPS111",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "97d78f90b673f08b3fd05ae1d3d302fb",
+            "Name": "ANAPS111",
+            "Model": "ANAPS111",
+            "Alias": "",
+            "Category": "机载预警雷达",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "400450 MHz(UHF频段)",
+            "Range": "250海里(约460公里)",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "1 MW",
+            "AveragePower": "3900 W",
+            "RPM": "6",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "picimg11509001s.jpg",
+            "ExtendInfo": {
+              "频率": "400450 MHz(UHF频段)",
+              "脉冲重复频率(PRF)": "300 Hz",
+              "脉冲宽度": "13 s",
+              "探测距离": "250海里(约460公里)",
+              "距离分辨率": "30米",
+              "天线旋转速度": "6转/分钟(6 rpm)",
+              "数据来源": "radartutorial/karte090_ANAPS111"
+            }
+          }
+        ]
+      },
+      {
+        "name": "E2B",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "ad652bb43ca9f4c1ad7ea3e70edaaa1e",
+            "Name": "E2B",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "配备 ANAPS111 旋转雷达罩的 E2B 雷达系统",
+              "数据来源": "radartutorial/karte090_ANAPS111"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "a6e19714b427848d9f43fd8e3e5a4d42",
+            "Name": "Christian Wolff",
+            "FullName": "Christian Wolff",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte090_ANAPS111"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANAPS111",
+        "predicate": "使用",
+        "object": "E2B"
+      },
+      {
+        "subject": "Christian Wolff",
+        "predicate": "作者",
+        "object": "ANAPS111"
+      }
+    ]
+  }
+}

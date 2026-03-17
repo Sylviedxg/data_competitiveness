@@ -1,0 +1,107 @@
+{
+  "dealStatus": 1,
+  "task_id": "e26aa14d-6ffa-49af-b385-c47bca7eb47d",
+  "text_id": "Port_Victoria_P.V.4_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "P.V.4",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "297f2000dcf256e21a33d4a8f365ed2e",
+            "Name": "P.V.4",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "双座浮筒飞机",
+            "category_code": "浮筒飞机",
+            "category_name": "",
+            "country_code": "英国",
+            "country_name": "United Kingdom",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "维多利亚港海军实验飞机基地",
+              "生产数量": "1架",
+              "设计时间": "第一次世界大战期间",
+              "结构": "双翼机",
+              "动力系统": "克莱尔盖特9Z型九缸旋转发动机",
+              "功率": "110马力/82千瓦",
+              "最大速度": "81英里/小时(130公里/小时)",
+              "武器配置": "1挺.303英寸刘易斯机枪",
+              "载客量": "2人",
+              "翼展": "32英尺(9.8米)",
+              "翼面积": "220平方英尺(20平方米)",
+              "总重量": "2,400磅(1,089千克)",
+              "续航能力": "8小时",
+              "数据来源": "aircraft_weapon_wiki_20251212/Port_Victoria_P.V.4_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "维多利亚港海军实验飞机基地",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "4dea920f7b2c1eb733b4abe98365f97f",
+            "Name": "维多利亚港海军实验飞机基地",
+            "Country": "英国",
+            "FoundedYear": "",
+            "BusinessScope": "飞机设计与制造",
+            "KeyProducts": "P.V.4",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Port_Victoria_P.V.4_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "刘易斯机枪",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "5e3566b82fbfc946c693e41c1cf1b42b",
+            "Name": "刘易斯机枪",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "刘易斯机枪",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": ".303英寸",
+              "数据来源": "aircraft_weapon_wiki_20251212/Port_Victoria_P.V.4_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "P.V.4",
+        "predicate": "制造",
+        "object": "维多利亚港海军实验飞机基地"
+      },
+      {
+        "subject": "P.V.4",
+        "predicate": "使用",
+        "object": "刘易斯机枪"
+      }
+    ]
+  }
+}

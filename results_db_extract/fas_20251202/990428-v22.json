@@ -1,0 +1,183 @@
+{
+  "dealStatus": 1,
+  "task_id": "c6ddd855-cea7-4b39-a628-50f66936f3c0",
+  "text_id": "990428-v22",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "V22鱼鹰直升机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "ca4436cdc15b8609d025e910054e7db3",
+            "Name": "V22鱼鹰直升机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/990428-v22"
+            }
+          }
+        ]
+      },
+      {
+        "name": "LW155毫米榴弹炮",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "166541ef90f7aa7da8ef5a08889dade9",
+            "Name": "LW155毫米榴弹炮",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "402英寸",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "宽度": "146.5英寸",
+              "数据来源": "fas_20251202/990428-v22"
+            }
+          }
+        ]
+      },
+      {
+        "name": "海军航空站(NAVAL AIR STATION, PATUXENT RIVER)",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "8169176d582f731db083a6239063a377",
+            "Name": "海军航空站(NAVAL AIR STATION, PATUXENT RIVER)",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "马里兰州帕图森特河畔",
+              "数据来源": "fas_20251202/990428-v22"
+            }
+          }
+        ]
+      },
+      {
+        "name": "勒琼营(Camp Lejeune)",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "50b77905a747de4518955ab109284d4f",
+            "Name": "勒琼营(Camp Lejeune)",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/990428-v22"
+            }
+          }
+        ]
+      },
+      {
+        "name": "M198榴弹炮",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "085e3e6d23011c0bc64bc1fdee36f95b",
+            "Name": "M198榴弹炮",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/990428-v22"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "V22鱼鹰直升机",
+        "predicate": "使用",
+        "object": "LW155毫米榴弹炮"
+      },
+      {
+        "subject": "海军航空站(NAVAL AIR STATION, PATUXENT RIVER)",
+        "predicate": "位于",
+        "object": "马里兰州帕图森特河畔"
+      },
+      {
+        "subject": "LW155毫米榴弹炮",
+        "predicate": "替代",
+        "object": "M198榴弹炮"
+      },
+      {
+        "subject": "LW155毫米榴弹炮",
+        "predicate": "兼容",
+        "object": "V22鱼鹰直升机"
+      },
+      {
+        "subject": "LW155毫米榴弹炮",
+        "predicate": "兼容",
+        "object": "CH53直升机"
+      },
+      {
+        "subject": "LW155毫米榴弹炮",
+        "predicate": "兼容",
+        "object": "陆军H47直升机"
+      }
+    ]
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "dealStatus": 1,
+  "task_id": "c95fc001-2d88-422c-be2e-72e7b8734c50",
+  "text_id": "oakland",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "USNS Mercy(TAH 19)",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "3b6ff925392cb6262a45edebf74e56da",
+            "Name": "USNS Mercy(TAH 19)",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "1987",
+            "service_status_code": "已退役",
+            "service_status_name": "已退役",
+            "registry_port": "奥克兰",
+            "country_code": "",
+            "country_name": "美国",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "非战斗舰船",
+            "update_time": "1997年7月2日",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/oakland"
+            }
+          }
+        ]
+      },
+      {
+        "name": "圣地亚哥海军潜艇基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "04ff6eb17d9ce302e92eb5eba236a73d",
+            "Name": "圣地亚哥海军潜艇基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "美国海军",
+            "position_country_code2": "",
+            "position_country_name": "美国",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/oakland"
+            }
+          }
+        ]
+      },
+      {
+        "name": "阿拉米达海军航空站(NAS Alameda)",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "d1bbd53d02f922a5bed80b0f1a223703",
+            "Name": "阿拉米达海军航空站(NAS Alameda)",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "美国海军",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "加利福尼亚州阿拉米达县的阿拉米达岛",
+              "状态名称": "已关闭",
+              "关闭时间": "1997年4月30日",
+              "数据来源": "fas_20251202/oakland"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Kernel Blitz",
+        "type": "事件",
+        "attributes": [
+          {
+            "ID": "0c957f42f4f8cfc728f578fbc4e2e2f8",
+            "Name": "Kernel Blitz",
+            "event_name": "Kernel Blitz",
+            "event_type": "军事演习",
+            "occurrence_time": "1997年7月2日",
+            "location": "",
+            "initiator": "",
+            "participant": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/oakland"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "USNS Mercy(TAH 19)",
+        "predicate": "驻扎",
+        "object": "圣地亚哥海军潜艇基地"
+      },
+      {
+        "subject": "USNS Mercy(TAH 19)",
+        "predicate": "参与",
+        "object": "Kernel Blitz"
+      },
+      {
+        "subject": "阿拉米达海军航空站(NAS Alameda)",
+        "predicate": "位于",
+        "object": "阿拉米达市"
+      }
+    ]
+  }
+}

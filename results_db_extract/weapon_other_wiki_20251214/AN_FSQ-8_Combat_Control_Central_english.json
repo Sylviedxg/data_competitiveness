@@ -1,0 +1,146 @@
+{
+  "dealStatus": 1,
+  "task_id": "87d1f6b8-712e-492f-abbf-752edef72fb1",
+  "text_id": "AN_FSQ-8_Combat_Control_Central_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AN/FSQ-8战斗控制中心",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "0508e1d347eeef05f197de065e31f53a",
+            "Name": "AN/FSQ-8战斗控制中心",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "美国空军",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "AN/FSQ-8",
+              "描述": "一种计算机化指挥与控制系统，用于实施地面控制的拦截任务，能够监控所属防区内的所有防空活动，并将相关信息传输至NORAD(北美防空司令部)",
+              "国家": "美国",
+              "部署情况": "被安置在82座三层结构的SAGE战斗控制中心建筑内",
+              "技术架构": "由输入系统、显示系统、输出系统及中央计算机系统构成",
+              "输入系统功能": "处理来自雷达设备的实时数据，并将其转换为计算机可识别的格式并存储在磁鼓存储器中",
+              "数据存储方式": "磁鼓存储器",
+              "中央计算机系统": "采用IBM开发的技术，能够执行逻辑运算与算术处理，将输入数据转化为战术性军事信息",
+              "显示系统": "显示屏布局更为简洁，显示数量也较少",
+              "指令传输功能": "不具备发送地面至空中指令的功能",
+              "数据来源": "weapon_other_wiki_20251214/AN_FSQ-8_Combat_Control_Central_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AN/FSQ-7战斗指挥中心",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "bf206cb96c278effbacbb9855e9fbfe9",
+            "Name": "AN/FSQ-7战斗指挥中心",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "美国空军",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "AN/FSQ-7",
+              "描述": "一种计算机化指挥与控制系统，用于实施地面控制的拦截任务",
+              "国家": "美国",
+              "部署情况": "与AN/FSQ-8不同，具备发送地面至空中指令的功能",
+              "技术架构": "由输入系统、显示系统、输出系统及中央计算机系统构成",
+              "输入系统功能": "处理来自雷达设备及其他控制中心的信息",
+              "数据存储方式": "磁鼓存储器",
+              "中央计算机系统": "能够执行逻辑运算与算术处理，将输入数据转化为战术性军事信息",
+              "显示系统": "布局更简洁",
+              "指令传输功能": "支持地面至空中指令传输",
+              "数据来源": "weapon_other_wiki_20251214/AN_FSQ-8_Combat_Control_Central_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SAGE战斗控制中心",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "144dd33a06f64c75e00444ae3c5b71d7",
+            "Name": "SAGE战斗控制中心",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "三层结构的建筑，用于安置AN/FSQ-8战斗控制中心",
+              "数量": "82座",
+              "数据来源": "weapon_other_wiki_20251214/AN_FSQ-8_Combat_Control_Central_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "IBM",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a0e9bf677467b349b5b3b52cd6394a36",
+            "Name": "IBM",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "开发计算机技术",
+            "KeyProducts": "用于AN/FSQ-8中央计算机系统的IBM技术",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/AN_FSQ-8_Combat_Control_Central_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AN/FSQ-8战斗控制中心",
+        "predicate": "驻扎",
+        "object": "SAGE战斗控制中心"
+      },
+      {
+        "subject": "AN/FSQ-8战斗控制中心",
+        "predicate": "传输",
+        "object": "NORAD(北美防空司令部)"
+      },
+      {
+        "subject": "AN/FSQ-8战斗控制中心",
+        "predicate": "使用",
+        "object": "IBM"
+      }
+    ]
+  },
+  "error_msg": ""
+}

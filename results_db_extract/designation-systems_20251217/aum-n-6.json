@@ -1,0 +1,92 @@
+{
+  "dealStatus": 1,
+  "task_id": "43422902-7d54-4c4a-bf11-d37198136442",
+  "text_id": "aum-n-6",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Puffin导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "ddafcdacba625cf386b9e5ed35d6315e",
+            "Name": "Puffin导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "McDonnell公司",
+            "length": "",
+            "weight": "590公斤(1300磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "最大飞行速度": "0.7马赫",
+              "射程": "32公里(20英里)",
+              "推进系统": "McDonnell公司的脉冲喷气发动机",
+              "弹头类型": "高爆弹头",
+              "数据来源": "designation-systems_20251217/aum-n-6"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国国家标准局",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "cce3f80c17571163fcd4ca8b6d085556",
+            "Name": "美国国家标准局",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "主导开发武器项目",
+            "KeyProducts": "Kingfisher系列导弹",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/aum-n-6"
+            }
+          }
+        ]
+      },
+      {
+        "name": "McDonnell公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "ccedcec4938dba195f7ee8816dcb2be9",
+            "Name": "McDonnell公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "导弹研制",
+            "KeyProducts": "XAUMN6原型机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/aum-n-6"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Puffin导弹",
+        "predicate": "制造",
+        "object": "McDonnell公司"
+      },
+      {
+        "subject": "Puffin导弹",
+        "predicate": "隶属",
+        "object": "Kingfisher系列"
+      },
+      {
+        "subject": "Kingfisher系列",
+        "predicate": "主导开发",
+        "object": "美国国家标准局"
+      }
+    ]
+  }
+}

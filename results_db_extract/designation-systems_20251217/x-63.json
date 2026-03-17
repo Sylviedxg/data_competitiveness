@@ -1,0 +1,179 @@
+{
+  "dealStatus": 1,
+  "task_id": "ff0b13fe-ca37-4113-9a97-9ae4fdb7ff82",
+  "text_id": "x-63",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ABL Space Systems",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "34ada8a58c3310e5c93fc0d144a38a96",
+            "Name": "ABL Space Systems",
+            "Country": "美国",
+            "FoundedYear": "2017年",
+            "BusinessScope": "火箭研发与制造",
+            "KeyProducts": "RS1型火箭",
+            "MajorCustomers": "美国空军研究实验室(AFRL)",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/x-63"
+            }
+          }
+        ]
+      },
+      {
+        "name": "RS1",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "fe095946c7a28f051e0077298ca39549",
+            "Name": "RS1",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "ABL Space Systems",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/x-63"
+            }
+          }
+        ]
+      },
+      {
+        "name": "X63A",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "803dc17661d4fef407a69e7b21c8d9ba",
+            "Name": "X63A",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "ABL Space Systems",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "RS1型两级轨道火箭的第一级核心",
+              "数据来源": "designation-systems_20251217/x-63"
+            }
+          }
+        ]
+      },
+      {
+        "name": "X64A",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "90372725de5f17b8e3a26f928da3bcda",
+            "Name": "X64A",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Invocon公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/x-63"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ARISE",
+        "type": "事件",
+        "attributes": [
+          {
+            "ID": "b2f1fcd846b356705fded8a9f63910f4",
+            "Name": "ARISE",
+            "event_name": "ARISE",
+            "event_type": "气锥火箭集成与亚轨道飞行实验",
+            "occurrence_time": "2019年12月起",
+            "location": "",
+            "initiator": "美国空军研究实验室(AFRL)",
+            "participant": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/x-63"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ARMR",
+        "type": "事件",
+        "attributes": [
+          {
+            "ID": "06678b22a8485f7b35275cdd816e5b70",
+            "Name": "ARMR",
+            "event_name": "ARMR",
+            "event_type": "经济高效响应迅速的模块化火箭项目",
+            "occurrence_time": "",
+            "location": "",
+            "initiator": "美国空军研究实验室(AFRL)",
+            "participant": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/x-63"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Invocon公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "5167881c70383f6f923cbffb2a6c6e44",
+            "Name": "Invocon公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "火箭研发与制造",
+            "KeyProducts": "X64A",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/x-63"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ABL Space Systems",
+        "predicate": "制造",
+        "object": "X63A"
+      },
+      {
+        "subject": "ABL Space Systems",
+        "predicate": "制造",
+        "object": "RS1"
+      },
+      {
+        "subject": "美国空军研究实验室(AFRL)",
+        "predicate": "开展",
+        "object": "ARMR"
+      },
+      {
+        "subject": "美国空军研究实验室(AFRL)",
+        "predicate": "开展",
+        "object": "ARISE"
+      },
+      {
+        "subject": "Invocon公司",
+        "predicate": "制造",
+        "object": "X64A"
+      }
+    ]
+  }
+}

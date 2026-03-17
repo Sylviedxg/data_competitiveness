@@ -1,0 +1,131 @@
+{
+  "dealStatus": 1,
+  "task_id": "bc61ece0-d5d0-4f9d-94df-b934104cd32a",
+  "text_id": "Full_Spectrum_Battle_Equipment_Amphibious_Assault_Vest_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "FSBE AAV QR",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "fdc1623d02d1d77eb2ce0ddd0dd43f6a",
+            "Name": "FSBE AAV QR",
+            "c_name": "",
+            "e_name": "",
+            "category": "两栖作战背心",
+            "origin_country": "",
+            "manufacturer": "Point Blank Armor公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "FSBE AAV QR",
+              "价格": "约500美元(不含任何附加配件或防弹组件)",
+              "特点": "轻量级、兼具防护功能与物品收纳能力、快速拆卸设计",
+              "数据来源": "weapon_other_wiki_20251214/Full_Spectrum_Battle_Equipment_Amphibious_Assault_Vest_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "CIRAS战斗集成式防弹系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "40f30694b90ffa892d3a9d12f869dc69",
+            "Name": "CIRAS战斗集成式防弹系统",
+            "c_name": "",
+            "e_name": "Combat Integrated Releasable Armor System",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Eagle Industries公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "CIRAS战斗集成式防弹系统",
+              "替代装备": "FSBE AAV系统",
+              "数据来源": "weapon_other_wiki_20251214/Full_Spectrum_Battle_Equipment_Amphibious_Assault_Vest_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "CQBE近战作战背心",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "bc823a31b77b799c04bd428c3b2eb191",
+            "Name": "CQBE近战作战背心",
+            "c_name": "",
+            "e_name": "Close Quarters Battle Equipment Assault Vest",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "CQBE近战作战背心",
+              "使用单位": "海军侦察部队",
+              "使用时间": "自1996年起",
+              "数据来源": "weapon_other_wiki_20251214/Full_Spectrum_Battle_Equipment_Amphibious_Assault_Vest_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Paraclete公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "7849d6cbdd9386f59e8c2ca20a4ab992",
+            "Name": "Paraclete公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "生产可拆卸式作战背心",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "Paraclete公司",
+              "数据来源": "weapon_other_wiki_20251214/Full_Spectrum_Battle_Equipment_Amphibious_Assault_Vest_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "FSBE AAV QR",
+        "predicate": "被取代",
+        "object": "CIRAS战斗集成式防弹系统"
+      },
+      {
+        "subject": "FSBE AAV QR",
+        "predicate": "替代",
+        "object": "CQBE近战作战背心"
+      },
+      {
+        "subject": "CIRAS战斗集成式防弹系统",
+        "predicate": "制造",
+        "object": "Eagle Industries公司"
+      },
+      {
+        "subject": "FSBE AAV QR",
+        "predicate": "制造",
+        "object": "Point Blank Armor公司"
+      },
+      {
+        "subject": "Paraclete公司",
+        "predicate": "生产",
+        "object": "可拆卸式作战背心"
+      }
+    ]
+  },
+  "error_msg": ""
+}

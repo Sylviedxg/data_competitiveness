@@ -1,0 +1,164 @@
+{
+  "dealStatus": 1,
+  "task_id": "949408ff-40ea-415c-815b-7b0d20ab541a",
+  "text_id": "未识别型号_157",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "PK-10 诱饵发射器",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "920bfa5e33ffa25730a3b6193c930df0",
+            "Name": "PK-10 诱饵发射器",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "PK-10",
+              "生产厂商": "应用物理研究所(Institute of Applied Physics)：俄罗斯军品出口代理商",
+              "研制年代": "1985年服役",
+              "概述": "PK-10 是一种舰载多管诱饵发射器，PK-10E 则是近几年出现的一种出现的一种出口型 PK-10",
+              "数据来源": "世界航母雷达与电子战系统手册/wsb_157"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ZIF-121 发射架",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "9f805b5ccfbcbd0c343d006e2b070033",
+            "Name": "ZIF-121 发射架",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "15 000kg",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "ZIF-121",
+              "发射管数": "双管",
+              "发射管径": "140mm",
+              "装弹数": "100枚/每座发射架",
+              "温度范围": "-40~+50℃",
+              "操作人数": "5人",
+              "数据来源": "世界航母雷达与电子战系统手册/wsb_157"
+            }
+          }
+        ]
+      },
+      {
+        "name": "TSP-47",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "1d3191629df01d3f4c16db5c116e9a9e",
+            "Name": "TSP-47",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "载荷种类": "箔条",
+              "弹长": "1105mm",
+              "弹径": "140mm (36mm)",
+              "弹重": "36.1kg (43.7kg)",
+              "有效载荷": "2.6kg",
+              "数据来源": "世界航母雷达与电子战系统手册/wsb_157"
+            }
+          }
+        ]
+      },
+      {
+        "name": "TST-47",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "14a851a4ae991b34f78eab8e73c19577",
+            "Name": "TST-47",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "载荷种类": "红外",
+              "弹长": "1105mm",
+              "弹径": "140mm (37.5mm)",
+              "弹重": "37.5kg (40.1kg)",
+              "有效载荷": "7.73kg",
+              "数据来源": "世界航母雷达与电子战系统手册/wsb_157"
+            }
+          }
+        ]
+      },
+      {
+        "name": "TSQ-47",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "65a01711dbb5cfbc8152ed8d18336a8d",
+            "Name": "TSQ-47",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "载荷种类": "视频/光电",
+              "弹长": "1105mm",
+              "弹径": "140mm (38.5mm)",
+              "弹重": "38.5kg (47.1kg)",
+              "有效载荷": "8.64kg",
+              "数据来源": "世界航母雷达与电子战系统手册/wsb_157"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "PK-10 诱饵发射器",
+        "predicate": "使用",
+        "object": "TSP-47"
+      },
+      {
+        "subject": "PK-10 诱饵发射器",
+        "predicate": "使用",
+        "object": "TST-47"
+      },
+      {
+        "subject": "PK-10 诱饵发射器",
+        "predicate": "使用",
+        "object": "TSQ-47"
+      },
+      {
+        "subject": "ZIF-121 发射架",
+        "predicate": "使用",
+        "object": "PK-10 诱饵发射器"
+      }
+    ]
+  }
+}

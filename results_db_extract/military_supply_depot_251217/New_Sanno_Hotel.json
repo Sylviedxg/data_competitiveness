@@ -1,0 +1,86 @@
+{
+  "dealStatus": 1,
+  "task_id": "1092cb1a-ad93-4cf3-b520-4a3b0d5a3131",
+  "text_id": "New_Sanno_Hotel",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "新三野酒店",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "c7707a305525a0369c673bcce9965469",
+            "Name": "新三野酒店",
+            "Location": "东京都港区南麻布(MinamiAzabu, Minato, Tokyo)",
+            "Description": "美国在东京市中心设立的军事设施,为军人及相关人员提供住宿娱乐设施等服务。该酒店遵循美日部队地位协定(U.S.-Japan Status of Forces Agreement)的相关规定进行运营。除现役及退休的美国军人外,驻日国防部文职人员受国防部委托为美军执行任务的承包商美国驻东京大使馆工作人员及相关人员也可使用该酒店。",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "开业时间": "1983年",
+              "管理方": "美国海军(United States Navy)",
+              "官方网址": "thenewsanno.com",
+              "历史背景": "旧三野酒店:原三野酒店于1932年在东京长田町(Nagatach, Tokyo)的日枝神社(Hie Shrine)南侧开业,邻近赤坂(Akasaka, Tokyo)和东京皇宫(Tokyo Imperial Palace)以及日本国会大厦(National Diet Building)。这座具有西式设计风格的私人酒店曾与帝国酒店(Imperial Hotel)和大池酒店(Daichi Hotel)并列为东京顶级豪华酒店,常接待政府及军方官员。 - 226事件:1936年的226事件期间,该酒店被用作反政府军事组织的据点。 - 战后重建:二战期间,酒店在盟军空袭中遭到严重破坏;1946年美军占领后将其重建为住宅区。 - 新三野酒店:经过八年规划与三年建设(耗资3900万美元),新三野酒店于1983年正式开业。新酒店占地面积与旧酒店相同(149间客房15万平方英尺的建筑面积可停放74辆车),并于2004至2006年间进行了大规模翻新。",
+              "当前状况": "2011年3月18日,新三野酒店曾短暂关闭;2017年8月14日,东京都警察厅在该酒店内举行了反恐演习。目前该酒店为NTT DoCoMo公司的总部所在地",
+              "数据来源": "military_supply_depot_251217/New_Sanno_Hotel"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "ec6ecce2a4f68160960da1b7019f2fe7",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/New_Sanno_Hotel"
+            }
+          }
+        ]
+      },
+      {
+        "name": "NTT DoCoMo公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "5dd1222f53dcc197a90bfc1cca89b0cd",
+            "Name": "NTT DoCoMo公司",
+            "Country": "日本",
+            "FoundedYear": "",
+            "BusinessScope": "通信服务",
+            "KeyProducts": "移动通信网络",
+            "MajorCustomers": "新三野酒店",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/New_Sanno_Hotel"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "新三野酒店",
+        "predicate": "隶属",
+        "object": "美国海军"
+      },
+      {
+        "subject": "新三野酒店",
+        "predicate": "位于",
+        "object": "东京都港区南麻布(MinamiAzabu, Minato, Tokyo)"
+      },
+      {
+        "subject": "新三野酒店",
+        "predicate": "当前状况",
+        "object": "NTT DoCoMo公司的总部所在地"
+      }
+    ]
+  }
+}

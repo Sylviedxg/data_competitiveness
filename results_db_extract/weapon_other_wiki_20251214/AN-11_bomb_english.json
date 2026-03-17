@@ -1,0 +1,173 @@
+{
+  "dealStatus": 1,
+  "task_id": "8d1bf379-7295-4704-b07b-bc9d48c3dd56",
+  "text_id": "AN-11_bomb_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AN-11",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "bb4e543dde60f89e377a08360600e47d",
+            "Name": "AN-11",
+            "c_name": "",
+            "e_name": "",
+            "category": "核炸弹",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "1,500公斤(3,306磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "产地": "法国",
+              "服役历史": "1964-1967年",
+              "爆炸当量": "60千吨",
+              "技术特点": "纯裂变型核武器,采用钚内爆原理进行引爆",
+              "研发时间": "20世纪50年代末",
+              "首次使用": "1960年2月13日,试验代号:Gerboise Bleue",
+              "原型机测试时间": "1962年5月1日",
+              "生产时间": "1963年至1968年",
+              "生产数量": "约40枚",
+              "搭载平台": "达索Mirage IV轰炸机,Sud Aviation Vautour轰炸机",
+              "替代武器": "AN-22核炸弹",
+              "替代时间": "1967年起",
+              "数据来源": "weapon_other_wiki_20251214/AN-11_bomb_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "达索Mirage IV轰炸机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "53e19432549f0c05b19ba4d4363c8bab",
+            "Name": "达索Mirage IV轰炸机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属类别": "轰炸机",
+              "搭载武器": "AN-11核炸弹",
+              "数据来源": "weapon_other_wiki_20251214/AN-11_bomb_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Sud Aviation Vautour轰炸机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "fffb41f95fc5b6c44143bde788fa2fdf",
+            "Name": "Sud Aviation Vautour轰炸机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属类别": "轰炸机",
+              "搭载武器": "AN-11核炸弹",
+              "数据来源": "weapon_other_wiki_20251214/AN-11_bomb_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "法国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "4fdff2b15b50ba20ef965d33cf7fcc00",
+            "Name": "法国",
+            "Code": "FR",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "涉及核武器研发",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/AN-11_bomb_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Force de frappe",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "456fa251ab5873fea5203dc04529cdf9",
+            "Name": "Force de frappe",
+            "ServiceBranch": "法国打击力量",
+            "Country": "法国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/AN-11_bomb_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AN-11",
+        "predicate": "使用",
+        "object": "达索Mirage IV轰炸机"
+      },
+      {
+        "subject": "AN-11",
+        "predicate": "使用",
+        "object": "Sud Aviation Vautour轰炸机"
+      },
+      {
+        "subject": "AN-11",
+        "predicate": "隶属",
+        "object": "Force de frappe"
+      },
+      {
+        "subject": "达索Mirage IV轰炸机",
+        "predicate": "使用",
+        "object": "AN-11"
+      },
+      {
+        "subject": "Sud Aviation Vautour轰炸机",
+        "predicate": "使用",
+        "object": "AN-11"
+      },
+      {
+        "subject": "法国",
+        "predicate": "制造",
+        "object": "AN-11"
+      }
+    ]
+  },
+  "error_msg": ""
+}

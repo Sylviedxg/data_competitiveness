@@ -1,0 +1,90 @@
+{
+  "dealStatus": 1,
+  "task_id": "747e051a-daa7-4c1e-8830-8641ca607361",
+  "text_id": "Jane_207",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AWS-5D",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "c8940b2307aa7901d0bdc8f86203b96d",
+            "Name": "AWS-5D",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "≥110km(空中目标)",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "对海搜索、目标指示",
+              "体制频率捷变": "频段 E/F",
+              "研制厂商": "Plessey Radar Ltd.",
+              "装备舰型": "轻型护卫舰",
+              "技术特点": "AWS-5D 雷达是一种装备轻型护卫舰的单波束通用对海搜索雷达，也具有对空搜索和目标指示等功能。它是 AWS-5A 雷达的改进型。采用高增益喇叭的双曲面反射体(安装在稳定装置上)，并可与敌我识别天线配合使用。该雷达具有良好的对空探测性能，而且对低空飞机和掠海导弹具有极好的性能。",
+              "天馈线天线类别": "双曲面反射体",
+              "天线尺寸": "5m(宽)×1.2m(高)",
+              "天线转速": "10r/min，20r/min",
+              "极化形式": "线性极化和圆极化",
+              "波束宽度": "方位 1.5° 仰角 余割平方",
+              "馈源形式": "喇叭",
+              "数据来源": "世界海用雷达手册/Jane_207"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Plessey Radar Ltd.",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "32c48c7c6c2c231d35a6cc018aa917ad",
+            "Name": "Plessey Radar Ltd.",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "雷达研制",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Plessey Radar Ltd.",
+              "数据来源": "世界海用雷达手册/Jane_207"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AWS-5D",
+        "predicate": "制造",
+        "object": "Plessey Radar Ltd."
+      },
+      {
+        "subject": "AWS-5D",
+        "predicate": "使用",
+        "object": "轻型护卫舰"
+      }
+    ]
+  }
+}

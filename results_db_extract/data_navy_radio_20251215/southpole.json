@@ -1,0 +1,113 @@
+{
+  "dealStatus": 1,
+  "task_id": "0c4fb115-f9cc-44e0-accc-bc820b18a78c",
+  "text_id": "southpole",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "美国海军南极站",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "9d5465d9a2ff1e29522e4f472d43be69",
+            "Name": "美国海军南极站",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "南极",
+              "数据来源": "data_navy_radio_20251215/southpole"
+            }
+          }
+        ]
+      },
+      {
+        "name": "无线电设备",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "7fa06a141250a91b53863e837f54cd5b",
+            "Name": "无线电设备",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "1965年",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "data_navy_radio_20251215/southpole"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Ron NF2M",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "45494222a5cc11b27509c10e991d222a",
+            "Name": "Ron NF2M",
+            "FullName": "",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "备注": "提供无线电设备相关信息",
+              "数据来源": "data_navy_radio_20251215/southpole"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "美国海军南极站",
+        "predicate": "驻扎",
+        "object": "无线电设备"
+      },
+      {
+        "subject": "Ron NF2M",
+        "predicate": "提供",
+        "object": "无线电设备"
+      }
+    ]
+  },
+  "error_msg": ""
+}

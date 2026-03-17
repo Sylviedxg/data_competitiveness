@@ -1,0 +1,186 @@
+{
+  "dealStatus": 1,
+  "task_id": "b6a51e23-4973-4389-90fb-f6235d7105a9",
+  "text_id": "Nakajima_A4N_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "A4N",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "a7ce3eabc05457469d7e596fa3d3603e",
+            "Name": "A4N",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "战斗机",
+            "category_name": "",
+            "country_code": "日本帝国",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "中岛飞机公司(Nakajima Aircraft Company)",
+              "主要使用者": "日本帝国海军航空队(Imperial Japanese Navy Air Service)",
+              "生产数量": "221架",
+              "长度": "6.64米",
+              "翼展": "10米",
+              "高度": "3.07米",
+              "翼面积": "22.89平方米",
+              "空重": "1,276千克",
+              "总重": "1,760千克",
+              "燃油容量": "600升",
+              "发动机": "中岛Hikari型九缸风冷活塞发动机(500540千瓦)",
+              "最大速度": "352公里/小时",
+              "巡航速度": "233公里/小时",
+              "航程": "846公里",
+              "升限": "7,740米",
+              "爬升时间": "3分30秒",
+              "武器配置": "2挺7.7毫米机枪",
+              "可携带炸弹重量": "2枚30公斤或2枚60公斤的炸弹",
+              "中文名称": "95式舰载战斗机",
+              "所属国家": "日本帝国",
+              "数据来源": "aircraft_weapon_wiki_20251212/Nakajima_A4N_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "中岛飞机公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "452810468ec28d0c12447be3e702d8ab",
+            "Name": "中岛飞机公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "A4N战斗机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Nakajima_A4N_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "日本帝国海军航空队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "9be2a090399f5588aae5415e41067f4a",
+            "Name": "日本帝国海军航空队",
+            "ServiceBranch": "海军",
+            "Country": "日本帝国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Nakajima_A4N_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "USS Panay Incident",
+        "type": "事件",
+        "attributes": [
+          {
+            "ID": "8d95468512d52d3e31ab98c9cfed5cdd",
+            "Name": "USS Panay Incident",
+            "event_name": "帕奈号事件",
+            "event_type": "",
+            "occurrence_time": "1937年",
+            "location": "中国长江流域",
+            "initiator": "日本军队",
+            "participant": "Yokosuka B4Y轰炸机、A4N战斗机",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Nakajima_A4N_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "中岛Hikari型九缸风冷活塞发动机",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "349b4d8fbdb6661403ae8efa2f3a6ce4",
+            "Name": "中岛Hikari型九缸风冷活塞发动机",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "日本帝国",
+            "manufacturer": "中岛飞机公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "输出功率": "500540千瓦",
+              "数据来源": "aircraft_weapon_wiki_20251212/Nakajima_A4N_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "97式机枪",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "7f46c0ce37fd8aa336b5f3ff42289505",
+            "Name": "97式机枪",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "日本帝国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "口径": "7.7毫米",
+              "数据来源": "aircraft_weapon_wiki_20251212/Nakajima_A4N_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "A4N",
+        "predicate": "制造",
+        "object": "中岛飞机公司"
+      },
+      {
+        "subject": "A4N",
+        "predicate": "使用",
+        "object": "日本帝国海军航空队"
+      },
+      {
+        "subject": "A4N",
+        "predicate": "参与",
+        "object": "USS Panay Incident"
+      },
+      {
+        "subject": "中岛Hikari型九缸风冷活塞发动机",
+        "predicate": "使用",
+        "object": "A4N"
+      },
+      {
+        "subject": "97式机枪",
+        "predicate": "使用",
+        "object": "A4N"
+      }
+    ]
+  }
+}

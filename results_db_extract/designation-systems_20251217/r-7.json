@@ -1,0 +1,106 @@
+{
+  "dealStatus": 1,
+  "task_id": "317bea56-c8dd-4245-b656-5a69e97e40da",
+  "text_id": "r-7",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Raytheon ADR7",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "146f580a63000d33941e0a9c934c75a7",
+            "Name": "Raytheon ADR7",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "ADR7",
+              "别名": "RCU1B",
+              "直径": "70毫米(2.75英寸)",
+              "用途": "雷达干扰任务",
+              "飞行高度范围": "3000至12000米(10000至40000英尺)",
+              "模拟对象": "B-52轰炸机的雷达特征",
+              "设计目的": "干扰俄罗斯制造的SA-2地对空导弹系统的火控雷达",
+              "每组发射装置携带数量": "8枚",
+              "生产状态": "未投入批量生产",
+              "数据来源": "designation-systems_20251217/r-7"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SA-2地对空导弹系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "e8eb2f0b26c1dfb90139b914a845eede",
+            "Name": "SA-2地对空导弹系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "俄罗斯",
+              "类型": "地对空导弹系统",
+              "数据来源": "designation-systems_20251217/r-7"
+            }
+          }
+        ]
+      },
+      {
+        "name": "B-52轰炸机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "6531ed85a09bec08e73ffb73ba6c1266",
+            "Name": "B-52轰炸机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "轰炸机",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/r-7"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Raytheon ADR7",
+        "predicate": "设计目的",
+        "object": "SA-2地对空导弹系统"
+      },
+      {
+        "subject": "Raytheon ADR7",
+        "predicate": "模拟",
+        "object": "B-52轰炸机"
+      }
+    ]
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "dealStatus": 1,
+  "task_id": "574a38c8-6ac7-4be3-ad51-f4adacf80c71",
+  "text_id": "未识别型号_309",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "PE-48/T",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "e0ab62cea3daff41a7553e4df0d027ca",
+            "Name": "PE-48/T",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "I/J波段",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "在使用，但已停止生产，最后交付给陆军的一部雷达是在1967年",
+            "image_url": "https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl//28534599-835a-49ea-8c45-ed479d7a3b9c/markdown_6/imgs/img_in_image_box_85_751_427_1278.jpg?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2025-11-20T07%3A32%3A31Z%2F-1%2F%2F60c1459f0e7f04384497f290af7db107663c586159c53af9d267471ac87eeb79",
+            "ExtendInfo": {
+              "功用": "火炮控制",
+              "体制": "圆锥扫描",
+              "研制单位": "瑞典埃里克森公司",
+              "数据来源": "世界地面雷达手册/wsb_309"
+            }
+          }
+        ]
+      },
+      {
+        "name": "瑞典埃里克森公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "9c62f4e8be4fa9456d5205dececbfc89",
+            "Name": "瑞典埃里克森公司",
+            "Country": "瑞典",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "PE-48/T雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "瑞典埃里克森公司",
+              "数据来源": "世界地面雷达手册/wsb_309"
+            }
+          }
+        ]
+      },
+      {
+        "name": "阿灵柯电子公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "ab429db4103a33e560fc5695cac6d161",
+            "Name": "阿灵柯电子公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "火炮控制计算机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "阿灵柯电子公司",
+              "数据来源": "世界地面雷达手册/wsb_309"
+            }
+          }
+        ]
+      },
+      {
+        "name": "博福斯防空火炮",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "aa012e6f90555dd87dcac63776b43ce3",
+            "Name": "博福斯防空火炮",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "世界地面雷达手册/wsb_309"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "PE-48/T",
+        "predicate": "制造",
+        "object": "瑞典埃里克森公司"
+      },
+      {
+        "subject": "PE-48/T",
+        "predicate": "使用",
+        "object": "机箱"
+      },
+      {
+        "subject": "机箱",
+        "predicate": "包含",
+        "object": "阿灵柯电子公司研制的火炮控制计算机"
+      },
+      {
+        "subject": "火炮控制计算机",
+        "predicate": "控制",
+        "object": "博福斯防空火炮"
+      },
+      {
+        "subject": "PE-48/T",
+        "predicate": "驻扎",
+        "object": "陆军"
+      }
+    ]
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "dealStatus": 1,
+  "task_id": "1832d18f-b880-496b-af17-5106f1148704",
+  "text_id": "Baglietto_Navy_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Baglietto",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a6d3b08d8c4168b5255ab55ce9fc20ef",
+            "Name": "Baglietto",
+            "Country": "意大利",
+            "FoundedYear": "1854年",
+            "BusinessScope": "造船业",
+            "KeyProducts": "超级游艇",
+            "MajorCustomers": "意大利财政警察部门(Guardia di Finanza), 马耳他武装部队的海军部队",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Baglietto_Navy_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Litoraneo系列巡逻艇",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "405f487f339866cdbfa7f1dd9e5d009e",
+            "Name": "Litoraneo系列巡逻艇",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属类别": "巡逻艇",
+              "制造国家": "意大利",
+              "制造商": "Baglietto",
+              "数据来源": "weapon_other_wiki_20251214/Baglietto_Navy_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "马耳他武装部队的海军部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "dcca251955306119c5206106b90cb15a",
+            "Name": "马耳他武装部队的海军部队",
+            "ServiceBranch": "海军",
+            "Country": "马耳他",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Baglietto_Navy_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "意大利财政警察部门",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "a86b47a2d0c442f8a36e78c852112c5a",
+            "Name": "意大利财政警察部门",
+            "ServiceBranch": "财政警察",
+            "Country": "意大利",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Baglietto_Navy_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Baglietto",
+        "predicate": "制造",
+        "object": "Litoraneo系列巡逻艇"
+      },
+      {
+        "subject": "Litoraneo系列巡逻艇",
+        "predicate": "部署",
+        "object": "马耳他武装部队的海军部队"
+      },
+      {
+        "subject": "Baglietto",
+        "predicate": "制造",
+        "object": "超级游艇"
+      }
+    ]
+  },
+  "error_msg": ""
+}

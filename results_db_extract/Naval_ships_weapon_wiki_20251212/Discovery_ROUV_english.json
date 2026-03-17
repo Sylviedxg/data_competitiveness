@@ -1,0 +1,139 @@
+{
+  "dealStatus": 1,
+  "task_id": "8d5ed92c-ba6f-4282-b530-7db3ca48dfb1",
+  "text_id": "Discovery_ROUV_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Discovery",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "f823ba323e74acea618bb547ba4edd54",
+            "Name": "Discovery",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Specialist Machine Development (SMD) Limited",
+            "length": "3米",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "遥控水下航行器(ROV)",
+              "宽度": "1.7米",
+              "高度": "2米",
+              "有效载荷": "300公斤",
+              "最大作业深度": "6000米",
+              "国家": "中华人民共和国",
+              "装备时间": "2014年",
+              "现状": "活跃服役状态",
+              "升级时间": "2018年10月底至2019年4月",
+              "母舰": "科学号(Science)",
+              "搭载设备": "七台水下摄像机、两台高清摄像机、水下定位系统、两个机械臂（每个可承载最多120公斤，协同使用可搬运300公斤）、三十多种由中国自主研发的科学仪器和设备",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Discovery_ROUV_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "中国人民解放军海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "79e8782bfd4b8483b34537e166578bc6",
+            "Name": "中国人民解放军海军",
+            "ServiceBranch": "海军",
+            "Country": "中华人民共和国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Discovery_ROUV_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "科学号",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "d010f2bd8e51b219cd4199f1224d83ab",
+            "Name": "科学号",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "科研船",
+              "国家": "中华人民共和国",
+              "搭载设备": "Discovery遥控水下航行器",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Discovery_ROUV_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Specialist Machine Development (SMD) Limited",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "08b66df3164702cf8544e028ffac0172",
+            "Name": "Specialist Machine Development (SMD) Limited",
+            "Country": "英国",
+            "FoundedYear": "",
+            "BusinessScope": "制造遥控水下航行器",
+            "KeyProducts": "Discovery遥控水下航行器",
+            "MajorCustomers": "中华人民共和国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Discovery_ROUV_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Discovery",
+        "predicate": "制造",
+        "object": "Specialist Machine Development (SMD) Limited"
+      },
+      {
+        "subject": "Discovery",
+        "predicate": "隶属",
+        "object": "中国人民解放军海军"
+      },
+      {
+        "subject": "Discovery",
+        "predicate": "使用",
+        "object": "科学号"
+      }
+    ]
+  },
+  "error_msg": ""
+}

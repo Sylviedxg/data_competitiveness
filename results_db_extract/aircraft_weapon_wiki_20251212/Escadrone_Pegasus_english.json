@@ -1,0 +1,134 @@
+{
+  "dealStatus": 1,
+  "task_id": "893d3ab8-17fc-4058-b254-9e71c3ec3202",
+  "text_id": "Escadrone_Pegasus_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Escadrone",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "7a945e818c8cd6adeb19deb6fb3bd962",
+            "Name": "Escadrone",
+            "Country": "",
+            "FoundedYear": "2022年",
+            "BusinessScope": "设计并批量生产低成本无人机",
+            "KeyProducts": "Pegasus攻击无人机, Vyriy Drone Molfar",
+            "MajorCustomers": "乌克兰政府",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Escadrone_Pegasus_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Pegasus攻击无人机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "4c9db66c5be46083e9ace3f67ff495d0",
+            "Name": "Pegasus攻击无人机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造国家": "乌克兰",
+              "制造商": "Escadrone",
+              "最大飞行速度": "72公里/小时(45英里/小时)",
+              "任务执行时间": "3至13分钟",
+              "携带载荷": "1公斤重的爆炸载荷",
+              "有效对付目标": "人员及轻型装甲目标",
+              "飞行距离": "数公里",
+              "滞空时间": "数分钟",
+              "数据来源": "aircraft_weapon_wiki_20251212/Escadrone_Pegasus_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Vyriy Drone Molfar",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "9b7e784a5096f3a302e62a85dbcee295",
+            "Name": "Vyriy Drone Molfar",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "乌克兰",
+            "manufacturer": "Escadrone",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "携带载荷": "2公斤重的反坦克炸弹(PTAB 2.5)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Escadrone_Pegasus_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "乌克兰",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "5b7cb6b423535054941b406ac46e0f28",
+            "Name": "乌克兰",
+            "Code": "UA",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "Escadrone, 30家公司",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Escadrone_Pegasus_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Escadrone",
+        "predicate": "制造",
+        "object": "Pegasus攻击无人机"
+      },
+      {
+        "subject": "Escadrone",
+        "predicate": "制造",
+        "object": "Vyriy Drone Molfar"
+      },
+      {
+        "subject": "乌克兰政府",
+        "predicate": "采购",
+        "object": "无人机"
+      },
+      {
+        "subject": "乌克兰政府",
+        "predicate": "赞助",
+        "object": "无人机竞赛"
+      },
+      {
+        "subject": "Escadrone",
+        "predicate": "隶属",
+        "object": "乌克兰"
+      }
+    ]
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "dealStatus": 1,
+  "task_id": "91910d18-943f-49ac-8897-b01dd63be0d7",
+  "text_id": "Cyrus_Alger_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "赛勒斯阿尔杰",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "93c07c24fdb24acbe5ca81b47fb3f43d",
+            "Name": "赛勒斯阿尔杰",
+            "FullName": "赛勒斯阿尔杰",
+            "Gender": "",
+            "BirthDate": "1782年11月11日",
+            "Nationality": "美国",
+            "BirthPlace": "马萨诸塞州西布里奇沃特",
+            "CurrentPosition": "",
+            "Organization": "南波士顿铁公司",
+            "PoliticalParty": "",
+            "CareerHistory": "早年在父亲位于马萨诸塞州伊斯顿的铁厂接受培训,后来成为了一名专业的铁匠;1809年与托马斯汉达西德珀金斯合作参与蒙克顿铁厂的建设;1817年成立南波士顿铁公司;拥有众多冶金技术专利",
+            "EducationLevel": "",
+            "MajorField": "冶金技术",
+            "Achievements": "发明了著名的哥伦比亚巨炮,并创立了多家钢铁制造企业",
+            "ExtendInfo": {
+              "逝世日期": "1856年2月4日",
+              "逝世地": "马萨诸塞州波士顿",
+              "职业": "冶金学家",
+              "婚姻状况": "第一任妻子:露西威尔斯,第二任妻子:玛丽奥蒂斯皮茨伯里",
+              "数据来源": "Artillery_weapon_wiki_20251211/Cyrus_Alger_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "哥伦比亚巨炮",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "f09307887b4a37cc5ce9546591a777b0",
+            "Name": "哥伦比亚巨炮",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "赛勒斯阿尔杰",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Artillery_weapon_wiki_20251211/Cyrus_Alger_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "南波士顿铁公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "135fef0a4c4f72f29e518c7347ad0447",
+            "Name": "南波士顿铁公司",
+            "Country": "美国",
+            "FoundedYear": "1817年",
+            "BusinessScope": "钢铁制造",
+            "KeyProducts": "哥伦比亚巨炮",
+            "MajorCustomers": "美国军械部门",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Artillery_weapon_wiki_20251211/Cyrus_Alger_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "蒙克顿铁厂",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "0a40aa819708a1c3bc5735a32a92b67a",
+            "Name": "蒙克顿铁厂",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "铁制品制造",
+            "KeyProducts": "火炮弹、铸铁材料",
+            "MajorCustomers": "美国政府",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Artillery_weapon_wiki_20251211/Cyrus_Alger_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国内战",
+        "type": "事件",
+        "attributes": [
+          {
+            "ID": "6d278e95aaee390813713b340a7b526a",
+            "Name": "美国内战",
+            "event_name": "美国内战",
+            "event_type": "战争",
+            "occurrence_time": "1812年",
+            "location": "",
+            "initiator": "",
+            "participant": "美国政府、蒙克顿铁厂",
+            "ExtendInfo": {
+              "数据来源": "Artillery_weapon_wiki_20251211/Cyrus_Alger_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "赛勒斯阿尔杰",
+        "predicate": "制造",
+        "object": "哥伦比亚巨炮"
+      },
+      {
+        "subject": "赛勒斯阿尔杰",
+        "predicate": "创立",
+        "object": "南波士顿铁公司"
+      },
+      {
+        "subject": "赛勒斯阿尔杰",
+        "predicate": "参与建设",
+        "object": "蒙克顿铁厂"
+      },
+      {
+        "subject": "美国军械部门",
+        "predicate": "采购",
+        "object": "哥伦比亚巨炮"
+      },
+      {
+        "subject": "蒙克顿铁厂",
+        "predicate": "供应",
+        "object": "美国政府"
+      },
+      {
+        "subject": "美国内战",
+        "predicate": "促进",
+        "object": "蒙克顿铁厂"
+      }
+    ]
+  }
+}

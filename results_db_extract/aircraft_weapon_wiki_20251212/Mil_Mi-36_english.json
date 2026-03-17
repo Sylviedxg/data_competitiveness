@@ -1,0 +1,106 @@
+{
+  "dealStatus": 1,
+  "task_id": "920545a1-17c3-4f2e-94e9-f0db3b123c4c",
+  "text_id": "Mil_Mi-36_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "米-36",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "76985cd0140bd1d4c46b15d163bc498f",
+            "Name": "米-36",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "莫斯科直升机制造厂",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "军用支援直升机",
+              "国家起源": "苏联",
+              "主要任务": "提供火力支援、通信保障、货物运输、搜救行动、空中监视",
+              "发动机": "TVO100涡轮轴发动机",
+              "旋翼配置": "双叶片主旋翼和四叶片尾旋翼",
+              "设计时间": "20世纪80年代初",
+              "武器装备": "7.62毫米口径机枪炮塔、炸弹、火箭弹、反坦克导弹(如9K114 Shturm导弹)",
+              "飞行能力": "昼夜及全天候飞行",
+              "民用版本": "可搭载10名乘客或1吨货物，具备巡逻与救援功能",
+              "起飞重量": "3400公斤",
+              "数据来源": "aircraft_weapon_wiki_20251212/Mil_Mi-36_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "TVO100",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "7bfc159c18f21043e5108a9437cd1743",
+            "Name": "TVO100",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "涡轮轴发动机",
+              "应用": "米-36直升机",
+              "数据来源": "aircraft_weapon_wiki_20251212/Mil_Mi-36_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "米-40",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "c241876346c8b046652947b46999ba84",
+            "Name": "米-40",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "直升机",
+              "关联项目": "米-36项目",
+              "数据来源": "aircraft_weapon_wiki_20251212/Mil_Mi-36_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "米-36",
+        "predicate": "制造",
+        "object": "莫斯科直升机制造厂"
+      },
+      {
+        "subject": "米-36",
+        "predicate": "使用",
+        "object": "TVO100"
+      },
+      {
+        "subject": "米-36",
+        "predicate": "设计理念延续",
+        "object": "米-40"
+      }
+    ]
+  }
+}

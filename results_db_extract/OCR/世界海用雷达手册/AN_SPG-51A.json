@@ -1,0 +1,123 @@
+{
+  "dealStatus": 1,
+  "task_id": "ba1eeb7f-e051-488e-8357-16a0837d23fd",
+  "text_id": "AN_SPG-51A",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AN/SPG-52",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "baa6a7808bef8efa21885681b5a9b7c3",
+            "Name": "AN/SPG-52",
+            "Model": "",
+            "Alias": "",
+            "Category": "火炮控制",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "美国",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "50kW",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "体制": "脉冲",
+              "频段及频率": "J(12GHz~18GHz)",
+              "电源及功耗": "115V(交流)、单相、400Hz、1500W",
+              "技术特点": "自动炮瞄雷达，通过两种直流变化电压测量目标的距离和速度，在手动工作方式时通过阶跃变阻器提供距离和速度信息，固定在舱壁上",
+              "装备舰型": "印度尼西亚 Samadikum 级护卫舰",
+              "研制厂商": "Lockheed Electronics Co.",
+              "数据来源": "世界海用雷达手册/AN_SPG-51A"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Lockheed Electronics Co.",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "096ab41bb8b16c950cb66e5a2bfeb998",
+            "Name": "Lockheed Electronics Co.",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "AN/SPG-52 雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "世界海用雷达手册/AN_SPG-51A"
+            }
+          }
+        ]
+      },
+      {
+        "name": "印度尼西亚 Samadikum 级护卫舰",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "96bbaacf959a3258f2b93d4189e8f5e4",
+            "Name": "印度尼西亚 Samadikum 级护卫舰",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "印度尼西亚",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "护卫舰",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "世界海用雷达手册/AN_SPG-51A"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AN/SPG-52",
+        "predicate": "制造",
+        "object": "Lockheed Electronics Co."
+      },
+      {
+        "subject": "AN/SPG-52",
+        "predicate": "驻扎",
+        "object": "印度尼西亚 Samadikum 级护卫舰"
+      }
+    ]
+  }
+}

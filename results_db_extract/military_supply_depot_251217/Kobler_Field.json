@@ -1,0 +1,76 @@
+{
+  "dealStatus": 1,
+  "task_id": "51c44de0-639f-497f-ab53-32f673e2285b",
+  "text_id": "Kobler_Field",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "科布勒机场",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "56baf10dae8125c2cf3c25ce5476b309",
+            "Name": "科布勒机场",
+            "acquire_time": "",
+            "icao": "",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "",
+            "apttype_name": "",
+            "country_code": "",
+            "country_name": "",
+            "state": "",
+            "city": "",
+            "full_name": "",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "",
+            "taf_elevation_m": "",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "airport_use": "",
+            "runways_count": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "军事机场",
+              "管理方": "美国陆军航空队(United States Army Air Forces)",
+              "现状": "已废弃",
+              "数据来源": "military_supply_depot_251217/Kobler_Field"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国空军第七军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "170d57293953c7252e92778aac7560d4",
+            "Name": "美国空军第七军",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Kobler_Field"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "科布勒机场",
+        "predicate": "隶属",
+        "object": "美国空军第七军"
+      }
+    ]
+  }
+}

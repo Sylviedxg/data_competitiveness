@@ -1,0 +1,82 @@
+{
+  "dealStatus": 1,
+  "task_id": "1a1cabcd-b9b1-4fd5-afcc-64243f92fcc2",
+  "text_id": "ARMIGER_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ARMIGER",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "0f360c450714ab1eea83f1ba6f7f4b5a",
+            "Name": "ARMIGER",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "德国",
+            "manufacturer": "迪尔BGT防务公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制导系统": "红外制导系统",
+              "导航系统": "高精度的惯性测量单元",
+              "飞行特性": "远距离飞行能力",
+              "飞行速度": "高超音速",
+              "推进系统": "火箭冲压发动机",
+              "制导技术": "双模式制导技术",
+              "研发状态": "研发计划已被终止",
+              "研发终止原因": "高昂的研发成本",
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/ARMIGER_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "迪尔BGT防务公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "9f1c03d78c27aa8f87e7ed2c674102b5",
+            "Name": "迪尔BGT防务公司",
+            "Country": "德国",
+            "FoundedYear": "",
+            "BusinessScope": "防务产品研制",
+            "KeyProducts": "ARMIGER反辐射导弹",
+            "MajorCustomers": "德国空军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/ARMIGER_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "迪尔BGT防务公司",
+        "predicate": "制造",
+        "object": "ARMIGER"
+      },
+      {
+        "subject": "ARMIGER",
+        "predicate": "使用",
+        "object": "红外制导系统"
+      },
+      {
+        "subject": "ARMIGER",
+        "predicate": "使用",
+        "object": "高精度的惯性测量单元"
+      },
+      {
+        "subject": "ARMIGER",
+        "predicate": "使用",
+        "object": "火箭冲压发动机"
+      }
+    ]
+  }
+}

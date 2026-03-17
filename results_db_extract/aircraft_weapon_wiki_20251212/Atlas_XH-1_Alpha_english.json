@@ -1,0 +1,119 @@
+{
+  "dealStatus": 1,
+  "task_id": "41087d16-36f7-46b7-9bf4-f35b25b8405e",
+  "text_id": "Atlas_XH-1_Alpha_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "XH1 Alpha",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "b1406343f220e4ee86b5dbaa5da5b780",
+            "Name": "XH1 Alpha",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Atlas Aviation(现隶属于Denel)",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "原型机",
+              "状态": "已退役",
+              "生产数量": "1架",
+              "首飞时间": "1985年2月3日",
+              "开发基础": "基于Arospatiale Alouette III机型进行改进",
+              "机体结构": "继承了Arospatiale Alouette III的机身设计,保留了其发动机和动力系统,但更换了原有的驾驶舱布局(采用阶梯式双座布局),在机身下方加装了一门20毫米机关炮,并将起落架改为常规配置(尾轮式)",
+              "最大速度": "210公里/小时(130英里/小时)",
+              "巡航速度": "185公里/小时(115英里/小时)",
+              "战斗半径": "275公里",
+              "爬升率": "4.1米/秒",
+              "武器": "1门安装在机身下方的20毫米机关炮(型号:Vektor GA1 Rattler),配备1000发弹药",
+              "现状": "唯一的XH1 Alpha原型机已于20世纪80年代末退役,目前保存在南非空军博物馆中",
+              "数据来源": "aircraft_weapon_wiki_20251212/Atlas_XH-1_Alpha_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Atlas Aviation",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "061fc0791793b6fa5a59cb9705a64e6f",
+            "Name": "Atlas Aviation",
+            "Country": "南非",
+            "FoundedYear": "",
+            "BusinessScope": "研制攻击直升机",
+            "KeyProducts": "XH1 Alpha",
+            "MajorCustomers": "南非空军",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Atlas Aviation",
+              "数据来源": "aircraft_weapon_wiki_20251212/Atlas_XH-1_Alpha_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Denel",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "ecffacf4cf2502722412254a20ba4b35",
+            "Name": "Denel",
+            "Country": "南非",
+            "FoundedYear": "",
+            "BusinessScope": "国防装备研发与制造",
+            "KeyProducts": "Denel Rooivalk项目",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Denel",
+              "数据来源": "aircraft_weapon_wiki_20251212/Atlas_XH-1_Alpha_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "南非空军博物馆",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "0dc809fa21a41c901b674fabc564a8f7",
+            "Name": "南非空军博物馆",
+            "Location": "南非",
+            "Description": "保存有XH1 Alpha原型机",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Atlas_XH-1_Alpha_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "XH1 Alpha",
+        "predicate": "制造",
+        "object": "Atlas Aviation"
+      },
+      {
+        "subject": "Atlas Aviation",
+        "predicate": "隶属",
+        "object": "Denel"
+      },
+      {
+        "subject": "XH1 Alpha",
+        "predicate": "位于",
+        "object": "南非空军博物馆"
+      }
+    ]
+  }
+}

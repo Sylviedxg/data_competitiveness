@@ -1,0 +1,147 @@
+{
+  "dealStatus": 1,
+  "task_id": "7d1eaaca-5561-42b8-89ba-a380015b9233",
+  "text_id": "cec",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "协同作战能力",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "bc8f2dd3e4c6159a913c73a947aa5932",
+            "Name": "协同作战能力",
+            "c_name": "",
+            "e_name": "Cooperative Engagement Capability",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "简称": "CEC",
+              "描述": "为海军的防空与导弹防御系统带来了革命性的变革，通过整合现有系统的传感器与武器数据实现目标检测与跟踪的提升",
+              "数据来源": "fas_20251202/cec"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ANUSG2(V) 协同作战传输处理套件",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "95b52ebdfb137c5cd2509e76634d6b39",
+            "Name": "ANUSG2(V) 协同作战传输处理套件",
+            "Model": "ANUSG2(V)",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "英文名称": "Cooperative Engagement Transmission Processing Set",
+              "简称": "CETPS",
+              "描述": "用于协同作战能力系统，支持数据传输与处理",
+              "数据来源": "fas_20251202/cec"
+            }
+          }
+        ]
+      },
+      {
+        "name": "雷神系统公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e883f68d2042c4bcc456f0b6aad3b94a",
+            "Name": "雷神系统公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "指挥、控制与通信数据系统",
+            "KeyProducts": "协同作战能力系统",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "雷神系统公司",
+              "英文名称": "Raytheon Systems Company",
+              "数据来源": "fas_20251202/cec"
+            }
+          }
+        ]
+      },
+      {
+        "name": "全球定位系统",
+        "type": "导航系统",
+        "attributes": [
+          {
+            "ID": "e0cf794a93a51655cbe6882cec2e3f1a",
+            "Name": "全球定位系统",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "AidType": "",
+            "Frequency": "",
+            "Channel": "",
+            "Range": "",
+            "Modulation": "",
+            "Azimuth": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "英文名称": "Global Positioning System",
+              "简称": "GPS",
+              "描述": "为协同作战能力系统提供精确定位支持",
+              "数据来源": "fas_20251202/cec"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "协同作战能力",
+        "predicate": "使用",
+        "object": "全球定位系统"
+      },
+      {
+        "subject": "协同作战能力",
+        "predicate": "使用",
+        "object": "ANUSG2(V) 协同作战传输处理套件"
+      },
+      {
+        "subject": "雷神系统公司",
+        "predicate": "制造",
+        "object": "协同作战能力"
+      },
+      {
+        "subject": "约翰霍普金斯大学应用物理实验室",
+        "predicate": "制造",
+        "object": "协同作战能力"
+      }
+    ]
+  },
+  "error_msg": ""
+}

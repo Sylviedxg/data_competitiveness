@@ -1,0 +1,130 @@
+{
+  "dealStatus": 1,
+  "task_id": "e50fc58f-2740-4cdd-9cce-025d4f095877",
+  "text_id": "Hayat_alArkan",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "海亚特阿尔阿坎",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "ba1c56689372e47641ef9ff0c6f54d8f",
+            "Name": "海亚特阿尔阿坎",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "大马士革市中心",
+              "所有者": "叙利亚政府(Government of Syria)",
+              "运营者": "叙利亚武装部队(Syrian Armed Forces)",
+              "所属部门": "叙利亚国防部(Ministry of Defense)",
+              "管辖机构": "叙利亚总参谋长(Chief of the General Staff)",
+              "现状": "该建筑已遭受严重损坏",
+              "备注": "海亚特阿尔阿坎不仅是叙利亚武装部队的指挥中心,也是叙利亚国防部的办公场所。它是叙利亚总参谋长的主要办公地点",
+              "数据来源": "military_supply_depot_251217/Hayat_alArkan"
+            }
+          }
+        ]
+      },
+      {
+        "name": "叙利亚武装部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "5637fba6716634a973a7698d7f235c7a",
+            "Name": "叙利亚武装部队",
+            "ServiceBranch": "陆军、空军、海军",
+            "Country": "叙利亚",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Hayat_alArkan"
+            }
+          }
+        ]
+      },
+      {
+        "name": "叙利亚总参谋长",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "2e0b651eaf3774038ed4b532f22fe7a2",
+            "Name": "叙利亚总参谋长",
+            "ServiceBranch": "总参谋部",
+            "Country": "叙利亚",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Hayat_alArkan"
+            }
+          }
+        ]
+      },
+      {
+        "name": "F4幻影II战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "55ecd1c06ae038e08f4dcd90efa3b96b",
+            "Name": "F4幻影II战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "F4幻影II",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "以色列",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Hayat_alArkan"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "海亚特阿尔阿坎",
+        "predicate": "隶属",
+        "object": "叙利亚国防部"
+      },
+      {
+        "subject": "海亚特阿尔阿坎",
+        "predicate": "运营",
+        "object": "叙利亚武装部队"
+      },
+      {
+        "subject": "F4幻影II战斗机",
+        "predicate": "打击",
+        "object": "海亚特阿尔阿坎"
+      }
+    ]
+  }
+}

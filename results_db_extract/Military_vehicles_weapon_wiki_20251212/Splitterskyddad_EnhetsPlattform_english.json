@@ -1,0 +1,131 @@
+{
+  "dealStatus": 1,
+  "task_id": "a4a25aa1-a9e4-4662-8b71-6d48b4b68df3",
+  "text_id": "Splitterskyddad_EnhetsPlattform_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "SEP",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "8bdc07afb6dbecbe077f5bb2fdbb203c",
+            "Name": "SEP",
+            "c_name": "瑞典装甲战斗平台",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "BAE Systems AB公司",
+            "length": "5.9米",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "全称": "Splitterskyddad Enhetsplattform",
+              "质量": "13,500公斤",
+              "宽度": "2.9米",
+              "高度": "2.0米",
+              "乘员人数": "2人",
+              "可搭载乘客人数": "8人",
+              "发动机": "2台柴油发动机,每台功率为270马力",
+              "功率重量比": "15.6千瓦/吨(最大载重时)",
+              "悬挂系统": "轮式或履带式",
+              "行驶里程": "600公里",
+              "最高时速": "在公路上超过120公里/小时",
+              "设计特点": "模块化设计,便于根据不同任务需求更换武器系统防护装备等",
+              "混合动力系统": "结合了柴油发动机与电动驱动技术",
+              "历史背景": "该项目始于1994年,瑞典最初计划采购1600辆该型车辆,并预计这些车辆将于2014年投入服役。然而,由于缺乏国际合作伙伴的支持(据维基百科记载),瑞典军方于2008年宣布取消了该项目。同年,英国的Future Rapid Effect System项目也放弃了对该车辆的开发计划。2009年,BAE公司宣布将齿轮和传动系统的相关研发工作外包给Kongsberg Devotek公司。此后,瑞典决定改购芬兰的Patria AMV装甲车作为替代方案",
+              "备注": "部分信息来源可能不可靠(如维基百科中的某些条目)",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Splitterskyddad_EnhetsPlattform_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "BAE Systems AB公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "8bfa3096938f627b044236841f43a8b4",
+            "Name": "BAE Systems AB公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "开发装甲战斗车辆",
+            "KeyProducts": "SEP(瑞典装甲战斗平台)",
+            "MajorCustomers": "瑞典军方,英国Future Rapid Effect System项目",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "BAE Systems AB公司",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Splitterskyddad_EnhetsPlattform_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Kongsberg Devotek公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "5d9c3bd6f3a13526570711da8cf8d0ad",
+            "Name": "Kongsberg Devotek公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "齿轮和传动系统的研发",
+            "KeyProducts": "SEP齿轮和传动系统",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Splitterskyddad_EnhetsPlattform_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Patria AMV装甲车",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "b62d7807a46f2a71176ebb6b7bd363a9",
+            "Name": "Patria AMV装甲车",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "芬兰",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Splitterskyddad_EnhetsPlattform_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "SEP",
+        "predicate": "制造",
+        "object": "BAE Systems AB公司"
+      },
+      {
+        "subject": "BAE Systems AB公司",
+        "predicate": "制造",
+        "object": "SEP"
+      },
+      {
+        "subject": "BAE Systems AB公司",
+        "predicate": "外包",
+        "object": "Kongsberg Devotek公司"
+      },
+      {
+        "subject": "瑞典",
+        "predicate": "采购",
+        "object": "Patria AMV装甲车"
+      }
+    ]
+  }
+}

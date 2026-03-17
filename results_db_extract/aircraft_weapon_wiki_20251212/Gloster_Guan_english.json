@@ -1,0 +1,124 @@
+{
+  "dealStatus": 1,
+  "task_id": "6a953d4e-c6b8-4531-86a5-0ae8728b8293",
+  "text_id": "Gloster_Guan_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "格洛斯特关",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "946a1d2027c589dca31a78a8c094ee48",
+            "Name": "格洛斯特关",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "实验性战斗机",
+              "国籍": "英国",
+              "制造商": "格洛斯特飞机公司",
+              "设计师": "亨利福兰德",
+              "主要使用者": "英国皇家航空研究院",
+              "生产数量": "2架",
+              "首飞时间": "1926年6月",
+              "设计目的": "用于测试配备增压发动机的战斗机在高空下的性能",
+              "发动机": "使用纳皮尔莱昂12缸发动机(型号为Lion IV或Lion VI)",
+              "增压系统": "发动机的增压器安装在机头部位(类似现代的涡轮增压器),排气系统较为复杂且暴露在外",
+              "空气动力学设计": "采用单翼布局,上翼较厚下翼较薄,以降低高速飞行时的阻力并保证低速起飞时的升力",
+              "起落架": "采用固定式起落架",
+              "问题与结局": "由于增压系统存在持续性问题(如涡轮增压器故障等),第三架飞机的制造计划被取消,整个研发项目也随之终止",
+              "名称来源": "Guan这一名称源自鸟类学在热带美洲生活的某些雉科鸟类",
+              "长度": "6.7米",
+              "翼展": "9.69米",
+              "高度": "3.29米",
+              "翼面积": "27.68平方米",
+              "空重": "1,348千克",
+              "总重": "1,725千克",
+              "最大速度": "175英里/小时(280公里/小时,海拔15,000英尺)",
+              "实用升限": "31,000英尺(9,450米)",
+              "爬升率": "每分钟1,600英尺(8米/秒)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Gloster_Guan_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "纳皮尔莱昂",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "304b3ab0d8a48ac3d34727124b6502a5",
+            "Name": "纳皮尔莱昂",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "Lion IV或Lion VI",
+              "输出功率": "Lion VI发动机未配备变速箱,输出功率为525马力(475千瓦);Lion IV发动机通过齿轮传动,输出功率为450马力(335千瓦)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Gloster_Guan_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "格洛斯特飞机公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "dd28d9b13225df4cc103f4efa96a0b13",
+            "Name": "格洛斯特飞机公司",
+            "Country": "英国",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "格洛斯特关",
+            "MajorCustomers": "英国皇家航空研究院",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "格洛斯特飞机公司",
+              "数据来源": "aircraft_weapon_wiki_20251212/Gloster_Guan_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "格洛斯特关",
+        "predicate": "制造",
+        "object": "格洛斯特飞机公司"
+      },
+      {
+        "subject": "格洛斯特关",
+        "predicate": "使用",
+        "object": "纳皮尔莱昂"
+      },
+      {
+        "subject": "格洛斯特关",
+        "predicate": "驻扎",
+        "object": "英国皇家航空研究院"
+      }
+    ]
+  }
+}

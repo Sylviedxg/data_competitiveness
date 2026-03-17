@@ -1,0 +1,82 @@
+{
+  "dealStatus": 1,
+  "task_id": "e53ec56b-c300-4dcd-83f8-5e2d85634b89",
+  "text_id": "FM-90_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "HQ-7",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "67b5e29ee658985275eb43350fbd49ec",
+            "Name": "HQ-7",
+            "c_name": "",
+            "e_name": "",
+            "category": "地对空导弹",
+            "origin_country": "中华人民共和国",
+            "manufacturer": "长风机电技术设计研究院",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "使用单位": "孟加拉空军",
+              "数据来源": "weapon_other_wiki_20251214/FM-90_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "长风机电技术设计研究院",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "620bcc24577c41b7d9ad06bfddca2a44",
+            "Name": "长风机电技术设计研究院",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "导弹研发",
+            "KeyProducts": "HQ-7地对空导弹",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/FM-90_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "孟加拉空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "d1aeb9a7e65b929b2af92f5b65cb9d39",
+            "Name": "孟加拉空军",
+            "ServiceBranch": "空军",
+            "Country": "孟加拉",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/FM-90_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "HQ-7",
+        "predicate": "制造",
+        "object": "长风机电技术设计研究院"
+      },
+      {
+        "subject": "HQ-7",
+        "predicate": "使用",
+        "object": "孟加拉空军"
+      }
+    ]
+  },
+  "error_msg": ""
+}

@@ -1,0 +1,95 @@
+{
+  "dealStatus": 1,
+  "task_id": "7b98aee5-7c7d-4335-b9fc-88db5350ba1c",
+  "text_id": "根据各分机的不同组合可配装成不同",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Marconi 40 Series",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "ef0b5620903e457ed1980a7d0c4c8cfa",
+            "Name": "Marconi 40 Series",
+            "Model": "40系列",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "E/F波段",
+            "Range": "360公里(MTI1反地杂波) 180公里(MTI2反箔片、 反地杂波)",
+            "Altitude": "30500米",
+            "Diameter": "12.2×4.67米",
+            "Azimuth": "方位 360°",
+            "Elevation": "",
+            "RangeAccuracy": "100米",
+            "AzimuthAccuracy": "0.2°",
+            "PeakPower": "2 × 3 兆瓦(两部分集工作)",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "1965年",
+            "Status": "仍在使用",
+            "image_url": "",
+            "ExtendInfo": {
+              "天线增益": "44.5分贝",
+              "波束数目": "12 个",
+              "波束宽度": "水平 0.62° 垂直 1.25°",
+              "极化形式": "线/园",
+              "副瓣电平": "-27分贝",
+              "接收机": "70分贝",
+              "抗干扰措施": "多波束、园极化、宽带频率分集、脉冲压缩、特殊ECCM接收机和数字MTI、脉间跳频、脉宽识别、重复频率识别、视频积累、恒虚警处理",
+              "环境条件温度": "-10° ~ 50°",
+              "风荷": "80节(工作) 120节(不破坏)",
+              "重复频率": "323 赫(非 MTI) 233赫(短脉冲 MTI 1) 182赫(长脉冲 MTI 2)",
+              "脉冲宽度": "10微秒(线性调频) 0.5微秒(压缩后)",
+              "发射机速调管放大器": "两部分集工作",
+              "馈电方式": "偏 焦 前 馈",
+              "馈源形式": "12个喇叭堆积",
+              "天线型式": "双曲抛物面",
+              "研制单位": "英国马可尼雷达公司",
+              "支持敌我识别": "可配用敌我识别系统",
+              "数据来源": "世界地面雷达手册/Marconi 40 Series"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国马可尼雷达公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "f2b5a7cfcad8febc315d82db6d875d16",
+            "Name": "英国马可尼雷达公司",
+            "Country": "英国",
+            "FoundedYear": "",
+            "BusinessScope": "雷达研制",
+            "KeyProducts": "Marconi 40 Series",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "世界地面雷达手册/Marconi 40 Series"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Marconi 40 Series",
+        "predicate": "制造",
+        "object": "英国马可尼雷达公司"
+      },
+      {
+        "subject": "Marconi 40 Series",
+        "predicate": "支援",
+        "object": "敌我识别系统"
+      }
+    ]
+  }
+}

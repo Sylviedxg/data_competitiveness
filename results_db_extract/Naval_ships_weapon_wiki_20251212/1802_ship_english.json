@@ -1,0 +1,123 @@
+{
+  "dealStatus": 1,
+  "task_id": "982c821f-fc56-4389-af0d-1c098304dafd",
+  "text_id": "1802_ship_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Olive",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "5bb078f14e6eb0c3e187f044beadb7fe",
+            "Name": "Olive",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "建造者": "J. Gilmour Company(加尔各答)",
+              "下水时间": "1802年5月5日",
+              "命运": "1806年6月被法国海军俘获",
+              "获取方式": "1806年通过俘获获得",
+              "退役时间": "1807年3月",
+              "排水量": "600吨(空载)/ 900吨(满载)",
+              "载重量": "400吨",
+              "服役地": "毛里求斯岛",
+              "重新回到英国": "1811年的爪哇入侵行动中作为运输舰使用",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/1802_ship_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Smillante",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "03496b75c2e8d3b09f8f088b75c4d4e6",
+            "Name": "Smillante",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "护卫舰",
+              "服役经历": "在巡航期间捕获多艘船只之一",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/1802_ship_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Olive",
+        "predicate": "被俘获",
+        "object": "Smillante"
+      },
+      {
+        "subject": "Olive",
+        "predicate": "位于",
+        "object": "毛里求斯岛"
+      },
+      {
+        "subject": "Olive",
+        "predicate": "退役",
+        "object": "1807年3月"
+      },
+      {
+        "subject": "Smillante",
+        "predicate": "俘获",
+        "object": "Olive"
+      }
+    ]
+  }
+}

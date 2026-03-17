@@ -1,0 +1,208 @@
+{
+  "dealStatus": 1,
+  "task_id": "ca5e40e8-ddff-417c-9540-29b99f20f240",
+  "text_id": "Unmanned Carrier Aviation",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "MQ25",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "aff39bd74595129f2546dfc7f2937496",
+            "Name": "MQ25",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "主要功能": "空中加油",
+              "制造商": "波音公司",
+              "动力系统": "洛尔斯罗伊斯AE3700N发动机",
+              "长度": "51.0英尺",
+              "翼展(展开状态)": "75.0英尺",
+              "翼展(折叠状态)": "31.3英尺",
+              "高度(展开状态)": "9.8英尺",
+              "高度(折叠状态)": "15.7英尺",
+              "数据来源": "weapon_equipment_navair_20251210/Unmanned Carrier Aviation"
+            }
+          }
+        ]
+      },
+      {
+        "name": "无人舰载航空任务控制系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "5c005005ea3f3f0b186b0ccadd5eea2a",
+            "Name": "无人舰载航空任务控制系统",
+            "c_name": "",
+            "e_name": "Unmanned Carrier Aviation Mission Control System",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "简称": "UMCS",
+              "研发管理单位": "美国海军",
+              "组成部分": "MD5E地面控制站",
+              "配套系统": "多域作战系统(MDCX)",
+              "配套硬件设备": "美国海军自行设计",
+              "数据来源": "weapon_equipment_navair_20251210/Unmanned Carrier Aviation"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MD5E地面控制站",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "4aeac93403b16c1c7664b0e6b2b84a0b",
+            "Name": "MD5E地面控制站",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属系统": "无人舰载航空任务控制系统(UMCS)",
+              "研发单位": "美国海军",
+              "数据来源": "weapon_equipment_navair_20251210/Unmanned Carrier Aviation"
+            }
+          }
+        ]
+      },
+      {
+        "name": "多域作战系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "4f9b735a2d9c9a6dde80a722d323d69a",
+            "Name": "多域作战系统",
+            "c_name": "",
+            "e_name": "Multi-Domain Combat System",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "简称": "MDCX",
+              "研发单位": "洛克希德马丁公司",
+              "数据来源": "weapon_equipment_navair_20251210/Unmanned Carrier Aviation"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波音公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "71ff39807716e40f2d29fd0f003b31cf",
+            "Name": "波音公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "航空器制造",
+            "KeyProducts": "MQ25无人机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "波音公司",
+              "数据来源": "weapon_equipment_navair_20251210/Unmanned Carrier Aviation"
+            }
+          }
+        ]
+      },
+      {
+        "name": "洛克希德马丁公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "05d7197750a894516376d62afc255eeb",
+            "Name": "洛克希德马丁公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "国防系统与技术",
+            "KeyProducts": "多域作战系统(MDCX)",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_equipment_navair_20251210/Unmanned Carrier Aviation"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "0447ee875517d938a2485bd091c76fb5",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_equipment_navair_20251210/Unmanned Carrier Aviation"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "MQ25",
+        "predicate": "制造",
+        "object": "波音公司"
+      },
+      {
+        "subject": "无人舰载航空任务控制系统",
+        "predicate": "包含",
+        "object": "MD5E地面控制站"
+      },
+      {
+        "subject": "MD5E地面控制站",
+        "predicate": "包含",
+        "object": "多域作战系统"
+      },
+      {
+        "subject": "无人舰载航空任务控制系统",
+        "predicate": "研发管理",
+        "object": "美国海军"
+      },
+      {
+        "subject": "多域作战系统",
+        "predicate": "制造",
+        "object": "洛克希德马丁公司"
+      },
+      {
+        "subject": "美国海军",
+        "predicate": "驻扎",
+        "object": "MQ25"
+      }
+    ]
+  }
+}

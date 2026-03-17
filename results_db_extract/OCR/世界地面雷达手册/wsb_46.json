@@ -1,0 +1,171 @@
+{
+  "dealStatus": 1,
+  "task_id": "ba416645-a1a1-44dc-ba50-d7a567f98131",
+  "text_id": "未识别型号_46",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "奥尔里",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "d870d33300c6bf1797bfc38cdcabde67",
+            "Name": "奥尔里",
+            "acquire_time": "",
+            "icao": "",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "",
+            "apttype_name": "",
+            "country_code": "",
+            "country_name": "",
+            "state": "",
+            "city": "",
+            "full_name": "",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "",
+            "taf_elevation_m": "",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "airport_use": "",
+            "runways_count": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "奥尔里和布热机场",
+              "数据来源": "世界地面雷达手册/wsb_46"
+            }
+          }
+        ]
+      },
+      {
+        "name": "机场监视雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "cecc415fea697a27529b76e1c593f6f1",
+            "Name": "机场监视雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "2 兆瓦",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "https：//pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl//3ed6ae10-5ba2-4592-8f15-efe5c9562893/markdown_7/imgs/img_in_image_box_96_162_441_434.jpg?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2025-11-20T07%3A28%3A35Z%2F-1%2F%2F5225a7b06944c6c56e8a7292ca445cda5889eed4478ac4669c3701fda22fece8",
+            "ExtendInfo": {
+              "工作频率": "1000~2000 兆赫",
+              "重复频率": "250、400、700赫",
+              "脉冲宽度": "1.5、2.5、4 微秒",
+              "天线型式": "双曲抛物面",
+              "天线增益": "34分贝",
+              "极化形式": "水平、园",
+              "天线转速": "3、6转/分",
+              "接收机噪声系数": "<8分贝",
+              "中频": "30兆赫",
+              "抗干扰": "备有消除地物杂波与鸟云回措施",
+              "数据来源": "世界地面雷达手册/wsb_46"
+            }
+          }
+        ]
+      },
+      {
+        "name": "法国汤姆逊—CSF公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "b9787be1e296782ce8d25ced31241283",
+            "Name": "法国汤姆逊—CSF公司",
+            "Country": "法国",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "机场监视雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "世界地面雷达手册/wsb_46"
+            }
+          }
+        ]
+      },
+      {
+        "name": "布热机场",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "49861129eef3932a3abc1ef619f5d50b",
+            "Name": "布热机场",
+            "acquire_time": "",
+            "icao": "",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "",
+            "apttype_name": "",
+            "country_code": "",
+            "country_name": "",
+            "state": "",
+            "city": "",
+            "full_name": "",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "",
+            "taf_elevation_m": "",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "airport_use": "",
+            "runways_count": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "奥尔里和布热机场",
+              "数据来源": "世界地面雷达手册/wsb_46"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "机场监视雷达",
+        "predicate": "驻扎",
+        "object": "奥尔里"
+      },
+      {
+        "subject": "机场监视雷达",
+        "predicate": "驻扎",
+        "object": "布热机场"
+      },
+      {
+        "subject": "机场监视雷达",
+        "predicate": "制造",
+        "object": "法国汤姆逊—CSF公司"
+      }
+    ]
+  }
+}

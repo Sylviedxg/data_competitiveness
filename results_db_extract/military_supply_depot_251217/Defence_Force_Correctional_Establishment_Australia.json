@@ -1,0 +1,147 @@
+{
+  "dealStatus": 1,
+  "task_id": "e974f649-4a9d-469c-8f93-99fd40cfdd07",
+  "text_id": "Defence_Force_Correctional_Establishment_Australia",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "霍尔斯沃西军营",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "936f07f493f72b78f03d4b2b86248f00",
+            "Name": "霍尔斯沃西军营",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "悉尼市",
+              "描述": "位于澳大利亚新南威尔士州，是澳大利亚国防军惩教机构的所在地",
+              "数据来源": "military_supply_depot_251217/Defence_Force_Correctional_Establishment_Australia"
+            }
+          }
+        ]
+      },
+      {
+        "name": "国防警察训练中心",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "deffd30592eefa101d1b1f7a20e0662c",
+            "Name": "国防警察训练中心",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "澳大利亚国防军",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "负责管理霍尔斯沃西军营的惩教机构",
+              "数据来源": "military_supply_depot_251217/Defence_Force_Correctional_Establishment_Australia"
+            }
+          }
+        ]
+      },
+      {
+        "name": "澳大利亚国防军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "50a5b6828cb51a2e7112189d084aa04f",
+            "Name": "澳大利亚国防军",
+            "ServiceBranch": "陆军、海军、空军",
+            "Country": "澳大利亚",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Defence_Force_Correctional_Establishment_Australia"
+            }
+          }
+        ]
+      },
+      {
+        "name": "澳大利亚国防军惩教机构",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "a0d9e12896e3fb5ff0ec926bd2b71d81",
+            "Name": "澳大利亚国防军惩教机构",
+            "Location": "霍尔斯沃西军营",
+            "Description": "澳大利亚国防军拘留体系的最高层级，用于关押违反军事法规或法律的国防军人员",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "运营者": "国防警察训练中心",
+              "容纳人数": "最多22人",
+              "成立时间": "1989年1月17日",
+              "管理机构": "国防警察训练中心",
+              "隶属": "澳大利亚国防军",
+              "开放状态": "对外公开",
+              "数据来源": "military_supply_depot_251217/Defence_Force_Correctional_Establishment_Australia"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "澳大利亚国防军惩教机构",
+        "predicate": "位于",
+        "object": "霍尔斯沃西军营"
+      },
+      {
+        "subject": "澳大利亚国防军惩教机构",
+        "predicate": "隶属",
+        "object": "澳大利亚国防军"
+      },
+      {
+        "subject": "澳大利亚国防军惩教机构",
+        "predicate": "运营者",
+        "object": "国防警察训练中心"
+      },
+      {
+        "subject": "国防警察训练中心",
+        "predicate": "隶属",
+        "object": "澳大利亚国防军"
+      },
+      {
+        "subject": "纽芬兰犬",
+        "predicate": "使用",
+        "object": "澳大利亚国防军惩教机构"
+      }
+    ]
+  }
+}

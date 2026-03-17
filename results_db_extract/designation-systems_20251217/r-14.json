@@ -1,0 +1,145 @@
+{
+  "dealStatus": 1,
+  "task_id": "4c1aee0c-291e-499f-b6f0-1ceefe6c1151",
+  "text_id": "r-14",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AGR14 ZAP 火箭",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "3b2e643d4d2f40a3942262ca34ebde2d",
+            "Name": "AGR14 ZAP 火箭",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "马丁玛丽埃塔公司",
+            "length": "2.68米(8英尺9.5英寸)",
+            "weight": "77千克(170磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "翼展": "33厘米(13英寸)",
+              "直径": "15.2厘米(6.0英寸)",
+              "飞行速度": "3马赫",
+              "推进系统": "Thiokol MK 67固体火箭发动机",
+              "弹头类型": "反人员箭弹或刺针式弹头",
+              "更新日期": "2002年3月16日",
+              "数据来源": "designation-systems_20251217/r-14"
+            }
+          }
+        ]
+      },
+      {
+        "name": "马丁玛丽埃塔公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "065c51b43615c8b003394498216bf311",
+            "Name": "马丁玛丽埃塔公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "武器装备研发与制造",
+            "KeyProducts": "AGR14 ZAP 火箭",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/r-14"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Thiokol公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "5c74bf5c38415393b62f244016818d0f",
+            "Name": "Thiokol公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "固体推进剂发动机制造",
+            "KeyProducts": "Thiokol MK 67固体火箭发动机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/r-14"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "fd8febf74e36943ffe5249117550959c",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/r-14"
+            }
+          }
+        ]
+      },
+      {
+        "name": "A-4天鹰战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "815002af0c0d23475966c9c21b059f62",
+            "Name": "A-4天鹰战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "美国",
+              "数据来源": "designation-systems_20251217/r-14"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "美国海军",
+        "predicate": "提出",
+        "object": "HART(高速战术航空火箭)项目"
+      },
+      {
+        "subject": "马丁玛丽埃塔公司",
+        "predicate": "制造",
+        "object": "AGR14 ZAP 火箭"
+      },
+      {
+        "subject": "AGR14 ZAP 火箭",
+        "predicate": "使用",
+        "object": "Thiokol MK 67固体火箭发动机"
+      },
+      {
+        "subject": "AGR14 ZAP 火箭",
+        "predicate": "使用",
+        "object": "A-4天鹰战斗机"
+      }
+    ]
+  }
+}

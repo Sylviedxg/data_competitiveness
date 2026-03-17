@@ -1,0 +1,102 @@
+{
+  "dealStatus": 1,
+  "task_id": "74542bd3-8552-4e48-b699-38d60911316a",
+  "text_id": "Gourdou-Leseurre_GL-832_HY_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "GL832 HY",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "ac112e2c289f9d09ccb67217581b1e8e",
+            "Name": "GL832 HY",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "舰载侦察浮筒飞机",
+              "制造商": "GourdouLeseurre",
+              "主要用户": "法国海军",
+              "生产数量": "22架",
+              "机体结构": "金属结构,单翼设计,机翼采用织物覆盖材料",
+              "起落装置": "配备双浮筒",
+              "飞行性能": "最大速度196公里/小时(122英里/小时),航程590公里,升限5,000米",
+              "武器系统": "配备1挺7.7毫米Vickers机枪(可灵活安装)",
+              "操作单位": "法国海军",
+              "数据来源": "aircraft_weapon_wiki_20251212/Gourdou-Leseurre_GL-832_HY_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "法国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "f57518fef02d80b632ecc1d0a66681cf",
+            "Name": "法国海军",
+            "ServiceBranch": "海军",
+            "Country": "法国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Gourdou-Leseurre_GL-832_HY_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "GourdouLeseurre",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "75898c82a39a78a324f771322ec73da8",
+            "Name": "GourdouLeseurre",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "GL832 HY",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Gourdou-Leseurre_GL-832_HY_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "GL832 HY",
+        "predicate": "制造",
+        "object": "GourdouLeseurre"
+      },
+      {
+        "subject": "GL832 HY",
+        "predicate": "驻扎",
+        "object": "法国海军"
+      },
+      {
+        "subject": "法国海军",
+        "predicate": "使用",
+        "object": "GL832 HY"
+      }
+    ]
+  }
+}

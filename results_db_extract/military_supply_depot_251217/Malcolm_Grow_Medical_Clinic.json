@@ -1,0 +1,112 @@
+{
+  "dealStatus": 1,
+  "task_id": "c3a62b0d-cae6-41d4-bb46-6b7b43e02685",
+  "text_id": "Malcolm_Grow_Medical_Clinic",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "美国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "7117eba4bd9f210670f17b4ff9f72123",
+            "Name": "美国空军",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Malcolm_Grow_Medical_Clinic"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第11医疗组",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "312618157dee8058a9668356f822e47f",
+            "Name": "第11医疗组",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Malcolm_Grow_Medical_Clinic"
+            }
+          }
+        ]
+      },
+      {
+        "name": "安德鲁斯联合基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "e7a5420b587a22249edc246beac7d2bf",
+            "Name": "安德鲁斯联合基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "安德鲁斯联合基地,马里兰州,美国",
+              "数据来源": "military_supply_depot_251217/Malcolm_Grow_Medical_Clinic"
+            }
+          }
+        ]
+      },
+      {
+        "name": "马尔科姆格罗医疗中心",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "e034b86e9d3bbe9e44330203ad7f87ff",
+            "Name": "马尔科姆格罗医疗中心",
+            "Location": "安德鲁斯联合基地,马里兰州,美国",
+            "Description": "该医院成立于1958年,后于1962年更名为马尔科姆格罗医疗中心(Malcolm Grow Medical Center)",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Malcolm_Grow_Medical_Clinic"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "马尔科姆格罗医疗中心",
+        "predicate": "位于",
+        "object": "安德鲁斯联合基地"
+      },
+      {
+        "subject": "马尔科姆格罗医疗中心",
+        "predicate": "隶属",
+        "object": "美国空军"
+      },
+      {
+        "subject": "第11医疗组",
+        "predicate": "运营",
+        "object": "马尔科姆格罗医疗中心"
+      }
+    ]
+  }
+}

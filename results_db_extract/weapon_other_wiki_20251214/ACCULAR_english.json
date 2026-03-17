@@ -1,0 +1,152 @@
+{
+  "dealStatus": 1,
+  "task_id": "eafbfc50-cad7-439e-a49f-5efd2e468d90",
+  "text_id": "ACCULAR_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AccuLAR160",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "28bf3cc93dc9d81c36378c35fd22844f",
+            "Name": "AccuLAR160",
+            "c_name": "",
+            "e_name": "",
+            "category": "火箭炮弹",
+            "origin_country": "以色列",
+            "manufacturer": "以色列军事工业公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "口径": "122毫米(4.86英寸)",
+              "最大射程": "40公里",
+              "制导方式": "全球导航卫星系统(GNSS)与惯性导航系统(INS)结合使用",
+              "弹头特点": "具有较高的穿透力或可控破片效果",
+              "射击精度": "10米圆概率误差(CEP)",
+              "发射系统": "LYNX(MRL)发射系统或其他多种发射装置",
+              "改进版本": "AccuLAR160(制导型), AccuLAR122",
+              "数据来源": "weapon_other_wiki_20251214/ACCULAR_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AccuLAR122",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "acc16d8775c157f60b3fd11e798d95c5",
+            "Name": "AccuLAR122",
+            "c_name": "",
+            "e_name": "",
+            "category": "火箭炮弹",
+            "origin_country": "以色列",
+            "manufacturer": "以色列军事工业公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "最大射程": "35公里",
+              "射击精度": "10米圆概率误差(CEP)",
+              "服役代号": "Romach",
+              "发射系统": "M270多管火箭炮(MLRS)系统",
+              "每分钟发射数量": "18枚",
+              "数据来源": "weapon_other_wiki_20251214/ACCULAR_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "以色列军事工业公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "b44847f21d4c76d7dfe6b0b538ae7321",
+            "Name": "以色列军事工业公司",
+            "Country": "以色列",
+            "FoundedYear": "",
+            "BusinessScope": "武器装备研发与生产",
+            "KeyProducts": "AccuLAR160, AccuLAR122, LYNX(MRL)发射系统",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/ACCULAR_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "以色列国防军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "497a4feced979954044c0d51235ce1ea",
+            "Name": "以色列国防军",
+            "ServiceBranch": "陆军",
+            "Country": "以色列",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/ACCULAR_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "M270多管火箭炮(MLRS)系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "261862bcad375ed7f2128f7a6716c7d5",
+            "Name": "M270多管火箭炮(MLRS)系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "多管火箭炮系统",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "使用单位": "以色列国防军",
+              "发射弹种": "AccuLAR122",
+              "数据来源": "weapon_other_wiki_20251214/ACCULAR_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AccuLAR160",
+        "predicate": "制造",
+        "object": "以色列军事工业公司"
+      },
+      {
+        "subject": "AccuLAR160",
+        "predicate": "使用",
+        "object": "以色列国防军"
+      },
+      {
+        "subject": "AccuLAR122",
+        "predicate": "制造",
+        "object": "以色列军事工业公司"
+      },
+      {
+        "subject": "AccuLAR122",
+        "predicate": "使用",
+        "object": "以色列国防军"
+      },
+      {
+        "subject": "AccuLAR122",
+        "predicate": "发射",
+        "object": "M270多管火箭炮(MLRS)系统"
+      }
+    ]
+  },
+  "error_msg": ""
+}

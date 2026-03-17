@@ -1,0 +1,113 @@
+{
+  "dealStatus": 1,
+  "task_id": "7d32f224-db6a-413b-b000-7f7ea53111bf",
+  "text_id": "karte060_Type_706",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "706型雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "b18d5fc523b20fd49f239bafecf9cb8e",
+            "Name": "706型雷达",
+            "Model": "706",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "C波段",
+            "Range": "40公里",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "3度",
+            "Elevation": "",
+            "RangeAccuracy": "500米",
+            "AzimuthAccuracy": "",
+            "PeakPower": "60千瓦",
+            "AveragePower": "",
+            "RPM": "27分钟/圈",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "picimg11806001s.jpg",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte060_Type_706"
+            }
+          }
+        ]
+      },
+      {
+        "name": "706 IBIS型雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "b4c9fae4d9d59f4c2a34b000c546d316",
+            "Name": "706 IBIS型雷达",
+            "Model": "706 IBIS",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "C波段(IEEE命名方式)或G波段(北约命名方式)",
+            "Range": "40公里",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "3度",
+            "Elevation": "",
+            "RangeAccuracy": "500米",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "27分钟/圈",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "logosNorincoLogo.png",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte060_Type_706"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Norinco公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "b7a7f6f6f948a7610465c05e0a9f81fa",
+            "Name": "Norinco公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "logosNorincoLogo.png",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte060_Type_706"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "706 IBIS型雷达",
+        "predicate": "隶属",
+        "object": "706型雷达"
+      },
+      {
+        "subject": "706 IBIS型雷达",
+        "predicate": "制造",
+        "object": "Norinco公司"
+      }
+    ]
+  }
+}

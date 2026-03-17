@@ -1,0 +1,185 @@
+{
+  "dealStatus": 1,
+  "task_id": "49c0056d-3280-4420-9c22-1d452e259b7a",
+  "text_id": "m-91",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AQM91A",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "263114174b392808a8a525ddff95c835",
+            "Name": "AQM91A",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "Teledyne Ryan公司",
+            "length": "10.4米(34英尺)",
+            "weight": "2,375公斤(5,245磅)",
+            "image_url": "美国空军博物馆",
+            "ExtendInfo": {
+              "最大飞行高度": "23,700米(78,000英尺)",
+              "续航里程": "3,700公里(2,000海里)",
+              "飞行时间": "约4.5小时",
+              "推进系统": "通用电气J97GE100涡轮喷气发动机(推力23.4千牛顿)",
+              "更新日期": "2002年10月11日",
+              "数据来源": "designation-systems_20251217/m-91"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Teledyne Ryan公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "65e69280878c9b6a15e355ce8abd7491",
+            "Name": "Teledyne Ryan公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "无人机研发与制造",
+            "KeyProducts": "AQM91A",
+            "MajorCustomers": "美国空军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-91"
+            }
+          }
+        ]
+      },
+      {
+        "name": "通用电气",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "5c2a8409d7e9a43de8d94a4839eb3507",
+            "Name": "通用电气",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "航空发动机制造",
+            "KeyProducts": "J97涡轮喷气发动机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-91"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DC130E运输机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "08b19630989914f3d1421d84b1a6d9a1",
+            "Name": "DC130E运输机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "运输机",
+            "country_code": "",
+            "country_name": "美国",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "美国",
+              "数据来源": "designation-systems_20251217/m-91"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MidAir Retrieval System(MARS)",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "deea0f782d519a7c6bb626d9faf720ff",
+            "Name": "MidAir Retrieval System(MARS)",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-91"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Itek KA80A全景相机",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "89f2a91d5022c3c9f4312a2138b21a11",
+            "Name": "Itek KA80A全景相机",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Itek公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-91"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AQM91A",
+        "predicate": "制造",
+        "object": "Teledyne Ryan公司"
+      },
+      {
+        "subject": "AQM91A",
+        "predicate": "使用",
+        "object": "通用电气J97GE100涡轮喷气发动机"
+      },
+      {
+        "subject": "AQM91A",
+        "predicate": "使用",
+        "object": "Itek KA80A全景相机"
+      },
+      {
+        "subject": "AQM91A",
+        "predicate": "起飞",
+        "object": "DC130E运输机"
+      },
+      {
+        "subject": "AQM91A",
+        "predicate": "回收",
+        "object": "MidAir Retrieval System(MARS)"
+      },
+      {
+        "subject": "Teledyne Ryan公司",
+        "predicate": "制造",
+        "object": "AQM91A"
+      },
+      {
+        "subject": "通用电气",
+        "predicate": "制造",
+        "object": "J97涡轮喷气发动机"
+      }
+    ]
+  }
+}

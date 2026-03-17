@@ -1,0 +1,132 @@
+{
+  "dealStatus": 1,
+  "task_id": "3a378566-e002-4c40-a0da-b77cf150aabb",
+  "text_id": "Boeing_Model_42_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "波音42型飞机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "eefd889c309ca6857da0a3d97bbaffa3",
+            "Name": "波音42型飞机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "观测机",
+              "国籍": "美国",
+              "制造商": "波音公司",
+              "生产数量": "3架",
+              "首飞时间": "1925年2月6日",
+              "研发基础": "基于Airco DH.4飞机进行改进",
+              "设计特点": "更换为波音公司设计的尾翼，采用锥形机翼结构，三脚式起落架",
+              "试飞情况": "所有三架原型机均被送往麦克库克机场，并于1925年2月6日完成首飞",
+              "技术参数": "以XCO7A型号为例",
+              "机组人员": "2人",
+              "长度": "29英尺2英寸(8.89米)",
+              "翼展": "45英尺0英寸(13.7米)",
+              "高度": "10英尺8英寸(3.25米)",
+              "翼面积": "440平方英尺(40.9平方米)",
+              "空重": "3,107磅(1,409千克)",
+              "总重": "4,665磅(2,116千克)",
+              "动力系统": "1台Liberty L12A发动机，输出功率420马力(310千瓦)",
+              "性能指标": "最大速度112英里/小时(180公里/小时)，巡航速度110英里/小时(177公里/小时)，航程420英里(676公里)，实用升限13,050英尺(3,977米)",
+              "武器配置": "4挺0.30口径机枪",
+              "备注": "部分技术数据来源于Bowers(1966年出版的相关书籍，第60页)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Boeing_Model_42_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "麦克库克机场",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "2e5f33c61978e5ce1fcac7032201bbca",
+            "Name": "麦克库克机场",
+            "acquire_time": "",
+            "icao": "",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "",
+            "apttype_name": "",
+            "country_code": "",
+            "country_name": "",
+            "state": "",
+            "city": "",
+            "full_name": "",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "",
+            "taf_elevation_m": "",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "airport_use": "",
+            "runways_count": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "位置": "被波音42型飞机原型机送往该机场",
+              "数据来源": "aircraft_weapon_wiki_20251212/Boeing_Model_42_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波音公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a92fd7a68800527bf33a79bb5beb2a5e",
+            "Name": "波音公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "波音公司",
+              "数据来源": "aircraft_weapon_wiki_20251212/Boeing_Model_42_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "波音42型飞机",
+        "predicate": "位于",
+        "object": "麦克库克机场"
+      },
+      {
+        "subject": "波音公司",
+        "predicate": "制造",
+        "object": "波音42型飞机"
+      }
+    ]
+  }
+}

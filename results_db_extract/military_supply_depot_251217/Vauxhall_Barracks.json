@@ -1,0 +1,95 @@
+{
+  "dealStatus": 1,
+  "task_id": "68243502-7f04-4e3c-9419-9c1954845acd",
+  "text_id": "Vauxhall_Barracks",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "沃克斯豪尔兵营",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "f8fe7bb8884f1a57b410b43acb28117b",
+            "Name": "沃克斯豪尔兵营",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "英国牛津郡",
+              "历史沿革": "该兵营建于20世纪10年代,最初是为战争办公室(War Office)建造的,用于储存来自伍利奇兵工厂(Royal Arsenal)的爆炸物。第一次世界大战期间,约有1,900名士兵驻扎于此;第二次世界大战期间,皇家伯克郡团(Royal Berkshire Regiment)的部分部队也驻扎在该兵营。1964年,爆炸物储存设施被迁至其他地点,原址上建成了迪德科特发电站(Didcot Power Station),但兵营本身得以保留。自1982年起,这里成为第11爆炸物处理与搜寻团(11th Explosive Ordnance Disposal and Search Regiment RLC)的驻地。",
+              "驻扎单位": "皇家后勤军团(Royal Logistic Corps), 第11爆炸物处理与搜寻团(11th Explosive Ordnance Disposal and Search Regiment RLC)",
+              "未来规划": "2016年11月,英国国防部宣布该兵营将于2028年关闭,但这一计划后来被延长至2034年",
+              "数据来源": "military_supply_depot_251217/Vauxhall_Barracks"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第11爆炸物处理与搜寻团",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "616ccb1acf7787ba57ac9d5ced80342b",
+            "Name": "第11爆炸物处理与搜寻团",
+            "ServiceBranch": "",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "驻扎地": "沃克斯豪尔兵营",
+              "数据来源": "military_supply_depot_251217/Vauxhall_Barracks"
+            }
+          }
+        ]
+      },
+      {
+        "name": "皇家后勤军团",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "99519f9a97cc8321a38c170045b57607",
+            "Name": "皇家后勤军团",
+            "ServiceBranch": "",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "驻扎地": "沃克斯豪尔兵营",
+              "数据来源": "military_supply_depot_251217/Vauxhall_Barracks"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "第11爆炸物处理与搜寻团",
+        "predicate": "驻扎",
+        "object": "沃克斯豪尔兵营"
+      },
+      {
+        "subject": "皇家后勤军团",
+        "predicate": "驻扎",
+        "object": "沃克斯豪尔兵营"
+      }
+    ]
+  }
+}

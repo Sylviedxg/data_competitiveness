@@ -1,0 +1,196 @@
+{
+  "dealStatus": 1,
+  "task_id": "1e26ce74-943e-4ea2-a177-2ac511c2976d",
+  "text_id": "Airbus_Helicopters_VSR700_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "VSR700",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "1dbc03a6746357e45d5d6b68c6782f71",
+            "Name": "VSR700",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "空中客车直升机公司(Airbus Helicopters,前身为欧罗科pter)",
+            "length": "6.2米",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "国籍": "法国",
+              "载重能力": "100公斤",
+              "宽度": "1.24米",
+              "高度": "2.28米",
+              "最大起飞重量": "700公斤",
+              "燃油容量": "185升",
+              "动力系统": "1台Thielert Centurion 2.0柴油发动机(功率116千瓦/155马力)",
+              "旋翼直径": "7.2米",
+              "巡航速度": "220公里/小时",
+              "续航时间": "10小时;或从舰船上起飞后可飞行8小时(航程185公里/115英里)",
+              "升限": "6,000米",
+              "数据来源": "aircraft_weapon_wiki_20251212/Airbus_Helicopters_VSR700_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Mistral级两栖攻击舰",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "f987a9789cd7d5485bb7d892a7363cc8",
+            "Name": "Mistral级两栖攻击舰",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "VSR700被设计用于从 Mistral级两栖攻击舰及护卫舰上执行任务",
+              "数据来源": "aircraft_weapon_wiki_20251212/Airbus_Helicopters_VSR700_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "空中客车直升机公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "6d262bc64fb8d7976b9f55afade6de34",
+            "Name": "空中客车直升机公司",
+            "Country": "法国",
+            "FoundedYear": "",
+            "BusinessScope": "直升机研发与制造",
+            "KeyProducts": "VSR700无人机",
+            "MajorCustomers": "法国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Airbus_Helicopters_VSR700_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "法国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "9c6c1271cae869f545406cecee59aad5",
+            "Name": "法国海军",
+            "ServiceBranch": "海军",
+            "Country": "法国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Airbus_Helicopters_VSR700_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Thales Sonoflash声纳浮标",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "afe892de868441dbd5357fdf5559475f",
+            "Name": "Thales Sonoflash声纳浮标",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Thales",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Airbus_Helicopters_VSR700_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "NH90 NFH直升机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "cbaec065e7a4578089c09ba8e596d44f",
+            "Name": "NH90 NFH直升机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "NH90 NFH直升机",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Airbus_Helicopters_VSR700_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "VSR700",
+        "predicate": "驻扎",
+        "object": "Mistral级两栖攻击舰"
+      },
+      {
+        "subject": "法国海军",
+        "predicate": "制造",
+        "object": "VSR700"
+      },
+      {
+        "subject": "法国海军",
+        "predicate": "采购",
+        "object": "VSR700"
+      },
+      {
+        "subject": "空中客车直升机公司",
+        "predicate": "制造",
+        "object": "VSR700"
+      },
+      {
+        "subject": "VSR700",
+        "predicate": "协同",
+        "object": "NH90 NFH直升机"
+      }
+    ]
+  }
+}

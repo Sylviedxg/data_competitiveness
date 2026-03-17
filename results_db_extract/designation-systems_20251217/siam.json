@@ -1,0 +1,87 @@
+{
+  "dealStatus": 1,
+  "task_id": "def89121-9430-4c99-9565-67b531d7a367",
+  "text_id": "siam",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "SIAM导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "679ef9322bfe06af166edc3bb0ced61f",
+            "Name": "SIAM导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "福特航空航天公司",
+            "length": "11.4厘米(4.5英寸)",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制导系统": "双模式(雷达/红外)",
+              "使用方式": "部署在敌方机场附近、保护本国舰船、潜艇搭载",
+              "数据来源": "designation-systems_20251217/siam"
+            }
+          }
+        ]
+      },
+      {
+        "name": "福特航空航天公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "1a78037c4700d291d4cf44092e4a044c",
+            "Name": "福特航空航天公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "导弹制造与测试",
+            "KeyProducts": "SIAM导弹",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/siam"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "e1b91d1f1656af708870645e7e5e3624",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/siam"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "福特航空航天公司",
+        "predicate": "制造",
+        "object": "SIAM导弹"
+      },
+      {
+        "subject": "美国国防高级研究计划局",
+        "predicate": "启动",
+        "object": "SIAM导弹"
+      },
+      {
+        "subject": "美国海军",
+        "predicate": "计划接收",
+        "object": "SIAM导弹"
+      }
+    ]
+  }
+}

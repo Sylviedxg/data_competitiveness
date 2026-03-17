@@ -1,0 +1,101 @@
+{
+  "dealStatus": 1,
+  "task_id": "92b3517a-a6d4-42ff-9aa6-aa9eb182baf3",
+  "text_id": "stingray",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Stingray",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "b46bd7ee4dab803d6db7c2e49fd54339",
+            "Name": "Stingray",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "Stingray",
+              "功能": "直接火力支援系统，用于干扰敌方光学探测设备，提高车辆生存率",
+              "部署情况": "海湾战争期间部署于沙特阿拉伯，但未实际投入使用",
+              "操作模式": "自动、半自动、手动",
+              "应用场景": "战场防护、侦察、撤退行动、进攻作战、防御作战",
+              "维护者": "[Robert Sherman]( c.htmld6a4a5beb3a4bbb7b896b0b7a5f8b9a4b1)",
+              "创建者": "John Pike",
+              "更新日期": "2000年2月22日",
+              "数据来源": "fas_20251202/stingray"
+            }
+          }
+        ]
+      },
+      {
+        "name": "布拉德利战斗车辆",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "ddc0a496de32bf0ae52695db7359234a",
+            "Name": "布拉德利战斗车辆",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "布拉德利战斗车辆",
+              "型号": "CFV/BFV",
+              "搭载系统": "Stingray战斗防护系统",
+              "数据来源": "fas_20251202/stingray"
+            }
+          }
+        ]
+      },
+      {
+        "name": "HMMWV",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "8c7ca9c0dab0a9b0736579e7e799d135",
+            "Name": "HMMWV",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "HMMWV",
+              "型号": "High-Mobility Medium Wheeled Vehicle",
+              "配置情况": "暂未纳入Stingray系统配置方案",
+              "数据来源": "fas_20251202/stingray"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Stingray",
+        "predicate": "使用",
+        "object": "布拉德利战斗车辆"
+      },
+      {
+        "subject": "Stingray",
+        "predicate": "驻扎",
+        "object": "沙特阿拉伯"
+      }
+    ]
+  }
+}

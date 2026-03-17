@@ -1,0 +1,128 @@
+{
+  "dealStatus": 1,
+  "task_id": "4f989832-c836-4baf-bc26-8b66d1ff0b65",
+  "text_id": "Pulse_Doppler",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "脉冲多普勒雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "a1034e36ae200ea51139d84b7248c938",
+            "Name": "脉冲多普勒雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "脉冲多普勒雷达",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "工作原理": "通过测量发射无线电脉冲与接收反射信号之间的时间差来计算目标距离；基于多普勒效应计算目标速度",
+              "应用领域": "军事、气象、医疗保健",
+              "发展历程": "20世纪50年代开始应用于气象雷达；20世纪60年代起在战斗机上广泛应用",
+              "信号处理技术": "脉冲压缩技术、移动目标指示技术(MTI)、多普勒频移计算、歧义消除机制",
+              "特殊技术要求": "使用中等频率的脉冲重复频率(约3 kHz至30 kHz)、复杂的信号处理算法、高相位稳定性、高动态范围接收机",
+              "天线类型": "机械式指向天线或主动式相控阵天线",
+              "扫描性能": "支持扇形波束技术、双模工作(脉冲多普勒模式与传统雷达模式)",
+              "探测能力": "向下射击(Lookdown-Shootdown)能力、杂波抑制能力(约60分贝)",
+              "动态范围": "与杂波可见度密切相关，动态范围最小值公式为：(载波功率 - 噪声功率 - 发射噪声) / (带宽 × 频率分辨率 × 滤波器尺寸 × 接收器动态范围)",
+              "目标检测距离公式": "R = (P_t × G_t × A_r × sigma) / (sqrt(2 × k_B × T × B × N × D))",
+              "多普勒频率计算公式": "多普勒频率 = (2 × 发射频率 × 径向速度) / 光速",
+              "脉冲重复频率(PRF)": "1,500至15,000赫兹",
+              "脉冲形状": "平滑边缘设计，减少振铃现象",
+              "相位调节元件稳定时间": "至少50纳秒",
+              "杂波可见度": "最小目标信号功率与背景杂波功率之比",
+              "雷达散射系数": "目标物体的雷达截面特性",
+              "天线增益": "发射天线的增益(电子学中的Gain)",
+              "接收天线有效孔径": "接收天线的有效孔径(面积)",
+              "噪声系数": "接收机的噪声系数",
+              "带宽": "接收机的带宽",
+              "温度": "绝对温度",
+              "脉冲宽度": "每次快速傅里叶变换(FFT)中使用的脉冲宽度",
+              "滤波器数量": "检测距离与滤波器数量的平方根成正比",
+              "信号处理优势": "整合所有反射脉冲的能量，显著提高检测精度",
+              "跟踪模式": "扫描模式和跟踪模式",
+              "应用": "军事、气象、天文、航空跟踪",
+              "数据来源": "radar_wikipedia_20251210/Pulse_Doppler"
+            }
+          }
+        ]
+      },
+      {
+        "name": "CIM10 Bomarc导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "1dbc3eb52cad1c9e2311b11107f2c110",
+            "Name": "CIM10 Bomarc导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radar_wikipedia_20251210/Pulse_Doppler"
+            }
+          }
+        ]
+      },
+      {
+        "name": "W40核武器",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "b0823520cbd8bd8c50bc7d65e3b6f88f",
+            "Name": "W40核武器",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radar_wikipedia_20251210/Pulse_Doppler"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "脉冲多普勒雷达",
+        "predicate": "使用",
+        "object": "CIM10 Bomarc导弹"
+      },
+      {
+        "subject": "CIM10 Bomarc导弹",
+        "predicate": "使用",
+        "object": "W40核武器"
+      }
+    ]
+  },
+  "error_msg": ""
+}

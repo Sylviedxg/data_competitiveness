@@ -1,0 +1,98 @@
+{
+  "dealStatus": 1,
+  "task_id": "7cb3ca65-bdd1-4c4e-9918-255a1e249a61",
+  "text_id": "locat",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "LOCAT",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "e41347db5d9229acd0f0f1bd4e164d23",
+            "Name": "LOCAT",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "PhilcoFord公司的航空电子部门",
+            "length": "4.57米(15英尺)",
+            "weight": "70公斤(155磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "直径": "0.24米(9.6英寸)",
+              "飞行速度": "840公里/小时(520英里/小时)",
+              "最大飞行高度": "90,610米(30,0200英尺)",
+              "最大射程": "6,1033,350米(2,00011,000英尺)",
+              "飞行时间": "4244秒",
+              "用途": "美国陆军防空训练",
+              "更新日期": "2002年10月24日",
+              "数据来源": "designation-systems_20251217/locat"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MTR15A BATS",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "39cb6640a8c1bad93ca5102a90066090",
+            "Name": "MTR15A BATS",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "用途": "美国陆军防空训练",
+              "数据来源": "designation-systems_20251217/locat"
+            }
+          }
+        ]
+      },
+      {
+        "name": "PhilcoFord",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "5b262e49e794998e688f9c961d081a5d",
+            "Name": "PhilcoFord",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "航空电子设备研发与制造",
+            "KeyProducts": "LOCAT",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/locat"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "LOCAT",
+        "predicate": "制造",
+        "object": "PhilcoFord"
+      },
+      {
+        "subject": "LOCAT",
+        "predicate": "使用",
+        "object": "美国陆军"
+      },
+      {
+        "subject": "MTR15A BATS",
+        "predicate": "使用",
+        "object": "美国陆军"
+      }
+    ]
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "dealStatus": 1,
+  "task_id": "378eaf92-e9d0-42a6-a8bc-28caeaacbac4",
+  "text_id": "Naval_Facility_Cape_Hatteras",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "卡普哈特拉斯海军基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "e035b4258e9a5bbae3c3bc58a28af331",
+            "Name": "卡普哈特拉斯海军基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "美国海军",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "北卡罗来纳州巴克斯顿附近的卡普哈特拉斯角",
+              "装备时间": "1956年1月11日",
+              "现状": "已关闭，地块适合建设海滩设施及更衣室等设施，但需进行环境清理工作",
+              "描述": "属于SOSUS(声呐监视系统)的陆基终端设施，是最初安装的九个此类系统之一，用于监视苏联潜艇活动，官方宣称用于海洋学研究",
+              "数据来源": "military_supply_depot_251217/Naval_Facility_Cape_Hatteras"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SOSUS",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "c51d155efd35a0bb56a20fe8ba3c99a1",
+            "Name": "SOSUS",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "声呐监视系统，用于监视苏联潜艇活动",
+              "数据来源": "military_supply_depot_251217/Naval_Facility_Cape_Hatteras"
+            }
+          }
+        ]
+      },
+      {
+        "name": "LOFAR",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "bd2f3b534998a125473b06fbee5e75bb",
+            "Name": "LOFAR",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "低频分析仪与记录器，用于处理并显示海面声呐数据",
+              "数据来源": "military_supply_depot_251217/Naval_Facility_Cape_Hatteras"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海岸警卫队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "781cd95daf07e8465ff1fe7518c972e9",
+            "Name": "美国海岸警卫队",
+            "ServiceBranch": "海岸警卫队",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Naval_Facility_Cape_Hatteras"
+            }
+          }
+        ]
+      },
+      {
+        "name": "苏联",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "f03f2436a7160ba912819708656a2f45",
+            "Name": "苏联",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Naval_Facility_Cape_Hatteras"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "卡普哈特拉斯海军基地",
+        "predicate": "驻扎",
+        "object": "SOSUS"
+      },
+      {
+        "subject": "卡普哈特拉斯海军基地",
+        "predicate": "位于",
+        "object": "北卡罗来纳州巴克斯顿附近的卡普哈特拉斯角"
+      },
+      {
+        "subject": "卡普哈特拉斯海军基地",
+        "predicate": "使用",
+        "object": "LOFAR"
+      },
+      {
+        "subject": "美国海岸警卫队",
+        "predicate": "使用",
+        "object": "卡普哈特拉斯海军基地"
+      },
+      {
+        "subject": "卡普哈特拉斯海军基地",
+        "predicate": "监视",
+        "object": "苏联"
+      }
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "dealStatus": 1,
+  "task_id": "ad44b0ad-776a-4e26-8a11-7363326d9a59",
+  "text_id": "striker",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "突击车",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "ccc10a112c6181fc3a1b04f6194969e3",
+            "Name": "突击车",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "4.8米",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "高度": "2.2米",
+              "宽度": "2.2米",
+              "最高行驶速度": "80公里/小时",
+              "发动机": "Jaguar 4.2升",
+              "数据来源": "fas_20251202/striker"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Swingfire反坦克导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "c91185ac0c3008f831723b74fc546aa8",
+            "Name": "Swingfire反坦克导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "射程": "4000米",
+              "数据来源": "fas_20251202/striker"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "突击车",
+        "predicate": "使用",
+        "object": "Swingfire反坦克导弹"
+      },
+      {
+        "subject": "突击车",
+        "predicate": "使用",
+        "object": "7.62毫米机枪"
+      },
+      {
+        "subject": "突击车",
+        "predicate": "使用",
+        "object": "四管烟雾发射器"
+      }
+    ]
+  }
+}

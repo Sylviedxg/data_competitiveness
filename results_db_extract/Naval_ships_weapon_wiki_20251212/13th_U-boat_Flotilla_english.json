@@ -1,0 +1,119 @@
+{
+  "dealStatus": 1,
+  "task_id": "d7276be9-e9ce-4e6a-aa1d-9a2952b25074",
+  "text_id": "13th_U-boat_Flotilla_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "U995号潜艇",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "3953436e205479dfa65f66b9b7d37087",
+            "Name": "U995号潜艇",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "纳粹德国",
+              "舰艇类型": "U型潜艇",
+              "服役时间": "1943年6月至1945年5月",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/13th_U-boat_Flotilla_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第13潜艇舰队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "3745c42c1562713bcbf0c0d2d0617a0e",
+            "Name": "第13潜艇舰队",
+            "ServiceBranch": "德国海军",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "驻地": "挪威特隆赫姆(Trondheim, Norway)",
+              "作战区域": "第二次世界大战,大西洋战役(Battle of the Atlantic)",
+              "著名指挥官": "罗尔夫雷格贝格(Rolf Rggeberg)",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/13th_U-boat_Flotilla_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DORA 1潜艇基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "66de60d8b98be501f8c514a6e3da7fd0",
+            "Name": "DORA 1潜艇基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "第13潜艇舰队",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "挪威特隆赫姆",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/13th_U-boat_Flotilla_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "第13潜艇舰队",
+        "predicate": "驻扎",
+        "object": "DORA 1潜艇基地"
+      },
+      {
+        "subject": "U995号潜艇",
+        "predicate": "隶属",
+        "object": "第13潜艇舰队"
+      }
+    ]
+  }
+}

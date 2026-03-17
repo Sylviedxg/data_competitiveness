@@ -1,0 +1,142 @@
+{
+  "dealStatus": 1,
+  "task_id": "45c83231-5ab0-4234-8ef4-1bd456e6b703",
+  "text_id": "hibex",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "波音HIBEX导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "a0dba467595ef34fb1cc0f7d2e7fdf43",
+            "Name": "波音HIBEX导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "波音公司",
+            "length": "4.9米(16英尺)",
+            "weight": "1180公斤(2600磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "直径": "1.1米(3.6英尺)",
+              "最大速度": "2560米/秒(8400英尺/秒)",
+              "推进系统": "固体推进剂火箭发动机,推力峰值达2180千牛顿(490000磅力),持续时间为1.1秒",
+              "更新日期": "2006年12月13日",
+              "数据来源": "designation-systems_20251217/hibex"
+            }
+          }
+        ]
+      },
+      {
+        "name": "白沙导弹试验场",
+        "type": "卫星发射场",
+        "attributes": [
+          {
+            "ID": "f78e99942752f6089de502371445738e",
+            "Name": "白沙导弹试验场",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "operator_e_name": "",
+            "operator_c_name": "",
+            "country_code": "",
+            "country_name": "",
+            "status": "",
+            "launches_count": "",
+            "first_orbital_launch": "",
+            "human_launch_year": "",
+            "payload_dest": "",
+            "payload_incline": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "美国",
+              "描述": "用于HIBEX导弹和UPSTAGE项目的飞行测试",
+              "数据来源": "designation-systems_20251217/hibex"
+            }
+          }
+        ]
+      },
+      {
+        "name": "UPSTAGE",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "0857c0fdb85636881f3467459a891968",
+            "Name": "UPSTAGE",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "140公斤(300磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "推进系统": "固体推进剂",
+              "最大侧向加速度": "300g",
+              "指令响应时间": "几毫秒",
+              "数据来源": "designation-systems_20251217/hibex"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波音公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "64d3dae43f1d43a9b119a056915543b7",
+            "Name": "波音公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "导弹研发与制造",
+            "KeyProducts": "HIBEX导弹",
+            "MajorCustomers": "美国高级研究计划局(ARPA),美国陆军导弹司令部",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/hibex"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "波音HIBEX导弹",
+        "predicate": "制造",
+        "object": "波音公司"
+      },
+      {
+        "subject": "波音HIBEX导弹",
+        "predicate": "驻扎",
+        "object": "白沙导弹试验场"
+      },
+      {
+        "subject": "UPSTAGE",
+        "predicate": "驻扎",
+        "object": "白沙导弹试验场"
+      },
+      {
+        "subject": "波音公司",
+        "predicate": "制造",
+        "object": "波音HIBEX导弹"
+      },
+      {
+        "subject": "DARPA",
+        "predicate": "启动",
+        "object": "UPSTAGE"
+      }
+    ]
+  }
+}

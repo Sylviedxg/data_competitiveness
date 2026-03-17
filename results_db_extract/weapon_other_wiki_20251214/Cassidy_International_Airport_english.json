@@ -1,0 +1,176 @@
+{
+  "dealStatus": 1,
+  "task_id": "c43865e4-dfa7-4307-aced-e75076368eef",
+  "text_id": "Cassidy_International_Airport_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "卡西迪国际机场",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "31333f6311e2b45a263685a959df39cd",
+            "Name": "卡西迪国际机场",
+            "acquire_time": "",
+            "icao": "",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "",
+            "apttype_name": "",
+            "country_code": "",
+            "country_name": "",
+            "state": "",
+            "city": "",
+            "full_name": "",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "",
+            "taf_elevation_m": "",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "airport_use": "",
+            "runways_count": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "IATA代码": "CXI",
+              "ICAO代码": "PLCH",
+              "类型": "公共机场",
+              "运营商": "政府运营",
+              "服务区域": "基里蒂马蒂岛",
+              "地理位置": "位于大洋洲的基里巴斯",
+              "海拔高度": "5英尺(2米)",
+              "跑道编号": "08/26",
+              "长度": "2,103米(6,900英尺)",
+              "材质": "沥青",
+              "航班来源": "斐济航空公司(从纳迪起飞)",
+              "途经城市": "檀香山(Honolulu)",
+              "货物处理能力": "具备货物装卸设施",
+              "备注": "机场海拔高度为5英尺(2米),拥有一条长2,103米宽30米的沥青跑道(08/26方向)",
+              "数据来源": "weapon_other_wiki_20251214/Cassidy_International_Airport_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "井上国际机场",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "1bb6f6b28b7bd4c66db77d27835eb119",
+            "Name": "井上国际机场",
+            "acquire_time": "",
+            "icao": "",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "",
+            "apttype_name": "",
+            "country_code": "",
+            "country_name": "",
+            "state": "",
+            "city": "",
+            "full_name": "",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "",
+            "taf_elevation_m": "",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "airport_use": "",
+            "runways_count": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "曾是运营基地": "纳鲁航空公司(Nauru Airlines)及太平洋航空(Air Pacific)",
+              "数据来源": "weapon_other_wiki_20251214/Cassidy_International_Airport_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Te Mauri Travel",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "fa2ad7b51bc2d43c747fbee02d831d44",
+            "Name": "Te Mauri Travel",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "提供服务": "前往基里蒂马蒂岛的临时包机服务",
+              "数据来源": "weapon_other_wiki_20251214/Cassidy_International_Airport_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "卡西迪国际机场",
+        "predicate": "服务",
+        "object": "斐济航空公司"
+      },
+      {
+        "subject": "斐济航空公司",
+        "predicate": "提供航班服务",
+        "object": "卡西迪国际机场"
+      },
+      {
+        "subject": "瑙鲁航空公司",
+        "predicate": "提供航班服务",
+        "object": "塔拉瓦"
+      },
+      {
+        "subject": "Air Tungaru",
+        "predicate": "运营",
+        "object": "飞往檀香山和塔拉瓦的直飞航班"
+      },
+      {
+        "subject": "Aloha Airlines",
+        "predicate": "运营",
+        "object": "飞往檀香山的每周直飞航班"
+      },
+      {
+        "subject": "Air Nauru",
+        "predicate": "运营",
+        "object": "飞往檀香山和塔拉瓦的直飞航班"
+      },
+      {
+        "subject": "井上国际机场",
+        "predicate": "曾是运营基地",
+        "object": "纳鲁航空公司"
+      },
+      {
+        "subject": "井上国际机场",
+        "predicate": "曾是运营基地",
+        "object": "太平洋航空"
+      },
+      {
+        "subject": "太平洋航空",
+        "predicate": "暂停服务",
+        "object": "井上国际机场"
+      },
+      {
+        "subject": "Te Mauri Travel",
+        "predicate": "提供服务",
+        "object": "基里蒂马蒂岛"
+      }
+    ]
+  },
+  "error_msg": ""
+}

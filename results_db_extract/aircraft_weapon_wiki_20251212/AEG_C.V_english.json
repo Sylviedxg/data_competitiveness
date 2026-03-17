@@ -1,0 +1,125 @@
+{
+  "dealStatus": 1,
+  "task_id": "0f7ff159-7003-4222-a193-df6ac31723b3",
+  "text_id": "AEG_C.V_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AEG C.V",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "048ea53beb5491c6be96b76af8088e55",
+            "Name": "AEG C.V",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "侦察机",
+              "国籍": "德国",
+              "制造商": "AEG",
+              "生产数量": "1架",
+              "首飞时间": "1916年2月",
+              "发展历程": "该机型基于AEG C.IV进行改进设计,由AEG公司在第一次世界大战期间为德意志帝国陆军(Imperial German Army)的航空部队(Luftstreitkrfte)研制",
+              "发动机": "采用梅赛德斯D.IV水冷直列八缸活塞发动机(功率160千瓦/220马力)",
+              "长度": "7.6米",
+              "翼展": "13.26米(上翼展)/ 12.45米(下翼展)",
+              "翼面积": "41.5平方米",
+              "空重": "900千克",
+              "总重": "1,432千克",
+              "最大速度": "165公里/小时",
+              "升空率": "较高(但提升幅度有限)",
+              "武器配置": "1挺7.92毫米LMG 08机枪(前置安装)/ 1挺Parabellum MG 14机枪(用于观察员,安装在灵活支架上)",
+              "结局": "尽管该机型配备了更强大的发动机,但其性能仍不如其他竞争机型,因此未被选为量产型号",
+              "数据来源": "aircraft_weapon_wiki_20251212/AEG_C.V_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德意志帝国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "b20126da510fe883c35bc84f66f525f4",
+            "Name": "德意志帝国陆军",
+            "ServiceBranch": "陆军",
+            "Country": "德国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/AEG_C.V_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Luftstreitkrfte",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "9f15dd8dedd1d580bc2016b961436895",
+            "Name": "Luftstreitkrfte",
+            "ServiceBranch": "航空部队",
+            "Country": "德国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/AEG_C.V_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AEG",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "7856711cdceb13fb571a6bb4f16dd6c9",
+            "Name": "AEG",
+            "Country": "德国",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "AEG C.V",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/AEG_C.V_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AEG C.V",
+        "predicate": "制造",
+        "object": "AEG"
+      },
+      {
+        "subject": "AEG C.V",
+        "predicate": "驻扎",
+        "object": "德意志帝国陆军"
+      },
+      {
+        "subject": "AEG C.V",
+        "predicate": "驻扎",
+        "object": "Luftstreitkrfte"
+      }
+    ]
+  }
+}

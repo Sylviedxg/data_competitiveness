@@ -1,0 +1,116 @@
+{
+  "dealStatus": 1,
+  "task_id": "b982759f-6def-41e2-9c6c-085ec0e4020f",
+  "text_id": "asm-n-8",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Temco ASMN8 Corvus导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "6e02a56885ed9ff02dfc13ecdacf8525",
+            "Name": "Temco ASMN8 Corvus导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "Temco",
+            "length": "4.88米(16英尺)",
+            "weight": "790公斤(1750磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "射程": "315公里(170海里)",
+              "弹头类型": "W40核裂变弹头(当量10千吨)",
+              "推进系统": "Thiokol XLR48RM2液体燃料火箭发动机(推力4.4千牛顿)",
+              "最大飞行高度": "15,200米(50,000英尺)",
+              "翼展": "1.52米(5英尺)",
+              "直径": "48厘米(19英寸)",
+              "数据来源": "designation-systems_20251217/asm-n-8"
+            }
+          }
+        ]
+      },
+      {
+        "name": "A3J Vigilante",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "83c4a436c0d209987c95fe7ccd4dbe78",
+            "Name": "A3J Vigilante",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "Vigilante",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "美国",
+              "数据来源": "designation-systems_20251217/asm-n-8"
+            }
+          }
+        ]
+      },
+      {
+        "name": "A4D Skyhawk",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "b972ae32d5496fbf9e53996e0cd4ecb1",
+            "Name": "A4D Skyhawk",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "Skyhawk",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "美国",
+              "数据来源": "designation-systems_20251217/asm-n-8"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Temco ASMN8 Corvus导弹",
+        "predicate": "使用",
+        "object": "A3J Vigilante"
+      },
+      {
+        "subject": "Temco ASMN8 Corvus导弹",
+        "predicate": "使用",
+        "object": "A4D Skyhawk"
+      },
+      {
+        "subject": "Temco",
+        "predicate": "制造",
+        "object": "Temco ASMN8 Corvus导弹"
+      }
+    ]
+  }
+}

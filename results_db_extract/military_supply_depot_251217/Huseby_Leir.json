@@ -1,0 +1,76 @@
+{
+  "dealStatus": 1,
+  "task_id": "05181e5e-6a7a-4f8f-9461-510c6ef0f10a",
+  "text_id": "Huseby_Leir",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "胡塞比训练场",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "9ef755ff3d202844e83bb5f93fe7ada4",
+            "Name": "胡塞比训练场",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "奥斯陆",
+              "名称": "胡塞比训练场",
+              "描述": "该训练场坐落于诺德雷胡塞比农场的原址上,这片土地于19世纪末被挪威政府收购。虽然这是一座现代化的军事基地,但由于施工缺陷导致墙壁和屋顶出现霉变及潮湿问题,设施已逐渐老化。2002年至2005年间,该基地进行了全面翻修。从军事角度来看,胡塞比训练场具有独特的结构:办公区和营房位于地面层;较低层的0级区域设有所有部队的训练场地官兵餐厅军械库室内射击场体育馆衣物储存库缝纫室加油站以及用于满足部队需求的各类设施。该区域的某些部分受到摄影限制,部分建筑布局属于机密信息;不过仍有一部分区域可以从地面直接观察到",
+              "数据来源": "military_supply_depot_251217/Huseby_Leir"
+            }
+          }
+        ]
+      },
+      {
+        "name": "挪威皇家卫队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "07dfd5e26947fa4be3c8486c1ddfc609",
+            "Name": "挪威皇家卫队",
+            "ServiceBranch": "卫队",
+            "Country": "挪威",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Huseby_Leir"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "挪威皇家卫队",
+        "predicate": "驻扎",
+        "object": "胡塞比训练场"
+      },
+      {
+        "subject": "胡塞比训练场",
+        "predicate": "位于",
+        "object": "奥斯陆"
+      }
+    ]
+  }
+}

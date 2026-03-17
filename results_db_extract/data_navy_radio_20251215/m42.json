@@ -1,0 +1,122 @@
+{
+  "dealStatus": 1,
+  "task_id": "daddff4d-59ab-4699-ad17-ff87997455fc",
+  "text_id": "m42",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Teletype Model 42 ASR",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "c5c8d87afe35d1409575925940e49281",
+            "Name": "Teletype Model 42 ASR",
+            "Model": "4220 AAB, 4250 AAA",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "电源板型号": "410231",
+              "键盘型号": "50K122/AAG",
+              "逻辑卡型号": "410791",
+              "接口选项": "TTL:无接口卡,仅使用扁平电缆(ribbon cable)进行连接; TDU Card (153A1):终端数据单元(Terminal Data Unit),配备 RJ-11 接口,用于连接线路和电话设备; TAU Card (410751):终端辅助单元(Terminal Auxiliary Unit),支持 EIA 标准的线路连接方式; TAU1 Card (410755):终端辅助单元,同样支持 EIA 标准或电流环(current loop)线路连接方式; TAU2 Card (410754):终端辅助单元,支持 EIA 标准或电流环线路连接方式; Aux TAU1/TAU2 Card (EIA/Current Loop):辅助终端辅助单元,支持 EIA 或电流环线路连接方式; TAU3 Card (410382):终端辅助单元,支持 EIA 标准或电流环线路连接方式",
+              "数据来源": "data_navy_radio_20251215/m42"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "971aa7b48a0fc2efcf6593d6217776c0",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "data_navy_radio_20251215/m42"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MARS项目",
+        "type": "事件",
+        "attributes": [
+          {
+            "ID": "227d528e83fac68c7421a98df101ee5e",
+            "Name": "MARS项目",
+            "event_name": "MARS项目",
+            "event_type": "",
+            "occurrence_time": "",
+            "location": "",
+            "initiator": "",
+            "participant": "",
+            "ExtendInfo": {
+              "数据来源": "data_navy_radio_20251215/m42"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Paul Cembura",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "3cdf3af3522e60333abe7cb2ea741c27",
+            "Name": "Paul Cembura",
+            "FullName": "Paul Cembura",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "data_navy_radio_20251215/m42"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "美国海军",
+        "predicate": "使用",
+        "object": "Teletype Model 42 ASR"
+      },
+      {
+        "subject": "美国海军",
+        "predicate": "使用",
+        "object": "MARS项目"
+      },
+      {
+        "subject": "Paul Cembura",
+        "predicate": "提供",
+        "object": "Teletype Model 42 ASR"
+      }
+    ]
+  },
+  "error_msg": ""
+}

@@ -1,0 +1,122 @@
+{
+  "dealStatus": 1,
+  "task_id": "28a265ac-943d-4e03-8b9c-63783b1eae0a",
+  "text_id": "karte026_FORT",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "RTS 3200 雷达系统",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "c26a9d7cce4f0686131555918c29ffc7",
+            "Name": "RTS 3200 雷达系统",
+            "Model": "RTS 3200",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "X波段",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "20瓦",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "s.svg",
+            "ExtendInfo": {
+              "探测距离": "40公里",
+              "类型": "频率调制连续波雷达(Frequency-Modulated Continuous-Wave Radar)",
+              "传输与接收方式": "使用独立的波导槽式天线(waveguide slot antennas)",
+              "信息来源": "制造商官方网站",
+              "英文名称": "RTS 3200 FORT(FMCW光电雷达跟踪系统)",
+              "工作频段": "X波段",
+              "重量": "轻",
+              "低被截获概率(LPI)特性": "具有低被截获概率(LPI)特性,非常适合安装在小型海军战斗舰艇上使用",
+              "数据来源": "radartutorial/karte026_FORT"
+            }
+          }
+        ]
+      },
+      {
+        "name": "沙特阿拉伯海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "3f6559ea0bd893229f7eb3dbb9d3aebf",
+            "Name": "沙特阿拉伯海军",
+            "ServiceBranch": "海军",
+            "Country": "沙特阿拉伯",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte026_FORT"
+            }
+          }
+        ]
+      },
+      {
+        "name": "护卫舰",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "16811c01c9e8ff266de8c87d95681963",
+            "Name": "护卫舰",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "海军",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte026_FORT"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "RTS 3200 雷达系统",
+        "predicate": "驻扎",
+        "object": "护卫舰"
+      },
+      {
+        "subject": "沙特阿拉伯海军",
+        "predicate": "拥有",
+        "object": "护卫舰"
+      }
+    ]
+  }
+}

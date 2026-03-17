@@ -1,0 +1,102 @@
+{
+  "dealStatus": 1,
+  "task_id": "0cdcaa8b-a596-4aaf-a487-9a743cb12e41",
+  "text_id": "karte022_LPI_2000",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "LPI 2000",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "70aa09ee6998ffe20f719409767f2d1d",
+            "Name": "LPI 2000",
+            "Model": "LPI 2000",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "GEM Electronica",
+            "Comments": "",
+            "Country": "意大利",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "50瓦或100瓦",
+            "AveragePower": "脉冲模式下为9.5瓦;FMCW模式下低至0.25瓦",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "已被土耳其海军等机构采用",
+            "image_url": "logosGEMlogo.png",
+            "ExtendInfo": {
+              "频率范围": "X波段",
+              "脉冲重复频率(PRF)": "350至2500赫兹",
+              "脉冲宽度": "0.05至93微秒",
+              "距离分辨率": "15至30米",
+              "波束宽度": "1.21.050.85或0.65度",
+              "天线旋转速度": "22转/分钟(IMO模式);11转/分钟(SEARCH模式)",
+              "描述": "LPI2000是由意大利GEM Electronica公司研发的一款X波段雷达,属于低截获概率(Low Probability of Interception, LPI)雷达类型。该雷达采用脉冲式工作方式,但可将发射功率降至FMCW(Frequency Modulated Continuous Wave)水平,从而降低被敌方雷达探测到的难度。其核心技术包括全固态电子器件高分辨率的短/中程探测能力与电子对抗系统(ESM)的兼容性以及坚固耐用的机体设计。LPI2000支持线性与非线性的调频信号波形,并配备了数字脉冲压缩与频率采样功能。",
+              "数据来源": "radartutorial/karte022_LPI_2000"
+            }
+          }
+        ]
+      },
+      {
+        "name": "GEM Electronica",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a2aa19e770b9e70e71dcae97a7df7dc7",
+            "Name": "GEM Electronica",
+            "Country": "意大利",
+            "FoundedYear": "",
+            "BusinessScope": "雷达设备研发与制造",
+            "KeyProducts": "LPI 2000雷达",
+            "MajorCustomers": "土耳其海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte022_LPI_2000"
+            }
+          }
+        ]
+      },
+      {
+        "name": "土耳其",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "e69b386f90648e262b1c33db45e805b6",
+            "Name": "土耳其",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte022_LPI_2000"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "LPI 2000",
+        "predicate": "制造",
+        "object": "GEM Electronica"
+      },
+      {
+        "subject": "LPI 2000",
+        "predicate": "驻扎",
+        "object": "土耳其"
+      }
+    ]
+  }
+}

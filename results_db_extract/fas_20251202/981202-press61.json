@@ -1,0 +1,130 @@
+{
+  "dealStatus": 1,
+  "task_id": "97f1bdc7-52be-4f37-abe9-101e79d0fe90",
+  "text_id": "981202-press61",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "MV Sea Fox",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "5169a1a19adc3cedf41ac6035b43a701",
+            "Name": "MV Sea Fox",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "服役",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "美国",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "货物装卸空间": "11,000平方英尺",
+              "舷侧坡道": "右侧",
+              "可装载弹药": "近2,000个标准集装箱",
+              "隶属": "MSC在印度洋迪戈加西亚岛设立的海上前置部署舰艇中队(Maritime Prepositioned Ship Squadron Two)",
+              "所属军种": "美国军事海运司令部",
+              "数据来源": "fas_20251202/981202-press61"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国军事海运司令部",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "452d849866c07728a7b669c01f888ac4",
+            "Name": "美国军事海运司令部",
+            "ServiceBranch": "美国国防部",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/981202-press61"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Sealift Inc.",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "5c3b12f796d97372f5ef74ac27bd1bf9",
+            "Name": "Sealift Inc.",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "船舶租赁与运营",
+            "KeyProducts": "MV Sea Fox",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/981202-press61"
+            }
+          }
+        ]
+      },
+      {
+        "name": "海上前置部署舰艇中队(Maritime Prepositioned Ship Squadron Two)",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "f54329e89db78918924303f518a70457",
+            "Name": "海上前置部署舰艇中队(Maritime Prepositioned Ship Squadron Two)",
+            "Location": "印度洋迪戈加西亚岛",
+            "Description": "",
+            "FacilityType": "海上前置部署舰艇中队",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/981202-press61"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "MV Sea Fox",
+        "predicate": "隶属",
+        "object": "海上前置部署舰艇中队(Maritime Prepositioned Ship Squadron Two)"
+      },
+      {
+        "subject": "MV Sea Fox",
+        "predicate": "驻扎",
+        "object": "美国军事海运司令部"
+      },
+      {
+        "subject": "美国军事海运司令部",
+        "predicate": "使用",
+        "object": "MV Sea Fox"
+      },
+      {
+        "subject": "Sealift Inc.",
+        "predicate": "提供",
+        "object": "MV Sea Fox"
+      }
+    ]
+  }
+}

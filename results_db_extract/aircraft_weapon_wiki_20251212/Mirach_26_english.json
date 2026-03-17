@@ -1,0 +1,148 @@
+{
+  "dealStatus": 1,
+  "task_id": "a42e91f2-270c-4ca9-acbb-3ef67b548e69",
+  "text_id": "Mirach_26_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Mirach 26",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "77625b6535fb78564b01b5b0a0b58257",
+            "Name": "Mirach 26",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Galileo Avionica",
+            "length": "4.00米(13英尺1英寸)",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "侦察无人机",
+              "国籍": "意大利",
+              "设计单位": "Meteor CAE及Galileo Avionica",
+              "发展历史": "Mirach 26 是一款于20世纪90年代在意大利研发的侦察无人机,其设计基于Mirach 20这款靶机。最初的设计工作由Meteor CAE完成,随后该公司被Galileo Avionica收购;Galileo Avionica后来又被Selex ES收购(Selex ES于2016年并入Leonardo Finmeccanica)",
+              "外形特征": "与Mirach 20外观相似,但体型稍大;最明显的区别在于Mirach 26的尾翼顶部装有天线盘",
+              "动力系统": "配备一台20千瓦(26马力)的Sachs活塞发动机",
+              "最大速度": "180公里/小时(110英里/小时)",
+              "航程": "600公里",
+              "续航时间": "4小时",
+              "实用升限": "3,500米",
+              "有效载荷": "50公斤(110磅)",
+              "翼展": "4.73米(15英尺6英寸)",
+              "高度": "1.27米(4英尺2英寸)",
+              "翼面积": "3.0平方米(32平方英尺)",
+              "最大起飞重量": "408公斤(899磅)",
+              "机组人员": "无",
+              "其他特点": "采用典型的双尾梁结构(推式布局),适用于战场监视任务",
+              "数据来源": "aircraft_weapon_wiki_20251212/Mirach_26_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Galileo Avionica",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "f32b534682edbf30ab19c8cd4cb7ac4f",
+            "Name": "Galileo Avionica",
+            "Country": "意大利",
+            "FoundedYear": "",
+            "BusinessScope": "无人机研发与制造",
+            "KeyProducts": "Mirach 26",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Mirach_26_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Meteor CAE",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "643e1e93ecb9f70dda0fb2284447baee",
+            "Name": "Meteor CAE",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "无人机设计",
+            "KeyProducts": "Mirach 20",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Mirach_26_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Selex ES",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "30ecf51017ff8f3e880d96a56a4bef89",
+            "Name": "Selex ES",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "收购Galileo Avionica",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Mirach_26_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Leonardo Finmeccanica",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "abe2194c457083743b42041bd2b9f7f6",
+            "Name": "Leonardo Finmeccanica",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "收购Selex ES",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Mirach_26_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Mirach 26",
+        "predicate": "制造",
+        "object": "Galileo Avionica"
+      },
+      {
+        "subject": "Galileo Avionica",
+        "predicate": "收购",
+        "object": "Meteor CAE"
+      },
+      {
+        "subject": "Galileo Avionica",
+        "predicate": "被收购",
+        "object": "Selex ES"
+      },
+      {
+        "subject": "Selex ES",
+        "predicate": "隶属",
+        "object": "Leonardo Finmeccanica"
+      }
+    ]
+  }
+}

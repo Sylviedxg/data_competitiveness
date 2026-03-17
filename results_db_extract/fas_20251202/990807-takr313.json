@@ -1,0 +1,128 @@
+{
+  "dealStatus": 1,
+  "task_id": "463b85ee-76ee-4024-a25f-440f84c8c613",
+  "text_id": "990807-takr313",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "USNS Red Cloud",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "43a53e477d703f8bd22a2983e223345f",
+            "Name": "USNS Red Cloud",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "950英尺",
+            "width": "106英尺",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "美国",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "滚装/滚卸货船",
+            "vessel_type_code": "",
+            "vessel_type_name": "沃森级(Watson-class)大型滚装/滚卸货船",
+            "owner": "美国海军军事运输司令部(Military Sealift Command)",
+            "friend_foe": "非战斗舰艇",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/990807-takr313"
+            }
+          }
+        ]
+      },
+      {
+        "name": "National Steel and Shipbuilding Company",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "30eab99d6cd8e02b27488eb1f4cf9415",
+            "Name": "National Steel and Shipbuilding Company",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "船舶建造",
+            "KeyProducts": "沃森级滚装/滚卸货船",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/990807-takr313"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Mitchell Red Cloud",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "4161f25d891302cdd5fd887d45aea2b8",
+            "Name": "Mitchell Red Cloud",
+            "FullName": "Mitchell Red Cloud",
+            "Gender": "",
+            "BirthDate": "1925",
+            "Nationality": "美国",
+            "BirthPlace": "威斯康星州哈特菲尔德",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "因在1950年11月5日的朝鲜战场上英勇作战而被追授荣誉勋章",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/990807-takr313"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军军事运输司令部",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "5cb82b6c961ba821ff314a8b2c715816",
+            "Name": "美国海军军事运输司令部",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/990807-takr313"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "USNS Red Cloud",
+        "predicate": "制造",
+        "object": "National Steel and Shipbuilding Company"
+      },
+      {
+        "subject": "USNS Red Cloud",
+        "predicate": "运营",
+        "object": "美国海军军事运输司令部"
+      },
+      {
+        "subject": "Mitchell Red Cloud",
+        "predicate": "命名来源",
+        "object": "USNS Red Cloud"
+      }
+    ]
+  }
+}

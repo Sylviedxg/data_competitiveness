@@ -1,0 +1,153 @@
+{
+  "dealStatus": 1,
+  "task_id": "91af7e67-9123-4144-b267-0c22ddf6ab07",
+  "text_id": "Selex_RAT31DL",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "RAT31DL",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "acf64aa90454ea8967397556892e539c",
+            "Name": "RAT31DL",
+            "Model": "RAT31DL",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "莱昂纳多公司",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "产地": "意大利",
+              "雷达类型": "固态主动电子扫描阵列雷达",
+              "工作频率": "L波段",
+              "旋转速度": "6转/分钟",
+              "探测范围": "最大470公里",
+              "最大作用距离": "500公里",
+              "工作高度": "30公里",
+              "扫描角度": "360度",
+              "天线配置": "单脉冲天线,包含42排每排42个收发模块;其中24个模块的输出功率为2千瓦",
+              "扫描方式": "使用4个独立波束在L波段进行360度扫描;波束的垂直方向调整通过电子相位控制实现",
+              "数据来源": "radar_wikipedia_20251210/Selex_RAT31DL"
+            }
+          }
+        ]
+      },
+      {
+        "name": "RAT31DL M",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "d879a806a95428dbc7a37215e87037b9",
+            "Name": "RAT31DL M",
+            "Model": "RAT31DL M",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "基于设计": "固定式FADR雷达",
+              "天线配置": "可折叠天线",
+              "设备防护罩": "配备",
+              "部署方式": "安装在一个标准ISO运输集装箱内",
+              "机动性": "极高",
+              "部署条件": "无需预先准备基础设施",
+              "数据来源": "radar_wikipedia_20251210/Selex_RAT31DL"
+            }
+          }
+        ]
+      },
+      {
+        "name": "莱昂纳多公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "0f8a494908243b89c29cf105271ec7ec",
+            "Name": "莱昂纳多公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "莱昂纳多公司",
+              "英文名称": "Leonardo S.p.A.",
+              "数据来源": "radar_wikipedia_20251210/Selex_RAT31DL"
+            }
+          }
+        ]
+      },
+      {
+        "name": "奥地利武装部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "7a816c0b2e766e208b84766a0754d5fb",
+            "Name": "奥地利武装部队",
+            "ServiceBranch": "Mobiles Radargert",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radar_wikipedia_20251210/Selex_RAT31DL"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "RAT31DL",
+        "predicate": "制造",
+        "object": "莱昂纳多公司"
+      },
+      {
+        "subject": "RAT31DL M",
+        "predicate": "基于设计",
+        "object": "固定式FADR雷达"
+      },
+      {
+        "subject": "奥地利武装部队",
+        "predicate": "使用",
+        "object": "RAT31DL M"
+      }
+    ]
+  },
+  "error_msg": ""
+}

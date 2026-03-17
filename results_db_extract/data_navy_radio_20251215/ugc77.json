@@ -1,0 +1,183 @@
+{
+  "dealStatus": 1,
+  "task_id": "c458ac7a-1a3a-4f21-8bd7-194a481477d8",
+  "text_id": "ugc77",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AN/UGC-77型电传打字机",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "e525412c0b9d67750fac938a220c0ab0",
+            "Name": "AN/UGC-77型电传打字机",
+            "Model": "28KSR TEMPEST",
+            "Alias": "TTY TEMPEST",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "FFG-60号护卫舰",
+            "Time": "1987年",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "data_navy_radio_20251215/ugc77"
+            }
+          }
+        ]
+      },
+      {
+        "name": "FFG-60号护卫舰",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "7b6c61cd6a14bc5ffe21728cb0f531d9",
+            "Name": "FFG-60号护卫舰",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "FFG-60",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "装备": "AN/UGC-77型电传打字机",
+              "数据来源": "data_navy_radio_20251215/ugc77"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AN/UGC-91",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "bf4f147a5c562acb4a5ac19eb18379fb",
+            "Name": "AN/UGC-91",
+            "Model": "AN/UGC-91",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "是AN/UGC-77的改进版本，主要用于气象数据传输",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "data_navy_radio_20251215/ugc77"
+            }
+          }
+        ]
+      },
+      {
+        "name": "UGC-20A",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "27feea02e8515864a2cb4e7cf3e5de6c",
+            "Name": "UGC-20A",
+            "Model": "UGC-20A",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "文档中提到配备光电键盘（可能为错误），后续文档描述为一种高级型号",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "data_navy_radio_20251215/ugc77"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ESA电子服务组件",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "2dcd41ef60a6898507bc9f5f93b1c7ac",
+            "Name": "ESA电子服务组件",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "相关图片及技术文档中提到外部屏蔽层",
+              "数据来源": "data_navy_radio_20251215/ugc77"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AN/UGC-77型电传打字机",
+        "predicate": "使用",
+        "object": "FFG-60号护卫舰"
+      },
+      {
+        "subject": "AN/UGC-91",
+        "predicate": "升级",
+        "object": "AN/UGC-77型电传打字机"
+      },
+      {
+        "subject": "UGC-20A",
+        "predicate": "描述为",
+        "object": "高级型号"
+      }
+    ]
+  },
+  "error_msg": ""
+}

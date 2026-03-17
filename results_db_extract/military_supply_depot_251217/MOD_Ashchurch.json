@@ -1,0 +1,123 @@
+{
+  "dealStatus": 1,
+  "task_id": "f2db07eb-0e25-43fa-806e-040fa1deb77a",
+  "text_id": "MOD_Ashchurch",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "阿什彻奇车辆储存基地",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "cccef8029338a7b00e954a730d1a8a4a",
+            "Name": "阿什彻奇车辆储存基地",
+            "Location": "泰克斯伯里和格洛斯特郡交界地区",
+            "Description": "",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所有者": "英国国防部",
+              "运营者": "英国陆军",
+              "占地面积": "80公顷",
+              "建设时间": "1938年",
+              "隶属": "英国国防部的后勤支持部门(DES)",
+              "备注": "是英国国防部的主要车辆储存与分发中心，计划容纳4,000辆装甲车及非装甲车辆，并在受控湿度环境下进行存储",
+              "数据来源": "military_supply_depot_251217/MOD_Ashchurch"
+            }
+          }
+        ]
+      },
+      {
+        "name": "圣芭芭拉兵营",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "9767aed7b3f50b38a3fca6bfcd67cb82",
+            "Name": "圣芭芭拉兵营",
+            "Location": "",
+            "Description": "作为第721爆炸物处理中队(721 EOD Squadron)的总部，负责清除地雷、未爆弹药及简易爆炸装置",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "隶属": "英国皇家后勤军团(Royal Logistic Corps)",
+              "数据来源": "military_supply_depot_251217/MOD_Ashchurch"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "5e11f42bf08bad8dd16ac467b6e708df",
+            "Name": "英国陆军",
+            "ServiceBranch": "陆军",
+            "Country": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/MOD_Ashchurch"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国皇家后勤军团",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "702946bf28b463576db1b664284e14e0",
+            "Name": "英国皇家后勤军团",
+            "ServiceBranch": "后勤",
+            "Country": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/MOD_Ashchurch"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第721爆炸物处理中队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "dce4f78b65679d9b63504e9ed8ed225c",
+            "Name": "第721爆炸物处理中队",
+            "ServiceBranch": "爆炸物处理",
+            "Country": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/MOD_Ashchurch"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "阿什彻奇车辆储存基地",
+        "predicate": "隶属",
+        "object": "英国国防部的后勤支持部门(DES)"
+      },
+      {
+        "subject": "阿什彻奇车辆储存基地",
+        "predicate": "运营",
+        "object": "英国陆军"
+      },
+      {
+        "subject": "圣芭芭拉兵营",
+        "predicate": "隶属",
+        "object": "英国皇家后勤军团(Royal Logistic Corps)"
+      },
+      {
+        "subject": "圣芭芭拉兵营",
+        "predicate": "驻扎",
+        "object": "第721爆炸物处理中队"
+      }
+    ]
+  }
+}

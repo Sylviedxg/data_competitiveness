@@ -1,0 +1,99 @@
+{
+  "dealStatus": 1,
+  "task_id": "e9d3b057-2a94-4c56-8c75-5ecafecaaef4",
+  "text_id": "TH-73A",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "TH73A",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "3d065c1b4e64db041c98ff0c2369e73c",
+            "Name": "TH73A",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "AgustaWestland Philadelphia Corp.(隶属于 Leonardo 集团)",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属系统": "先进直升机训练系统(AHTS)",
+              "飞行器类型": "TH73A",
+              "技术特点": "采用先进的驾驶舱技术及现代化培训课程,确保飞行员掌握符合海军海军陆战队及海岸警卫队实际需求的技能;基于技能的培训方法与及时反馈机制相结合,有效提升飞行员的综合素质;利用现代科技手段,提高培训效率,确保培养出的飞行员具备应对舰队挑战的能力",
+              "服役寿命": "预计约 30 年",
+              "替代机型": "TH57(退役时间:2023 财年,结束时间:2025 财年)",
+              "交付时间": "2021 至 2024 年",
+              "动力系统": "Pratt Whitney PT6B37A 涡轴发动机",
+              "长度(含旋翼)": "42 英尺 5 英寸(12.92 米)",
+              "高度": "10 英尺 9 英寸(3.29 米)",
+              "旋翼直径": "35 英尺 6 英寸(10.83 米)",
+              "空重": "3,325 磅(1,508 千克)",
+              "最大航速": "152 节",
+              "升限": "15,000 英尺",
+              "航程": "357 海里",
+              "机组人员": "飞行员副驾驶及 3 名乘客",
+              "数据来源": "weapon_equipment_navair_20251210/TH-73A"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AgustaWestland Philadelphia Corp.",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "c7069419a5b81fc374d2596d1216d2ac",
+            "Name": "AgustaWestland Philadelphia Corp.",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "直升机制造与培训系统开发",
+            "KeyProducts": "TH73A",
+            "MajorCustomers": "海军、海军陆战队、海岸警卫队及部分盟国",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "AgustaWestland Philadelphia Corp.",
+              "数据来源": "weapon_equipment_navair_20251210/TH-73A"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Leonardo 集团",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "693442a9a56fd30ecacc349ca66f5a63",
+            "Name": "Leonardo 集团",
+            "Country": "意大利",
+            "FoundedYear": "",
+            "BusinessScope": "航空航天与国防系统",
+            "KeyProducts": "AgustaWestland Philadelphia Corp.",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_equipment_navair_20251210/TH-73A"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "TH73A",
+        "predicate": "制造",
+        "object": "AgustaWestland Philadelphia Corp."
+      },
+      {
+        "subject": "AgustaWestland Philadelphia Corp.",
+        "predicate": "隶属",
+        "object": "Leonardo 集团"
+      }
+    ]
+  }
+}

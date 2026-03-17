@@ -1,0 +1,78 @@
+{
+  "dealStatus": 1,
+  "task_id": "294f2da4-ef40-4a0b-91c0-c7b04814168a",
+  "text_id": "APAV40_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "APAV 40",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "24a5677c96af084781f3e86695ce357c",
+            "Name": "APAV 40",
+            "c_name": "",
+            "e_name": "",
+            "category": "40毫米反人员/反车辆榴弹",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "405克(14.3盎司)",
+            "image_url": "",
+            "ExtendInfo": {
+              "杀伤半径": "12米(13码)",
+              "弹片危险范围": "100米(110码)",
+              "装甲穿透能力": "100毫米(3.9英寸)",
+              "有效射程": "170至320米(560至1,050英尺)",
+              "使用方式": "通过FAMAS步枪或其他配备22毫米STANAG接口的北约制式步枪发射",
+              "型号": "F1型、F2型",
+              "发射方式": "间接射击、直接射击",
+              "引爆方式": "撞击引信触发",
+              "后坐力": "极其强烈",
+              "数据来源": "weapon_other_wiki_20251214/APAV40_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "FAMAS步枪",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "5ad17430d873509387fd38a3cff6f3b9",
+            "Name": "FAMAS步枪",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "用途": "发射APAV 40榴弹",
+              "配备系统": "专门用于发射APAV 40的瞄准系统",
+              "数据来源": "weapon_other_wiki_20251214/APAV40_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "APAV 40",
+        "predicate": "使用",
+        "object": "FAMAS步枪"
+      },
+      {
+        "subject": "FAMAS步枪",
+        "predicate": "发射",
+        "object": "APAV 40"
+      }
+    ]
+  },
+  "error_msg": ""
+}

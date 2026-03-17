@@ -1,0 +1,93 @@
+{
+  "dealStatus": 1,
+  "task_id": "0247ed7c-3477-4b2d-b5b2-6e00ad740fc2",
+  "text_id": "m-186",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "MQM186 RedWing",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "e77ad703932868a788a7267284787a38",
+            "Name": "MQM186 RedWing",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Griffon Aerospace",
+            "length": "1.86米(6.1英尺)",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "MQM186A/MQM186B",
+              "翼展": "3.08米(10.1英尺)",
+              "最大重量": "24.5公斤(54磅)",
+              "速度": "119公里/小时(74英里/小时)/ 140公里/小时(87英里/小时)",
+              "升限": "3650米(12000英尺)",
+              "续航时间": "6小时",
+              "作战范围": "40公里(24英里)",
+              "载荷能力": "6.8至8.1公斤(15至18磅)",
+              "动力系统": "小型活塞发动机驱动螺旋桨旋转",
+              "发射方式": "弹射方式发射",
+              "回收方式": "腹部着陆方式进行回收",
+              "国家": "美国",
+              "数据来源": "designation-systems_20251217/m-186"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Griffon Aerospace",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "9f1923d8810fd8d1f4c01a0d3c888921",
+            "Name": "Griffon Aerospace",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "MQM186 RedWing",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Griffon Aerospace",
+              "数据来源": "designation-systems_20251217/m-186"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "e16af56513e7c6c65823df25ecb7ac56",
+            "Name": "美国陆军",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-186"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "MQM186 RedWing",
+        "predicate": "制造",
+        "object": "Griffon Aerospace"
+      },
+      {
+        "subject": "美国陆军",
+        "predicate": "使用",
+        "object": "MQM186 RedWing"
+      }
+    ]
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "dealStatus": 1,
+  "task_id": "04308b85-b6cb-46a1-8d44-4ee425295ebd",
+  "text_id": "Oktyabrskoye_air_base",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "奥克塔布尔斯科耶空军基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "adf5229c3db6402fdcc4c4749a41cb0b",
+            "Name": "奥克塔布尔斯科耶空军基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "预备役基地",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "空军基地",
+              "运营者": "俄罗斯空军(Russian Air Force)",
+              "所属部队": "俄罗斯地面部队(Russian Ground Forces)",
+              "地理位置": "克里米亚半岛境内",
+              "跑道长度": "3,250米(10,663英尺),材质为混凝土",
+              "基地海拔高度": "1米(3英尺3英寸)",
+              "数据来源": "military_supply_depot_251217/Oktyabrskoye_air_base"
+            }
+          }
+        ]
+      },
+      {
+        "name": "俄罗斯空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "e90d3af9773c5cdef7fd7bd4eb74ce16",
+            "Name": "俄罗斯空军",
+            "ServiceBranch": "空军",
+            "Country": "俄罗斯",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Oktyabrskoye_air_base"
+            }
+          }
+        ]
+      },
+      {
+        "name": "俄罗斯地面部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "98908a2740d068d35121980702057751",
+            "Name": "俄罗斯地面部队",
+            "ServiceBranch": "地面部队",
+            "Country": "俄罗斯",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Oktyabrskoye_air_base"
+            }
+          }
+        ]
+      },
+      {
+        "name": "米高扬-古列维奇MiG-17战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "829f901a50c9193a9006ca3515ca947a",
+            "Name": "米高扬-古列维奇MiG-17战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "米高扬-古列维奇",
+              "数据来源": "military_supply_depot_251217/Oktyabrskoye_air_base"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "奥克塔布尔斯科耶空军基地",
+        "predicate": "隶属",
+        "object": "俄罗斯空军"
+      },
+      {
+        "subject": "奥克塔布尔斯科耶空军基地",
+        "predicate": "驻扎",
+        "object": "俄罗斯地面部队"
+      },
+      {
+        "subject": "奥克塔布尔斯科耶空军基地",
+        "predicate": "驻扎",
+        "object": "米高扬-古列维奇MiG-17战斗机"
+      }
+    ]
+  }
+}

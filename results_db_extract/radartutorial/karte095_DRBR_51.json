@@ -1,0 +1,100 @@
+{
+  "dealStatus": 1,
+  "task_id": "7ece591a-f66f-4c11-a495-e7adebbb0b68",
+  "text_id": "karte095_DRBR_51",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "DRBR 51",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "6eda91ee540339da560ed77ecb864ef9",
+            "Name": "DRBR 51",
+            "Model": "DRBR 51",
+            "Alias": "",
+            "Category": "雷达系统",
+            "Role": "导弹的跟踪与制导",
+            "Manufacturer": "Thales",
+            "Comments": "该雷达专为法国的Masurca地对空导弹设计;根据导弹的制导方式,它可以在G波段或I波段工作。系统能够同时控制两枚导弹,并配备了电视摄像机以实现对低空目标的光学跟踪。",
+            "Country": "",
+            "Frequency": "G波段",
+            "Range": "探测距离",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "波束宽度",
+            "Elevation": "",
+            "RangeAccuracy": "距离分辨率",
+            "AzimuthAccuracy": "",
+            "PeakPower": "峰值功率",
+            "AveragePower": "平均功率",
+            "RPM": "天线旋转速度",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "logosThales.print.png",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte095_DRBR_51"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Masurca",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "e0cb7674d4a1119a675975f1400ec4d0",
+            "Name": "Masurca",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Thales",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类别": "地对空导弹",
+              "数据来源": "radartutorial/karte095_DRBR_51"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Thales",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "f92e8fe4b0ae34b02235c3ed6f44ca1a",
+            "Name": "Thales",
+            "Country": "法国",
+            "FoundedYear": "",
+            "BusinessScope": "雷达系统、导弹制导系统",
+            "KeyProducts": "DRBR 51雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte095_DRBR_51"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "DRBR 51",
+        "predicate": "制造",
+        "object": "Thales"
+      },
+      {
+        "subject": "DRBR 51",
+        "predicate": "驻扎",
+        "object": "Masurca"
+      }
+    ]
+  }
+}

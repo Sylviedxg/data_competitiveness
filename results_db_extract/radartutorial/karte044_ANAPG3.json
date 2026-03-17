@@ -1,0 +1,149 @@
+{
+  "dealStatus": 1,
+  "task_id": "204578aa-4a06-474b-b7b4-ea3ba4864d59",
+  "text_id": "karte044_ANAPG3",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANAPG3",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "6bdf738a991b14761ef7bfdd7de0919a",
+            "Name": "ANAPG3",
+            "Model": "",
+            "Alias": "",
+            "Category": "机载火控系统(Airborne Gun Layer, AGL)",
+            "Role": "",
+            "Manufacturer": "通用电气(General Electric)",
+            "Comments": "该雷达安装在飞机尾部,可为后部机组人员提供目标的距离方位角高度以及相对于轰炸机的运动角度等信息。天线为抛物面结构。",
+            "Country": "",
+            "Frequency": "X波段",
+            "Range": "8,000码(7.3公里)",
+            "Altitude": "",
+            "Diameter": "12英寸",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "12码(0.25米)",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "波音B29超级堡垒轰炸机及康维尔B36B和平使者轰炸机",
+            "Time": "",
+            "Status": "",
+            "image_url": "logosGE.png",
+            "ExtendInfo": {
+              "脉冲宽度": "0.5秒",
+              "探测距离": "8,000码(7.3公里)",
+              "重量": "不到300磅",
+              "研发时间": "1943年末",
+              "完成测试时间": "1944年夏季",
+              "数据来源": "radartutorial/karte044_ANAPG3"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波音B29超级堡垒轰炸机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "6ac65773bc262bade2640ac98d386007",
+            "Name": "波音B29超级堡垒轰炸机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载平台": "ANAPG3雷达",
+              "数据来源": "radartutorial/karte044_ANAPG3"
+            }
+          }
+        ]
+      },
+      {
+        "name": "康维尔B36B和平使者轰炸机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "44eac343f1828a464f948da613919cc5",
+            "Name": "康维尔B36B和平使者轰炸机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载平台": "ANAPG3雷达",
+              "数据来源": "radartutorial/karte044_ANAPG3"
+            }
+          }
+        ]
+      },
+      {
+        "name": "通用电气",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "8312ab2e7dab5d8579c491b0a5e8cbc8",
+            "Name": "通用电气",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "雷达系统制造",
+            "KeyProducts": "ANAPG3雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "通用电气(General Electric)",
+              "数据来源": "radartutorial/karte044_ANAPG3"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANAPG3",
+        "predicate": "使用",
+        "object": "波音B29超级堡垒轰炸机"
+      },
+      {
+        "subject": "ANAPG3",
+        "predicate": "使用",
+        "object": "康维尔B36B和平使者轰炸机"
+      },
+      {
+        "subject": "ANAPG3",
+        "predicate": "制造",
+        "object": "通用电气"
+      }
+    ]
+  }
+}

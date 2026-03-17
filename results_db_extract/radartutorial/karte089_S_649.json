@@ -1,0 +1,183 @@
+{
+  "dealStatus": 1,
+  "task_id": "781b5dfd-c347-4247-bd36-b0f324e5f254",
+  "text_id": "karte089_S_649",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "96型雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "2b5d8b531e97ae4234e23a6eddd09849",
+            "Name": "96型雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "S 649",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "L波段S波段",
+            "Range": "175海里(约325公里)",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "2 MW;22.25 MW",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "1979年",
+            "Status": "被Type 93型3D雷达取代;在该基地关闭一段时间后,该站点仅通过远程控制方式继续运行(无人值守)",
+            "image_url": "logosmarconi.png",
+            "ExtendInfo": {
+              "频率范围": "L波段S波段",
+              "探测距离": "175海里(约325公里)",
+              "天线旋转速度": "6转/分钟",
+              "地理位置": "英国Unst岛上的Saxa Vord山上(坐标:北纬604941.6,西经05027.5)",
+              "描述": "这是一款用于早期预警的雷达,工作在L波段和S波段。该雷达为单件式设计,于1979年安装在英国Unst岛上的Saxa Vord山上(坐标:北纬604941.6,西经05027.5),并配备有防护性雷达罩。它与HF200高程测量雷达共同使用。1992年的一场强风暴导致雷达罩和天线被毁;遗憾的是,目前仅存风暴破坏后的照片,因此所展示的天线图片来自马可尼公司的宣传资料。该天线的结构由两个反射器天线组成,它们背靠背地安装在一个旋转平台上。雷达配备了三个发射器:一个用于L波段,另外两个用于实现S波段的频率分集功能。",
+              "数据来源": "radartutorial/karte089_S_649"
+            }
+          }
+        ]
+      },
+      {
+        "name": "HF200高程测量雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "09f18e2ff5d876387dd8d406bf34e767",
+            "Name": "HF200高程测量雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "与Type 96型雷达共同使用",
+              "数据来源": "radartutorial/karte089_S_649"
+            }
+          }
+        ]
+      },
+      {
+        "name": "马可尼公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "1ad7657dbadb9adb61b103459d5f369f",
+            "Name": "马可尼公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "提供宣传资料中的天线图片",
+              "数据来源": "radartutorial/karte089_S_649"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Type 93型3D雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "fa4963126d22080c8e652511047c724e",
+            "Name": "Type 93型3D雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "取代了Type 96型雷达",
+              "数据来源": "radartutorial/karte089_S_649"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "daeb6aed5ace37dc9fdef0dbee858ced",
+            "Name": "英国",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte089_S_649"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "96型雷达",
+        "predicate": "使用",
+        "object": "HF200高程测量雷达"
+      },
+      {
+        "subject": "96型雷达",
+        "predicate": "替代",
+        "object": "Type 93型3D雷达"
+      },
+      {
+        "subject": "96型雷达",
+        "predicate": "位于",
+        "object": "英国"
+      },
+      {
+        "subject": "96型雷达",
+        "predicate": "制造",
+        "object": "马可尼公司"
+      }
+    ]
+  }
+}

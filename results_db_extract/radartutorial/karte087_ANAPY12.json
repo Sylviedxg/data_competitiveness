@@ -1,0 +1,124 @@
+{
+  "dealStatus": 1,
+  "task_id": "d944fdaf-f7b9-4413-9912-99e1e3d4fe64",
+  "text_id": "karte087_ANAPY12",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANAPY12",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "82820f964930eed51425ec67343ae8dd",
+            "Name": "ANAPY12",
+            "Model": "ANAPY12",
+            "Alias": "",
+            "Category": "长距离双模式合成孔径雷达(SAR)",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "X波段",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "DRAGON STAR系列情报监视与侦察飞机",
+            "Time": "",
+            "Status": "",
+            "image_url": "s.svg",
+            "ExtendInfo": {
+              "语言支持": "德语(Deutsch), 英语(English), 西班牙语(Espaol), 法语(Franais), 意大利语(Italiano), 荷兰语, 波兰语(Polska), 葡萄牙语(Portugus), 罗马尼亚语(Romn), 土耳其语(Trke)",
+              "英文名称": "Phoenix Eye",
+              "描述": "ANAPY12 Phoenix Eye 是一款工作在X波段的机载监视雷达,即使在恶劣天气或夜间环境下也能提供高分辨率的图像。该系统属于长距离双模式合成孔径雷达(SAR),具备移动目标检测功能。",
+              "数据来源": "radartutorial/karte087_ANAPY12"
+            }
+          }
+        ]
+      },
+      {
+        "name": "RC7",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "5601db71e8d0f69871346a5130e8d001",
+            "Name": "RC7",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "picimg0808701s.jpg",
+            "ExtendInfo": {
+              "描述": "配备 ANAPY12 的 RC7 雷达系统",
+              "数据来源": "radartutorial/karte087_ANAPY12"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "52e1e08a498581560aba3c79108c925b",
+            "Name": "Christian Wolff",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Christian Wolff",
+              "备注": "出版者",
+              "数据来源": "radartutorial/karte087_ANAPY12"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANAPY12",
+        "predicate": "使用",
+        "object": "RC7"
+      },
+      {
+        "subject": "ANAPY12",
+        "predicate": "驻扎",
+        "object": "DRAGON STAR系列情报监视与侦察飞机"
+      },
+      {
+        "subject": "Christian Wolff",
+        "predicate": "制造",
+        "object": "ANAPY12"
+      }
+    ]
+  }
+}

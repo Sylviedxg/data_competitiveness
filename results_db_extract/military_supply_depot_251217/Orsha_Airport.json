@@ -1,0 +1,138 @@
+{
+  "dealStatus": 1,
+  "task_id": "8a39f158-689a-4816-8935-0f0a49643495",
+  "text_id": "Orsha_Airport",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "奥尔沙机场",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "fd2d30e03446625d80cedce073faccb4",
+            "Name": "奥尔沙机场",
+            "acquire_time": "",
+            "icao": "",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "军用与民用兼备",
+            "apttype_name": "",
+            "country_code": "",
+            "country_name": "",
+            "state": "",
+            "city": "",
+            "full_name": "",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "620英尺(约189米)",
+            "taf_elevation_m": "",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "airport_use": "",
+            "runways_count": "1",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "服务城市": "奥尔沙(Orsha)",
+              "地理位置": "属于维捷布斯克州(Vitebsk Region),位于白俄罗斯境内",
+              "跑道长度": "9,845英尺(约3,001米)",
+              "跑道材质": "混凝土(Concrete)",
+              "历史背景": "该机场原名巴尔巴索沃空军基地(Balbasovo Airbase),后更名为奥尔沙机场。它曾隶属于白俄罗斯的326重型轰炸机航空师(326th Heavy Bomber Aviation Division),并部署有第402重型轰炸机航空团(402nd Heavy Bomber Aviation Regiment),该团曾使用图波列夫Tu-22M轰炸机执行作战任务。截至1993年,该机场仍承担着重要的军事运输职能。目前,奥尔沙机场主要承担民用航空运输任务,拥有现代化的设施(如长跑道大型停机坪候机楼等)",
+              "地图显示": "奥尔沙机场位于白俄罗斯境内,具体位置可见于相关地图",
+              "数据来源": "military_supply_depot_251217/Orsha_Airport"
+            }
+          }
+        ]
+      },
+      {
+        "name": "326重型轰炸机航空师",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "c9d8adcb35bdab8158d1e5d593d6031c",
+            "Name": "326重型轰炸机航空师",
+            "ServiceBranch": "空军",
+            "Country": "白俄罗斯",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Orsha_Airport"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第402重型轰炸机航空团",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "4dec8d5ce0540516288b5f374eb062c8",
+            "Name": "第402重型轰炸机航空团",
+            "ServiceBranch": "空军",
+            "Country": "白俄罗斯",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Orsha_Airport"
+            }
+          }
+        ]
+      },
+      {
+        "name": "图波列夫Tu-22M轰炸机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "ca2ff72405a467c6285f6c615532ffed",
+            "Name": "图波列夫Tu-22M轰炸机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造国家": "苏联/俄罗斯",
+              "制造商": "图波列夫",
+              "长度": "约42.5米",
+              "重量": "约65吨",
+              "数据来源": "military_supply_depot_251217/Orsha_Airport"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "奥尔沙机场",
+        "predicate": "隶属",
+        "object": "326重型轰炸机航空师"
+      },
+      {
+        "subject": "奥尔沙机场",
+        "predicate": "驻扎",
+        "object": "第402重型轰炸机航空团"
+      },
+      {
+        "subject": "第402重型轰炸机航空团",
+        "predicate": "使用",
+        "object": "图波列夫Tu-22M轰炸机"
+      }
+    ]
+  }
+}

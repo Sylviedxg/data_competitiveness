@@ -1,0 +1,103 @@
+{
+  "dealStatus": 1,
+  "task_id": "bff2ad05-9d47-4457-bb2f-838ed5832961",
+  "text_id": "608_Signal_Troop_United_Kingdom_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "608信号部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "527da9edc6f86d8af3c3575304d12c44",
+            "Name": "608信号部队",
+            "ServiceBranch": "",
+            "Country": "英国(United Kingdom)",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属单位": "英国皇家信号兵团(Royal Corps of Signals)",
+              "服役时间": "19591965年;2002年?(具体解散时间不详)",
+              "军种": "英国陆军(British Army)",
+              "职责": "负责军事通信(Military Communications)",
+              "规模": "属于英国皇家信号兵团的特种通信单位",
+              "驻地": "最初驻扎于维尔森(Viersen),后迁至阿什彻奇",
+              "数据来源": "Communication-Target_wiki_20251211/608_Signal_Troop_United_Kingdom_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国皇家信号兵团",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "8a224bb86916bbda2482f6213a77713f",
+            "Name": "英国皇家信号兵团",
+            "ServiceBranch": "",
+            "Country": "英国(United Kingdom)",
+            "image_url": "",
+            "ExtendInfo": {
+              "军种": "英国陆军(British Army)",
+              "下属单位": "608信号部队",
+              "数据来源": "Communication-Target_wiki_20251211/608_Signal_Troop_United_Kingdom_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "67d9eafe199b6dc156a2361d018554d0",
+            "Name": "英国陆军",
+            "ServiceBranch": "",
+            "Country": "英国(United Kingdom)",
+            "image_url": "",
+            "ExtendInfo": {
+              "下属部队": "英国皇家信号兵团",
+              "数据来源": "Communication-Target_wiki_20251211/608_Signal_Troop_United_Kingdom_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "9fe152d84af3e9bda0e523c4e932e946",
+            "Name": "英国",
+            "Code": "United Kingdom",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "Communication-Target_wiki_20251211/608_Signal_Troop_United_Kingdom_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "608信号部队",
+        "predicate": "隶属",
+        "object": "英国皇家信号兵团"
+      },
+      {
+        "subject": "英国皇家信号兵团",
+        "predicate": "隶属",
+        "object": "英国陆军"
+      },
+      {
+        "subject": "英国陆军",
+        "predicate": "隶属",
+        "object": "英国"
+      }
+    ]
+  }
+}

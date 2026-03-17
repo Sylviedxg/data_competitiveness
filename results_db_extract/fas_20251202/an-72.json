@@ -1,0 +1,150 @@
+{
+  "dealStatus": 1,
+  "task_id": "4b7b6016-5279-4b33-9864-35eaac2653ce",
+  "text_id": "an-72",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "An72运输机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "044febf4800008922df896650a38084c",
+            "Name": "An72运输机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "俄罗斯",
+              "制造商": "安东诺夫(ANTONOV)",
+              "用途": "中型运输机短距起降飞机",
+              "翼展": "25.8米(84英尺9英寸)",
+              "长度": "26.6米(87英尺2英寸)",
+              "高度": "8.2米",
+              "起飞重量": "26,500千克",
+              "最大起飞重量": "30,500千克",
+              "发动机": "2台Lotarev D36发动机,每台推力62.8千牛顿",
+              "巡航速度": "720公里/小时",
+              "着陆速度": "165公里/小时",
+              "起飞滑跑距离": "400450米",
+              "着陆滑跑距离": "350400米",
+              "最大航程": "3200公里",
+              "携带最大载荷时的航程": "1200公里",
+              "最大升限": "11,000米",
+              "巡航升限": "8,000米",
+              "载荷能力": "32名乘客或5,000公斤货物",
+              "机组人员": "3人",
+              "数据来源": "fas_20251202/an-72"
+            }
+          }
+        ]
+      },
+      {
+        "name": "An74运输机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "3d3191458a8b3eb0a0d7b2ec4edeafc7",
+            "Name": "An74运输机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "俄罗斯",
+              "制造商": "安东诺夫(ANTONOV)",
+              "用途": "中型运输机短距起降飞机",
+              "翼展": "25.8米(84英尺9英寸)",
+              "长度": "26.6米(87英尺2英寸)",
+              "高度": "8.2米",
+              "起飞重量": "26,500千克",
+              "最大起飞重量": "30,500千克",
+              "发动机": "2台Lotarev D36发动机,每台推力62.8千牛顿",
+              "巡航速度": "720公里/小时",
+              "着陆速度": "165公里/小时",
+              "起飞滑跑距离": "400450米",
+              "着陆滑跑距离": "350400米",
+              "最大航程": "3200公里",
+              "携带最大载荷时的航程": "1200公里",
+              "最大升限": "11,000米",
+              "巡航升限": "8,000米",
+              "载荷能力": "32名乘客或5,000公斤货物",
+              "机组人员": "3人",
+              "改进型": "An72",
+              "航空电子设备": "更先进的",
+              "雷达系统": "配备",
+              "设计特点": "专为极地地区设计,能够在冰面上降落以执行补给或救援任务",
+              "武器装备": "进攻性武器(如机翼下的火箭发射装置起落架上的加农炮)",
+              "投掷能力": "可通过后部的装卸坡道投掷炸弹",
+              "数据来源": "fas_20251202/an-72"
+            }
+          }
+        ]
+      },
+      {
+        "name": "安东诺夫(ANTONOV)",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "9b9a6e9d6b8a28d1fca1ad6ede4e935e",
+            "Name": "安东诺夫(ANTONOV)",
+            "Country": "俄罗斯",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "An72运输机, An74运输机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/an-72"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "An72运输机",
+        "predicate": "制造",
+        "object": "安东诺夫(ANTONOV)"
+      },
+      {
+        "subject": "An74运输机",
+        "predicate": "制造",
+        "object": "安东诺夫(ANTONOV)"
+      },
+      {
+        "subject": "An74运输机",
+        "predicate": "改进型",
+        "object": "An72运输机"
+      }
+    ]
+  }
+}

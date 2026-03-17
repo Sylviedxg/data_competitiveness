@@ -1,0 +1,101 @@
+{
+  "dealStatus": 1,
+  "task_id": "9dd6a542-f2c2-46f8-9008-1fb620284158",
+  "text_id": "bnD010AA",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "M163A2 PIVADS",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "2240e45ebf98d9faabff9633f1a4c31d",
+            "Name": "M163A2 PIVADS",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功耗": "1.5 千瓦(KW)",
+              "功能特性": "主要用于执行短程防空任务,能够保护前方作战部队及后方的重要设施,同时也能有效对付轻型装甲地面目标",
+              "部署方式": "该武器主要作为防空武器使用,同时具备一定的地对地支援能力。通常由重型师级(机械化或装甲部队)的防空营负责操作与部署",
+              "改进措施": "将原有的光学瞄准镜替换为数字式电子瞄准镜;使用数字处理器来处理瞄准数据;并将方位驱动装置更换为更高效更精确的谐波驱动装置。此外,该武器系统的电子设备中也集成了操作系统(OS)",
+              "功率需求": "1.5 千瓦(KW)",
+              "运输要求": "可通过公路运输车铁路(需符合伯尔尼隧道通行标准)进行运输;在后续的空降作战阶段,也可由固定翼飞机或舰船进行运输",
+              "人员维护要求": "每支 Vulcan 分队需配备 3 名操作人员。培训要求与现有 VADS 武器相同。单位维护人员所需技能包括:MOS 24M31V63Y 等。其他相关维护技能包括:MOS 27F41C45L52D63G63H 等",
+              "数据来源": "fas_20251202/bnD010AA"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Vulcan 型防空炮",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "899d82dfbf05b8c52d3e9e26541ebab1",
+            "Name": "Vulcan 型防空炮",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "部署方式": "每辆 Vulcan 型防空炮需配备 1 枚 M163A2 PIVADS,以替代原有的 J96694 型武器(每支 Vulcan 分队配备 1 枚)",
+              "数据来源": "fas_20251202/bnD010AA"
+            }
+          }
+        ]
+      },
+      {
+        "name": "J96694 型武器",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "981c3799755171d94f6dc830da5ab0e3",
+            "Name": "J96694 型武器",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "部署方式": "每支 Vulcan 分队配备 1 枚",
+              "数据来源": "fas_20251202/bnD010AA"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "M163A2 PIVADS",
+        "predicate": "驻扎",
+        "object": "Vulcan 型防空炮"
+      },
+      {
+        "subject": "Vulcan 型防空炮",
+        "predicate": "使用",
+        "object": "M163A2 PIVADS"
+      },
+      {
+        "subject": "Vulcan 型防空炮",
+        "predicate": "替代",
+        "object": "J96694 型武器"
+      }
+    ]
+  }
+}

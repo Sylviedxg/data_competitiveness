@@ -1,0 +1,178 @@
+{
+  "dealStatus": 1,
+  "task_id": "aa93cab3-308d-45c4-b173-b12c3e1a820c",
+  "text_id": "Donnet-Denhaut_flying_boat_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "DonnetDenhaut",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "6ded9eaa3dc40ee67fcb4d599e8cc3ec",
+            "Name": "DonnetDenhaut",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "DonnetDenhaut",
+              "主要用户": "法国海军,美国海军,葡萄牙海军",
+              "生产数量": "约1,085架",
+              "类型": "海上巡逻飞艇",
+              "设计背景": "根据法国海军的要求开发的,采用传统的双翼结构(非对称布局),配备Salmson公司生产的160马力径向发动机(安装在机翼之间的支架上)",
+              "型号演变": "DD2,DD8,DD9,DD10",
+              "机组人员": "3人",
+              "长度": "10.75米",
+              "翼展": "16.80米",
+              "高度": "3.00米",
+              "翼面积": "53.0平方米",
+              "空重": "950千克",
+              "总重": "1,800千克",
+              "动力装置": "1台HispanoSuiza 8发动机(149千瓦)",
+              "性能指标": "最大速度:130公里/小时,航程:520公里,续航时间:4小时,爬升率:2.5米/秒",
+              "武器装备": "前部开放式驾驶舱内配备2挺.303口径机枪,可携带2枚35公斤重的炸弹",
+              "数据来源": "aircraft_weapon_wiki_20251212/Donnet-Denhaut_flying_boat_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "法国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "edbf29517a4dc5c9394cb58bd13e2aa8",
+            "Name": "法国海军",
+            "ServiceBranch": "海军",
+            "Country": "法国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Donnet-Denhaut_flying_boat_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "aee1edcc1526a23eb0255fe76caee0a1",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Donnet-Denhaut_flying_boat_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "葡萄牙海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "22e41614309af94df6f8cf2eed76c583",
+            "Name": "葡萄牙海军",
+            "ServiceBranch": "海军",
+            "Country": "葡萄牙",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Donnet-Denhaut_flying_boat_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "HispanoSuiza 8发动机",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "3faa523820e5b4b41c1d834691040b20",
+            "Name": "HispanoSuiza 8发动机",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "西班牙",
+            "manufacturer": "HispanoSuiza",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功率": "149千瓦",
+              "数据来源": "aircraft_weapon_wiki_20251212/Donnet-Denhaut_flying_boat_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Salmson公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "ec0eb345a927bc803ca98494f12507ec",
+            "Name": "Salmson公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "生产发动机",
+            "KeyProducts": "160马力径向发动机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Donnet-Denhaut_flying_boat_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "DonnetDenhaut",
+        "predicate": "制造",
+        "object": "DonnetDenhaut"
+      },
+      {
+        "subject": "DonnetDenhaut",
+        "predicate": "使用",
+        "object": "HispanoSuiza 8发动机"
+      },
+      {
+        "subject": "DonnetDenhaut",
+        "predicate": "使用",
+        "object": "Salmson公司"
+      },
+      {
+        "subject": "DonnetDenhaut",
+        "predicate": "驻扎",
+        "object": "法国海军"
+      },
+      {
+        "subject": "DonnetDenhaut",
+        "predicate": "驻扎",
+        "object": "美国海军"
+      },
+      {
+        "subject": "DonnetDenhaut",
+        "predicate": "驻扎",
+        "object": "葡萄牙海军"
+      }
+    ]
+  }
+}

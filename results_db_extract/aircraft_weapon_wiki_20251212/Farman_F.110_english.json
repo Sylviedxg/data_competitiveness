@@ -1,0 +1,115 @@
+{
+  "dealStatus": 1,
+  "task_id": "74e32c8b-5451-429c-a6a8-dc78c7060afa",
+  "text_id": "Farman_F.110_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "法曼F.110",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "80e9cda4cda9fe5bc895d4cd4d889541",
+            "Name": "法曼F.110",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "双座炮兵观察机",
+              "国籍": "法国",
+              "制造商": "法曼航空工业公司(Farman Aviation Works)",
+              "设计师": "安托万德博伊松(Antoine de Boysson)",
+              "主要使用者": "法国空军(Aronautique Militaire)",
+              "生产数量": "50架",
+              "材料": "铝合金",
+              "结构": "传统的双翼结构及尾轮式起落架",
+              "动力系统": "萨尔姆松9Z水冷活塞发动机",
+              "发动机功率": "190千瓦/260马力",
+              "机组人员": "2人(飞行员观察员)",
+              "长度": "9.11米",
+              "翼展": "12.0米",
+              "高度": "3.19米",
+              "翼面积": "37平方米",
+              "空重": "735公斤",
+              "最大起飞重量": "1,420公斤",
+              "最大速度": "海平面时速191公里(119英里/小时)",
+              "实用升限": "6,600米",
+              "武器配置": "1挺固定式前射7.7毫米机枪;观察员座舱内配备2挺可灵活安装的机枪",
+              "载弹能力": "可挂载轻型炸弹",
+              "备注": "相关数据来源于法曼航空公司的官方资料",
+              "数据来源": "aircraft_weapon_wiki_20251212/Farman_F.110_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "法国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "1185a87770f81d8e5817a8463e8d2fe9",
+            "Name": "法国空军",
+            "ServiceBranch": "空军",
+            "Country": "法国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Farman_F.110_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "法曼航空工业公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "90c678b8fbf4948f18aaa8b11d7bb27d",
+            "Name": "法曼航空工业公司",
+            "Country": "法国",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "法曼F.110",
+            "MajorCustomers": "法国空军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Farman_F.110_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "法曼F.110",
+        "predicate": "制造",
+        "object": "法曼航空工业公司"
+      },
+      {
+        "subject": "法曼F.110",
+        "predicate": "使用",
+        "object": "法国空军"
+      },
+      {
+        "subject": "法国空军",
+        "predicate": "隶属",
+        "object": "法国"
+      }
+    ]
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "dealStatus": 1,
+  "task_id": "bffa4394-ab24-4e53-8231-8c9564b84db9",
+  "text_id": "m-119",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AGM119 Penguin",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "178c8a42eb34084dc1abca53dfbe9a7d",
+            "Name": "AGM119 Penguin",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "挪威",
+            "manufacturer": "Kongsberg Vpenfabrikk（后更名为Norsk F，再隶属于Kongsberg Defence Aerospace）",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "射程": "Mk 1: 20公里; Mk 2: 30公里; Mk 3: 40公里",
+              "数据来源": "designation-systems_20251217/m-119"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Kongsberg Defence Aerospace",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "9a6e2f2292faa5bc1b94fe85b6997dab",
+            "Name": "Kongsberg Defence Aerospace",
+            "Country": "挪威",
+            "FoundedYear": "",
+            "BusinessScope": "导弹研发与制造",
+            "KeyProducts": "AGM119 Penguin导弹",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-119"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "85ce34135a8a05a676132f72201e320f",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-119"
+            }
+          }
+        ]
+      },
+      {
+        "name": "挪威皇家海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "f0aa27d695965b6804f8340bd56e943e",
+            "Name": "挪威皇家海军",
+            "ServiceBranch": "海军",
+            "Country": "挪威",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-119"
+            }
+          }
+        ]
+      },
+      {
+        "name": "挪威皇家空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "c164c1d7fea40ac209653ecd0f5fdd45",
+            "Name": "挪威皇家空军",
+            "ServiceBranch": "空军",
+            "Country": "挪威",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-119"
+            }
+          }
+        ]
+      },
+      {
+        "name": "F16战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "737a2ad4ea73bde7fff37f6b96f6c77c",
+            "Name": "F16战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "F16",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "挪威",
+              "数据来源": "designation-systems_20251217/m-119"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AGM119 Penguin",
+        "predicate": "制造",
+        "object": "Kongsberg Defence Aerospace"
+      },
+      {
+        "subject": "AGM119 Penguin Mk 2 Mod 7",
+        "predicate": "使用",
+        "object": "F16战斗机"
+      },
+      {
+        "subject": "美国海军",
+        "predicate": "使用",
+        "object": "AGM119 Penguin"
+      },
+      {
+        "subject": "挪威皇家海军",
+        "predicate": "使用",
+        "object": "AGM119 Penguin"
+      },
+      {
+        "subject": "挪威皇家空军",
+        "predicate": "使用",
+        "object": "AGM119 Penguin Mk 2 Mod 7"
+      }
+    ]
+  }
+}

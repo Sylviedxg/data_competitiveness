@@ -1,0 +1,124 @@
+{
+  "dealStatus": 1,
+  "task_id": "cdb76994-0c80-4323-945e-5cfd16432112",
+  "text_id": "Fokker_K.I_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "福克 K.I.M.9",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "62e59c2a525ad8728de5f21af911e0ac",
+            "Name": "福克 K.I.M.9",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "是",
+            "friend_foe": "友方",
+            "update_time": "1915年",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "实验性飞机",
+              "国家起源": "德国",
+              "设计者": "安东尼福克(Anthony Fokker)",
+              "制造数量": "1架",
+              "正式名称": "Kampfflugzeug M.9",
+              "所属国家": "德国",
+              "所属军种": "空军",
+              "数据来源": "aircraft_weapon_wiki_20251212/Fokker_K.I_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "福克飞机公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "c1add1b303d75c042a57c0d6190ff64a",
+            "Name": "福克飞机公司",
+            "Country": "德国",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "福克 K.I.M.9",
+            "MajorCustomers": "德军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Fokker_K.I_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "e5028dc52be41554c9e7143c18bdb04d",
+            "Name": "德军",
+            "ServiceBranch": "空军",
+            "Country": "德国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Fokker_K.I_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Oberursel发动机厂",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "ccc3c4a22d484a70f2a38b763534eb3d",
+            "Name": "Oberursel发动机厂",
+            "Country": "德国",
+            "FoundedYear": "",
+            "BusinessScope": "发动机制造",
+            "KeyProducts": "U.0型旋转发动机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Fokker_K.I_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "福克 K.I.M.9",
+        "predicate": "制造",
+        "object": "福克飞机公司"
+      },
+      {
+        "subject": "福克 K.I.M.9",
+        "predicate": "驻扎",
+        "object": "德军"
+      },
+      {
+        "subject": "福克 K.I.M.9",
+        "predicate": "使用",
+        "object": "U.0型旋转发动机"
+      },
+      {
+        "subject": "U.0型旋转发动机",
+        "predicate": "制造",
+        "object": "Oberursel发动机厂"
+      }
+    ]
+  }
+}

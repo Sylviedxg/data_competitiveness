@@ -1,0 +1,106 @@
+{
+  "dealStatus": 1,
+  "task_id": "712961cb-3c56-4cd1-b73d-115f9277fe50",
+  "text_id": "Aero_Ae_03_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Ae 03",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "b09c050f713cb7aa84cd17783d9495dd",
+            "Name": "Ae 03",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "侦察机",
+              "国籍": "捷克斯洛伐克",
+              "制造商": "Aero",
+              "制造数量": "1架",
+              "设计背景": "Ae 03是一款原型军用侦察机,设计于1921年(wiki1921inaviation)。该机型属于单翼飞机,其设计完全由Aero Vodochody公司独立完成(与该公司在第一次世界大战期间基于他人技术许可生产的机型不同)。原计划为该飞机配备涡轮增压器,但随着研发进展发现最终成品的重量会超过捷克空军的要求。由于重新设计过于复杂且不切实际,该项目在飞机正式试飞前便被终止了。",
+              "机组人员": "2人",
+              "翼展": "8.2米(26英尺11英寸)",
+              "翼面积": "18.7平方米(201平方英尺)",
+              "动力系统": "1台HispanoSuiza 8Aa型V8水冷活塞发动机(功率134千瓦/180马力)",
+              "武器配置": "1挺机枪",
+              "数据来源": "aircraft_weapon_wiki_20251212/Aero_Ae_03_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Aero Vodochody公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "f5563122b7c959d1859a0b3823c1ab5f",
+            "Name": "Aero Vodochody公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Aero Vodochody公司",
+              "备注": "与该公司在第一次世界大战期间基于他人技术许可生产的机型不同",
+              "数据来源": "aircraft_weapon_wiki_20251212/Aero_Ae_03_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "HispanoSuiza 8Aa型V8水冷活塞发动机",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "5316a554a352acff58c3f1c5a8c1f31f",
+            "Name": "HispanoSuiza 8Aa型V8水冷活塞发动机",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功率": "134千瓦/180马力",
+              "数据来源": "aircraft_weapon_wiki_20251212/Aero_Ae_03_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Ae 03",
+        "predicate": "制造",
+        "object": "Aero Vodochody公司"
+      },
+      {
+        "subject": "Ae 03",
+        "predicate": "使用",
+        "object": "HispanoSuiza 8Aa型V8水冷活塞发动机"
+      }
+    ]
+  }
+}

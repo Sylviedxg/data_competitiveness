@@ -1,0 +1,126 @@
+{
+  "dealStatus": 1,
+  "task_id": "60151c97-71d7-4017-9158-387f21ce385c",
+  "text_id": "未识别型号_143",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Nettuno-4100",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "914aeefbd880a948fd7e70fdd5a2adde",
+            "Name": "Nettuno-4100",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "Nettuno-4100",
+              "类别": "电子战系统",
+              "俯仰角覆盖范围": "-10° ~ -30°",
+              "描述": "全固态二维相控阵电子干扰系统，可与Nettuno-2100系统的ESM子系统结合，构成实用型舰载电子战系统Nettuno-2100/4100。干扰相控阵天线可分两舷配置，波束瞄准精度高，有效功率大，无ERP损耗，控制波束瞄准的开关转换时间大约为几百纳秒，几乎能同时干扰4个来自不同方向的不同目标。装舰后，用电子波束稳定系统去补偿载舰运动。",
+              "数据来源": "世界航母雷达与电子战系统手册/wsb_143"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Nettuno-2100",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "c1766f0b8bccddecabd36fc0ac83b851",
+            "Name": "Nettuno-2100",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "Nettuno-2100",
+              "类别": "电子战系统",
+              "描述": "与Nettuno-4100干扰相控阵天线结合，构成实用型舰载电子战系统Nettuno-2100/4100。",
+              "数据来源": "世界航母雷达与电子战系统手册/wsb_143"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Nettuno-4000 ECM",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "6a3dfb51b9465584fcd44c753066993f",
+            "Name": "Nettuno-4000 ECM",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "Nettuno-4000 ECM",
+              "类别": "电子战系统",
+              "描述": "与Nettuno-4100系统相似，也是一种全固态二维相控阵电子干扰系统。",
+              "数据来源": "世界航母雷达与电子战系统手册/wsb_143"
+            }
+          }
+        ]
+      },
+      {
+        "name": "RQN-5 ESM",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "146f099734f6d405cfa9dd89f5ae3196",
+            "Name": "RQN-5 ESM",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "RQN-5 ESM",
+              "类别": "电子战系统",
+              "描述": "曾与Nettuno-4100 ECM组成舰用综合电子战系统。",
+              "数据来源": "世界航母雷达与电子战系统手册/wsb_143"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Nettuno-4100",
+        "predicate": "结合",
+        "object": "Nettuno-2100"
+      },
+      {
+        "subject": "Nettuno-4000 ECM",
+        "predicate": "类似",
+        "object": "Nettuno-4100"
+      },
+      {
+        "subject": "RQN-5 ESM",
+        "predicate": "组成",
+        "object": "Nettuno-4100"
+      }
+    ]
+  }
+}

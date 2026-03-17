@@ -1,0 +1,120 @@
+{
+  "dealStatus": 1,
+  "task_id": "bb9899a4-20b4-4d88-92f8-52812dcecd70",
+  "text_id": "Revingehed",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "雷文格赫德",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "a457f7b4ed70d5edb81344be36439e7a",
+            "Name": "雷文格赫德",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "2007年",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "瑞典南部伦德(Lund)以东约20公里处",
+              "面积": "4,600公顷",
+              "描述": "包括森林和开阔水域,主要由南斯堪的纳维亚团(South Scanian Regiment,编号P 7)使用",
+              "数据来源": "military_supply_depot_251217/Revingehed"
+            }
+          }
+        ]
+      },
+      {
+        "name": "南斯堪的纳维亚团",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "b82dc652837227941fd6572fccb6b0c3",
+            "Name": "南斯堪的纳维亚团",
+            "ServiceBranch": "装甲部队",
+            "Country": "瑞典",
+            "image_url": "",
+            "ExtendInfo": {
+              "编号": "P 7",
+              "数据来源": "military_supply_depot_251217/Revingehed"
+            }
+          }
+        ]
+      },
+      {
+        "name": "南斯堪的纳维亚步兵团",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "9de598e313857e196bc79bbbf995051a",
+            "Name": "南斯堪的纳维亚步兵团",
+            "ServiceBranch": "",
+            "Country": "瑞典",
+            "image_url": "",
+            "ExtendInfo": {
+              "编号": "I 7",
+              "数据来源": "military_supply_depot_251217/Revingehed"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Stridsvagn 122",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "347350cab7cb99f67c3c322d8a9baaf4",
+            "Name": "Stridsvagn 122",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "瑞典",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Revingehed"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "南斯堪的纳维亚团",
+        "predicate": "驻扎",
+        "object": "雷文格赫德"
+      },
+      {
+        "subject": "Stridsvagn 122",
+        "predicate": "位于",
+        "object": "雷文格赫德"
+      },
+      {
+        "subject": "南斯堪的纳维亚步兵团",
+        "predicate": "隶属",
+        "object": "南斯堪的纳维亚团"
+      }
+    ]
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "dealStatus": 1,
+  "task_id": "837ea6a0-4989-44b7-8d97-bba87208b969",
+  "text_id": "frr60-2",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AN/FRR-60",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "1b4b75f5da3c365d98ca55a0deff10a0",
+            "Name": "AN/FRR-60",
+            "Model": "AN/FRR-60",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "TMC公司",
+            "Comments": "采用双分集技术的合成波段接收机",
+            "Country": "",
+            "Frequency": "HF",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "data_navy_radio_20251215/frr60-2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "TMC DDR-5A",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "58c92a58e0c0209fb113fab45fba201b",
+            "Name": "TMC DDR-5A",
+            "Model": "TMC DDR-5A",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "TMC公司",
+            "Comments": "单合成器版本，后被升级为TMC DDR-5C",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "data_navy_radio_20251215/frr60-2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "TMC DDR-5C",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "f4366bcae3b1f3714b6b472034a02140",
+            "Name": "TMC DDR-5C",
+            "Model": "TMC DDR-5C",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "TMC公司",
+            "Comments": "双合成器版本，升级自TMC DDR-5A",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "data_navy_radio_20251215/frr60-2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "TMC公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "d375e3878f0840f7f086139fddf72b52",
+            "Name": "TMC公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "通信系统制造",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "TMC公司",
+              "数据来源": "data_navy_radio_20251215/frr60-2"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AN/FRR-60",
+        "predicate": "制造",
+        "object": "TMC公司"
+      },
+      {
+        "subject": "TMC DDR-5A",
+        "predicate": "升级为",
+        "object": "TMC DDR-5C"
+      }
+    ]
+  },
+  "error_msg": ""
+}

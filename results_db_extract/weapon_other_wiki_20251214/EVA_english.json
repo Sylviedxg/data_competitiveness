@@ -1,0 +1,124 @@
+{
+  "dealStatus": 1,
+  "task_id": "d1a0dd5a-9242-4f96-8981-e8502b8d11e5",
+  "text_id": "EVA_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "155毫米SpGH EVA自走榴弹炮",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "a65d99b8708c9efa6cec6d041e0e91cc",
+            "Name": "155毫米SpGH EVA自走榴弹炮",
+            "c_name": "",
+            "e_name": "",
+            "category": "自走榴弹炮",
+            "origin_country": "斯洛伐克",
+            "manufacturer": "Konstrukta Defence公司",
+            "length": "11.2米",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "质量": "20.2吨(型号66);28吨(型号88)",
+              "宽度": "2.55米",
+              "高度": "3.33米",
+              "乘员人数": "3人",
+              "口径": "155毫米(6.1英寸)",
+              "炮管数量": "5根",
+              "射速": "每分钟5发(初始状态);每分钟13发(3分钟后)",
+              "最大射程": "使用ERFB-BB弹药时为41公里(25英里)",
+              "技术特点": "基于Tatra 815 6x6卡车底盘设计,也可适配8x8卡车底盘;全部操作实现自动化,可在装甲驾驶舱内完成;支持多枚炮弹同时发射的功能,并可接入营级火力指挥系统",
+              "机动性": "采用Tatra 815 6x6底盘,具备高机动性(型号88底盘时射程可达700公里/430英里,速度80公里/小时)",
+              "其他版本": "EVA M2",
+              "数据来源": "weapon_other_wiki_20251214/EVA_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "EVA M2",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "8c082c3367fa5ffdc0cd9ab550409da6",
+            "Name": "EVA M2",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "质量": "27吨",
+              "射速": "每分钟5发(初始状态);每分钟13发(3分钟后)",
+              "最大射程": "使用ERFB-BB弹药时为41公里(25英里)",
+              "测试情况": "2024年8月,Konstrukta Defence公司对EVA M2进行了测试,评估了其射击性能结构强度及机动性",
+              "市场应用": "马来西亚军方已选定EVA M2作为下一代自走榴弹炮,预计将于2024年10月正式装备",
+              "数据来源": "weapon_other_wiki_20251214/EVA_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "马来西亚",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "34c08991738007087321fdad058d8d48",
+            "Name": "马来西亚",
+            "Code": "MY",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/EVA_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Konstrukta Defence公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "0570e1d1e8f13a61434599137dab3738",
+            "Name": "Konstrukta Defence公司",
+            "Country": "斯洛伐克",
+            "FoundedYear": "",
+            "BusinessScope": "开发自走榴弹炮",
+            "KeyProducts": "155毫米SpGH EVA自走榴弹炮",
+            "MajorCustomers": "马来西亚军方",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/EVA_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "155毫米SpGH EVA自走榴弹炮",
+        "predicate": "制造",
+        "object": "Konstrukta Defence公司"
+      },
+      {
+        "subject": "EVA M2",
+        "predicate": "隶属",
+        "object": "155毫米SpGH EVA自走榴弹炮"
+      },
+      {
+        "subject": "马来西亚",
+        "predicate": "使用",
+        "object": "EVA M2"
+      }
+    ]
+  },
+  "error_msg": ""
+}

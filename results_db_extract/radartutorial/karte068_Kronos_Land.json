@@ -1,0 +1,121 @@
+{
+  "dealStatus": 1,
+  "task_id": "d3330075-91ba-45a3-8637-325ee58e63d2",
+  "text_id": "karte068_Kronos_Land",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Kronos Land",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "ecae431e1d47ff3a2799a6e219caac24",
+            "Name": "Kronos Land",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "C波段(IEEE命名)或G波段(NATO命名)",
+            "Range": "250公里",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "Peak Power",
+            "AveragePower": "Average Power",
+            "RPM": "60",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "picimg0406802s.jpg",
+            "ExtendInfo": {
+              "频率": "C波段",
+              "探测范围": "250公里",
+              "天线旋转速度": "60转/分钟(60 r.p.m.)",
+              "数据来源": "radartutorial/karte068_Kronos_Land"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Sirius",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "31b5556f584287aff6e83d5ba9088e08",
+            "Name": "Sirius",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "MBDA S.A.S.(Matra BAe Dynamics Arospatiale)公司",
+            "length": "",
+            "weight": "",
+            "image_url": "picimg0406802s.jpg",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte068_Kronos_Land"
+            }
+          }
+        ]
+      },
+      {
+        "name": "意大利军事机场",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "f2f68c2ba627db14a983bf117827d46e",
+            "Name": "意大利军事机场",
+            "acquire_time": "",
+            "icao": "",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "",
+            "apttype_name": "",
+            "country_code": "",
+            "country_name": "",
+            "state": "",
+            "city": "",
+            "full_name": "",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "",
+            "taf_elevation_m": "",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "airport_use": "",
+            "runways_count": "",
+            "update_time": "",
+            "image_url": "picimg0406802s.jpg",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte068_Kronos_Land"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Kronos Land",
+        "predicate": "驻扎",
+        "object": "意大利军事机场"
+      },
+      {
+        "subject": "Sirius",
+        "predicate": "使用",
+        "object": "Kronos Land"
+      }
+    ]
+  }
+}

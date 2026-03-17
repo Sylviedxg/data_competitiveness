@@ -1,0 +1,133 @@
+{
+  "dealStatus": 1,
+  "task_id": "8cab54ef-bb6e-4873-be74-a6cdab32bf9a",
+  "text_id": "Penicillin_counterartillery_system",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Penicillin",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "5b8f57a6640c764572de8ca4f6cef509",
+            "Name": "Penicillin",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Ruselectronics公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "俄罗斯",
+              "探测范围": "25公里",
+              "识别时间": "5秒",
+              "装备时间": "2020年",
+              "通信距离": "40公里",
+              "操作人员": "俄罗斯陆军地面部队",
+              "搭载平台": "Kamaz 6350底盘",
+              "数据来源": "radar_wikipedia_20251210/Penicillin_counterartillery_system"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Kamaz 6350",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "66b5b15c4a1c130f33f62ff1b9ca4ddb",
+            "Name": "Kamaz 6350",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "底盘",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载平台": "Penicillin系统",
+              "数据来源": "radar_wikipedia_20251210/Penicillin_counterartillery_system"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Ruselectronics公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e90363f64ab576f1e897b268819cfe2c",
+            "Name": "Ruselectronics公司",
+            "Country": "俄罗斯",
+            "FoundedYear": "",
+            "BusinessScope": "开发声热火炮侦察系统",
+            "KeyProducts": "Penicillin声热火炮侦察系统",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radar_wikipedia_20251210/Penicillin_counterartillery_system"
+            }
+          }
+        ]
+      },
+      {
+        "name": "俄罗斯陆军地面部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "81bda0872a9cea1d27f1433bfeb53c2c",
+            "Name": "俄罗斯陆军地面部队",
+            "ServiceBranch": "陆军",
+            "Country": "俄罗斯",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radar_wikipedia_20251210/Penicillin_counterartillery_system"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Penicillin",
+        "predicate": "使用",
+        "object": "Kamaz 6350"
+      },
+      {
+        "subject": "Penicillin",
+        "predicate": "制造",
+        "object": "Ruselectronics公司"
+      },
+      {
+        "subject": "Penicillin",
+        "predicate": "使用",
+        "object": "俄罗斯陆军地面部队"
+      }
+    ]
+  },
+  "error_msg": ""
+}

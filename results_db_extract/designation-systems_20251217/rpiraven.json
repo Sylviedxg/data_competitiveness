@@ -1,0 +1,140 @@
+{
+  "dealStatus": 1,
+  "task_id": "a251ed0b-5bf7-4935-bdb2-cd385c957f94",
+  "text_id": "rpiraven",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "RPI Raven",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "994de55fd11bc9f96ac2a47573ec5236",
+            "Name": "RPI Raven",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Rocket Power Inc.(RPI)",
+            "length": "3.16米",
+            "weight": "50公斤",
+            "image_url": "",
+            "ExtendInfo": {
+              "直径": "11.4厘米",
+              "最大飞行高度": "60公里",
+              "推进系统": "RPI 8.5KS1800发动机",
+              "数据来源": "designation-systems_20251217/rpiraven"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SidewinderRaven",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "2b6da09c40bd828684fc591dccc6a3d5",
+            "Name": "SidewinderRaven",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Rocket Power Inc.(RPI)",
+            "length": "5.16米",
+            "weight": "94公斤",
+            "image_url": "",
+            "ExtendInfo": {
+              "直径": "12.7厘米",
+              "最大飞行高度": "140公里",
+              "推进系统": "Sidewinder导弹发动机",
+              "数据来源": "designation-systems_20251217/rpiraven"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Rocket Power Inc.(RPI)",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "2924bd98d8d41a2c5a09134871aabf51",
+            "Name": "Rocket Power Inc.(RPI)",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "火箭研发与生产",
+            "KeyProducts": "RPI Raven, SidewinderRaven",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/rpiraven"
+            }
+          }
+        ]
+      },
+      {
+        "name": "白沙导弹试验场",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "73f2251679362ae24dd5ffe4b872c8d7",
+            "Name": "白沙导弹试验场",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "国家": "美国",
+              "数据来源": "designation-systems_20251217/rpiraven"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "RPI Raven",
+        "predicate": "制造",
+        "object": "Rocket Power Inc.(RPI)"
+      },
+      {
+        "subject": "SidewinderRaven",
+        "predicate": "制造",
+        "object": "Rocket Power Inc.(RPI)"
+      },
+      {
+        "subject": "RPI Raven",
+        "predicate": "测试",
+        "object": "白沙导弹试验场"
+      },
+      {
+        "subject": "美国海军研究办公室(ONR)",
+        "predicate": "委托",
+        "object": "Rocket Power Inc.(RPI)"
+      },
+      {
+        "subject": "美国陆军电子研究实验室",
+        "predicate": "采购",
+        "object": "SidewinderRaven"
+      }
+    ]
+  }
+}

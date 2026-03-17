@@ -1,0 +1,82 @@
+{
+  "dealStatus": 1,
+  "task_id": "9220524e-094f-40e7-aeae-1d455da27266",
+  "text_id": "plrs",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANTSQ129",
+        "type": "敌我识别系统",
+        "attributes": [
+          {
+            "ID": "5da902a928a261083872f3bdd5e533d4",
+            "Name": "ANTSQ129",
+            "Model": "ANTSQ129",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Mode": "",
+            "Crypto": "",
+            "ReplyDelay": "",
+            "Sensitivity": "",
+            "PeakPower": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "应用": "位置定位报告系统(PLRS)",
+              "功能": "提供三维定位信息，支持单位定位、路径引导、抗干扰通信",
+              "部署阶段": "已正式投入实战使用",
+              "定位精度": "15米以内",
+              "系统架构": "包含主站和备用主站，配备测试设备(TMDE Test Set)",
+              "网络架构": "利用地面/空中设备中继，实现超视距通信",
+              "抗干扰能力": "采用加密通信技术",
+              "便携式版本": "ANPSQ4便携式单元，重23磅，适用于排级使用",
+              "车辆安装": "可安装在车辆上，由车辆供电，天线直接连接到车辆",
+              "飞机应用": "安装在专用框架中，通过飞行员控制显示面板(PCDP)显示方位信息",
+              "历史发展": "最初为海军陆战队项目，1976年成为海军陆战队与陆军联合开发项目",
+              "数据来源": "fas_20251202/plrs"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Gulf War",
+        "type": "事件",
+        "attributes": [
+          {
+            "ID": "3c6a57fa6b5f30adc037e880426b4478",
+            "Name": "Gulf War",
+            "event_name": "Gulf War",
+            "event_type": "",
+            "occurrence_time": "",
+            "location": "",
+            "initiator": "",
+            "participant": "",
+            "ExtendInfo": {
+              "应用场景": "联军部队在地形复杂地区快速移动，需要精确定位信息协调作战",
+              "数据来源": "fas_20251202/plrs"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANTSQ129",
+        "predicate": "使用",
+        "object": "Gulf War"
+      }
+    ]
+  },
+  "error_msg": ""
+}

@@ -1,0 +1,91 @@
+{
+  "dealStatus": 1,
+  "task_id": "bcf7d095-9f76-4f1f-84db-d23b2d349186",
+  "text_id": "Bessonneau_hangar_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Bessonneau机库",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "cc64d8436e4266214a0639626ea3c190",
+            "Name": "Bessonneau机库",
+            "Location": "",
+            "Description": "Bessonneau机库是一种由木材和帆布制成的便携式飞机库,最初由法国空军(Aronautique Militaire)使用( 该机库采用模块化设计,由可轻松组装拆卸运输并在其他地点重新安装的零部件组成。其框架的主要材料为木材,通过木板钢制支架和螺栓进行连接;垂直支柱用于支撑屋顶桁架结构,整个结构还配备了大量的三角形连接件和梁。机库由多个这样的结构单元组成(每个单元包含69或12个构件),从而实现不同长度的需求。为了增强结构的刚性,机库的侧面和背面还加装了木质支撑结构;同时,绳索被用来将整个结构固定在打入地面的钢桩上。部分桁架的下方还安装了雪杆,这些雪杆带有铰链装置,可在降雪严重或风力较大时被放下以提供额外的支撑。机库的防水覆盖层则使用特制的帆布制成,并通过绳索固定在框架上。",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Bessonneau_hangar_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Paul公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "f8d114fa60438ddda05d2fe09005cfa3",
+            "Name": "Paul公司",
+            "Country": "萨默塞特郡马托克(Martock)",
+            "FoundedYear": "",
+            "BusinessScope": "生产防水材料",
+            "KeyProducts": "特制帆布",
+            "MajorCustomers": "Bessonneau机库",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Bessonneau_hangar_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Morane-Saulnier L型飞机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "eb7082d1fee24fa1572c4af1a1c2ae8d",
+            "Name": "Morane-Saulnier L型飞机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "搭载Morane-Saulnier L型飞机的飞机停放在Bessonneau制造的机库里,时间可能为1914或1915年。",
+              "数据来源": "weapon_other_wiki_20251214/Bessonneau_hangar_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Morane-Saulnier L型飞机",
+        "predicate": "停靠",
+        "object": "Bessonneau机库"
+      },
+      {
+        "subject": "Paul公司",
+        "predicate": "制造",
+        "object": "Bessonneau机库"
+      }
+    ]
+  },
+  "error_msg": ""
+}

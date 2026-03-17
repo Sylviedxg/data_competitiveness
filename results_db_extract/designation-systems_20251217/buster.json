@@ -1,0 +1,117 @@
+{
+  "dealStatus": 1,
+  "task_id": "b2174fe5-9bd9-4645-9eb9-bc5b97ac1c76",
+  "text_id": "buster",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Mission Technologies Buster",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "8f693240246a51da2030801daf540f70",
+            "Name": "Mission Technologies Buster",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Mission Technologies Inc.",
+            "length": "1.04米(3英尺5英寸)",
+            "weight": "4.5公斤(10磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "最大飞行高度": "3000米(10000英尺)",
+              "航程": "10公里(6英里)",
+              "续航时间": "4小时",
+              "载荷能力": "1.4公斤(3磅)",
+              "用途": "搭载电光/红外(EOIR)类型的监视设备",
+              "发射方式": "通过小型弹射装置进行发射",
+              "回收方式": "降落时依靠降落伞实现回收",
+              "设计特点": "独特的双翼设计(属于MiTex的专利技术)",
+              "采购情况": "2003年8月,美国陆军从Mission Technologies公司订购了首批Buster无人机。截至目前,陆军共购买了9套该无人机系统(每套包含4架飞行器)",
+              "使用单位": "美国陆军夜视实验室",
+              "使用目的": "用作微型无人机的传感器测试平台",
+              "参考资料": "20052030年无人机系统发展路线图(Defense Department, August 2005), [美国军用火箭与导弹目录,附录4](index.html)",
+              "最后更新时间": "2005年9月1日",
+              "数据来源": "designation-systems_20251217/buster"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Mission Technologies Inc.",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "2747ef93f8c3deaa5c3926fc14c111d2",
+            "Name": "Mission Technologies Inc.",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "开发便携式微型无人机",
+            "KeyProducts": "Mission Technologies Buster",
+            "MajorCustomers": "美国陆军",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Mission Technologies Inc.",
+              "数据来源": "designation-systems_20251217/buster"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "3097b352c013b2aa843ea21ec80763cb",
+            "Name": "美国陆军",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/buster"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军夜视实验室",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "f1d821f82aaeb1ebe5c8bea76057b85f",
+            "Name": "美国陆军夜视实验室",
+            "Location": "",
+            "Description": "用作微型无人机的传感器测试平台",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属单位": "美国陆军",
+              "数据来源": "designation-systems_20251217/buster"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Mission Technologies Buster",
+        "predicate": "制造",
+        "object": "Mission Technologies Inc."
+      },
+      {
+        "subject": "Mission Technologies Buster",
+        "predicate": "使用",
+        "object": "美国陆军夜视实验室"
+      },
+      {
+        "subject": "美国陆军",
+        "predicate": "采购",
+        "object": "Mission Technologies Buster"
+      }
+    ]
+  }
+}

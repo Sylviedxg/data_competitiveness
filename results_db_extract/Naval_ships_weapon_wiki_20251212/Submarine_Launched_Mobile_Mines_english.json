@@ -1,0 +1,159 @@
+{
+  "dealStatus": 1,
+  "task_id": "21bfef57-d4c0-4476-be21-dcd1e048fd1a",
+  "text_id": "Submarine_Launched_Mobile_Mines_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "潜艇发射式移动水雷",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "36c0f4df97a049b182ca4f8c72ec7486",
+            "Name": "潜艇发射式移动水雷",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "13英尺(4米)",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "海军水雷",
+              "产地": "美国",
+              "服役历史": "自1979年起投入使用,目前仍在服役中,由美国海军使用",
+              "生产情况": "1979年开始批量生产",
+              "质量": "1,765磅(800公斤)",
+              "弹头类型": "常规高爆炸药",
+              "弹头重量": "330磅(150公斤)",
+              "引爆机制": "结合磁异常探测器(Magnetic Anomaly Detector)地震仪及压力传感器(Pressure Sensor)来识别目标",
+              "推进系统": "电动机(Electric Motor)",
+              "作战范围": "约8英里(13公里)",
+              "部署方式": "这种水雷专为潜艇设计,可通过潜艇的鱼雷发射管进行投放",
+              "型号": "Mark 67型",
+              "所属部队": "美国海军",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Submarine_Launched_Mobile_Mines_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "蒙彼利埃号",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "07bd5753791019c915bbbb0f50ca7a47",
+            "Name": "蒙彼利埃号",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "US",
+            "country_name": "美国",
+            "ais_type_code": "SSN765",
+            "ais_type_name": "潜艇",
+            "vessel_class_code": "洛杉矶级",
+            "vessel_class_name": "攻击潜艇",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "美国",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Submarine_Launched_Mobile_Mines_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "洛杉矶级",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "f3bc5c21aa656829acbf75037d411dc7",
+            "Name": "洛杉矶级",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "洛杉矶级",
+            "vessel_class_name": "攻击潜艇",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Submarine_Launched_Mobile_Mines_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "c378824475e4706c9d6fdbfc45c7ee53",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Submarine_Launched_Mobile_Mines_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "潜艇发射式移动水雷",
+        "predicate": "驻扎",
+        "object": "蒙彼利埃号"
+      },
+      {
+        "subject": "蒙彼利埃号",
+        "predicate": "隶属",
+        "object": "美国海军"
+      },
+      {
+        "subject": "潜艇发射式移动水雷",
+        "predicate": "使用",
+        "object": "洛杉矶级"
+      }
+    ]
+  },
+  "error_msg": ""
+}

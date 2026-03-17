@@ -1,0 +1,167 @@
+{
+  "dealStatus": 1,
+  "task_id": "a8e40ffb-bb99-475f-8732-5c20e4e96ee7",
+  "text_id": "karte074_OR2",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "OR2雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "29923c2e09ad11ad2fd43d54cf491fff",
+            "Name": "OR2雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "TESLA Hloubtin",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "28002900 MHz(S波段)",
+            "Range": "80海里(约150公里)",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "2600 kW",
+            "AveragePower": "2720 W",
+            "RPM": "",
+            "Platform": "",
+            "Time": "1961年",
+            "Status": "",
+            "image_url": "picimg11807401s.jpg",
+            "ExtendInfo": {
+              "探测距离": "80海里(约150公里)",
+              "波束宽度": "0.9",
+              "英文名称": "OR2 Radar",
+              "中文名称": "OR2雷达",
+              "描述": "OR2雷达是由Prague的Tesla Hloubtin公司开发的机场监视雷达(Airport Surveillance Radar, ASR),可在S波段(IEEE命名)或E波段(NATO命名)下工作。该雷达主要用于监测机场周边飞行路径上飞机的运动情况。其系统采用了频率分集技术(通过两个磁控管发射器实现信号传输),并配备了MTI(Moving Target Indication)电路以增强目标识别能力。",
+              "数据来源": "radartutorial/karte074_OR2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "TESLA Hloubtin",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "75207eab06bab4af30840563a4596380",
+            "Name": "TESLA Hloubtin",
+            "Country": "Prague",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "OR2雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "TESLA Hloubtin",
+              "数据来源": "radartutorial/karte074_OR2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "布拉格机场",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "f49537f12faaaac258cd6f694a64bb4b",
+            "Name": "布拉格机场",
+            "acquire_time": "1960年",
+            "icao": "",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "",
+            "apttype_name": "",
+            "country_code": "",
+            "country_name": "",
+            "state": "",
+            "city": "",
+            "full_name": "",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "",
+            "taf_elevation_m": "",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "airport_use": "",
+            "runways_count": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "首台OR2雷达于1960年在布拉格机场投入使用",
+              "数据来源": "radartutorial/karte074_OR2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "柏林Schoenefeld机场",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "deecddc813e7bc22c1a01a02bbd5cee8",
+            "Name": "柏林Schoenefeld机场",
+            "acquire_time": "1961年",
+            "icao": "",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "",
+            "apttype_name": "",
+            "country_code": "",
+            "country_name": "",
+            "state": "",
+            "city": "",
+            "full_name": "",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "",
+            "taf_elevation_m": "",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "airport_use": "",
+            "runways_count": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "第二台OR2雷达于1961年在柏林Schoenefeld机场投入运行",
+              "数据来源": "radartutorial/karte074_OR2"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "OR2雷达",
+        "predicate": "制造",
+        "object": "TESLA Hloubtin"
+      },
+      {
+        "subject": "OR2雷达",
+        "predicate": "驻扎",
+        "object": "布拉格机场"
+      },
+      {
+        "subject": "OR2雷达",
+        "predicate": "驻扎",
+        "object": "柏林Schoenefeld机场"
+      }
+    ]
+  }
+}

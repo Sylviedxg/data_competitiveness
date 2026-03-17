@@ -1,0 +1,96 @@
+{
+  "dealStatus": 1,
+  "task_id": "f2094d7c-2d91-4996-a92e-5cf0694ce4ee",
+  "text_id": "Hanriot_HD.6_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "HD.6",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "bb2909f5e338b944571f7a34b6567892",
+            "Name": "HD.6",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "双座战斗机",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "法国",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Aeroplanes et Cie(隶属于Hanriot公司)",
+              "设计师": "Emile Dupont",
+              "生产数量": "1架",
+              "长度": "8.85米",
+              "翼展": "13.60米",
+              "高度": "2.90米",
+              "翼面积": "47.50平方米",
+              "空重": "810千克",
+              "总重": "1,250千克",
+              "最大速度": "225公里/小时(140英里/小时)",
+              "航程": "600公里",
+              "续航时间": "3小时",
+              "升限": "7,000米",
+              "1,000米爬升时间": "2分47秒",
+              "5,000米爬升时间": "19分20秒",
+              "武器": "2挺由飞行员操作的0.303英寸维克斯机枪(位于机头), 2挺刘易斯机枪(分别安装在后座舱及机身下方)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Hanriot_HD.6_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Salmson 18Z型水冷径向发动机",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "bbd028e2bd518663dc3db6ed93c763ad",
+            "Name": "Salmson 18Z型水冷径向发动机",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功率": "530马力",
+              "数据来源": "aircraft_weapon_wiki_20251212/Hanriot_HD.6_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "HD.6",
+        "predicate": "制造",
+        "object": "Aeroplanes et Cie"
+      },
+      {
+        "subject": "Aeroplanes et Cie",
+        "predicate": "隶属",
+        "object": "Hanriot公司"
+      },
+      {
+        "subject": "HD.6",
+        "predicate": "使用",
+        "object": "Salmson 18Z型水冷径向发动机"
+      }
+    ]
+  }
+}

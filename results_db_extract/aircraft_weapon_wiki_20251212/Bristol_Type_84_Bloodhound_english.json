@@ -1,0 +1,137 @@
+{
+  "dealStatus": 1,
+  "task_id": "b14d76cf-c0d3-422b-a318-c5b41d6a9a98",
+  "text_id": "Bristol_Type_84_Bloodhound_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "布里斯托尔血猎犬战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "d6318f777ba3ead62238a34226c3684f",
+            "Name": "布里斯托尔血猎犬战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "战斗/侦察机",
+              "制造商": "布里斯托尔飞机公司",
+              "设计师": "威尔弗雷德里德",
+              "生产状态": "仅制造了4架原型机",
+              "首飞时间": "1923年5月",
+              "所属国家": "英国",
+              "所属军种": "皇家空军",
+              "长度": "8.08米",
+              "翼展": "12.24米",
+              "高度": "3.25米",
+              "翼面积": "45.9平方米",
+              "空重": "1,141千克",
+              "总重": "1,921千克",
+              "动力系统": "1台布里斯托尔Jupiter IV九缸风冷活塞发动机(425马力/317千瓦)",
+              "最大速度": "210公里/小时(130英里/小时)",
+              "续航时间": "3小时",
+              "实用升限": "6,700米",
+              "翼载荷": "41.8千克/平方米",
+              "动力重量比": "0.16千瓦/千克",
+              "武器配置": "前置:1挺.303英寸维克斯机枪(Vickers Machine Gun); 后置:1挺.303英寸刘易斯机枪(Lewis Gun)",
+              "机组人员": "2人",
+              "数据来源": "aircraft_weapon_wiki_20251212/Bristol_Type_84_Bloodhound_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "布里斯托尔Jupiter IV",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "f147ac92ffd20d8cf356a546c5ce9e44",
+            "Name": "布里斯托尔Jupiter IV",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "布里斯托尔飞机公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "九缸风冷活塞发动机",
+              "功率": "425马力/317千瓦",
+              "数据来源": "aircraft_weapon_wiki_20251212/Bristol_Type_84_Bloodhound_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国皇家空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "260c00f45e6f52af2c54535e43ad4cc7",
+            "Name": "英国皇家空军",
+            "ServiceBranch": "空军",
+            "Country": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Bristol_Type_84_Bloodhound_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "布里斯托尔飞机公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "87a682913c6f751ecb80929428d77604",
+            "Name": "布里斯托尔飞机公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "布里斯托尔血猎犬战斗机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Bristol_Type_84_Bloodhound_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "布里斯托尔血猎犬战斗机",
+        "predicate": "制造",
+        "object": "布里斯托尔飞机公司"
+      },
+      {
+        "subject": "布里斯托尔血猎犬战斗机",
+        "predicate": "隶属",
+        "object": "英国皇家空军"
+      },
+      {
+        "subject": "布里斯托尔Jupiter IV",
+        "predicate": "使用",
+        "object": "布里斯托尔血猎犬战斗机"
+      }
+    ]
+  }
+}

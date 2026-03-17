@@ -1,0 +1,103 @@
+{
+  "dealStatus": 1,
+  "task_id": "2fe45651-789c-4220-954d-c7bacf23a8f1",
+  "text_id": "Martin_P7M_SubMaster_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "P7M",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "80751dabaa4b62bab681280dc1a4f0b2",
+            "Name": "P7M",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "反潜作战飞艇",
+              "制造商": "格伦L马丁公司",
+              "主要使用者": "美国海军",
+              "生产数量": "0架(仅制作了模型)",
+              "长度": "136英尺(41米)",
+              "翼展": "111英尺7英寸(34.01米)",
+              "高度": "39英尺(12米)",
+              "翼面积": "2,500平方英尺(230平方米)",
+              "动力系统": "4台莱特R1820活塞发动机(每台输出1,525马力/1,137千瓦), 2台通用电气YJ85涡轮喷气发动机(用于边界层控制,安装在外侧发动机舱后部)",
+              "最大速度": "400英里/小时(650公里/小时)",
+              "航程": "1,400英里(2,200公里)",
+              "实用升限": "25,300英尺(7,700米)",
+              "武器装备": "可携带导弹炸弹及深水炸弹(通过外部挂载点进行投放)",
+              "技术": "边界层控制(Boundary Layer Control, BLC)技术",
+              "数据来源": "aircraft_weapon_wiki_20251212/Martin_P7M_SubMaster_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "格伦L马丁公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "8fbc4766b98c53f061b6668075e105b1",
+            "Name": "格伦L马丁公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "格伦L马丁公司",
+              "数据来源": "aircraft_weapon_wiki_20251212/Martin_P7M_SubMaster_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "42899f0d3124d0b2d91804811589ae84",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Martin_P7M_SubMaster_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "P7M",
+        "predicate": "制造",
+        "object": "格伦L马丁公司"
+      },
+      {
+        "subject": "P7M",
+        "predicate": "使用",
+        "object": "美国海军"
+      }
+    ]
+  }
+}

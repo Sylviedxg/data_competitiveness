@@ -1,0 +1,138 @@
+{
+  "dealStatus": 1,
+  "task_id": "72c9b509-2b75-4144-a315-058f4287f2e0",
+  "text_id": "c-130pc",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "C130PC Quiet Knight",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "d260e41424e1dbb6ddbc9f6332c2264d",
+            "Name": "C130PC Quiet Knight",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "c130pcs.jpg",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/c-130pc"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Litton Amecom 公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "04a04b563382652768355324bbde2b8f",
+            "Name": "Litton Amecom 公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "开发基于多普勒效应的空中-地面测距技术",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Litton Amecom 公司",
+              "数据来源": "fas_20251202/c-130pc"
+            }
+          }
+        ]
+      },
+      {
+        "name": "PortalSoft Technologies 公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "f7c2eba9b84fc30c61943a52cde30b8c",
+            "Name": "PortalSoft Technologies 公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "提供显示处理器，包括数字地图显示功能、山脊线显示功能、地形跟随/避让功能",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "PortalSoft Technologies 公司",
+              "地理位置": "新墨西哥州阿尔伯克基市",
+              "数据来源": "fas_20251202/c-130pc"
+            }
+          }
+        ]
+      },
+      {
+        "name": "赖特-帕特森空军基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "a8244fa1b0b0bab483c362643b5f0eb1",
+            "Name": "赖特-帕特森空军基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "空军研究实验室先进架构集成部门",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "赖特-帕特森空军基地(Wright Patterson AFB)",
+              "数据来源": "fas_20251202/c-130pc"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "C130PC Quiet Knight",
+        "predicate": "使用",
+        "object": "PortalSoft Technologies 公司"
+      },
+      {
+        "subject": "Litton Amecom 公司",
+        "predicate": "制造",
+        "object": "基于多普勒效应的空中-地面测距技术"
+      },
+      {
+        "subject": "空军研究实验室先进架构集成部门",
+        "predicate": "资助",
+        "object": "C130PC Quiet Knight"
+      },
+      {
+        "subject": "空军研究实验室先进架构集成部门",
+        "predicate": "位于",
+        "object": "赖特-帕特森空军基地"
+      }
+    ]
+  }
+}

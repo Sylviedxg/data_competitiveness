@@ -1,0 +1,110 @@
+{
+  "dealStatus": 1,
+  "task_id": "59f97d04-2e1b-4392-bfaa-12e7dbdab606",
+  "text_id": "970414-press18",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "USNS Mount Baker",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "53a3f56452a0f594995a5801c0ecd82c",
+            "Name": "USNS Mount Baker",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "1996年12月18日",
+            "service_status_code": "维修中",
+            "service_status_name": "维修中",
+            "registry_port": "弗吉尼亚州诺福克",
+            "country_code": "",
+            "country_name": "美国",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "弹药运输船",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "非战斗舰船",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "总长度": "564英尺",
+              "最大宽度": "81英尺",
+              "最高航速": "20节",
+              "满载时的排水量": "22,541吨",
+              "所属机构": "MSC",
+              "数据来源": "fas_20251202/970414-press18"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MSC",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "47c01b45630217ac1d45578813deb0c7",
+            "Name": "MSC",
+            "Location": "",
+            "Description": "美国海军军事海运司令部",
+            "FacilityType": "军事后勤设施",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "美国",
+              "数据来源": "fas_20251202/970414-press18"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Norfolk Shipbuilding and Drydock Corporation",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "f13c77d6bdd4efa0bebae37d6aeb262a",
+            "Name": "Norfolk Shipbuilding and Drydock Corporation",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "船舶建造与维修",
+            "KeyProducts": "弹药运输船",
+            "MajorCustomers": "美国海军军事海运司令部",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/970414-press18"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "MSC",
+        "predicate": "获得合同",
+        "object": "Norfolk Shipbuilding and Drydock Corporation"
+      },
+      {
+        "subject": "USNS Mount Baker",
+        "predicate": "隶属",
+        "object": "MSC"
+      },
+      {
+        "subject": "USNS Mount Baker",
+        "predicate": "位于",
+        "object": "弗吉尼亚州诺福克"
+      }
+    ]
+  }
+}

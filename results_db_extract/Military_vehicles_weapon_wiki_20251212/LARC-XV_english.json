@@ -1,0 +1,72 @@
+{
+  "dealStatus": 1,
+  "task_id": "74f502dc-67b9-4991-a68f-94b8728c465b",
+  "text_id": "LARC-XV_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "LARCXV",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "9757e1bf87c443a3e336847edfca800a",
+            "Name": "LARCXV",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "Fruehauf Trailer Corporation",
+            "length": "45英尺(14米)",
+            "weight": "33,000磅(15,000公斤)",
+            "image_url": "",
+            "ExtendInfo": {
+              "宽度": "15英尺(5米)",
+              "高度": "16英尺(5米)",
+              "发动机": "2台Cummins V8300柴油发动机(每台功率300马力/220千瓦)",
+              "最高行驶速度": "陆地:30英里/小时(48公里/小时); 水上:9.5节(17.6公里/小时)",
+              "最大载重量": "15吨",
+              "生产数量": "约100辆",
+              "生产历史": "制造商: Fruehauf Trailer Corporation(隶属于其军用车辆部门)",
+              "简介": "LARCXV是一种采用铝制车身的两栖货运车辆,于1960年首次亮相。该车辆主要用于水上或陆地的货物运输任务,最大载重量为15吨。它全长45英尺宽15英尺高16英尺,配备了两台功率为300马力的柴油发动机。总共仅生产了约100辆,其中一部分被出口到了德国",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/LARC-XV_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Fruehauf Trailer Corporation",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "d1dcf865d5855f28d7f18673a77e8845",
+            "Name": "Fruehauf Trailer Corporation",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "军用车辆制造",
+            "KeyProducts": "LARCXV",
+            "MajorCustomers": "德国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/LARC-XV_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "LARCXV",
+        "predicate": "制造",
+        "object": "Fruehauf Trailer Corporation"
+      },
+      {
+        "subject": "Fruehauf Trailer Corporation",
+        "predicate": "隶属",
+        "object": "军用车辆部门"
+      }
+    ]
+  }
+}

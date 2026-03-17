@@ -1,0 +1,140 @@
+{
+  "dealStatus": 1,
+  "task_id": "a9cf8b0c-370e-42e0-8bc5-616b37c3903d",
+  "text_id": "991220-wire9932",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "尼米兹号",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "852cf37d6946eea9e38b7eb190cc9a13",
+            "Name": "尼米兹号",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "美国海军",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/991220-wire9932"
+            }
+          }
+        ]
+      },
+      {
+        "name": "NAVSEA纽波特纽斯造船厂",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "bafe6af67d0d233be49f8ceeafa7c887",
+            "Name": "NAVSEA纽波特纽斯造船厂",
+            "Location": "美国",
+            "Description": "负责船舶建造和维修，完成尼米兹号航空母舰的燃料补给及大修工作",
+            "FacilityType": "造船厂",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/991220-wire9932"
+            }
+          }
+        ]
+      },
+      {
+        "name": "史蒂文F菲尔克斯",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "83397319227c26888c38fe108420ad46",
+            "Name": "史蒂文F菲尔克斯",
+            "FullName": "史蒂文F菲尔克斯",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "尼米兹号指挥官",
+            "Organization": "美国海军",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "完成尼米兹号航空母舰燃料补给工作",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/991220-wire9932"
+            }
+          }
+        ]
+      },
+      {
+        "name": "杰弗里A布鲁克斯",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "ea0952f9ea2a255f1e08074f36c5f507",
+            "Name": "杰弗里A布鲁克斯",
+            "FullName": "杰弗里A布鲁克斯",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "NAVSEA纽波特纽斯造船厂负责人",
+            "Organization": "NAVSEA",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "监督尼米兹号航空母舰燃料补给及大修项目",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/991220-wire9932"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "尼米兹号",
+        "predicate": "位于",
+        "object": "NAVSEA纽波特纽斯造船厂"
+      },
+      {
+        "subject": "NAVSEA纽波特纽斯造船厂",
+        "predicate": "执行",
+        "object": "尼米兹号燃料补给及大修工作"
+      },
+      {
+        "subject": "史蒂文F菲尔克斯",
+        "predicate": "签署",
+        "object": "尼米兹号燃料补给工作完成文件"
+      },
+      {
+        "subject": "杰弗里A布鲁克斯",
+        "predicate": "监督",
+        "object": "尼米兹号燃料补给及大修项目"
+      }
+    ]
+  }
+}

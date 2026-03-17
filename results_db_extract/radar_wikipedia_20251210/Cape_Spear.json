@@ -1,0 +1,122 @@
+{
+  "dealStatus": 1,
+  "task_id": "f0008620-70b2-454c-b59b-bb26f69c49e1",
+  "text_id": "Cape_Spear",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Cape Spear雷达站",
+        "type": "雷达站",
+        "attributes": [
+          {
+            "ID": "67f57629049f0d2148e7c233a9731fef",
+            "Name": "Cape Spear雷达站",
+            "Location": "纽芬兰岛",
+            "Operator": "第685航空警戒中队(685th Air Warning Squadron)",
+            "Description": "属于美国通用监视雷达系统的一部分，用于保障航行安全",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radar_wikipedia_20251210/Cape_Spear"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第685航空警戒中队(685th Aircraft Control and Warning Squadron)",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "53588c23efa63ec47c1c060ca8b807cb",
+            "Name": "第685航空警戒中队(685th Aircraft Control and Warning Squadron)",
+            "ServiceBranch": "空军",
+            "Country": "加拿大",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radar_wikipedia_20251210/Cape_Spear"
+            }
+          }
+        ]
+      },
+      {
+        "name": "纽芬兰基地司令部(Newfoundland Base Command)",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "7d204da8d29d5ca5d672c7193a7e966e",
+            "Name": "纽芬兰基地司令部(Newfoundland Base Command)",
+            "ServiceBranch": "空军",
+            "Country": "加拿大",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radar_wikipedia_20251210/Cape_Spear"
+            }
+          }
+        ]
+      },
+      {
+        "name": "圣约翰斯国际机场(St. Johns International Airport)",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "c46bd8c2bf9c46569d9de2bd9bed027b",
+            "Name": "圣约翰斯国际机场(St. Johns International Airport)",
+            "acquire_time": "",
+            "icao": "",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "",
+            "apttype_name": "",
+            "country_code": "CA",
+            "country_name": "加拿大",
+            "state": "",
+            "city": "圣约翰斯",
+            "full_name": "",
+            "fltcat": "国际、国内",
+            "fltcat_name": "",
+            "elevation": "",
+            "taf_elevation_m": "",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "airport_use": "",
+            "runways_count": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radar_wikipedia_20251210/Cape_Spear"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Cape Spear雷达站",
+        "predicate": "隶属",
+        "object": "纽芬兰基地司令部(Newfoundland Base Command)"
+      },
+      {
+        "subject": "Cape Spear雷达站",
+        "predicate": "驻扎",
+        "object": "纽芬兰岛"
+      },
+      {
+        "subject": "Cape Spear雷达站",
+        "predicate": "监测",
+        "object": "圣约翰斯国际机场(St. Johns International Airport)"
+      },
+      {
+        "subject": "第685航空警戒中队(685th Aircraft Control and Warning Squadron)",
+        "predicate": "驻扎",
+        "object": "Cape Spear雷达站"
+      }
+    ]
+  },
+  "error_msg": ""
+}

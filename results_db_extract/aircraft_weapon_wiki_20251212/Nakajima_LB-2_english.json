@@ -1,0 +1,132 @@
+{
+  "dealStatus": 1,
+  "task_id": "39c21dd0-fda8-4106-8045-558c24d0bd3e",
+  "text_id": "Nakajima_LB-2_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "中岛LB2",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "851e7c4faab010676a6d2858ee2975ed",
+            "Name": "中岛LB2",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "轰炸机",
+            "country_code": "",
+            "country_name": "日本",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "中岛飞机公司",
+              "设计师": "松原健一(Kenichi Matsumara)",
+              "主要使用者": "满洲国国家航空公司",
+              "生产数量": "1架",
+              "首飞时间": "1936年",
+              "长度": "19.33米(63英尺5英寸)",
+              "翼展": "26.69米(87英尺6.5英寸)",
+              "高度": "5.45米(17英尺10.5英寸)",
+              "翼面积": "97.96平方米(1,055平方英尺)",
+              "空重": "5,750千克(12,676磅)",
+              "总重": "9,630千克(21,230磅)",
+              "发动机": "2台中岛Hikari发动机(每台功率600千瓦/800马力)",
+              "最大速度": "328公里/小时(204英里/小时,177节)",
+              "巡航速度": "242公里/小时(150英里/小时,130节)",
+              "航程": "6,000公里(3,750英里,3,260海里)",
+              "武器配置": "2挺7.7毫米(.303英寸)Type 92机枪;可携带800公斤炸弹",
+              "数据来源": "aircraft_weapon_wiki_20251212/Nakajima_LB-2_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "晓号",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "5b134d9f47cff144a3e108b2c4130eac",
+            "Name": "晓号",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "满洲国",
+              "交付时间": "1937年",
+              "报废时间": "1941年",
+              "报废地点": "沈阳",
+              "数据来源": "aircraft_weapon_wiki_20251212/Nakajima_LB-2_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "中岛飞机公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "8f4f7c4efe92b8de21d859b5321055d7",
+            "Name": "中岛飞机公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "中岛LB2",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "中岛飞机公司",
+              "数据来源": "aircraft_weapon_wiki_20251212/Nakajima_LB-2_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "中岛LB2",
+        "predicate": "制造",
+        "object": "中岛飞机公司"
+      },
+      {
+        "subject": "中岛LB2",
+        "predicate": "改装成",
+        "object": "晓号"
+      },
+      {
+        "subject": "晓号",
+        "predicate": "交付",
+        "object": "满洲国国家航空公司"
+      },
+      {
+        "subject": "晓号",
+        "predicate": "报废",
+        "object": "沈阳"
+      }
+    ]
+  }
+}

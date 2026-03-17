@@ -1,0 +1,103 @@
+{
+  "dealStatus": 1,
+  "task_id": "9718a721-5cbb-4f3f-ae32-9ea71486c235",
+  "text_id": "Martin_MO_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "马丁MO",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "e66c8edab42923ab1b7a8f85a05e2509",
+            "Name": "马丁MO",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "观测用单翼飞机",
+              "制造商": "格伦L马丁公司",
+              "主要用户": "美国海军",
+              "生产数量": "36架",
+              "机身结构": "全金属结构,外覆织物",
+              "动力系统": "配备柯蒂斯D12发动机,输出功率为435马力(324千瓦)",
+              "飞行性能": "最大飞行速度为105英里/小时(169公里/小时)",
+              "变体": "MO1的生产版本:专为美国海军设计,共制造36架",
+              "使用国家": "美国海军",
+              "数据来源": "aircraft_weapon_wiki_20251212/Martin_MO_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "格伦L马丁公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "d5fe43f23c8533723e2d245d9040c592",
+            "Name": "格伦L马丁公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "马丁MO",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "格伦L马丁公司",
+              "数据来源": "aircraft_weapon_wiki_20251212/Martin_MO_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "1edcee030255cd0f50b548775a7e2c3e",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Martin_MO_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "马丁MO",
+        "predicate": "制造",
+        "object": "格伦L马丁公司"
+      },
+      {
+        "subject": "马丁MO",
+        "predicate": "使用",
+        "object": "美国海军"
+      },
+      {
+        "subject": "格伦L马丁公司",
+        "predicate": "制造",
+        "object": "马丁MO"
+      }
+    ]
+  }
+}

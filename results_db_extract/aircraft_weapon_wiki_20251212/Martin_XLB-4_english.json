@@ -1,0 +1,130 @@
+{
+  "dealStatus": 1,
+  "task_id": "2df63c80-af57-44a3-8e73-ffdc8b122997",
+  "text_id": "Martin_XLB-4_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "马丁XLB4",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "eb1e52bebfdee9d2ad9535ec0a728b55",
+            "Name": "马丁XLB4",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "中型轰炸机",
+              "制造商": "马丁公司",
+              "现状": "仅处于设计阶段(Paper project)",
+              "生产数量": "0架",
+              "机组人员": "5人",
+              "长度": "44英尺8英寸(13.61米)",
+              "翼展": "76英尺(23米)",
+              "高度": "16英尺7英寸(5.06米)",
+              "翼面积": "1,203.0平方英尺(111.76平方米)",
+              "空重": "5,891磅(2,672千克)",
+              "总重": "11,982磅(5,435千克)",
+              "动力系统": "2台普拉特惠特尼R1690霍尼特发动机(每台输出功率525马力/391千瓦)",
+              "最大飞行速度": "69英里/小时(111公里/小时)",
+              "翼载荷": "9.98磅/平方英尺(48.7千克/平方米)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Martin_XLB-4_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "马丁公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "9de7211a635f14920f771ac0cb826ea7",
+            "Name": "马丁公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "马丁公司",
+              "数据来源": "aircraft_weapon_wiki_20251212/Martin_XLB-4_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "普拉特惠特尼R1690霍尼特",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "5a998f23bbebd20f3ac6011aff060272",
+            "Name": "普拉特惠特尼R1690霍尼特",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "普拉特惠特尼公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "输出功率": "525马力/391千瓦",
+              "数据来源": "aircraft_weapon_wiki_20251212/Martin_XLB-4_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军航空队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "5644b49814d2c508d5f0bdd229eeab78",
+            "Name": "美国陆军航空队",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Martin_XLB-4_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "马丁XLB4",
+        "predicate": "制造",
+        "object": "马丁公司"
+      },
+      {
+        "subject": "马丁XLB4",
+        "predicate": "使用",
+        "object": "普拉特惠特尼R1690霍尼特"
+      },
+      {
+        "subject": "美国陆军航空队",
+        "predicate": "采购",
+        "object": "马丁XLB4"
+      }
+    ]
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "dealStatus": 1,
+  "task_id": "951c57e8-2b91-45f9-808f-6c0a7198e48d",
+  "text_id": "Almas_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "阿尔马斯导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "3f62a4cd83475fc87cd80eac0fb90d6e",
+            "Name": "阿尔马斯导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "地对地导弹(Surface-to-Surface Missile), 空对地导弹(Air-to-Surface Missile)",
+            "origin_country": "伊朗",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "服役时间": "自2021年起投入使用(需进一步确认)",
+              "使用场景": "参与以色列与真主党之间的冲突(2023-2024年)",
+              "弹头": "串联式高爆弹头(Tandem HEAT)或热压炸弹(Thermobaric Bomb)",
+              "推进系统": "固体燃料火箭发动机",
+              "作战范围": "Almas1型号的作战范围为4公里",
+              "制导系统": "成像红外制导(Imaging Infrared Homing, IIR);电光制导(Electro-Optical, EO)",
+              "名称由来": "Almas在波斯语中意为钻石,该导弹是伊朗仿制以色列Spike系列导弹的产品,主要用于反装甲攻击",
+              "发展历程": "在2006年黎巴嫩战争期间,真主党缴获了以色列的Spike MR导弹,并将其改装成未经授权的版本,命名为Almas1。该导弹的地面发射型于2021年7月7日正式公开亮相。它还在白俄罗斯举行的MILEX 2023展览以及塞尔维亚举行的Partner 2023展览上展出",
+              "型号详情": "Almas1: 完整复制以色列Spike导弹的设计,作战范围为4000米,重量约为15公斤。Almas2: 从地面发射时的作战范围为8000米,据称能够穿透厚度达1000毫米的装甲。Almas3: 基于以色列Spike ER导弹设计的改进型,弹头采用两级高爆炸药或热压炸弹结构。Almas4: 新一代产品,具备更清晰的飞行图像传输能力;可携带两种类型的弹头:一种是分阶段引爆的弹头(便于穿透装甲),另一种是燃烧弹(爆炸后形成火球)",
+              "使用者": "真主党:已知使用该导弹,并声称拥有Almas1和Almas2型号。伊朗(Iran): 对以色列的Spike MR导弹进行了逆向工程改造后投入使用",
+              "数据来源": "weapon_other_wiki_20251214/Almas_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "真主党",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "d1c278f732bf862b7f272af83f3f3e18",
+            "Name": "真主党",
+            "ServiceBranch": "非国家武装组织",
+            "Country": "黎巴嫩",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Almas_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "伊朗",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "686a194d17a4b5690b6267bd5ba71607",
+            "Name": "伊朗",
+            "Code": "IRN",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Almas_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "以色列",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "21aa4cf9d7b610b8323ebfefd2315d93",
+            "Name": "以色列",
+            "Code": "ISR",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Almas_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Spike导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "74cede3fe5c6ac0ffc7f3ab88129ad1b",
+            "Name": "Spike导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "反装甲导弹",
+            "origin_country": "以色列",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "使用者": "以色列, 真主党(未经授权版本)",
+              "数据来源": "weapon_other_wiki_20251214/Almas_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "阿尔马斯导弹",
+        "predicate": "使用",
+        "object": "真主党"
+      },
+      {
+        "subject": "阿尔马斯导弹",
+        "predicate": "制造",
+        "object": "伊朗"
+      },
+      {
+        "subject": "阿尔马斯导弹",
+        "predicate": "仿制",
+        "object": "Spike导弹"
+      },
+      {
+        "subject": "真主党",
+        "predicate": "使用",
+        "object": "阿尔马斯导弹"
+      },
+      {
+        "subject": "伊朗",
+        "predicate": "制造",
+        "object": "阿尔马斯导弹"
+      },
+      {
+        "subject": "以色列",
+        "predicate": "制造",
+        "object": "Spike导弹"
+      }
+    ]
+  },
+  "error_msg": ""
+}

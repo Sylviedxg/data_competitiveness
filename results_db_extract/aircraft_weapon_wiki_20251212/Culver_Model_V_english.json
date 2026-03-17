@@ -1,0 +1,141 @@
+{
+  "dealStatus": 1,
+  "task_id": "9c878e7f-62e5-4f92-9d8f-634ac7825878",
+  "text_id": "Culver_Model_V_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Culver Model V",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "4d4d4d68014ea5a5f321ec77072d8802",
+            "Name": "Culver Model V",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "双座单翼飞机",
+              "国籍": "美国",
+              "制造商": "Culver Aircraft Company",
+              "长度": "20 英尺 8.5 英寸(6.31 米)",
+              "翼展": "29 英尺 0 英寸(8.84 米)",
+              "高度": "6 英尺 9.5 英寸(2.07 米)",
+              "翼面积": "125.9 平方英尺(11.70 平方米)",
+              "空重": "1,070 磅(485 公斤)",
+              "总重": "1,600 磅(726 公斤)",
+              "动力系统": "1 台 Continental C85 发动机(4 缸风冷式水平对置活塞发动机,功率 85 马力/63 千瓦)",
+              "机组人员": "1 名(飞行员)",
+              "载客量": "1 名",
+              "备注": "部分技术数据可能来源于维基百科,具体细节需进一步核实",
+              "数据来源": "aircraft_weapon_wiki_20251212/Culver_Model_V_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Superior Satellite",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "0c1a92e02dfebad9c852f4d48daf4692",
+            "Name": "Superior Satellite",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Superior Aircraft Company",
+              "动力系统": "95 马力 Continental 发动机",
+              "巡航速度": "130 英里/小时(209 公里/小时)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Culver_Model_V_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Culver Aircraft Company",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "45e58e30467f98e0d5f7555677ae11bb",
+            "Name": "Culver Aircraft Company",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "飞机设计与制造",
+            "KeyProducts": "Culver Model V",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Culver_Model_V_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Superior Aircraft Company",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "64778a404cc6422c5fc2cbce3842b6c4",
+            "Name": "Superior Aircraft Company",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "飞机设计与制造",
+            "KeyProducts": "Superior Satellite",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Culver_Model_V_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Culver Model V",
+        "predicate": "制造",
+        "object": "Culver Aircraft Company"
+      },
+      {
+        "subject": "Superior Satellite",
+        "predicate": "制造",
+        "object": "Superior Aircraft Company"
+      },
+      {
+        "subject": "Superior Aircraft Company",
+        "predicate": "收购",
+        "object": "Culver Aircraft Company"
+      }
+    ]
+  }
+}

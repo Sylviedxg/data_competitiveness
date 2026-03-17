@@ -1,0 +1,140 @@
+{
+  "dealStatus": 1,
+  "task_id": "d688d649-45f6-4057-adb0-cc59bc58bd00",
+  "text_id": "frr60",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AN/FRR-60",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "832bf2ca0e332c84aa83812a011f962a",
+            "Name": "AN/FRR-60",
+            "Model": "AN/FRR-60",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "TMC",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "频率范围": "2 MHz 至 32 MHz",
+              "频率步长": "100 Hz",
+              "稳定性": "每天 108 分贝(在 15C 温度范围内)",
+              "主振荡器频率": "1 MHz",
+              "相关文件": "图片文件: frr60-02.jpg(240718 字节)frr60/frr60-02_small.jpgfrr60/frr60-02.jpg(来自 TMC 古董无线电网站);技术文档: frr60-202.jpg(65563 字节)frr60/frr60-202_small.jpgfrr60/frr60-201.jpgguam-146.jpg(46764 字节)frr60/frr60-03_small.jpg;产品规格: NAVCOMMSTA(关岛,1960年代);TMC 公司的相关数据表及手册可在此处下载",
+              "数据来源": "data_navy_radio_20251215/frr60"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AN/FGC-60",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "09c1f4efd1b1c847a2b3c4157d5c7a54",
+            "Name": "AN/FGC-60",
+            "Model": "AN/FGC-60",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "组合系统": "AN/FRR-73",
+              "数据来源": "data_navy_radio_20251215/frr60"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AN/FRR-73",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "fb17cc91fe954d013f7d17ef2ec3bc8b",
+            "Name": "AN/FRR-73",
+            "Model": "AN/FRR-73",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "data_navy_radio_20251215/frr60"
+            }
+          }
+        ]
+      },
+      {
+        "name": "TMC",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "3d2ab198626d1d47b6eb41c91d3e4990",
+            "Name": "TMC",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "AN/FRR-60",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "TMC",
+              "数据来源": "data_navy_radio_20251215/frr60"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AN/FRR-60",
+        "predicate": "使用",
+        "object": "AN/FGC-60"
+      },
+      {
+        "subject": "AN/FRR-60",
+        "predicate": "组合后形成",
+        "object": "AN/FRR-73"
+      },
+      {
+        "subject": "TMC",
+        "predicate": "制造",
+        "object": "AN/FRR-60"
+      }
+    ]
+  },
+  "error_msg": ""
+}

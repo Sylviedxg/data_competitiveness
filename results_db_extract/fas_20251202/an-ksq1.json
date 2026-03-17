@@ -1,0 +1,117 @@
+{
+  "dealStatus": 1,
+  "task_id": "ea9d508d-d350-4498-b4a1-dc553d2d843a",
+  "text_id": "an-ksq1",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANKSQ1",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "d0a0a1f9e719c934aa491c23ad4decac",
+            "Name": "ANKSQ1",
+            "Model": "ANKSQ1",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "实现对远程部队的指挥与控制，并在作战过程中防止友军误伤",
+              "特点": "能够识别追踪并控制所有参与两栖作战的登陆艇，通过机载中继设备实现超视距通信，结合PLRS系统GPS数据及现有舰艇设备，支持加密通信",
+              "作用距离": "最远可达100海里",
+              "技术优势": "PLRS与GPS数据的结合提升了定位精度，具有抗干扰能力，支持预格式化文本消息的实时传输",
+              "组成": "两栖指挥组(ACG)、主/辅助控制组(PCG/SCG)、用户终端组(UTG)、无线电中继组(RG)",
+              "系统功能": "为两栖作战指挥官提供可视化界面，在加密环境下与各作战单元进行安全通信，控制舰艇的航行路线及作战行动",
+              "未来发展": "UTG组件的性能将进一步提升，SCG组可在必要时替代PCG的职能",
+              "数据来源": "fas_20251202/an-ksq1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "PLRS",
+        "type": "导航系统",
+        "attributes": [
+          {
+            "ID": "fe911167f6c0751750f1fa29424f4b13",
+            "Name": "PLRS",
+            "Model": "PLRS",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "AidType": "",
+            "Frequency": "",
+            "Channel": "",
+            "Range": "",
+            "Modulation": "",
+            "Azimuth": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "提供位置数据，使系统无需依赖固定参考站即可生成精确的位置信息",
+              "技术": "全球定位系统(GPS)",
+              "应用": "被ANKSQ1系统结合使用",
+              "数据来源": "fas_20251202/an-ksq1"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANKSQ1",
+        "predicate": "结合",
+        "object": "PLRS"
+      },
+      {
+        "subject": "ANKSQ1",
+        "predicate": "使用",
+        "object": "GPS"
+      },
+      {
+        "subject": "ANKSQ1",
+        "predicate": "驻扎",
+        "object": "LHDLHS 级舰艇"
+      },
+      {
+        "subject": "ANKSQ1",
+        "predicate": "驻扎",
+        "object": "两栖舰"
+      },
+      {
+        "subject": "ANKSQ1",
+        "predicate": "驻扎",
+        "object": "登陆艇气垫船"
+      },
+      {
+        "subject": "ANKSQ1",
+        "predicate": "驻扎",
+        "object": "旋翼机"
+      }
+    ]
+  },
+  "error_msg": ""
+}

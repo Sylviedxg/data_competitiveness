@@ -1,0 +1,143 @@
+{
+  "dealStatus": 1,
+  "task_id": "e4a32759-84f2-4ec9-b006-e3eda9bd9c92",
+  "text_id": "未识别型号_345",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "长谈雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "bceea873ee794b3ba2e007057cd2bd5b",
+            "Name": "长谈雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "反射网左右两端竖着1或2个辅助天线",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "研制单位": "苏联",
+              "装备情况": "苏联空军基地，用于苏联标准地面控制进场和飞机归航系统",
+              "数据来源": "世界地面雷达手册/wsb_345"
+            }
+          }
+        ]
+      },
+      {
+        "name": "两点雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "8d35238f4d3f4dc6667fe5637390b47c",
+            "Name": "两点雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "与“长谈”雷达配合使用",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "世界地面雷达手册/wsb_345"
+            }
+          }
+        ]
+      },
+      {
+        "name": "敌我识别系统",
+        "type": "敌我识别系统",
+        "attributes": [
+          {
+            "ID": "20c000de8edd8f6ab428ae4d3a7ff197",
+            "Name": "敌我识别系统",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Mode": "",
+            "Crypto": "",
+            "ReplyDelay": "",
+            "Sensitivity": "",
+            "PeakPower": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "天线": "反射网左右两端竖着1或2个辅助天线",
+              "数据来源": "世界地面雷达手册/wsb_345"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "长谈雷达",
+        "predicate": "协同",
+        "object": "两点雷达"
+      },
+      {
+        "subject": "长谈雷达",
+        "predicate": "使用",
+        "object": "四轮拖车"
+      },
+      {
+        "subject": "长谈雷达",
+        "predicate": "使用",
+        "object": "椭圆抛物面天线"
+      },
+      {
+        "subject": "长谈雷达",
+        "predicate": "使用",
+        "object": "四管棱锥形支架辐射源"
+      },
+      {
+        "subject": "敌我识别系统",
+        "predicate": "位于",
+        "object": "长谈雷达"
+      }
+    ]
+  }
+}

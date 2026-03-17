@@ -1,0 +1,117 @@
+{
+  "dealStatus": 1,
+  "task_id": "15eed20c-60ce-492b-bb2d-5af54d18ed06",
+  "text_id": "trv-150c",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Malloy Aeronautics",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "c91c0705a4549932156f5e48a7d1b5d3",
+            "Name": "Malloy Aeronautics",
+            "Country": "英国",
+            "FoundedYear": "2012年",
+            "BusinessScope": "研发电动垂直起降(eVTOL)型无人货运飞行系统",
+            "KeyProducts": "TRV150C",
+            "MajorCustomers": "美国海军陆战队",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/trv-150c"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Survice Engineering",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "33f7085d3f887c6383c98dc31e1cb6ae",
+            "Name": "Survice Engineering",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "市场推广与制造",
+            "KeyProducts": "TRV150C",
+            "MajorCustomers": "美国海军陆战队",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/trv-150c"
+            }
+          }
+        ]
+      },
+      {
+        "name": "TRV150C",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "dad34a2b18611fe9f936f17d17c66643",
+            "Name": "TRV150C",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "2.64米(104英寸)",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "宽度": "2.03米(80英寸)",
+              "高度": "74厘米(29英寸)",
+              "最大载荷重量": "68公斤(150磅)",
+              "飞行速度": "108公里/小时(67英里/小时)",
+              "低载荷时的飞行距离": "70公里(43英里)",
+              "最大载荷时的飞行距离": "14公里(9英里)",
+              "续航时间": "36分钟",
+              "推进系统": "8个电动机",
+              "数据来源": "designation-systems_20251217/trv-150c"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军陆战队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "60f5ad7f234e69df2e3644b450ae6455",
+            "Name": "美国海军陆战队",
+            "ServiceBranch": "海军陆战队",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/trv-150c"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Malloy Aeronautics",
+        "predicate": "制造",
+        "object": "TRV150C"
+      },
+      {
+        "subject": "Survice Engineering",
+        "predicate": "制造",
+        "object": "TRV150C"
+      },
+      {
+        "subject": "Survice Engineering",
+        "predicate": "协同",
+        "object": "Malloy Aeronautics"
+      },
+      {
+        "subject": "美国海军陆战队",
+        "predicate": "使用",
+        "object": "TRV150C"
+      }
+    ]
+  }
+}

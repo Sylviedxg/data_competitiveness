@@ -1,0 +1,115 @@
+{
+  "dealStatus": 1,
+  "task_id": "7e7de07b-a6af-488c-b28e-b5f71a59e05a",
+  "text_id": "AN_SPN-43",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AN/SPN-43",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "38c1223c8101890af025c34d60b6b5c1",
+            "Name": "AN/SPN-43",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "93km(最大) 274m(最小)",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "服役",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "空中交通管制、飞机进场控制",
+              "体制": "脉冲",
+              "频段及频率": "F (3.5GHz~3.7GHz)",
+              "研制厂商": "ITT-Gilfillan Co.",
+              "装备舰型": "美国航空母舰和 LHD 水陆两栖攻击舰",
+              "覆盖范围": "距离：9100m(雷达视距) 方位：360°",
+              "天馈线": "天线尺寸：3.05cm×3.81cm 天线转速：15r/min 极化形式：水平极化 波束宽度：方位 1.5° 仰角 45° 天线倾斜：2.5° ~ 6.0°",
+              "发射机": "峰值功率：850kW 脉冲宽度：0.6μs 或 0.25μs 重复频率：1125Hz",
+              "质量": "1543kg(天线)",
+              "敌我识别": "装备有敌我识别系统",
+              "数据来源": "世界海用雷达手册/AN_SPN-43"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AN/SPN-42",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "ff40e299e8c48b24e80447ef02034491",
+            "Name": "AN/SPN-42",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "作用": "自动着陆系统",
+              "数据来源": "世界海用雷达手册/AN_SPN-43"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AN/SPN-43",
+        "predicate": "驻扎",
+        "object": "美国航空母舰"
+      },
+      {
+        "subject": "AN/SPN-43",
+        "predicate": "驻扎",
+        "object": "LHD 水陆两栖攻击舰"
+      },
+      {
+        "subject": "AN/SPN-43",
+        "predicate": "使用",
+        "object": "敌我识别系统"
+      },
+      {
+        "subject": "AN/SPN-43",
+        "predicate": "接口",
+        "object": "AN/SPN-42"
+      }
+    ]
+  }
+}

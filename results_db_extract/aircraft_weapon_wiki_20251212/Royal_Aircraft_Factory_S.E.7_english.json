@@ -1,0 +1,108 @@
+{
+  "dealStatus": 1,
+  "task_id": "775caa71-e189-4954-a2a1-6a2e0050de31",
+  "text_id": "Royal_Aircraft_Factory_S.E.7_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "S.E.7",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "a502bb8b93cc9054356123af354f835d",
+            "Name": "S.E.7",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "侦察机",
+              "生产数量": "0架",
+              "现状": "仅处于项目开发阶段(尚未投入实际生产)",
+              "设计": "与S.E.6基本相同",
+              "发动机": "14缸的R.A.F. 8发动机(由Armstrong Siddeley Jaguar公司制造)",
+              "所属时期": "第一次世界大战期间",
+              "数据来源": "aircraft_weapon_wiki_20251212/Royal_Aircraft_Factory_S.E.7_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "S.E.6",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "694837f653ea1924ab3dd90e10784c11",
+            "Name": "S.E.6",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "设计": "与S.E.7基本相同",
+              "数据来源": "aircraft_weapon_wiki_20251212/Royal_Aircraft_Factory_S.E.7_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Armstrong Siddeley Jaguar公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "ede959f5e62ae20b74dabf2af88c1c79",
+            "Name": "Armstrong Siddeley Jaguar公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "R.A.F. 8发动机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Royal_Aircraft_Factory_S.E.7_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "S.E.7",
+        "predicate": "基于",
+        "object": "S.E.6"
+      },
+      {
+        "subject": "R.A.F. 8发动机",
+        "predicate": "制造",
+        "object": "Armstrong Siddeley Jaguar公司"
+      }
+    ]
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "dealStatus": 1,
+  "task_id": "ac2231ed-4395-41a8-adc0-2985320d1f9c",
+  "text_id": "lrm",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AT2",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "49ce454a9ac7cd626e24a1ad480af400",
+            "Name": "AT2",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "3.94米",
+            "weight": "260公斤",
+            "image_url": "",
+            "ExtendInfo": {
+              "口径": "237毫米",
+              "最大射程": "40公里",
+              "弹道特性": "末端制导功能",
+              "数据来源": "fas_20251202/lrm"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ATACMS",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "7e73f93761bd9ba34605a19a87d171c4",
+            "Name": "ATACMS",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "半弹道导弹",
+              "携带炸弹数量": "数千枚",
+              "炸弹重量": "约1公斤",
+              "用途": "摧毁敌方的重要目标或延缓其作战能力",
+              "数据来源": "fas_20251202/lrm"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AT2",
+        "predicate": "基于",
+        "object": "ATACMS"
+      },
+      {
+        "subject": "AT2",
+        "predicate": "使用",
+        "object": "子炸弹"
+      },
+      {
+        "subject": "ATACMS",
+        "predicate": "使用",
+        "object": "反人员/反装备炸弹"
+      }
+    ]
+  },
+  "error_msg": ""
+}

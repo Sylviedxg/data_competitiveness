@@ -1,0 +1,123 @@
+{
+  "dealStatus": 1,
+  "task_id": "3542b7bd-f8f0-4d8a-8f5a-215dbf8118d1",
+  "text_id": "1931_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "TSS St David",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "0ad40337407a2b6df76ad2f3b3459641",
+            "Name": "TSS St David",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "327.2英尺(99.7米)",
+            "width": "46.7英尺(14.2米)",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "建造商": "卡梅尔莱尔德造船厂(Cammell Laird)",
+              "建造地点": "伯肯黑德",
+              "船体编号": "985",
+              "下水时间": "1931年12月10日",
+              "竣工时间": "1932年",
+              "结局": "1944年1月24日在意大利拉齐奥地区的安齐奥(Anzio)附近海域沉没",
+              "吨位": "800公吨(Gross Register Tons, GRT)",
+              "吃水深度": "17.7英尺(5.4米)",
+              "航速": "21节",
+              "注册港口": "United Kingdom",
+              "运营方": "19321944年:[大西部铁路公司(Great Western Railway)]",
+              "用途": "客轮,医院船",
+              "参与事件": "敦刻尔克撤退行动(Dunkirk Evacuation)",
+              "沉没原因": "遭德国飞机击沉",
+              "人员伤亡": "船上229名人员中有96人遇难",
+              "数据来源": "aircraft_weapon_wiki_20251212/1931_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "卡梅尔莱尔德造船厂",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "d0e42e8b2d632119ba2a88e7185826ec",
+            "Name": "卡梅尔莱尔德造船厂",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "TSS St David, TSS St Andrew",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "卡梅尔莱尔德造船厂(Cammell Laird)",
+              "数据来源": "aircraft_weapon_wiki_20251212/1931_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "大西部铁路公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "7ee16c7c18400a21d42a446143858fb0",
+            "Name": "大西部铁路公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "TSS St David",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "大西部铁路公司(Great Western Railway)",
+              "数据来源": "aircraft_weapon_wiki_20251212/1931_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "TSS St David",
+        "predicate": "制造",
+        "object": "卡梅尔莱尔德造船厂"
+      },
+      {
+        "subject": "TSS St David",
+        "predicate": "运营方",
+        "object": "大西部铁路公司"
+      },
+      {
+        "subject": "TSS St David",
+        "predicate": "参与",
+        "object": "敦刻尔克撤退行动"
+      }
+    ]
+  }
+}

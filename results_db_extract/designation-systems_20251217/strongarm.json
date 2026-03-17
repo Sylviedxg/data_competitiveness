@@ -1,0 +1,112 @@
+{
+  "dealStatus": 1,
+  "task_id": "d1fdcc53-d3c6-4d56-a103-59873e58a380",
+  "text_id": "strongarm",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Strongarm火箭",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "f6a89399182780aeb1d6b1ec44132f02",
+            "Name": "Strongarm火箭",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "美国陆军与密歇根大学",
+            "length": "17.22米(56英尺6英寸)",
+            "weight": "3230公斤(7125磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "速度": "5950公里/小时(3700英里/小时)",
+              "最大飞行高度": "1600公里(1000英里)",
+              "推进系统": "第一级:ABL M6固体燃料火箭,推力为365千牛顿(82000磅力),燃烧时间为5秒;第二/第三级:ABL M5固体燃料火箭,推力为217千牛顿(48700磅力),燃烧时间为3.5秒;第四级:Thiokol TE289(Yardbird)固体燃料火箭,推力为75千牛顿(16850磅力),燃烧时间为3.4秒;第五级:JPL Baby Sergeant固体燃料火箭,推力为8.6千牛顿(1930磅力),燃烧时间为7.6秒",
+              "用途": "测量海拔1600公里以上高层大气中的电子密度",
+              "装备时间": "1959年11月10日",
+              "更新日期": "2004年11月30日",
+              "数据来源": "designation-systems_20251217/strongarm"
+            }
+          }
+        ]
+      },
+      {
+        "name": "密歇根大学",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "8c9c026590af0a0c2952962ad7cf390d",
+            "Name": "密歇根大学",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "联合开发火箭",
+            "KeyProducts": "Strongarm火箭",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/strongarm"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "849fd38458312f44801a4cfaa7175641",
+            "Name": "美国陆军",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/strongarm"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "4c88ba0732da200abe05409e3cc2ad48",
+            "Name": "美国空军",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/strongarm"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Strongarm火箭",
+        "predicate": "制造",
+        "object": "美国陆军"
+      },
+      {
+        "subject": "Strongarm火箭",
+        "predicate": "制造",
+        "object": "密歇根大学"
+      },
+      {
+        "subject": "美国空军",
+        "predicate": "使用",
+        "object": "Strongarm火箭"
+      },
+      {
+        "subject": "美国陆军",
+        "predicate": "使用",
+        "object": "Strongarm火箭"
+      }
+    ]
+  }
+}

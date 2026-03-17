@@ -1,0 +1,143 @@
+{
+  "dealStatus": 1,
+  "task_id": "04034364-e9b8-4fd1-b896-853dd4183b0e",
+  "text_id": "Convair_XP6Y_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "康维尔P6Y",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "ce14621d30b3947a9909002f6ef4a0ab",
+            "Name": "康维尔P6Y",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "反潜水上飞机(ASW aircraft)",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "康维尔公司(Convair)",
+              "主要用户": "美国海军(U.S. Navy)",
+              "生产数量": "0架",
+              "长度": "121英尺(37米)",
+              "翼展": "127英尺6英寸(38.86米)",
+              "高度": "39英尺(12米)",
+              "翼面积": "2,500平方英尺(230平方米)",
+              "空重": "60,789磅(27,573千克)",
+              "总重": "94,360磅(42,801千克)",
+              "动力系统": "3台莱特R3350活塞发动机(Wright R3350),每台输出功率3,700马力(2,800千瓦); 2台通用电气YJ85涡轮喷气发动机(General Electric YJ85),每台推力为2,100磅力(9.3千牛)",
+              "最大速度": "400英里/小时(650公里/小时)",
+              "航程": "1,400英里(2,200公里)",
+              "实用升限": "25,300英尺(7,700米)",
+              "武器装备": "可在外部挂载点携带导弹炸弹和深水炸弹",
+              "设计背景": "康维尔P6Y是一款从未实际制造出来的水上飞机,其设计始于20世纪50年代,旨在满足美国海军对反潜作战飞机的需求。该飞机采用了特殊的边界层控制技术(boundary layer control),以实现低速飞行;这种设计使得飞机能够在波涛汹涌的海面上降落,并部署声纳设备(sonar)。其显著的外部特征包括:一个巨大的垂直尾翼(其长度约占整个飞机总长度的一半),以及一个锥形的前端结构(radome)。美国海军订购了两架原型机,编号分别为147206和147207。虽然该机型与马丁公司的P7M SubMaster机型存在竞争,但美国海军最终选择了P6Y。由于预算限制,这两种飞机都未能投入实际生产(尽管P7M曾制作了模型)。后来,美国海军取消了XP6Y1的原型机订单,转而选择了基于陆地的P3 Orion机型。",
+              "数据来源": "aircraft_weapon_wiki_20251212/Convair_XP6Y_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "康维尔公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "4ea53ef4a49fbb667246ca1c17d28189",
+            "Name": "康维尔公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "制造飞机",
+            "KeyProducts": "康维尔P6Y",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Convair_XP6Y_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "f4f14fd4690a31d5958c773a73b179bb",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Convair_XP6Y_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "P3 Orion",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "12109b3278550917dd6bdb5b44fe18ed",
+            "Name": "P3 Orion",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属军种": "海军",
+              "数据来源": "aircraft_weapon_wiki_20251212/Convair_XP6Y_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "康维尔P6Y",
+        "predicate": "制造",
+        "object": "康维尔公司"
+      },
+      {
+        "subject": "康维尔P6Y",
+        "predicate": "使用",
+        "object": "美国海军"
+      },
+      {
+        "subject": "美国海军",
+        "predicate": "选择",
+        "object": "康维尔P6Y"
+      },
+      {
+        "subject": "美国海军",
+        "predicate": "选择",
+        "object": "P3 Orion"
+      }
+    ]
+  }
+}

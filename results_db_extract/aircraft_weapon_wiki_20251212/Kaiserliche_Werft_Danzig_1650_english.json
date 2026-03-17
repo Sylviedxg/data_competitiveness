@@ -1,0 +1,141 @@
+{
+  "dealStatus": 1,
+  "task_id": "8333419c-a746-4a84-a43f-7646928f9038",
+  "text_id": "Kaiserliche_Werft_Danzig_1650_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "编号1650",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "0be392e5d7c55cf816da9ba7fd972882",
+            "Name": "编号1650",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "CHFT",
+            "category_name": "侦察水上飞机",
+            "country_code": "",
+            "country_name": "德国",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "丹齐克皇家造船厂(Kaiserliche Werft Danzig)",
+              "所属军种": "海军",
+              "武器装备": "1挺7.9毫米机枪",
+              "动力系统": "1台梅赛德斯D.IV发动机(Mercedes D.IV),输出功率160千瓦(220马力)",
+              "机组人员": "2人(飞行员和观察员)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Kaiserliche_Werft_Danzig_1650_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "丹齐克皇家造船厂",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "836a5c50d825692ff3278c659a32e284",
+            "Name": "丹齐克皇家造船厂",
+            "Country": "德国",
+            "FoundedYear": "",
+            "BusinessScope": "造船",
+            "KeyProducts": "编号1650水上飞机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Kaiserliche_Werft_Danzig_1650_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "基尔皇家造船厂",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "98e3b07e245c0ba78fc0617c13eb754b",
+            "Name": "基尔皇家造船厂",
+            "Country": "德国",
+            "FoundedYear": "",
+            "BusinessScope": "造船",
+            "KeyProducts": "训练用水上飞机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Kaiserliche_Werft_Danzig_1650_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "威廉港皇家造船厂",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "d0f45b84848b03c87bd17499e23bcd20",
+            "Name": "威廉港皇家造船厂",
+            "Country": "德国",
+            "FoundedYear": "",
+            "BusinessScope": "造船",
+            "KeyProducts": "前线作战用水上飞机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Kaiserliche_Werft_Danzig_1650_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德意志帝国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "d786446a25bae794709eaac85d74d17b",
+            "Name": "德意志帝国海军",
+            "ServiceBranch": "海军",
+            "Country": "德国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Kaiserliche_Werft_Danzig_1650_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "编号1650",
+        "predicate": "制造",
+        "object": "丹齐克皇家造船厂"
+      },
+      {
+        "subject": "编号1650",
+        "predicate": "隶属",
+        "object": "德意志帝国海军"
+      },
+      {
+        "subject": "基尔皇家造船厂",
+        "predicate": "制造",
+        "object": "训练用水上飞机"
+      },
+      {
+        "subject": "威廉港皇家造船厂",
+        "predicate": "制造",
+        "object": "前线作战用水上飞机"
+      }
+    ]
+  }
+}

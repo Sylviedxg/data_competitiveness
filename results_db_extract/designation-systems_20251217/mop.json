@@ -1,0 +1,143 @@
+{
+  "dealStatus": 1,
+  "task_id": "062bbd3e-adfa-405f-b9fd-e95e71ae1611",
+  "text_id": "mop",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "GBU57B炸弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "010b17e5d0b064b1c4fc7548f0aa3af3",
+            "Name": "GBU57B炸弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "波音公司",
+            "length": "6.2米(20.5英尺)",
+            "weight": "12,300千克(27,125磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "直径": "80厘米(31.5英寸)",
+              "弹头重量": "2,423千克(5,342磅)",
+              "弹头类型": "AFX757PBXN114高爆炸药",
+              "更新日期": "2024年2月4日",
+              "数据来源": "designation-systems_20251217/mop"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波音公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a1610e220df610487839effc3aa81974",
+            "Name": "波音公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "武器装备研发与生产",
+            "KeyProducts": "GBU57B炸弹",
+            "MajorCustomers": "美国空军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/mop"
+            }
+          }
+        ]
+      },
+      {
+        "name": "诺斯罗普格鲁曼公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "84567fbf6f1d3666814b3db00acdfbfb",
+            "Name": "诺斯罗普格鲁曼公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "武器系统改装与集成",
+            "KeyProducts": "B-2A轰炸机改装",
+            "MajorCustomers": "美国空军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/mop"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "bd662dda697d6b280a58fceedb49d059",
+            "Name": "美国空军",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/mop"
+            }
+          }
+        ]
+      },
+      {
+        "name": "B-2A轰炸机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "7af76a2f9f6dbe1ee894fce70b20b1c3",
+            "Name": "B-2A轰炸机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "是",
+            "friend_foe": "友方",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "美国",
+              "数据来源": "designation-systems_20251217/mop"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "波音公司",
+        "predicate": "制造",
+        "object": "GBU57B炸弹"
+      },
+      {
+        "subject": "诺斯罗普格鲁曼公司",
+        "predicate": "改装",
+        "object": "B-2A轰炸机"
+      },
+      {
+        "subject": "B-2A轰炸机",
+        "predicate": "使用",
+        "object": "GBU57B炸弹"
+      },
+      {
+        "subject": "美国空军",
+        "predicate": "使用",
+        "object": "GBU57B炸弹"
+      }
+    ]
+  }
+}

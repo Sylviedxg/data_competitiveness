@@ -1,0 +1,105 @@
+{
+  "dealStatus": 1,
+  "task_id": "cfb61b8c-a63d-4191-9f57-455f02f1f462",
+  "text_id": "未识别型号_353",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "拍手雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "4c3b0beda1d280195febdbfd5c6ac24f",
+            "Name": "拍手雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "70公里",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "工作频率": "6440~6680 兆赫",
+              "探测高度": "1500米",
+              "机动性能": "车载移动式",
+              "数据来源": "世界地面雷达手册/wsb_353"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SA—4",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "bed05774d6f17430f642c04945f25fd8",
+            "Name": "SA—4",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "世界地面雷达手册/wsb_353"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AT—T履带式车辆",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "e21c4f53b47ced3ff62befd1576572c5",
+            "Name": "AT—T履带式车辆",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型名称": "履带式车辆",
+              "数据来源": "世界地面雷达手册/wsb_353"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "拍手雷达",
+        "predicate": "使用",
+        "object": "AT—T履带式车辆"
+      },
+      {
+        "subject": "拍手雷达",
+        "predicate": "驻扎",
+        "object": "SA—4"
+      }
+    ]
+  }
+}

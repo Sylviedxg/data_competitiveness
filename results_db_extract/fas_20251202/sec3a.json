@@ -1,0 +1,136 @@
+{
+  "dealStatus": 1,
+  "task_id": "7290c2ce-bd06-4dcb-abb4-f1dd171e475a",
+  "text_id": "sec3a",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANAPR39A(V)1",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "180f4eacbe710c4ee2e8c08ae7d734fe",
+            "Name": "ANAPR39A(V)1",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "系统编号": "5841012368951",
+              "产品线代码": "D03159",
+              "概述": "ANAPR39A(V)1是ANAPR39(V)1系统的升级版本,配备了数字处理器字母数字显示屏以及合成语音功能,用于预警来自雷达的防空威胁。该系统兼容已安装ANAPR39(V)1系统的飞机;部分机型需要对电气线路进行微调。",
+              "威胁检测能力": "该系统的威胁检测能力优于ANAPR39(V)1系统,采用字母数字显示方式替代了原有的闪烁显示模式,并同时提供合成语音警告与文字提示。",
+              "适用机型": "AH1F,AH64A,DCH47D,MH47E,UH60A,LQM,H60K,O,H58C,D",
+              "总重量": "15.5磅",
+              "系统组成": "一个控制单元,一个指示器,两个相同的雷达接收机,两个左侧螺旋天线,两个右侧螺旋天线以及一个叶片天线",
+              "数据来源": "fas_20251202/sec3a"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ANAPR39A(V)2",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "0c5a814f0977fe74bc7bf50bea474289",
+            "Name": "ANAPR39A(V)2",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "系统编号": "5841013172313",
+              "产品线代码": "Z32335",
+              "概述": "ANAPR39A(V)2是ANAPR39A(V)1的进一步升级版本,专为替换旧版系统而设计,具备更先进的人机交互功能及更强的任务执行能力。仅适用于美国海军及海军陆战队的指定机型。",
+              "威胁检测能力": "其威胁检测能力远超ANAPR39(V)1系统,支持ADA编程语言,具备更高的重新编程灵活性。",
+              "适用机型": "AH1W(海军陆战队),UH1N(海军陆战队),V22(海军陆战队/海军),CH46(海军陆战队),CH53(海军陆战队),KC130(海军陆战队)",
+              "总重量": "33磅",
+              "系统组成": "十个可更换部件",
+              "数据来源": "fas_20251202/sec3a"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SM674AUPM模拟器",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "07b6d9985674c67f5e5738301e49be5d",
+            "Name": "SM674AUPM模拟器",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "SM674AUPM",
+              "描述": "AVUMAVIM",
+              "数据来源": "fas_20251202/sec3a"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MX9848AAPR39(V)台式测试设备",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "680c87cd74554f6d074b61496d34fb62",
+            "Name": "MX9848AAPR39(V)台式测试设备",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "MX9848AAPR39(V)",
+              "描述": "需使用MK2652适配器",
+              "数据来源": "fas_20251202/sec3a"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANAPR39A(V)1",
+        "predicate": "使用",
+        "object": "SM674AUPM模拟器"
+      },
+      {
+        "subject": "ANAPR39A(V)1",
+        "predicate": "使用",
+        "object": "MX9848AAPR39(V)台式测试设备"
+      },
+      {
+        "subject": "ANAPR39A(V)2",
+        "predicate": "使用",
+        "object": "SM674AUPM模拟器"
+      },
+      {
+        "subject": "ANAPR39A(V)2",
+        "predicate": "使用",
+        "object": "MX9848AAPR39(V)台式测试设备"
+      }
+    ]
+  }
+}

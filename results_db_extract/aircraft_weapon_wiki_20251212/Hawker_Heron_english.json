@@ -1,0 +1,170 @@
+{
+  "dealStatus": 1,
+  "task_id": "4ebc5ef6-21a8-4fef-9201-806e4e7c29be",
+  "text_id": "Hawker_Heron_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Heron战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "6c92bbec71691ca6a6daa62f05311a87",
+            "Name": "Heron战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "双翼战斗机",
+              "国籍": "英国",
+              "制造商": "霍克飞机公司(Hawker Aircraft)",
+              "状态": "原型机",
+              "生产数量": "1架",
+              "首飞时间": "1925年",
+              "设计特点": "采用全金属结构,由钢管(钢或铝制)组成,管端经过特殊处理,便于通过鱼尾板和螺丝进行连接;部分钢管还配备了护套以增强耐用性",
+              "动力系统": "1台455马力的布里斯托尔朱庇特VI径向发动机,驱动双叶木质螺旋桨",
+              "武器装备": "2挺.303毫米口径维克斯机枪",
+              "长度": "22英尺3英寸(6.78米)",
+              "翼展": "31英尺10英寸(9.70米)",
+              "高度": "9英尺9英寸(2.97米)",
+              "翼面积": "291平方英尺(27.0平方米)",
+              "空重": "2,120磅(962千克)",
+              "总重": "3,126磅(1,418千克)",
+              "燃油容量": "60英制加仑(72美制加仑,约270升)",
+              "最大飞行速度": "156英里/小时(251公里/小时,136节)",
+              "续航时间": "3小时30分钟",
+              "实用升限": "23,200英尺(7,100米)",
+              "上升时间": "5分30秒(升至10,000英尺)",
+              "制造国家": "英国",
+              "重量": "3,126磅(1,418千克)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Hawker_Heron_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "霍克飞机公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "8ed40f2a6d8ae26006801dcab65db298",
+            "Name": "霍克飞机公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "Heron战斗机",
+            "MajorCustomers": "英国航空部",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Hawker_Heron_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "9bd48c3a571dcf7754625bbcd9227290",
+            "Name": "英国",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "霍克飞机公司",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Hawker_Heron_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "布里斯托尔朱庇特VI",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "d06d3ff0de035f33be17532b46f6b3bf",
+            "Name": "布里斯托尔朱庇特VI",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "英国",
+            "manufacturer": "布里斯托尔",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功率": "455马力",
+              "数据来源": "aircraft_weapon_wiki_20251212/Hawker_Heron_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "维克斯机枪",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "1152f93ca281a58d4a8357bb5c2cb79d",
+            "Name": "维克斯机枪",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "口径": ".303毫米",
+              "数据来源": "aircraft_weapon_wiki_20251212/Hawker_Heron_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Heron战斗机",
+        "predicate": "制造",
+        "object": "霍克飞机公司"
+      },
+      {
+        "subject": "Heron战斗机",
+        "predicate": "使用",
+        "object": "布里斯托尔朱庇特VI"
+      },
+      {
+        "subject": "Heron战斗机",
+        "predicate": "使用",
+        "object": "维克斯机枪"
+      },
+      {
+        "subject": "霍克飞机公司",
+        "predicate": "位于",
+        "object": "英国"
+      },
+      {
+        "subject": "霍克飞机公司",
+        "predicate": "客户",
+        "object": "英国航空部"
+      }
+    ]
+  }
+}

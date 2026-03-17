@@ -1,0 +1,164 @@
+{
+  "dealStatus": 1,
+  "task_id": "e5b4ccd8-56c5-464a-8436-0506ca93b3fe",
+  "text_id": "m687",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "M687型155毫米炮弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "01a9e26708cf489adadbbf5f725ee8d8",
+            "Name": "M687型155毫米炮弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/m687"
+            }
+          }
+        ]
+      },
+      {
+        "name": "M21 OPA型容器",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "e6eff3b3950b5c1b90a7a59f0abf2ca4",
+            "Name": "M21 OPA型容器",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/m687"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Deseret化学武器库",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "ab0884295ef2301e0144286009efd0fd",
+            "Name": "Deseret化学武器库",
+            "Location": "犹他州",
+            "Description": "储存M687型155毫米炮弹及M21 OPA型容器",
+            "FacilityType": "化学武器储存设施",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/m687"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Umatilla化学武器库",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "3d7a8ae35d372ecdcec1a371063b7314",
+            "Name": "Umatilla化学武器库",
+            "Location": "俄勒冈州",
+            "Description": "储存M687型155毫米炮弹及M21 OPA型容器",
+            "FacilityType": "化学武器储存设施",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/m687"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Pine Bluff军工厂",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "826f251490dd560e7c764025806cde55",
+            "Name": "Pine Bluff军工厂",
+            "Location": "阿肯色州",
+            "Description": "储存剩余的二元化学武器组件",
+            "FacilityType": "化学武器储存设施",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/m687"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Hawthorne陆军仓库",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "d3256a658dbd84c4e6c573d298c40f2d",
+            "Name": "Hawthorne陆军仓库",
+            "Location": "内华达州",
+            "Description": "具备安全回收和再利用M687型155毫米炮弹及M21 OPA容器的特殊设施",
+            "FacilityType": "化学武器回收设施",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/m687"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "M687型155毫米炮弹",
+        "predicate": "储存",
+        "object": "Deseret化学武器库"
+      },
+      {
+        "subject": "M687型155毫米炮弹",
+        "predicate": "储存",
+        "object": "Umatilla化学武器库"
+      },
+      {
+        "subject": "M21 OPA型容器",
+        "predicate": "储存",
+        "object": "Deseret化学武器库"
+      },
+      {
+        "subject": "M21 OPA型容器",
+        "predicate": "储存",
+        "object": "Umatilla化学武器库"
+      },
+      {
+        "subject": "M687型155毫米炮弹",
+        "predicate": "运输",
+        "object": "Hawthorne陆军仓库"
+      },
+      {
+        "subject": "M21 OPA型容器",
+        "predicate": "运输",
+        "object": "Hawthorne陆军仓库"
+      },
+      {
+        "subject": "非库存化学物资项目管理办公室",
+        "predicate": "负责",
+        "object": "M687型155毫米炮弹"
+      },
+      {
+        "subject": "非库存化学物资项目管理办公室",
+        "predicate": "负责",
+        "object": "M21 OPA型容器"
+      }
+    ]
+  }
+}

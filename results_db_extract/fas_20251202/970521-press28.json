@@ -1,0 +1,92 @@
+{
+  "dealStatus": 1,
+  "task_id": "7706cb90-a9da-453b-80ad-ffd13d77d005",
+  "text_id": "970521-press28",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "MV Sea Pride号",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "3eed50007d8dc8f10eb4a3983aa8675c",
+            "Name": "MV Sea Pride号",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "1,922个标准集装箱",
+            "build_year": "",
+            "service_status_code": "执行合同",
+            "service_status_name": "执行MSC合同",
+            "registry_port": "纽约州奥伊斯特贝",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "Ultra Maritime, Inc.",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "美国",
+              "船舶类型": "集装箱船",
+              "所属公司": "Sealift, Inc.",
+              "隶属": "MSC海上物资储备计划(Afloat Prepositioning Force)",
+              "描述": "船上安装的起重设备使其能够自主完成货物的装卸作业",
+              "数据来源": "fas_20251202/970521-press28"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Ultra Maritime, Inc.",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "790b3734a4d0024a50a9d81f01f8cd91",
+            "Name": "Ultra Maritime, Inc.",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "海上运输与物流",
+            "KeyProducts": "MV Sea Pride号",
+            "MajorCustomers": "MSC",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/970521-press28"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "MV Sea Pride号",
+        "predicate": "隶属",
+        "object": "MSC海上物资储备计划(Afloat Prepositioning Force)"
+      },
+      {
+        "subject": "Ultra Maritime, Inc.",
+        "predicate": "制造",
+        "object": "MV Sea Pride号"
+      },
+      {
+        "subject": "MSC",
+        "predicate": "授予合同",
+        "object": "Ultra Maritime, Inc."
+      }
+    ]
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "dealStatus": 1,
+  "task_id": "2504dd98-96c8-4387-8fc1-1c7e0e7e2683",
+  "text_id": "Dowa_Automobile_Company_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "同和自动车工业株式会社",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "3f2dd33ad5836f3f45ea5e7cbedbdeaf",
+            "Name": "同和自动车工业株式会社",
+            "Country": "满洲国",
+            "FoundedYear": "1934年3月26日",
+            "BusinessScope": "汽车、卡车及装甲车制造",
+            "KeyProducts": "基于维克斯-克罗斯利装甲车设计的仿制车型",
+            "MajorCustomers": "日本帝国军队",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Dowa_Automobile_Company_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "满洲国政府",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "f2872da2d5cf3af83b794a5f199af6b9",
+            "Name": "满洲国",
+            "Code": "",
+            "Area": "",
+            "Capital": "奉天(今沈阳)",
+            "DefenceContractor": "同和自动车工业株式会社",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Dowa_Automobile_Company_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "维克斯-克罗斯利装甲车Model 25",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "dc6630327f470923cd897e0555e7f9e5",
+            "Name": "维克斯-克罗斯利装甲车Model 25",
+            "c_name": "",
+            "e_name": "",
+            "category": "装甲车",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Dowa_Automobile_Company_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "满州自动车制造株式会社",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "c412552072dd51b594930c3abb58e2b5",
+            "Name": "满州自动车制造株式会社",
+            "Country": "满洲国",
+            "FoundedYear": "1940年",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "隶属": "满洲重工业集团",
+              "数据来源": "weapon_other_wiki_20251214/Dowa_Automobile_Company_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "满洲重工业集团",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "71262c0aa4405e06d0e75cd23035ebb9",
+            "Name": "满洲重工业集团",
+            "Country": "满洲国",
+            "FoundedYear": "",
+            "BusinessScope": "重工业制造",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Dowa_Automobile_Company_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "同和自动车工业株式会社",
+        "predicate": "隶属",
+        "object": "满州自动车制造株式会社"
+      },
+      {
+        "subject": "同和自动车工业株式会社",
+        "predicate": "制造",
+        "object": "维克斯-克罗斯利装甲车Model 25"
+      },
+      {
+        "subject": "同和自动车工业株式会社",
+        "predicate": "位于",
+        "object": "满洲国"
+      },
+      {
+        "subject": "满州自动车制造株式会社",
+        "predicate": "隶属",
+        "object": "满洲重工业集团"
+      },
+      {
+        "subject": "同和自动车工业株式会社",
+        "predicate": "成立",
+        "object": "满洲国政府"
+      }
+    ]
+  },
+  "error_msg": ""
+}

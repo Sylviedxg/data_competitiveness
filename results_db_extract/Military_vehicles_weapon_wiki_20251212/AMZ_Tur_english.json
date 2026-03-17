@@ -1,0 +1,141 @@
+{
+  "dealStatus": 1,
+  "task_id": "bbc2aa11-2ac8-4fa0-b5f1-aded66c5c83e",
+  "text_id": "AMZ_Tur_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Tur",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "bd5a900d375c0f4ca285205a774ef736",
+            "Name": "Tur",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "波兰(Poland)",
+            "manufacturer": "AMZ Kutno工厂",
+            "length": "4.87米(191.7英寸)",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "质量": "4.8吨",
+              "宽度": "2.23米(87.8英寸)",
+              "高度": "2.35米(92.5英寸)",
+              "乘员人数": "14人",
+              "防护等级": "STANAG 4569标准中的2.2a/3级",
+              "发动机": "Iveco Aifo",
+              "功率": "122千瓦(166马力)",
+              "悬挂系统": "板簧式,刚性轴结构",
+              "续航里程": "600公里(370英里)",
+              "设计用途": "前线后的干预与巡逻任务,尤其适用于危险地区",
+              "装甲防护": "能够抵御相当于6公斤TNT当量的爆炸冲击",
+              "设计年份": "2007年",
+              "主要竞争对手": "Iveco LMV",
+              "总重量": "6,200千克",
+              "载荷能力": "1,000千克",
+              "轴距": "2,800毫米",
+              "轮距": "1,700毫米",
+              "总长度": "4,870毫米",
+              "高度至车顶": "2,350毫米",
+              "通过深度": "700毫米(无需特殊准备即可通过)",
+              "发动机类型": "Iveco Aifo(四缸发动机,配备涡轮增压器和中间冷却器,采用Common Rail燃油系统)",
+              "排量": "2,998立方厘米",
+              "变速箱": "手动变速箱,6个前进挡1个倒挡",
+              "驱动方式": "四轮永久驱动",
+              "离合器": "液压式(干式单盘离合器)",
+              "传动系统": "支持24种传动比(12种公路行驶模式,12种越野模式)",
+              "油箱容量": "220升",
+              "装甲防护能力": "能够抵御7.6239毫米API BZ弹(STANAG 4569标准2级)的攻击,能够抵御7.6254毫米R B32 AP弹(STANAG 4569标准2级)的攻击",
+              "发动机防护": "采用FB6级装甲钢板进行保护",
+              "其他配置": "配备远程操控的炮塔",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/AMZ_Tur_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Iveco Aifo",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "a51fce1443e77d620a9c9c9cb6053d96",
+            "Name": "Iveco Aifo",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Iveco",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "四缸发动机",
+              "配置": "配备涡轮增压器和中间冷却器,采用Common Rail燃油系统",
+              "排量": "2,998立方厘米",
+              "功率": "122千瓦(166马力)",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/AMZ_Tur_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AMZ Kutno工厂",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "56df7d332f4db112fa4fc80a90b0593e",
+            "Name": "AMZ Kutno工厂",
+            "Country": "波兰",
+            "FoundedYear": "",
+            "BusinessScope": "制造步兵机动车辆",
+            "KeyProducts": "Tur",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/AMZ_Tur_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波兰",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "a1642e44dfe42c580df9631c9f9d48c6",
+            "Name": "波兰",
+            "Code": "Poland",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "AMZ Kutno工厂",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/AMZ_Tur_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Tur",
+        "predicate": "制造",
+        "object": "AMZ Kutno工厂"
+      },
+      {
+        "subject": "Tur",
+        "predicate": "使用",
+        "object": "Iveco Aifo"
+      },
+      {
+        "subject": "AMZ Kutno工厂",
+        "predicate": "位于",
+        "object": "波兰"
+      }
+    ]
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "dealStatus": 1,
+  "task_id": "bb796894-094a-47e6-af3e-c905f992882d",
+  "text_id": "未识别型号_32",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "MOHOJIT",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "02841d0031059ceda9c7cf55ae900a4b",
+            "Name": "MOHOJIT",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "超视距",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "技术特点": "多波段的综合雷达探测系统，覆盖波段很宽，可汇总舰艇编队中其他舰艇、舰载直升机、飞机及本舰警戒雷达获得的目标信息，统一处理，形成一个综合系统，对水面目标进行超视距探测、定位和识别",
+              "装备情况": "为苏联海军的各类大、中、小型水面舰艇提供了近 150 套装备，并出口到印度等国家",
+              "系统定型时间": "1984年",
+              "发展情况": "已发展到三代，第一代产品称为TITAHIT(“泰坦尼特”)系统，第二代和第三代产品均称为MOHOJIT系统",
+              "数据来源": "世界海用雷达手册/wsb_32"
+            }
+          }
+        ]
+      },
+      {
+        "name": "TITAHIT",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "0865bf678ad47ccfee2a424bc50bd2b1",
+            "Name": "TITAHIT",
+            "Model": "",
+            "Alias": "“泰坦尼特”",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "发展情况": "第一代产品，后续发展为MOHOJIT系统",
+              "数据来源": "世界海用雷达手册/wsb_32"
+            }
+          }
+        ]
+      },
+      {
+        "name": "俄罗斯",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "605a6115bf47a6bfc9b42e3fe4bc6c7f",
+            "Name": "俄罗斯",
+            "Code": "RUSSIA",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "世界海用雷达手册/wsb_32"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "MOHOJIT",
+        "predicate": "制造",
+        "object": "苏联"
+      },
+      {
+        "subject": "MOHOJIT",
+        "predicate": "驻扎",
+        "object": "苏联海军"
+      },
+      {
+        "subject": "MOHOJIT",
+        "predicate": "出口",
+        "object": "印度"
+      },
+      {
+        "subject": "TITAHIT",
+        "predicate": "发展为",
+        "object": "MOHOJIT"
+      }
+    ]
+  }
+}

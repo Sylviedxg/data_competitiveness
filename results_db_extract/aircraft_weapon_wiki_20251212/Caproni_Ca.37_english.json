@@ -1,0 +1,153 @@
+{
+  "dealStatus": 1,
+  "task_id": "5780506a-01d0-4d01-88f4-092c367a1430",
+  "text_id": "Caproni_Ca.37_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Ca.37",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "b26c6de1280faffbef0049de36da6e23",
+            "Name": "Ca.37",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "地面攻击机",
+              "国籍": "意大利",
+              "制造商": "卡普罗尼",
+              "生产数量": "1架",
+              "首飞时间": "1916年",
+              "机体布局": "采用双尾梁结构,中央机身内设有串联式驾驶舱",
+              "发动机": "兰西亚(Lancia)制造的6缸直列活塞发动机(功率190千瓦/250马力)",
+              "螺旋桨": "双叶推进螺旋桨",
+              "控制系统": "尾部装有两个全动方向舵,用于控制飞机的偏航",
+              "起落架": "每个尾梁下方均装有支柱式主起落架,同时配备木制尾橇",
+              "武器配置": "前驾驶舱配备可灵活安装的机枪;可携带小型炸弹,用于壕沟攻击或反人员作战",
+              "机组人员": "2人",
+              "长度": "11.2米(36英尺9英寸)",
+              "翼展": "11.3米(37英尺1英寸)",
+              "翼面积": "65平方米(700平方英尺)",
+              "空重": "1,300千克(2,866磅)",
+              "总重": "1,800千克(3,968磅)",
+              "动力系统": "1台兰西亚6缸水冷活塞发动机(功率190千瓦/250马力)",
+              "最大速度": "165公里/小时(103英里/小时;89节)",
+              "型号说明": "Ca.37:唯一的原型机",
+              "数据来源": "aircraft_weapon_wiki_20251212/Caproni_Ca.37_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Ca.38",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "5da343a8c8805de7f45cc643aa00791d",
+            "Name": "Ca.38",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号说明": "新型号或对原Ca.37的改装版本,配备了流线型机身以提升性能,但仍未收到任何生产订单",
+              "数据来源": "aircraft_weapon_wiki_20251212/Caproni_Ca.37_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "卡普罗尼",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "b4c5013bf84eb78faae54183db7d737b",
+            "Name": "卡普罗尼",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "Ca.37, Ca.38",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "卡普罗尼",
+              "数据来源": "aircraft_weapon_wiki_20251212/Caproni_Ca.37_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "兰西亚",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "087a192cd214364040bf99fa07c11b62",
+            "Name": "兰西亚",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "发动机制造",
+            "KeyProducts": "6缸直列活塞发动机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "兰西亚",
+              "数据来源": "aircraft_weapon_wiki_20251212/Caproni_Ca.37_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Ca.37",
+        "predicate": "制造",
+        "object": "卡普罗尼"
+      },
+      {
+        "subject": "Ca.38",
+        "predicate": "制造",
+        "object": "卡普罗尼"
+      },
+      {
+        "subject": "Ca.37",
+        "predicate": "使用",
+        "object": "兰西亚6缸直列活塞发动机"
+      },
+      {
+        "subject": "Ca.38",
+        "predicate": "使用",
+        "object": "兰西亚6缸直列活塞发动机"
+      }
+    ]
+  }
+}

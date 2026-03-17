@@ -1,0 +1,180 @@
+{
+  "dealStatus": 1,
+  "task_id": "839f5108-fae5-4850-88f7-f78df410c3ed",
+  "text_id": "m37",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "M37型机枪",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "902e623b00d2136557cfd7a3057efdde",
+            "Name": "M37型机枪",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "弹药类型": ".30口径弹药",
+              "射速": "每分钟400至550发",
+              "弹药供应系统": "允许从两侧进行供弹",
+              "安装灵活性": "优于M1919A4或M1919A5型机枪",
+              "型号": "M37",
+              "备注": "该枪是对M1919A4型机枪的改进版本,专为坦克配备而设计",
+              "数据来源": "fas_20251202/m37"
+            }
+          }
+        ]
+      },
+      {
+        "name": "M37C型号",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "e11f2bc8271b5665520145a608962b1d",
+            "Name": "M37C型号",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "M37C",
+              "使用场景": "OH13 Sioux和OH23 Raven直升机的机载武器",
+              "数据来源": "fas_20251202/m37"
+            }
+          }
+        ]
+      },
+      {
+        "name": "OH13 Sioux",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "2f012b600c0ad1a4c4befacc2ff4edde",
+            "Name": "OH13 Sioux",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "OH13 Sioux",
+              "使用武器": "M37C型号机枪",
+              "数据来源": "fas_20251202/m37"
+            }
+          }
+        ]
+      },
+      {
+        "name": "OH23 Raven",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "e3ab809d474fc9ecaeaeb3d2d509870a",
+            "Name": "OH23 Raven",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "OH23 Raven",
+              "使用武器": "M37C型号机枪",
+              "数据来源": "fas_20251202/m37"
+            }
+          }
+        ]
+      },
+      {
+        "name": "M1型武器系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "ce8f2197d82253b4ae22fe5f67a294be",
+            "Name": "M1型武器系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "M1",
+              "使用场景": "OH13 Sioux和OH23 Raven直升机",
+              "数据来源": "fas_20251202/m37"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "M37型机枪",
+        "predicate": "改进版本",
+        "object": "M1919A4型机枪"
+      },
+      {
+        "subject": "M37C型号",
+        "predicate": "使用",
+        "object": "M1型武器系统"
+      },
+      {
+        "subject": "M37C型号",
+        "predicate": "使用",
+        "object": "OH13 Sioux"
+      },
+      {
+        "subject": "M37C型号",
+        "predicate": "使用",
+        "object": "OH23 Raven"
+      },
+      {
+        "subject": "M1型武器系统",
+        "predicate": "使用",
+        "object": "OH13 Sioux"
+      },
+      {
+        "subject": "M1型武器系统",
+        "predicate": "使用",
+        "object": "OH23 Raven"
+      }
+    ]
+  },
+  "error_msg": ""
+}

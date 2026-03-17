@@ -1,0 +1,108 @@
+{
+  "dealStatus": 1,
+  "task_id": "f366cbfd-2934-449d-900a-b6c820001295",
+  "text_id": "FK-3000_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "FK-3000导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "a8b4edddd7ba27de4f4f00bbdf1f77d1",
+            "Name": "FK-3000导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "防空系统",
+            "origin_country": "",
+            "manufacturer": "中国航天科工集团(CASIC)",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "最大拦截距离": "301,200米(98,393英尺)",
+              "携带拦截弹类型": "防空导弹、微型导弹",
+              "数据来源": "weapon_other_wiki_20251214/FK-3000_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SX2220高机动性卡车",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "574b97411551440013f1f9e1e3630eff",
+            "Name": "SX2220高机动性卡车",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "卡车",
+              "搭载平台": "FK-3000防空系统",
+              "数据来源": "weapon_other_wiki_20251214/FK-3000_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "中国航天科工集团",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "0b135a7ad6a952bd07b6513b2dcae968",
+            "Name": "中国航天科工集团",
+            "Country": "中国",
+            "FoundedYear": "",
+            "BusinessScope": "导弹研发与制造",
+            "KeyProducts": "FK-3000导弹",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/FK-3000_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "FK-3000导弹",
+        "predicate": "搭载",
+        "object": "SX2220高机动性卡车"
+      },
+      {
+        "subject": "FK-3000导弹",
+        "predicate": "制造",
+        "object": "中国航天科工集团"
+      }
+    ]
+  },
+  "error_msg": ""
+}

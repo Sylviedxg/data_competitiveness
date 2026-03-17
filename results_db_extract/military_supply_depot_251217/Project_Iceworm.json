@@ -1,0 +1,216 @@
+{
+  "dealStatus": 1,
+  "task_id": "5e68787f-5dee-4ace-a74a-d47cf80f05dc",
+  "text_id": "Project_Iceworm",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "冰虫计划",
+        "type": "事件",
+        "attributes": [
+          {
+            "ID": "fcb00691bbedd1dd36fd4880488109fa",
+            "Name": "冰虫计划",
+            "event_name": "冰虫计划",
+            "event_type": "绝密军事计划",
+            "occurrence_time": "冷战期间",
+            "location": "格陵兰岛",
+            "initiator": "美国陆军",
+            "participant": "美国军方",
+            "ExtendInfo": {
+              "描述": "旨在格陵兰岛的冰盖下建造一系列可移动的核导弹发射设施，目标是建立一个能够在遭受先发制人的核打击后仍能继续运行的核导弹发射网络",
+              "数据来源": "military_supply_depot_251217/Project_Iceworm"
+            }
+          }
+        ]
+      },
+      {
+        "name": "世纪营地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "06dddebead8f922cba91d7f6514eae4b",
+            "Name": "世纪营地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "美国军方",
+            "stationed_troops": "美国陆军",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "测试各种建筑技术，探索半移动式核反应堆在实际使用中的问题",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "1996年解密文件",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "世纪营地",
+              "地理位置": "格陵兰岛西北部",
+              "海拔": "约2000米",
+              "距离图勒空军基地": "240公里",
+              "描述": "基地内建有医院、商店、剧院和教堂等设施；电力供应由美国陆军专为该项目设计的便携式核反应堆提供",
+              "所属国家": "美国",
+              "国家代码": "USA",
+              "服务状态": "废弃",
+              "服务状态名称": "废弃",
+              "建造年份": "1959年",
+              "关闭年份": "1966年",
+              "设施类型": "军事基地",
+              "相关废弃物": "约20万升柴油、多氯联苯(PCB)、放射性物质",
+              "数据来源": "military_supply_depot_251217/Project_Iceworm"
+            }
+          }
+        ]
+      },
+      {
+        "name": "图勒空军基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "07ad99224479e6dd190cc266c76dae21",
+            "Name": "图勒空军基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "图勒空军基地",
+              "地理位置": "格陵兰岛",
+              "所属国家": "美国",
+              "国家代码": "USA",
+              "数据来源": "military_supply_depot_251217/Project_Iceworm"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "01f160a0df2429fc97804cb648de5de1",
+            "Name": "美国",
+            "Code": "USA",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Project_Iceworm"
+            }
+          }
+        ]
+      },
+      {
+        "name": "丹麦",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "e7a1b77d213d0fbdea598597e57523e7",
+            "Name": "丹麦",
+            "Code": "DK",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Project_Iceworm"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "冰虫计划",
+        "predicate": "位于",
+        "object": "格陵兰岛"
+      },
+      {
+        "subject": "冰虫计划",
+        "predicate": "涉及",
+        "object": "世纪营地"
+      },
+      {
+        "subject": "世纪营地",
+        "predicate": "位于",
+        "object": "格陵兰岛"
+      },
+      {
+        "subject": "世纪营地",
+        "predicate": "距离",
+        "object": "图勒空军基地"
+      },
+      {
+        "subject": "冰虫计划",
+        "predicate": "发起者",
+        "object": "美国陆军"
+      },
+      {
+        "subject": "冰虫计划",
+        "predicate": "参与者",
+        "object": "美国军方"
+      },
+      {
+        "subject": "世纪营地",
+        "predicate": "隶属",
+        "object": "美国"
+      },
+      {
+        "subject": "世纪营地",
+        "predicate": "涉及",
+        "object": "便携式核反应堆"
+      },
+      {
+        "subject": "世纪营地",
+        "predicate": "涉及",
+        "object": "医院、商店、剧院、教堂"
+      },
+      {
+        "subject": "世纪营地",
+        "predicate": "涉及",
+        "object": "柴油、多氯联苯(PCB)、放射性物质"
+      },
+      {
+        "subject": "冰虫计划",
+        "predicate": "失败原因",
+        "object": "冰层移动速度远超预期"
+      },
+      {
+        "subject": "冰虫计划",
+        "predicate": "科学意义",
+        "object": "提供冰芯样本用于气候学研究"
+      },
+      {
+        "subject": "冰虫计划",
+        "predicate": "生态影响",
+        "object": "废弃物可能对周边生态系统造成破坏"
+      }
+    ]
+  }
+}

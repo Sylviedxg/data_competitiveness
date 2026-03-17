@@ -1,0 +1,122 @@
+{
+  "dealStatus": 1,
+  "task_id": "e78fa24f-bec0-4ab3-8e0e-7008458f392c",
+  "text_id": "tugboat_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "TV Valour",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "fa86e7b30140b6f4ad5ee739328acfe7",
+            "Name": "TV Valour",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "193吨",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "建造商": "Main Iron Works(位于路易斯安那州胡马市)",
+              "服役时间": "1975年",
+              "船长": "125英尺(38米)",
+              "动力系统": "6,000马力(4,500千瓦)",
+              "船员人数": "9人",
+              "注册港": "美国",
+              "运营商": "Maritrans Operation Company",
+              "沉没时间": "2006年1月18日凌晨",
+              "沉没地点": "北卡罗来纳州威尔明顿附近(距离海岸约40海里/74公里)",
+              "最后一次航行出发地": "特拉华州",
+              "最后一次航行目的地": "德克萨斯州",
+              "拖运对象": "一艘装载了175,000桶原油(27,800立方米)的驳船(M 192)",
+              "事故原因": "恶劣天气、设计缺陷、操作失误、沟通不畅",
+              "事故后果": "3名船员遇难",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/tugboat_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Main Iron Works",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "9d28c78048d29c662755fe9c4fca4d2a",
+            "Name": "Main Iron Works",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "路易斯安那州胡马市",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/tugboat_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Maritrans Operation Company",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "104a0b6a9edca1f2dca43a3ad4b16f76",
+            "Name": "Maritrans Operation Company",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/tugboat_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "TV Valour",
+        "predicate": "制造",
+        "object": "Main Iron Works"
+      },
+      {
+        "subject": "TV Valour",
+        "predicate": "运营",
+        "object": "Maritrans Operation Company"
+      },
+      {
+        "subject": "TV Valour",
+        "predicate": "沉没",
+        "object": "北卡罗来纳州威尔明顿附近"
+      }
+    ]
+  },
+  "error_msg": ""
+}

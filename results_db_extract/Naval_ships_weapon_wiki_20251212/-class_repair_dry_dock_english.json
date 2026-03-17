@@ -1,0 +1,134 @@
+{
+  "dealStatus": 1,
+  "task_id": "f50a0659-dcea-429c-9845-e21632c4da33",
+  "text_id": "-class_repair_dry_dock_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "华船1号",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "a9a9927a81976b8c44bdc6b249c62f0f",
+            "Name": "华船1号",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "华船1号",
+              "建造单位": "第4801造船厂",
+              "服役时间": "2016年",
+              "现役状态": "仍在使用中",
+              "类型": "修船坞",
+              "排水量": "13,000吨",
+              "可搭载的飞机": "无",
+              "航空设施": "无",
+              "背景说明": "华船1号是一艘专为中国人民解放军海军建造的修船坞。该修船坞的建造旨在解决现有修船设施规模较小仅能处理排水量不超过500吨的小型舰艇的问题，当需要维修大型军舰时，这些舰艇必须返回大陆的基地，这效率极低。因此，中国需要在海上直接为大型军舰提供维修服务。",
+              "地理位置": "广州市黄埔区",
+              "功能与特点": "华船1号的排水量超过13,000吨，足以容纳所有中国海军的驱逐舰及以下级别的舰艇，同时也能处理排水量不超过3,000吨的民用船舶。除了常规的维修和救援设备外，该修船坞还配备了指挥与通信系统，必要时可作为临时指挥中心使用。",
+              "所属部队": "南海舰队",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/-class_repair_dry_dock_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第4801造船厂",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "9db35f83ab1dfe8f3b3a5e1a2549eb70",
+            "Name": "第4801造船厂",
+            "Location": "广州市黄埔区",
+            "Description": "负责建造华船1号修船坞",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/-class_repair_dry_dock_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "中国人民解放军海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "c2ab9dfc3079ec62df7c82ad699fd18d",
+            "Name": "中国人民解放军海军",
+            "ServiceBranch": "海军",
+            "Country": "中国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/-class_repair_dry_dock_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "南海舰队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "25ebac2d07bb80cb3db941a6f799134d",
+            "Name": "南海舰队",
+            "ServiceBranch": "海军",
+            "Country": "中国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/-class_repair_dry_dock_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "华船1号",
+        "predicate": "制造",
+        "object": "第4801造船厂"
+      },
+      {
+        "subject": "华船1号",
+        "predicate": "驻扎",
+        "object": "南海舰队"
+      },
+      {
+        "subject": "华船1号",
+        "predicate": "位于",
+        "object": "广州市黄埔区"
+      },
+      {
+        "subject": "华船1号",
+        "predicate": "隶属",
+        "object": "中国人民解放军海军"
+      }
+    ]
+  }
+}

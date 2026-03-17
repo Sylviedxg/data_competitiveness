@@ -1,0 +1,103 @@
+{
+  "dealStatus": 1,
+  "task_id": "e1393578-aa2e-4fcc-988b-81f31a5f69cd",
+  "text_id": "Mitsubishi_1MT_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "三菱1MT",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "32b0781c4ff4c3035033cec6c393b07c",
+            "Name": "三菱1MT",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "三菱公司",
+            "length": "9.78米",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "单座鱼雷轰炸机(三翼机结构)",
+              "国籍": "日本",
+              "设计师": "赫伯特史密斯(Herbert Smith,前索普威斯航空公司设计师)",
+              "主要使用者": "日本帝国海军航空队(Imperial Japanese Navy Air Service)",
+              "生产数量": "20架",
+              "首飞时间": "1922年",
+              "设计目的": "该飞机由三菱公司为日本帝国海军航空队研制,专为日本航空母舰(如HSh号)使用而设计。",
+              "性能特点": "最大飞行速度为209公里/小时(130英里/小时),升限达6,000米。",
+              "武器配置": "配备一枚457毫米口径的鱼雷(重量800公斤)",
+              "人员编制": "1人",
+              "翼展": "13.26米",
+              "高度": "4.46米",
+              "翼面积": "43平方米",
+              "空重": "1,370公斤",
+              "总重": "2,500公斤",
+              "动力系统": "一台纳皮尔莱昂(Napier Lion)发动机,输出功率336千瓦(450马力)",
+              "操作单位": "日本帝国海军航空队",
+              "备注": "部分数据来源于Japanese Aircraft 19101941一书",
+              "数据来源": "aircraft_weapon_wiki_20251212/Mitsubishi_1MT_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "日本帝国海军航空队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "90626e9bc85b493e5712fe0157888229",
+            "Name": "日本帝国海军航空队",
+            "ServiceBranch": "海军",
+            "Country": "日本",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Mitsubishi_1MT_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "三菱公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "6fcf53c7448acf693667324e889d05ba",
+            "Name": "三菱公司",
+            "Country": "日本",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "三菱1MT",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Mitsubishi_1MT_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "三菱1MT",
+        "predicate": "制造",
+        "object": "三菱公司"
+      },
+      {
+        "subject": "三菱1MT",
+        "predicate": "使用",
+        "object": "日本帝国海军航空队"
+      },
+      {
+        "subject": "三菱公司",
+        "predicate": "制造",
+        "object": "三菱1MT"
+      }
+    ]
+  }
+}

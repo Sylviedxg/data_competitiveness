@@ -1,0 +1,117 @@
+{
+  "dealStatus": 1,
+  "task_id": "77ef9978-4485-4600-b858-358a48eccfa0",
+  "text_id": "bg",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "BG系列",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "1c862cc7522062c516e156f886b36192",
+            "Name": "BG系列",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "美国陆军航空队",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "由美国陆军航空队于1942年正式启用，用于指代携带炸弹或爆炸性弹头的无人滑翔机",
+              "数据来源": "designation-systems_20251217/bg"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Fletcher BG1",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "9a23b16473d63b05648e6d37e6634f4b",
+            "Name": "Fletcher BG1",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "美国陆军航空队",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "由PQ11A改装而成，原发动机被替换为一枚重900公斤的炸弹，通过电视摄像机远程操控",
+              "数据来源": "designation-systems_20251217/bg"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Fletcher BG2",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "87392bb27b1697dfb7beedfe42521991",
+            "Name": "Fletcher BG2",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "Frankfort公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "存在不同说法，可能是XCG1改装而成，或为BG1的放大版，可携带两枚900公斤炸弹",
+              "数据来源": "designation-systems_20251217/bg"
+            }
+          }
+        ]
+      },
+      {
+        "name": "XCG1",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "024f4a21ef3a35e8f5e90dffaefb1bee",
+            "Name": "XCG1",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "Frankfort公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "1941年被取消，3架正在建造中的XCG1被改装为XBG2",
+              "数据来源": "designation-systems_20251217/bg"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "BG系列",
+        "predicate": "包含",
+        "object": "Fletcher BG1"
+      },
+      {
+        "subject": "BG系列",
+        "predicate": "包含",
+        "object": "Fletcher BG2"
+      },
+      {
+        "subject": "Fletcher BG2",
+        "predicate": "基于",
+        "object": "XCG1"
+      }
+    ]
+  }
+}

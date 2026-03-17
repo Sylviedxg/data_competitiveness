@@ -1,0 +1,140 @@
+{
+  "dealStatus": 1,
+  "task_id": "1baa91b2-cfcc-441b-b6b4-7758e652fcb2",
+  "text_id": "Breakers_Point_Naval_Guns",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "布雷克斯波因特海军炮台",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "175deb6a43c3ced8cb1ceceb590b88c5",
+            "Name": "布雷克斯波因特海军炮台",
+            "Location": "美属萨摩亚的图图伊拉岛(Tutuila Island),具体位置在帕帕泰莱山脊(Papatele Ridge)的末端,海拔约61米处",
+            "Description": "",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "建造时间": "1940年",
+              "建造单位": "美国海军;犹他建筑公司(Utah Construction Company)",
+              "建筑风格": "Mark 8 Model 2型海军火炮",
+              "国家历史遗迹名录编号": "......",
+              "被列入名录日期": "1999年10月",
+              "最邻近的城市": "塔法纳奈(Tafananai, American Samoa)或劳利伊(Lauli'i, American Samoa)",
+              "占地面积": "小于1英亩(4,000平方米)",
+              "特别说明": "这些火炮是二战时期的防御工事,至今仍矗立在原址上。由于运输和安装条件极为艰苦(需要通过丛林陡峭的泥泞山坡),后来专门修建了一条小型铁路系统来协助运输火炮。这些火炮至今仍保持原状(尽管已被部分拆除或改装)",
+              "现状": "这些火炮目前仍保存在私人拥有的土地上,但经许可后游客可以前往参观",
+              "数据来源": "military_supply_depot_251217/Breakers_Point_Naval_Guns"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Mark 8 Model 2型海军火炮",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "b60f400d91931f9546d3dfcb9e8b8fa8",
+            "Name": "Mark 8 Model 2型海军火炮",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "犹他建筑公司(Utah Construction Company)",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "建造时间": "1940年",
+              "数据来源": "military_supply_depot_251217/Breakers_Point_Naval_Guns"
+            }
+          }
+        ]
+      },
+      {
+        "name": "犹他建筑公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "d9162d3fab40ce8973dd589aa56ec394",
+            "Name": "犹他建筑公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "建筑施工",
+            "KeyProducts": "Mark 8 Model 2型海军火炮",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Breakers_Point_Naval_Guns"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "785b5dc2f4eb86918133b3e6487fc5f9",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Breakers_Point_Naval_Guns"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美属萨摩亚",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "62fb083160ab4e16a15077446ab0dc08",
+            "Name": "美属萨摩亚",
+            "Code": "AS",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "所属国家": "美国",
+              "数据来源": "military_supply_depot_251217/Breakers_Point_Naval_Guns"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "布雷克斯波因特海军炮台",
+        "predicate": "制造",
+        "object": "犹他建筑公司"
+      },
+      {
+        "subject": "布雷克斯波因特海军炮台",
+        "predicate": "制造",
+        "object": "美国海军"
+      },
+      {
+        "subject": "布雷克斯波因特海军炮台",
+        "predicate": "位于",
+        "object": "美属萨摩亚"
+      },
+      {
+        "subject": "Mark 8 Model 2型海军火炮",
+        "predicate": "制造",
+        "object": "犹他建筑公司"
+      },
+      {
+        "subject": "犹他建筑公司",
+        "predicate": "客户",
+        "object": "美国海军"
+      }
+    ]
+  }
+}

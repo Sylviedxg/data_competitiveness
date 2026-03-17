@@ -1,0 +1,107 @@
+{
+  "dealStatus": 1,
+  "task_id": "8be7a1bc-484e-49cd-b903-f7a9ec87d0f9",
+  "text_id": "Infantry_Battle_School",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "布雷肯步兵战斗学校",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "884ecaae5c48daae1ebf4acb30b05fc6",
+            "Name": "布雷肯步兵战斗学校",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "运营状态": "自1939年起持续运营至今",
+              "所属国家": "英国",
+              "所属军种": "英国陆军",
+              "主要职能": "步兵训练",
+              "隶属机构": "英国陆军招募与训练部门",
+              "学校简介": "布雷肯步兵战斗学校是一所位于威尔士布雷肯地区的英国陆军训练机构,隶属于英国陆军。该校成立于1939年,正值第二次世界大战爆发之际。1961年,英国空降团在该校设立了作战训练营地;该训练营地后来于1976年被并入步兵战斗学校的战术训练部门。学校在1995年进行了进一步扩建。目前,该校由英国皇家廓尔喀步枪部队的一个分队负责为学员提供逼真的对抗性训练(即模拟敌方部队的训练环境)",
+              "开设的培训课程": "- 班长战斗训练课程(Platoon Sergeant Battle Course)\n- 多兵种技能训练课程(All-Arms Skill Training Course)\n- 军事射击场管理课程(All-Arms Range Management Course)\n- 城市作战训练课程(Urban Operations Training Course)\n- 近战格斗训练课程(Close-Quarter Combat Training Course)\n- 排长指挥训练课程(Platoon Commander Battle Course)\n- 班长战斗指挥课程(Platoon Sergeant Battle Course)\n- 小组指挥官战斗训练课程(Section Commander Battle Course)",
+              "其他相关信息": "该校提供的训练课程涵盖了多种军事技能和战术应用,旨在培养高素质的步兵战士",
+              "数据来源": "military_supply_depot_251217/Infantry_Battle_School"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国皇家廓尔喀步枪部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "69df7b95ce45247bedeadad7e2e79977",
+            "Name": "英国皇家廓尔喀步枪部队",
+            "ServiceBranch": "英国陆军",
+            "Country": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Infantry_Battle_School"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国空降团",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "2430239d39906c85c7c206aa85b97d58",
+            "Name": "英国空降团",
+            "ServiceBranch": "英国陆军",
+            "Country": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Infantry_Battle_School"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "布雷肯步兵战斗学校",
+        "predicate": "隶属",
+        "object": "英国陆军招募与训练部门"
+      },
+      {
+        "subject": "布雷肯步兵战斗学校",
+        "predicate": "位于",
+        "object": "威尔士布雷肯"
+      },
+      {
+        "subject": "英国空降团",
+        "predicate": "设立",
+        "object": "布雷肯步兵战斗学校"
+      },
+      {
+        "subject": "英国皇家廓尔喀步枪部队",
+        "predicate": "负责",
+        "object": "布雷肯步兵战斗学校"
+      }
+    ]
+  }
+}

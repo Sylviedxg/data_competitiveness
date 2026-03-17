@@ -1,0 +1,127 @@
+{
+  "dealStatus": 1,
+  "task_id": "c260006f-1c47-4d3e-a93b-056fd212f698",
+  "text_id": "mq-20",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "MQ20复仇者",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "a87a42c24de505d512972a77763e7fae",
+            "Name": "MQ20复仇者",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "MQ20复仇者",
+            "category_code": "",
+            "category_name": "无人作战飞行器",
+            "country_code": "",
+            "country_name": "美国",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "无人作战飞行器",
+            "update_time": "2024年1月20日",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "MQ20复仇者",
+              "英文名称": "MQ20 Avenger",
+              "所属国家": "美国",
+              "长度": "13米(44英尺)",
+              "翼展": "20米(66英尺)",
+              "最大重量": "8255公斤(18200磅)",
+              "飞行速度": "740公里/小时(460英里/小时)",
+              "最大升限": "15240米(50000英尺)",
+              "续航时间": "约20小时",
+              "动力系统": "配备1台Pratt Whitney PW545B涡轮风扇发动机(推力17.8千牛顿/4000磅力)",
+              "数据来源": "designation-systems_20251217/mq-20"
+            }
+          }
+        ]
+      },
+      {
+        "name": "通用原子能公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "b6705bfab09cd6f99c23cb4028079e38",
+            "Name": "通用原子能公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "无人机研发与制造",
+            "KeyProducts": "MQ20复仇者",
+            "MajorCustomers": "美国空军",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "通用原子能公司",
+              "英文名称": "General Atomics",
+              "数据来源": "designation-systems_20251217/mq-20"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AN/APY-8 Lynx",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "faea26f51939555e1e663159972ecbf7",
+            "Name": "AN/APY-8 Lynx",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "AN/APY-8 Lynx",
+              "英文名称": "AN/APY-8 Lynx",
+              "设备类型": "合成孔径雷达",
+              "数据来源": "designation-systems_20251217/mq-20"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "MQ20复仇者",
+        "predicate": "制造",
+        "object": "通用原子能公司"
+      },
+      {
+        "subject": "MQ20复仇者",
+        "predicate": "驻扎",
+        "object": "美国空军"
+      },
+      {
+        "subject": "MQ20复仇者",
+        "predicate": "使用",
+        "object": "AN/APY-8 Lynx"
+      }
+    ]
+  }
+}

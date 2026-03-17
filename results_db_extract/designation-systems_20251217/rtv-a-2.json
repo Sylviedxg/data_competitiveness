@@ -1,0 +1,161 @@
+{
+  "dealStatus": 1,
+  "task_id": "22e6b4d8-0eb3-4cdc-95bb-5c193eae04b6",
+  "text_id": "rtv-a-2",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "康维尔公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "9d43b003284695a86d6db4cbbd901453",
+            "Name": "康维尔公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "导弹研发",
+            "KeyProducts": "RTVA2 Hiroc",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/rtv-a-2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "马丁公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "249f4bd81d0bf4ab1927efcd6d395274",
+            "Name": "马丁公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "SSMA1TM61 Matador",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/rtv-a-2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "诺斯罗普公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "929f1cf28435d3138d84429c2970bb21",
+            "Name": "诺斯罗普公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "SSMA3SM62 Snark",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/rtv-a-2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "RTVA2 Hiroc",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "7458d39410438eb2833ee5ef319589dd",
+            "Name": "RTVA2 Hiroc",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "康维尔公司",
+            "length": "9.63 米(31 英尺 7 英寸)",
+            "weight": "1860 千克(4100 磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "直径": "76 厘米(30 英寸)",
+              "最大飞行高度": "65 公里(40 英里)",
+              "推进系统": "XLR35RM1 液体燃料火箭发动机",
+              "技术特点": "采用圆柱形结构,配备四片固定的稳定鳍片;其喷嘴采用可旋转设计(通过改变推力方向来实现转向);燃料储存在机身内部;通过遥测系统将飞行数据传回地面;整流罩设计为可通过降落伞回收",
+              "首次飞行时间": "1948 年 7 月",
+              "更新日期": "2005 年 8 月 26 日",
+              "数据来源": "designation-systems_20251217/rtv-a-2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "XLR35RM1",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "298d42b2911e91e4b3ac898641cbee72",
+            "Name": "XLR35RM1",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Reaction Motors 公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "推力": "35.5 千牛顿(8000 磅)",
+              "数据来源": "designation-systems_20251217/rtv-a-2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "fb47138bba74bb1b5085ed86ad7ab7d3",
+            "Name": "美国陆军空军",
+            "ServiceBranch": "陆军空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/rtv-a-2"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "康维尔公司",
+        "predicate": "制造",
+        "object": "RTVA2 Hiroc"
+      },
+      {
+        "subject": "康维尔公司",
+        "predicate": "参与",
+        "object": "MX774"
+      },
+      {
+        "subject": "马丁公司",
+        "predicate": "制造",
+        "object": "SSMA1TM61 Matador"
+      },
+      {
+        "subject": "诺斯罗普公司",
+        "predicate": "制造",
+        "object": "SSMA3SM62 Snark"
+      },
+      {
+        "subject": "美国陆军空军",
+        "predicate": "启动",
+        "object": "导弹研发项目"
+      }
+    ]
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "dealStatus": 1,
+  "task_id": "22d6bf59-0ef6-4ce8-95c6-b9f74f45ade6",
+  "text_id": "ddg_13-95r1",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANSPY1D信号处理器",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "d73b4259e66f0a7ec575e5310510424b",
+            "Name": "ANSPY1D信号处理器",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "设备过热可能造成严重损坏，影响雷达波束编程器及雷达接收器机柜中的波束转向控制器",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/ddg_13-95r1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波束转向控制器",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "9371471f1f888e14ac10ea786b7fe8f9",
+            "Name": "波束转向控制器",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "设备过热可能影响雷达波束编程器及雷达接收器机柜中的波束转向控制器",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/ddg_13-95r1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DDG 51级舰艇",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "e34979ddb3715393f3c7b6d7b2163a83",
+            "Name": "DDG 51级舰艇",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "需遵循操作温度限制指南以防止设备损坏",
+              "数据来源": "fas_20251202/ddg_13-95r1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "N. Smithson",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "244cca6dfa86257b380cecae257daeb2",
+            "Name": "N. Smithson",
+            "FullName": "N. Smithson",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "联系方式": "DSN 3325981, X133/COMM 7036025981, X133",
+              "数据来源": "fas_20251202/ddg_13-95r1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "W. Dykstra",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "4d5f99345fdb35d1cf50677f8386386e",
+            "Name": "W. Dykstra",
+            "FullName": "W. Dykstra",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "联系方式": "DSN 3327296, COMM 7036027296",
+              "数据来源": "fas_20251202/ddg_13-95r1"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANSPY1D信号处理器",
+        "predicate": "位于",
+        "object": "DDG 51级舰艇"
+      },
+      {
+        "subject": "波束转向控制器",
+        "predicate": "位于",
+        "object": "DDG 51级舰艇"
+      },
+      {
+        "subject": "N. Smithson",
+        "predicate": "负责",
+        "object": "DDG 51级舰艇"
+      },
+      {
+        "subject": "W. Dykstra",
+        "predicate": "负责",
+        "object": "DDG 51级舰艇"
+      }
+    ]
+  },
+  "error_msg": ""
+}

@@ -1,0 +1,110 @@
+{
+  "dealStatus": 1,
+  "task_id": "d87c2a05-f259-4a99-bf6c-ba71a75c4fba",
+  "text_id": "plz-45",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "PLZ45自行火炮",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "7c587075e4e6803741060adec3665f92",
+            "Name": "PLZ45自行火炮",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "中国",
+            "manufacturer": "中国北方工业集团公司(NORINCO)",
+            "length": "",
+            "weight": "32吨",
+            "image_url": "",
+            "ExtendInfo": {
+              "武器配置": "1门155毫米主炮, 1挺12.7毫米机枪",
+              "射速": "每分钟45发",
+              "最大射程": "39,000米",
+              "动力系统": "柴油发动机, 输出功率525马力",
+              "行驶速度": "34英里/小时",
+              "高度": "2.6米",
+              "数据来源": "fas_20251202/plz-45"
+            }
+          }
+        ]
+      },
+      {
+        "name": "中国北方工业集团公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "ffb4bb24684b2d2391996fee25f11b50",
+            "Name": "中国北方工业集团公司",
+            "Country": "中国",
+            "FoundedYear": "",
+            "BusinessScope": "武器装备制造与销售",
+            "KeyProducts": "PLZ45自行火炮",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/plz-45"
+            }
+          }
+        ]
+      },
+      {
+        "name": "NORINCO",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "78597547518959dd1c6a3da47b141e56",
+            "Name": "NORINCO",
+            "Country": "中国",
+            "FoundedYear": "",
+            "BusinessScope": "武器装备制造与销售",
+            "KeyProducts": "PLZ45自行火炮",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/plz-45"
+            }
+          }
+        ]
+      },
+      {
+        "name": "科威特陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "e79f80e9242a5fa0c7f44a190e29d433",
+            "Name": "科威特陆军",
+            "ServiceBranch": "陆军",
+            "Country": "科威特",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/plz-45"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "PLZ45自行火炮",
+        "predicate": "制造",
+        "object": "中国北方工业集团公司"
+      },
+      {
+        "subject": "科威特陆军",
+        "predicate": "采购",
+        "object": "PLZ45自行火炮"
+      },
+      {
+        "subject": "NORINCO",
+        "predicate": "制造",
+        "object": "PLZ45自行火炮"
+      }
+    ]
+  }
+}

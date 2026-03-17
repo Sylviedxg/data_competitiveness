@@ -1,0 +1,136 @@
+{
+  "dealStatus": 1,
+  "task_id": "c2f2e379-6589-4370-a06a-dc9fbacce911",
+  "text_id": "karte030_ANAPS127",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANAPS127",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "583427a1347401c7c680d521fe951a2d",
+            "Name": "ANAPS127",
+            "Model": "ANAPS127",
+            "Alias": "ANAPS127",
+            "Category": "机载雷达",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "ANAPS127是ANAPS124型号的改进版本，专为轻型固定翼飞机设计，主要用于海上监视任务。其特点是采用了轻量化快速扫描的天线，并配备了专为飞行员及监控系统操作员设计的显示界面。",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "200 kW",
+            "AveragePower": "160 W",
+            "RPM": "",
+            "Platform": "美国海岸警卫队的HU25A Guardian侦察机",
+            "Time": "1982年完成初始测试并投入实际使用，生产于1984年结束",
+            "Status": "2002至2003年间被ANAPS143(V)型号取代",
+            "image_url": "logostilogo.png",
+            "ExtendInfo": {
+              "工作频率": "X波段",
+              "脉冲重复频率(PRF)": "400 Hz 或 1600 Hz",
+              "脉冲宽度": "2 s 或 0.5 s",
+              "探测范围": "160海里(约300公里)",
+              "类型": "前视式机载雷达(Forward-Looking Airborne Radar, FLAR)",
+              "应用场景": "缉毒行动以及执行海洋法律法规",
+              "数据来源": "radartutorial/karte030_ANAPS127"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海岸警卫队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "5c0ca1b14fd868264e7dc7e7e46f3414",
+            "Name": "美国海岸警卫队",
+            "ServiceBranch": "海岸警卫队",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte030_ANAPS127"
+            }
+          }
+        ]
+      },
+      {
+        "name": "HU25A Guardian",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "2d57a12b40ae207b50cfcd3768bc6c66",
+            "Name": "HU25A Guardian",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "美国",
+              "数据来源": "radartutorial/karte030_ANAPS127"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "c34f78076fc721be4889f862569d9bef",
+            "Name": "Christian Wolff",
+            "FullName": "Christian Wolff",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte030_ANAPS127"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANAPS127",
+        "predicate": "使用",
+        "object": "HU25A Guardian"
+      },
+      {
+        "subject": "HU25A Guardian",
+        "predicate": "隶属",
+        "object": "美国海岸警卫队"
+      }
+    ]
+  }
+}

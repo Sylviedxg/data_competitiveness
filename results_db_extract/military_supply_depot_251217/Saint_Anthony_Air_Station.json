@@ -1,0 +1,183 @@
+{
+  "dealStatus": 1,
+  "task_id": "0e2f81fa-34df-460f-84e8-0fda0013d8cc",
+  "text_id": "Saint_Anthony_Air_Station",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "圣安东尼空军基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "04de95e1ef6a15bf92acb6e8875c1769",
+            "Name": "圣安东尼空军基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "加拿大纽芬兰省",
+              "隶属单位": "第921航空管制与预警中队",
+              "管理机构": "东北空军司令部, 航天航空防御司令部",
+              "建设时间": "1953年",
+              "关闭时间": "1968年",
+              "所属系统": "松树线",
+              "现状": "目前该站点已完全废弃,部分设施仅剩下混凝土基础",
+              "备注": "圣安东尼空军基地的通信系统(Pole Vault通信系统)曾用于美军部队的指挥与调度",
+              "数据来源": "military_supply_depot_251217/Saint_Anthony_Air_Station"
+            }
+          }
+        ]
+      },
+      {
+        "name": "松树线",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "c162e82af5e94fe194fe2457cf069347",
+            "Name": "松树线",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属系统": "松树线",
+              "地理位置": "加拿大纽芬兰省",
+              "建设时间": "1953年",
+              "关闭时间": "1968年",
+              "设备配置": "搜索雷达(ANFPS3CANFPS502AANFPS20AANFPS93A), 高度测量雷达(ANTPS502ANFPS6B)",
+              "主要任务": "引导战斗机拦截这些目标",
+              "数据来源": "military_supply_depot_251217/Saint_Anthony_Air_Station"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第921航空管制与预警中队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "36b4c5cbbff13fad44f321ea811ccdd0",
+            "Name": "第921航空管制与预警中队",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "隶属": "东北空军司令部",
+              "数据来源": "military_supply_depot_251217/Saint_Anthony_Air_Station"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Pole Vault通信系统",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "505827cf236461eabb4ef160efe601d2",
+            "Name": "Pole Vault通信系统",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属单位": "圣安东尼空军基地",
+              "用途": "美军部队的指挥与调度",
+              "数据来源": "military_supply_depot_251217/Saint_Anthony_Air_Station"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "圣安东尼空军基地",
+        "predicate": "隶属",
+        "object": "第921航空管制与预警中队"
+      },
+      {
+        "subject": "圣安东尼空军基地",
+        "predicate": "隶属",
+        "object": "东北空军司令部"
+      },
+      {
+        "subject": "圣安东尼空军基地",
+        "predicate": "隶属",
+        "object": "航天航空防御司令部"
+      },
+      {
+        "subject": "松树线",
+        "predicate": "位于",
+        "object": "圣安东尼空军基地"
+      },
+      {
+        "subject": "松树线",
+        "predicate": "隶属",
+        "object": "第921航空管制与预警中队"
+      },
+      {
+        "subject": "松树线",
+        "predicate": "隶属",
+        "object": "东北空军司令部"
+      },
+      {
+        "subject": "松树线",
+        "predicate": "隶属",
+        "object": "航天航空防御司令部"
+      },
+      {
+        "subject": "Pole Vault通信系统",
+        "predicate": "位于",
+        "object": "圣安东尼空军基地"
+      }
+    ]
+  }
+}

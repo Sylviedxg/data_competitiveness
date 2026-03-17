@@ -1,0 +1,92 @@
+{
+  "dealStatus": 1,
+  "task_id": "870ff71f-6034-49c9-8d54-d07272931a4f",
+  "text_id": "Kaiserliche_Werft_Wilhelmshaven_401_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "威廉港皇家造船厂",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "0b6325064dc4c7b054c40c3e88c1b83b",
+            "Name": "威廉港皇家造船厂",
+            "Country": "德国",
+            "FoundedYear": "",
+            "BusinessScope": "造船",
+            "KeyProducts": "训练用水上飞机",
+            "MajorCustomers": "德意志帝国海军(Imperial German Navy)",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "威廉港皇家造船厂(Kaiserliche Werft Wilhelmshaven)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Kaiserliche_Werft_Wilhelmshaven_401_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德意志帝国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "8cbcc1e595c2589dd132ac7aca86f417",
+            "Name": "德意志帝国海军",
+            "ServiceBranch": "海军",
+            "Country": "德国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Kaiserliche_Werft_Wilhelmshaven_401_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "训练用水上飞机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "e20038aa4daf615baee19f3117170397",
+            "Name": "训练用水上飞机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造国家": "德国",
+              "制造商": "威廉港皇家造船厂(Kaiserliche Werft Wilhelmshaven)",
+              "生产数量": "3架",
+              "数据来源": "aircraft_weapon_wiki_20251212/Kaiserliche_Werft_Wilhelmshaven_401_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "训练用水上飞机",
+        "predicate": "制造",
+        "object": "威廉港皇家造船厂"
+      },
+      {
+        "subject": "训练用水上飞机",
+        "predicate": "隶属",
+        "object": "德意志帝国海军"
+      }
+    ]
+  }
+}

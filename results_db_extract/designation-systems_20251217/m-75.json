@@ -1,0 +1,167 @@
+{
+  "dealStatus": 1,
+  "task_id": "32f6f990-1bb0-4c57-86ab-ecee757dc474",
+  "text_id": "m-75",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "BGM75 AICBM",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "7a2093b4d975f90ca4f22ae22d34a073",
+            "Name": "BGM75 AICBM",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "美国空军",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-75"
+            }
+          }
+        ]
+      },
+      {
+        "name": "LGM30民兵",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "c40b97c56bb5a8a401ec228ab1edf90d",
+            "Name": "LGM30民兵",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-75"
+            }
+          }
+        ]
+      },
+      {
+        "name": "LGM118和平卫士",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "7b93aca517bfb3a8f304d025008d98fd",
+            "Name": "LGM118和平卫士",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-75"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "9865c110365f60901a838416a14e809c",
+            "Name": "美国空军",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-75"
+            }
+          }
+        ]
+      },
+      {
+        "name": "James N. Gibson",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "47094fc24b1c1e294b3991c026abe70d",
+            "Name": "James N. Gibson",
+            "FullName": "James N. Gibson",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "美国",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "《美国的核武器》一书作者",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-75"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Schiffer Publishing Ltd",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "042f725648553dd8e16e1851ebb89e63",
+            "Name": "Schiffer Publishing Ltd",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "出版",
+            "KeyProducts": "《美国的核武器》",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-75"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "BGM75 AICBM",
+        "predicate": "替代",
+        "object": "LGM30民兵"
+      },
+      {
+        "subject": "美国空军",
+        "predicate": "制造",
+        "object": "BGM75 AICBM"
+      },
+      {
+        "subject": "美国空军",
+        "predicate": "启动",
+        "object": "LGM118和平卫士"
+      },
+      {
+        "subject": "美国国防部",
+        "predicate": "取消",
+        "object": "BGM75 AICBM"
+      },
+      {
+        "subject": "James N. Gibson",
+        "predicate": "撰写",
+        "object": "美国的核武器"
+      },
+      {
+        "subject": "Schiffer Publishing Ltd",
+        "predicate": "出版",
+        "object": "美国的核武器"
+      }
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "dealStatus": 1,
+  "task_id": "19965788-5a75-4a8e-bbc1-e0003777a25e",
+  "text_id": "Radioplane_OQ-12_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "OQ12",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "d244d0dc49bd6f054d8a966a46287341",
+            "Name": "OQ12",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Radioplane公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "靶机",
+              "产地": "美国",
+              "主要使用者": "美国陆军航空队(USAAF)",
+              "生产数量": "1架",
+              "首飞时间": "1941年10月",
+              "设计特点": "圆形雪茄形状的机身;配备一台12马力的活塞发动机(该发动机驱动一对反向旋转的螺旋桨);整机重量约为45磅。机翼采用悬臂结构,并由胶合板制成。",
+              "公司内部代号": "RP6",
+              "数据来源": "aircraft_weapon_wiki_20251212/Radioplane_OQ-12_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Radioplane公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "59b294249caecddcf2749ca2b2eb6960",
+            "Name": "Radioplane公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "制造靶机",
+            "KeyProducts": "OQ12靶机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Radioplane公司",
+              "数据来源": "aircraft_weapon_wiki_20251212/Radioplane_OQ-12_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军航空队(USAAF)",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "11a1311e87a89be0922c0afce9c6ead4",
+            "Name": "美国陆军航空队(USAAF)",
+            "ServiceBranch": "陆军航空队",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Radioplane_OQ-12_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "OQ12",
+        "predicate": "制造",
+        "object": "Radioplane公司"
+      },
+      {
+        "subject": "OQ12",
+        "predicate": "使用",
+        "object": "美国陆军航空队(USAAF)"
+      }
+    ]
+  }
+}

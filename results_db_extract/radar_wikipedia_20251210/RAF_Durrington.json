@@ -1,0 +1,58 @@
+{
+  "dealStatus": 1,
+  "task_id": "3af46d5f-2960-41b0-b575-83e0f6000c93",
+  "text_id": "RAF_Durrington",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "帕拉廷学校",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "9f21960a0f7c202e97a4e3fd780447f5",
+            "Name": "帕拉廷学校",
+            "Location": "英国西萨塞克斯郡达林顿地区",
+            "Description": "专为有特殊教育需求的学生设立的学校",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radar_wikipedia_20251210/RAF_Durrington"
+            }
+          }
+        ]
+      },
+      {
+        "name": "皇家空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "6821ac36699f278b8cc4912fa9c4591f",
+            "Name": "皇家空军",
+            "ServiceBranch": "空军",
+            "Country": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radar_wikipedia_20251210/RAF_Durrington"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "帕拉廷学校",
+        "predicate": "位于",
+        "object": "英国西萨塞克斯郡达林顿地区"
+      },
+      {
+        "subject": "皇家空军",
+        "predicate": "制造",
+        "object": "帕拉廷学校"
+      }
+    ]
+  },
+  "error_msg": ""
+}

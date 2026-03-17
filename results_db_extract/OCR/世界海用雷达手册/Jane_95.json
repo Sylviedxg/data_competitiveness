@@ -1,0 +1,89 @@
+{
+  "dealStatus": 1,
+  "task_id": "59a95172-ca09-426a-8edb-70df7a550d98",
+  "text_id": "Jane_95",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AN/SPS-41",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "f39308c726ba17ec0963353147006a86",
+            "Name": "AN/SPS-41",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "59km(最大), 29m(最小)",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl//78e325db-3d45-413a-b726-7774694f4b1c/markdown_9/imgs/img_in_image_box_653_797_1052_1070.jpg?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2025-11-20T07%3A36%3A23Z%2F-1%2F%2F1bf8645fcf7c48a9899bf0abbaf34cdcb2290696e56d449e2c6daaa0f60756f8",
+            "ExtendInfo": {
+              "功能": "对海搜索",
+              "频段及频率": "I(9375MHz)",
+              "研制厂商": "Bendix Co.",
+              "装备舰型": "小型舰艇",
+              "测量精度": "方位：2°",
+              "天馈线": "天线转速：21r/min",
+              "发射机": "峰值功率：7kW~10kW，脉冲宽度：0.4μs，0.1μs，重复频率：625Hz，1600Hz",
+              "终端显示": "类型：PPI 显示器",
+              "数据来源": "世界海用雷达手册/Jane_95"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "7bf86db03b9fe972ce45f09c57a625cd",
+            "Name": "美国",
+            "Code": "USA",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "世界海用雷达手册/Jane_95"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AN/SPS-41",
+        "predicate": "制造",
+        "object": "Bendix Co."
+      },
+      {
+        "subject": "AN/SPS-41",
+        "predicate": "驻扎",
+        "object": "小型舰艇"
+      },
+      {
+        "subject": "AN/SPS-41",
+        "predicate": "隶属",
+        "object": "美国"
+      }
+    ]
+  }
+}

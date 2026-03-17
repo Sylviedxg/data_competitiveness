@@ -1,0 +1,88 @@
+{
+  "dealStatus": 1,
+  "task_id": "37a1ec65-8fb5-4fe0-b227-9fd92b7ae191",
+  "text_id": "Aviatik_C.VIII_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Aviatik C.VIII",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "05adeae831aa6f8b94cdcff526f84360",
+            "Name": "Aviatik C.VIII",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "德国",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "侦察机",
+              "制造商": "Automobil und Aviatik AG",
+              "生产数量": "1架",
+              "首次飞行时间": "1917年",
+              "所属军种": "帝国德国空军",
+              "机组人员": "2人",
+              "动力系统": "1台梅赛德斯D.III水冷直列六缸发动机,输出功率120千瓦(160马力)",
+              "螺旋桨": "双叶固定螺距螺旋桨",
+              "数据来源": "aircraft_weapon_wiki_20251212/Aviatik_C.VIII_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "梅赛德斯D.III",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "a65c71deee9240439d3cdd0ce8f9c0da",
+            "Name": "梅赛德斯D.III",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "德国",
+            "manufacturer": "梅赛德斯",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "输出功率": "120千瓦(160马力)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Aviatik_C.VIII_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Aviatik C.VIII",
+        "predicate": "制造",
+        "object": "Automobil und Aviatik AG"
+      },
+      {
+        "subject": "Aviatik C.VIII",
+        "predicate": "隶属",
+        "object": "帝国德国空军"
+      },
+      {
+        "subject": "Aviatik C.VIII",
+        "predicate": "使用",
+        "object": "梅赛德斯D.III"
+      }
+    ]
+  }
+}

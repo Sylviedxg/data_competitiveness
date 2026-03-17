@@ -1,0 +1,81 @@
+{
+  "dealStatus": 1,
+  "task_id": "67b2a1f0-ee96-4b96-b636-da64eda67dbd",
+  "text_id": "zsu-57-2",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ZSU572防空炮",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "6d5e84f8e58d2c13dde381a1ebd36a99",
+            "Name": "ZSU572防空炮",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "中国",
+            "manufacturer": "中国北方工业机械集团有限公司",
+            "length": "6.22米",
+            "weight": "28,100千克",
+            "image_url": "zsu571.gif, zsu572.gif, zsu572s.jpg",
+            "ExtendInfo": {
+              "宽度": "3.27米",
+              "高度": "2.75米",
+              "发动机": "V54型V12水冷柴油发动机",
+              "功率": "520马力",
+              "最大行驶速度": "50公里/小时",
+              "通过能力": "坡度:60度, 侧坡:30度, 液体深度:1.4米, 垂直障碍物:0.8米, 沟渠:2.7米",
+              "装甲防护": "钢制装甲(最厚处15毫米)",
+              "防化系统": "无",
+              "夜视设备": "有(仅限驾驶员使用)",
+              "使用国家": "波兰, 华沙条约组织成员国, 朝鲜, 芬兰, 以及许多第三世界国家",
+              "数据来源": "fas_20251202/zsu-57-2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Type-69II坦克",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "c678bea9d2eef50d82edf3f9fc33458f",
+            "Name": "Type-69II坦克",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "内蒙古第一机械制造厂",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/zsu-57-2"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ZSU572防空炮",
+        "predicate": "使用",
+        "object": "Type-69II坦克"
+      },
+      {
+        "subject": "ZSU572防空炮",
+        "predicate": "制造",
+        "object": "中国北方工业机械集团有限公司"
+      },
+      {
+        "subject": "ZSU572防空炮",
+        "predicate": "测试",
+        "object": "中国人民解放军"
+      }
+    ]
+  }
+}

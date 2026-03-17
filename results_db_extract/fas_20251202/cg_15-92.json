@@ -1,0 +1,190 @@
+{
+  "dealStatus": 1,
+  "task_id": "d4a07117-a01e-46fe-a0b6-1e66d5dd9df3",
+  "text_id": "cg_15-92",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "USS Princeton号",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "32ede86f8f040357917bf2980b97fd81",
+            "Name": "USS Princeton号",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "USS Princeton号舰上发生爆炸事故，导致Levelwind组件的安装螺栓不符合相关技术规范，爆炸使该组件从其固定基础上脱落",
+              "数据来源": "fas_20251202/cg_15-92"
+            }
+          }
+        ]
+      },
+      {
+        "name": "CG 47级",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "43cc4d7730c9fd1c362e26d55b65185d",
+            "Name": "CG 47级",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "CG 47级舰船需检查Levelwind组件的安装螺栓，确保使用符合规范的螺栓",
+              "数据来源": "fas_20251202/cg_15-92"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Levelwind组件",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "3d896f6fe145b7a7fed50f7e0ddc479a",
+            "Name": "Levelwind组件",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "Levelwind组件的安装螺栓存在问题，导致其从固定基础上脱落",
+              "数据来源": "fas_20251202/cg_15-92"
+            }
+          }
+        ]
+      },
+      {
+        "name": "N. S. Smithson",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "b376d309589e3db86f6b23c96aacdda0",
+            "Name": "N. S. Smithson",
+            "FullName": "N. S. Smithson",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "职务": "负责沟通的官员",
+              "联系方式": "DSN 3325981, 电话:703-6025981",
+              "数据来源": "fas_20251202/cg_15-92"
+            }
+          }
+        ]
+      },
+      {
+        "name": "R. Brown",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "9c9b5a2544bfc209a0fa0a57b6962fa0",
+            "Name": "R. Brown",
+            "FullName": "R. Brown",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "职务": "技术负责人",
+              "联系方式": "DSN 3327090, 电话:703-6027090",
+              "数据来源": "fas_20251202/cg_15-92"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "USS Princeton号",
+        "predicate": "使用",
+        "object": "Levelwind组件"
+      },
+      {
+        "subject": "CG 47级",
+        "predicate": "检查",
+        "object": "Levelwind组件"
+      },
+      {
+        "subject": "N. S. Smithson",
+        "predicate": "负责沟通",
+        "object": "CG 47级"
+      },
+      {
+        "subject": "R. Brown",
+        "predicate": "负责技术",
+        "object": "CG 47级"
+      }
+    ]
+  }
+}

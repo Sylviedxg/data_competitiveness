@@ -1,0 +1,149 @@
+{
+  "dealStatus": 1,
+  "task_id": "cb65db2e-0e16-49ea-b441-e748a2907e8f",
+  "text_id": "scfrs",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AEGIS",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "e05c7cfe6271f0112ee5a8aaef3c0682",
+            "Name": "AEGIS",
+            "Model": "",
+            "Alias": "",
+            "Category": "相控阵雷达",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/scfrs"
+            }
+          }
+        ]
+      },
+      {
+        "name": "垂直发射系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "f652e8ed2304f17086b814e555913a47",
+            "Name": "垂直发射系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "配备能力": "反水雷、反潜、远程打击导弹",
+              "数据来源": "fas_20251202/scfrs"
+            }
+          }
+        ]
+      },
+      {
+        "name": "LAMPS MK III",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "f4d3083b1d240f7bc4bc2486800375f4",
+            "Name": "LAMPS MK III",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数量": "至少两架",
+              "数据来源": "fas_20251202/scfrs"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DDG-51型驱逐舰",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "e86fc80916ecfeff4f40622a5df2b3eb",
+            "Name": "DDG-51型驱逐舰",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "1990年起",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数量": "每年5至6艘",
+              "数据来源": "fas_20251202/scfrs"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "DDG-51型驱逐舰",
+        "predicate": "使用",
+        "object": "垂直发射系统"
+      },
+      {
+        "subject": "DDG-51型驱逐舰",
+        "predicate": "使用",
+        "object": "LAMPS MK III"
+      },
+      {
+        "subject": "DDG-51型驱逐舰",
+        "predicate": "使用",
+        "object": "AEGIS"
+      }
+    ]
+  },
+  "error_msg": ""
+}

@@ -1,0 +1,99 @@
+{
+  "dealStatus": 1,
+  "task_id": "d0a0e21e-1de1-4b9b-bea7-98bf9a56e281",
+  "text_id": "an-ast-4",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANAST4(V) 雷达辐射模拟装置",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "114bba7119ae4a340d9768196f012975",
+            "Name": "ANAST4(V) 雷达辐射模拟装置",
+            "Model": "ANAST4(V)",
+            "Alias": "AST4",
+            "Category": "雷达辐射模拟装置",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "HI或J频段",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "作用": "模拟敌方反舰导弹威胁",
+              "安装位置": "飞机的机翼或机身部位",
+              "控制方式": "驾驶舱内的控制装置",
+              "支持参数": "脉冲重复频率(PRF)、脉冲宽度(PW)、扫描模式、射频幅度调制参数",
+              "灵活性": "任务执行过程中允许随时调整PRF、PW及射频幅度调制参数",
+              "生成信号": "与真实敌方导弹相同的射频(RF)信号",
+              "扫描功能": "通过按特定间隔开启/关闭射频信号实现",
+              "相关资源": "[ANDPT1 雷达发射装置](andpt1.html)",
+              "数据来源": "fas_20251202/an-ast-4"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ANDPT1 雷达发射装置",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "77735dc28abc66e969ef2247de7611c4",
+            "Name": "ANDPT1 雷达发射装置",
+            "Model": "ANDPT1",
+            "Alias": "ANDPT1 雷达发射装置",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "相关设备": "ANAST4(V) 雷达辐射模拟装置",
+              "功能": "配备三种不同类型的磁控管之一，用于实现精确的射频控制",
+              "数据来源": "fas_20251202/an-ast-4"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANAST4(V) 雷达辐射模拟装置",
+        "predicate": "相关资源",
+        "object": "ANDPT1 雷达发射装置"
+      }
+    ]
+  }
+}

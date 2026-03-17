@@ -1,0 +1,79 @@
+{
+  "dealStatus": 1,
+  "task_id": "570c95a2-8445-487f-8f4b-516bee82744e",
+  "text_id": "pyewacket",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "康维尔Pye Wacket导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "41dcb2096d38607f8d86d382b9ac35b8",
+            "Name": "康维尔Pye Wacket导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "康维尔",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "速度": "极快",
+              "机动性": "极高",
+              "设计目的": "拦截以高达7马赫速度接近的目标",
+              "数据来源": "designation-systems_20251217/pyewacket"
+            }
+          }
+        ]
+      },
+      {
+        "name": "北美XB70Valkyrie",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "137d6eb4b74ad3077db25ae67420ec49",
+            "Name": "北美XB70Valkyrie",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "超音速轰炸机",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "飞行速度": "极高",
+              "飞行高度": "极高",
+              "数据来源": "designation-systems_20251217/pyewacket"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "康维尔Pye Wacket导弹",
+        "predicate": "设计目的",
+        "object": "北美XB70Valkyrie"
+      },
+      {
+        "subject": "DAMS",
+        "predicate": "制造",
+        "object": "康维尔Pye Wacket导弹"
+      }
+    ]
+  }
+}

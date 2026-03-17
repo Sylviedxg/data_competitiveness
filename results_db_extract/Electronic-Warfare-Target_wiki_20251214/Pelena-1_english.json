@@ -1,0 +1,114 @@
+{
+  "dealStatus": 1,
+  "task_id": "2ce00227-97f9-4ace-9263-38c36f03aa25",
+  "text_id": "Pelena-1_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "PRV17雷达干扰系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "347cb3378a716a37ced255dc7930af3d",
+            "Name": "PRV17雷达干扰系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "别名": "高度测量器",
+              "干扰效果": "雷达信号被抑制的概率:至少为0.8;被反雷达导弹击毁的概率:最高为0.2",
+              "扫描范围": "方位角:0至360;仰角:1至25",
+              "自动方位角扫描模式": "3060120",
+              "功耗": "80千瓦",
+              "操作人员人数": "7人",
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/Pelena-1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Pelena1",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "62e9777c0782aa0ec659f6053470bfb7",
+            "Name": "Pelena1",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "俄语含义": "遮罩",
+              "干扰目标": "具有较大雷达反射截面积(约10至15平方米)的目标",
+              "干扰范围": "250公里",
+              "扫描范围": "方位角:0至360;仰角:1至25",
+              "自动方位角扫描模式": "3060120",
+              "功耗": "80千瓦",
+              "操作人员人数": "7人",
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/Pelena-1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ANAPY2雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "9c5f071ce71e848dac43276f0ca0df07",
+            "Name": "ANAPY2雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/Pelena-1_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "PRV17雷达干扰系统",
+        "predicate": "设计用于干扰",
+        "object": "ANAPY2雷达"
+      },
+      {
+        "subject": "Pelena1",
+        "predicate": "设计用于干扰",
+        "object": "ANAPY2雷达"
+      }
+    ]
+  }
+}

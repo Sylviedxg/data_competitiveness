@@ -1,0 +1,105 @@
+{
+  "dealStatus": 1,
+  "task_id": "75425506-82ab-41b9-9873-424f42ce1cdc",
+  "text_id": "Bristol_F.3A_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "F.3A",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "1eb52b5ceda64855c9f795952faf6817",
+            "Name": "F.3A",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "三座反齐柏林飞艇战斗机",
+              "国籍": "英国",
+              "制造商": "布里斯托尔飞机公司",
+              "现状": "已取消开发",
+              "机组人员": "3人(飞行员2名炮手)",
+              "长度": "11.10米(36英尺5英寸)",
+              "翼展": "16.31米(53英尺6英寸)",
+              "高度": "3.94米(12英尺11英寸)",
+              "翼面积": "75.9平方米(817平方英尺)",
+              "空重": "1,542千克(3,400磅)",
+              "总重": "2,404千克(5,300磅)",
+              "动力系统": "1台罗尔斯罗伊斯(Rolls-Royce)250马力V12水冷活塞发动机(输出功率:190千瓦/250马力)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Bristol_F.3A_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "布里斯托尔飞机公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "da971e4d4e952baae16be1395e1a5483",
+            "Name": "布里斯托尔飞机公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "布里斯托尔飞机公司",
+              "数据来源": "aircraft_weapon_wiki_20251212/Bristol_F.3A_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "罗尔斯罗伊斯",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "69f19a2d8ec5b2c3dee26dc4b283ce9e",
+            "Name": "罗尔斯罗伊斯",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "航空发动机制造",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "罗尔斯罗伊斯",
+              "数据来源": "aircraft_weapon_wiki_20251212/Bristol_F.3A_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "F.3A",
+        "predicate": "制造",
+        "object": "布里斯托尔飞机公司"
+      },
+      {
+        "subject": "F.3A",
+        "predicate": "使用",
+        "object": "罗尔斯罗伊斯"
+      }
+    ]
+  }
+}

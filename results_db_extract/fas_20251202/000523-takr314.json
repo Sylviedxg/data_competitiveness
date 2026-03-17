@@ -1,0 +1,153 @@
+{
+  "dealStatus": 1,
+  "task_id": "f2fa39c6-84c3-489f-be2b-b4ab32e4339a",
+  "text_id": "000523-takr314",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "NASSCO",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "c90f5ff36dd76f418e8da3407609f237",
+            "Name": "NASSCO",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "造船与海洋系统、陆战及两栖作战系统、信息系统、商务航空",
+            "KeyProducts": "USNS CHARLTON号军舰",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/000523-takr314"
+            }
+          }
+        ]
+      },
+      {
+        "name": "USNS CHARLTON号",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "502ff3b34315f699ea8d41e11a1d9d06",
+            "Name": "USNS CHARLTON号",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "2000年",
+            "service_status_code": "交付",
+            "service_status_name": "交付使用",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "美国",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "大型中速滚装/滚卸型货船(LMSR)",
+            "vessel_type_code": "",
+            "vessel_type_name": "军事运输舰",
+            "owner": "美国海军",
+            "friend_foe": "友方",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/000523-takr314"
+            }
+          }
+        ]
+      },
+      {
+        "name": "General Dynamics",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "7f85ff35c99dce42f08e88c243f1f8f3",
+            "Name": "General Dynamics",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "造船与海洋系统、陆战及两栖作战系统、信息系统、商务航空",
+            "KeyProducts": "USNS CHARLTON号军舰",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/000523-takr314"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "09d3e463be2e55e0ad799069571d801b",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/000523-takr314"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军中士Cornelius Charlton",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "23d0a3f9af66289c413694ff45218c62",
+            "Name": "美国陆军中士Cornelius Charlton",
+            "FullName": "Cornelius Charlton",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "美国",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "美国陆军",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "在1952年朝鲜战争中表现出英勇行为,死后被追授荣誉勋章",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/000523-takr314"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "NASSCO",
+        "predicate": "制造",
+        "object": "USNS CHARLTON号"
+      },
+      {
+        "subject": "NASSCO",
+        "predicate": "隶属",
+        "object": "General Dynamics"
+      },
+      {
+        "subject": "USNS CHARLTON号",
+        "predicate": "隶属",
+        "object": "美国海军"
+      },
+      {
+        "subject": "USNS CHARLTON号",
+        "predicate": "命名来源",
+        "object": "美国陆军中士Cornelius Charlton"
+      }
+    ]
+  },
+  "error_msg": ""
+}

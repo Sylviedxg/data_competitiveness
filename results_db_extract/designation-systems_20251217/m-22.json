@@ -1,0 +1,149 @@
+{
+  "dealStatus": 1,
+  "task_id": "2760f755-07bc-43ce-b368-8c0ca01d1074",
+  "text_id": "m-22",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "SS.11",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "5b93146fb348b89e2ccdcf7925174b30",
+            "Name": "SS.11",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "法国",
+            "manufacturer": "Aerospatiale",
+            "length": "119厘米(47英寸)",
+            "weight": "30千克(66磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "射程": "3000米(9800英尺)",
+              "推进系统": "两级固体燃料火箭发动机",
+              "弹头类型": "140AC型反坦克弹头",
+              "备注": "曾被美国陆军用作直升机发射的反坦克武器，后被AGM22系列取代",
+              "数据来源": "designation-systems_20251217/m-22"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AGM22B",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "625516dcdade6227851b031c56b7e6e2",
+            "Name": "AGM22B",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "通用电气公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "SS.11的改进型，用于越南战场，但表现不佳，后被淘汰",
+              "数据来源": "designation-systems_20251217/m-22"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Aerospatiale",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "2366afa3e55a621e911d8eed8ab1929c",
+            "Name": "Aerospatiale",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "导弹研发与生产",
+            "KeyProducts": "SS.11导弹",
+            "MajorCustomers": "法国陆军、美国陆军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-22"
+            }
+          }
+        ]
+      },
+      {
+        "name": "通用电气公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a6e6bb7b2b8e14cd381c9a9041344643",
+            "Name": "通用电气公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "导弹许可生产",
+            "KeyProducts": "AGM22B导弹",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-22"
+            }
+          }
+        ]
+      },
+      {
+        "name": "UH1B Iroquois",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "6cc2b9147cccc551b3f4addd01e5a9a5",
+            "Name": "UH1B Iroquois",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "UH1B Iroquois",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "美国",
+              "数据来源": "designation-systems_20251217/m-22"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "SS.11",
+        "predicate": "制造",
+        "object": "Aerospatiale"
+      },
+      {
+        "subject": "AGM22B",
+        "predicate": "制造",
+        "object": "通用电气公司"
+      },
+      {
+        "subject": "SS.11",
+        "predicate": "使用",
+        "object": "UH1B Iroquois"
+      },
+      {
+        "subject": "AGM22B",
+        "predicate": "使用",
+        "object": "UH1B Iroquois"
+      }
+    ]
+  }
+}

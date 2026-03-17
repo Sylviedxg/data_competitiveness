@@ -1,0 +1,79 @@
+{
+  "dealStatus": 1,
+  "task_id": "83e07e4b-7322-475c-b591-0f03b94d5525",
+  "text_id": "Jane_139",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Pohjanmaa",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "d57056e0a6c5ff5c1868fbbad46e0098",
+            "Name": "Pohjanmaa",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "装备舰型": "芬兰海军的 Pohjanmaa 号布雷舰",
+              "数据来源": "世界海用雷达手册/Jane_139"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Philips",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a2b28aae3ba6158c89f2e12ef46a4907",
+            "Name": "Philips",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "研制厂商",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Philips",
+              "数据来源": "世界海用雷达手册/Jane_139"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Philips",
+        "predicate": "制造",
+        "object": "Pohjanmaa"
+      }
+    ]
+  }
+}

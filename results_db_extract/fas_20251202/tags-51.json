@@ -1,0 +1,173 @@
+{
+  "dealStatus": 1,
+  "task_id": "71bc7b6f-6a54-4d59-83b5-0846e6958b96",
+  "text_id": "tags-51",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "USNS 约翰麦克唐奈",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "221251df571b6e66fb431f733b1a1520",
+            "Name": "USNS 约翰麦克唐奈",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "建造商": "Halter Marine(位于密西西比州莫斯波因特,Moss Point, Mississippi)",
+              "总长度": "208英尺(208 feet)",
+              "水线长度": "190英尺(190 feet)",
+              "最大吃水深度": "14英尺(14 feet)",
+              "轻载排水量": "1,394吨(Light Displacement: 1,394 tons)",
+              "满载排水量": "2,238吨(Full Displacement: 2,238 tons)",
+              "自重": "844吨(Dead Weight: 844 tons)",
+              "航速": "12节(13.8英里/小时,12 knots)",
+              "船员构成": "22名文职人员 11名科学家",
+              "命名日期": "1988年11月10日",
+              "服役日期": "1991年11月15日",
+              "参考资料": "DynCorp Dyn Marine Services, Inc.(DMS)",
+              "数据来源": "fas_20251202/tags-51"
+            }
+          }
+        ]
+      },
+      {
+        "name": "USNS 利特尔黑尔斯",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "07d3bd468b53240d3db4f5c4e8f6e32f",
+            "Name": "USNS 利特尔黑尔斯",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "参考资料": "DynCorp Dyn Marine Services, Inc.(DMS)",
+              "数据来源": "fas_20251202/tags-51"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Halter Marine",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "b4fc87254443407f8b0db0a786fc6ae1",
+            "Name": "Halter Marine",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "船舶建造",
+            "KeyProducts": "USNS 约翰麦克唐奈, USNS 利特尔黑尔斯",
+            "MajorCustomers": "DynCorp Dyn Marine Services, Inc.(DMS)",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/tags-51"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DynCorp Dyn Marine Services, Inc.(DMS)",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "20b5c101d1b64c89bedd35672ebeb8f2",
+            "Name": "DynCorp Dyn Marine Services, Inc.(DMS)",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "USNS 约翰麦克唐奈, USNS 利特尔黑尔斯",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/tags-51"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "USNS 约翰麦克唐奈",
+        "predicate": "制造",
+        "object": "Halter Marine"
+      },
+      {
+        "subject": "USNS 利特尔黑尔斯",
+        "predicate": "制造",
+        "object": "Halter Marine"
+      },
+      {
+        "subject": "Halter Marine",
+        "predicate": "制造",
+        "object": "USNS 约翰麦克唐奈"
+      },
+      {
+        "subject": "Halter Marine",
+        "predicate": "制造",
+        "object": "USNS 利特尔黑尔斯"
+      },
+      {
+        "subject": "DynCorp Dyn Marine Services, Inc.(DMS)",
+        "predicate": "使用",
+        "object": "USNS 约翰麦克唐奈"
+      },
+      {
+        "subject": "DynCorp Dyn Marine Services, Inc.(DMS)",
+        "predicate": "使用",
+        "object": "USNS 利特尔黑尔斯"
+      }
+    ]
+  }
+}

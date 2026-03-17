@@ -1,0 +1,100 @@
+{
+  "dealStatus": 1,
+  "task_id": "cdc1235c-be68-44d1-a831-3052ba6679d9",
+  "text_id": "an-alq-156",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANALQ156A 导弹接近预警系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "31fc730566861a7969bc35e4873abcbf",
+            "Name": "ANALQ156A 导弹接近预警系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "49.5 磅",
+            "image_url": "Alq156v1.gif, Alq156v2.gif, Alq156v3.gif",
+            "ExtendInfo": {
+              "型号": "ANALQ156A",
+              "别名": "导弹接近探测器",
+              "组成部分": "一个收发器(RT)、一个控制指示器、两个相同的叶片天线",
+              "功能": "检测导弹来袭并触发 M130 多用途发射装置",
+              "现状": "处于工程与制造开发阶段(EMD)",
+              "研发单位": "洛克希德马丁公司",
+              "研发地点": "新罕布什尔州纳舒亚市(Nashua, NH)",
+              "隶属单位": "通信电子司令部(CECOM)",
+              "数据来源": "fas_20251202/an-alq-156"
+            }
+          }
+        ]
+      },
+      {
+        "name": "M130 多用途发射装置",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "f03f5a4f6a1fc65e95d794a3afd21a7d",
+            "Name": "M130 多用途发射装置",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "释放照明弹以将红外制导导弹引离飞机",
+              "关联系统": "ANALQ156 导弹接近预警系统",
+              "数据来源": "fas_20251202/an-alq-156"
+            }
+          }
+        ]
+      },
+      {
+        "name": "洛克希德马丁公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "0339da5f5d7cd0529f69861e3bd39942",
+            "Name": "洛克希德马丁公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "研发与制造电子战系统、导弹防御系统等",
+            "KeyProducts": "ANALQ156 导弹接近预警系统",
+            "MajorCustomers": "美国国防部",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/an-alq-156"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANALQ156A 导弹接近预警系统",
+        "predicate": "触发",
+        "object": "M130 多用途发射装置"
+      },
+      {
+        "subject": "洛克希德马丁公司",
+        "predicate": "制造",
+        "object": "ANALQ156A 导弹接近预警系统"
+      },
+      {
+        "subject": "ANALQ156A 导弹接近预警系统",
+        "predicate": "隶属",
+        "object": "通信电子司令部(CECOM)"
+      }
+    ]
+  }
+}

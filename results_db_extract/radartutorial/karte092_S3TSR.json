@@ -1,0 +1,111 @@
+{
+  "dealStatus": 1,
+  "task_id": "83c0a953-745f-40f7-81bf-fde64b1ed574",
+  "text_id": "karte092_S3TSR",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "S3TSR雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "fc862efbe8a0995a44b4aa4c0913e11a",
+            "Name": "S3TSR雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "Christian Wolff",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "厘米级别",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "l.png",
+            "ExtendInfo": {
+              "频率": "12151400 MHz(L波段)",
+              "探测范围": "2002000公里",
+              "工作波段": "L波段(IEEE命名方式)或D波段(北约命名方式)",
+              "地理位置": "Morn de la Frontera空军基地",
+              "坐标": "北纬371057.8,西经53618.3",
+              "系统架构": "模块化可扩展的相控阵天线",
+              "配置类型": "紧密单静态(close-monostatic)",
+              "发射器和接收器阵列距离": "小于200米",
+              "接收波束数量": "42个",
+              "来源": "制造商官方网站",
+              "出版商": "Christian Wolff YouTube频道",
+              "许可协议": "GNU 自由文档许可证以及知识共享署名-相同方式共享 3.0 未本地化版本许可协议",
+              "数据来源": "radartutorial/karte092_S3TSR"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Morn de la Frontera空军基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "b65318ec37d4790d67233874f723b8ee",
+            "Name": "Morn de la Frontera空军基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "西班牙塞维利亚省",
+              "描述": "S3TSR雷达安装在此处，由COVE负责运行与维护",
+              "数据来源": "radartutorial/karte092_S3TSR"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "S3TSR雷达",
+        "predicate": "位于",
+        "object": "Morn de la Frontera空军基地"
+      },
+      {
+        "subject": "S3TSR雷达",
+        "predicate": "运行与维护",
+        "object": "COVE"
+      },
+      {
+        "subject": "COVE",
+        "predicate": "隶属",
+        "object": "欧洲空间监视联盟"
+      }
+    ]
+  }
+}

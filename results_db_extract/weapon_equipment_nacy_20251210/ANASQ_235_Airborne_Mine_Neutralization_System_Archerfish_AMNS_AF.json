@@ -1,0 +1,127 @@
+{
+  "dealStatus": 1,
+  "task_id": "4953a700-7fb8-4b68-97b9-17f2f733a215",
+  "text_id": "ANASQ_235_Airborne_Mine_Neutralization_System_Archerfish_AMNS_AF",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANASQ-235 航空布雷扫雷系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "db6dff7ac148e5a95d3cebc092d50f11",
+            "Name": "ANASQ-235 航空布雷扫雷系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Raytheon Technologies(LHS 部分)与 BAE Systems UK(清除装置部分)",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "部署时间": "2016 年 11 月 18 日",
+              "主要用途": "专门用于清除在布雷搜寻过程中发现的水雷(无论是漂浮在水面上的还是固定在水底的)",
+              "搭载平台": "MH60S 直升机",
+              "隶属": "Carriage, Stream, Tow, and Recovery System(CSTRS)整体作战平台",
+              "数据来源": "weapon_equipment_nacy_20251210/ANASQ_235_Airborne_Mine_Neutralization_System_Archerfish_AMNS_AF"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MH60S 直升机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "1263694f27b5dc4768dcacd6d3cad74e",
+            "Name": "MH60S 直升机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载平台": "ANASQ-235 航空布雷扫雷系统",
+              "数据来源": "weapon_equipment_nacy_20251210/ANASQ_235_Airborne_Mine_Neutralization_System_Archerfish_AMNS_AF"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Raytheon Technologies",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "6940f0a490c6592e44ff74995b074b44",
+            "Name": "Raytheon Technologies",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "LHS 部分制造",
+            "KeyProducts": "ANASQ-235 航空布雷扫雷系统(LHS 部分)",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_equipment_nacy_20251210/ANASQ_235_Airborne_Mine_Neutralization_System_Archerfish_AMNS_AF"
+            }
+          }
+        ]
+      },
+      {
+        "name": "BAE Systems UK",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "55a4a1216bd06ae25a9a08fce9630c9f",
+            "Name": "BAE Systems UK",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "清除装置部分制造",
+            "KeyProducts": "ANASQ-235 航空布雷扫雷系统清除装置部分",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_equipment_nacy_20251210/ANASQ_235_Airborne_Mine_Neutralization_System_Archerfish_AMNS_AF"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANASQ-235 航空布雷扫雷系统",
+        "predicate": "使用",
+        "object": "MH60S 直升机"
+      },
+      {
+        "subject": "ANASQ-235 航空布雷扫雷系统",
+        "predicate": "隶属",
+        "object": "Carriage, Stream, Tow, and Recovery System(CSTRS)整体作战平台"
+      },
+      {
+        "subject": "ANASQ-235 航空布雷扫雷系统",
+        "predicate": "制造",
+        "object": "Raytheon Technologies"
+      },
+      {
+        "subject": "ANASQ-235 航空布雷扫雷系统",
+        "predicate": "制造",
+        "object": "BAE Systems UK"
+      }
+    ]
+  }
+}

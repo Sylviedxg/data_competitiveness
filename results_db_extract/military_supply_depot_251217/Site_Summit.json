@@ -1,0 +1,133 @@
+{
+  "dealStatus": 1,
+  "task_id": "ca408cdf-2323-45f7-89df-0b5f9d34e55f",
+  "text_id": "Site_Summit",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Site Summit",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "0a113e06bda399254157672406f51c98",
+            "Name": "Site Summit",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "美国陆军第43防空炮兵团(43rd Air Defense Artillery Regiment), 美国陆军阿拉斯加部队(US Army Alaska)",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "位于阿拉斯加州安克雷奇市(Anchorage, Alaska)",
+              "面积": "244英亩(99公顷)",
+              "建造时间": "1959年",
+              "建造单位": "PattiMacDonald公司、MB Contracting公司以及美国陆军工程兵团(US Army Corps of Engineers)",
+              "建筑设计": "由Leon Chatelain Jr.及Spector and Montgomery Architects团队负责",
+              "相关编号": "美国国家历史遗迹名录(NRHP)编号: AHRS No. ANC789",
+              "被列入名录时间": "1996年7月11日",
+              "退役时间": "1979年正式退役",
+              "现状": "保留了一些基础建筑结构，2012年夏季开始向公众提供导览服务",
+              "历史意义": "作为冷战时期美国防御体系的重要组成部分，是阿拉斯加境内共145个Nike Hercules导弹发射基地之一",
+              "周边景观": "遗址坐落在一片平坦的山顶上，一侧笼罩着薄雾；部分塔楼顶部设有特殊的开口结构；冬季时，雪山覆盖了整个山区与山顶区域",
+              "数据来源": "military_supply_depot_251217/Site_Summit"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Nike Hercules导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "2179d7392bf683aaa5eea8fb1cc5f687",
+            "Name": "Nike Hercules导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "历史用途": "冷战期间用于防御苏联空袭威胁，曾携带核弹头",
+              "测试时间": "1960-1963年间进行过实弹测试",
+              "数据来源": "military_supply_depot_251217/Site_Summit"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军第43防空炮兵团",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "557432cbd4dc34902c23d6eaa68b4873",
+            "Name": "美国陆军第43防空炮兵团",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Site_Summit"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军阿拉斯加部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "510e61897d7b8fe38561f1e310040fd7",
+            "Name": "美国陆军阿拉斯加部队",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Site_Summit"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Site Summit",
+        "predicate": "隶属",
+        "object": "美国陆军第43防空炮兵团"
+      },
+      {
+        "subject": "Site Summit",
+        "predicate": "隶属",
+        "object": "美国陆军阿拉斯加部队"
+      },
+      {
+        "subject": "Nike Hercules导弹",
+        "predicate": "驻扎",
+        "object": "Site Summit"
+      },
+      {
+        "subject": "Friends of Nike Site Summit",
+        "predicate": "保护",
+        "object": "Site Summit"
+      }
+    ]
+  }
+}

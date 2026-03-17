@@ -1,0 +1,110 @@
+{
+  "dealStatus": 1,
+  "task_id": "72d16a66-f8be-4b4e-a6c7-30c8e5a47e26",
+  "text_id": "karte064_ANTPQ64",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANTPQ64",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "46c84eea8f41927bed7ccf4b5c06a7ca",
+            "Name": "ANTPQ64",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "Raytheon",
+            "Comments": "基于ANTPQ36A型迫击炮定位雷达进行改进和升级",
+            "Country": "",
+            "Frequency": "X波段",
+            "Range": "40公里",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "高机动多用途轮式车辆(HMMWV), M1082系列中型战术车辆",
+            "Time": "",
+            "Status": "",
+            "image_url": "logosRaytheon.logo.png",
+            "ExtendInfo": {
+              "探测距离": "46英里(75公里)",
+              "距离分辨率": "150米",
+              "精度": "30米;0.2米",
+              "天线旋转速度": "30转/分钟",
+              "中文名称": "Sentinel",
+              "重量": "约3900磅/1800公斤",
+              "天线类型": "相控阵天线",
+              "信息来源": "制造商官方网站",
+              "发布者": "Christian Wolff",
+              "版权信息": "本文遵循GNU自由文档许可证(GNU Free Documentation License)及Creative Commons Attribution-Share Alike 3.0 Unported许可证",
+              "数据来源": "radartutorial/karte064_ANTPQ64"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Moden",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "f8e7d51a8e8103217cc54379c364fd80",
+            "Name": "Moden",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "敌我识别(IFF)子系统",
+            "KeyProducts": "敌我识别(IFF)子系统",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte064_ANTPQ64"
+            }
+          }
+        ]
+      },
+      {
+        "name": "NASAMS",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "25e5902d3c71ffc0d0301594a7935572",
+            "Name": "NASAMS",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "部署情况": "与ANTPQ64一同部署",
+              "数据来源": "radartutorial/karte064_ANTPQ64"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANTPQ64",
+        "predicate": "使用",
+        "object": "Moden"
+      },
+      {
+        "subject": "ANTPQ64",
+        "predicate": "驻扎",
+        "object": "NASAMS"
+      }
+    ]
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "dealStatus": 1,
+  "task_id": "f3a92782-68ba-415c-ae0e-189be6731332",
+  "text_id": "Loring_R-III_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "RRIII",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "249edc557312aad13378f8a547743971",
+            "Name": "RRIII",
+            "acquire_time": "1926年",
+            "src_code": "Ejrcito del Aire网站及Janes All the Worlds Aircraft 1931",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "侦察及轻型攻击机",
+            "country_code": "",
+            "country_name": "西班牙",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "Orbis Publishing",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Talleres Loring(隶属于Aerospace manufacturer)",
+              "设计师": "Eduardo Barrn",
+              "所属部队": "西班牙空军(Aeronutica Militar)",
+              "生产数量": "110架",
+              "首飞时间": "1926年",
+              "长度": "9.7米",
+              "翼展": "14.5米",
+              "高度": "2.6米",
+              "翼面积": "46.5平方米",
+              "空重": "1,460千克",
+              "总重": "2,380千克",
+              "动力系统": "1台HispanoSuiza 12Hb V12水冷活塞发动机(功率600马力)",
+              "最大速度": "235公里/小时",
+              "失速速度": "82公里/小时",
+              "实用升限": "8,000米",
+              "载荷能力": "每平方米翼面积承受51千克的载荷",
+              "动力重量比": "0.1912(千瓦/千克)",
+              "武器配置": "2挺固定式7.7毫米机枪(安装在发动机整流罩内), 2挺可旋转式7.7毫米机枪(供观察员使用)",
+              "载弹量": "可携带40枚11公斤炸弹或8枚50公斤炸弹",
+              "数据来源": "aircraft_weapon_wiki_20251212/Loring_R-III_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "西班牙空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "c82a2025694454fadc014b3340c6be03",
+            "Name": "西班牙空军",
+            "ServiceBranch": "空军",
+            "Country": "西班牙",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Loring_R-III_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Talleres Loring",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "7f157ae13e79e3eb565768e40a994f38",
+            "Name": "Talleres Loring",
+            "Country": "西班牙",
+            "FoundedYear": "",
+            "BusinessScope": "航空制造",
+            "KeyProducts": "RRIII侦察及轻型攻击机",
+            "MajorCustomers": "西班牙空军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Loring_R-III_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "HispanoSuiza 12Hb",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "14be63134584dc882b0ed92f13fe9b1e",
+            "Name": "HispanoSuiza 12Hb",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "西班牙",
+            "manufacturer": "HispanoSuiza",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功率": "600马力",
+              "数据来源": "aircraft_weapon_wiki_20251212/Loring_R-III_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "西班牙",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "a7af61e81d13ac283511b3f53520caed",
+            "Name": "西班牙",
+            "Code": "ESP",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "Talleres Loring",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Loring_R-III_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "RRIII",
+        "predicate": "制造",
+        "object": "Talleres Loring"
+      },
+      {
+        "subject": "RRIII",
+        "predicate": "隶属",
+        "object": "西班牙空军"
+      },
+      {
+        "subject": "Talleres Loring",
+        "predicate": "隶属",
+        "object": "Aerospace manufacturer"
+      },
+      {
+        "subject": "HispanoSuiza 12Hb",
+        "predicate": "使用",
+        "object": "RRIII"
+      }
+    ]
+  }
+}

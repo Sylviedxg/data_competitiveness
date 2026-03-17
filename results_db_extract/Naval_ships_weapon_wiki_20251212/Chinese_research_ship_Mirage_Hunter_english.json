@@ -1,0 +1,178 @@
+{
+  "dealStatus": 1,
+  "task_id": "b47ab358-cb3e-44f5-a383-785ed746fba8",
+  "text_id": "Chinese_research_ship_Mirage_Hunter_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "幻影猎手",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "bfda6357e983d44956ee70264dcda638",
+            "Name": "幻影猎手",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类别": "电子战研究船",
+              "武器装备": "无武装",
+              "可搭载的飞机": "无",
+              "航空设施": "无",
+              "建造单位": "中国船舶工业集团公司(CSIC)下属的701研究所",
+              "建造时间": "2012年1月",
+              "所属部队": "中国人民解放军海军(PLA Navy)",
+              "外观特征": "与海影(Sea Shadow IX529)非常相似，只是规模较小；采用了小水翼面积双体船设计",
+              "用途推测": "研究海军舰艇的隐身性能及相关对抗措施",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Chinese_research_ship_Mirage_Hunter_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "海影",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "7edaaf4b89c05ad2e3c47cda668dc1aa",
+            "Name": "海影",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "Sea Shadow IX529",
+              "外观特征": "与幻影猎手非常相似",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Chinese_research_ship_Mirage_Hunter_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "中国船舶工业集团公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "b48a8d9729ebf608cb169c6b0bb17d00",
+            "Name": "中国船舶工业集团公司",
+            "Country": "中国",
+            "FoundedYear": "",
+            "BusinessScope": "船舶制造与研究",
+            "KeyProducts": "幻影猎手",
+            "MajorCustomers": "中国人民解放军海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Chinese_research_ship_Mirage_Hunter_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "701研究所",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "169fbcd03ef48b7d4bad8176c69c1948",
+            "Name": "701研究所",
+            "Country": "中国",
+            "FoundedYear": "",
+            "BusinessScope": "船舶隐身技术研究",
+            "KeyProducts": "幻影猎手",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Chinese_research_ship_Mirage_Hunter_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "中国人民解放军海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "2e077778b86feaba3c94b6ca5096a078",
+            "Name": "中国人民解放军海军",
+            "ServiceBranch": "海军",
+            "Country": "中国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Chinese_research_ship_Mirage_Hunter_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "幻影猎手",
+        "predicate": "隶属",
+        "object": "中国人民解放军海军"
+      },
+      {
+        "subject": "幻影猎手",
+        "predicate": "制造",
+        "object": "701研究所"
+      },
+      {
+        "subject": "701研究所",
+        "predicate": "隶属",
+        "object": "中国船舶工业集团公司"
+      },
+      {
+        "subject": "幻影猎手",
+        "predicate": "外观相似",
+        "object": "海影"
+      }
+    ]
+  },
+  "error_msg": ""
+}

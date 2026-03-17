@@ -1,0 +1,186 @@
+{
+  "dealStatus": 1,
+  "task_id": "ba849655-cbee-410b-8491-a98671b9829f",
+  "text_id": "kan",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "KAN1导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "ffdc1c0271aafa42138a25df92214fde",
+            "Name": "KAN1导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "3.45米(11英尺4英寸)",
+            "weight": "550公斤(1210磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "翼展": "2.31米(7英尺7英寸)",
+              "直径": "57.7厘米(22.7英寸)",
+              "最大飞行高度": "2400米(1.5英里)",
+              "最大射程": "4公里(2.5英里)",
+              "推进系统": "辅助推进器: Aerojet 8AS1000型固体燃料火箭(推力4.4千牛顿,持续作用时间8秒); 助推火箭: 4枚76毫米固体燃料火箭(每枚推力4.4千牛顿,各自作用时间1.25秒)",
+              "弹头": "45公斤高爆弹头",
+              "数据来源": "designation-systems_20251217/kan"
+            }
+          }
+        ]
+      },
+      {
+        "name": "KAN2导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "7de5d4cec68c7f7aea63f46c43cae25e",
+            "Name": "KAN2导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "推进系统": "新型推进剂(燃烧产生的烟雾较少)",
+              "数据来源": "designation-systems_20251217/kan"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Little Joe导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "fb98c010d718bb46c01a4f78d97b1782",
+            "Name": "Little Joe导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "弹头重量": "45公斤(100磅)",
+              "引爆机制": "近炸引信",
+              "数据来源": "designation-systems_20251217/kan"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Aerojet 8AS1000型助推火箭",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "bf9b30a4ca6f6b8d34f7781a344bbc72",
+            "Name": "Aerojet 8AS1000型助推火箭",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "推力": "4.4千牛顿",
+              "持续作用时间": "8秒",
+              "数据来源": "designation-systems_20251217/kan"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "3a72749ebe5fd8fd289e04726b26232c",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/kan"
+            }
+          }
+        ]
+      },
+      {
+        "name": "日本",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "95196917fdfac8c0c58e679ef59086ca",
+            "Name": "日本",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/kan"
+            }
+          }
+        ]
+      },
+      {
+        "name": "马丁公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "73e824442c0af90f6c8d8f8a8976b376",
+            "Name": "马丁公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "KAM1导弹",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/kan"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "美国海军",
+        "predicate": "使用",
+        "object": "Little Joe导弹"
+      },
+      {
+        "subject": "美国海军",
+        "predicate": "制造",
+        "object": "KAN1导弹"
+      },
+      {
+        "subject": "美国海军",
+        "predicate": "制造",
+        "object": "KAN2导弹"
+      },
+      {
+        "subject": "KAN2导弹",
+        "predicate": "升级",
+        "object": "KAN1导弹"
+      },
+      {
+        "subject": "马丁公司",
+        "predicate": "制造",
+        "object": "KAM1导弹"
+      }
+    ]
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "dealStatus": 1,
+  "task_id": "218e5e24-b360-426a-80b4-0776d2fae676",
+  "text_id": "Fleet_Fort_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Fleet 60 Fort",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "c17df7d5e2ef21bbee5c0908d54da90f",
+            "Name": "Fleet 60 Fort",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造时间": "约1943年",
+              "类型": "教练机(Training aircraft)",
+              "制造商": "Fleet Aircraft of Canada",
+              "主要使用者": "加拿大皇家空军(Royal Canadian Air Force, RCAF)",
+              "生产数量": "101架",
+              "服役时间": "1941年4月18日至1945年",
+              "设计初衷": "作为中级教练机,用于衔接初级教练机(如De Havilland Tiger Moth)与高级教练机(如North American Harvard)之间的培训环节",
+              "用途": "培训无线电操作员",
+              "历史背景": "该飞机于1941至1942年间制造,并于1941年4月18日正式投入使用,首次飞行则发生在1940年3月22日。它于1945年退役。",
+              "独特之处": "Fleet 60 Fort是第二次世界大战期间唯一由加拿大人自行设计并制造的飞机,同时也是Fleet Aircraft of Canada公司在Fort Erie工厂生产的第一款全金属单翼飞机。",
+              "设计与开发": "Fleet 60 Fort最初被定位为高级飞行教练机;1940年,英国联邦航空训练计划订购了200架该机型。该飞机采用低椭圆翼型及凸起式后座舱设计,其不寻常的特点在于采用了固定式起落架(尽管如此,起落架上仍配备了可收放的整流罩,旨在帮助学员熟悉起落架的收放机制)。然而由于生产延误,首架交付给加拿大皇家空军的飞机直到1941年4月18日才正式投入服役。",
+              "数据来源": "weapon_other_wiki_20251214/Fleet_Fort_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "加拿大皇家空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "cd67523aecff68d2e1fc0df8869e4847",
+            "Name": "加拿大皇家空军",
+            "ServiceBranch": "空军",
+            "Country": "加拿大",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Fleet_Fort_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Fleet Aircraft of Canada",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "81d860cf4ff86bda05dacfff67620c65",
+            "Name": "Fleet Aircraft of Canada",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "Fleet 60 Fort",
+            "MajorCustomers": "加拿大皇家空军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Fleet_Fort_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "加拿大",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "c2438fbf73fe107c1987c60cfc1cd8eb",
+            "Name": "加拿大",
+            "Code": "CAN",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Fleet_Fort_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Fleet 60 Fort",
+        "predicate": "制造",
+        "object": "Fleet Aircraft of Canada"
+      },
+      {
+        "subject": "Fleet 60 Fort",
+        "predicate": "使用",
+        "object": "加拿大皇家空军"
+      },
+      {
+        "subject": "加拿大皇家空军",
+        "predicate": "隶属",
+        "object": "加拿大"
+      }
+    ]
+  },
+  "error_msg": ""
+}

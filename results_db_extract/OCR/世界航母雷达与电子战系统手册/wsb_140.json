@@ -1,0 +1,110 @@
+{
+  "dealStatus": 1,
+  "task_id": "63d55023-f3de-4f94-94a3-6f0114897a11",
+  "text_id": "未识别型号_140",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Nettuno-2100",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "40f0d9aa106afae4a7f7ec7372b411dd",
+            "Name": "Nettuno-2100",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类别": "电子支援设备",
+              "组成": "单脉冲测向天线阵、全向天线组件、接收机、操作显控台",
+              "功能": "自动实时监视密集电磁环境，探测低截获概率威胁辐射源，精确测量信号参数，自动进行辐射源分析、识别与电子情报收集",
+              "数据来源": "世界航母雷达与电子战系统手册/wsb_140"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Nettuno-4100",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "fb7b4bed21b55e57ebf0ee5bd4865e98",
+            "Name": "Nettuno-4100",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类别": "电子干扰系统",
+              "所属系统": "Nettuno-2100/4100系统",
+              "研发背景": "基于Nettuno-4000系统开发",
+              "数据来源": "世界航母雷达与电子战系统手册/wsb_140"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Nettuno-4000",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "4dfbed6e96421abf0c4a0d3a65bbb718",
+            "Name": "Nettuno-4000",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类别": "电子干扰系统",
+              "技术体制": "第二代“海王星”系统",
+              "研发单位": "电子公司和意大利海军",
+              "技术特点": "全固态二维相控阵电子战干扰系统，天线阵面由数百个有源固态发射/接收组件构成，取消行波管，采用T/R组件，能辐射高有效功率，实现方位-仰角自动瞄准，配合高性能快速波束开关，实现有效功率管理",
+              "研发时间": "20世纪90年代中期",
+              "试验计划": "1995年进行试验",
+              "后续影响": "为Nettuno-4100系统开发奠定基础",
+              "数据来源": "世界航母雷达与电子战系统手册/wsb_140"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Nettuno-2100",
+        "predicate": "组合",
+        "object": "Nettuno-4100"
+      },
+      {
+        "subject": "Nettuno-4100",
+        "predicate": "基于",
+        "object": "Nettuno-4000"
+      },
+      {
+        "subject": "Nettuno-4000",
+        "predicate": "制造",
+        "object": "电子公司"
+      },
+      {
+        "subject": "Nettuno-4000",
+        "predicate": "制造",
+        "object": "意大利海军"
+      }
+    ]
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "dealStatus": 1,
+  "task_id": "2b2235f8-107d-4b62-a082-1f7f5c690d5f",
+  "text_id": "AAI_Penetrator_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Penetrator直升机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "894607185a105be6244a29ced8d2ddf6",
+            "Name": "Penetrator直升机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "国家起源": "美国",
+              "制造商": "American Aircraft International",
+              "生产数量": "1架",
+              "发展历程": "该直升机基于贝尔公司的UH1 Iroquois直升机进行改进开发。作为一款军用直升机原型机,它于1990年问世,旨在执行近距离空中支援(Close Air Support, CAS)和反叛乱作战(y Operations)任务。其设计初衷是将现有的UH1 Iroquois改装成武装直升机。",
+              "设计与开发": "仅制造了一架原型机,但该制造商未能获得任何批量生产的合同。该项目最初由American Aircraft Corporation(AAC)负责设计,随后由American Aircraft International(AAI)负责推广销售。项目的目标是将越南战争时期的UH1 Iroquois直升机升级为配备现代化装甲和武器系统的机型,主要服务于那些装备老旧直升机的第三世界国家军队。这种改装方案的成本远低于购买全新直升机的成本,且实施速度更快。",
+              "操作要求": "该直升机需要四名机组人员(飞行员前方武器操作员及两名后方武器操作员),同时可搭载6至8名乘客。",
+              "运行状况": "该原型机已由Robert Laura公司完成全面检修,并自2004年起可正常飞行。",
+              "性能参数": "具体性能数据未在原始文本中提供。",
+              "数据来源": "aircraft_weapon_wiki_20251212/AAI_Penetrator_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "American Aircraft International",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "838df2095be90f2d706ca79385109f66",
+            "Name": "American Aircraft International",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "直升机设计与推广销售",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "American Aircraft International",
+              "数据来源": "aircraft_weapon_wiki_20251212/AAI_Penetrator_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "American Aircraft Corporation",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "54cf0879d7dab94d5a6d23ed191f83f2",
+            "Name": "American Aircraft Corporation",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "直升机设计",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "American Aircraft Corporation",
+              "数据来源": "aircraft_weapon_wiki_20251212/AAI_Penetrator_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Robert Laura公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "d40f7719a6b6d863df1252dc4f88cf0c",
+            "Name": "Robert Laura公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "直升机检修",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Robert Laura公司",
+              "数据来源": "aircraft_weapon_wiki_20251212/AAI_Penetrator_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "UH1 Iroquois",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "84696532a199b7b2eb9b74fbcaa60760",
+            "Name": "UH1 Iroquois",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "国家起源": "美国",
+              "制造商": "贝尔公司",
+              "用途": "用于改装为Penetrator直升机",
+              "数据来源": "aircraft_weapon_wiki_20251212/AAI_Penetrator_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Penetrator直升机",
+        "predicate": "制造",
+        "object": "American Aircraft International"
+      },
+      {
+        "subject": "American Aircraft Corporation",
+        "predicate": "设计",
+        "object": "Penetrator直升机"
+      },
+      {
+        "subject": "American Aircraft International",
+        "predicate": "推广销售",
+        "object": "Penetrator直升机"
+      },
+      {
+        "subject": "Robert Laura公司",
+        "predicate": "修复",
+        "object": "Penetrator直升机"
+      },
+      {
+        "subject": "Penetrator直升机",
+        "predicate": "基于",
+        "object": "UH1 Iroquois"
+      }
+    ]
+  }
+}

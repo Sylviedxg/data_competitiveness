@@ -1,0 +1,142 @@
+{
+  "dealStatus": 1,
+  "task_id": "e031d283-64c7-4d37-be9b-c07279a465b8",
+  "text_id": "Fokker_XA-7_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "XA-7",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "10b2b1b496a79dbc6154230f70919d25",
+            "Name": "XA-7",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "攻击机",
+              "制造商": "福克-美国(Fokker-America)",
+              "状态": "原型机",
+              "主要使用者": "美国陆军航空队(United States Army Air Corps)",
+              "生产数量": "1架",
+              "设计与开发": "XA-7是一款双座低翼布局的全金属单翼飞机,采用悬臂式机翼结构隧道式散热器(用于发动机冷却),以及两个间距较近的开放式驾驶舱。尽管具备一些创新设计,但该机型始终未能突破试飞阶段,最终仅制造了1架原型机。",
+              "数据来源": "weapon_other_wiki_20251214/Fokker_XA-7_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "福克-美国",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "8b1976edbe7270dafb699c824541d2e4",
+            "Name": "福克-美国",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "XA-7",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "福克-美国(Fokker-America)",
+              "数据来源": "weapon_other_wiki_20251214/Fokker_XA-7_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "通用航空公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "6849a7357be983c4a511d8749547cfa9",
+            "Name": "通用航空公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造与研发",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "通用航空公司(General Aviation Corporation)",
+              "数据来源": "weapon_other_wiki_20251214/Fokker_XA-7_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "柯蒂斯A-8",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "c4be9d87d442b697c9bfcd73dc3515a3",
+            "Name": "柯蒂斯A-8",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "攻击机",
+              "制造商": "柯蒂斯",
+              "主要使用者": "美国陆军航空队(United States Army Air Corps)",
+              "数据来源": "weapon_other_wiki_20251214/Fokker_XA-7_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "XA-7",
+        "predicate": "制造",
+        "object": "福克-美国"
+      },
+      {
+        "subject": "福克-美国",
+        "predicate": "被收购",
+        "object": "通用航空公司"
+      },
+      {
+        "subject": "XA-7",
+        "predicate": "参与",
+        "object": "美国陆军组织的竞赛"
+      },
+      {
+        "subject": "柯蒂斯A-8",
+        "predicate": "获胜",
+        "object": "美国陆军组织的竞赛"
+      }
+    ]
+  },
+  "error_msg": ""
+}

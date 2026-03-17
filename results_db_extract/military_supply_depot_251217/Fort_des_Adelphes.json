@@ -1,0 +1,138 @@
+{
+  "dealStatus": 1,
+  "task_id": "e2203842-574d-40bf-82dd-c50fd403adc7",
+  "text_id": "Fort_des_Adelphes",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "阿德尔菲斯要塞",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "d77e4f5d1db07817f1eb9e476be33427",
+            "Name": "阿德尔菲斯要塞",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "最初配备有5门155毫米火炮和3门120毫米火炮;后经过多次升级,增加了混凝土结构的兵营及现代化防御设施",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "2011年7月20日",
+            "image_url": "",
+            "ExtendInfo": {
+              "建造时间": "1883年",
+              "建筑材料": "砖石头混凝土",
+              "地理位置": "距离皮纳尔东北方向3.75公里(2.33英里)",
+              "结构特点": "要塞呈五边形布局,周围有护城河;内部设有兵营储藏设施及部队掩体",
+              "用途变化": "自1990年起,该要塞被法国空军用作军事设施,目前不对公众开放",
+              "所属防御体系": "里维尔斯防御体系",
+              "主要战役": "参与了第二次世界大战期间的战斗;曾被德军占领并用于攻击邻近的要塞",
+              "数据来源": "military_supply_depot_251217/Fort_des_Adelphes"
+            }
+          }
+        ]
+      },
+      {
+        "name": "里维尔斯防御体系",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "231e8613ec49ffe1ee3d01d8946a129a",
+            "Name": "里维尔斯防御体系",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "皮纳尔周边地区",
+              "用途": "旨在阻止德军入侵法国",
+              "连接方式": "通过通信线路连接,形成完整的防御网络",
+              "数据来源": "military_supply_depot_251217/Fort_des_Adelphes"
+            }
+          }
+        ]
+      },
+      {
+        "name": "法国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "c9f75c27a77cef690f80b36ff88b2f7e",
+            "Name": "法国空军",
+            "ServiceBranch": "空军",
+            "Country": "法国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Fort_des_Adelphes"
+            }
+          }
+        ]
+      },
+      {
+        "name": "法国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "f69da358055de908a0e0867ca15cf11c",
+            "Name": "法国",
+            "Code": "FR",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Fort_des_Adelphes"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "阿德尔菲斯要塞",
+        "predicate": "位于",
+        "object": "法国"
+      },
+      {
+        "subject": "阿德尔菲斯要塞",
+        "predicate": "隶属",
+        "object": "里维尔斯防御体系"
+      },
+      {
+        "subject": "法国空军",
+        "predicate": "使用",
+        "object": "阿德尔菲斯要塞"
+      }
+    ]
+  }
+}

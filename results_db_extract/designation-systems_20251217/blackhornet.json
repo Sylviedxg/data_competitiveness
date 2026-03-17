@@ -1,0 +1,180 @@
+{
+  "dealStatus": 1,
+  "task_id": "4e15ea3a-fb14-4218-b94a-dea3af4f472e",
+  "text_id": "blackhornet",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Black Hornet",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "340b2ba58c405fcf28e0487e18f15c54",
+            "Name": "Black Hornet",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "16.8厘米(6.6英寸)",
+            "weight": "30克(1.2盎司)",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "PD100",
+              "宽度": "2.5厘米(1英寸)",
+              "旋翼直径": "12.3厘米(4.8英寸)",
+              "飞行速度": "21公里/小时(13英里/小时)",
+              "航程": "2公里(1.2英里)",
+              "续航时间": "25分钟",
+              "动力来源": "电池驱动的电动机",
+              "更新日期": "2024年1月17日",
+              "数据来源": "designation-systems_20251217/blackhornet"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Prox Dynamics",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "1fdf4959dd478626ce6c7ab8894f6ab8",
+            "Name": "Prox Dynamics",
+            "Country": "挪威",
+            "FoundedYear": "",
+            "BusinessScope": "无人机开发",
+            "KeyProducts": "Black Hornet",
+            "MajorCustomers": "英国国防部",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/blackhornet"
+            }
+          }
+        ]
+      },
+      {
+        "name": "FLIR Systems",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "adaefec0fc3841922a229fda284a2ffa",
+            "Name": "FLIR Systems",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "传感器和成像技术",
+            "KeyProducts": "Black Hornet",
+            "MajorCustomers": "美国陆军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/blackhornet"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Teledyne Technologies",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "f40fc57984c716dc0f899b08b8af46c1",
+            "Name": "Teledyne Technologies",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "传感器和成像技术",
+            "KeyProducts": "Black Hornet",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/blackhornet"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "01aee40a86d9ff2322a8445c186f8c73",
+            "Name": "美国陆军",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/blackhornet"
+            }
+          }
+        ]
+      },
+      {
+        "name": "GPS导航系统",
+        "type": "导航系统",
+        "attributes": [
+          {
+            "ID": "f33f0cced9bf737754893befae229687",
+            "Name": "GPS导航系统",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "AidType": "GPS",
+            "Frequency": "",
+            "Channel": "",
+            "Range": "",
+            "Modulation": "",
+            "Azimuth": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/blackhornet"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Prox Dynamics",
+        "predicate": "制造",
+        "object": "Black Hornet"
+      },
+      {
+        "subject": "FLIR Systems",
+        "predicate": "收购",
+        "object": "Prox Dynamics"
+      },
+      {
+        "subject": "Teledyne Technologies",
+        "predicate": "收购",
+        "object": "FLIR Systems"
+      },
+      {
+        "subject": "英国国防部",
+        "predicate": "采购",
+        "object": "Black Hornet"
+      },
+      {
+        "subject": "美国陆军",
+        "predicate": "采购",
+        "object": "Black Hornet 3"
+      },
+      {
+        "subject": "Black Hornet",
+        "predicate": "使用",
+        "object": "GPS导航系统"
+      }
+    ]
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "dealStatus": 1,
+  "task_id": "3e913e73-de2d-4869-b218-ca46569f4372",
+  "text_id": "Albatros_L_84_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "L-84",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "2984835500038aad438b30e93da53fc6",
+            "Name": "L-84",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "战斗机",
+              "制造商": "Albatros Flugzeugwerke",
+              "生产数量": "5架",
+              "首飞时间": "1931年",
+              "动力系统": "一台水冷式的BMW VI型V12发动机(输出功率490千瓦/660马力)",
+              "机身材料": "焊接钢管制成并覆盖有织物材料",
+              "机翼材料": "胶合板材质",
+              "武器配置": "三挺7.92毫米口径的机枪:其中两挺固定安装在机头部位,第三挺则安装在驾驶舱内",
+              "订单与生产情况": "德国国防军最初订购了12架L-84战机,但在仅有3架完成制造后便取消了订单",
+              "衍生型号": "L-84C, L-84E, L-84F",
+              "技术规格": "机组人员: 2人(飞行员和观察员), 动力装置: 1台BMW VI型V12发动机(450千瓦/600马力), 武器配置: 2挺固定安装在机头的7.92毫米口径机枪, 1挺可灵活调节位置的7.92毫米口径机枪(供观察员使用)",
+              "交付情况": "至少有一架L-84战机被交付给了中国",
+              "数据来源": "weapon_other_wiki_20251214/Albatros_L_84_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Albatros Flugzeugwerke",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "fc597997870f9528c624849cf7948398",
+            "Name": "Albatros Flugzeugwerke",
+            "Country": "德国",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "L-84战斗机",
+            "MajorCustomers": "德国国防军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Albatros_L_84_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Focke-Wulf",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "7b5f316ba56c37ba4c368fbba2745174",
+            "Name": "Focke-Wulf",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "L-84C战斗机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Albatros_L_84_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "228479706e183b1cc50e7e0a60463f11",
+            "Name": "德国",
+            "Code": "Germany",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "Albatros Flugzeugwerke, Focke-Wulf",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Albatros_L_84_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "中国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "273ac3f41263f23404091c756ec38d64",
+            "Name": "中国",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Albatros_L_84_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "L-84",
+        "predicate": "制造",
+        "object": "Albatros Flugzeugwerke"
+      },
+      {
+        "subject": "L-84C",
+        "predicate": "制造",
+        "object": "Focke-Wulf"
+      },
+      {
+        "subject": "L-84",
+        "predicate": "交付",
+        "object": "中国"
+      },
+      {
+        "subject": "Albatros Flugzeugwerke",
+        "predicate": "被合并",
+        "object": "Focke-Wulf"
+      }
+    ]
+  },
+  "error_msg": ""
+}

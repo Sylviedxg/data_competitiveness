@@ -1,0 +1,168 @@
+{
+  "dealStatus": 1,
+  "task_id": "a378670a-20ff-4c47-afd0-93e75d8d7bbd",
+  "text_id": "KIS_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "扬武号",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "964142eebc4203414bccee03c6a62ddb",
+            "Name": "扬武号",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "105米",
+            "width": "12.5米",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "建造商": "雷尔顿迪克森公司(Sir Raylton Dixon Co.)",
+              "建造成本": "1,100,000韩元",
+              "下水时间": "1888年",
+              "完工时间": "1888年",
+              "服役时间": "1900年4月15日",
+              "退役时间": "1907年",
+              "船型": "灯塔补给船(Lighthouse Tender)",
+              "排水量": "3,432长吨(正常载重时为3,487吨)",
+              "吃水深度": "4.2米(满载时为7.3米)",
+              "动力装置": "1,750马力(1,300千瓦)",
+              "推进方式": "蒸汽动力",
+              "航速": "13.5节(约25.0公里/小时)",
+              "船员编制": "72人",
+              "武装配置": "4门80毫米海军炮4门47毫米海军炮",
+              "备注": "扬武号是韩国帝国海军的首艘军舰。最初由雷尔顿迪克森公司建造,命名为SS Pallas。1893年该舰被出售给日本的三井公司,并更名为Kachidate Maru。1900年,韩国帝国以1,100,000韩元(约合550,000日元)从三井公司手中购回该舰。这笔费用约占韩国帝国当年军事预算的30。由于该舰此前曾被用作货船,其作战效能较低;因此韩国随后建造了性能更优越的光济号(KIS Gwangje)作为替代舰艇",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/KIS_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "光济号",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "8936ce2950b155e4c7e9676235ae909d",
+            "Name": "光济号",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "光济号(KIS Gwangje)作为替代舰艇",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/KIS_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "雷尔顿迪克森公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "bce277d09d6f484e031b7485f4192074",
+            "Name": "雷尔顿迪克森公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "扬武号",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "雷尔顿迪克森公司(Sir Raylton Dixon Co.)",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/KIS_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "三井公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "8ef232ea66409e7906a80cb360ef450e",
+            "Name": "三井公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "Kachidate Maru",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "三井公司",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/KIS_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "扬武号",
+        "predicate": "制造",
+        "object": "雷尔顿迪克森公司"
+      },
+      {
+        "subject": "扬武号",
+        "predicate": "出售",
+        "object": "三井公司"
+      },
+      {
+        "subject": "扬武号",
+        "predicate": "购回",
+        "object": "韩国帝国"
+      },
+      {
+        "subject": "韩国帝国",
+        "predicate": "制造",
+        "object": "光济号"
+      }
+    ]
+  }
+}

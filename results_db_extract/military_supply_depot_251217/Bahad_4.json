@@ -1,0 +1,167 @@
+{
+  "dealStatus": 1,
+  "task_id": "5e91dc98-de09-45a9-a7c5-660b37f55228",
+  "text_id": "Bahad_4",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "巴哈德4训练基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "c91e4b20fafc97222cf4740c6cbe2c7c",
+            "Name": "巴哈德4训练基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "以色列国防军(IDF)",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "巴哈德4训练基地",
+              "别名": "齐基姆训练基地",
+              "地理位置": "阿什凯隆以南8公里处",
+              "成立时间": "1949年",
+              "历史背景": "最初位于茨里芬,在六日战争后迁至贝特埃尔基地,1995年迁回巴哈德4",
+              "面临的安全威胁": "来自加沙地带的卡萨姆火箭弹袭击",
+              "事件": "2007年9月11日一枚卡萨姆火箭弹击中空帐篷,导致士兵受伤",
+              "组织结构": "下辖九个训练单位,包括指挥官及军官培训项目",
+              "单位命名规则": "每个训练单位以希伯来字母表中的一个字母命名,并配有以该字母开头的名称及官方口号",
+              "数据来源": "military_supply_depot_251217/Bahad_4"
+            }
+          }
+        ]
+      },
+      {
+        "name": "以色列国防军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "3fc742936ed1c3ecfc95ba273915f1c5",
+            "Name": "以色列国防军",
+            "ServiceBranch": "国防军",
+            "Country": "以色列",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Bahad_4"
+            }
+          }
+        ]
+      },
+      {
+        "name": "卡萨姆火箭弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "bdfca81593a0db1f753674148b155577",
+            "Name": "卡萨姆火箭弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "加沙地带",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "攻击目标": "巴哈德4训练基地",
+              "数据来源": "military_supply_depot_251217/Bahad_4"
+            }
+          }
+        ]
+      },
+      {
+        "name": "阿维多夫曼",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "8a6d1c12d63fc9caa89fd8f3f9ac4fb0",
+            "Name": "阿维多夫曼",
+            "FullName": "阿维多夫曼",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "受伤事件": "2007年9月11日被卡萨姆火箭弹击中,遭受严重脑损伤",
+              "数据来源": "military_supply_depot_251217/Bahad_4"
+            }
+          }
+        ]
+      },
+      {
+        "name": "丹哈雷尔",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "1da47d147e2787eddccb21f40d103e82",
+            "Name": "丹哈雷尔",
+            "FullName": "丹哈雷尔",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "职务": "副参谋长",
+              "相关事件": "提出关闭巴哈德4训练基地的计划",
+              "数据来源": "military_supply_depot_251217/Bahad_4"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "巴哈德4训练基地",
+        "predicate": "隶属",
+        "object": "以色列国防军"
+      },
+      {
+        "subject": "卡萨姆火箭弹",
+        "predicate": "打击",
+        "object": "巴哈德4训练基地"
+      },
+      {
+        "subject": "阿维多夫曼",
+        "predicate": "受伤",
+        "object": "卡萨姆火箭弹"
+      },
+      {
+        "subject": "丹哈雷尔",
+        "predicate": "提出",
+        "object": "关闭巴哈德4训练基地的计划"
+      }
+    ]
+  }
+}

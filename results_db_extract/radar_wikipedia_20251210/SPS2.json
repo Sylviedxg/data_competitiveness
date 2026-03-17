@@ -1,0 +1,206 @@
+{
+  "dealStatus": 1,
+  "task_id": "bd6b88e5-5734-498c-992f-b0e15c9afce8",
+  "text_id": "SPS2",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANSPS2",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "e900fa90f0d9bc9158e3418f5674404f",
+            "Name": "ANSPS2",
+            "Model": "",
+            "Alias": "",
+            "Category": "高度测量雷达(height finder radar)",
+            "Role": "",
+            "Manufacturer": "通用电气(General Electric)",
+            "Comments": "由于该雷达重量较大,无法安装在驱逐舰上,因此仅被用于巡洋舰",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "北安普顿号(USS Northampton, CLC1), 小石岩号(USS Little Rock)",
+            "Time": "第二次世界大战后",
+            "Status": "冷战期间仅被安装在两艘军舰上",
+            "image_url": "",
+            "ExtendInfo": {
+              "产地": "美国",
+              "投入使用时间": "1953年",
+              "制造数量": "2台",
+              "频段及频率": "L波段(L Band)",
+              "脉冲重复频率": "240 Hz",
+              "波束宽度": "1.62.7 米",
+              "脉冲宽度": "6 微秒",
+              "探测范围": "620 公里(330 海里)",
+              "功率": "10 千瓦",
+              "重量": "单台雷达重23.6吨,整个系统重44吨",
+              "数据来源": "radar_wikipedia_20251210/SPS2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "北安普顿号",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "5e699e98f0512da4bf7702d9ff00e2db",
+            "Name": "北安普顿号",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "北安普顿号",
+              "舰船编号": "USS Northampton, CLC1",
+              "搭载设备": "ANSPS2雷达",
+              "数据来源": "radar_wikipedia_20251210/SPS2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "小石岩号",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "936cced778d985e9ffff80117182cd5a",
+            "Name": "小石岩号",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "小石岩号",
+              "舰船编号": "USS Little Rock",
+              "搭载设备": "ANSPS2雷达",
+              "数据来源": "radar_wikipedia_20251210/SPS2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "通用电气",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "c29822a3780649a8a1bfa513257240b5",
+            "Name": "通用电气",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "制造雷达系统",
+            "KeyProducts": "ANSPS2雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "通用电气(General Electric)",
+              "数据来源": "radar_wikipedia_20251210/SPS2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "ce2796dd340540c1e3621ad0b0933247",
+            "Name": "美国",
+            "Code": "US",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "radar_wikipedia_20251210/SPS2"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANSPS2",
+        "predicate": "使用",
+        "object": "北安普顿号"
+      },
+      {
+        "subject": "ANSPS2",
+        "predicate": "使用",
+        "object": "小石岩号"
+      },
+      {
+        "subject": "ANSPS2",
+        "predicate": "制造",
+        "object": "通用电气"
+      },
+      {
+        "subject": "北安普顿号",
+        "predicate": "位于",
+        "object": "美国"
+      },
+      {
+        "subject": "小石岩号",
+        "predicate": "位于",
+        "object": "美国"
+      }
+    ]
+  },
+  "error_msg": ""
+}

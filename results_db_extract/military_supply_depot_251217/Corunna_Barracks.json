@@ -1,0 +1,111 @@
+{
+  "dealStatus": 1,
+  "task_id": "c0f02410-8208-441b-a571-d8d960948f18",
+  "text_id": "Corunna_Barracks",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "科伦纳兵营",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "f2b38c4d5ac61e74af6ae46b17e5b5ed",
+            "Name": "科伦纳兵营",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "英国陆军",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "设施类型": "兵营",
+              "所有者": "英国国防部",
+              "地理位置": "科伦纳兵营坐落于威尔特郡境内",
+              "历史沿革": "该基地最初是一处可追溯至公元4世纪的罗马-不列颠时期的墓地。第二次世界大战期间,英国陆军在蒂德沃思路(Tidworth Road)的南北两侧修建了军用仓库;同时,战争办公室也将陆军医疗物资储存设施迁至火车站以西的区域。1943年,美国陆军曾在该基地为入侵欧洲的行动准备相关车辆。此后,该基地长期作为英国陆军的中央车辆调配中心使用,直至20世纪70年代。2001年,该基地更名为科伦纳兵营,当时第26工兵团(26 Engineer Regiment, United Kingdom)从德国伊瑟洛恩(Iserlohn)迁入此处(该团此前已在德国驻扎了30多年)。2007年,该团参与了阿富汗赫尔曼德省(Helmand Province)的地雷清除行动,随后迁往珀勒姆唐(Perham Down)地区的斯温顿兵营(Swinton Barracks)。2015年,科伦纳兵营被拆除,原址被改建为军用住宅区",
+              "数据来源": "military_supply_depot_251217/Corunna_Barracks"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第26工兵团",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "e13e6d5d480222ef5aff2244fee1f2c6",
+            "Name": "第26工兵团",
+            "ServiceBranch": "英国陆军",
+            "Country": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Corunna_Barracks"
+            }
+          }
+        ]
+      },
+      {
+        "name": "斯温顿兵营",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "3a7471b8b95dc99021606fcd85254a6a",
+            "Name": "斯温顿兵营",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "珀勒姆唐(Perham Down)地区",
+              "数据来源": "military_supply_depot_251217/Corunna_Barracks"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "第26工兵团",
+        "predicate": "驻扎",
+        "object": "科伦纳兵营"
+      },
+      {
+        "subject": "第26工兵团",
+        "predicate": "迁往",
+        "object": "斯温顿兵营"
+      }
+    ]
+  }
+}

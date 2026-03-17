@@ -1,0 +1,139 @@
+{
+  "dealStatus": 1,
+  "task_id": "099697a7-bf8f-424a-ba4f-eda273592d70",
+  "text_id": "ANAES_1_Airborne_Laser_Mine_Detection_System_ALMDS",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AAES1机载激光扫雷系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "3b749e0ce3e9e773f9abdc5a4914752c",
+            "Name": "AAES1机载激光扫雷系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Northrop Grumman",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "部署时间": "2016年11月",
+              "主要功能": "检测并精确定位海面上的固定式水雷",
+              "数据来源": "weapon_equipment_nacy_20251210/ANAES_1_Airborne_Laser_Mine_Detection_System_ALMDS"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MH60S直升机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "f75e85476620738f00ccb6a6b7f60c21",
+            "Name": "MH60S直升机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_equipment_nacy_20251210/ANAES_1_Airborne_Laser_Mine_Detection_System_ALMDS"
+            }
+          }
+        ]
+      },
+      {
+        "name": "濒海战斗舰",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "7a8d987edb94bf85d20ed934d463c066",
+            "Name": "濒海战斗舰",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "军用",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_equipment_nacy_20251210/ANAES_1_Airborne_Laser_Mine_Detection_System_ALMDS"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Northrop Grumman",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "24b3a4acb2319397fca1940f9537d2d9",
+            "Name": "Northrop Grumman",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "国防系统与技术",
+            "KeyProducts": "AAES1机载激光扫雷系统",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_equipment_nacy_20251210/ANAES_1_Airborne_Laser_Mine_Detection_System_ALMDS"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AAES1机载激光扫雷系统",
+        "predicate": "驻扎",
+        "object": "MH60S直升机"
+      },
+      {
+        "subject": "AAES1机载激光扫雷系统",
+        "predicate": "驻扎",
+        "object": "濒海战斗舰"
+      },
+      {
+        "subject": "AAES1机载激光扫雷系统",
+        "predicate": "制造",
+        "object": "Northrop Grumman"
+      }
+    ]
+  }
+}

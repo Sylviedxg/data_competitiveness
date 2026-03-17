@@ -1,0 +1,131 @@
+{
+  "dealStatus": 1,
+  "task_id": "3018c2cf-c9b2-4b61-9d08-a019e3f70ae5",
+  "text_id": "Texas_Tower_1",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "德克萨斯塔1号",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "d672bf5c1aca1ccae5fcd546b46918ee",
+            "Name": "德克萨斯塔1号",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "美国航空航天防御司令部(Aerospace Defense Command)",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "位于新罕布什尔州(New Hampshire)海岸外100英里(160公里)处的Cashes Ledge海域,水深约为36英尺(11米)",
+              "设施类型": "长距离雷达站",
+              "所有者": "美国空军(U.S. Air Force)",
+              "建设历史": "德克萨斯塔1号原本是美军计划建造的一座雷达设施,选址在Cashes Ledge。该项目由第4604支援小组(4604th Support Group)负责实施,该小组隶属于奥蒂斯空军基地(Otis Air Force Base,位于马萨诸塞州)。美国空军于1954年1月11日正式批准了该项目的建设计划。然而,由于该地区雷达系统的升级与改进,这座雷达塔最终未能建成",
+              "数据来源": "military_supply_depot_251217/Texas_Tower_1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "奥蒂斯空军基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "5d32745b608812e1fe54ae0fafddcd7d",
+            "Name": "奥蒂斯空军基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "位于马萨诸塞州",
+              "数据来源": "military_supply_depot_251217/Texas_Tower_1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "5432959fc4774887c0ef60bab50ae727",
+            "Name": "美国空军",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Texas_Tower_1"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "德克萨斯塔1号",
+        "predicate": "隶属",
+        "object": "美国航空航天防御司令部"
+      },
+      {
+        "subject": "第4604支援小组",
+        "predicate": "隶属",
+        "object": "奥蒂斯空军基地"
+      },
+      {
+        "subject": "德克萨斯塔1号",
+        "predicate": "所有者",
+        "object": "美国空军"
+      },
+      {
+        "subject": "德克萨斯塔1号",
+        "predicate": "位于",
+        "object": "Cashes Ledge海域"
+      },
+      {
+        "subject": "奥蒂斯空军基地",
+        "predicate": "位于",
+        "object": "马萨诸塞州"
+      },
+      {
+        "subject": "美国空军",
+        "predicate": "隶属",
+        "object": "美国"
+      }
+    ]
+  }
+}

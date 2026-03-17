@@ -1,0 +1,122 @@
+{
+  "dealStatus": 1,
+  "task_id": "4a797c04-d3c2-4936-8ef7-d2c0c2ea898f",
+  "text_id": "Sardeh_Band_Airport",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "萨尔代班德机场",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "25ff9e8cafac9cabb6cbc2459b5b7b14",
+            "Name": "萨尔代班德机场",
+            "acquire_time": "",
+            "icao": "",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "",
+            "apttype_name": "",
+            "country_code": "",
+            "country_name": "",
+            "state": "",
+            "city": "",
+            "full_name": "",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "",
+            "taf_elevation_m": "",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "airport_use": "",
+            "runways_count": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "IATA机场代码": "SBF",
+              "ICAO机场代码": "OADS",
+              "服务区域": "萨尔代班德(Sardeh Band)",
+              "地理位置": "萨尔代班德,安达尔区(Andar District),加兹尼省(Ghazni Province),阿富汗",
+              "海拔高度": "6,971英尺(2,125米)",
+              "机场概况": "该机场坐落于安达尔区的萨尔代班德镇,距离俄罗斯于1967年修建的萨尔代班德大坝(Sardeh Band Dam)约1公里。机场跑道长度为6,902英尺(2,104米),跑道表面为碎石材质。",
+              "历史记录": "在俄罗斯军队撤离阿富汗后,该机场便未得到任何维护,也没有任何配套设施。美国入侵阿富汗期间,美军特种部队曾有限度地使用过该机场。",
+              "事故记录": "2002年6月12日,一架洛克希德MC-130赫拉克勒斯(Lockheed MC-130 Hercules)飞机在执行夜间撤离任务时试图从该机场起飞,但最终坠毁在距离机场2.5海里(4.6公里)外的荒野地带",
+              "数据来源": "military_supply_depot_251217/Sardeh_Band_Airport"
+            }
+          }
+        ]
+      },
+      {
+        "name": "萨尔代班德大坝",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "1e2b0c7cffccef6ce162989b660b0acc",
+            "Name": "萨尔代班德大坝",
+            "Location": "萨尔代班德镇,安达尔区(Andar District),加兹尼省(Ghazni Province),阿富汗",
+            "Description": "由俄罗斯于1967年修建",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Sardeh_Band_Airport"
+            }
+          }
+        ]
+      },
+      {
+        "name": "洛克希德MC-130赫拉克勒斯",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "c366a76539c60482a46cd0cd6eb3ee58",
+            "Name": "洛克希德MC-130赫拉克勒斯",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "事故记录": "2002年6月12日,在执行夜间撤离任务时试图从萨尔代班德机场起飞,但最终坠毁在距离机场2.5海里(4.6公里)外的荒野地带",
+              "数据来源": "military_supply_depot_251217/Sardeh_Band_Airport"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "萨尔代班德机场",
+        "predicate": "位于",
+        "object": "萨尔代班德镇,安达尔区(Andar District),加兹尼省(Ghazni Province),阿富汗"
+      },
+      {
+        "subject": "萨尔代班德机场",
+        "predicate": "距离",
+        "object": "萨尔代班德大坝"
+      },
+      {
+        "subject": "洛克希德MC-130赫拉克勒斯",
+        "predicate": "坠毁",
+        "object": "距离萨尔代班德机场2.5海里(4.6公里)外的荒野地带"
+      }
+    ]
+  }
+}

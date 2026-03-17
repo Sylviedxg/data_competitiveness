@@ -1,0 +1,91 @@
+{
+  "dealStatus": 1,
+  "task_id": "48c8241f-6dc7-4944-8dd3-82d9a6f34fb3",
+  "text_id": "osorio",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Osrio主战坦克",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "dc63a450928585525bf639c5512bd9b0",
+            "Name": "Osrio主战坦克",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "巴西",
+            "manufacturer": "Engesa公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "研发时间": "20世纪80年代中期",
+              "研发成本": "1亿美元",
+              "技术特点": "技术非常先进",
+              "配备系统": "计算机系统以及现代化的武器系统",
+              "数据来源": "fas_20251202/osorio"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Engesa公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "8b606162cffa7fb6930fe7ce92b08ee0",
+            "Name": "Engesa公司",
+            "Country": "巴西",
+            "FoundedYear": "",
+            "BusinessScope": "国防工业",
+            "KeyProducts": "Osrio主战坦克",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/osorio"
+            }
+          }
+        ]
+      },
+      {
+        "name": "沙特阿拉伯",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "3c76fc529878527783efbf262ce9586e",
+            "Name": "沙特阿拉伯",
+            "Code": "SA",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/osorio"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Engesa公司",
+        "predicate": "制造",
+        "object": "Osrio主战坦克"
+      },
+      {
+        "subject": "Osrio主战坦克",
+        "predicate": "制造",
+        "object": "Engesa公司"
+      },
+      {
+        "subject": "Engesa公司",
+        "predicate": "赢得招标",
+        "object": "沙特阿拉伯"
+      }
+    ]
+  },
+  "error_msg": ""
+}

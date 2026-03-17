@@ -1,0 +1,93 @@
+{
+  "dealStatus": 1,
+  "task_id": "bbccaa0d-0c8e-42df-8a9e-582458d3e686",
+  "text_id": "POMCUS",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "POMCUS",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "41693d697250641cb5942f4ea99ed9e9",
+            "Name": "POMCUS",
+            "Location": "",
+            "Description": "美国在西德部署军事装备的专门系统，负责装备的储存与调度，确保美军在战争爆发时迅速获取所需武器和物资",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "POMCUS",
+              "所属国家": "美国",
+              "部署时间": "1961年",
+              "部署地区": "西德、荷兰、比利时、德国",
+              "装备数量": "六个师的装备",
+              "设施升级": "20世纪60至80年代升级为铝制结构仓库，可有效抵御电磁脉冲辐射",
+              "技术应用": "首批使用条形码技术的军事基地之一",
+              "数据来源": "military_supply_depot_251217/POMCUS"
+            }
+          }
+        ]
+      },
+      {
+        "name": "WarmBase",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "ac12fb3bbffe7df353ce4c4029dcc80b",
+            "Name": "WarmBase",
+            "Location": "",
+            "Description": "荷兰于1988年专门建造的医院，配备先进医疗设备，可在战争期间迅速救治受伤军人",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "WarmBase",
+              "所属国家": "荷兰",
+              "维护人员": "当地荷兰人员",
+              "数据来源": "military_supply_depot_251217/POMCUS"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "POMCUS",
+        "predicate": "位于",
+        "object": "西德"
+      },
+      {
+        "subject": "POMCUS",
+        "predicate": "位于",
+        "object": "荷兰"
+      },
+      {
+        "subject": "POMCUS",
+        "predicate": "位于",
+        "object": "比利时"
+      },
+      {
+        "subject": "POMCUS",
+        "predicate": "位于",
+        "object": "德国"
+      },
+      {
+        "subject": "POMCUS",
+        "predicate": "驻扎",
+        "object": "六个师的装备"
+      },
+      {
+        "subject": "POMCUS",
+        "predicate": "使用",
+        "object": "条形码技术"
+      },
+      {
+        "subject": "WarmBase",
+        "predicate": "位于",
+        "object": "荷兰"
+      }
+    ]
+  }
+}

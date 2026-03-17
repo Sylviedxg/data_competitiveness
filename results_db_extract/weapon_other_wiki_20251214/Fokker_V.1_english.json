@@ -1,0 +1,128 @@
+{
+  "dealStatus": 1,
+  "task_id": "80974983-2c95-41a9-b25b-dc5228a5806e",
+  "text_id": "Fokker_V.1_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "福克V.1",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "4ca39b192090826166b1bd5d9029a985",
+            "Name": "福克V.1",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "战斗机",
+              "制造商": "福克飞机制造公司(Fokker-Flugzeugwerke)",
+              "设计师": "莱因霍尔德普拉茨(Reinhold Platz)",
+              "生产数量": "1架",
+              "首飞时间": "1916年",
+              "数据来源": "weapon_other_wiki_20251214/Fokker_V.1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "福克飞机制造公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "8b50ef9bd5610e5bedba19e1bc37f0c3",
+            "Name": "福克飞机制造公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "福克V.1",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Fokker_V.1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "莱因霍尔德普拉茨",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "6af7109f63b13a407cec2aac3d084ab7",
+            "Name": "莱因霍尔德普拉茨",
+            "FullName": "莱因霍尔德普拉茨",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "福克V.1战斗机设计师",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Fokker_V.1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "安东尼福克",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "0cbc16840d176f10085758d8291b013f",
+            "Name": "安东尼福克",
+            "FullName": "安东尼福克",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "福克V.1战斗机驾驶者",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Fokker_V.1_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "福克V.1",
+        "predicate": "制造",
+        "object": "福克飞机制造公司"
+      },
+      {
+        "subject": "安东尼福克",
+        "predicate": "使用",
+        "object": "福克V.1"
+      }
+    ]
+  },
+  "error_msg": ""
+}

@@ -1,0 +1,88 @@
+{
+  "dealStatus": 1,
+  "task_id": "1683eb24-3969-4ac9-8283-ed0122a1e6ad",
+  "text_id": "rtty-mux-ugc1",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AN/UGC-1",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "5e2949ea12c578d9793b69c32d151216",
+            "Name": "AN/UGC-1",
+            "Model": "AN/UGC-1",
+            "Alias": "",
+            "Category": "时分复用设备",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "传输速率": "每通道60、75或100个字符/分钟",
+              "功能": "支持双向通信，四通道，可连接电传打字机",
+              "输出功能": "可选的音频或直流输出",
+              "技术特点": "采用晶体管技术，重量和体积减少80%，功耗降低95%，摒弃传统电子管",
+              "兼容性": "与AN/FGC-5兼容",
+              "数据来源": "data_navy_radio_20251215/rtty-mux-ugc1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AN/FGC-5",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "77d88a8c1a1aa935481954fcfe5b6319",
+            "Name": "AN/FGC-5",
+            "Model": "AN/FGC-5",
+            "Alias": "",
+            "Category": "时分复用设备",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "支持双向通信，四通道，可连接电传打字机",
+              "兼容性": "与AN/UGC-1兼容",
+              "数据来源": "data_navy_radio_20251215/rtty-mux-ugc1"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AN/UGC-1",
+        "predicate": "兼容",
+        "object": "AN/FGC-5"
+      },
+      {
+        "subject": "AN/UGC-1",
+        "predicate": "使用",
+        "object": "晶体管技术"
+      }
+    ]
+  },
+  "error_msg": ""
+}

@@ -1,0 +1,96 @@
+{
+  "dealStatus": 1,
+  "task_id": "ada3a083-d024-4b9a-bb34-e61d81b27572",
+  "text_id": "Aeronautics_Skystar_300_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Skystar 300",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "74b523443c153360085196303648b747",
+            "Name": "Skystar 300",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "监视用飞艇",
+              "国家来源": "以色列",
+              "制造商": "Aerospace Defense Systems Ltd",
+              "技术特点": "采用简单的设备来实现监控功能,对操作人员的技能要求较低,维护成本也相对较低",
+              "核心组成部分": "充满氦气的气球,双传感器载荷,控制单元,连接控制单元与气球的数据传输装置",
+              "数据来源": "weapon_other_wiki_20251214/Aeronautics_Skystar_300_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Aerospace Defense Systems Ltd",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "1510b6f843c464cd151ebf10bb97aee2",
+            "Name": "Aerospace Defense Systems Ltd",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "制造监视用飞艇",
+            "KeyProducts": "Skystar 300",
+            "MajorCustomers": "墨西哥联邦预防警察局",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Aerospace Defense Systems Ltd",
+              "国家": "以色列",
+              "数据来源": "weapon_other_wiki_20251214/Aeronautics_Skystar_300_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "墨西哥联邦预防警察局",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "fa232de2c04d4c96727dbd4d96962e37",
+            "Name": "墨西哥联邦预防警察局",
+            "ServiceBranch": "警察",
+            "Country": "墨西哥",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Aeronautics_Skystar_300_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Aerospace Defense Systems Ltd",
+        "predicate": "制造",
+        "object": "Skystar 300"
+      },
+      {
+        "subject": "Aerospace Defense Systems Ltd",
+        "predicate": "提供",
+        "object": "墨西哥联邦预防警察局"
+      }
+    ]
+  },
+  "error_msg": ""
+}

@@ -1,0 +1,105 @@
+{
+  "dealStatus": 1,
+  "task_id": "968e6ee8-7657-4146-ad1f-cd26a915988d",
+  "text_id": "Breda_Ba.88_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Breda Ba.88 Lince",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "652548a865f837232caf4448b00d5d9b",
+            "Name": "Breda Ba.88 Lince",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "攻击机",
+              "国籍": "意大利",
+              "制造商": "Societ Italiana Ernesto Breda",
+              "设计师": "Antonio Parano, Giuseppe Panzeri",
+              "现状": "已退役",
+              "主要使用者": "意大利皇家空军(Regia Aeronautica)",
+              "制造时间": "1936-1940年",
+              "首飞日期": "1936年10月",
+              "退役时间": "1941年",
+              "总产量": "149架",
+              "制造国家": "意大利",
+              "数据来源": "weapon_other_wiki_20251214/Breda_Ba.88_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "意大利皇家空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "b1b4b8397538e7062c9fa601c9285e34",
+            "Name": "意大利皇家空军",
+            "ServiceBranch": "空军",
+            "Country": "意大利",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Breda_Ba.88_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Societ Italiana Ernesto Breda",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "1a2cf0835222f1ec7da0e84001ae3593",
+            "Name": "Societ Italiana Ernesto Breda",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "Breda Ba.88 Lince",
+            "MajorCustomers": "意大利皇家空军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Breda_Ba.88_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Breda Ba.88 Lince",
+        "predicate": "制造",
+        "object": "Societ Italiana Ernesto Breda"
+      },
+      {
+        "subject": "Breda Ba.88 Lince",
+        "predicate": "使用",
+        "object": "意大利皇家空军"
+      },
+      {
+        "subject": "Societ Italiana Ernesto Breda",
+        "predicate": "制造",
+        "object": "Breda Ba.88 Lince"
+      }
+    ]
+  },
+  "error_msg": ""
+}

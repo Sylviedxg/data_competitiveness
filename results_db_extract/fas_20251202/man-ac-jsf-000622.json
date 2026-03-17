@@ -1,0 +1,96 @@
+{
+  "dealStatus": 1,
+  "task_id": "b8b09ccb-6ecb-4192-8622-4ecc5c2ca704",
+  "text_id": "man-ac-jsf-000622",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "波音公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "3493fdad23373be8910402226f83b615",
+            "Name": "波音公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "联合攻击战斗机项目",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/man-ac-jsf-000622"
+            }
+          }
+        ]
+      },
+      {
+        "name": "洛克希德马丁公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "95ab78e1b5a924e0f4d8315c338c730f",
+            "Name": "洛克希德马丁公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/man-ac-jsf-000622"
+            }
+          }
+        ]
+      },
+      {
+        "name": "联合攻击战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "24c03d61ef9fba7e5b3bbc505080d391",
+            "Name": "联合攻击战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造国家": "美国",
+              "制造商": "波音公司",
+              "推进系统": "具备短距起降(STOVL)功能的推进系统",
+              "设计特点": "模块化机身设计",
+              "数据来源": "fas_20251202/man-ac-jsf-000622"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "波音公司",
+        "predicate": "制造",
+        "object": "联合攻击战斗机"
+      },
+      {
+        "subject": "洛克希德马丁公司",
+        "predicate": "参与",
+        "object": "联合攻击战斗机项目"
+      }
+    ]
+  },
+  "error_msg": ""
+}

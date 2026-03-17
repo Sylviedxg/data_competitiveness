@@ -1,0 +1,91 @@
+{
+  "dealStatus": 1,
+  "task_id": "ce7d70a1-208f-45f5-be30-c9f241077c5f",
+  "text_id": "a19990810chinooks",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "CH-47直升机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "d74df9033a9bbadf67d54973ab8e194a",
+            "Name": "CH-47直升机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造国家": "美国",
+              "制造商": "波音公司",
+              "型号": "CH-47D, MH-47D, MH-47E",
+              "数据来源": "fas_20251202/a19990810chinooks"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波音公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "803287fe65c0069376d0e42159059b31",
+            "Name": "波音公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "直升机制造",
+            "KeyProducts": "CH-47直升机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/a19990810chinooks"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "08ae171bd31de72e321a01376c062965",
+            "Name": "美国陆军",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/a19990810chinooks"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "美国陆军",
+        "predicate": "使用",
+        "object": "CH-47直升机"
+      },
+      {
+        "subject": "波音公司",
+        "predicate": "制造",
+        "object": "CH-47直升机"
+      }
+    ]
+  }
+}

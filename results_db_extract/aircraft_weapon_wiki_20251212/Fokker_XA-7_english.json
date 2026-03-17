@@ -1,0 +1,114 @@
+{
+  "dealStatus": 1,
+  "task_id": "c045f76d-f6d8-48d4-b9f8-cfd74ae74eb4",
+  "text_id": "Fokker_XA-7_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "XA7",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "af2edaa6a4e0f1fbd089f929214853e9",
+            "Name": "XA7",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "攻击机",
+              "制造商": "Fokker America(隶属于General Aviation Corporation)",
+              "状态": "原型机",
+              "主要使用者": "美国陆军航空队(United States Army Air Corps)",
+              "生产数量": "1架",
+              "首飞时间": "1931年4月",
+              "机体结构": "单翼飞机,全金属制造",
+              "动力系统": "配备一台Curtiss V157027型V12液冷活塞发动机,输出功率为600马力(450千瓦)",
+              "武器配置": "前部安装4挺0.30英寸(7.62毫米)固定式机枪,后部驾驶舱内另装1挺可灵活调节的0.30英寸机枪",
+              "最大飞行速度": "184英里/小时(296公里/小时)",
+              "最大升限": "19,000英尺(5,800米)",
+              "机组人员": "2人",
+              "长度": "31英尺0英寸(9.45米)",
+              "翼展": "46英尺9英寸(14.25米)",
+              "高度": "9英尺5英寸(2.87米)",
+              "翼面积": "333平方英尺(30.9平方米)",
+              "空重": "3,866磅(1,754千克)",
+              "总重": "5,650磅(2,563千克)",
+              "动力装置": "Curtiss V157027 Conqueror发动机",
+              "螺旋桨": "Hamilton Standard公司制造的固定螺距螺旋桨",
+              "数据来源": "aircraft_weapon_wiki_20251212/Fokker_XA-7_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Fokker America",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "ade3be7fde425917a15e6f95c99dfbec",
+            "Name": "Fokker America",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "General Aviation Corporation",
+              "数据来源": "aircraft_weapon_wiki_20251212/Fokker_XA-7_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军航空队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "285c02f01d6c4835f1a713bbca1b26f7",
+            "Name": "美国陆军航空队",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Fokker_XA-7_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "XA7",
+        "predicate": "制造",
+        "object": "Fokker America"
+      },
+      {
+        "subject": "Fokker America",
+        "predicate": "隶属",
+        "object": "General Aviation Corporation"
+      },
+      {
+        "subject": "XA7",
+        "predicate": "使用",
+        "object": "美国陆军航空队"
+      }
+    ]
+  }
+}

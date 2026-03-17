@@ -1,0 +1,116 @@
+{
+  "dealStatus": 1,
+  "task_id": "78acc65a-3a0b-4ca7-ad42-37d21168d1ae",
+  "text_id": "karte096_ANMPN11",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANMPN11",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "b2779f584ce27cb991ab282b6c4296e3",
+            "Name": "ANMPN11",
+            "Model": "ANMPN11",
+            "Alias": "",
+            "Category": "便携式雷达系统",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "30海里(55公里), 10海里(18公里)",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "600 kW54 kW",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "l.print.png",
+            "ExtendInfo": {
+              "频率": "S波段:27802820 MHz, X波段:90009160 MHz",
+              "脉冲重复频率(PRF)": "1500 Hz5500 Hz",
+              "脉冲宽度": "1 s0.4 s",
+              "探测范围": "30海里(55公里), 10海里(18公里)",
+              "距离分辨率": "150米60米",
+              "波束宽度": "3.3",
+              "描述": "用于地面控制进近(Ground-Controlled Approach, CGA)",
+              "组成": "S波段终端区域雷达(ASR), X波段精密进近雷达(PAR)",
+              "参考资料": "MILHDBK162A,1965年12月15日,第1卷第1节,第372页(在线可获取)",
+              "出版者": "Christian Wolff YouTube频道",
+              "许可协议": "GNU自由文档许可证(GNU Free Documentation License), 知识共享署名-相同方式共享3.0未本地化版本许可协议(Creative Commons Attribution-Share Alike 3.0 Unported License)",
+              "数据来源": "radartutorial/karte096_ANMPN11"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ANCPN4",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "7e8261fb1e4e0561c8a5d9084fd45b52",
+            "Name": "ANCPN4",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "ASR 实际上是 ANCPN4 的改进版本,其组件可与 ANMPN11 的组件互换使用",
+              "数据来源": "radartutorial/karte096_ANMPN11"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANMPN11",
+        "predicate": "组成",
+        "object": "S波段终端区域雷达(ASR)"
+      },
+      {
+        "subject": "ANMPN11",
+        "predicate": "组成",
+        "object": "X波段精密进近雷达(PAR)"
+      },
+      {
+        "subject": "ASR",
+        "predicate": "改进版本",
+        "object": "ANCPN4"
+      },
+      {
+        "subject": "ANMPN11",
+        "predicate": "组件互换",
+        "object": "ANCPN4"
+      }
+    ]
+  }
+}

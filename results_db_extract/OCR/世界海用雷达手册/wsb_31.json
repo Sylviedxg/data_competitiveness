@@ -1,0 +1,127 @@
+{
+  "dealStatus": 1,
+  "task_id": "98101b84-f071-4fe7-b668-9c5ec70d162c",
+  "text_id": "未识别型号_31",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "米涅拉尔",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "fe7c5123c48c8f4bbd441963c702804d",
+            "Name": "米涅拉尔",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "几十千米到上百千米",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "探测距离的10%以内",
+            "AzimuthAccuracy": "0.5°~2°",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "监视、火控",
+              "体制": "超视距",
+              "频段及频率": "D 至 I/J",
+              "数据来源": "世界海用雷达手册/wsb_31"
+            }
+          }
+        ]
+      },
+      {
+        "name": "现代",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "7587d6d7e8f117a46ec3b1e321b3a78b",
+            "Name": "现代",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "装备情况": "装备在俄罗斯“现代”级导弹驱逐舰上",
+              "装备舰型": "导弹驱逐舰",
+              "现状": "服役",
+              "数据来源": "世界海用雷达手册/wsb_31"
+            }
+          }
+        ]
+      },
+      {
+        "name": "白蛉",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "88f3426f755f769870e4b97c5a2f52e0",
+            "Name": "白蛉",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "射程": "120km",
+              "Ma": "2.3",
+              "数据来源": "世界海用雷达手册/wsb_31"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "米涅拉尔",
+        "predicate": "使用",
+        "object": "现代"
+      },
+      {
+        "subject": "米涅拉尔",
+        "predicate": "引导",
+        "object": "白蛉"
+      }
+    ]
+  }
+}

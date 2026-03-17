@@ -1,0 +1,93 @@
+{
+  "dealStatus": 1,
+  "task_id": "d78c08bb-2d55-43e4-9be4-86b45257e67a",
+  "text_id": "ifg",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "105毫米印度轻型野战炮",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "09eb600b426aec8819d1ee16dd0a86d2",
+            "Name": "105毫米印度轻型野战炮",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "最大射程": "17公里",
+              "结构特点": "轻量化结构，高强度合金钢应用",
+              "部署方式": "可通过直升机快速运输至山区",
+              "设计特点": "紧凑设计，具备出色越野机动性",
+              "数据来源": "fas_20251202/ifg"
+            }
+          }
+        ]
+      },
+      {
+        "name": "LFG",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "ee2bc819ec8db0826c43bdb123ba6bdc",
+            "Name": "LFG",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "设计特点": "专为现代战场环境设计，具备射程、机动性与火力",
+              "数据来源": "fas_20251202/ifg"
+            }
+          }
+        ]
+      },
+      {
+        "name": "印度陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "c362ceb00aa1ee3d8d48b93830ae1e06",
+            "Name": "印度陆军",
+            "ServiceBranch": "陆军",
+            "Country": "印度",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/ifg"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "105毫米印度轻型野战炮",
+        "predicate": "驻扎",
+        "object": "印度陆军"
+      },
+      {
+        "subject": "LFG",
+        "predicate": "驻扎",
+        "object": "印度陆军"
+      },
+      {
+        "subject": "印度国防研究与发展组织",
+        "predicate": "制造",
+        "object": "照明弹药"
+      }
+    ]
+  },
+  "error_msg": ""
+}

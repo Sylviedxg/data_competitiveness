@@ -1,0 +1,96 @@
+{
+  "dealStatus": 1,
+  "task_id": "6cc767c0-2e3f-4892-833a-0ae53291dfd2",
+  "text_id": "PWT_unmanned_vehicles_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "PWT公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "baa8823c2cfd5a9a45e30e946affbaca",
+            "Name": "PWT公司",
+            "Country": "中国",
+            "FoundedYear": "",
+            "BusinessScope": "研发无人水下航行器",
+            "KeyProducts": "PWT无人水面航行器(USV), PWT遥控水下航行器(ROUV)",
+            "MajorCustomers": "中国政府部门及国有企业",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "Planet Wheel Technology Co., Ltd.",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/PWT_unmanned_vehicles_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "PWT无人水面航行器(USV)",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "1891bf8f88fc9422576291529c234fa5",
+            "Name": "PWT无人水面航行器(USV)",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "中国",
+            "manufacturer": "",
+            "length": "0.5米",
+            "weight": "13公斤",
+            "image_url": "",
+            "ExtendInfo": {
+              "载荷能力": "10公斤",
+              "最大航行速度": "2米/秒",
+              "用途": "环境监测、水质检测、水文测量、目标追踪",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/PWT_unmanned_vehicles_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "PWT遥控水下航行器(ROUV)",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "4a17a26106558a7594ca0f82fed4186a",
+            "Name": "PWT遥控水下航行器(ROUV)",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "中国",
+            "manufacturer": "",
+            "length": "0.5米",
+            "weight": "13公斤",
+            "image_url": "",
+            "ExtendInfo": {
+              "宽度": "0.5米",
+              "高度": "0.35米",
+              "载荷能力": "10公斤",
+              "最大航行速度": "2米/秒",
+              "最大作业深度": "500米",
+              "推进器数量": "8个",
+              "用途": "水下考古检查及观测",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/PWT_unmanned_vehicles_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "PWT公司",
+        "predicate": "制造",
+        "object": "PWT无人水面航行器(USV)"
+      },
+      {
+        "subject": "PWT公司",
+        "predicate": "制造",
+        "object": "PWT遥控水下航行器(ROUV)"
+      }
+    ]
+  }
+}

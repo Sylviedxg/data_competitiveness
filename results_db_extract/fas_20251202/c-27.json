@@ -1,0 +1,159 @@
+{
+  "dealStatus": 1,
+  "task_id": "664170fc-b9e1-43a9-9d09-dc1c6e0ed22a",
+  "text_id": "c-27",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "C27A Spartan",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "9eed6276434628d48072f7839157c99f",
+            "Name": "C27A Spartan",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "C27A Spartan",
+            "category_code": "",
+            "category_name": "运输机",
+            "country_code": "",
+            "country_name": "美国",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "是",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "c27line.gif; c279811253as.jpg; c279811253a.jpg; c27wbrgs.jpg; c27981123s.jpg; c27990045as.jpg; c27990045a.jpg; c27990045bs.jpg",
+            "ExtendInfo": {
+              "主要用途": "货物与人员运输",
+              "动力系统": "两台通用电气(General Electric)T64P4D发动机",
+              "发动机功率": "每台发动机输出3,400马力",
+              "尺寸": "长度74.5英尺,宽度34.7英尺",
+              "翼展": "94.2英尺",
+              "飞行速度": "250节",
+              "最大飞行高度": "25,000英尺",
+              "典型起飞重量": "56,878磅",
+              "空重": "39,500磅",
+              "航程": "1,500海里",
+              "起飞距离": "至少需要1,500英尺长的跑道",
+              "适用跑道尺寸": "宽度至少为1,800英尺的跑道",
+              "数据来源": "fas_20251202/c-27"
+            }
+          }
+        ]
+      },
+      {
+        "name": "霍华德空军基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "da2056aab0aef23b1c35608ed899f20d",
+            "Name": "霍华德空军基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "巴拿马",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "第24联队",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "巴拿马",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/c-27"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第24联队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "d262fca1c9482ab52b7a2b6fd3efbd2f",
+            "Name": "第24联队",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/c-27"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第310空运中队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "deddc31ab3c57e63055b0c5982a600d2",
+            "Name": "第310空运中队",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/c-27"
+            }
+          }
+        ]
+      },
+      {
+        "name": "通用电气",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a9561ccfccae6b7dc9233ca1d16c6f4b",
+            "Name": "通用电气",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "发动机制造",
+            "KeyProducts": "T64P4D发动机",
+            "MajorCustomers": "美国空军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/c-27"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "C27A Spartan",
+        "predicate": "驻扎",
+        "object": "霍华德空军基地"
+      },
+      {
+        "subject": "C27A Spartan",
+        "predicate": "隶属",
+        "object": "第24联队"
+      },
+      {
+        "subject": "第310空运中队",
+        "predicate": "驾驶",
+        "object": "C27A Spartan"
+      },
+      {
+        "subject": "通用电气",
+        "predicate": "制造",
+        "object": "C27A Spartan"
+      }
+    ]
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "dealStatus": 1,
+  "task_id": "8b59b2dc-1da5-4516-9ec6-a32267de1cd1",
+  "text_id": "floating_dock_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "GO 59",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "5881a6505e5960bcd4bd1c5abe0b51b2",
+            "Name": "GO 59",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "70.00米",
+            "width": "19.0米",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "建造方": "Cantiere Navale Giacalone",
+              "造价": "700万欧元",
+              "下水时间": "2013年",
+              "服役时间": "2014年",
+              "购买时间": "2011年",
+              "正式投入使用时间": "2014年3月",
+              "母港": "布林迪西",
+              "类型": "浮动干船坞",
+              "工作长度": "60.00米",
+              "工作宽度": "14.0米",
+              "吃水深度": "8.0米(最大值)",
+              "推进系统": "无(配备1台柴油发电机)",
+              "起重能力": "1,000吨",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/floating_dock_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "意大利海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "9aba2c6d48cc1856f58e95821395863d",
+            "Name": "意大利海军",
+            "ServiceBranch": "海军",
+            "Country": "意大利",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/floating_dock_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "布林迪西海军基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "15c299b188af763961cac1107b0ed929",
+            "Name": "布林迪西海军基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "布林迪西",
+              "描述": "GO 59于2016年2月24日转驻至该基地",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/floating_dock_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Arsenale Militare Marittimo di Augusta",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "b605530598d81f6f25bf3a9eeaca74e5",
+            "Name": "Arsenale Militare Marittimo di Augusta",
+            "Location": "西西里岛奥古斯塔",
+            "Description": "GO 59于2014年3月26日被交付至该海军造船厂",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/floating_dock_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "GO 59",
+        "predicate": "隶属",
+        "object": "意大利海军"
+      },
+      {
+        "subject": "GO 59",
+        "predicate": "位于",
+        "object": "布林迪西海军基地"
+      },
+      {
+        "subject": "GO 59",
+        "predicate": "驻扎",
+        "object": "布林迪西海军基地"
+      },
+      {
+        "subject": "GO 59",
+        "predicate": "位于",
+        "object": "Arsenale Militare Marittimo di Augusta"
+      }
+    ]
+  }
+}

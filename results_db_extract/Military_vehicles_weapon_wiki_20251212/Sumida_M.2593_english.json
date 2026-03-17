@@ -1,0 +1,124 @@
+{
+  "dealStatus": 1,
+  "task_id": "be61b6da-7d6c-4e47-bbf6-cb79140de1cc",
+  "text_id": "Sumida_M.2593_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Sumida M2593装甲车",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "3c4ed1a7aa1d1f8f2267f0f825798650",
+            "Name": "Sumida M2593装甲车",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "6.57米",
+            "weight": "7.7吨",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "91式装甲车",
+              "产地": "日本帝国",
+              "生产历史": "由石川岛汽车制造厂(Ishikawajima Motorcar Factory)生产,始于1931年",
+              "总产量": "1,000辆",
+              "宽度": "1.9米",
+              "高度": "2.95米",
+              "乘员人数": "6人",
+              "装甲厚度": "前部为8毫米至16毫米",
+              "主要武器": "1挺6.5毫米机枪或1挺7.7毫米机枪",
+              "辅助武器": "用于安装步枪或轻机枪的射击孔",
+              "动力系统": "4缸汽油发动机,输出功率45马力",
+              "公路行驶里程": "241公里",
+              "铁路行驶速度": "最高40公里/小时(公路),60公里/小时(铁路)",
+              "用途": "Sumida M2593是一种由日本帝国在20世纪30年代制造的装甲车,既适用于公路行驶,也适用于铁路运输",
+              "设计特点": "该车型的六个车轮可更换为带有轮缘的铁路专用轮子;不使用时,轮胎会被固定在车体侧面。车内配备了四个千斤顶,便于更换车轮(整个过程需10至20分钟)。前后轮组均可适应不同的铁路轨距",
+              "备注": "所有版本的Sumida M2593共计生产了1,000辆。其中有一种型号未配备固定主武器;石川岛汽车制造厂生产的Sumida Model P装甲车则专门供日本海军特种登陆部队使用",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Sumida_M.2593_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "石川岛汽车制造厂",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "74a8698e5bc864464e0c1ae3f0fa9ef7",
+            "Name": "石川岛汽车制造厂",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "装甲车制造",
+            "KeyProducts": "Sumida M2593装甲车",
+            "MajorCustomers": "日本帝国陆军、日本海军特种登陆部队",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "石川岛汽车制造厂(Ishikawajima Motorcar Factory)",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Sumida_M.2593_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "日本帝国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "57743f91af60596a2cbb4a9c62d8be6b",
+            "Name": "日本帝国",
+            "Code": "JP",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Sumida_M.2593_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "日本海军特种登陆部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "134738e8c18c1dbbc7e35de0bc780582",
+            "Name": "日本海军特种登陆部队",
+            "ServiceBranch": "海军",
+            "Country": "日本帝国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Sumida_M.2593_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Sumida M2593装甲车",
+        "predicate": "制造",
+        "object": "石川岛汽车制造厂"
+      },
+      {
+        "subject": "Sumida M2593装甲车",
+        "predicate": "隶属",
+        "object": "日本帝国"
+      },
+      {
+        "subject": "Sumida Model P装甲车",
+        "predicate": "隶属",
+        "object": "日本海军特种登陆部队"
+      },
+      {
+        "subject": "石川岛汽车制造厂",
+        "predicate": "隶属",
+        "object": "日本帝国"
+      }
+    ]
+  }
+}

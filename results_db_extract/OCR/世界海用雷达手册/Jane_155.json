@@ -1,0 +1,109 @@
+{
+  "dealStatus": 1,
+  "task_id": "292f6568-2f9e-4aee-813d-0c8f84bcd288",
+  "text_id": "Jane_155",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Mineral-ME",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "7f3ea5895890dd86b1274efe81ecf2bc",
+            "Name": "Mineral-ME",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "450km",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "海用寻的雷达",
+              "体制": "无源相控阵",
+              "研制厂商": "乌克兰 Kvant-Radiolokatsiya 公司",
+              "技术特点": "Mineral-ME 雷达为海用寻的雷达，采用了无源相控阵体制，可为所装备舰的地对地导弹(如现代级驱逐舰携带的 MOSKIT 导弹)提供制导及数据链功能。",
+              "处理目标数": "最多可同时跟踪 50 个目标、处理目标信息多达 200 个",
+              "数据来源": "世界海用雷达手册/Jane_155"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MOSKIT 导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "fa53db15e3aa582e6d9c4fa35a3c9b7d",
+            "Name": "MOSKIT 导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "乌克兰",
+            "manufacturer": "Kvant-Radiolokatsiya 公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "世界海用雷达手册/Jane_155"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Kvant-Radiolokatsiya 公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "43d0e13709804e13906b22d78d7d3d6e",
+            "Name": "Kvant-Radiolokatsiya 公司",
+            "Country": "乌克兰",
+            "FoundedYear": "",
+            "BusinessScope": "雷达研制",
+            "KeyProducts": "Mineral-ME 雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "世界海用雷达手册/Jane_155"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Mineral-ME",
+        "predicate": "制造",
+        "object": "Kvant-Radiolokatsiya 公司"
+      },
+      {
+        "subject": "Mineral-ME",
+        "predicate": "驻扎",
+        "object": "现代级驱逐舰"
+      },
+      {
+        "subject": "Mineral-ME",
+        "predicate": "提供制导",
+        "object": "MOSKIT 导弹"
+      }
+    ]
+  }
+}

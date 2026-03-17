@@ -1,0 +1,180 @@
+{
+  "dealStatus": 1,
+  "task_id": "fca9552b-a8a3-4a4e-85cd-d50d3848dfc8",
+  "text_id": "m-166",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "MGM166 LOSATKEM导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "52f128057708ca2d4c417ae3478bb938",
+            "Name": "MGM166 LOSATKEM导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "洛克希德马丁公司",
+            "length": "2.85米(9英尺3英寸)",
+            "weight": "80公斤(177磅)",
+            "image_url": "Lockheed Martin",
+            "ExtendInfo": {
+              "直径": "16.2厘米(6.4英寸)",
+              "速度": "1500米/秒(5000英尺/秒)",
+              "射程": "4000米(13000英尺)",
+              "推进方式": "固体燃料火箭",
+              "弹头类型": "无爆炸性弹头(纯动能杀伤机制)",
+              "更新日期": "2004年12月6日",
+              "数据来源": "designation-systems_20251217/m-166"
+            }
+          }
+        ]
+      },
+      {
+        "name": "洛克希德马丁公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "fa88b38431bdf725a882ad6c3d5985ca",
+            "Name": "洛克希德马丁公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "导弹系统研发与生产",
+            "KeyProducts": "MGM166 LOSATKEM导弹",
+            "MajorCustomers": "美国陆军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-166"
+            }
+          }
+        ]
+      },
+      {
+        "name": "LTV公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "0c224fdc5c7b29f6f6a00fe37fca5311",
+            "Name": "LTV公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "导弹系统研发",
+            "KeyProducts": "LOSAT导弹改进型版本",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-166"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德州仪器公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "ed8b13730dfbe098ae5a62b08266767a",
+            "Name": "德州仪器公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "导弹系统研发",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-166"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "db8017e057aa08ac247b5e99ce768c4e",
+            "Name": "美国陆军",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-166"
+            }
+          }
+        ]
+      },
+      {
+        "name": "HMMWV",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "1b41819d5941225405e8685a58ad4eed",
+            "Name": "HMMWV",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "高机动多用途轮式车辆",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "M1114",
+              "别名": "M1113或M1044A1",
+              "数据来源": "designation-systems_20251217/m-166"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "洛克希德马丁公司",
+        "predicate": "制造",
+        "object": "MGM166 LOSATKEM导弹"
+      },
+      {
+        "subject": "LTV公司",
+        "predicate": "提供",
+        "object": "LOSAT导弹改进型版本"
+      },
+      {
+        "subject": "德州仪器公司",
+        "predicate": "参与",
+        "object": "LOSAT项目"
+      },
+      {
+        "subject": "美国陆军",
+        "predicate": "启动",
+        "object": "LOSAT项目"
+      },
+      {
+        "subject": "MGM166 LOSATKEM导弹",
+        "predicate": "使用",
+        "object": "HMMWV"
+      }
+    ]
+  }
+}

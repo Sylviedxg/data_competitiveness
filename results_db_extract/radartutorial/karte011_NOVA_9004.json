@@ -1,0 +1,135 @@
+{
+  "dealStatus": 1,
+  "task_id": "21a53beb-2b22-4480-963b-e58e685ed5ad",
+  "text_id": "karte011_NOVA_9004",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "NOVA 9004 雷达设备",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "2bfc4c9a6521507f13a61396f5ebee7e",
+            "Name": "NOVA 9004 雷达设备",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "Kongsberg Norcontrol",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "X 波段(IEEE 标准)或 I 波段(北约标准)",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "17 千瓦",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "picpic2111.jpg",
+            "ExtendInfo": {
+              "频率": "9.37 GHz",
+              "脉冲重复频率(PRF)": "8192 赫兹",
+              "探测范围": "4,500 英尺",
+              "距离分辨率": "30 英尺",
+              "分辨能力": "在 1.5 公里范围内,能够区分相距 10 米的目标;在方位角上能区分相距 15 米的目标;精度达到 5 米",
+              "杂波处理功能": "采用固定模式(即使用预定义的滤波规则来消除干扰信号)",
+              "部署地点": "奥斯陆悉尼赤腊角吉隆坡等地",
+              "数据来源": "radartutorial/karte011_NOVA_9004"
+            }
+          }
+        ]
+      },
+      {
+        "name": "斯塔万格机场(Stavanger Lufthafen, Sola)",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "1318635ed0a65ac9cda22bfef873ddd7",
+            "Name": "斯塔万格机场(Stavanger Lufthafen, Sola)",
+            "acquire_time": "",
+            "icao": "",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "",
+            "apttype_name": "",
+            "country_code": "",
+            "country_name": "",
+            "state": "",
+            "city": "",
+            "full_name": "",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "",
+            "taf_elevation_m": "",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "airport_use": "",
+            "runways_count": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "挪威索拉(Sola)",
+              "数据来源": "radartutorial/karte011_NOVA_9004"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "133135abe0c29a31f4d9b04fc0a82f27",
+            "Name": "Christian Wolff",
+            "FullName": "Christian Wolff",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte011_NOVA_9004"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "NOVA 9004 雷达设备",
+        "predicate": "位于",
+        "object": "斯塔万格机场(Stavanger Lufthafen, Sola)"
+      },
+      {
+        "subject": "NOVA 9004 雷达设备",
+        "predicate": "制造",
+        "object": "Kongsberg Norcontrol"
+      },
+      {
+        "subject": "Christian Wolff",
+        "predicate": "发布",
+        "object": "NOVA 9004 雷达设备"
+      }
+    ]
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "dealStatus": 1,
+  "task_id": "5d8190d9-0564-4cca-a0d6-0edd71b6bff5",
+  "text_id": "an-sys-2",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "IADT系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "222f7a67374bacfe59c54ca886715588",
+            "Name": "IADT系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/an-sys-2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "TWS雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "26c7092be851fd5fdc020a381863b2d0",
+            "Name": "TWS雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/an-sys-2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "IFF应答器",
+        "type": "敌我识别系统",
+        "attributes": [
+          {
+            "ID": "17782ec9a30e35ef7d7bf7c40882e81e",
+            "Name": "IFF应答器",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Mode": "",
+            "Crypto": "",
+            "ReplyDelay": "",
+            "Sensitivity": "",
+            "PeakPower": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/an-sys-2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "导弹舰船",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "c8ca198905748b835f3e64d03b533ec2",
+            "Name": "导弹舰船",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/an-sys-2"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "IADT系统",
+        "predicate": "驻扎",
+        "object": "导弹舰船"
+      },
+      {
+        "subject": "IADT系统",
+        "predicate": "使用",
+        "object": "TWS雷达"
+      },
+      {
+        "subject": "IADT系统",
+        "predicate": "使用",
+        "object": "IFF应答器"
+      }
+    ]
+  }
+}

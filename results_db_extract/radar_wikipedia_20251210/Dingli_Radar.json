@@ -1,0 +1,102 @@
+{
+  "dealStatus": 1,
+  "task_id": "f46cdf9b-46ae-41c4-b3d9-f9b8542eeddb",
+  "text_id": "Dingli_Radar",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "丁利雷达",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "e365c787539f1e8f342882fbf634e0e5",
+            "Name": "丁利雷达",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "马耳他丁利地区",
+              "描述": "主要用于监控马耳他领空内的空中交通,并由马耳他空中交通管制部门负责运营。作为该国空中交通管理系统的重要组成部分,该雷达在保障航空安全方面发挥着关键作用",
+              "运营者": "马耳他空中交通服务公司(Malta Air Traffic Services Limited)",
+              "数据来源": "radar_wikipedia_20251210/Dingli_Radar"
+            }
+          }
+        ]
+      },
+      {
+        "name": "马耳他空中交通服务公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "44b5ba2974b0e767caa52879d892182d",
+            "Name": "马耳他空中交通服务公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "管理所有经过马耳他飞行信息区的空中交通流量",
+            "KeyProducts": "丁利雷达设施的技术维护",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radar_wikipedia_20251210/Dingli_Radar"
+            }
+          }
+        ]
+      },
+      {
+        "name": "马耳他",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "e20179ce56487c243011d271e448c4ca",
+            "Name": "马耳他",
+            "Code": "MT",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "radar_wikipedia_20251210/Dingli_Radar"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "丁利雷达",
+        "predicate": "位于",
+        "object": "马耳他丁利地区"
+      },
+      {
+        "subject": "丁利雷达",
+        "predicate": "运营者",
+        "object": "马耳他空中交通服务公司"
+      },
+      {
+        "subject": "马耳他空中交通服务公司",
+        "predicate": "隶属",
+        "object": "马耳他"
+      }
+    ]
+  },
+  "error_msg": ""
+}

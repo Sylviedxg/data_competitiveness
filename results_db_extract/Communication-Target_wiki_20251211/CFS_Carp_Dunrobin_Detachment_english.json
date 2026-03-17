@@ -1,0 +1,125 @@
+{
+  "dealStatus": 1,
+  "task_id": "b296f2c2-625f-436a-b918-f6ea452e9551",
+  "text_id": "CFS_Carp_Dunrobin_Detachment_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "邓罗宾分部",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "415859098d14d17057c6b46d27abe224",
+            "Name": "邓罗宾分部",
+            "Location": "位于安大略省(Ontario)的邓罗宾市(Dunrobin)西北部,具体坐标见附图",
+            "Description": "",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "军事无线电接收站",
+              "管理单位": "加拿大陆军",
+              "建设时间": "1962年",
+              "建设单位": "加拿大陆军",
+              "使用时间": "1962年至1994年",
+              "功能描述": "邓罗宾分部是一个由军方运营的无线电通信接收站,通过陆线与位于邓罗宾路(Dunrobin Road)与万斯侧路(Vances Side Road)交汇处的CFS Carp主站相连。此外,还有一个辅助天线接收站设在安大略省阿尔蒙特市(Almonte)附近(即阿尔蒙特分部Almonte Detachment)。该分部为无人值守设施,主要用作远程天线阵列",
+              "后续变化": "随着冷战的结束,CFS Carp系统被撤除,该天线接收站也随之不再被需要",
+              "数据来源": "Communication-Target_wiki_20251211/CFS_Carp_Dunrobin_Detachment_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "CFS Carp系统",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "7328f5c334f106f7d2ec4e54dc581459",
+            "Name": "CFS Carp系统",
+            "Location": "位于邓罗宾路(Dunrobin Road)与万斯侧路(Vances Side Road)交汇处",
+            "Description": "",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "后续变化": "随着冷战的结束,CFS Carp系统被撤除",
+              "数据来源": "Communication-Target_wiki_20251211/CFS_Carp_Dunrobin_Detachment_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "阿尔蒙特分部",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "110edef394f44e4ccaa1913bbbc6f9d1",
+            "Name": "阿尔蒙特分部",
+            "Location": "安大略省阿尔蒙特市(Almonte)附近",
+            "Description": "",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Communication-Target_wiki_20251211/CFS_Carp_Dunrobin_Detachment_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "加拿大武装部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "ba32c2e6c81f4b1ab20b15ccd521841d",
+            "Name": "加拿大武装部队",
+            "ServiceBranch": "加拿大武装部队",
+            "Country": "加拿大",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Communication-Target_wiki_20251211/CFS_Carp_Dunrobin_Detachment_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "加拿大陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "2f97d37cb313b39f4788583f1163a80d",
+            "Name": "加拿大陆军",
+            "ServiceBranch": "加拿大陆军",
+            "Country": "加拿大",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Communication-Target_wiki_20251211/CFS_Carp_Dunrobin_Detachment_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "邓罗宾分部",
+        "predicate": "隶属",
+        "object": "加拿大武装部队"
+      },
+      {
+        "subject": "邓罗宾分部",
+        "predicate": "位于",
+        "object": "安大略省"
+      },
+      {
+        "subject": "邓罗宾分部",
+        "predicate": "连接",
+        "object": "CFS Carp系统"
+      },
+      {
+        "subject": "阿尔蒙特分部",
+        "predicate": "位于",
+        "object": "安大略省"
+      }
+    ]
+  }
+}

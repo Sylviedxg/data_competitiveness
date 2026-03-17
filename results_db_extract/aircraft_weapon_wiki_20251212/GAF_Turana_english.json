@@ -1,0 +1,92 @@
+{
+  "dealStatus": 1,
+  "task_id": "ea90b90e-5c39-4a1d-9c72-f3a15bd403bb",
+  "text_id": "GAF_Turana_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Turana",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "d76f9dd9ce3c3a78ddea95e40b61277a",
+            "Name": "Turana",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "澳大利亚政府飞机制造厂",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "靶机",
+              "国家起源": "澳大利亚",
+              "主要使用者": "澳大利亚皇家海军",
+              "生产数量": "23架",
+              "研制时间": "20世纪60年代末至1979年",
+              "首飞时间": "1971年8月",
+              "研发基础": "Ikara导弹",
+              "材料": "复合材料与玻璃纤维",
+              "发动机": "Microturbo Cougar 022涡轮喷气发动机",
+              "发射方式": "通过Ikara导弹发射器进行海空防空射击训练",
+              "项目终止原因": "在回收过程中无人机进水导致电子设备故障频发",
+              "数据来源": "aircraft_weapon_wiki_20251212/GAF_Turana_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "澳大利亚政府飞机制造厂",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "76aa5082387980a66874b84bd3a2271d",
+            "Name": "澳大利亚政府飞机制造厂",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "研制靶机",
+            "KeyProducts": "Turana靶机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "澳大利亚政府飞机制造厂",
+              "数据来源": "aircraft_weapon_wiki_20251212/GAF_Turana_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "澳大利亚皇家海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "0e30d1a560ee28381080cc47a954bbb8",
+            "Name": "澳大利亚皇家海军",
+            "ServiceBranch": "海军",
+            "Country": "澳大利亚",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/GAF_Turana_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Turana",
+        "predicate": "制造",
+        "object": "澳大利亚政府飞机制造厂"
+      },
+      {
+        "subject": "Turana",
+        "predicate": "使用",
+        "object": "澳大利亚皇家海军"
+      }
+    ]
+  }
+}

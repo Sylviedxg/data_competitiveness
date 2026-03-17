@@ -1,0 +1,110 @@
+{
+  "dealStatus": 1,
+  "task_id": "eea7a5db-b218-4175-8840-d7e322e91210",
+  "text_id": "karte056_EIRS",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "EIRS",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "a2f1b9c725faa979d6baaae661ec77fd",
+            "Name": "EIRS",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "ASELSAN",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "logosaselsan.png",
+            "ExtendInfo": {
+              "频率": "S波段",
+              "探测范围": "700公里",
+              "平均无故障运行时间(MTBCF)": "3000小时",
+              "平均修复时间(MTTR)": "30分钟",
+              "工作波段": "S波段(IEEE命名方式),或EF波段(北约命名方式)",
+              "特点": "主动式相控阵天线(AESA),数字波束成形技术",
+              "部署及准备时间": "30分钟",
+              "运输方式": "C-130或C-400运输机",
+              "移动方式": "10吨级的轮式车辆",
+              "交付时间": "2026年",
+              "交付对象": "土耳其武装部队",
+              "资料来源": "制造商宣传手册",
+              "发布者": "Christian Wolff",
+              "YouTube频道": "本文遵循GNU自由文档许可证(GNU Free Documentation License)及Creative Commons Attribution-Share Alike 3.0 Unported许可证授权协议;可能适用其他附加条款",
+              "数据来源": "radartutorial/karte056_EIRS"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ASELSAN",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "639bbe2f3426ec48fae154a1c32d95da",
+            "Name": "ASELSAN",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "EIRS",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "ASELSAN",
+              "数据来源": "radartutorial/karte056_EIRS"
+            }
+          }
+        ]
+      },
+      {
+        "name": "土耳其武装部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "c115c78cfed006279057191a077c0541",
+            "Name": "土耳其武装部队",
+            "ServiceBranch": "",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "土耳其",
+              "数据来源": "radartutorial/karte056_EIRS"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "EIRS",
+        "predicate": "制造",
+        "object": "ASELSAN"
+      },
+      {
+        "subject": "EIRS",
+        "predicate": "交付",
+        "object": "土耳其武装部队"
+      }
+    ]
+  }
+}

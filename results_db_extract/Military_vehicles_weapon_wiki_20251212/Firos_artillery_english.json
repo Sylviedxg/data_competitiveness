@@ -1,0 +1,136 @@
+{
+  "dealStatus": 1,
+  "task_id": "f4b08912-c18e-4a25-b12d-81f5dedc6c14",
+  "text_id": "Firos_artillery_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Firos",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "7c3b20216d920fe6546425c6c8ebe42f",
+            "Name": "Firos",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "意大利",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "Firos25, Firos30, Firos6",
+              "射程": "超过30公里",
+              "兼容性": "与BM21 Grad发射器兼容",
+              "生产数量": "约160套",
+              "出口国家": "阿拉伯联合酋长国, 可能出售给叙利亚",
+              "开发时期": "冷战时期",
+              "搭载平台": "六轮驱动装甲卡车",
+              "火箭数量": "40枚",
+              "火箭口径": "122毫米",
+              "火箭型号": "122毫米口径远程火箭, 51毫米口径火箭(Firos6)",
+              "历史用途": "曾计划作为M270的补充装备",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Firos_artillery_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "BM21 Grad",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "68fca25adf669dc24b330e2fc4b5cd3b",
+            "Name": "BM21 Grad",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "俄罗斯",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "兼容性": "与Firos系统火箭兼容",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Firos_artillery_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "M270多管火箭发射系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "18f7f85e3a5c515a9eaccaa34e9ee78d",
+            "Name": "M270多管火箭发射系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "历史用途": "意大利陆军曾计划采购Firos作为其补充装备，但最终未实施",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Firos_artillery_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "意大利陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "134d5361a6e049cfe470cbeb64be9b32",
+            "Name": "意大利陆军",
+            "ServiceBranch": "陆军",
+            "Country": "意大利",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Firos_artillery_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Firos",
+        "predicate": "制造",
+        "object": "意大利"
+      },
+      {
+        "subject": "Firos",
+        "predicate": "兼容",
+        "object": "BM21 Grad"
+      },
+      {
+        "subject": "Firos",
+        "predicate": "驻扎",
+        "object": "意大利陆军"
+      },
+      {
+        "subject": "Firos",
+        "predicate": "出口",
+        "object": "阿拉伯联合酋长国"
+      },
+      {
+        "subject": "Firos",
+        "predicate": "可能出口",
+        "object": "叙利亚"
+      },
+      {
+        "subject": "Firos",
+        "predicate": "替代",
+        "object": "M270多管火箭发射系统"
+      }
+    ]
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "dealStatus": 1,
+  "task_id": "fe0979b2-31d5-49e5-84a3-43305a6a9c42",
+  "text_id": "Jane_255",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "S1812",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "e6b0be3a7f5a1d4d864ac9e72f4d94da",
+            "Name": "S1812",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "监视",
+              "体制": "相控阵",
+              "研制厂商": "GEC-Marconi Radar, Defense Systems Ltd.",
+              "技术特点": "S1812 雷达原先是作为海上 “长颈鹿” (Sea Giraffe)的 3D 型与 Erisson 公司联合开发的，后完全由 GEC-Marconi 公司投资。S1812 雷达采用新的相控阵天线，有 5 个波束在仰角上覆盖 25^{°} 。最大覆盖模式使用 8 个波束，共覆盖仰角 57^{°} 。相控阵天线质量为 250kg，甲板下单元质量为 670kg。天线由 6 个单元堆叠而成，每个单元由三块板组成。这些代替了早期的平面阵裂缝波导。天线的背面构架上堆叠有移相器和功率分配器",
+              "数据来源": "世界海用雷达手册/Jane_255"
+            }
+          }
+        ]
+      },
+      {
+        "name": "GEC-Marconi Radar, Defense Systems Ltd.",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "1124b8577979e93b9a14919f94ab734a",
+            "Name": "GEC-Marconi Radar, Defense Systems Ltd.",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "研制厂商": "S1812",
+              "数据来源": "世界海用雷达手册/Jane_255"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Erisson",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "177b19e2db97c8177138471d4b9668ea",
+            "Name": "Erisson",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "研制厂商": "S1812",
+              "数据来源": "世界海用雷达手册/Jane_255"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "S1812",
+        "predicate": "制造",
+        "object": "GEC-Marconi Radar, Defense Systems Ltd."
+      },
+      {
+        "subject": "S1812",
+        "predicate": "协同",
+        "object": "Erisson"
+      }
+    ]
+  }
+}

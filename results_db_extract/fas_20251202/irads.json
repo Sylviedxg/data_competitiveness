@@ -1,0 +1,93 @@
+{
+  "dealStatus": 1,
+  "task_id": "0ae602fd-7afc-406e-938d-6e7015ca953f",
+  "text_id": "irads",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "德州仪器公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a9b2c010f8235295b13c4f38c25acc91",
+            "Name": "德州仪器公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "国防系统与电子业务",
+            "KeyProducts": "红外瞄准系统(IRADS)升级套件",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/irads"
+            }
+          }
+        ]
+      },
+      {
+        "name": "F117战机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "29568e0ef7dfc8031d66e168b196cd54",
+            "Name": "F117战机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "是",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/irads"
+            }
+          }
+        ]
+      },
+      {
+        "name": "红外瞄准系统(IRADS)",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "82985e891b07a6427e9c21fd4263b5e7",
+            "Name": "红外瞄准系统(IRADS)",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "德州仪器公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/irads"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "德州仪器公司",
+        "predicate": "制造",
+        "object": "红外瞄准系统(IRADS)"
+      },
+      {
+        "subject": "红外瞄准系统(IRADS)",
+        "predicate": "使用",
+        "object": "F117战机"
+      }
+    ]
+  }
+}

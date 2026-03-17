@@ -1,0 +1,114 @@
+{
+  "dealStatus": 1,
+  "task_id": "04dbf947-728c-44ab-8b15-e31dfc4d5179",
+  "text_id": "karte088_ANAPG15",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANAPG15",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "670a77f0fe1d334681461bf7289d38f0",
+            "Name": "ANAPG15",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "通用电气(General Electric)",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "B-29B同温层堡垒轰炸机尾部武器系统",
+            "Time": "",
+            "Status": "",
+            "image_url": "logosGE.png",
+            "ExtendInfo": {
+              "频率": "2500 MHz(S波段)",
+              "探测范围": "数百公里(NM)",
+              "工作波段": "S波段(IEEE命名方式)或E波段(北约命名方式)",
+              "设计原理": "与ANAPG8B类似",
+              "功能": "配备了能够自动控制火炮发射的计算机系统",
+              "数据来源": "radartutorial/karte088_ANAPG15"
+            }
+          }
+        ]
+      },
+      {
+        "name": "B-29B同温层堡垒轰炸机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "3e49bc60d292da66ccf998a61359b53d",
+            "Name": "B-29B同温层堡垒轰炸机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载设备": "ANAPG15雷达系统",
+              "数据来源": "radartutorial/karte088_ANAPG15"
+            }
+          }
+        ]
+      },
+      {
+        "name": "通用电气",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e1b20babba2e4fc5851b0f4ee37fd0a5",
+            "Name": "通用电气",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "雷达系统制造",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "通用电气(General Electric)",
+              "数据来源": "radartutorial/karte088_ANAPG15"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANAPG15",
+        "predicate": "使用",
+        "object": "B-29B同温层堡垒轰炸机"
+      },
+      {
+        "subject": "ANAPG15",
+        "predicate": "制造",
+        "object": "通用电气"
+      }
+    ]
+  }
+}

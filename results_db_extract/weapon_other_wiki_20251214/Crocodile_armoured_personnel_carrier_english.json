@@ -1,0 +1,88 @@
+{
+  "dealStatus": 1,
+  "task_id": "f6d4c496-370e-4d35-8825-fe8fa9ae06cf",
+  "text_id": "Crocodile_armoured_personnel_carrier_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "鳄鱼型装甲人员运输车",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "48d9b327c89feea96afce7d7d0d73eaf",
+            "Name": "鳄鱼型装甲人员运输车",
+            "c_name": "",
+            "e_name": "",
+            "category": "装甲人员运输车",
+            "origin_country": "罗得西亚",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "使用国家": "罗得西亚,津巴布韦,美国",
+              "服役时间": "1977年至今",
+              "参与战争": "罗得西亚内战(1980年),恩通巴内冲突(1981年),恩通巴内起义,莫桑比克内战,第二次刚果战争",
+              "数据来源": "weapon_other_wiki_20251214/Crocodile_armoured_personnel_carrier_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ZNA部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "99d7f2c9543d0fa2390b2e6c7ff9fe7a",
+            "Name": "ZNA部队",
+            "ServiceBranch": "",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "津巴布韦",
+              "参与战争": "第二次刚果战争(1998年-2003年)",
+              "数据来源": "weapon_other_wiki_20251214/Crocodile_armoured_personnel_carrier_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SAMID",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "d5b229579294e247b6cd102fe5452927",
+            "Name": "SAMID",
+            "c_name": "",
+            "e_name": "",
+            "category": "舰船反导集成防御系统",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Crocodile_armoured_personnel_carrier_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "鳄鱼型装甲人员运输车",
+        "predicate": "使用",
+        "object": "ZNA部队"
+      },
+      {
+        "subject": "ZNA部队",
+        "predicate": "参与",
+        "object": "第二次刚果战争"
+      }
+    ]
+  },
+  "error_msg": ""
+}

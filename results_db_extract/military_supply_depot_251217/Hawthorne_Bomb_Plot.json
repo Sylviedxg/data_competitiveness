@@ -1,0 +1,146 @@
+{
+  "dealStatus": 1,
+  "task_id": "a7389531-2d7b-4b7d-b98d-ba95a84b6981",
+  "text_id": "Hawthorne_Bomb_Plot",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "霍桑军事基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "1997526d8b6593e8df81bbd696d996ce",
+            "Name": "霍桑军事基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "美国空军",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "内华达州",
+              "描述": "属于霍桑军事基地的一部分，相关信息可参考维基百科条目United Service Organizations中的站点编号26105",
+              "数据来源": "military_supply_depot_251217/Hawthorne_Bomb_Plot"
+            }
+          }
+        ]
+      },
+      {
+        "name": "自动跟踪雷达系统",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "c5c36aa7720fa421f2bbcfc60db1405d",
+            "Name": "自动跟踪雷达系统",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "部署时间": "冷战期间",
+              "隶属": "美国战略空军司令部",
+              "描述": "部署在霍桑军事基地，用于雷达轰炸瞄准任务",
+              "数据来源": "military_supply_depot_251217/Hawthorne_Bomb_Plot"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第11雷达轰炸瞄准中队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "6b4144fd2071db6bbae42a5b680e2802",
+            "Name": "第11雷达轰炸瞄准中队",
+            "ServiceBranch": "美国空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "在内华达州的巴比特镇建立了永久性军事设施，用于执行雷达轰炸瞄准任务，曾参与越南战争期间的轰炸行动，1966年被调往其他单位",
+              "数据来源": "military_supply_depot_251217/Hawthorne_Bomb_Plot"
+            }
+          }
+        ]
+      },
+      {
+        "name": "RV公园",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "8d7184dcd2f636515dec406abac5d22d",
+            "Name": "RV公园",
+            "Location": "霍桑军事基地旧址",
+            "Description": "旧址上如今建有一个RV公园(Whiskey Flats RV Park)",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Hawthorne_Bomb_Plot"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "自动跟踪雷达系统",
+        "predicate": "驻扎",
+        "object": "霍桑军事基地"
+      },
+      {
+        "subject": "第11雷达轰炸瞄准中队",
+        "predicate": "驻扎",
+        "object": "霍桑军事基地"
+      },
+      {
+        "subject": "霍桑军事基地",
+        "predicate": "位于",
+        "object": "内华达州"
+      },
+      {
+        "subject": "霍桑军事基地",
+        "predicate": "隶属",
+        "object": "美国空军"
+      },
+      {
+        "subject": "自动跟踪雷达系统",
+        "predicate": "隶属",
+        "object": "美国战略空军司令部"
+      }
+    ]
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "dealStatus": 1,
+  "task_id": "cb3d5f62-752e-4315-8960-3a24901bbef2",
+  "text_id": "Wisent_vehicle_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Wisent",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "11a07e5a162ce0a4fcdac111b170c8e1",
+            "Name": "Wisent",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "德国",
+            "manufacturer": "莱茵金属曼恩军用车辆公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "质量": "空车状态时为 26 吨",
+              "发动机": "曼恩(MAN)柴油发动机",
+              "输出功率": "430 马力",
+              "变速器": "ZF 全自动 7 速变速箱",
+              "行驶里程": "700 公里",
+              "最高时速": "105 公里/小时(公路行驶)",
+              "功能特点": "装甲型物流运输车辆,采用八轮驱动系统(88),专为通过空中客车 A400M 进行空运而设计,可根据实际需求配备多种模块,用于货物运输、医疗救援或部队输送等任务,还可安装多种武器系统(包括远程武器系统)",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Wisent_vehicle_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "莱茵金属曼恩军用车辆公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "f3685f9435e2922eb6c088179a3123f9",
+            "Name": "莱茵金属曼恩军用车辆公司",
+            "Country": "德国",
+            "FoundedYear": "",
+            "BusinessScope": "设计并制造军用车辆",
+            "KeyProducts": "Wisent",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Wisent_vehicle_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "空中客车 A400M",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "58c12d21afc5ea7a5fa6480f8c2fad24",
+            "Name": "空中客车 A400M",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "A400M",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "德国",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Wisent_vehicle_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Wisent",
+        "predicate": "制造",
+        "object": "莱茵金属曼恩军用车辆公司"
+      },
+      {
+        "subject": "Wisent",
+        "predicate": "驻扎",
+        "object": "空中客车 A400M"
+      }
+    ]
+  }
+}

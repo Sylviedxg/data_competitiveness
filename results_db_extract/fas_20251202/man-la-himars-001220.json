@@ -1,0 +1,109 @@
+{
+  "dealStatus": 1,
+  "task_id": "16917602-be44-401c-901a-342199895e67",
+  "text_id": "man-la-himars-001220",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "洛克希德马丁公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "01b4fe836820ce7f63c56c92782e6789",
+            "Name": "洛克希德马丁公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "先进战斗武器、导弹、火箭及航天系统的研发、制造与维护",
+            "KeyProducts": "高机动性火箭炮系统(HIMARS)",
+            "MajorCustomers": "美国海军陆战队",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/man-la-himars-001220"
+            }
+          }
+        ]
+      },
+      {
+        "name": "高机动性火箭炮系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "fa1aba01b84a3610d71492fdce3abb59",
+            "Name": "高机动性火箭炮系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "洛克希德马丁导弹与火控分公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/man-la-himars-001220"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军陆战队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "c234ec44106e0f4530a969c7c3956591",
+            "Name": "美国海军陆战队",
+            "ServiceBranch": "海军陆战队",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/man-la-himars-001220"
+            }
+          }
+        ]
+      },
+      {
+        "name": "洛克希德马丁导弹与火控分公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "9241e0630efc6c263fc9bb4255cf95c8",
+            "Name": "洛克希德马丁导弹与火控分公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "先进战斗武器、导弹、火箭及航天系统的研发、制造与维护",
+            "KeyProducts": "高机动性火箭炮系统(HIMARS)",
+            "MajorCustomers": "美国海军陆战队",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/man-la-himars-001220"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "洛克希德马丁公司",
+        "predicate": "制造",
+        "object": "高机动性火箭炮系统"
+      },
+      {
+        "subject": "洛克希德马丁导弹与火控分公司",
+        "predicate": "制造",
+        "object": "高机动性火箭炮系统"
+      },
+      {
+        "subject": "美国海军陆战队",
+        "predicate": "使用",
+        "object": "高机动性火箭炮系统"
+      },
+      {
+        "subject": "美国陆军航空与导弹司令部",
+        "predicate": "签订",
+        "object": "洛克希德马丁公司"
+      }
+    ]
+  }
+}

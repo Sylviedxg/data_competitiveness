@@ -1,0 +1,89 @@
+{
+  "dealStatus": 1,
+  "task_id": "37822324-9bd0-4b2b-9e92-778a2d864b30",
+  "text_id": "BATCO_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "BATCO",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "6a7f2cb657f9ab5fa71df62a7846ea0e",
+            "Name": "BATCO",
+            "Model": "",
+            "Alias": "",
+            "Category": "加密系统",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "BATCO",
+              "英文名称": "BATCO",
+              "作用": "用于英国军队的前线部队的低级别通信",
+              "使用时间": "20世纪80年代初",
+              "淘汰时间": "2010年前",
+              "核心组成部分": "词汇卡片、加密表格",
+              "更新频率": "表格通常每天更换",
+              "认证机制": "通过一个105的矩阵将两位数挑战码转换为对应的两位数响应",
+              "无线电呼叫标识保护功能": "包含无线电呼叫标识保护功能",
+              "与系统": "与Clansman(军用无线电设备)一同引入",
+              "替代系统": "Bowman(通信系统设备)",
+              "使用场景": "作为备用方案以防主要通信设备出现故障或无法使用",
+              "学习对象": "英国皇家信号兵团的通信系统操作员、陆军学员、联合军事学院的学生",
+              "明文字符集": "仅包含0至9的数字、小数点以及表示变更的符号CH",
+              "密文字符集": "A至Z的字母",
+              "数字传输模式": "通过发送特定指令词(如FIGURES或GRID)切换",
+              "密钥管理": "使用一个两位数的数字作为密钥",
+              "安全性保障": "通过频繁更换密钥提高安全性，每条消息使用新密钥，同一密钥最多用于编码22个字符",
+              "密钥循环使用": "按字母顺序循环使用(例如5F之后是5G)",
+              "备用密钥": "第7列作为备用密钥",
+              "拼写辅助工具": "包含一个6列5行的矩阵，用于将字母转换为两位数",
+              "呼叫标识生成": "表格底部的另一个矩阵用于生成无线电呼叫标识",
+              "数据来源": "Communication-Target_wiki_20251211/BATCO_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "BATCO",
+        "predicate": "使用",
+        "object": "英国军队"
+      },
+      {
+        "subject": "BATCO",
+        "predicate": "替代",
+        "object": "Bowman(通信系统设备)"
+      },
+      {
+        "subject": "BATCO",
+        "predicate": "学习",
+        "object": "英国皇家信号兵团的通信系统操作员"
+      },
+      {
+        "subject": "BATCO",
+        "predicate": "学习",
+        "object": "陆军学员"
+      },
+      {
+        "subject": "BATCO",
+        "predicate": "学习",
+        "object": "联合军事学院的学生"
+      }
+    ]
+  }
+}

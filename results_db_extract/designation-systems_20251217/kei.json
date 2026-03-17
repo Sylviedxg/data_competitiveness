@@ -1,0 +1,115 @@
+{
+  "dealStatus": 1,
+  "task_id": "65148325-f4db-458e-ab82-6438fbae1a9e",
+  "text_id": "kei",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "KEI反导导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "30046580488e5d7dc0b743793577f49d",
+            "Name": "KEI反导导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "诺斯罗普格鲁曼公司",
+            "length": "11米(36英尺)",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "直径": "91厘米(36英寸)",
+              "推进系统": "两级固体燃料火箭",
+              "更新日期": "2024年1月25日",
+              "数据来源": "designation-systems_20251217/kei"
+            }
+          }
+        ]
+      },
+      {
+        "name": "诺斯罗普格鲁曼公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "fc1e7bfc1f9dcd2b7434639d62dfee3a",
+            "Name": "诺斯罗普格鲁曼公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "导弹防御系统开发",
+            "KeyProducts": "KEI反导导弹",
+            "MajorCustomers": "美国导弹防御局(MDA)",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/kei"
+            }
+          }
+        ]
+      },
+      {
+        "name": "雷神公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "7dc290543245ceddf047d05c049fd337",
+            "Name": "雷神公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "导弹核心部件研发",
+            "KeyProducts": "KEI反导导弹核心部件",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/kei"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Orbital公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "217ba8b7bba08e73a1637d8a1253cb72",
+            "Name": "Orbital公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "火箭助推器制造",
+            "KeyProducts": "KEI反导导弹火箭助推器",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/kei"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "诺斯罗普格鲁曼公司",
+        "predicate": "制造",
+        "object": "KEI反导导弹"
+      },
+      {
+        "subject": "雷神公司",
+        "predicate": "制造",
+        "object": "KEI反导导弹"
+      },
+      {
+        "subject": "Orbital公司",
+        "predicate": "提供",
+        "object": "KEI反导导弹"
+      },
+      {
+        "subject": "美国导弹防御局",
+        "predicate": "终止",
+        "object": "KEI反导导弹"
+      }
+    ]
+  }
+}

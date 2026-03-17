@@ -1,0 +1,137 @@
+{
+  "dealStatus": 1,
+  "task_id": "52ead566-7a85-4cb6-bf92-235463eec57e",
+  "text_id": "Loire_30_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Loire 30",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "4aff5f5c2e1ff91f8b43dd0614d4d296",
+            "Name": "Loire 30",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "Loire 30",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "夜间侦察机(单翼飞机)",
+              "国籍": "法国",
+              "制造商": "Loire Aviation(位于圣纳泽尔)",
+              "生产数量": "1架",
+              "首飞时间": "1932年",
+              "别名": "Loire 300",
+              "发动机": "3台Salmson 9Ab风冷发动机(安装在机翼上方)",
+              "功率": "230马力",
+              "机组人员": "3人",
+              "长度": "13.7米",
+              "翼展": "22.15米",
+              "高度": "4.96米",
+              "翼面积": "64平方米",
+              "空重": "2,510千克",
+              "总重": "3,760千克",
+              "动力系统": "3台Salmson 9Ab风冷活塞发动机(每台功率170千瓦)",
+              "螺旋桨": "双叶片金属可变螺距螺旋桨",
+              "最大速度": "200公里/小时",
+              "武器": "2挺7.7毫米口径机枪",
+              "座舱": "飞行员座舱为封闭式结构,机头和中部设有开放式座舱",
+              "后续改进": "在机头上加装了一个无窗的圆筒形炮塔,被重新命名为Loire 301",
+              "绰号": "la lessiveuse(意为洗衣机)",
+              "武器配置": "2挺7.7毫米口径机枪",
+              "数据来源": "aircraft_weapon_wiki_20251212/Loire_30_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Loire 301",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "53f663caef0eb5eaae4b826c1ac27ae2",
+            "Name": "Loire 301",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "别名": "Loire 301",
+              "改装": "在机头上加装了一个无窗的圆筒形炮塔",
+              "炮塔用途猜测": "可能用于搭载大口径火炮的装甲炮塔;可能用于模拟盲飞训练的装置",
+              "发动机调整": "中央发动机被移至机身后方并反向安装,以驱动一个推进式螺旋桨",
+              "数据来源": "aircraft_weapon_wiki_20251212/Loire_30_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Salmson 9Ab",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "9c503b8950cbf98697b3637fe76008a0",
+            "Name": "Salmson 9Ab",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "风冷活塞发动机",
+              "功率": "170千瓦",
+              "数据来源": "aircraft_weapon_wiki_20251212/Loire_30_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Loire 30",
+        "predicate": "制造",
+        "object": "Loire Aviation"
+      },
+      {
+        "subject": "Loire 30",
+        "predicate": "改装",
+        "object": "Loire 301"
+      },
+      {
+        "subject": "Loire 30",
+        "predicate": "使用",
+        "object": "Salmson 9Ab"
+      }
+    ]
+  }
+}

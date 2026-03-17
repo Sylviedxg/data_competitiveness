@@ -1,0 +1,104 @@
+{
+  "dealStatus": 1,
+  "task_id": "3f35f50f-3eee-409e-8807-846f6fc75bd2",
+  "text_id": "KORAL-EW_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "KORAL",
+        "type": "电子战系统",
+        "attributes": [
+          {
+            "ID": "e379d4061c8372d8bfc22516039b66c5",
+            "Name": "KORAL",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "Aselsan",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Bandwidth": "",
+            "Sensitivity": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "Platform": "8x8吨级的战术卡车",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "服役时间": "自2016年起投入使用至今",
+              "作战范围": "最远可达200公里",
+              "应用案例": "叙利亚内战、利比亚内战(2014-2020年)、2020年纳戈尔诺-卡拉巴赫冲突",
+              "部署位置": "土叙边境",
+              "用户国家": "土耳其",
+              "系统组成": "4套电子支援系统和1套电子攻击系统",
+              "功能": "电子支援系统用于收集敌方雷达信息并干扰其信号；电子攻击系统能够发射电磁脉冲，直接摧毁敌方雷达设备",
+              "数据来源": "weapon_other_wiki_20251214/KORAL-EW_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Aselsan",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "61c4290abaa7a81e7f29766caebc6734",
+            "Name": "Aselsan",
+            "Country": "土耳其",
+            "FoundedYear": "",
+            "BusinessScope": "电子战系统设计与制造",
+            "KeyProducts": "KORAL电子战系统",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/KORAL-EW_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "土耳其空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "cb11aec8e2344555b3b0343601a40723",
+            "Name": "土耳其空军",
+            "ServiceBranch": "空军",
+            "Country": "土耳其",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/KORAL-EW_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "KORAL",
+        "predicate": "制造",
+        "object": "Aselsan"
+      },
+      {
+        "subject": "土耳其空军",
+        "predicate": "使用",
+        "object": "KORAL"
+      },
+      {
+        "subject": "KORAL",
+        "predicate": "部署",
+        "object": "土叙边境"
+      }
+    ]
+  }
+}

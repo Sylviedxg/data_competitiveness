@@ -1,0 +1,84 @@
+{
+  "dealStatus": 1,
+  "task_id": "8e6290b7-72ef-4a8f-aabc-2c72e36a0fe2",
+  "text_id": "oq-11",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Simmonds Aerocessories",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "1efef7593eba91c7a09b36c9868ccb19",
+            "Name": "Simmonds Aerocessories",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机零部件及设备",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "Simmonds Aerocessories",
+              "数据来源": "designation-systems_20251217/oq-11"
+            }
+          }
+        ]
+      },
+      {
+        "name": "OQ11",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "3b6b751de537d51faf90722df5a76a33",
+            "Name": "OQ11",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "2.7米(9英尺)",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "翼展": "3.6米(12英尺)",
+              "最大飞行速度": "100公里/小时(60英里/小时)",
+              "动力系统": "Herkimer活塞发动机",
+              "数据来源": "designation-systems_20251217/oq-11"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军航空队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "b90f8d50a275f5bc042e70a2d189b8fb",
+            "Name": "美国陆军航空队",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/oq-11"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Simmonds Aerocessories",
+        "predicate": "制造",
+        "object": "OQ11"
+      },
+      {
+        "subject": "美国陆军航空队",
+        "predicate": "命名",
+        "object": "OQ11"
+      }
+    ]
+  }
+}

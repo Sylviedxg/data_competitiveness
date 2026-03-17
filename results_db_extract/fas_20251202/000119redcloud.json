@@ -1,0 +1,107 @@
+{
+  "dealStatus": 1,
+  "task_id": "aa39af5e-42be-4004-98a3-6a56c19d13ea",
+  "text_id": "000119redcloud",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "NASSCO",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "7fb768747db3c225c5bd750e8a837df6",
+            "Name": "NASSCO",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "造船与海洋系统、陆地及两栖作战系统、信息系统、商务航空",
+            "KeyProducts": "USNS RED CLOUD",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/000119redcloud"
+            }
+          }
+        ]
+      },
+      {
+        "name": "USNS RED CLOUD",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "6a396c7b514f581b0940085c7966ca32",
+            "Name": "USNS RED CLOUD",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "950 英尺",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "已交付",
+            "service_status_name": "已交付",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "美国",
+            "ais_type_code": "",
+            "ais_type_name": "运输舰",
+            "vessel_class_code": "",
+            "vessel_class_name": "大型中速滚装滚卸(RORO)型运输舰",
+            "vessel_type_code": "",
+            "vessel_type_name": "运输舰",
+            "owner": "美国海军",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/000119redcloud"
+            }
+          }
+        ]
+      },
+      {
+        "name": "通用动力公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "4ccbb7b0fd3a4738999e358fdc2ac9df",
+            "Name": "通用动力公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "造船与海洋系统、陆地及两栖作战系统、信息系统、商务航空",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/000119redcloud"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "NASSCO",
+        "predicate": "制造",
+        "object": "USNS RED CLOUD"
+      },
+      {
+        "subject": "NASSCO",
+        "predicate": "隶属",
+        "object": "通用动力公司"
+      },
+      {
+        "subject": "USNS RED CLOUD",
+        "predicate": "隶属",
+        "object": "美国海军"
+      }
+    ]
+  },
+  "error_msg": ""
+}

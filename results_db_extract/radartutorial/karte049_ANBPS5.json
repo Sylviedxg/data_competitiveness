@@ -1,0 +1,123 @@
+{
+  "dealStatus": 1,
+  "task_id": "bd206a30-1b6c-43da-9239-1655ebe6489a",
+  "text_id": "karte049_ANBPS5",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANBPS5",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "0d23c5073e3b368be16b5bec00526554",
+            "Name": "ANBPS5",
+            "Model": "ANBPS5",
+            "Alias": "",
+            "Category": "战术搜索雷达",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "属于BPS1型号的进一步改进版本",
+            "Country": "",
+            "Frequency": "87408890 MHz(X波段)",
+            "Range": "80海里(约148公里)",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "75110 kW",
+            "AveragePower": "22.530 W",
+            "RPM": "",
+            "Platform": "SSN-593型潜艇",
+            "Time": "1952年",
+            "Status": "",
+            "image_url": "logoslogo20LEC.print.png",
+            "ExtendInfo": {
+              "探测范围": "80海里(约148公里)",
+              "精度": "0.10.25海里",
+              "波束宽度": "2.6",
+              "工作频率": "X波段(IEEE命名方式)或I波段(北约命名方式)",
+              "数据来源": "radartutorial/karte049_ANBPS5"
+            }
+          }
+        ]
+      },
+      {
+        "name": "USS Nautilus",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "824f9b3c0fb2a8ee5939e4c8867ace01",
+            "Name": "USS Nautilus",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "舰上的 ANBPS5 雷达系统",
+              "数据来源": "radartutorial/karte049_ANBPS5"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "02e09b51c748c182ad4a7d6a37c3845b",
+            "Name": "Christian Wolff",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "出版者",
+              "数据来源": "radartutorial/karte049_ANBPS5"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANBPS5",
+        "predicate": "使用",
+        "object": "USS Nautilus"
+      },
+      {
+        "subject": "ANBPS5",
+        "predicate": "制造",
+        "object": "Christian Wolff"
+      }
+    ]
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "dealStatus": 1,
+  "task_id": "8e611492-3dcc-470a-98e9-47d1772115c2",
+  "text_id": "CA-95_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "CA95",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "cb4712124c2cbc3d86e6a6bc1b72ab1b",
+            "Name": "CA95",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "罗马尼亚",
+            "manufacturer": "",
+            "length": "5.75米",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "质量": "7吨",
+              "宽度": "2.35米",
+              "高度": "2.5米",
+              "乘员": "4人",
+              "主武器": "4枚地对空导弹(备弹2枚)",
+              "副武器": "7.62毫米PKT机枪",
+              "发动机": "汽油发动机",
+              "功率": "140马力(104千瓦)",
+              "动力重量比": "20马力/吨",
+              "悬挂系统": "4x4轮式",
+              "作战范围": "700公里",
+              "最大速度": "90公里/小时",
+              "武器系统": "红外制导的对空导弹",
+              "最大射程": "4.2公里",
+              "拦截目标高度范围": "50至3,500米",
+              "使用单位": "罗马尼亚陆军及乌克兰武装部队",
+              "服役状态": "仍在罗马尼亚陆军中服役",
+              "研发背景": "基于苏联的9K31Strela-1系统进行改进",
+              "发射装置配置": "每套发射装置包含两枚待发射的导弹",
+              "搭载平台": "TABC79型两栖车辆的炮塔两侧",
+              "使用时间": "2025年乌克兰武装部队也开始使用",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/CA-95_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "CA95M1",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "5c81d3f3bfdcb3cf3056df7fa6a4bd3e",
+            "Name": "CA95M1",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属系统": "CA95",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/CA-95_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "CA95",
+        "predicate": "使用",
+        "object": "罗马尼亚陆军"
+      },
+      {
+        "subject": "CA95",
+        "predicate": "使用",
+        "object": "乌克兰武装部队"
+      },
+      {
+        "subject": "CA95",
+        "predicate": "使用",
+        "object": "TABC79型两栖车辆"
+      },
+      {
+        "subject": "CA95M1",
+        "predicate": "隶属",
+        "object": "CA95"
+      }
+    ]
+  }
+}

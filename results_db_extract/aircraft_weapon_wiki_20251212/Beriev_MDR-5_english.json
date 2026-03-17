@@ -1,0 +1,134 @@
+{
+  "dealStatus": 1,
+  "task_id": "eb7838d0-86bb-468e-b7d9-7911f4e145a4",
+  "text_id": "Beriev_MDR-5_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "别里耶夫 MDR5",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "0da9c7362d5eb7e029c4718788c5c520",
+            "Name": "别里耶夫 MDR5",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "苏联",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类别中文名称": "远程侦察/轰炸机(兼具水上飞机功能)",
+              "制造商": "别里耶夫(Beriev)",
+              "所属部队": "苏联海军航空部队",
+              "生产数量": "2架",
+              "首飞时间": "1938年",
+              "机组人员": "5人",
+              "长度": "15.88米",
+              "翼展": "25米",
+              "翼面积": "78.5平方米",
+              "空重": "6,083千克",
+              "最大起飞重量": "8,000千克",
+              "动力系统": "2台图曼斯基 M87A 汽缸发动机(每台输出功率710千瓦)",
+              "最大速度": "345公里/小时",
+              "航程": "2,415公里",
+              "升限": "8,150米",
+              "武器配置": "船头及机身中部各装有一挺7.62毫米ShKAS机枪(手动操作);腹部设有向下射击的武器接口",
+              "炸弹载荷": "可携带1000公斤炸弹",
+              "使用情况": "该机型仅被苏联海军航空部队短暂使用,最终作为原型机留存",
+              "数据来源": "aircraft_weapon_wiki_20251212/Beriev_MDR-5_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "图曼斯基 M87A",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "22675265c55c8e0d9347663c4f6cc5ba",
+            "Name": "图曼斯基 M87A",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "图曼斯基",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "输出功率": "710千瓦",
+              "数据来源": "aircraft_weapon_wiki_20251212/Beriev_MDR-5_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "别里耶夫设计局",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "df1adab27d50233ac07c3b6e622e0c7e",
+            "Name": "别里耶夫设计局",
+            "Country": "苏联",
+            "FoundedYear": "",
+            "BusinessScope": "飞机设计与制造",
+            "KeyProducts": "别里耶夫 MDR5",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "别里耶夫设计局",
+              "数据来源": "aircraft_weapon_wiki_20251212/Beriev_MDR-5_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "苏联海军航空部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "d43457e553d609eb606c91624557295d",
+            "Name": "苏联海军航空部队",
+            "ServiceBranch": "海军航空",
+            "Country": "苏联",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Beriev_MDR-5_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "别里耶夫 MDR5",
+        "predicate": "制造",
+        "object": "图曼斯基 M87A"
+      },
+      {
+        "subject": "别里耶夫 MDR5",
+        "predicate": "制造",
+        "object": "别里耶夫设计局"
+      },
+      {
+        "subject": "别里耶夫 MDR5",
+        "predicate": "驻扎",
+        "object": "苏联海军航空部队"
+      }
+    ]
+  }
+}

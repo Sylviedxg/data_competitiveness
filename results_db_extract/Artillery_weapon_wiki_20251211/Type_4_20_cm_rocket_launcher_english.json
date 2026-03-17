@@ -1,0 +1,117 @@
+{
+  "dealStatus": 1,
+  "task_id": "8ec2a716-92d5-45e8-a7ef-f3a282ab52b6",
+  "text_id": "Type_4_20_cm_rocket_launcher_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "四式20厘米火箭发射器",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "cc93fe1da4aaa510aaa497f74444bd02",
+            "Name": "四式20厘米火箭发射器",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "日本",
+            "manufacturer": "日本陆军",
+            "length": "940毫米(37英寸)",
+            "weight": "82千克(180磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "最大射程": "2,700米(3,000码)",
+              "装药重量": "16.5千克(36磅)",
+              "发射速率": "每分钟12发",
+              "初速": "175米/秒(570英尺/秒)",
+              "所属部队": "第3火箭炮营",
+              "使用时间": "1944年",
+              "生产数量": "约1,800具",
+              "火箭弹生产数量": "9,800枚(截至1944年底)",
+              "火箭弹后续生产数量": "6,900枚(1945年)",
+              "使用方": "日本帝国陆军",
+              "缴获方": "美国",
+              "使用场景": "吕宋岛战役",
+              "技术特点": "无后膛炮管、摩擦点火装置、弹体旋转稳定、可设置即时引爆或延时引爆模式",
+              "数据来源": "Artillery_weapon_wiki_20251211/Type_4_20_cm_rocket_launcher_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "日本帝国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "bbf3cbd27f7a0eef3a123979a7de4590",
+            "Name": "日本帝国陆军",
+            "ServiceBranch": "陆军",
+            "Country": "日本",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Artillery_weapon_wiki_20251211/Type_4_20_cm_rocket_launcher_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "4bb4a2f58f14808b6fae91df99efa6ed",
+            "Name": "美国",
+            "Code": "US",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "Artillery_weapon_wiki_20251211/Type_4_20_cm_rocket_launcher_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第3火箭炮营",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "42f8a80033a1061d7d7887704a2f6a43",
+            "Name": "第3火箭炮营",
+            "ServiceBranch": "陆军",
+            "Country": "日本",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Artillery_weapon_wiki_20251211/Type_4_20_cm_rocket_launcher_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "四式20厘米火箭发射器",
+        "predicate": "隶属",
+        "object": "日本帝国陆军"
+      },
+      {
+        "subject": "四式20厘米火箭发射器",
+        "predicate": "驻扎",
+        "object": "第3火箭炮营"
+      },
+      {
+        "subject": "四式20厘米火箭发射器",
+        "predicate": "使用",
+        "object": "吕宋岛战役"
+      },
+      {
+        "subject": "四式20厘米火箭发射器",
+        "predicate": "被缴获",
+        "object": "美国"
+      }
+    ]
+  }
+}

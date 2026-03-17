@@ -1,0 +1,110 @@
+{
+  "dealStatus": 1,
+  "task_id": "c3e7c593-ffc0-414d-b3fd-e3f80ce98781",
+  "text_id": "Patrick_Air_Force_Base",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "帕特里克太空军基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "b6c4486b16b82c70c41fbed9d124f801",
+            "Name": "帕特里克太空军基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "美国太空军基地(US Space Force Base)",
+              "所有者": "美国国防部(Department of Defense)",
+              "运营方": "美国太空军(United States Space Force)",
+              "管理单位": "太空发射德尔塔45部队(Space Launch Delta 45)",
+              "地理位置": "佛罗里达州,地处北大西洋沿岸",
+              "历史沿革": "该基地始建于1940年,最初作为香蕉河海军航空站(Naval Air Station Banana River)使用,后于1948年开始正式投入运营",
+              "当前状况": "目前处于正常运行状态",
+              "驻扎单位": "第920救援联队(920th Rescue Wing),太空发射德尔塔45部队(Space Launch Delta 45)",
+              "数据来源": "radar_wikipedia_20251210/Patrick_Air_Force_Base"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第920救援联队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "4fbd07d406a0cd42e79b1fcb3b1ab659",
+            "Name": "第920救援联队",
+            "ServiceBranch": "",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "隶属": "帕特里克太空军基地",
+              "数据来源": "radar_wikipedia_20251210/Patrick_Air_Force_Base"
+            }
+          }
+        ]
+      },
+      {
+        "name": "太空发射德尔塔45部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "2f07549fad41d97ae8b3141bda1e5c9e",
+            "Name": "太空发射德尔塔45部队",
+            "ServiceBranch": "",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "隶属": "帕特里克太空军基地",
+              "数据来源": "radar_wikipedia_20251210/Patrick_Air_Force_Base"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "帕特里克太空军基地",
+        "predicate": "驻扎",
+        "object": "第920救援联队"
+      },
+      {
+        "subject": "帕特里克太空军基地",
+        "predicate": "驻扎",
+        "object": "太空发射德尔塔45部队"
+      },
+      {
+        "subject": "太空发射德尔塔45部队",
+        "predicate": "位于",
+        "object": "帕特里克太空军基地"
+      },
+      {
+        "subject": "第920救援联队",
+        "predicate": "位于",
+        "object": "帕特里克太空军基地"
+      }
+    ]
+  },
+  "error_msg": ""
+}

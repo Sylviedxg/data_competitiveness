@@ -1,0 +1,169 @@
+{
+  "dealStatus": 1,
+  "task_id": "f90c6548-1dcb-4fb8-b6d4-2089f9ce9c00",
+  "text_id": "LKOD_KOD-1_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "KOD1",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "7789568fe33b37f512f78c8b0caa330b",
+            "Name": "KOD1",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "教练机",
+              "国家起源": "拉脱维亚",
+              "制造商": "Liepjas Kara Ostas Darbncas",
+              "设计者": "Voldemar PostOtto OrgRoman Neudorf",
+              "主要使用者": "拉脱维亚空军(Estonian Air Force), 拉脱维亚国民警卫队(Aizsargi)",
+              "制造时间": "19361938年",
+              "首飞时间": "1936年",
+              "长度": "7.10米(23英尺4英寸)",
+              "翼展": "9.0米(29英尺6英寸)",
+              "翼面积": "22平方米(240平方英尺)",
+              "空重": "550千克(1,213磅)",
+              "总重": "760千克(1,676磅)",
+              "动力装置": "1台Armstrong Siddeley Genet Major五缸径向发动机(输出功率82千瓦/110马力)",
+              "最大速度": "150公里/小时(93英里/小时,81节)",
+              "机组人员": "1人",
+              "载客量": "1名乘客",
+              "数据来源": "aircraft_weapon_wiki_20251212/LKOD_KOD-1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Liepjas Kara Ostas Darbncas",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "37625e4ac2c5ae881afba78e9733b01f",
+            "Name": "Liepjas Kara Ostas Darbncas",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "KOD1",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Liepjas Kara Ostas Darbncas",
+              "数据来源": "aircraft_weapon_wiki_20251212/LKOD_KOD-1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "拉脱维亚空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "10c6123ce7472e8b70271157fc523633",
+            "Name": "拉脱维亚空军",
+            "ServiceBranch": "空军",
+            "Country": "拉脱维亚",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/LKOD_KOD-1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "拉脱维亚国民警卫队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "4d0a5a33f43e5853e98f326ac7cbcebf",
+            "Name": "拉脱维亚国民警卫队",
+            "ServiceBranch": "国民警卫队",
+            "Country": "拉脱维亚",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/LKOD_KOD-1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "塔林机场",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "e62153d3834071165dcffc1e8e042022",
+            "Name": "塔林机场",
+            "acquire_time": "1930年",
+            "icao": "",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "航空部门",
+            "apttype_name": "航空部门",
+            "country_code": "拉脱维亚",
+            "country_name": "拉脱维亚",
+            "state": "",
+            "city": "塔林",
+            "full_name": "",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "",
+            "taf_elevation_m": "",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "airport_use": "已存在",
+            "runways_count": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/LKOD_KOD-1_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "KOD1",
+        "predicate": "制造",
+        "object": "Liepjas Kara Ostas Darbncas"
+      },
+      {
+        "subject": "KOD1",
+        "predicate": "使用",
+        "object": "拉脱维亚空军"
+      },
+      {
+        "subject": "KOD1",
+        "predicate": "使用",
+        "object": "拉脱维亚国民警卫队"
+      },
+      {
+        "subject": "拉脱维亚国防联盟航空部门",
+        "predicate": "位于",
+        "object": "塔林机场"
+      }
+    ]
+  }
+}

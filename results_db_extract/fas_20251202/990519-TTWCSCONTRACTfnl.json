@@ -1,0 +1,139 @@
+{
+  "dealStatus": 1,
+  "task_id": "35a9c00b-f3f6-4085-aeb2-37a1920a45dc",
+  "text_id": "990519-TTWCSCONTRACTfnl",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "战术型战斧武器控制系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "fdc6d017337ff49f177bf087f88e0689",
+            "Name": "战术型战斧武器控制系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "洛克希德马丁公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "合同金额": "1.167亿美元",
+              "合同内容": "设计开发、制造、测试、集成及生产工作",
+              "完成时间": "2003年4月",
+              "生产选项潜在价值": "4,730万美元",
+              "主要分包商": "利顿公司",
+              "数据来源": "fas_20251202/990519-TTWCSCONTRACTfnl"
+            }
+          }
+        ]
+      },
+      {
+        "name": "洛克希德马丁公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "daa9e340d9c04c6ec066bf5ec4832ed7",
+            "Name": "洛克希德马丁公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "武器系统设计与制造",
+            "KeyProducts": "战术型战斧武器控制系统",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/990519-TTWCSCONTRACTfnl"
+            }
+          }
+        ]
+      },
+      {
+        "name": "利顿公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "6b42adfb06d8e8ec195abc27d1819ee2",
+            "Name": "利顿公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "工程分析软件支持、备件及维修服务",
+            "KeyProducts": "战术型战斧武器控制系统相关支持服务",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/990519-TTWCSCONTRACTfnl"
+            }
+          }
+        ]
+      },
+      {
+        "name": "战斧导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "9b5d6569d416d10f3b18251af6500954",
+            "Name": "战斧导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "部署情况": "部署在全球各大洋的各类水面舰艇和潜艇上",
+              "功能": "执行关键性远程精确打击任务",
+              "适用目标": "高价值目标或防御严密的目标",
+              "升级情况": "持续升级以满足作战人员对更加灵活更具战术性的精确打击武器的需求",
+              "数据来源": "fas_20251202/990519-TTWCSCONTRACTfnl"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "cb12b7eadf0ad9db61e168475ba6d52b",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/990519-TTWCSCONTRACTfnl"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "战术型战斧武器控制系统",
+        "predicate": "制造",
+        "object": "洛克希德马丁公司"
+      },
+      {
+        "subject": "战术型战斧武器控制系统",
+        "predicate": "使用",
+        "object": "美国海军"
+      },
+      {
+        "subject": "洛克希德马丁公司",
+        "predicate": "分包",
+        "object": "利顿公司"
+      },
+      {
+        "subject": "战斧导弹",
+        "predicate": "使用",
+        "object": "美国海军"
+      }
+    ]
+  }
+}

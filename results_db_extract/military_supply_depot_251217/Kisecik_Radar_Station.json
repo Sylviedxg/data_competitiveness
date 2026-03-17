@@ -1,0 +1,104 @@
+{
+  "dealStatus": 1,
+  "task_id": "ad80ca44-e8aa-48ec-816e-27fc2cffb774",
+  "text_id": "Kisecik_Radar_Station",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "克雷西克雷达站",
+        "type": "雷达站",
+        "attributes": [
+          {
+            "ID": "6e32e38c6e94c9f7a77c5c7483ed841e",
+            "Name": "克雷西克雷达站",
+            "Location": "位于土耳其安塔基亚省(Antakya Province)附近的克雷西克村(Kisecik)",
+            "Operator": "北约(NATO)",
+            "Description": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "雷达站",
+              "控制系统": "北约综合防空系统(NATO Integrated Air Defense System)",
+              "覆盖范围": "中东地区(Middle East)叙利亚(Syria)和以色列(Israel)",
+              "建设时间": "1998年",
+              "投入使用时间": "2004年夏季",
+              "海拔": "1,770米(5,810英尺)",
+              "位置特征": "坐落于努尔山脉(Nur Mountains)的一座山顶上，靠近叙利亚与土耳其的边境",
+              "设施情况": "包含地下及地面设施，并设有围栏进行防护",
+              "数据来源": "military_supply_depot_251217/Kisecik_Radar_Station"
+            }
+          }
+        ]
+      },
+      {
+        "name": "阿提克高原雷达站",
+        "type": "雷达站",
+        "attributes": [
+          {
+            "ID": "d55baa397166e04024a38f25a250e5cb",
+            "Name": "阿提克高原雷达站",
+            "Location": "位于哈塔耶省(Hatay Province)的贝伦(Belen, Hatay)",
+            "Operator": "",
+            "Description": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Kisecik_Radar_Station"
+            }
+          }
+        ]
+      },
+      {
+        "name": "北约综合防空系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "ea571e7c660227a352b78c3ea9b016d7",
+            "Name": "北约综合防空系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属框架": "欧洲分阶段自适应防空(EPAA)框架",
+              "管理机构": "联合空中作战中心(Combined Air Operations Centre, CAOC)",
+              "数据来源": "military_supply_depot_251217/Kisecik_Radar_Station"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "克雷西克雷达站",
+        "predicate": "隶属",
+        "object": "北约综合防空系统"
+      },
+      {
+        "subject": "克雷西克雷达站",
+        "predicate": "位于",
+        "object": "努尔山脉"
+      },
+      {
+        "subject": "克雷西克雷达站",
+        "predicate": "覆盖",
+        "object": "叙利亚"
+      },
+      {
+        "subject": "克雷西克雷达站",
+        "predicate": "覆盖",
+        "object": "以色列"
+      },
+      {
+        "subject": "阿提克高原雷达站",
+        "predicate": "位于",
+        "object": "哈塔耶省"
+      }
+    ]
+  }
+}

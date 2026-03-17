@@ -1,0 +1,203 @@
+{
+  "dealStatus": 1,
+  "task_id": "cfe02035-1e46-4cf9-8964-a9dd3d9ca91f",
+  "text_id": "manama",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "行政支援部队(巴林)",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "2feedb43a7fec9e1a04d3a129903acc6",
+            "Name": "行政支援部队(巴林)",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "巴林",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "美国海军在巴林部署的军事基地，为美国在中东地区的军事行动提供支持",
+              "数据来源": "fas_20251202/manama"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军第五舰队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "b6066e7bd45e0f4c4f6371b7a6795c35",
+            "Name": "美国海军第五舰队",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/manama"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第四舰队(Afloat Prepositioning Ships Squadron Four)",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "ea4471851a07e9f5ae9bb0994ea10525",
+            "Name": "第四舰队(Afloat Prepositioning Ships Squadron Four)",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "部署在海湾地区",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "母港": "弗吉尼亚州诺福克(Norfolk, VA)",
+              "地理位置": "波斯湾",
+              "数据来源": "fas_20251202/manama"
+            }
+          }
+        ]
+      },
+      {
+        "name": "巴林",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "42f0d119131a74ca50707a8c152e7f42",
+            "Name": "巴林",
+            "Code": "BH",
+            "Area": "691平方公里",
+            "Capital": "麦纳麦",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/manama"
+            }
+          }
+        ]
+      },
+      {
+        "name": "爱国者防空系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "378766fd9cb81f151949446d60cd570b",
+            "Name": "爱国者防空系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/manama"
+            }
+          }
+        ]
+      },
+      {
+        "name": "HMS JUFFAIR",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "5496c41fa90c348de34e91953b5cc573",
+            "Name": "HMS JUFFAIR",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "英国在巴林建立的军事基地，后由美国接管并更名为行政支援部队(巴林)",
+              "数据来源": "fas_20251202/manama"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "美国海军第五舰队",
+        "predicate": "驻扎",
+        "object": "行政支援部队(巴林)"
+      },
+      {
+        "subject": "第四舰队(Afloat Prepositioning Ships Squadron Four)",
+        "predicate": "驻扎",
+        "object": "波斯湾"
+      },
+      {
+        "subject": "行政支援部队(巴林)",
+        "predicate": "位于",
+        "object": "巴林"
+      },
+      {
+        "subject": "美国海军第五舰队",
+        "predicate": "隶属",
+        "object": "中央司令部"
+      },
+      {
+        "subject": "爱国者防空系统",
+        "predicate": "驻扎",
+        "object": "伊拉克南部"
+      }
+    ]
+  },
+  "error_msg": ""
+}

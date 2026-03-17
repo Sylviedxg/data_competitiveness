@@ -1,0 +1,130 @@
+{
+  "dealStatus": 1,
+  "task_id": "86501689-6a9e-4064-a545-27cd1d6122e0",
+  "text_id": "karte070_FILA",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "FILA雷达系统",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "2de77fb1e52c0e8a8c11a98eb5f4a7dc",
+            "Name": "FILA雷达系统",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "86009500 MHz(X波段)",
+            "Range": "25公里",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "60转/分钟(60 r.p.m.)",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte070_FILA"
+            }
+          }
+        ]
+      },
+      {
+        "name": "激光测距仪敌我识别(IFF)装置",
+        "type": "敌我识别系统",
+        "attributes": [
+          {
+            "ID": "1226358d9493e8c778c1a75675e28425",
+            "Name": "激光测距仪敌我识别(IFF)装置",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "X波段(IEEE命名)或I波段(NATO命名)",
+            "Range": "",
+            "Mode": "",
+            "Crypto": "",
+            "ReplyDelay": "",
+            "Sensitivity": "",
+            "PeakPower": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte070_FILA"
+            }
+          }
+        ]
+      },
+      {
+        "name": "巴西军队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "bf26eb401965c350477cab36ef9af8bf",
+            "Name": "巴西军队",
+            "ServiceBranch": "军队",
+            "Country": "巴西",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte070_FILA"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Oerlikon Contraves公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "1f9ef81940d35b76da289cd00f8a60a6",
+            "Name": "Oerlikon Contraves公司",
+            "Country": "瑞士",
+            "FoundedYear": "",
+            "BusinessScope": "雷达和火控系统设计与制造",
+            "KeyProducts": "Skyguard型号",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte070_FILA"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "FILA雷达系统",
+        "predicate": "使用",
+        "object": "激光测距仪敌我识别(IFF)装置"
+      },
+      {
+        "subject": "FILA雷达系统",
+        "predicate": "驻扎",
+        "object": "巴西军队"
+      },
+      {
+        "subject": "FILA雷达系统",
+        "predicate": "基于",
+        "object": "Oerlikon Contraves公司"
+      }
+    ]
+  }
+}

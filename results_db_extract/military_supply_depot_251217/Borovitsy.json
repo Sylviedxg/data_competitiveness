@@ -1,0 +1,145 @@
+{
+  "dealStatus": 1,
+  "task_id": "2997834d-0c50-4416-8cd6-93dc7f14d44e",
+  "text_id": "Borovitsy",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "波洛茨克-博罗维齐机场",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "cfd4a3e0792fe16dca75e403d1d21f41",
+            "Name": "波洛茨克-博罗维齐机场",
+            "acquire_time": "",
+            "icao": "",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "",
+            "apttype_name": "",
+            "country_code": "",
+            "country_name": "",
+            "state": "",
+            "city": "",
+            "full_name": "",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "",
+            "taf_elevation_m": "",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "airport_use": "",
+            "runways_count": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "ICAO机场代码": "UMWB",
+              "机场类型": "军事机场",
+              "地理位置": "位于波洛茨克市西北部",
+              "海拔高度": "456英尺(约139米)",
+              "跑道信息": "- 长度:1028英尺(8,202米) - 材质:混凝土",
+              "描述": "该机场拥有广阔的滑行道及停机坪,可容纳约40架飞机",
+              "数据来源": "military_supply_depot_251217/Borovitsy"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第24近卫军运输航空团",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "5b8443fd8773290605d1029540765448",
+            "Name": "第24近卫军运输航空团",
+            "ServiceBranch": "空军",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "驻扎时间": "1946-1956年",
+              "数据来源": "military_supply_depot_251217/Borovitsy"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第276独立直升机团",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "32e7bbd291ff72ca554109709babfdd5",
+            "Name": "第276独立直升机团",
+            "ServiceBranch": "空军",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "部署装备": "Mi8和Mi24直升机",
+              "驻扎时间": "20世纪80年代",
+              "数据来源": "military_supply_depot_251217/Borovitsy"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第26空军第5近卫军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "8a73335fb9e8075bea26b49d574b0edf",
+            "Name": "第26空军第5近卫军",
+            "ServiceBranch": "空军",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Borovitsy"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第7坦克军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "a33d6e65503f487698ac2c1189d456fe",
+            "Name": "第7坦克军",
+            "ServiceBranch": "陆军",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Borovitsy"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "第24近卫军运输航空团",
+        "predicate": "驻扎",
+        "object": "波洛茨克-博罗维齐机场"
+      },
+      {
+        "subject": "第276独立直升机团",
+        "predicate": "驻扎",
+        "object": "波洛茨克-博罗维齐机场"
+      },
+      {
+        "subject": "第276独立直升机团",
+        "predicate": "隶属",
+        "object": "第26空军第5近卫军"
+      },
+      {
+        "subject": "第276独立直升机团",
+        "predicate": "隶属",
+        "object": "第7坦克军"
+      }
+    ]
+  }
+}

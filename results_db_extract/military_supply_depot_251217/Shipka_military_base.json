@@ -1,0 +1,89 @@
+{
+  "dealStatus": 1,
+  "task_id": "26f573ac-e510-45e8-aa54-65fe9a5280fb",
+  "text_id": "Shipka_military_base",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "希普卡",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "157840ae1fe68553fcabd7591b1ef19e",
+            "Name": "希普卡",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "乌克兰国家航天局(State Space Agency of Ukraine)",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "军事设施",
+              "代码": "RO5",
+              "现状": "已关闭",
+              "位置": "位于乌克兰的扎卡帕蒂亚州(Zakarpattia Oblast),靠近穆卡切沃市",
+              "所属国家": "乌克兰",
+              "数据来源": "military_supply_depot_251217/Shipka_military_base"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第聂伯雷达站",
+        "type": "雷达站",
+        "attributes": [
+          {
+            "ID": "4886e4b4084df8ba87dffbec18af3f5c",
+            "Name": "第聂伯雷达站",
+            "Location": "希普卡",
+            "Operator": "",
+            "Description": "最初用于支持苏联的第聂伯雷达站(Dnepr Radar Station)",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Shipka_military_base"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "希普卡",
+        "predicate": "位于",
+        "object": "扎卡帕蒂亚州(Zakarpattia Oblast)"
+      },
+      {
+        "subject": "希普卡",
+        "predicate": "隶属",
+        "object": "乌克兰国家航天局(State Space Agency of Ukraine)"
+      },
+      {
+        "subject": "希普卡",
+        "predicate": "位于",
+        "object": "穆卡切沃市"
+      },
+      {
+        "subject": "第聂伯雷达站",
+        "predicate": "位于",
+        "object": "希普卡"
+      }
+    ]
+  }
+}

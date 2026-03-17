@@ -1,0 +1,168 @@
+{
+  "dealStatus": 1,
+  "task_id": "281747e5-6473-4f3a-8e4b-efb48efade39",
+  "text_id": "norfolk",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "NAVCOMMSTA(诺福克海军通信站)",
+        "type": "卫通站",
+        "attributes": [
+          {
+            "ID": "b45993d01460395400c367668bd80f47",
+            "Name": "NAVCOMMSTA(诺福克海军通信站)",
+            "acquire_time": "",
+            "e_name": "NAVCOMMSTA",
+            "c_name": "诺福克海军通信站",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "status": "",
+            "antenna_count": "",
+            "antenna_diameter": "",
+            "antenna_manufacturer": "",
+            "uplink": "",
+            "downlink": "",
+            "datefiled": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "诺福克",
+              "描述": "官方网站: 返回主页面:../commsta.htm 返回海军无线电主页面:../index.htm",
+              "数据来源": "data_navy_radio_20251215/norfolk"
+            }
+          }
+        ]
+      },
+      {
+        "name": "NAVRADSTAR(西北地区接收站)",
+        "type": "卫通站",
+        "attributes": [
+          {
+            "ID": "b826ad1a420d988d922680caae61fe8a",
+            "Name": "NAVRADSTAR(西北地区接收站)",
+            "acquire_time": "",
+            "e_name": "NAVRADSTAR",
+            "c_name": "西北地区接收站",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "status": "",
+            "antenna_count": "",
+            "antenna_diameter": "",
+            "antenna_manufacturer": "",
+            "uplink": "",
+            "downlink": "",
+            "datefiled": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "data_navy_radio_20251215/norfolk"
+            }
+          }
+        ]
+      },
+      {
+        "name": "CWO4 Huntemann",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "2c88e65c29e0da0c08ae8ce4e37f7b0e",
+            "Name": "CWO4 Huntemann",
+            "FullName": "CWO4 Huntemann",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "美国海军",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "data_navy_radio_20251215/norfolk"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Maroney",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "5dc7c965149a6ee4876c476a8538dbbc",
+            "Name": "Maroney",
+            "FullName": "Maroney",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "海军技术中心",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "data_navy_radio_20251215/norfolk"
+            }
+          }
+        ]
+      },
+      {
+        "name": "海军技术中心",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "6b542befd4e451f252925436a29962bc",
+            "Name": "海军技术中心",
+            "Location": "Naval Ts Center",
+            "Description": "技术控制部门使用了一台电传打字机来处理通信任务",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "data_navy_radio_20251215/norfolk"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "NAVCOMMSTA(诺福克海军通信站)",
+        "predicate": "位于",
+        "object": "诺福克"
+      },
+      {
+        "subject": "NAVCOMMSTA(诺福克海军通信站)",
+        "predicate": "驻扎",
+        "object": "NAVRADSTAR(西北地区接收站)"
+      },
+      {
+        "subject": "NAVCOMMSTA(诺福克海军通信站)",
+        "predicate": "驻扎",
+        "object": "NSGA(Norfolk Signal Group Association)"
+      },
+      {
+        "subject": "Maroney",
+        "predicate": "工作于",
+        "object": "海军技术中心"
+      }
+    ]
+  },
+  "error_msg": ""
+}

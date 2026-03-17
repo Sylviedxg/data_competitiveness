@@ -1,0 +1,122 @@
+{
+  "dealStatus": 1,
+  "task_id": "6473bae6-e024-45ca-9b70-0f39d1f62a16",
+  "text_id": "Aselsan_STOP_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "远程控制武器系统(STOP)",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "36e1c5973684c1877bcfde1d7f4e6314",
+            "Name": "远程控制武器系统(STOP)",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "土耳其Aselsan公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "质量": "1,250千克(2,760磅,包括火炮及250发弹药)",
+              "操作人员": "1名",
+              "炮弹类型": "25137毫米口径",
+              "射高范围": "- 火炮:-15至55 - 瞄准镜:-30至80",
+              "旋转范围": "- 无滑动装置时:160 - 有滑动装置时:360",
+              "初速": "- Oerlikon KBA型火炮:1,400米/秒(4,600英尺/秒) - M242 Bushmaster型火炮:1,100米/秒(3,600英尺/秒)",
+              "有效射程": "- Oerlikon KBA型火炮:3,020米(9,910英尺) - M242 Bushmaster型火炮:3,000米(9,800英尺)",
+              "供弹系统": "双重供弹系统",
+              "观测设备": "热成像相机电视摄像机及激光测距仪",
+              "系统特点": "- 该系统由土耳其Aselsan公司制造,可配备25毫米口径的Oerlikon KBA或M242 Bushmaster自动炮。 - 武器安装在一个稳定的基座上,即使平台发生移动也能保持瞄准目标;基座仅通过电缆与武器连接,因此便于安装在舰船上。 - 其光电观测系统具有独立稳定功能,无需将火炮直接对准目标即可进行监视和目标跟踪。 - 该系统可与舰船的战斗管理系统集成,并配有模拟训练程序以培训操作人员;同时还提供手动操作模式作为备用方案。 - 携带250发弹药(每门火炮250发),采用双重供弹系统。 - 在各种天气条件下均可昼夜使用。",
+              "数据来源": "weapon_other_wiki_20251214/Aselsan_STOP_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "TCG Anadolu舰",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "83e3568a5b3bad6523ae9147595ceee9",
+            "Name": "TCG Anadolu舰",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "土耳其Aselsan公司",
+              "搭载平台": "远程控制武器系统(STOP)",
+              "数据来源": "weapon_other_wiki_20251214/Aselsan_STOP_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "土耳其Aselsan公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "cbed595bf08177a57ae03f1e5df2feb6",
+            "Name": "土耳其Aselsan公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "制造武器系统",
+            "KeyProducts": "远程控制武器系统(STOP)",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "土耳其Aselsan公司",
+              "数据来源": "weapon_other_wiki_20251214/Aselsan_STOP_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "远程控制武器系统(STOP)",
+        "predicate": "使用",
+        "object": "TCG Anadolu舰"
+      },
+      {
+        "subject": "远程控制武器系统(STOP)",
+        "predicate": "制造",
+        "object": "土耳其Aselsan公司"
+      },
+      {
+        "subject": "TCG Anadolu舰",
+        "predicate": "制造",
+        "object": "土耳其Aselsan公司"
+      }
+    ]
+  },
+  "error_msg": ""
+}

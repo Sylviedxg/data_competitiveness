@@ -1,0 +1,153 @@
+{
+  "dealStatus": 1,
+  "task_id": "0ce4c56f-0a36-4399-9193-2b99f88b27e9",
+  "text_id": "jump-20",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "JUMP 20",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "c22f16dfdbde1433edeee42ea0a1ba27",
+            "Name": "JUMP 20",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "无人战术侦察机",
+            "update_time": "2024年6月26日",
+            "image_url": "",
+            "ExtendInfo": {
+              "长度": "2.9米(9.5英尺)",
+              "翼展": "5.7米(18.8英尺)",
+              "最大重量": "97.5公斤(215磅)",
+              "飞行速度": "93公里/小时(58英里/小时)",
+              "航程": "185公里(115英里)",
+              "续航时间": "13小时",
+              "动力系统": "190立方厘米汽油发动机;VTOL模式时使用电池驱动的电动机",
+              "数据来源": "designation-systems_20251217/jump-20"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AeroVironment",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "f13db6d2d0add6311d34847bb290bb75",
+            "Name": "AeroVironment",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "无人机系统研发与制造",
+            "KeyProducts": "JUMP 20",
+            "MajorCustomers": "美国陆军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/jump-20"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Arcturus UAV",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "c2a6fff6ac0fe73a7ba350c112c920b9",
+            "Name": "Arcturus UAV",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "无人机系统研发与制造",
+            "KeyProducts": "T20",
+            "MajorCustomers": "AeroVironment",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/jump-20"
+            }
+          }
+        ]
+      },
+      {
+        "name": "RQ7B Shadow",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "98bd59013742941e5abc5d8afd83c8fc",
+            "Name": "RQ7B Shadow",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "战术侦察机",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/jump-20"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "5bfbe4c7b41d735a5616a51880f8c5b7",
+            "Name": "美国陆军",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/jump-20"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Arcturus UAV",
+        "predicate": "被收购",
+        "object": "AeroVironment"
+      },
+      {
+        "subject": "AeroVironment",
+        "predicate": "制造",
+        "object": "JUMP 20"
+      },
+      {
+        "subject": "美国陆军",
+        "predicate": "采购",
+        "object": "JUMP 20"
+      },
+      {
+        "subject": "JUMP 20",
+        "predicate": "替代",
+        "object": "RQ7B Shadow"
+      }
+    ]
+  }
+}

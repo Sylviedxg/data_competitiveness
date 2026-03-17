@@ -1,0 +1,175 @@
+{
+  "dealStatus": 1,
+  "task_id": "f2c0cf41-a624-4a41-913c-345b9a078787",
+  "text_id": "未识别型号_388",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "OP-2",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "7a82e837b78998506d28f473f7f95191",
+            "Name": "OP-2",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "2880~2940兆赫",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "重复频率": "586~610赫",
+              "脉冲宽度": "1.5~2.3微秒",
+              "波束宽度": "1.5°~4.9°",
+              "数据来源": "世界地面雷达手册/wsb_388"
+            }
+          }
+        ]
+      },
+      {
+        "name": "OPJ-1",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "028420f8d1b0aaf705f62772f55cead8",
+            "Name": "OPJ-1",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "盲目着陆系统",
+              "数据来源": "世界地面雷达手册/wsb_388"
+            }
+          }
+        ]
+      },
+      {
+        "name": "桥",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "24784c2c1a6161c695307721c4399096",
+            "Name": "桥",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "目标指示雷达",
+              "数据来源": "世界地面雷达手册/wsb_388"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Delta P Pi-1",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "743c6c33eebac4cf4d321f973fecb9a2",
+            "Name": "Delta P Pi-1",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "调度雷达",
+              "数据来源": "世界地面雷达手册/wsb_388"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "OPJ-1",
+        "predicate": "组成部分",
+        "object": "OP-2"
+      },
+      {
+        "subject": "OP-2",
+        "predicate": "类似",
+        "object": "桥"
+      },
+      {
+        "subject": "OP-2",
+        "predicate": "配合工作",
+        "object": "Delta P Pi-1"
+      }
+    ]
+  }
+}

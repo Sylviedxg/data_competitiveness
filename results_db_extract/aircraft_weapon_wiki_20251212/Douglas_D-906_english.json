@@ -1,0 +1,111 @@
+{
+  "dealStatus": 1,
+  "task_id": "b28ae6ee-5ff9-4f5f-8d83-f18e69fae55a",
+  "text_id": "Douglas_D-906_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "D906",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "e99394bc1a05527786b077c115eb71a7",
+            "Name": "D906",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "超重型运输机",
+              "制造商": "道格拉斯飞机公司",
+              "制造数量": "0架",
+              "设计目标": "载荷能力达到195,000磅(88,451公斤),航程超过3,260海里(3,750英里/6,040公里),起飞重量为606,000磅(274,877公斤)",
+              "长度": "190英尺8.5英寸(58.13米)",
+              "翼展": "192英尺2.5英寸(58.59米)",
+              "翼面积": "4,920平方英尺(457平方米)",
+              "发动机": "六台推力为30,000磅(13,688公斤)的涡轮风扇发动机",
+              "布局": "肩翼布局",
+              "数据来源": "aircraft_weapon_wiki_20251212/Douglas_D-906_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "C5 Galaxy运输机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "9a15be00578a7f8091d7040b5af2eece",
+            "Name": "C5 Galaxy运输机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "设计来源": "D906项目",
+              "数据来源": "aircraft_weapon_wiki_20251212/Douglas_D-906_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "道格拉斯飞机公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "ca2522c24b747ff241374c5fe90cb252",
+            "Name": "道格拉斯飞机公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "D906, C5 Galaxy运输机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Douglas_D-906_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "D906",
+        "predicate": "制造",
+        "object": "道格拉斯飞机公司"
+      },
+      {
+        "subject": "C5 Galaxy运输机",
+        "predicate": "设计来源",
+        "object": "D906"
+      }
+    ]
+  }
+}

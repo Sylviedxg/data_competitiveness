@@ -1,0 +1,112 @@
+{
+  "dealStatus": 1,
+  "task_id": "8e844d01-d0ad-4988-a3ec-1630a897bc81",
+  "text_id": "karte014_CSAPR",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "CSAPR雷达站",
+        "type": "雷达站",
+        "attributes": [
+          {
+            "ID": "8b725a68a18df32167210f8b01790f66",
+            "Name": "CSAPR雷达站",
+            "Location": "位于俄克拉荷马州纳丁(Nardin)附近",
+            "Operator": "",
+            "Description": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "坐标": "北纬3647",
+              "数据来源": "radartutorial/karte014_CSAPR"
+            }
+          }
+        ]
+      },
+      {
+        "name": "CB波段扫描雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "6bb90f6c23c4990d932985e09fda2c53",
+            "Name": "CB波段扫描雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "CB波段",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte014_CSAPR"
+            }
+          }
+        ]
+      },
+      {
+        "name": "降水雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "5ff197e3da92d58dcbf06be0d8629fe1",
+            "Name": "降水雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte014_CSAPR"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "CB波段扫描雷达",
+        "predicate": "位于",
+        "object": "CSAPR雷达站"
+      },
+      {
+        "subject": "降水雷达",
+        "predicate": "位于",
+        "object": "CSAPR雷达站"
+      }
+    ]
+  }
+}

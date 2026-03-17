@@ -1,0 +1,122 @@
+{
+  "dealStatus": 1,
+  "task_id": "2a9bc240-2771-4377-9295-2694a4a58b7f",
+  "text_id": "affordable-weapon",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ONR经济型武器",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "da550cbbc722840476b4ceb34759da70",
+            "Name": "ONR经济型武器",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "Titan公司",
+            "length": "",
+            "weight": "334公斤(737磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "射程": "超过1560公里(840海里)",
+              "载荷选项": "可搭载多种类型的弹头及监视设备,最大载荷重量达90公斤(200磅)",
+              "发射方式": "通过固体推进剂火箭助推器从运输集装箱中发射",
+              "动力系统": "飞行过程中由小型涡轮喷气发动机提供动力",
+              "导航系统": "采用GPS导航系统实现自主飞向预定目标",
+              "重新定位能力": "可通过视距或卫星数据链路在飞行中调整目标位置",
+              "长度(含助推器)": "3.32米(10英尺11英寸)",
+              "直径": "34.3厘米(13.5英寸)",
+              "速度": "400公里/小时(250英里/小时)",
+              "最大升限": "4570米(15000英尺)",
+              "推进系统": "SWB65涡轮喷气发动机",
+              "数据来源": "designation-systems_20251217/affordable-weapon"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Titan公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "2e90c71638c0913bcf801b49fcdccea5",
+            "Name": "Titan公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "武器装备研发与制造",
+            "KeyProducts": "ONR经济型武器",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/affordable-weapon"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "ad931f326dca309f51645057e9a567c3",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/affordable-weapon"
+            }
+          }
+        ]
+      },
+      {
+        "name": "RGM-84 Tomahawk巡航导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "8c217f3d8961fcfaab416cc2b487fef6",
+            "Name": "RGM-84 Tomahawk巡航导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/affordable-weapon"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Titan公司",
+        "predicate": "制造",
+        "object": "ONR经济型武器"
+      },
+      {
+        "subject": "美国海军",
+        "predicate": "使用",
+        "object": "RGM-84 Tomahawk巡航导弹"
+      },
+      {
+        "subject": "Titan公司",
+        "predicate": "签订合同",
+        "object": "美国海军"
+      },
+      {
+        "subject": "ONR(海军研究办公室)",
+        "predicate": "提出",
+        "object": "ONR经济型武器"
+      }
+    ]
+  }
+}

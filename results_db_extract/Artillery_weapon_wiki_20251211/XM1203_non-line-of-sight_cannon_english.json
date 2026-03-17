@@ -1,0 +1,162 @@
+{
+  "dealStatus": 1,
+  "task_id": "8c586365-1fc0-4a20-ab3e-48c9cb3c96f3",
+  "text_id": "XM1203_non-line-of-sight_cannon_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "XM1203",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "9c655fec5d37dc2122d95edba3711538",
+            "Name": "XM1203",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "BAE Systems公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "质量": "18吨",
+              "乘员": "2人",
+              "主武器": "155毫米火炮",
+              "发动机": "Detroit Diesel公司生产的5L890型柴油发动机",
+              "备注": "该系统的设计初衷是提升火炮的作战效能与灵活性,减少误伤风险,并降低附带损害。然而由于预算与技术限制,该项目最终未能成功投入实际部署",
+              "历史背景": "BAE Systems公司开发了这款火炮的概念验证原型,并于2006年初完成了相关测试。2008年5月,BAE正式发布了首台原型机;截至2009年,共制造了8台原型机并交付给美国陆军在亚利桑那州的Yuma试验场进行测试。尽管该项目最终被取消,但其部分技术仍被应用于后续的M109A7自行火炮改进项目中",
+              "数据来源": "Artillery_weapon_wiki_20251211/XM1203_non-line-of-sight_cannon_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "M109",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "165c8d8db5b66894d52532c50b8c5b32",
+            "Name": "M109",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "XM1203原本旨在取代现有的M109榴弹炮",
+              "数据来源": "Artillery_weapon_wiki_20251211/XM1203_non-line-of-sight_cannon_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "XM2001 Crusader",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "9e1edf3f26e666adb48af60ced3043de",
+            "Name": "XM2001 Crusader",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "XM1203的设计借鉴了XM2001 Crusader自行火炮的技术(该项目同样在2002年被终止)",
+              "数据来源": "Artillery_weapon_wiki_20251211/XM1203_non-line-of-sight_cannon_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "M109A7",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "9685ac71f0932e9d01eabf707929b4e4",
+            "Name": "M109A7",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "XM1203的部分技术仍被应用于后续的M109A7自行火炮改进项目中",
+              "数据来源": "Artillery_weapon_wiki_20251211/XM1203_non-line-of-sight_cannon_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Yuma试验场",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "d3c4f963916fdaca629e7fbd32efdba5",
+            "Name": "Yuma试验场",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "亚利桑那州",
+              "备注": "截至2009年,共制造了8台原型机并交付给美国陆军在亚利桑那州的Yuma试验场进行测试",
+              "数据来源": "Artillery_weapon_wiki_20251211/XM1203_non-line-of-sight_cannon_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "XM1203",
+        "predicate": "替代",
+        "object": "M109"
+      },
+      {
+        "subject": "XM1203",
+        "predicate": "基于",
+        "object": "XM2001 Crusader"
+      },
+      {
+        "subject": "XM1203",
+        "predicate": "驻扎",
+        "object": "Yuma试验场"
+      },
+      {
+        "subject": "XM1203",
+        "predicate": "技术应用",
+        "object": "M109A7"
+      }
+    ]
+  }
+}

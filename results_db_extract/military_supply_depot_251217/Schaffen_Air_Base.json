@@ -1,0 +1,119 @@
+{
+  "dealStatus": 1,
+  "task_id": "ea68beea-9e5c-497b-ad10-e3673eab9ecb",
+  "text_id": "Schaffen_Air_Base",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "沙芬空军基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "7e7c79d2d9f8ab8a2e485461e7fdb8cd",
+            "Name": "沙芬空军基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "迪斯特(Diest),弗拉芒布拉班特(Flemish Brabant),比利时(Belgium)",
+              "建立时间": "1914年",
+              "投入使用时间": "1918年(第一次世界大战前);1945年(第二次世界大战后)",
+              "驻军单位": "比利时空军部队(Belgian Air Force)及特种作战部队(Special Operations Regiment)",
+              "跑道长度": "4,220米",
+              "跑道铺设材料": "草皮",
+              "所有者/运营商": "比利时武装部队(Belgian Armed Forces)",
+              "机场类型": "军事基地",
+              "历史沿革": "该基地最初由德国帝国陆军在第一次世界大战期间建立,后被德国空军用作作战基地。1940年5月,比利时空军约一半的战机驻扎于此。清晨5点,德军发动空袭,导致多架飞机受损或被摧毁。战后,该基地成为比利时空军的基础飞行训练中心以及特种作战部队的训练基地。目前仍作为比利时空军的训练基地,并用于滑翔和机动飞行的娱乐活动。",
+              "数据来源": "military_supply_depot_251217/Schaffen_Air_Base"
+            }
+          }
+        ]
+      },
+      {
+        "name": "比利时武装部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "5a773829d44190362a1cea22602ba524",
+            "Name": "比利时武装部队",
+            "ServiceBranch": "空军",
+            "Country": "比利时",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Schaffen_Air_Base"
+            }
+          }
+        ]
+      },
+      {
+        "name": "比利时空军部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "f1067c92cf648db2c0a4b6dcb1823225",
+            "Name": "比利时空军部队",
+            "ServiceBranch": "空军",
+            "Country": "比利时",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Schaffen_Air_Base"
+            }
+          }
+        ]
+      },
+      {
+        "name": "特种作战部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "abec5f6246c956ae9d5592279b40b86c",
+            "Name": "特种作战部队",
+            "ServiceBranch": "特种作战",
+            "Country": "比利时",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Schaffen_Air_Base"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "沙芬空军基地",
+        "predicate": "驻扎",
+        "object": "比利时空军部队"
+      },
+      {
+        "subject": "沙芬空军基地",
+        "predicate": "驻扎",
+        "object": "特种作战部队"
+      },
+      {
+        "subject": "比利时武装部队",
+        "predicate": "运营",
+        "object": "沙芬空军基地"
+      }
+    ]
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "dealStatus": 1,
+  "task_id": "715987e3-1f70-4adf-b58d-da8c7bec6dd9",
+  "text_id": "Blackburn_Perth_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "R.B.3A 珀斯",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "a1e00c97e0a1a1d79aa123b5597c9c31",
+            "Name": "R.B.3A 珀斯",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "英国",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "水上飞机",
+              "制造商": "布莱克本飞机制造公司(Blackburn Aeroplane and Motor Company)",
+              "设计师": "约翰道格拉斯伦尼(John Douglas Rennie)",
+              "主要使用者": "英国皇家空军(Royal Air Force)",
+              "生产数量": "4架",
+              "制造时间": "1933-1934年",
+              "服役开始时间": "1934年",
+              "首飞日期": "1933年10月11日",
+              "退役时间": "1938年",
+              "数据来源": "weapon_other_wiki_20251214/Blackburn_Perth_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "布莱克本飞机制造公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "78160ac9ff542640bfcceac27172e78a",
+            "Name": "布莱克本飞机制造公司",
+            "Country": "英国",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "R.B.3A 珀斯",
+            "MajorCustomers": "英国皇家空军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Blackburn_Perth_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国皇家空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "14c3bd6e26636e895778d484bc50f10c",
+            "Name": "英国皇家空军",
+            "ServiceBranch": "空军",
+            "Country": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Blackburn_Perth_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "10c8303123cf2c5c5ba4cef86afefb68",
+            "Name": "英国",
+            "Code": "GBR",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Blackburn_Perth_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "R.B.3A 珀斯",
+        "predicate": "制造",
+        "object": "布莱克本飞机制造公司"
+      },
+      {
+        "subject": "R.B.3A 珀斯",
+        "predicate": "使用",
+        "object": "英国皇家空军"
+      },
+      {
+        "subject": "布莱克本飞机制造公司",
+        "predicate": "隶属",
+        "object": "英国"
+      },
+      {
+        "subject": "英国皇家空军",
+        "predicate": "隶属",
+        "object": "英国"
+      }
+    ]
+  },
+  "error_msg": ""
+}

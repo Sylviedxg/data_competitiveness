@@ -1,0 +1,106 @@
+{
+  "dealStatus": 1,
+  "task_id": "a1c61d7c-c7d6-4d47-af88-becf4651e82b",
+  "text_id": "Curtiss_GS_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "柯蒂斯GS",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "9d678d7a95ba5868bdc62f00c677ca50",
+            "Name": "柯蒂斯GS",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "浮筒飞机(用于海上或湖泊等水域的侦察用途)",
+              "国籍": "美国",
+              "制造商": "柯蒂斯飞机与发动机公司(Curtiss Aeroplane and Motor Company)",
+              "主要使用者": "美国海军(United States Navy)",
+              "生产数量": "共制造了6架",
+              "首次亮相": "1918年",
+              "首飞时间": "1918年",
+              "设计背景": "柯蒂斯GS系列飞机是由柯蒂斯飞机与发动机公司为美国海军设计和制造的侦察机。1917年,美国海军向该公司订购了5架此类飞机,这些飞机被命名为GS;其名称来源于法国制造的100马力(75千瓦)Gnome旋转发动机(该发动机为这些飞机提供了动力)",
+              "结构": "这是一款双翼飞机(biplane),机身中部装有浮筒,下翼两端各有一个稳定浮筒",
+              "后续改进": "海军还额外订购了一架三翼版本(triplane),被命名为GS1;而最初生产的双翼机型则被事后重新命名为GS2",
+              "相关记录": "GS1: 仅制造了1架三翼侦察浮筒飞机。GS2: 制造了5架双翼侦察浮筒飞机",
+              "使用情况": "这些飞机主要由美国海军部署和使用",
+              "备注": "关于GS2型飞机的后续情况,已知的信息非常有限;其中GS1飞机于1918年4月1日在一次着陆事故中损毁",
+              "数据来源": "aircraft_weapon_wiki_20251212/Curtiss_GS_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "fdfeea70627a34570884edf70a25757c",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Curtiss_GS_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "柯蒂斯飞机与发动机公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "675916ddf14e834ccaaa13d5f2ed6056",
+            "Name": "柯蒂斯飞机与发动机公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "飞机与发动机制造",
+            "KeyProducts": "柯蒂斯GS系列飞机",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Curtiss_GS_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "柯蒂斯GS",
+        "predicate": "制造",
+        "object": "柯蒂斯飞机与发动机公司"
+      },
+      {
+        "subject": "柯蒂斯GS",
+        "predicate": "驻扎",
+        "object": "美国海军"
+      },
+      {
+        "subject": "美国海军",
+        "predicate": "使用",
+        "object": "柯蒂斯GS"
+      }
+    ]
+  }
+}

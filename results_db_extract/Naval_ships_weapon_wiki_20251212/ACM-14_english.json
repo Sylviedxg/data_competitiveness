@@ -1,0 +1,134 @@
+{
+  "dealStatus": 1,
+  "task_id": "b4da0f1e-ca11-4811-b8f7-f551b3e6a26f",
+  "text_id": "ACM-14_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Monadnock",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "81a8866f101354dc3dffbc284a4367af",
+            "Name": "Monadnock",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "189英尺(58米)",
+            "width": "37英尺(11米)",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "建造商": "Marietta Manufacturing Company",
+              "所属国家": "美国",
+              "舰级": "ACM11级",
+              "排水量": "910长吨(轻型舰艇)",
+              "吃水深度": "12英尺(3.7米)",
+              "航速": "12节(约22公里/小时)",
+              "船员编制": "125人",
+              "原名": "USAMP Major Samuel Ringgold(编号MP 11)",
+              "军用编号": "MMA14",
+              "退役时间": "1960年7月1日",
+              "服役时间": "1942年12月",
+              "转隶时间": "1951年3月",
+              "重新命名时间": "1955年5月1日",
+              "最终名称": "Monadnock",
+              "最终命运": "2004年7月23日在航行中失踪",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/ACM-14_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Marietta Manufacturing Company",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "0b5a0dab609264164ec1010823e2f29b",
+            "Name": "Marietta Manufacturing Company",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "舰船建造",
+            "KeyProducts": "ACM11级扫雷舰",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/ACM-14_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Samuel Ringgold",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "dfff84dbbecf751c6ba9d48d98adfe65",
+            "Name": "Samuel Ringgold",
+            "FullName": "Samuel Ringgold",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "美国",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "被誉为现代火炮之父，在美墨战争中阵亡",
+            "ExtendInfo": {
+              "出生年份": "1796",
+              "死亡年份": "1846",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/ACM-14_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Marietta Manufacturing Company",
+        "predicate": "制造",
+        "object": "Monadnock"
+      },
+      {
+        "subject": "Monadnock",
+        "predicate": "隶属",
+        "object": "美国陆军"
+      },
+      {
+        "subject": "Monadnock",
+        "predicate": "隶属",
+        "object": "美国海军"
+      },
+      {
+        "subject": "Samuel Ringgold",
+        "predicate": "命名来源",
+        "object": "Monadnock"
+      }
+    ]
+  }
+}

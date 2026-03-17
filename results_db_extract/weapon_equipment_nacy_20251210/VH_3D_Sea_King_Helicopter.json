@@ -1,0 +1,110 @@
+{
+  "dealStatus": 1,
+  "task_id": "a15eda66-fb5a-458b-ba35-664ba38f1011",
+  "text_id": "VH_3D_Sea_King_Helicopter",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "VH3D海王直升机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "3a4a2743ba3e411f90e1a469c2cc90a9",
+            "Name": "VH3D海王直升机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "非武器",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属军种": "海军陆战队",
+              "国家": "美国",
+              "服役时间": "1974年12月",
+              "制造商": "西科斯基飞机公司",
+              "所属公司": "联合技术公司",
+              "总部所在城市": "康涅狄格州斯特拉特福德市",
+              "动力系统": "两台通用电气T58GE400B涡轮轴发动机",
+              "长度": "73英尺(21.9米)",
+              "机身长度": "54英尺9英寸(16.5米)",
+              "高度": "17英尺(5.1米)",
+              "空重": "15,200磅(6,895公斤)",
+              "最大起飞重量": "21,500磅(9,752公斤)",
+              "乘员人数": "四人",
+              "主要特点": "能够在白天或夜间任何天气条件下执行任务;配备自主导航系统(GPS)防碰撞系统(TCAS)以及保障机组人员生存能力的装置;不携带任何武器;配备多种安全与非安全的通信系统;具有抗电磁脉冲(EMP)防护功能",
+              "数据来源": "weapon_equipment_nacy_20251210/VH_3D_Sea_King_Helicopter"
+            }
+          }
+        ]
+      },
+      {
+        "name": "西科斯基飞机公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "4f820f423f3e0178c40a3d42b933a0f5",
+            "Name": "西科斯基飞机公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "直升机制造",
+            "KeyProducts": "VH3D海王直升机",
+            "MajorCustomers": "美国海军陆战队直升机中队(HMX1)",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_equipment_nacy_20251210/VH_3D_Sea_King_Helicopter"
+            }
+          }
+        ]
+      },
+      {
+        "name": "联合技术公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "ca7502a1cb49f4a0cf66357e6881465d",
+            "Name": "联合技术公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "航空航天与国防产品",
+            "KeyProducts": "西科斯基飞机公司",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_equipment_nacy_20251210/VH_3D_Sea_King_Helicopter"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "VH3D海王直升机",
+        "predicate": "制造",
+        "object": "西科斯基飞机公司"
+      },
+      {
+        "subject": "西科斯基飞机公司",
+        "predicate": "隶属",
+        "object": "联合技术公司"
+      },
+      {
+        "subject": "总统专机项目公共事务部门",
+        "predicate": "隶属",
+        "object": "海军航空系统司令部"
+      }
+    ]
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "dealStatus": 1,
+  "task_id": "33e6b149-96b7-4127-85b7-71ec2248ff68",
+  "text_id": "Camp_Marlboro",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "马尔堡营",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "f2081e7b87e2fa08b94e6c60a8704e5a",
+            "Name": "马尔堡营",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "美军在萨德尔城(Sadr City)及巴格达地区的军事与维和任务",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "伊拉克境内",
+              "建造年份": "2003年",
+              "服务状态": "2003年至2009年",
+              "所属单位": "伊拉克国防部(Ministry of Defence (Iraq))",
+              "运营者": "美国陆军(United States Army)和美国海军陆战队(United States Marine Corps)",
+              "名称来源": "该营地原址上曾有一家香烟工厂，这家工厂由萨达姆侯赛因的堂兄弟经营",
+              "数据来源": "military_supply_depot_251217/Camp_Marlboro"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "1526dd4d3cba5d02093c012e03289708",
+            "Name": "美国陆军",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Camp_Marlboro"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军陆战队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "475df159bd24c5dcfe7ecb4fde1c40e7",
+            "Name": "美国海军陆战队",
+            "ServiceBranch": "海军陆战队",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Camp_Marlboro"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "马尔堡营",
+        "predicate": "隶属",
+        "object": "伊拉克国防部"
+      },
+      {
+        "subject": "马尔堡营",
+        "predicate": "驻扎",
+        "object": "萨德尔城"
+      },
+      {
+        "subject": "美国陆军",
+        "predicate": "驻扎",
+        "object": "马尔堡营"
+      },
+      {
+        "subject": "美国海军陆战队",
+        "predicate": "驻扎",
+        "object": "马尔堡营"
+      }
+    ]
+  }
+}

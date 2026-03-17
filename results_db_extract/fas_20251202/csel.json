@@ -1,0 +1,95 @@
+{
+  "dealStatus": 1,
+  "task_id": "71380854-0be8-4267-96c3-378059d09c7d",
+  "text_id": "csel",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "战斗幸存者/逃逸者定位系统",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "724f65df69aaf956decdcd092afc1da9",
+            "Name": "战斗幸存者/逃逸者定位系统",
+            "Model": "CSEL",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "csel.gif",
+            "ExtendInfo": {
+              "描述": "由三个部分组成:地面控制中心(OTH)地面设备以及用户终端",
+              "支持频段": "UHF 或 VHF",
+              "功能": "双向语音通信",
+              "支持模式": "双频(Y-Code)模式",
+              "定位服务": "GPS 精确定位服务(PPS)",
+              "通信加密技术": "独特的通信与消息加密技术",
+              "电池续航时间": "21 天",
+              "安全模块": "选择性可用性防欺骗模块(SAASM)",
+              "量产计划": "不会延迟 CSEL 无线电设备的量产计划",
+              "数据来源": "fas_20251202/csel"
+            }
+          }
+        ]
+      },
+      {
+        "name": "GPS",
+        "type": "导航系统",
+        "attributes": [
+          {
+            "ID": "0cedfa3cb9f792935cecf9223ae7c128",
+            "Name": "GPS",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "AidType": "",
+            "Frequency": "",
+            "Channel": "",
+            "Range": "",
+            "Modulation": "",
+            "Azimuth": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "基于太空的无线电定位系统",
+              "组成": "24 颗轨道卫星",
+              "功能": "为全球军事及民用用户提供导航与时间信息",
+              "配套系统": "全球性的卫星控制网络及相应的 GPS 接收装置",
+              "数据处理": "接收卫星信号并将其转换为精确的位置数据",
+              "数据来源": "fas_20251202/csel"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "战斗幸存者/逃逸者定位系统",
+        "predicate": "使用",
+        "object": "GPS"
+      }
+    ]
+  }
+}

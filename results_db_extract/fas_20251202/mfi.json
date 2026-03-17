@@ -1,0 +1,200 @@
+{
+  "dealStatus": 1,
+  "task_id": "279fbb9f-4081-433c-9a08-d00b9d24fe8f",
+  "text_id": "mfi",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "米格-35",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "b592a33f03d52c926563b09d845ae13f",
+            "Name": "米格-35",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造国家": "俄罗斯",
+              "制造商": "米格公司(MiGMAPO)",
+              "长度": "19米(62英尺4英寸)",
+              "翼展": "15米(49英尺3英寸)",
+              "高度": "6米(19英尺8英寸)",
+              "发动机": "两台Lyulka AL-41F推力矢量涡扇发动机(单台推力39,340磅)",
+              "机组人员": "1人",
+              "首飞时间": "约1999年",
+              "服役时间": "待定",
+              "其他特点": "采用碳纤维和聚合物复合材料制造;雷达吸波涂层;电子扫描式雷达系统",
+              "数据来源": "fas_20251202/mfi"
+            }
+          }
+        ]
+      },
+      {
+        "name": "米格公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a89ec317e073e09b30037475000ac2d0",
+            "Name": "米格公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "战斗机研发与制造",
+            "KeyProducts": "米格-35",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/mfi"
+            }
+          }
+        ]
+      },
+      {
+        "name": "俄罗斯",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "393f9ddcdbe3d601937c52caff5bc7f0",
+            "Name": "俄罗斯",
+            "Code": "RU",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/mfi"
+            }
+          }
+        ]
+      },
+      {
+        "name": "F-22猛禽战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "61830dae30266686fb182676a3df5610",
+            "Name": "F-22猛禽战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造国家": "美国",
+              "数据来源": "fas_20251202/mfi"
+            }
+          }
+        ]
+      },
+      {
+        "name": "EFA-2000台风",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "327f72ca9999a813c6d8eab19bf948b9",
+            "Name": "EFA-2000台风",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造国家": "欧洲",
+              "数据来源": "fas_20251202/mfi"
+            }
+          }
+        ]
+      },
+      {
+        "name": "阿列克谢格雷奇金",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "2b23161610303591c18df62e97dadc5c",
+            "Name": "阿列克谢格雷奇金",
+            "FullName": "阿列克谢格雷奇金",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "俄罗斯",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "所著《米格-1.42:俄罗斯第五代多功能战斗机》",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/mfi"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "米格-35",
+        "predicate": "制造",
+        "object": "米格公司"
+      },
+      {
+        "subject": "米格公司",
+        "predicate": "位于",
+        "object": "俄罗斯"
+      },
+      {
+        "subject": "米格-35",
+        "predicate": "超越",
+        "object": "F-22猛禽战斗机"
+      },
+      {
+        "subject": "米格-35",
+        "predicate": "类似",
+        "object": "EFA-2000台风"
+      },
+      {
+        "subject": "阿列克谢格雷奇金",
+        "predicate": "撰写",
+        "object": "米格-1.42:俄罗斯第五代多功能战斗机"
+      }
+    ]
+  },
+  "error_msg": ""
+}

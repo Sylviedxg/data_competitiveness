@@ -1,0 +1,105 @@
+{
+  "dealStatus": 1,
+  "task_id": "2d6c4cf0-3d4c-4e73-b402-7c56ff677376",
+  "text_id": "m-180",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AGM180 LRSO导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "aff482b44ccfd31638627029eb6fd8a7",
+            "Name": "AGM180 LRSO导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "洛克希德马丁公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "别名": "YAGM180A",
+              "数据来源": "designation-systems_20251217/m-180"
+            }
+          }
+        ]
+      },
+      {
+        "name": "洛克希德马丁公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e420e3f8a2b22e8c43aa3209eb637c6c",
+            "Name": "洛克希德马丁公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "导弹研发",
+            "KeyProducts": "AGM180 LRSO导弹",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-180"
+            }
+          }
+        ]
+      },
+      {
+        "name": "雷神公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "0239060446892d9b04ecc872e799890c",
+            "Name": "雷神公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "AGM181导弹",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-180"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "ab6b1340c23c8b07cfc698f3e483fa80",
+            "Name": "美国空军",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-180"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "洛克希德马丁公司",
+        "predicate": "制造",
+        "object": "AGM180 LRSO导弹"
+      },
+      {
+        "subject": "美国空军",
+        "predicate": "使用",
+        "object": "AGM180 LRSO导弹"
+      },
+      {
+        "subject": "雷神公司",
+        "predicate": "制造",
+        "object": "AGM181导弹"
+      }
+    ]
+  }
+}

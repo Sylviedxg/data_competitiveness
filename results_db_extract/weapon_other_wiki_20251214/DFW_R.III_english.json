@@ -1,0 +1,114 @@
+{
+  "dealStatus": 1,
+  "task_id": "92432d0d-53a2-4ace-a7ef-9f0ad1250d07",
+  "text_id": "DFW_R.III_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "DFW R.III",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "17cb732f2811fe3addbc5e0490cf2b9a",
+            "Name": "DFW R.III",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属类别": "轰炸机",
+              "制造商": "DFW(德国飞机制造公司)",
+              "项目状态": "已取消",
+              "主要使用者": "德国陆军(Deutsches Heer)及德国空军",
+              "数据来源": "weapon_other_wiki_20251214/DFW_R.III_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "8d935ce16cac5d6e261edc599a5547d5",
+            "Name": "德国陆军",
+            "ServiceBranch": "陆军",
+            "Country": "德国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/DFW_R.III_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "dd678b943ea69959d5ab19584a631e95",
+            "Name": "德国空军",
+            "ServiceBranch": "空军",
+            "Country": "德国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/DFW_R.III_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国飞机制造公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "f7a205b9b0d83206acd1d38cde21f9a9",
+            "Name": "德国飞机制造公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "DFW R.III轰炸机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/DFW_R.III_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "DFW R.III",
+        "predicate": "制造",
+        "object": "德国飞机制造公司"
+      },
+      {
+        "subject": "DFW R.III",
+        "predicate": "使用",
+        "object": "德国陆军"
+      },
+      {
+        "subject": "DFW R.III",
+        "predicate": "使用",
+        "object": "德国空军"
+      }
+    ]
+  },
+  "error_msg": ""
+}

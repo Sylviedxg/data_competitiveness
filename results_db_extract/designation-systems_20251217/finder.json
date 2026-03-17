@@ -1,0 +1,166 @@
+{
+  "dealStatus": 1,
+  "task_id": "005185a1-27ae-404d-a60c-6b96998caf8b",
+  "text_id": "finder",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Finder微型无人机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "b607dfbbe53d00ea8b550f82fda52a69",
+            "Name": "Finder微型无人机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "2004年5月27日",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造国家": "美国",
+              "制造商": "美国海军研究实验室(NRL)",
+              "长度": "1.60米(5英尺3英寸)",
+              "重量": "26公斤(57磅)",
+              "速度": "70公里/小时(44英里/小时)",
+              "最大飞行高度": "4570米(15000英尺)",
+              "续航时间": "10小时",
+              "主要任务": "采集战场环境中的化学物质样本并进行分析,或监测化学设施遭受攻击后的污染情况",
+              "通信能力": "通过捕食者无人机的地面控制站(GCS, Ground Control Station)实现双向实时数据传输;最大作业距离可达93公里(50海里)",
+              "导航与控制": "基于GPS的自主导航系统,支持最长10小时的独立飞行任务",
+              "回收方式": "通过远程控制在常规跑道上降落",
+              "动力系统": "采用小型活塞发动机驱动推进式螺旋桨",
+              "传感器功能": "能够实时传输数据至地面,也可收集样本以供后续实验室分析",
+              "数据来源": "designation-systems_20251217/finder"
+            }
+          }
+        ]
+      },
+      {
+        "name": "RQMQ1捕食者(Predator)",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "dd70dd8c33f4002ae884b393e485d294",
+            "Name": "RQMQ1捕食者(Predator)",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "捕食者",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "2004年5月27日",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/finder"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军研究实验室(NRL)",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "296d013e230af54d395f598f7e378279",
+            "Name": "美国海军研究实验室(NRL)",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "研发军事技术",
+            "KeyProducts": "Finder微型无人机",
+            "MajorCustomers": "美国国防部",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/finder"
+            }
+          }
+        ]
+      },
+      {
+        "name": "国防威胁减少局(DTRA)",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "52cc31b91a8fef4a7cb18851e960dfb3",
+            "Name": "国防威胁减少局(DTRA)",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "资助国防技术项目",
+            "KeyProducts": "资助Finder微型无人机项目",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/finder"
+            }
+          }
+        ]
+      },
+      {
+        "name": "化学战评估系统(CCAS)",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "db2c876f54a0d462528ba0a592c79741",
+            "Name": "化学战评估系统(CCAS)",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "主要任务": "评估化学战威胁",
+              "更新日期": "2004年5月27日",
+              "数据来源": "designation-systems_20251217/finder"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Finder微型无人机",
+        "predicate": "使用",
+        "object": "RQMQ1捕食者(Predator)"
+      },
+      {
+        "subject": "Finder微型无人机",
+        "predicate": "制造",
+        "object": "美国海军研究实验室(NRL)"
+      },
+      {
+        "subject": "Finder微型无人机",
+        "predicate": "隶属",
+        "object": "化学战评估系统(CCAS)"
+      },
+      {
+        "subject": "化学战评估系统(CCAS)",
+        "predicate": "资助",
+        "object": "国防威胁减少局(DTRA)"
+      }
+    ]
+  }
+}

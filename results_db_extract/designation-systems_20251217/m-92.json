@@ -1,0 +1,71 @@
+{
+  "dealStatus": 1,
+  "task_id": "07f64c93-3d6a-4d51-8482-9aa660d565af",
+  "text_id": "m-92",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "FIM92Stinger导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "fa6dbd91af48616527044c2e446ad607",
+            "Name": "FIM92Stinger导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "雷神公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "研发时间": "1967年",
+              "原名称": "Redeye II",
+              "发射方式": "肩扛式发射器发射",
+              "作战流程": "锁定目标后需启动导弹，耗时约6秒（包括红外寻的器的冷却陀螺仪的加速以及电子系统的激活）",
+              "制导机制": "红外寻的器锁定目标后，向操作员发出提示信号，随后可立即扣动扳机",
+              "推进系统": "导弹首先依靠助推发动机脱离发射器，随后前部控制翼和尾部固定翼展开；在达到安全距离后，两级固体燃料主发动机点火，使其加速至2.2马赫（某些飞行轨迹下最高可达2.6马赫）",
+              "自毁机制": "若未击中目标，导弹会在17秒后自动自毁",
+              "数据来源": "designation-systems_20251217/m-92"
+            }
+          }
+        ]
+      },
+      {
+        "name": "雷神公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "9f9ae88dedd7761fe1f99c86d842aca3",
+            "Name": "雷神公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "导弹研发与制造",
+            "KeyProducts": "FIM92Stinger导弹",
+            "MajorCustomers": "西方国家",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-92"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "雷神公司",
+        "predicate": "制造",
+        "object": "FIM92Stinger导弹"
+      },
+      {
+        "subject": "FIM92Stinger导弹",
+        "predicate": "替代",
+        "object": "FIM43Redeye导弹"
+      }
+    ]
+  }
+}

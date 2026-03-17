@@ -1,0 +1,174 @@
+{
+  "dealStatus": 1,
+  "task_id": "1e897f41-3208-454c-881f-b4c0323c2a26",
+  "text_id": "Proto_2_aircraft_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Proto 2",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "8d76ab51932aebacc3071599b26742c0",
+            "Name": "Proto 2",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "教练机",
+              "制造商": "Astra飞机制造公司(Fabrica de Avioane Astra)",
+              "设计师": "Tefan Protopopescu",
+              "主要使用者": "罗马尼亚空军(Romanian Air Force)",
+              "生产数量": "25架",
+              "首飞时间": "1924年",
+              "退役时间": "1930年",
+              "长度": "7米(23英尺0英寸)",
+              "翼展": "9.6米(31英尺6英寸)",
+              "高度": "2.9米(9英尺6英寸)",
+              "翼面积": "28.86平方米(310.6平方英尺)",
+              "空重": "730千克(1,609磅)",
+              "总重": "1,140千克(2,513磅)",
+              "动力系统": "一台HispanoSuiza 8型水冷V8发动机(输出功率130千瓦/180马力)",
+              "螺旋桨": "双叶木质螺旋桨",
+              "最大速度": "174公里/小时(108英里/小时,94节)",
+              "失速速度": "79公里/小时(49英里/小时,43节)",
+              "升限": "5,000米(16,000英尺)",
+              "爬升到3,000米的高度所需时间": "22分钟",
+              "数据来源": "aircraft_weapon_wiki_20251212/Proto_2_aircraft_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Astra飞机制造公司(Fabrica de Avioane Astra)",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "b4e7cadb900a76aeea8ba934bab05885",
+            "Name": "Astra飞机制造公司(Fabrica de Avioane Astra)",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "Proto 2",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Astra飞机制造公司(Fabrica de Avioane Astra)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Proto_2_aircraft_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "罗马尼亚空军(Romanian Air Force)",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "9c1bed523c6879ff219d6917e42a1f3a",
+            "Name": "罗马尼亚空军(Romanian Air Force)",
+            "ServiceBranch": "空军",
+            "Country": "罗马尼亚",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Proto_2_aircraft_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "罗马尼亚陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "32c1703309deef8bbcc3d97f07f5edcf",
+            "Name": "罗马尼亚陆军",
+            "ServiceBranch": "陆军",
+            "Country": "罗马尼亚",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Proto_2_aircraft_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "特库奇(Tecuci)",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "7a65ad52ebc4612c8420660d7e636db8",
+            "Name": "特库奇(Tecuci)",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "特库奇(Tecuci)",
+              "描述": "军事飞行学校所在地",
+              "数据来源": "aircraft_weapon_wiki_20251212/Proto_2_aircraft_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Proto 2",
+        "predicate": "制造",
+        "object": "Astra飞机制造公司(Fabrica de Avioane Astra)"
+      },
+      {
+        "subject": "Proto 2",
+        "predicate": "驻扎",
+        "object": "特库奇(Tecuci)"
+      },
+      {
+        "subject": "Proto 2",
+        "predicate": "交付",
+        "object": "罗马尼亚陆军"
+      },
+      {
+        "subject": "罗马尼亚陆军",
+        "predicate": "驻扎",
+        "object": "特库奇(Tecuci)"
+      },
+      {
+        "subject": "Proto 2",
+        "predicate": "使用",
+        "object": "罗马尼亚空军(Romanian Air Force)"
+      }
+    ]
+  }
+}

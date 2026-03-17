@@ -1,0 +1,173 @@
+{
+  "dealStatus": 1,
+  "task_id": "551d9746-0bac-45f0-8ae4-3d1d193201f6",
+  "text_id": "AGM-78_Standard_ARM_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AGM78 Standard ARM",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "9a36a742fa93b81ed436e2c9cfe36686",
+            "Name": "AGM78 Standard ARM",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "通用动力公司(General Dynamics)",
+            "length": "4.57米(15英尺)",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "服役时间": "1968-1988年",
+              "设计时间": "1967年",
+              "生产数量": "约3,000枚",
+              "质量": "620公斤(1,370磅)",
+              "直径": "34.3厘米(13.5英寸)",
+              "翼展": "108厘米(42.5英寸)",
+              "弹头重量": "97公斤(215磅,爆炸/破片型)",
+              "推进系统": "Aerojet MK 27 MOD 4双推力固体燃料火箭发动机",
+              "作战范围": "90公里(56英里)",
+              "最大速度": "马赫1.8",
+              "制导方式": "被动雷达制导(Passive radar homing)",
+              "发射平台": "Grumman A6 Intruder, Republic F105 Thunderchief, McDonnell Douglas F4 Phantom II",
+              "特点": "被动雷达制导, 双推力固体燃料发动机, 大射程",
+              "后续改进": "AGM78A1(STARM Mod 0), AGM78B, AGM78C, AGM78D",
+              "退役与替代": "被AGM88 HARM导弹取代",
+              "使用背景": "越南战争(Vietnam War)",
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/AGM-78_Standard_ARM_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "通用动力公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "7937ed67e76a704bad51429a7112d399",
+            "Name": "通用动力公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "研制导弹",
+            "KeyProducts": "AGM78 Standard ARM",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/AGM-78_Standard_ARM_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AGM45 Shrike",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "1d4345ecdac3540249ba74612652ad75",
+            "Name": "AGM45 Shrike",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "弹头威力": "较小",
+              "射程": "有限",
+              "制导系统性能": "不佳",
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/AGM-78_Standard_ARM_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AGM88 HARM",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "022ff5319ad63f2c8ef6b776f4c33397",
+            "Name": "AGM88 HARM",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "替代": "AGM78 Standard ARM",
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/AGM-78_Standard_ARM_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "RIM66 Standard",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "b5fd67cf8a28d378426b99122ecc48b5",
+            "Name": "RIM66 Standard",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "改进": "用于制造AGM78 Standard ARM",
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/AGM-78_Standard_ARM_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AGM78 Standard ARM",
+        "predicate": "制造",
+        "object": "通用动力公司"
+      },
+      {
+        "subject": "AGM78 Standard ARM",
+        "predicate": "基于",
+        "object": "RIM66 Standard"
+      },
+      {
+        "subject": "AGM78 Standard ARM",
+        "predicate": "替代",
+        "object": "AGM45 Shrike"
+      },
+      {
+        "subject": "AGM78 Standard ARM",
+        "predicate": "替代",
+        "object": "AGM88 HARM"
+      },
+      {
+        "subject": "AGM78 Standard ARM",
+        "predicate": "使用",
+        "object": "Grumman A6 Intruder"
+      },
+      {
+        "subject": "AGM78 Standard ARM",
+        "predicate": "使用",
+        "object": "Republic F105 Thunderchief"
+      },
+      {
+        "subject": "AGM78 Standard ARM",
+        "predicate": "使用",
+        "object": "McDonnell Douglas F4 Phantom II"
+      }
+    ]
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "dealStatus": 1,
+  "task_id": "c69f22fa-96aa-4301-b93e-7d69f44b51dd",
+  "text_id": "ISU-122_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ISU122",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "a2c0ef53aa39b47ee0252e0d5abef4f5",
+            "Name": "ISU122",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "苏联",
+            "manufacturer": "",
+            "length": "9.85米",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "质量": "45.5吨(或50.2短吨/44.8长吨)",
+              "宽度": "3.07米",
+              "高度": "2.48米",
+              "乘员人数": "4至5人",
+              "装甲厚度": "正面:90毫米, 炮盾:120毫米, 侧面:90毫米",
+              "主要武器": "A19S型:122毫米火炮(配备30发弹药), D25S型:122毫米火炮(用于ISU122S型号)",
+              "辅助武器": "12.7毫米DShK机枪(配备250发弹药)",
+              "发动机": "12缸四冲程柴油发动机(V2IS型号),功率为520马力(382千瓦)",
+              "悬挂系统": "扭杆悬挂",
+              "作战范围": "公路行驶:220公里, 越野行驶:80公里",
+              "最大速度": "37公里/小时",
+              "背景与用途": "ISU122是一种自走炮,属于苏联的IS坦克系列,在第二次世界大战期间主要用于反坦克作战",
+              "生产情况": "ISU122及ISU122S的总产量分别为1,735辆和675辆",
+              "备注": "A19S火炮采用手动活塞式后膛结构,导致射速降至每分钟1.5发;D25S火炮通过改进后膛设计实现了半自动射击功能",
+              "现存情况": "这辆坦克现保存在塞瓦斯托波尔萨普恩山(Sapun Mountain)的军事博物馆中",
+              "构造与设计": "ISU122与ISU152的总体结构相同,主要区别在于火炮的安装方式、瞄准系统及弹药储存方式",
+              "部队编制": "使用ISU122的部队编制与ISU152相同",
+              "作战历史": "ISU122被用作强大的突击炮、自行榴弹炮以及远程反坦克武器",
+              "数据来源": "Artillery_weapon_wiki_20251211/ISU-122_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ISU122S",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "c68363fd9af4f73f37742bc5ab08868e",
+            "Name": "ISU122S",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "苏联",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "主要武器": "D25S火炮",
+              "辅助武器": "12.7毫米DShK机枪(配备250发弹药)",
+              "备注": "ISU122S的炮盾更轻便,装甲厚度不变,但射击精度更高",
+              "数据来源": "Artillery_weapon_wiki_20251211/ISU-122_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "基洛夫工厂",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "bb2a69227382d868fd431a673bd683eb",
+            "Name": "基洛夫工厂",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "军事装备制造",
+            "KeyProducts": "ISU122",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "苏联",
+              "数据来源": "Artillery_weapon_wiki_20251211/ISU-122_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "塞瓦斯托波尔萨普恩山军事博物馆",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "d311c16d31e8aceba62c3699624f3117",
+            "Name": "塞瓦斯托波尔萨普恩山军事博物馆",
+            "Location": "塞瓦斯托波尔萨普恩山",
+            "Description": "保存有ISU122坦克",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Artillery_weapon_wiki_20251211/ISU-122_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波兰人民共和国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "b36c3f97f18e9450ba94dff51c1b86dd",
+            "Name": "波兰人民共和国",
+            "Code": "波兰",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "Artillery_weapon_wiki_20251211/ISU-122_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ISU122",
+        "predicate": "制造",
+        "object": "基洛夫工厂"
+      },
+      {
+        "subject": "ISU122",
+        "predicate": "位于",
+        "object": "塞瓦斯托波尔萨普恩山军事博物馆"
+      },
+      {
+        "subject": "ISU122S",
+        "predicate": "制造",
+        "object": "基洛夫工厂"
+      },
+      {
+        "subject": "ISU122S",
+        "predicate": "位于",
+        "object": "塞瓦斯托波尔萨普恩山军事博物馆"
+      }
+    ]
+  }
+}

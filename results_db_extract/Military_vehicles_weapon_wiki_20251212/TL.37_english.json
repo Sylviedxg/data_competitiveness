@@ -1,0 +1,139 @@
+{
+  "dealStatus": 1,
+  "task_id": "30d8a19a-e356-4435-8bb4-368e82f06e38",
+  "text_id": "TL.37_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "TL.37",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "fd5f7f523639d749c4d91c0b706ea761",
+            "Name": "TL.37",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "意大利王国",
+            "manufacturer": "SPA汽车公司",
+            "length": "4.13米",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "质量": "3,560公斤",
+              "宽度": "1.83米",
+              "高度": "2.18米",
+              "司机及乘员人数": "4人",
+              "发动机": "四缸发动机,排量为4,053立方厘米,最大功率为52马力(在2,000转/分钟时)",
+              "载荷能力": "1,530公斤",
+              "变速箱": "4速前进1速倒车",
+              "悬挂系统": "四轮驱动(4x4)",
+              "最小离地间隙": "345毫米",
+              "行驶里程": "约170公里",
+              "最高时速": "38公里/小时",
+              "用途": "主要用于第二次世界大战期间的火炮运输",
+              "其他版本": "TL.37 Libia, TL.37 Sahariana, TL.37 Coloniale, TL.37 Pontiere, AS.37, Autocannone da 7527 su FIAT SPA T.L.37, S.37 Auroprotetto",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/TL.37_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SPA汽车公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "4f73977de1429ac5968af4e42f069c38",
+            "Name": "SPA汽车公司",
+            "Country": "意大利王国",
+            "FoundedYear": "",
+            "BusinessScope": "汽车制造",
+            "KeyProducts": "TL.37军用牵引车",
+            "MajorCustomers": "意大利军队",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/TL.37_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "菲亚特集团",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e3777b4b19e8a1414bd9321a88a60e62",
+            "Name": "菲亚特集团",
+            "Country": "意大利王国",
+            "FoundedYear": "",
+            "BusinessScope": "汽车制造",
+            "KeyProducts": "SPA汽车公司",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/TL.37_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "意大利军队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "5d71103f5e56e5e7a4bec311161bba82",
+            "Name": "意大利军队",
+            "ServiceBranch": "陆军",
+            "Country": "意大利王国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/TL.37_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "意大利王国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "d8e24507eabb52d82c19ae3c8104269a",
+            "Name": "意大利王国",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "SPA汽车公司, 菲亚特集团",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/TL.37_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "TL.37",
+        "predicate": "制造",
+        "object": "SPA汽车公司"
+      },
+      {
+        "subject": "SPA汽车公司",
+        "predicate": "隶属",
+        "object": "菲亚特集团"
+      },
+      {
+        "subject": "TL.37",
+        "predicate": "使用",
+        "object": "意大利军队"
+      },
+      {
+        "subject": "TL.37",
+        "predicate": "隶属",
+        "object": "意大利王国"
+      }
+    ]
+  }
+}

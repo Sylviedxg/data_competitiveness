@@ -1,0 +1,79 @@
+{
+  "dealStatus": 1,
+  "task_id": "4aa7e60a-76a0-4c4a-8c58-66fa0efb76f0",
+  "text_id": "Moscow_Air_Force_Station",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "莫斯科空军基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "fd0028b3e1eb5bb8b41ed17289c252f5",
+            "Name": "莫斯科空军基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "缅因州",
+              "管理方": "美国空军(United States Air Force)",
+              "状态": "目前处于冷存储状态(即设备已被停用,仅进行最低限度的维护)",
+              "类型": "空军基地",
+              "数据来源": "military_supply_depot_251217/Moscow_Air_Force_Station"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国空军雷达站",
+        "type": "雷达站",
+        "attributes": [
+          {
+            "ID": "924b07391afd95a2a4802d2b7af2305c",
+            "Name": "美国空军雷达站",
+            "Location": "缅因州萨默塞特县",
+            "Operator": "美国空军物资司令部(Air Force Materiel Command, AFMC)",
+            "Description": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "状态": "目前处于冷存储状态(即设备已被停用,仅进行最低限度的维护)",
+              "数据来源": "military_supply_depot_251217/Moscow_Air_Force_Station"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "美国空军雷达站",
+        "predicate": "位于",
+        "object": "莫斯科空军基地"
+      },
+      {
+        "subject": "美国空军雷达站",
+        "predicate": "隶属",
+        "object": "美国空军物资司令部(Air Force Materiel Command, AFMC)"
+      }
+    ]
+  }
+}

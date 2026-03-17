@@ -1,0 +1,129 @@
+{
+  "dealStatus": 1,
+  "task_id": "9c85667b-e4ab-4acf-9026-dc5314d5de94",
+  "text_id": "karte056_ANFPQ4",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANFPQ4雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "5e7e32a1093e837219f935e0e953a14c",
+            "Name": "ANFPQ4雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "C波段(IEEE命名)或G波段(NATO命名)",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "16英尺",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "logosRCAlogo.png",
+            "ExtendInfo": {
+              "频率": "54005900 MHz(C波段)",
+              "脉冲重复频率(PRF)": "142 Hz285 Hz 或 855 Hz",
+              "脉冲宽度(PW)": "1.7 s1.0 s 或 0.25 s",
+              "峰值功率(Peak Power)": "3 MW",
+              "探测范围(Instrumented Range)": "1000海里(约1852公里)",
+              "天线增益": "46.9 dB",
+              "信号传输方式": "四路单脉冲馈电系统(quadruple monopulse feed)",
+              "发射机配置": "高功率的速调管(klystron)",
+              "工作频段": "C波段(IEEE命名)或G波段(NATO命名)",
+              "雷达类型": "用于仪器测量与目标跟踪的雷达系统",
+              "数据来源": "radartutorial/karte056_ANFPQ4"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军舰艇(USAS American Mariner)",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "8a5997c071a74c9c0b563bbebbba04f4",
+            "Name": "美国海军舰艇(USAS American Mariner)",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "logosRCAlogo.png",
+            "ExtendInfo": {
+              "搭载平台": "ANFPQ4雷达",
+              "数据来源": "radartutorial/karte056_ANFPQ4"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "e6df8343c0c709d710c81c76fd8abf0c",
+            "Name": "Christian Wolff",
+            "FullName": "Christian Wolff",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte056_ANFPQ4"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "美国海军舰艇(USAS American Mariner)",
+        "predicate": "使用",
+        "object": "ANFPQ4雷达"
+      }
+    ]
+  }
+}

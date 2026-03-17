@@ -1,0 +1,114 @@
+{
+  "dealStatus": 1,
+  "task_id": "f50cc4f3-e114-43e2-ab1d-a39156b7af53",
+  "text_id": "korea",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "韩国龙山海军通信站",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "81e322f8e120b138349b70f7d8f92675",
+            "Name": "韩国龙山海军通信站",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "韩国首尔的龙山",
+              "描述": "负责处理韩国海军司令部的所有通信任务",
+              "数据来源": "data_navy_radio_20251215/korea"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ATCU-100A",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "f2e28008b3c5ffbed2faa7f7d43429a0",
+            "Name": "ATCU-100A",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "部署时间": "1968年1月",
+              "部署背景": "普韦布洛危机期间从美国海军通信站被部署至韩国首尔的龙山",
+              "数据来源": "data_navy_radio_20251215/korea"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AN/URT-19",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "0acbfd48ebebe93fb2430c4025210025",
+            "Name": "AN/URT-19",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "设备类型": "发射机",
+              "数据来源": "data_navy_radio_20251215/korea"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ATCU-100A",
+        "predicate": "驻扎",
+        "object": "韩国龙山海军通信站"
+      },
+      {
+        "subject": "AN/URT-19",
+        "predicate": "隶属",
+        "object": "ATCU-100A"
+      }
+    ]
+  },
+  "error_msg": ""
+}

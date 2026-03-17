@@ -1,0 +1,150 @@
+{
+  "dealStatus": 1,
+  "task_id": "66d48d6e-0ed3-446b-a09c-3e75d055a09e",
+  "text_id": "Spotted_Island_Air_Station",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "雷达站",
+        "type": "雷达站",
+        "attributes": [
+          {
+            "ID": "7963287cf1bd25daa72a117d99e67afa",
+            "Name": "雷达站",
+            "Location": "纽芬兰与拉布拉多省境内，距离格湾(CFB Goose Bay)以东约195英里(314公里)",
+            "Operator": "",
+            "Description": "属于美国通用监视雷达系统(General Surveillance Radar System)的一部分，主要用于填补加拿大纽芬兰与拉布拉多省的防空监控空白",
+            "image_url": "",
+            "ExtendInfo": {
+              "代码": "N27B",
+              "管理机构": "航空航天防御司令部(Aerospace Defense Command)",
+              "建造单位": "美国空军(United States Air Force)",
+              "装备时间": "1957年",
+              "现状": "停止运行",
+              "数据来源": "radar_wikipedia_20251210/Spotted_Island_Air_Station"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第922d飞机控制与预警中队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "002a647eaf8ec11be1995774fa4d410c",
+            "Name": "第922d飞机控制与预警中队",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radar_wikipedia_20251210/Spotted_Island_Air_Station"
+            }
+          }
+        ]
+      },
+      {
+        "name": "格湾防空区",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "7bd7140a74fd0b5000489cbc71024800",
+            "Name": "格湾防空区",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radar_wikipedia_20251210/Spotted_Island_Air_Station"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第4732d防空集团",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "225136e373e9745d10fc93a8e3ef6458",
+            "Name": "第4732d防空集团",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radar_wikipedia_20251210/Spotted_Island_Air_Station"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ANFPS14型搜索雷达设备",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "ff81cd0c850ab7075d604a5de58cfd0c",
+            "Name": "ANFPS14型搜索雷达设备",
+            "Model": "ANFPS14",
+            "Alias": "",
+            "Category": "搜索雷达",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radar_wikipedia_20251210/Spotted_Island_Air_Station"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "雷达站",
+        "predicate": "驻扎",
+        "object": "第922d飞机控制与预警中队"
+      },
+      {
+        "subject": "雷达站",
+        "predicate": "隶属",
+        "object": "航空航天防御司令部(Aerospace Defense Command)"
+      },
+      {
+        "subject": "雷达站",
+        "predicate": "隶属",
+        "object": "地面控制拦截(Ground-Controlled Interception, GCI)雷达网络"
+      },
+      {
+        "subject": "第922d飞机控制与预警中队",
+        "predicate": "隶属",
+        "object": "第4732d防空集团"
+      },
+      {
+        "subject": "格湾防空区",
+        "predicate": "指挥",
+        "object": "雷达站"
+      },
+      {
+        "subject": "第922d飞机控制与预警中队",
+        "predicate": "使用",
+        "object": "ANFPS14型搜索雷达设备"
+      }
+    ]
+  },
+  "error_msg": ""
+}

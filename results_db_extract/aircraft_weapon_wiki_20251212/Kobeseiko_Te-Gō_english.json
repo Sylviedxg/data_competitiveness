@@ -1,0 +1,165 @@
+{
+  "dealStatus": 1,
+  "task_id": "a557927f-97fa-496c-ab5a-b65e3b772762",
+  "text_id": "Kobeseiko_Te-Gō_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Kobeseiko TeG",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "003ec93d80ff636bb0e60c1a57c2860e",
+            "Name": "Kobeseiko TeG",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "联络/观测机",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "生产数量": "1架",
+              "首飞时间": "1942年",
+              "制造商": "神户制钢公司",
+              "设计者": "三木哲夫",
+              "所属国家": "大日本帝国",
+              "最大速度": "172公里/小时(107英里/小时)",
+              "航程": "375公里",
+              "实用升限": "4,500米",
+              "武器配置": "1挺7.7毫米; 可携带2枚60公斤炸弹(部分型号可携带深水炸弹)",
+              "机身结构": "机翼采用木质主梁和肋条结构,并覆盖有织物;前缘设有自动开缝装置;后缘装有大型襟翼;副翼同时具备襟翼功能(适用于极短距离起飞)",
+              "动力系统": "配备一台[Kobeseiko Argus As 10C]发动机(功率190千瓦/250马力)",
+              "机组人员": "2人",
+              "长度": "9.8米",
+              "翼展": "14.3米",
+              "高度": "3.1米",
+              "翼面积": "20平方米",
+              "空重": "950公斤",
+              "总重": "1,410公斤",
+              "动力装置": "1台[Kobeseiko Argus As 10C]发动机",
+              "备注": "该飞机是二战期间日本重要的短距起降侦察机之一,但由于技术缺陷及事故影响,最终未能大规模投入实战",
+              "数据来源": "aircraft_weapon_wiki_20251212/Kobeseiko_Te-Gō_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Kobeseiko Argus As 10C",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "a19326fb8820e4eb1529747a0a1ae445",
+            "Name": "Kobeseiko Argus As 10C",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功率": "190千瓦/250马力",
+              "数据来源": "aircraft_weapon_wiki_20251212/Kobeseiko_Te-Gō_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Fieseler Storch",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "a8f6b8a6d90d1fb98ca36deed9c4cd6d",
+            "Name": "Fieseler Storch",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "Kobeseiko TeG的设计灵感来源于此飞机",
+              "数据来源": "aircraft_weapon_wiki_20251212/Kobeseiko_Te-Gō_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Kayaba Ka1",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "5acc5252e370f4136af50b4457947200",
+            "Name": "Kayaba Ka1",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "由于Kobeseiko TeG事故,该旋翼机被选为正式服役机型",
+              "数据来源": "aircraft_weapon_wiki_20251212/Kobeseiko_Te-Gō_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Kobeseiko TeG",
+        "predicate": "设计灵感来源于",
+        "object": "Fieseler Storch"
+      },
+      {
+        "subject": "Kobeseiko TeG",
+        "predicate": "制造",
+        "object": "神户制钢公司"
+      },
+      {
+        "subject": "Kobeseiko TeG",
+        "predicate": "事故导致替代机型",
+        "object": "Kayaba Ka1"
+      },
+      {
+        "subject": "Kobeseiko TeG",
+        "predicate": "使用",
+        "object": "Kobeseiko Argus As 10C"
+      }
+    ]
+  }
+}

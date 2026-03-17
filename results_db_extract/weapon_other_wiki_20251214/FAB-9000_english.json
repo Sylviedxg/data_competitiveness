@@ -1,0 +1,91 @@
+{
+  "dealStatus": 1,
+  "task_id": "36712186-e981-4b3e-baf7-ef5b432edf8e",
+  "text_id": "FAB-9000_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "FAB-9000",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "98165bc6bed01747dd4b802d6b5ddb30",
+            "Name": "FAB-9000",
+            "c_name": "",
+            "e_name": "",
+            "category": "航空炸弹",
+            "origin_country": "苏联",
+            "manufacturer": "",
+            "length": "5.05米",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "质量": "9,407千克",
+              "直径": "1,200毫米",
+              "填充物": "TNT炸药",
+              "装药重量": "4,297千克",
+              "引信类型": "接触引信、延时引信",
+              "现状": "收藏于梁赞远程航空博物馆中",
+              "数据来源": "weapon_other_wiki_20251214/FAB-9000_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "NASR-9000",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "23901a6ccb67c5ac9a929fd3c535242d",
+            "Name": "NASR-9000",
+            "c_name": "",
+            "e_name": "",
+            "category": "航空炸弹",
+            "origin_country": "伊拉克",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "伊拉克对FAB-9000的命名",
+              "数据来源": "weapon_other_wiki_20251214/FAB-9000_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "梁赞远程航空博物馆",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "14876b7eebdaa40a2c953f4a9a495659",
+            "Name": "梁赞远程航空博物馆",
+            "Location": "梁赞",
+            "Description": "收藏FAB-9000的博物馆",
+            "FacilityType": "博物馆",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/FAB-9000_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "FAB-9000",
+        "predicate": "收藏",
+        "object": "梁赞远程航空博物馆"
+      },
+      {
+        "subject": "FAB-9000",
+        "predicate": "被命名为",
+        "object": "NASR-9000"
+      }
+    ]
+  },
+  "error_msg": ""
+}

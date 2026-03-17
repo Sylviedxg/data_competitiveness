@@ -1,0 +1,123 @@
+{
+  "dealStatus": 1,
+  "task_id": "03a388c5-2001-4920-966d-eca64f582e7d",
+  "text_id": "Protolab_Misu_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "MiSu",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "d40f81afd0ccb1b65ff2ddbf6d397602",
+            "Name": "MiSu",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "芬兰",
+            "manufacturer": "Toijala Works公司",
+            "length": "7.44米",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "宽度": "2.55米",
+              "高度": "2.7米",
+              "质量": "14吨",
+              "乘员人数": "2人(可搭载10名乘客)",
+              "装甲厚度": "10毫米",
+              "发动机": "库曼斯(Cummins)6.7升柴油发动机",
+              "功率": "285马力(212千瓦)",
+              "最大扭矩": "980牛顿米",
+              "动力重量比": "20.35马力/吨",
+              "悬挂系统": "抛物线形钢板弹簧,配备液压减震器",
+              "行驶里程": "900公里",
+              "最高速度": "陆地110公里/小时,水中12公里/小时",
+              "用途": "专为芬兰国防部队设计,旨在替代现有的XA180系列车辆",
+              "研发历程": "2009年,Protolab Oy公司开始研发这款替代XA180的车辆原型;首辆原型车于2015年完成制造并投入测试。随着NASAMS项目的资金支持,计划再生产4辆该车型(其中2辆将送往英国进行爆炸物测试,第4辆为正式量产车)。2017年12月,芬兰国防部队正式订购了4辆MiSu。",
+              "名称由来": "MiSu这一名称源自芬兰语Mi inaSu ojattu(意为防地雷的交通工具),而PMPV则代表防护型多用途车辆。",
+              "使用者": "芬兰陆军(Finnish Army)",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Protolab_Misu_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "芬兰陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "43c421014032fb3167afdc6e1776dec7",
+            "Name": "芬兰陆军",
+            "ServiceBranch": "陆军",
+            "Country": "芬兰",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Protolab_Misu_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Toijala Works公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "f0886732c6cc03e3467282375bd339c8",
+            "Name": "Toijala Works公司",
+            "Country": "芬兰",
+            "FoundedYear": "",
+            "BusinessScope": "制造MiSu防地雷反伏击多用途防护车",
+            "KeyProducts": "MiSu",
+            "MajorCustomers": "芬兰国防部队",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Protolab_Misu_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "芬兰",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "4a7a3d224cd14e1eee3aac7ad7b2796a",
+            "Name": "芬兰",
+            "Code": "FI",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "Toijala Works公司",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Protolab_Misu_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "MiSu",
+        "predicate": "制造",
+        "object": "Toijala Works公司"
+      },
+      {
+        "subject": "MiSu",
+        "predicate": "使用",
+        "object": "芬兰陆军"
+      },
+      {
+        "subject": "芬兰陆军",
+        "predicate": "隶属",
+        "object": "芬兰"
+      },
+      {
+        "subject": "Toijala Works公司",
+        "predicate": "位于",
+        "object": "芬兰Akaa地区"
+      }
+    ]
+  }
+}

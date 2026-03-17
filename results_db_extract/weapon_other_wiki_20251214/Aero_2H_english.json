@@ -1,0 +1,113 @@
+{
+  "dealStatus": 1,
+  "task_id": "aff4ccf3-828c-42cf-a720-c46c1bbf1b1e",
+  "text_id": "Aero_2H_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Aero 2",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "1d89a36a205733c8e5fa072091f05e47",
+            "Name": "Aero 2",
+            "c_name": "",
+            "e_name": "",
+            "category": "基本教练机",
+            "origin_country": "",
+            "manufacturer": "Ikarus",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "国籍": "南斯拉夫",
+              "主要使用者": "南斯拉夫空军(Yugoslav Air Force)",
+              "生产数量": "248架",
+              "首次亮相时间": "1948年",
+              "首飞时间": "1940年",
+              "退役时间": "1959年",
+              "发动机": "De Havilland Gipsy Major发动机(功率145马力/108千瓦)",
+              "最大速度": "208公里/小时(129英里/小时)",
+              "航程": "680公里",
+              "升限": "4,500米",
+              "数据来源": "weapon_other_wiki_20251214/Aero_2H_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Ikarus",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "1ef95b5218ab8fd19dc9e635e20e0094",
+            "Name": "Ikarus",
+            "Country": "南斯拉夫",
+            "FoundedYear": "",
+            "BusinessScope": "飞机与水上飞机制造",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Aero_2H_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "南斯拉夫空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "35022d82fe680cc1bb5810d7904b68a4",
+            "Name": "南斯拉夫空军",
+            "ServiceBranch": "空军",
+            "Country": "南斯拉夫",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Aero_2H_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "贝尔格莱德航空博物馆",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "ff26e80dfc4c121d12ce647db4b7ca81",
+            "Name": "贝尔格莱德航空博物馆",
+            "Location": "贝尔格莱德",
+            "Description": "展出Aero 2D机型",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Aero_2H_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Aero 2",
+        "predicate": "制造",
+        "object": "Ikarus"
+      },
+      {
+        "subject": "南斯拉夫空军",
+        "predicate": "使用",
+        "object": "Aero 2"
+      },
+      {
+        "subject": "Aero 2D",
+        "predicate": "位于",
+        "object": "贝尔格莱德航空博物馆"
+      }
+    ]
+  },
+  "error_msg": ""
+}

@@ -1,0 +1,87 @@
+{
+  "dealStatus": 1,
+  "task_id": "a0fce34a-2982-4573-ac3c-2bbaf5792a24",
+  "text_id": "karte050_ANAPS116",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANAPS116",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "51ab1a8b042b278492c18774db40a170",
+            "Name": "ANAPS116",
+            "Model": "ANAPS116",
+            "Alias": "",
+            "Category": "反潜作战(ASW)搜索雷达",
+            "Role": "",
+            "Manufacturer": "Christian Wolff",
+            "Comments": "本文遵循GNU自由文档许可证(GNU Free Documentation License)以及Creative Commons Attribution-Share Alike 3.0 Unported许可证的规定。具体使用条款可能另有规定",
+            "Country": "",
+            "Frequency": "9.510 GHz(X波段)",
+            "Range": "15.5海里",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "500 kW",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "P3B Orion飞机",
+            "Time": "",
+            "Status": "",
+            "image_url": "l.print.png",
+            "ExtendInfo": {
+              "探测范围": "150海里(约280公里)",
+              "工作原理": "采用行波管(TWT, Traveling-Wave Tube)作为发射器,该发射器驱动一个交叉场放大器(Cross-Field Amplifier)来产生雷达信号",
+              "描述": "该雷达能够在15.5海里的距离内探测到潜艇的潜望镜。其设计目的是用于在恶劣海况下识别潜艇的潜望镜及天线。雷达的扫描装置安装在飞机的鼻锥雷达罩内,并与飞机的数据系统集成在一起;此外,该雷达还可用于导航和海面目标搜索",
+              "数据来源": "radartutorial/karte050_ANAPS116"
+            }
+          }
+        ]
+      },
+      {
+        "name": "P3B Orion",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "0a4315843b0a71c74f54e133b850f931",
+            "Name": "P3B Orion",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "l.print.png",
+            "ExtendInfo": {
+              "搭载平台": "ANAPS116雷达",
+              "数据来源": "radartutorial/karte050_ANAPS116"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANAPS116",
+        "predicate": "使用",
+        "object": "P3B Orion"
+      }
+    ]
+  }
+}

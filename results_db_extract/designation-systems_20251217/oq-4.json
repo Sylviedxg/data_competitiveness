@@ -1,0 +1,140 @@
+{
+  "dealStatus": 1,
+  "task_id": "181da41c-835a-4618-8b0d-91d103965432",
+  "text_id": "oq-4",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "OQ4",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "e4be104f6b23b577ae0f0afb1d117dec",
+            "Name": "OQ4",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Br 公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "OQ4",
+              "翼展": "3.6 米(12 英尺)",
+              "备注": "设计应与 Radioplane (oq14.html) 类似",
+              "现状": "未投入批量生产",
+              "数据来源": "designation-systems_20251217/oq-4"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Br 公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "da1d253e9a26310180a4536513fbe390",
+            "Name": "Br 公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "非航空制造",
+            "KeyProducts": "OQ4",
+            "MajorCustomers": "美国陆军航空队",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Br 公司",
+              "数据来源": "designation-systems_20251217/oq-4"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Radioplane",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "190a1f89db2e6c4b0edaa8970f5d5936",
+            "Name": "Radioplane",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "oq14.html 系列",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Radioplane",
+              "数据来源": "designation-systems_20251217/oq-4"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Frankfort 公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "2809391385da60ac1441b611722e9bef",
+            "Name": "Frankfort 公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "oq14.html 系列",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Frankfort 公司",
+              "数据来源": "designation-systems_20251217/oq-4"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军航空队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "7631ec480d4bb207378b017c241673d5",
+            "Name": "美国陆军航空队",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/oq-4"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "OQ4",
+        "predicate": "制造",
+        "object": "Br 公司"
+      },
+      {
+        "subject": "Br 公司",
+        "predicate": "隶属",
+        "object": "美国陆军航空队"
+      },
+      {
+        "subject": "OQ4",
+        "predicate": "设计类似",
+        "object": "Radioplane"
+      },
+      {
+        "subject": "Radioplane",
+        "predicate": "制造",
+        "object": "oq14.html 系列"
+      },
+      {
+        "subject": "Frankfort 公司",
+        "predicate": "制造",
+        "object": "oq14.html 系列"
+      }
+    ]
+  }
+}

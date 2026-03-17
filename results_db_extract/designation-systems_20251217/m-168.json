@@ -1,0 +1,100 @@
+{
+  "dealStatus": 1,
+  "task_id": "cb18c5e4-2728-4a9b-90ab-f96a4443c275",
+  "text_id": "m-168",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "MGM168 ATACMS Block IVA型导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "6010f4b1ef1d05be41a8480a892775fc",
+            "Name": "MGM168 ATACMS Block IVA型导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "洛克希德马丁公司",
+            "length": "4.0米(13英尺)",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "MGM168A",
+              "直径": "0.61米(24英寸)",
+              "翼展": "1.4米(55英寸)",
+              "最大飞行高度": "50公里(30英里)",
+              "射程": "300公里(186英里)",
+              "推进方式": "固体燃料火箭发动机",
+              "弹头类型": "重227公斤(500磅)的高爆弹头(WDU18B型)",
+              "更新日期": "2003年11月3日",
+              "数据来源": "designation-systems_20251217/m-168"
+            }
+          }
+        ]
+      },
+      {
+        "name": "洛克希德马丁公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "d76dc6d0890c3582c3e761369bc49a06",
+            "Name": "洛克希德马丁公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "导弹与火控系统",
+            "KeyProducts": "MGM168 ATACMS Block IVA型导弹",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "洛克希德马丁公司",
+              "数据来源": "designation-systems_20251217/m-168"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AGM84E SLAM",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "11244351349ca17a4518555e806e4340",
+            "Name": "AGM84E SLAM",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "弹头类型": "WDU18B型",
+              "数据来源": "designation-systems_20251217/m-168"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "MGM168 ATACMS Block IVA型导弹",
+        "predicate": "制造",
+        "object": "洛克希德马丁公司"
+      },
+      {
+        "subject": "MGM168 ATACMS Block IVA型导弹",
+        "predicate": "使用",
+        "object": "WDU18B型"
+      },
+      {
+        "subject": "WDU18B型",
+        "predicate": "使用",
+        "object": "AGM84E SLAM"
+      }
+    ]
+  }
+}

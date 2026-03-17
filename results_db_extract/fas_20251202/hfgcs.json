@@ -1,0 +1,179 @@
+{
+  "dealStatus": 1,
+  "task_id": "46f9b123-98b5-4d36-8a06-c864e2b13283",
+  "text_id": "hfgcs",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "高频全球通信系统",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "764e9704eea52b99219090765081d3d8",
+            "Name": "高频全球通信系统",
+            "Model": "HFGCS",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "3千瓦, 10千瓦, 4千瓦",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "周期": "50秒, 80秒, 90秒",
+              "数据来源": "fas_20251202/hfgcs"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Mystic Star",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "c197a5e526e40de2d857511bb28c4734",
+            "Name": "Mystic Star",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "用途": "为总统、副总统、内阁成员及其他高级政府及军事官员在特殊空中任务期间使用",
+              "数据来源": "fas_20251202/hfgcs"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SITFAA",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "9330cfaf24968b1703a7750de3692030",
+            "Name": "SITFAA",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "支持语言": "西班牙语、英语、葡萄牙语",
+              "服务区域": "北美洲、中美洲、南美洲",
+              "服务对象": "空军用户",
+              "功能": "提供语音和数据传输服务",
+              "数据来源": "fas_20251202/hfgcs"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DCS HF Entry",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "c235f2ed130c6ffd67b820a4ae10455f",
+            "Name": "DCS HF Entry",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "用途": "为无法或无法充分使用数字通信系统(DCS)的地区内的战术部队提供高频通信支持",
+              "数据来源": "fas_20251202/hfgcs"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "608bb3e22f4e1c01851fc62f67f9c238",
+            "Name": "美国空军",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/hfgcs"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "高频全球通信系统",
+        "predicate": "使用",
+        "object": "美国空军"
+      },
+      {
+        "subject": "Mystic Star",
+        "predicate": "使用",
+        "object": "总统"
+      },
+      {
+        "subject": "Mystic Star",
+        "predicate": "使用",
+        "object": "副总统"
+      },
+      {
+        "subject": "Mystic Star",
+        "predicate": "使用",
+        "object": "内阁成员"
+      },
+      {
+        "subject": "SITFAA",
+        "predicate": "服务",
+        "object": "空军用户"
+      },
+      {
+        "subject": "DCS HF Entry",
+        "predicate": "支援",
+        "object": "战术部队"
+      }
+    ]
+  }
+}

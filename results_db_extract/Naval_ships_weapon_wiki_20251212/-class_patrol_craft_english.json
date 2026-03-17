@@ -1,0 +1,128 @@
+{
+  "dealStatus": 1,
+  "task_id": "7359d4a4-35eb-4d7d-a40e-bbc71f7e9ae1",
+  "text_id": "-class_patrol_craft_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "扎法尔级巡逻艇",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "60c9785a3d08b8ffcc75083522ab5874",
+            "Name": "扎法尔级巡逻艇",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "26.2米",
+            "width": "6.2米",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类别": "快速巡逻艇",
+              "制造商": "海军工业组织",
+              "运营商": "伊斯兰革命卫队海军,叙利亚海军",
+              "满载排水量": "85吨",
+              "吃水深度": "1.4米",
+              "动力系统": "4台柴油发动机,总功率4000马力",
+              "航速": "35节",
+              "船员编制": "12人",
+              "武器装备": "2门23毫米机关炮(双联装),1门107毫米多管火箭发射器",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/-class_patrol_craft_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "海军工业组织",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "75343e6b651f55aa131b842e3b9cc821",
+            "Name": "海军工业组织",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "制造舰船",
+            "KeyProducts": "扎法尔级巡逻艇",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/-class_patrol_craft_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "伊斯兰革命卫队海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "3a0fb76808c883233a7f0a763bd4350f",
+            "Name": "伊斯兰革命卫队海军",
+            "ServiceBranch": "海军",
+            "Country": "伊朗",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/-class_patrol_craft_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "叙利亚海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "00bf3f6f46db98446011c14aab762a2e",
+            "Name": "叙利亚海军",
+            "ServiceBranch": "海军",
+            "Country": "叙利亚",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/-class_patrol_craft_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "扎法尔级巡逻艇",
+        "predicate": "制造",
+        "object": "海军工业组织"
+      },
+      {
+        "subject": "扎法尔级巡逻艇",
+        "predicate": "驻扎",
+        "object": "伊斯兰革命卫队海军"
+      },
+      {
+        "subject": "扎法尔级巡逻艇",
+        "predicate": "驻扎",
+        "object": "叙利亚海军"
+      }
+    ]
+  }
+}

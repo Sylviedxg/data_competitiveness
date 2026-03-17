@@ -1,0 +1,118 @@
+{
+  "dealStatus": 1,
+  "task_id": "146791ac-18f9-4404-9326-59a873ac1a46",
+  "text_id": "karte005_SS1",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "SS1雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "5784ff29ec2f941ac9ac6a87f6329d29",
+            "Name": "SS1雷达",
+            "Model": "SS1",
+            "Alias": "",
+            "Category": "防空雷达",
+            "Role": "",
+            "Manufacturer": "SweCo",
+            "Comments": "文本内容遵循GNU自由文档许可证(GNU Free Documentation License)以及Creative Commons Attribution-Share Alike 3.0 Unported许可证;可能还存在其他适用的法律条款",
+            "Country": "",
+            "Frequency": "10.0 GHz(X波段)",
+            "Range": "80海里(约148公里)",
+            "Altitude": "",
+            "Diameter": "730英寸(1876厘米)",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "85 kW",
+            "AveragePower": "45 W",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "picimg11400501.jpg",
+            "ExtendInfo": {
+              "脉冲重复频率(PRF)": "600 Hz",
+              "脉冲宽度": "0.5 s",
+              "探测范围": "80海里(约148公里)",
+              "距离分辨率": "80米",
+              "精度": "25米(相对误差为0.25)",
+              "波束宽度": "2.6",
+              "天线旋转速度": "8分钟/圈",
+              "描述": "SS1雷达属于X波段设备,主要用于潜艇上的水面搜索及鱼雷控制任务。其天线采用了特殊的余弦平方波束模式(cosine-squared beam pattern),这种波束形状是由天线的结构决定的。发射机使用的是2J50型磁控管,而接收机的本地振荡器则采用2K25型速调管(repeller klystron)。",
+              "数据来源": "radartutorial/karte005_SS1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SweCo",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "1a518d25ab5e0c90249036cdb28f92d8",
+            "Name": "SweCo",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "logosweco.print.png",
+            "ExtendInfo": {
+              "备注": "SS1雷达的制造商",
+              "数据来源": "radartutorial/karte005_SS1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "10e5d54aca5339255c49c29418d168db",
+            "Name": "Christian Wolff",
+            "FullName": "Christian Wolff",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "备注": "作者",
+              "数据来源": "radartutorial/karte005_SS1"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "SS1雷达",
+        "predicate": "制造",
+        "object": "SweCo"
+      },
+      {
+        "subject": "SS1雷达",
+        "predicate": "使用",
+        "object": "潜艇"
+      },
+      {
+        "subject": "Christian Wolff",
+        "predicate": "撰写",
+        "object": "SS1雷达教程"
+      }
+    ]
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "dealStatus": 1,
+  "task_id": "071cbcee-2b29-449c-a511-404e57f6b8d6",
+  "text_id": "Station_Lampang",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "兰邦基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "6e9e04791de4cf010368b7d6ee53f8c6",
+            "Name": "兰邦基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "泰国兰邦市",
+              "运营时间": "1966年10月13日至1975年4月29日",
+              "名称": "Slave I站点",
+              "指挥中心位置": "泰国萨塔希普",
+              "辅助站点": "越南孔松岛",
+              "监控与协调中心位置": "泰国乌多恩",
+              "发射塔高度": "625英尺",
+              "启用背景": "Tight Reign军事行动的一部分",
+              "启用目的": "为越南战场上的美军提供导航支持",
+              "数据来源": "military_supply_depot_251217/Station_Lampang"
+            }
+          }
+        ]
+      },
+      {
+        "name": "LORAN导航系统",
+        "type": "导航系统",
+        "attributes": [
+          {
+            "ID": "c72d17768f59f338a79109e421e2e8cc",
+            "Name": "LORAN导航系统",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "AidType": "LORAN(Long Range Navigation)",
+            "Frequency": "",
+            "Channel": "",
+            "Range": "",
+            "Modulation": "",
+            "Azimuth": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "相关站点": "兰邦基地、越南坦米站点",
+              "数据来源": "military_supply_depot_251217/Station_Lampang"
+            }
+          }
+        ]
+      },
+      {
+        "name": "泰德艾伦",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "cb5aa51fba90dbe4ff91744ea0ff175d",
+            "Name": "泰德艾伦",
+            "FullName": "泰德艾伦",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "职务": "泰国兰邦基地最后一位指挥官",
+              "军衔": "中尉",
+              "相关事件": "1975年8月22日与团队合影",
+              "数据来源": "military_supply_depot_251217/Station_Lampang"
+            }
+          }
+        ]
+      },
+      {
+        "name": "越南坦米站点",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "d08eb0b390f7b5bf8433a017c6b33a05",
+            "Name": "越南坦米站点",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "越南坦米",
+              "加入时间": "1969年8月",
+              "所属系统": "LORAN导航系统",
+              "数据来源": "military_supply_depot_251217/Station_Lampang"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "兰邦基地",
+        "predicate": "位于",
+        "object": "泰国兰邦市"
+      },
+      {
+        "subject": "兰邦基地",
+        "predicate": "使用",
+        "object": "LORAN导航系统"
+      },
+      {
+        "subject": "兰邦基地",
+        "predicate": "驻扎",
+        "object": "泰国萨塔希普"
+      },
+      {
+        "subject": "兰邦基地",
+        "predicate": "驻扎",
+        "object": "越南孔松岛"
+      },
+      {
+        "subject": "兰邦基地",
+        "predicate": "驻扎",
+        "object": "泰国乌多恩"
+      },
+      {
+        "subject": "泰德艾伦",
+        "predicate": "隶属",
+        "object": "兰邦基地"
+      },
+      {
+        "subject": "越南坦米站点",
+        "predicate": "加入",
+        "object": "LORAN导航系统"
+      }
+    ]
+  }
+}

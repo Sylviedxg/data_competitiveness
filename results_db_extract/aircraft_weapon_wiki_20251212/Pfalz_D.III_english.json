@@ -1,0 +1,130 @@
+{
+  "dealStatus": 1,
+  "task_id": "5fd6aa12-bfdd-49d2-863f-47132760c4c0",
+  "text_id": "Pfalz_D.III_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Pfalz D.III",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "2bda402454d82d4618bbd910f29a569b",
+            "Name": "Pfalz D.III",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "是",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "战斗机",
+              "制造商": "Pfalz Flugzeugwerke GmbH",
+              "主要使用者": "德国帝国空军(Luftstreitkrfte)",
+              "生产数量": "约1,010架",
+              "长度": "6.95米(22英尺10英寸)",
+              "翼展": "9.4米(30英尺10英寸)",
+              "高度": "2.67米(8英尺9英寸)",
+              "翼面积": "22.17平方米(238.6平方英尺)",
+              "空重": "695千克(1,532磅)",
+              "总重": "933千克(2,056磅)",
+              "动力装置": "1台梅赛德斯D.IIIa型六缸水冷活塞发动机(输出功率130千瓦/180马力)",
+              "武器配置": "2挺7.92毫米LMG 08型机枪",
+              "机组人员": "1人",
+              "续航时间": "约212小时",
+              "实用升限": "6,000米(20,000英尺)",
+              "上升时间到1,500米高度": "6分55秒",
+              "上升时间到3,000米高度": "17分30秒",
+              "最大速度在3,000米高度": "165.0公里/小时(102.5英里/小时,89.1节)",
+              "最大速度在4,600米高度": "147.3公里/小时(91.5英里/小时)",
+              "所属国家": "德国",
+              "数据来源": "aircraft_weapon_wiki_20251212/Pfalz_D.III_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国帝国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "4509ac6fd78afc9aab6729f7da0c1458",
+            "Name": "德国帝国空军",
+            "ServiceBranch": "空军",
+            "Country": "德国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Pfalz_D.III_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Pfalz Flugzeugwerke GmbH",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "089c10a148dd31f8824e5fe4bc5451ce",
+            "Name": "Pfalz Flugzeugwerke GmbH",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "Pfalz D.III战斗机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Pfalz_D.III_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "1db0dd36eee0df918a0e634a1fdbb615",
+            "Name": "德国",
+            "Code": "DE",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Pfalz_D.III_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Pfalz D.III",
+        "predicate": "制造",
+        "object": "Pfalz Flugzeugwerke GmbH"
+      },
+      {
+        "subject": "Pfalz D.III",
+        "predicate": "隶属",
+        "object": "德国帝国空军"
+      },
+      {
+        "subject": "德国帝国空军",
+        "predicate": "隶属",
+        "object": "德国"
+      }
+    ]
+  }
+}

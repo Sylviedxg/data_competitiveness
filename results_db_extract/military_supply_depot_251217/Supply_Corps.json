@@ -1,0 +1,96 @@
+{
+  "dealStatus": 1,
+  "task_id": "8d748cd7-54f7-43f9-8f09-41c82043de9a",
+  "text_id": "Supply_Corps",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "补给部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "bbe12eca41d8b390447c0824c9bce342",
+            "Name": "补给部队",
+            "ServiceBranch": "各军种（如陆军、海军）",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Supply_Corps"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军补给部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "437bc3a87d19ed5d0e7bd3b89fc654d0",
+            "Name": "美国海军补给部队",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "成立年份": "1795年",
+              "数据来源": "military_supply_depot_251217/Supply_Corps"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "e236b8c78888bcf9a3b3175356b154e2",
+            "Name": "美国陆军",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Supply_Corps"
+            }
+          }
+        ]
+      },
+      {
+        "name": "海军后勤司令部",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "0b59ffc0bd61d68a079d53373c68da51",
+            "Name": "海军后勤司令部",
+            "Location": "",
+            "Description": "",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "国家": "美国",
+              "数据来源": "military_supply_depot_251217/Supply_Corps"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "美国海军补给部队",
+        "predicate": "隶属",
+        "object": "美国海军"
+      },
+      {
+        "subject": "美国陆军",
+        "predicate": "隶属",
+        "object": "美国武装部队"
+      },
+      {
+        "subject": "海军后勤司令部",
+        "predicate": "隶属",
+        "object": "美国海军"
+      }
+    ]
+  }
+}

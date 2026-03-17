@@ -1,0 +1,68 @@
+{
+  "dealStatus": 1,
+  "task_id": "d16e41c7-b27a-4db4-8cad-36c091993442",
+  "text_id": "r19991108apache",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Apache直升机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "50a137a2c5cd33d29febd31beec98a02",
+            "Name": "Apache直升机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "AH-64A",
+              "数据来源": "fas_20251202/r19991108apache"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波音公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "d1773be525b9d28edcc8def474982954",
+            "Name": "波音公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "生产悬挂轴承组件",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/r19991108apache"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Apache直升机",
+        "predicate": "制造",
+        "object": "波音公司"
+      }
+    ]
+  }
+}

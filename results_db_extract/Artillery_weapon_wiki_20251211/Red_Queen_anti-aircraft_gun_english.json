@@ -1,0 +1,147 @@
+{
+  "dealStatus": 1,
+  "task_id": "c9cbf6ea-0a4d-4946-ab0c-3f42b66e2774",
+  "text_id": "Red_Queen_anti-aircraft_gun_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "红王",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "f2b015a32faef563127995be69b2f609",
+            "Name": "红王",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "英国",
+            "manufacturer": "奥利康康特拉维斯公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "口径": "42毫米",
+              "枪管结构": "双枪管结构",
+              "设计初衷": "提升火炮的射程和射速",
+              "项目状态": "被取消",
+              "数据来源": "Artillery_weapon_wiki_20251211/Red_Queen_anti-aircraft_gun_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "红后",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "04d6de61416d1b4442c9586e9d3f2740",
+            "Name": "红后",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "英国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "口径": "42毫米",
+              "枪管结构": "单枪管水冷系统",
+              "弹药储存装置": "圆盘状，安装在枪管左侧",
+              "项目状态": "被放弃",
+              "数据来源": "Artillery_weapon_wiki_20251211/Red_Queen_anti-aircraft_gun_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "博福斯40毫米自动炮L70型",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "2890ad842d3bd6e3deaf827a1bb7b05a",
+            "Name": "博福斯40毫米自动炮L70型",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "英国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "项目状态": "标准化装备，直到20世纪70年代被拉皮尔导弹取代",
+              "数据来源": "Artillery_weapon_wiki_20251211/Red_Queen_anti-aircraft_gun_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "拉皮尔导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "cc126843d0435c1018e591418a4a5406",
+            "Name": "拉皮尔导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "英国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "项目状态": "取代博福斯40毫米自动炮L70型",
+              "数据来源": "Artillery_weapon_wiki_20251211/Red_Queen_anti-aircraft_gun_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "奥利康康特拉维斯公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "55aaf91a1819b3a93f57d76406935266",
+            "Name": "奥利康康特拉维斯公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "武器装备设计与制造",
+            "KeyProducts": "红王反坦克炮",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Artillery_weapon_wiki_20251211/Red_Queen_anti-aircraft_gun_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "红王",
+        "predicate": "制造",
+        "object": "奥利康康特拉维斯公司"
+      },
+      {
+        "subject": "红后",
+        "predicate": "制造",
+        "object": "英国陆军"
+      },
+      {
+        "subject": "博福斯40毫米自动炮L70型",
+        "predicate": "替代",
+        "object": "红王"
+      },
+      {
+        "subject": "拉皮尔导弹",
+        "predicate": "替代",
+        "object": "博福斯40毫米自动炮L70型"
+      }
+    ]
+  }
+}

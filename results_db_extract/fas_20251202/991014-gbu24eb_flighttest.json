@@ -1,0 +1,146 @@
+{
+  "dealStatus": 1,
+  "task_id": "1d88d812-4aa0-4c78-b0bc-d75eb458a997",
+  "text_id": "991014-gbu24eb_flighttest",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "GBU24EB",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "81f846565870d69609817de51ad41935",
+            "Name": "GBU24EB",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "雷神公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "设计基础": "GBU24BB(Paveway III型号)",
+              "制导技术": "激光制导技术",
+              "集成系统": "全球定位系统(GPS)与环形激光陀螺惯性测量单元(IMU)",
+              "用途": "摧毁加固型飞机库及地下掩体",
+              "测试地点": "Point Mugu基地",
+              "测试时间": "9月底",
+              "测试内容": "验证该武器能否为炸弹持续提供电力支持及GPS信号",
+              "软件开发测试地点": "Point Mugu基地",
+              "使用平台": "F-14B及F-14D战斗机",
+              "技术升级效果": "显著提升F-14战机的作战能力，使其能够在各种天气条件下使用精确制导武器攻击目标",
+              "数据来源": "fas_20251202/991014-gbu24eb_flighttest"
+            }
+          }
+        ]
+      },
+      {
+        "name": "F-14战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "15b4f5e93078abfeffc9681341e5156f",
+            "Name": "F-14战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "使用武器": "GBU24EB",
+              "数据来源": "fas_20251202/991014-gbu24eb_flighttest"
+            }
+          }
+        ]
+      },
+      {
+        "name": "雷神公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e602ef4354a680604012f3d8170c9676",
+            "Name": "雷神公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "GBU24EB",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "雷神公司",
+              "数据来源": "fas_20251202/991014-gbu24eb_flighttest"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Point Mugu基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "44196e7babd94f4c082441f382ef6e1c",
+            "Name": "Point Mugu基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "Point Mugu(加利福尼亚州)",
+              "测试项目": "GBU24EB的首次试飞及软件开发与测试",
+              "数据来源": "fas_20251202/991014-gbu24eb_flighttest"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "GBU24EB",
+        "predicate": "使用",
+        "object": "F-14战斗机"
+      },
+      {
+        "subject": "GBU24EB",
+        "predicate": "测试",
+        "object": "Point Mugu基地"
+      },
+      {
+        "subject": "雷神公司",
+        "predicate": "制造",
+        "object": "GBU24EB"
+      }
+    ]
+  },
+  "error_msg": ""
+}

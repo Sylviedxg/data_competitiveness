@@ -1,0 +1,96 @@
+{
+  "dealStatus": 1,
+  "task_id": "151350cf-d36f-4680-82ae-b6f13f847ddb",
+  "text_id": "Cannikin_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "斯巴达反导导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "11121d65bdb350537dd756e717773996",
+            "Name": "斯巴达反导导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "弹头": "W71弹头",
+              "数据来源": "weapon_other_wiki_20251214/Cannikin_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "W71弹头",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "49d011c2d417672efb21b30550b647de",
+            "Name": "W71弹头",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "爆炸当量": "接近500万吨TNT(约21拍焦耳)",
+              "设计用途": "专为LIM-49型斯巴达反导导弹设计",
+              "数据来源": "weapon_other_wiki_20251214/Cannikin_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Cannikin核试验",
+        "type": "事件",
+        "attributes": [
+          {
+            "ID": "5500f6c6e09e9095f7753e04ca4185d6",
+            "Name": "Cannikin核试验",
+            "event_name": "",
+            "event_type": "",
+            "occurrence_time": "1971年11月6日",
+            "location": "阿拉斯加的安奇塔卡岛",
+            "initiator": "",
+            "participant": "",
+            "ExtendInfo": {
+              "所属系列": "Grommet核试验系列",
+              "试验目的": "验证W71弹头的性能",
+              "数据来源": "weapon_other_wiki_20251214/Cannikin_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "斯巴达反导导弹",
+        "predicate": "使用",
+        "object": "W71弹头"
+      },
+      {
+        "subject": "Cannikin核试验",
+        "predicate": "使用",
+        "object": "W71弹头"
+      },
+      {
+        "subject": "Cannikin核试验",
+        "predicate": "位于",
+        "object": "安奇塔卡岛"
+      }
+    ]
+  },
+  "error_msg": ""
+}

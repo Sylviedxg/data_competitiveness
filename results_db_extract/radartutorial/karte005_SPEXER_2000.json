@@ -1,0 +1,155 @@
+{
+  "dealStatus": 1,
+  "task_id": "e44e8005-9eda-4e00-acc0-cee06499100d",
+  "text_id": "karte005_SPEXER_2000",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "SPEXER 2000",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "9063a3d2c92b491664fe4247963e801e",
+            "Name": "SPEXER 2000",
+            "Model": "SPEXER 2000 Coastal",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "Cassidian",
+            "Comments": "用户可为雷达天线加装摄像头以辅助目标识别",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "Dingon2装甲车",
+            "Time": "",
+            "Status": "",
+            "image_url": "[ s.svg] [ s.svg]",
+            "ExtendInfo": {
+              "频率": "X波段",
+              "探测距离(Instrumented Range)": "40公里",
+              "目标数量(Targets per Scan)": "1至3个(单脉冲模式)",
+              "技术": "主动电子扫描阵列(AESA)技术,数字波束成形(Digital Beamforming)技术",
+              "应用场景": "边境监控,基础设施防护,周边区域监控,海岸线监视",
+              "覆盖范围": "120度",
+              "功能": "目标跟踪,扫描,多任务处理,多种工作模式",
+              "首次公开亮相": "2011年2月20日至24日(阿拉伯联合酋长国阿布扎比IDEX),2011年12月6日至10日(马来西亚兰卡威LIMA)",
+              "交付情况": "首批40台交付中东地区边境防护系统,预计2012年交付78套军用移动版本(BR地面监控雷达系统)",
+              "设计公司": "Cassidian",
+              "设计年份": "2011年",
+              "数据来源": "radartutorial/karte005_SPEXER_2000"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Dingon2",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "2f24b3ec61b8376fb18c576b3853241c",
+            "Name": "Dingon2",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "慕尼黑KraussMaffei Wegmann公司",
+              "用途": "搭载SPEXER 2000军用移动版本(BR地面监控雷达系统)",
+              "类型": "装甲车",
+              "数据来源": "radartutorial/karte005_SPEXER_2000"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Cassidian",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a5bd48edfddc1e9f88ba58ff52b4fa6d",
+            "Name": "Cassidian",
+            "Country": "德国",
+            "FoundedYear": "",
+            "BusinessScope": "雷达系统设计与制造",
+            "KeyProducts": "SPEXER 2000雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte005_SPEXER_2000"
+            }
+          }
+        ]
+      },
+      {
+        "name": "KraussMaffei Wegmann",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "dcb77700ba6c6d0105158f5631c5a559",
+            "Name": "KraussMaffei Wegmann",
+            "Country": "德国",
+            "FoundedYear": "",
+            "BusinessScope": "装甲车制造",
+            "KeyProducts": "Dingon2装甲车",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte005_SPEXER_2000"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "SPEXER 2000",
+        "predicate": "使用",
+        "object": "Dingon2"
+      },
+      {
+        "subject": "SPEXER 2000",
+        "predicate": "制造",
+        "object": "Cassidian"
+      },
+      {
+        "subject": "Dingon2",
+        "predicate": "制造",
+        "object": "KraussMaffei Wegmann"
+      }
+    ]
+  }
+}

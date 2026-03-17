@@ -1,0 +1,83 @@
+{
+  "dealStatus": 1,
+  "task_id": "4c1ab79c-77ef-4474-8a90-11aed6667bbc",
+  "text_id": "TopGun_artillery_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "TopGun",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "f9fff118dcfcc553aa21dddf4d7f0bc5",
+            "Name": "TopGun",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "以色列",
+            "manufacturer": "以色列航空航天工业公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "最大射程": "40公里",
+              "单价": "2万美元",
+              "精度": "圆概率误差CEP为10米",
+              "数据来源": "Artillery_weapon_wiki_20251211/TopGun_artillery_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "以色列航空航天工业公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "18bc945e3551c75f59aba35037493080",
+            "Name": "以色列航空航天工业公司",
+            "Country": "以色列",
+            "FoundedYear": "",
+            "BusinessScope": "制造附加装置、武器装备等",
+            "KeyProducts": "TopGun",
+            "MajorCustomers": "以色列军队",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Artillery_weapon_wiki_20251211/TopGun_artillery_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "以色列军队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "8e0a02fd690410763725df5a584eda51",
+            "Name": "以色列军队",
+            "ServiceBranch": "",
+            "Country": "以色列",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Artillery_weapon_wiki_20251211/TopGun_artillery_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "TopGun",
+        "predicate": "制造",
+        "object": "以色列航空航天工业公司"
+      },
+      {
+        "subject": "以色列航空航天工业公司",
+        "predicate": "使用",
+        "object": "以色列军队"
+      }
+    ]
+  }
+}

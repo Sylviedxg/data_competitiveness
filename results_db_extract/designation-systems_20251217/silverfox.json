@@ -1,0 +1,89 @@
+{
+  "dealStatus": 1,
+  "task_id": "cc5c85de-b9f9-41ee-8e9f-a0c6dcb91070",
+  "text_id": "silverfox",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Silver Fox",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "153895312f64240b342fa76e03f305a3",
+            "Name": "Silver Fox",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "2006年1月19日",
+            "image_url": "",
+            "ExtendInfo": {
+              "长度": "1.47米(4英尺10英寸)",
+              "翼展": "可调节(最大值:2.39米/7英尺10英寸)",
+              "重量": "12公斤(26磅)",
+              "最大飞行速度": "102公里/小时(63英里/小时)",
+              "巡航速度": "80公里/小时(50英里/小时)",
+              "最大飞行高度": "3650米(12000英尺)",
+              "航程": "37公里(20海里)",
+              "续航时间": "10小时",
+              "动力系统": "单缸四冲程活塞发动机",
+              "备注": "部分数据来源可能存在细微差异,因此以下信息仅供参考。",
+              "数据来源": "designation-systems_20251217/silverfox"
+            }
+          }
+        ]
+      },
+      {
+        "name": "先进陶瓷研究公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "26ab382571037b3bca04785cb63ed7da",
+            "Name": "先进陶瓷研究公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "先进陶瓷研究公司",
+              "英文名称": "Advanced Ceramics Research Inc.",
+              "数据来源": "designation-systems_20251217/silverfox"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "先进陶瓷研究公司",
+        "predicate": "协同",
+        "object": "海军研究办公室"
+      },
+      {
+        "subject": "海军研究办公室",
+        "predicate": "制造",
+        "object": "Silver Fox"
+      },
+      {
+        "subject": "先进陶瓷研究公司",
+        "predicate": "制造",
+        "object": "Silver Fox"
+      }
+    ]
+  }
+}

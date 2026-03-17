@@ -1,0 +1,142 @@
+{
+  "dealStatus": 1,
+  "task_id": "aa062691-237a-48b9-9e47-ca986cc739b4",
+  "text_id": "Avro_Antelope_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "羚羊",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "ab26aa760b6e114bb523c1db6a1faa65",
+            "Name": "羚羊",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "轻型轰炸机",
+              "制造商": "阿夫罗公司",
+              "状态": "原型机",
+              "生产数量": "1架",
+              "首飞时间": "1928年7月",
+              "退役时间": "1933年9月",
+              "所属国家": "英国",
+              "所属军种": "皇家空军",
+              "长度": "9.50米",
+              "翼展": "10.97米",
+              "高度": "3.28米",
+              "翼面积": "35.0平方米",
+              "空重": "1,297千克",
+              "总重": "2,058千克",
+              "动力装置": "1台罗尔斯罗伊斯F.XI.B V12活塞发动机(480马力)",
+              "螺旋桨": "双叶固定螺距螺旋桨",
+              "最大速度": "278公里/小时(173英里/小时)",
+              "巡航速度": "233公里/小时(145英里/小时)",
+              "航程": "930公里(580英里)",
+              "实用升限": "6,700米(22,000英尺)",
+              "爬升率": "7.5米/秒(1,470英尺/分钟)",
+              "翼载荷": "59千克/平方米",
+              "动力重量比": "0.174千瓦/千克",
+              "武器配置": "前部安装1挺.303英寸维克斯机枪(Vickers Machine Gun), 后部驾驶舱安装1挺.303英寸刘易斯机枪(Lewis Gun)",
+              "炸弹载荷": "最多可携带2枚250磅(113千克)的炸弹",
+              "备注": "以上数据来源于阿夫罗公司自1908年以来的官方资料",
+              "数据来源": "aircraft_weapon_wiki_20251212/Avro_Antelope_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "阿夫罗公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "51d3974faa41eac4d733e4c0ca5485bc",
+            "Name": "阿夫罗公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "羚羊轻型轰炸机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "阿夫罗公司",
+              "数据来源": "aircraft_weapon_wiki_20251212/Avro_Antelope_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "皇家空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "ff8ec84c66f50a9eee626622fe483dcd",
+            "Name": "皇家空军",
+            "ServiceBranch": "空军",
+            "Country": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Avro_Antelope_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "罗尔斯罗伊斯F.XI.B V12活塞发动机",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "8c323a9174f49ecce34071e1a943bb99",
+            "Name": "罗尔斯罗伊斯F.XI.B V12活塞发动机",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "罗尔斯罗伊斯",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功率": "480马力",
+              "数据来源": "aircraft_weapon_wiki_20251212/Avro_Antelope_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "羚羊",
+        "predicate": "制造",
+        "object": "阿夫罗公司"
+      },
+      {
+        "subject": "羚羊",
+        "predicate": "隶属",
+        "object": "皇家空军"
+      },
+      {
+        "subject": "羚羊",
+        "predicate": "使用",
+        "object": "罗尔斯罗伊斯F.XI.B V12活塞发动机"
+      }
+    ]
+  }
+}

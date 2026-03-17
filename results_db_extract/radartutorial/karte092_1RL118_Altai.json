@@ -1,0 +1,152 @@
+{
+  "dealStatus": 1,
+  "task_id": "e8a7bd87-0618-4a7a-ab76-45dddc76d4db",
+  "text_id": "karte092_1RL118_Altai",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "P80 Altai",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "068f9f37f7c4e2566c0c606840775249",
+            "Name": "P80 Altai",
+            "Model": "P80",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "由于其其中一个天线能够进行电控倾斜调整(尽管调整速度较慢从一端位置移动到另一端需要约10秒),该雷达有时也被视为3D雷达。但实际上,这种功能仅适用于每次旋转时以不同入射角搜索空域;因此该雷达主要被用作纯2D雷达系统,并与多个高度测量装置(如PRV11)配合使用。",
+            "Country": "",
+            "Frequency": "20,6022,690 MHz(S波段)",
+            "Range": "360公里",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "1,000米",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "1962年",
+            "Status": "逐渐被ST68雷达所取代",
+            "image_url": "l.png",
+            "ExtendInfo": {
+              "天线旋转周期": "6分钟或12分钟",
+              "英文名称": "P80 Altai",
+              "中文名称": "P80 Altai",
+              "俄罗斯代号": "1RL118",
+              "开发时间": "20世纪50年代中期",
+              "数据来源": "radartutorial/karte092_1RL118_Altai"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ST68",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "69e79e839dd790de1c6a8fda13d0a0a3",
+            "Name": "ST68",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "自1968年起,该雷达逐渐被ST68雷达所取代。",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte092_1RL118_Altai"
+            }
+          }
+        ]
+      },
+      {
+        "name": "PRV11",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "28ce07afbd4e2c7b215c762639e2ee03",
+            "Name": "PRV11",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "与P80 Altai配合使用。",
+              "数据来源": "radartutorial/karte092_1RL118_Altai"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "76f34e9a801e7b002c087d5ceaeffaf7",
+            "Name": "Christian Wolff",
+            "FullName": "Christian Wolff",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "备注": "作者",
+              "数据来源": "radartutorial/karte092_1RL118_Altai"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "P80 Altai",
+        "predicate": "替代",
+        "object": "ST68"
+      },
+      {
+        "subject": "P80 Altai",
+        "predicate": "协同",
+        "object": "PRV11"
+      },
+      {
+        "subject": "Christian Wolff",
+        "predicate": "撰写",
+        "object": "P80 Altai"
+      }
+    ]
+  }
+}

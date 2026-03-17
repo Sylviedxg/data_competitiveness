@@ -1,0 +1,143 @@
+{
+  "dealStatus": 1,
+  "task_id": "27b94921-2182-47ae-9e31-b5965c86931e",
+  "text_id": "Green_Mace_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Green Mace",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "bbed1181086a67acff385ab9de3be81a",
+            "Name": "Green Mace",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "英国",
+            "manufacturer": "Vickers",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "质量": "28,000公斤",
+              "乘员编制": "1名炮手及1015名后勤支援人员",
+              "口径": "102毫米(测试版本)",
+              "炮管类型": "部分膛线光滑内径",
+              "射速": "每分钟96发",
+              "出口初速": "1,200米/秒",
+              "实际射程": "7,600米",
+              "别名": "QF 12758 SBT X1",
+              "研发时间": "约1956年",
+              "生产数量": "仅制造了1门原型机",
+              "现状": "现仅存1门原型机",
+              "数据来源": "Artillery_weapon_wiki_20251211/Green_Mace_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Red Queen",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "2b57367ec62e3443c8a015c888e7fc0a",
+            "Name": "Red Queen",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "可被视为Green Mace的中型改进型",
+              "数据来源": "Artillery_weapon_wiki_20251211/Green_Mace_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "RARDE",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "faf79e96539e8a25c78e9980d787118e",
+            "Name": "RARDE",
+            "Country": "英国",
+            "FoundedYear": "",
+            "BusinessScope": "武器研发",
+            "KeyProducts": "Green Mace",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Artillery_weapon_wiki_20251211/Green_Mace_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Vickers",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a47475b64afe9f65097d0ba9e4b58879",
+            "Name": "Vickers",
+            "Country": "英国",
+            "FoundedYear": "",
+            "BusinessScope": "武器制造",
+            "KeyProducts": "Green Mace",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Artillery_weapon_wiki_20251211/Green_Mace_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "皇家炮兵博物馆",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "ef63507ded695a16eee7983be6540c46",
+            "Name": "皇家炮兵博物馆",
+            "Location": "伍利奇",
+            "Description": "2006年6月22日提及Green Mace相关信息",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Artillery_weapon_wiki_20251211/Green_Mace_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Green Mace",
+        "predicate": "制造",
+        "object": "Vickers"
+      },
+      {
+        "subject": "Green Mace",
+        "predicate": "设计",
+        "object": "RARDE"
+      },
+      {
+        "subject": "Red Queen",
+        "predicate": "升级",
+        "object": "Green Mace"
+      },
+      {
+        "subject": "Green Mace",
+        "predicate": "位于",
+        "object": "皇家炮兵博物馆"
+      }
+    ]
+  }
+}

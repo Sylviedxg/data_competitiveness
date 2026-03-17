@@ -1,0 +1,102 @@
+{
+  "dealStatus": 1,
+  "task_id": "b9ead20c-0606-417c-ad2a-889c71592219",
+  "text_id": "Reese_Air_Force_Base",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "里斯空军基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "284f7f2d4baadcef44ce971e0a564f9f",
+            "Name": "里斯空军基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "美国陆军航空队(最初),后为美国空军",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "美国德克萨斯州卢博克市(Lubbock, Texas)",
+              "建设时间": "1942年",
+              "使用时间": "1942年至1997年",
+              "所有者": "美国国防部(United States Department of Defense)",
+              "运营方": "美国空军(United States Air Force)",
+              "现状": "已停止运营,其场地由里斯技术中心管理",
+              "后续用途": "被改造成名为里斯技术中心(Reese Technology Center)的科研机构",
+              "备注": "1970年被列为非建制地区,1980年被重新划分为人口普查指定区域,1997年关闭后被重新规划并设立了新的行政单位里斯中心(Reese Center, Texas)",
+              "数据来源": "military_supply_depot_251217/Reese_Air_Force_Base"
+            }
+          }
+        ]
+      },
+      {
+        "name": "里斯技术中心",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "6dc3c3407b5d083881974efdd2f675a2",
+            "Name": "里斯技术中心",
+            "Location": "美国德克萨斯州卢博克市(Lubbock, Texas)",
+            "Description": "由里斯空军基地改造而来,负责管理原基地场地",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Reese_Air_Force_Base"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "里斯空军基地",
+        "predicate": "位于",
+        "object": "美国德克萨斯州卢博克市"
+      },
+      {
+        "subject": "里斯空军基地",
+        "predicate": "隶属",
+        "object": "美国国防部"
+      },
+      {
+        "subject": "里斯空军基地",
+        "predicate": "运营方",
+        "object": "美国空军"
+      },
+      {
+        "subject": "里斯空军基地",
+        "predicate": "后续用途",
+        "object": "里斯技术中心"
+      },
+      {
+        "subject": "里斯技术中心",
+        "predicate": "位于",
+        "object": "美国德克萨斯州卢博克市"
+      },
+      {
+        "subject": "卢博克里斯基地重建委员会",
+        "predicate": "负责",
+        "object": "基地土地的后续开发工作"
+      }
+    ]
+  }
+}

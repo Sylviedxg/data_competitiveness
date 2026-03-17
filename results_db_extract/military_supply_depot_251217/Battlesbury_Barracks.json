@@ -1,0 +1,133 @@
+{
+  "dealStatus": 1,
+  "task_id": "50618098-b528-4203-bdfc-6bf3115539c2",
+  "text_id": "Battlesbury_Barracks",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "巴特尔斯伯里军营",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "f0a7ab1bc4e2b7d094bd33c71dea363f",
+            "Name": "巴特尔斯伯里军营",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "英格兰威尔特郡境内",
+              "占地面积": "29公顷(72英亩)",
+              "运营者": "英国国防部",
+              "管理者": "英国陆军",
+              "历史遗迹": "古老的巴特尔斯伯里山堡(Battlesbury Camp/Hill Fort)",
+              "数据来源": "military_supply_depot_251217/Battlesbury_Barracks"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国皇家龙骑卫队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "977dcff29331aabbc90d1b6be7200a71",
+            "Name": "英国皇家龙骑卫队",
+            "ServiceBranch": "英国陆军",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "驻扎地": "巴特尔斯伯里军营",
+              "数据来源": "military_supply_depot_251217/Battlesbury_Barracks"
+            }
+          }
+        ]
+      },
+      {
+        "name": "约克郡团第二营",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "67458bff6ba7184644b22f8704d353ee",
+            "Name": "约克郡团第二营",
+            "ServiceBranch": "英国陆军",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "驻扎地": "巴特尔斯伯里军营",
+              "数据来源": "military_supply_depot_251217/Battlesbury_Barracks"
+            }
+          }
+        ]
+      },
+      {
+        "name": "巴特尔斯伯里山堡",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "8d7fe8a8cc3add68192a05d1242d692f",
+            "Name": "巴特尔斯伯里山堡",
+            "Location": "巴特尔斯伯里军营周边",
+            "Description": "古老的巴特尔斯伯里山堡",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Battlesbury_Barracks"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "巴特尔斯伯里军营",
+        "predicate": "驻扎",
+        "object": "英国皇家龙骑卫队"
+      },
+      {
+        "subject": "巴特尔斯伯里军营",
+        "predicate": "驻扎",
+        "object": "约克郡团第二营"
+      },
+      {
+        "subject": "英国国防部",
+        "predicate": "运营",
+        "object": "巴特尔斯伯里军营"
+      },
+      {
+        "subject": "英国陆军",
+        "predicate": "管理",
+        "object": "巴特尔斯伯里军营"
+      },
+      {
+        "subject": "巴特尔斯伯里军营",
+        "predicate": "位于",
+        "object": "英格兰威尔特郡境内"
+      },
+      {
+        "subject": "巴特尔斯伯里山堡",
+        "predicate": "位于",
+        "object": "巴特尔斯伯里军营周边"
+      }
+    ]
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "dealStatus": 1,
+  "task_id": "0053625b-2173-49c7-84d6-abc2b2934a79",
+  "text_id": "mju-50",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Alloy Surfaces",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "08cd3b5fcce09ad711d4e1d99cd9da6c",
+            "Name": "Alloy Surfaces",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "红外对抗照明弹生产",
+            "KeyProducts": "MJU50B、MJU51B红外对抗照明弹",
+            "MajorCustomers": "电子战开发系统管理部门(ASCSMN)",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/mju-50"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MJU50B",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "e631a3d6b6af758a425e4046b545746d",
+            "Name": "MJU50B",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "Alloy Surfaces",
+            "length": "",
+            "weight": "",
+            "image_url": "信息来源与资源",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/mju-50"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MJU51B",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "a538ad0a1c5d0d799e2cb50264dea780",
+            "Name": "MJU51B",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "Alloy Surfaces",
+            "length": "",
+            "weight": "",
+            "image_url": "信息来源与资源",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/mju-50"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "电子战开发系统管理部门(ASCSMN)",
+        "predicate": "签订合同",
+        "object": "Alloy Surfaces"
+      },
+      {
+        "subject": "Alloy Surfaces",
+        "predicate": "制造",
+        "object": "MJU50B"
+      },
+      {
+        "subject": "Alloy Surfaces",
+        "predicate": "制造",
+        "object": "MJU51B"
+      }
+    ]
+  }
+}

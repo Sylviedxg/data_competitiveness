@@ -1,0 +1,131 @@
+{
+  "dealStatus": 1,
+  "task_id": "ef8c238c-bed1-4a85-83f0-ac5c66af553a",
+  "text_id": "ALC_50_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Phoenix Shipyards",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "af2947c6b6d3145e31280188989a68ac",
+            "Name": "Phoenix Shipyards",
+            "Country": "澳大利亚",
+            "FoundedYear": "",
+            "BusinessScope": "舰艇建造",
+            "KeyProducts": "多用途登陆艇",
+            "MajorCustomers": "澳大利亚陆军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/ALC_50_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "澳大利亚陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "48c551acf045039163286b671b62e6ec",
+            "Name": "澳大利亚陆军",
+            "ServiceBranch": "陆军",
+            "Country": "澳大利亚",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/ALC_50_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Balikpapan级重型登陆艇",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "1f09c032644143bd31d46f125fd32d26",
+            "Name": "Balikpapan级重型登陆艇",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "79.9英尺(24.4米)",
+            "width": "24英尺(7.3米)",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "已退役",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "重型登陆艇",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "满载排水量": "145吨",
+              "动力系统": "4台Detroit Diesel Series 71型柴油发动机",
+              "航速": "8节(15公里/小时)",
+              "续航里程": "1,130英里(1,820公里)",
+              "载重能力": "可搭载1辆百夫长主战坦克(Centurion tank),或100名步兵,或40,000加仑燃料",
+              "船员编制": "8人",
+              "建造时间": "1960年",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/ALC_50_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "百夫长主战坦克",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "e5eec6d631f0e7d97fb06852a920448f",
+            "Name": "百夫长主战坦克",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "英国",
+            "manufacturer": "维克斯-阿姆斯特朗公司",
+            "length": "约7.5米",
+            "weight": "45吨",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/ALC_50_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Phoenix Shipyards",
+        "predicate": "制造",
+        "object": "Balikpapan级重型登陆艇"
+      },
+      {
+        "subject": "澳大利亚陆军",
+        "predicate": "运营",
+        "object": "Balikpapan级重型登陆艇"
+      },
+      {
+        "subject": "Balikpapan级重型登陆艇",
+        "predicate": "使用",
+        "object": "百夫长主战坦克"
+      }
+    ]
+  }
+}

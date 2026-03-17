@@ -1,0 +1,149 @@
+{
+  "dealStatus": 1,
+  "task_id": "e9c71f7c-2c4e-45e5-b311-421ae2e5e6a7",
+  "text_id": "Cessna_308_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "塞斯纳308",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "ca8f5c25ae52e04efbd6d4ee3600931f",
+            "Name": "塞斯纳308",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "军用轻型运输机",
+              "国籍": "美国",
+              "制造商": "塞斯纳",
+              "主要用户": "美国陆军",
+              "生产数量": "仅制造1架原型机",
+              "首飞时间": "1951年7月",
+              "研发背景": "基于成功的O1 Bird Dog观察机进行改进而来的军用轻型运输机",
+              "载客能力": "可搭载4名乘客",
+              "动力系统": "配备莱康明GSO580发动机,输出功率为375马力(280千瓦)",
+              "翼展": "14.33米",
+              "起落架类型": "尾轮式",
+              "最大起飞重量": "1,905公斤",
+              "性能表现": "在测试中,该机型能够在简陋的机场起降,携带454公斤的载荷,航程可达1,287公里(695海里)",
+              "最终选择": "美国陆军最终选择了德哈维兰加拿大公司(DHC2 Beaver机型)作为军用轻型运输机",
+              "技术规格": "机组人员:1人,载客量:3名乘客,载货量:1,000磅(450公斤),翼展:14.33米,最大起飞重量:1,905公斤,动力装置:莱康明GSO580发动机,航程:1,287公里(695海里)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Cessna_308_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "531118f950f90b10df5760e313924a61",
+            "Name": "美国陆军",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Cessna_308_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德哈维兰加拿大公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "8c5ffd16af4eaa3bc42cf5600f4e48e9",
+            "Name": "德哈维兰加拿大公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "DHC2 Beaver",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Cessna_308_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DHC2 Beaver",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "12b240ef9537542e342850f8894b35cb",
+            "Name": "DHC2 Beaver",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "DHC2 Beaver",
+              "被命名为": "L20A",
+              "数据来源": "aircraft_weapon_wiki_20251212/Cessna_308_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "塞斯纳308",
+        "predicate": "制造",
+        "object": "塞斯纳"
+      },
+      {
+        "subject": "塞斯纳308",
+        "predicate": "使用",
+        "object": "美国陆军"
+      },
+      {
+        "subject": "美国陆军",
+        "predicate": "选择",
+        "object": "DHC2 Beaver"
+      },
+      {
+        "subject": "DHC2 Beaver",
+        "predicate": "命名",
+        "object": "L20A"
+      },
+      {
+        "subject": "DHC2 Beaver",
+        "predicate": "制造",
+        "object": "德哈维兰加拿大公司"
+      }
+    ]
+  }
+}

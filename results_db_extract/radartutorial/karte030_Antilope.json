@@ -1,0 +1,87 @@
+{
+  "dealStatus": 1,
+  "task_id": "e4112158-3f5d-4a04-9457-3f99f270e6b6",
+  "text_id": "karte030_Antilope",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Antilope雷达系统",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "bed70d5d573e9b762ad7f38a88f6ddde",
+            "Name": "Antilope雷达系统",
+            "Model": "Antilope",
+            "Alias": "",
+            "Category": "多功能雷达",
+            "Role": "",
+            "Manufacturer": "-",
+            "Comments": "",
+            "Country": "法国",
+            "Frequency": "Ku波段",
+            "Range": "16海里(约30公里)",
+            "Altitude": "",
+            "Diameter": "-",
+            "Azimuth": "-",
+            "Elevation": "",
+            "RangeAccuracy": "-",
+            "AzimuthAccuracy": "",
+            "PeakPower": "-",
+            "AveragePower": "-",
+            "RPM": "-",
+            "Platform": "Mirage 2000N战斗机",
+            "Time": "1983年",
+            "Status": "已部署",
+            "image_url": "picimg11403001.jpg",
+            "ExtendInfo": {
+              "探测范围": "16海里(约30公里)",
+              "描述": "Antilope雷达是一款多功能雷达,工作于Ku波段,专为法国Mirage 2000N战斗机研制。其主要用途是作为地形跟随雷达(terrain-following radar),使战斗机能够在60米的高度以亚音速飞行,从而规避敌方地面的防空系统。其Antilope V版本通过将雷达探测到的地面信息与数字地图进行比对,提供了额外的导航辅助功能,能够实现精确的目标测距(最大测距距离为8海里/15公里)。该雷达采用行波管(traveling wave tube)来生成脉冲信号;雷达数据通过平视显示器(HUD)和三色多模式阴极射线管(CRT)进行显示,并同时传输至导航及武器控制系统。其天线采用平面阵列结构(flat array antenna),由多个波导槽式辐射器组成;与其他Mirage系列战斗机使用的雷达天线相比,该天线的形状较为不对称。在地形跟随模式下,该雷达的功能类似于地面高度测量仪。不过,该雷达在空对空作战模式下的最大探测距离较短,且在控制法国装备的ASMP空对地导弹时也存在局限性。",
+              "英文名称": "Radar System Antilope",
+              "数据来源": "radartutorial/karte030_Antilope"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Mirage 2000N战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "bc3e99829593e075d4cbe42305408757",
+            "Name": "Mirage 2000N战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "法国",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载平台": "Antilope雷达系统",
+              "数据来源": "radartutorial/karte030_Antilope"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Antilope雷达系统",
+        "predicate": "使用",
+        "object": "Mirage 2000N战斗机"
+      }
+    ]
+  }
+}

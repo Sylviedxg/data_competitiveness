@@ -1,0 +1,153 @@
+{
+  "dealStatus": 1,
+  "task_id": "c43dce87-a86a-49b8-8908-ed4b7c52a51c",
+  "text_id": "id15",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "RDM项目",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "cc6ed88e35051fcc0e28df1c4ad0dc41",
+            "Name": "RDM项目",
+            "Model": "RCA AR-88F (CRV-46246-A)",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "工作原理": "在AM或MCW模式下,解调器/音调调制单元会合并三台接收机的信号;其中信号最强的那台接收机会抑制其他接收机的信号并输出最终结果。在CW模式下,各接收机的检测信号会被整流为直流电压,这些电压通过二极管进行合并,最终由信号最强的那台接收机输出信号。输出信号会被送入比较器,并与预设的阈值电压进行比较;如果信号强度超过阈值,比较器会触发音调振荡器(其输出可通过电话线传输到远程设备)",
+              "辅助设备": "BC-1016纸带记录仪,DeLisser TP-100纸带牵引器",
+              "键控速度": "最高可达每分钟600个字符(600 wpm)",
+              "描述": "RDM是一种固定式分集接收设备,使用了三台RCA AR-88F接收机(型号也称为CRV-46246-A)。整个系统安装在一个7英尺高的机架内,内部包含三台接收机天线连接面板解调器/音调调制单元显示器单元扬声器单元以及电源。这三台接收机需要分别与三根间距为1000英尺的偶极子天线配合使用(呈三角形排列)。在民用领域,该设备被称为DR-89",
+              "数据来源": "data_navy_radio_20251215/id15"
+            }
+          }
+        ]
+      },
+      {
+        "name": "BC-1016纸带记录仪",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "5b2fe7bdec1a1771f483c4eb21f99f02",
+            "Name": "BC-1016纸带记录仪",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "Waters Conley公司",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "记录速度": "每分钟300-400个字符",
+              "记录介质": "3/8英寸宽的纸带",
+              "用途": "记录摩尔斯电码",
+              "数据来源": "data_navy_radio_20251215/id15"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DeLisser TP-100纸带牵引器",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "2b50c36f6ec73c42e8ba7ea184a18698",
+            "Name": "DeLisser TP-100纸带牵引器",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "用途": "用于将纸带从记录仪中取出,以便进一步处理或复制信息",
+              "数据来源": "data_navy_radio_20251215/id15"
+            }
+          }
+        ]
+      },
+      {
+        "name": "TBK-16型发射机",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "cd93f741c25a5df6c278ac3c67be3c83",
+            "Name": "TBK-16型发射机",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "键控技术": "真空管键控技术",
+              "电子管型号": "807型电子管",
+              "键控速度": "高达每分钟500个字符",
+              "数据来源": "data_navy_radio_20251215/id15"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "RDM项目",
+        "predicate": "使用",
+        "object": "BC-1016纸带记录仪"
+      },
+      {
+        "subject": "RDM项目",
+        "predicate": "使用",
+        "object": "DeLisser TP-100纸带牵引器"
+      },
+      {
+        "subject": "RDM项目",
+        "predicate": "使用",
+        "object": "TBK-16型发射机"
+      }
+    ]
+  },
+  "error_msg": ""
+}

@@ -1,0 +1,179 @@
+{
+  "dealStatus": 1,
+  "task_id": "5886fd05-a4db-4133-9eef-3dda3c47fb97",
+  "text_id": "isapo",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "临时型轻武器防护背心",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "255d2a3badcd389f672e66a00eaec4e1",
+            "Name": "临时型轻武器防护背心",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "16.5磅",
+            "image_url": "",
+            "ExtendInfo": {
+              "主要组成部分": "背心主体及陶瓷材质的轻武器防护板",
+              "迷彩图案": "林地迷彩与沙漠迷彩",
+              "售价": "330美元/件",
+              "采购数量": "4000件",
+              "采购单位": "美国陆军士兵系统司令部",
+              "采购资金来源": "中央资金与装备部署计划",
+              "使用单位": "美军欧洲部队(USAREUR)中的机动及非机动军事警察单位",
+              "库存管理单位": "PMSoldier部门",
+              "使用时间": "1996年3月获得军方批准",
+              "预计退役时间": "1999财年新型模块化防弹系统投入使用前",
+              "数据来源": "fas_20251202/isapo"
+            }
+          }
+        ]
+      },
+      {
+        "name": "PASGT防弹背心",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "4757f8c9b6ee365b5a8a5573eeb9c403",
+            "Name": "PASGT防弹背心",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "使用单位": "现役部队(尤其是步兵单位)",
+              "兼容装备": "ISAPO背心",
+              "数据来源": "fas_20251202/isapo"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Ranger Body Armor(RBA)",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "72f223a8f3b25ae7fe1341629eec4423",
+            "Name": "Ranger Body Armor(RBA)",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "兼容装备": "ISAPO背心",
+              "防护效果": "与ISAPO相当",
+              "数据来源": "fas_20251202/isapo"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军士兵系统司令部",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "8a616e04ad3bec0666ca44267ab65b2b",
+            "Name": "美国陆军士兵系统司令部",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/isapo"
+            }
+          }
+        ]
+      },
+      {
+        "name": "PMSoldier部门",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "8b63517e01df08869afda6bee7e56b04",
+            "Name": "PMSoldier部门",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/isapo"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Joint Endeavor行动",
+        "type": "事件",
+        "attributes": [
+          {
+            "ID": "6c7386316f54cd14f1d5a998dc988b68",
+            "Name": "Joint Endeavor行动",
+            "event_name": "",
+            "event_type": "",
+            "occurrence_time": "",
+            "location": "",
+            "initiator": "",
+            "participant": "",
+            "ExtendInfo": {
+              "参与单位": "美军欧洲部队(USAREUR)中的机动及非机动军事警察单位",
+              "数据来源": "fas_20251202/isapo"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "临时型轻武器防护背心",
+        "predicate": "兼容",
+        "object": "PASGT防弹背心"
+      },
+      {
+        "subject": "临时型轻武器防护背心",
+        "predicate": "兼容",
+        "object": "Ranger Body Armor(RBA)"
+      },
+      {
+        "subject": "临时型轻武器防护背心",
+        "predicate": "采购",
+        "object": "美国陆军士兵系统司令部"
+      },
+      {
+        "subject": "临时型轻武器防护背心",
+        "predicate": "使用",
+        "object": "美军欧洲部队(USAREUR)中的机动及非机动军事警察单位"
+      },
+      {
+        "subject": "临时型轻武器防护背心",
+        "predicate": "采购资金来源",
+        "object": "中央资金与装备部署计划"
+      },
+      {
+        "subject": "临时型轻武器防护背心",
+        "predicate": "库存管理单位",
+        "object": "PMSoldier部门"
+      },
+      {
+        "subject": "美军欧洲部队(USAREUR)中的机动及非机动军事警察单位",
+        "predicate": "参与",
+        "object": "Joint Endeavor行动"
+      }
+    ]
+  },
+  "error_msg": ""
+}

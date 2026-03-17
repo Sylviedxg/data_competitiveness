@@ -1,0 +1,131 @@
+{
+  "dealStatus": 1,
+  "task_id": "fbae7ee2-f494-4ff9-b818-a6e6b576a8ba",
+  "text_id": "q-18",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "波音MQ18蜂鸟无人机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "ff5725017b88fcb296100d8c745ed82f",
+            "Name": "波音MQ18蜂鸟无人机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "是",
+            "friend_foe": "",
+            "update_time": "2009年6月10日",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "MQ18",
+              "别名": "蜂鸟",
+              "长度": "10.7米(35英尺)",
+              "旋翼直径": "11.0米(36英尺)",
+              "重量": "1950公斤(4300磅)",
+              "最大飞行速度": "260公里/小时(140节)",
+              "最大升限": "8530米(28000英尺)",
+              "最大航程": "3150公里(1700海里)",
+              "续航时间": "约20小时",
+              "动力系统": "六缸活塞发动机,输出功率为290千瓦(390马力)",
+              "制造商": "波音公司",
+              "所属国家": "美国",
+              "数据来源": "designation-systems_20251217/q-18"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波音公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "5e8820bb91980d90d4cc551f65fa6ef3",
+            "Name": "波音公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "航空航天、国防系统",
+            "KeyProducts": "MQ18蜂鸟无人机",
+            "MajorCustomers": "美国特种作战司令部",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "波音公司",
+              "数据来源": "designation-systems_20251217/q-18"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Frontier Systems",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a3fa4e8a63fe5bcbfe1662bc4c925a57",
+            "Name": "Frontier Systems",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "无人机研发",
+            "KeyProducts": "MQ18蜂鸟无人机",
+            "MajorCustomers": "波音公司",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "Frontier Systems",
+              "数据来源": "designation-systems_20251217/q-18"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国特种作战司令部",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "0e9326e27cbfdd4ecf2a419f96683923",
+            "Name": "美国特种作战司令部",
+            "ServiceBranch": "特种作战",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/q-18"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "波音MQ18蜂鸟无人机",
+        "predicate": "制造",
+        "object": "波音公司"
+      },
+      {
+        "subject": "波音公司",
+        "predicate": "收购",
+        "object": "Frontier Systems"
+      },
+      {
+        "subject": "波音公司",
+        "predicate": "制造",
+        "object": "波音MQ18蜂鸟无人机"
+      },
+      {
+        "subject": "美国特种作战司令部",
+        "predicate": "使用",
+        "object": "波音MQ18蜂鸟无人机"
+      }
+    ]
+  }
+}

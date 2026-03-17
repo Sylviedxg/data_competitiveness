@@ -1,0 +1,118 @@
+{
+  "dealStatus": 1,
+  "task_id": "c1c8dd91-0d40-4703-9ce4-814046b859be",
+  "text_id": "ProMAQ_HRESH_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "HRESH",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "b58aed9d29220eb15fecbb7ea3e80fcd",
+            "Name": "HRESH",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "ProMAQ",
+            "length": "",
+            "weight": "7公斤",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "徘徊式弹药(Loitering Munition)",
+              "国家来源": "亚美尼亚",
+              "使用状态": "已投入服役",
+              "主要使用者": "亚美尼亚武装部队",
+              "载荷能力": "1.6公斤",
+              "最大飞行高度": "1公里",
+              "最大飞行距离": "20公里",
+              "备注": "HRESH一词在阿拉伯语中意为怪物(字面翻译),其名称也可能拼写为HREESH。该武器由亚美尼亚的ProMAQ公司研发,属于徘徊式弹药(Loitering Munition)类别。",
+              "历史": "HRESH首次亮相于2018年的ArmHiTec展览会上,与其它几种徘徊式弹药一同展出,成为亚美尼亚自主研发的首批此类武器。",
+              "特点": "该无人机与以色列的Hero30无人机存在外观相似之处。",
+              "操作方": "亚美尼亚武装部队",
+              "数据来源": "aircraft_weapon_wiki_20251212/ProMAQ_HRESH_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "亚美尼亚武装部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "5c17160e0c30ee3e73bc38405d286dbd",
+            "Name": "亚美尼亚武装部队",
+            "ServiceBranch": "武装部队",
+            "Country": "亚美尼亚",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/ProMAQ_HRESH_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ProMAQ",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "27303def522d9003d74f2bcd39765752",
+            "Name": "ProMAQ",
+            "Country": "亚美尼亚",
+            "FoundedYear": "",
+            "BusinessScope": "研发武器装备",
+            "KeyProducts": "HRESH",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/ProMAQ_HRESH_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "亚美尼亚",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "bd2a8e05646297511ca92ec2aaa0635a",
+            "Name": "亚美尼亚",
+            "Code": "Wiki:Armenia",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/ProMAQ_HRESH_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "HRESH",
+        "predicate": "制造",
+        "object": "ProMAQ"
+      },
+      {
+        "subject": "HRESH",
+        "predicate": "使用",
+        "object": "亚美尼亚武装部队"
+      },
+      {
+        "subject": "ProMAQ",
+        "predicate": "位于",
+        "object": "亚美尼亚"
+      },
+      {
+        "subject": "亚美尼亚武装部队",
+        "predicate": "隶属",
+        "object": "亚美尼亚"
+      }
+    ]
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "dealStatus": 1,
+  "task_id": "0f3cf878-877e-49b1-b426-0349bdde504d",
+  "text_id": "karte071_GRS_Telefunken",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "GRS Telefunken",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "2030e2e49d5f1cae79332cbac4b6fe0b",
+            "Name": "GRS Telefunken",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "Telefunken 公司",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "1 兆瓦(MW)",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "logostelefunken.png",
+            "ExtendInfo": {
+              "频率": "1325 MHz(L波段)",
+              "脉冲重复频率(PRF)": "500 次/秒",
+              "脉冲宽度": "2 秒",
+              "探测范围": "120 海里",
+              "天线旋转速度": "6 转/分钟(6 rpm)",
+              "研发时间": "1955 至 1958 年",
+              "安装时间": "1960 至 1962 年",
+              "安装地点": "汉诺威法兰克福和慕尼黑附近的三个指定地点",
+              "传输距离": "30 公里",
+              "描述": "德国空中交通管理系统中早期使用的雷达设备",
+              "数据来源": "radartutorial/karte071_GRS_Telefunken"
+            }
+          }
+        ]
+      },
+      {
+        "name": "EADS公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "21fc9d1396ccd705594a7aba1bbc93e7",
+            "Name": "EADS公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "EADS公司",
+              "描述": "2004年由EADS公司制造",
+              "数据来源": "radartutorial/karte071_GRS_Telefunken"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Telefunken 公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "40f97686315504530b597829074ffd3f",
+            "Name": "Telefunken 公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "负责GRS Telefunken雷达的研发与生产",
+              "数据来源": "radartutorial/karte071_GRS_Telefunken"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "GRS Telefunken",
+        "predicate": "制造",
+        "object": "EADS公司"
+      },
+      {
+        "subject": "GRS Telefunken",
+        "predicate": "制造",
+        "object": "Telefunken 公司"
+      },
+      {
+        "subject": "GRS Telefunken",
+        "predicate": "位于",
+        "object": "汉诺威"
+      }
+    ]
+  }
+}

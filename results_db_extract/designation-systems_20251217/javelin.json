@@ -1,0 +1,93 @@
+{
+  "dealStatus": 1,
+  "task_id": "2b9ca7e3-6a14-4ff9-a2a3-ad197b3224ab",
+  "text_id": "javelin",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Aerolab Javelin / Aerolab Argo D4",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "c9c8a05db79a214a8a9a1af68a0af8dd",
+            "Name": "Aerolab Javelin / Aerolab Argo D4",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Aerolab 公司",
+            "length": "14.85 米(48 英尺 8.8 英寸)",
+            "weight": "3430 公斤(7570 磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "飞行速度": "马赫数 18.5",
+              "最大飞行高度": "1000 公里(620 英里)",
+              "有效载荷": "约 60 公斤(130 磅)",
+              "推进系统": "第一级:ABL M6 固体燃料火箭发动机,推力 365 千牛顿(82,000 磅),燃烧时间为 5 秒;第二/三级:ABL M5 固体燃料火箭发动机,推力 217 千牛顿(48,700 磅),燃烧时间为 3.4 秒;第四级:ABL X248 Altair 固体燃料火箭发动机,推力 14 千牛顿(3,150 磅),燃烧时间为 40 秒",
+              "首次使用时间": "1959 年 7 月 7 日",
+              "使用单位": "美国空军、NASA",
+              "使用时间范围": "美国空军:1959-1969;NASA:1959-1976",
+              "发射数量": "至少 79 枚",
+              "数据来源": "designation-systems_20251217/javelin"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Aerolab 公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "d5b7adccb99f0aa4796a75a00da2abac",
+            "Name": "Aerolab 公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "研制探空火箭",
+            "KeyProducts": "Aerolab Javelin / Aerolab Argo D4",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/javelin"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "40a6988850c411277bf98a650dc14e17",
+            "Name": "美国空军",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/javelin"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Aerolab Javelin / Aerolab Argo D4",
+        "predicate": "制造",
+        "object": "Aerolab 公司"
+      },
+      {
+        "subject": "Aerolab Javelin / Aerolab Argo D4",
+        "predicate": "使用",
+        "object": "美国空军"
+      },
+      {
+        "subject": "Aerolab Javelin / Aerolab Argo D4",
+        "predicate": "使用",
+        "object": "NASA"
+      }
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "dealStatus": 1,
+  "task_id": "922b050d-b887-4da0-9659-0d8db1fe7f2b",
+  "text_id": "Ducrot_SLD_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Ducrot SLD",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "e94992967e7fbddd0b9b808f9477ce4a",
+            "Name": "Ducrot SLD",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "战斗机",
+            "country_code": "",
+            "country_name": "意大利",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Ducrot",
+              "设计者": "Ing. Manlio Stiavelli与Guido Luzzatti",
+              "制造年份": "1918年",
+              "翼面积": "22平方米",
+              "空重": "610千克",
+              "总重": "810千克",
+              "动力系统": "1台Hispano-Suiza 8B V-8水冷活塞发动机(150千瓦/200马力)",
+              "最大速度": "300公里/小时(190英里/小时)",
+              "爬升率": "8.333米/秒(1,640.4英尺/分钟)",
+              "升到5,000米的高度所需时间": "10分钟",
+              "数据来源": "weapon_other_wiki_20251214/Ducrot_SLD_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "意大利皇家空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "1d830ae2f11e2fc5fda740ac59983401",
+            "Name": "意大利皇家空军",
+            "ServiceBranch": "空军",
+            "Country": "意大利",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Ducrot_SLD_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Ducrot SLD",
+        "predicate": "制造",
+        "object": "Ducrot"
+      },
+      {
+        "subject": "Ducrot SLD",
+        "predicate": "使用",
+        "object": "意大利皇家空军"
+      }
+    ]
+  },
+  "error_msg": ""
+}

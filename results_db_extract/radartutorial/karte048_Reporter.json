@@ -1,0 +1,121 @@
+{
+  "dealStatus": 1,
+  "task_id": "8c2d90c7-11ae-49ee-88b4-cc413f502f55",
+  "text_id": "karte048_Reporter",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Reporter",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "a3e4aab283795bd1ed23b4127509ffc2",
+            "Name": "Reporter",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "Hollandse Signaalapparaten BV(SIGNAAL)",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "X波段",
+            "Range": "40公里",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "Peak Power",
+            "AveragePower": "Average Power",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "picimg0404801s.jpg",
+            "ExtendInfo": {
+              "工作高度范围": "15米至4000米",
+              "探测范围": "40公里",
+              "天线旋转速度": "Antenna Rotation Speed",
+              "平均故障间隔时间": "MTBCF Mean Time Between Critical Failures",
+              "平均修复时间": "MTTR Mean Time To Repair",
+              "数据来源": "radartutorial/karte048_Reporter"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Bharat Electronics有限公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a3349062e4f252ce3aa580de2b82ba3f",
+            "Name": "Bharat Electronics有限公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Bharat Electronics有限公司",
+              "备注": "根据授权协议进行了改进与升级",
+              "数据来源": "radartutorial/karte048_Reporter"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "ef1c9ff07a6a7835a664fce1f71091e1",
+            "Name": "Christian Wolff",
+            "FullName": "Christian Wolff",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "备注": "发布者",
+              "数据来源": "radartutorial/karte048_Reporter"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Reporter",
+        "predicate": "制造",
+        "object": "Hollandse Signaalapparaten BV(SIGNAAL)"
+      },
+      {
+        "subject": "Bharat Electronics有限公司",
+        "predicate": "升级",
+        "object": "Reporter"
+      },
+      {
+        "subject": "Christian Wolff",
+        "predicate": "发布",
+        "object": "Reporter"
+      },
+      {
+        "subject": "Reporter",
+        "predicate": "来源",
+        "object": "YouTube频道"
+      }
+    ]
+  }
+}

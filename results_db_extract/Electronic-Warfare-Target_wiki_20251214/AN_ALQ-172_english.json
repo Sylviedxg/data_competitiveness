@@ -1,0 +1,300 @@
+{
+  "dealStatus": 1,
+  "task_id": "1115db65-e2d1-48d9-b4d7-09e06dbf293a",
+  "text_id": "AN_ALQ-172_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ALQ172",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "d865c57a5fb9a9c3ec82a73211731560",
+            "Name": "ALQ172",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "ITT Avionics (以及L3Harris)",
+            "length": "",
+            "weight": "1,631磅(740公斤)",
+            "image_url": "",
+            "ExtendInfo": {
+              "服役状态": "仍在服役中",
+              "设计方": "ITT Avionics",
+              "上市时间": "1984年",
+              "生产周期": "1984年至今",
+              "累计产量": "940套",
+              "产品特性": "属于可在线更换的单元(Linearly Replaceable Unit, LRU)类型",
+              "工作频率范围": "0.118赫兹(对应波长约299.817厘米)",
+              "输入电源": "115200伏交流电(400赫兹);同时支持28伏直流电",
+              "应用领域": "仅由美国空军(US Air Force)使用",
+              "搭载平台": "AC130H Spectre, AC130U Spooky, B52H同温层堡垒轰炸机, MC130E战斗鹰(Combat Talon), MC130H战斗鹰II(Combat Talon II)",
+              "版本说明": "ALQ172是基于ALQ117(V)开发的集成式机载电子对抗系统,适用于多种军用飞机型号。最初由ITT Avionics于20世纪80年代初研制,后由L3Harris Technologies继续改进。该系统的设计目的是提升B52轰炸机的抗电子干扰能力(尤其是针对低空威胁的防护性能)",
+              "历史沿革": "- 1984年首次交付给美军; - 1996年,Battelle Memorial Institute的分析报告显示ALQ172的维修成本极高(导致每飞行小时的维护费用最高); - 美国空军随后实施了ECP 93工程改造计划,升级了系统的计算机内存与处理性能; - 1996财年,空军要求在AC130H战机上安装改进版的ALQ172(取代原有的V1版本及无法维护的ALQ131干扰装置); - 同期,特种作战部队(SOF)的AC130UMC130H及MC130E战机也配备了该系统(每个飞机配备两个ALQ172子系统)",
+              "后续升级": "- 1997财年,研究团队指出飞机需要额外一套ALQ172系统以实现全面防护; - 随后的升级包括新增地理定位功能更先进的电子对抗技术及新技术; - 这些升级属于2021年可维护性及可靠性系统(MARS)项目的一部分(为期10年耗资9.47亿美元),旨在提升B52电子对抗系统的整体性能; - 截至2024年中,已有9个ALQ172组件完成升级;其中LRU 134和10版本采用了新型高压电源模块",
+              "展望": "在持续的技术支持和升级下,ALQ172预计将持续服役至2040年代甚至更久",
+              "系统功能": "该系统与飞机的控制系统及显示设备集成在一起,能够同时应对多种复杂的雷达威胁(包括脉冲雷达连续波雷达脉冲多普勒雷达以及单脉冲雷达)。通过采用数字频率鉴别(DFD)技术,系统能够准确识别雷达信号的脉冲宽度到达角度(AOA)以及脉冲重复频率(PRF),并对这些信号进行解交织与处理",
+              "干扰手段": "点噪声干扰扫频干扰距离-角度欺骗以及虚假目标生成",
+              "型号分布": "- ANALQ172(V)1: 安装在MC130HSpectre及AC130USpooky型飞机上; - ANALQ172(V)2: 安装在B52HStratofortress轰炸机上; - ANALQ172(V)3: 安装在AC130HSpectre型飞机上,其频率覆盖范围可扩展至40 GHz(波长7.5毫米)",
+              "技术参数": "- 每架飞机上的系统数量: 2套; - 工作频率范围: - 低频段:0.12 GHz(波长3001500米); - 中频段:26 GHz(波长150500米); - 高频段:618 GHz(波长50170米); - 每个系统包含的独立功能单元(LRU)数量: 7个; - 每架飞机配备的天线数量: 7个",
+              "组件列表": "1. LRU1(干扰接收器): - 负责检测并数字化敌方雷达信号;对信号进行特征分析(如脉冲宽度脉冲重复频率等),并执行信号处理; - 部件编号:R2247ALQ172; 2. LRU2(高压电源模块): - 为发射机调制电路提供所需的高压电力;同时负责电源调节及冷却系统的控制; - 部件编号:A3014021; 3. LRU3(调制器/天线控制单元): - 负责发射机的波形调制与天线切换控制;相关接线细节可能因具体型号而异; - 部件编号:A3014051; 4. LRU4(干扰发射器/功率放大器): - 负责放大干扰信号;同时具备生成欺骗性雷达波形的功能; - 部件编号:A3014081; 5. LRU5(机箱/接口单元): - 用于安装各类电子设备;包含非射频电路接口连接及电气接口; - 部件编号:A3014101; 6. LRU6(天线放大/转换模块): - 用于接收/发射信号的放大与转换;适用于中高频段的天线系统; - 部件编号:A3014141; 7. LRU7(辅助接收/处理模块): - 作为辅助接收或处理单元,通常与其他组件共同封装使用;具体功能取决于安装环境; - 部件编号:A3014161; 8. LRU8(人机界面单元): - 提供操作员所需的显示界面与控制功能(包括显示屏控制面板等); - 根据安装需求,该模块也可能被拆分为多个独立的LRU; - 部件编号:A3014201; 9. LRU9(电源/滤波模块): - 负责电源供应及信号滤波;同时包含用于信号路由的小型辅助模块; - 部件编号:A3014251; 10. LRU10(升级模块): - 作为MARS升级计划中的关键组件,主要用于提升系统的处理能力或波形生成功能; - 部件编号:A3014301",
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/AN_ALQ-172_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AC130H Spectre",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "8bb223a932ddd8885dd055ed999b59a1",
+            "Name": "AC130H Spectre",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载平台": "ALQ172",
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/AN_ALQ-172_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AC130U Spooky",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "4de95661139bbe6e713b5e1ca92d8827",
+            "Name": "AC130U Spooky",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载平台": "ALQ172",
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/AN_ALQ-172_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "B52H同温层堡垒轰炸机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "94f52515f4926c00af0d88881adbb544",
+            "Name": "B52H同温层堡垒轰炸机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载平台": "ALQ172",
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/AN_ALQ-172_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MC130E战斗鹰(Combat Talon)",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "b776e1a2b995b0d47c0bdef69ec10a19",
+            "Name": "MC130E战斗鹰(Combat Talon)",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载平台": "ALQ172",
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/AN_ALQ-172_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MC130H战斗鹰II(Combat Talon II)",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "53fa60f3109782e89505a0d9cc3846f2",
+            "Name": "MC130H战斗鹰II(Combat Talon II)",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载平台": "ALQ172",
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/AN_ALQ-172_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ITT Avionics",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "6da5f4d10efca5b5464eea215fd759fe",
+            "Name": "ITT Avionics",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "电子战系统设计与制造",
+            "KeyProducts": "ALQ172",
+            "MajorCustomers": "美国空军",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "ALQ172",
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/AN_ALQ-172_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "L3Harris Technologies",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "020b72ad237f64717a5b2c9796335500",
+            "Name": "L3Harris Technologies",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "电子战系统改进与升级",
+            "KeyProducts": "ALQ172",
+            "MajorCustomers": "美国空军",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "ALQ172",
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/AN_ALQ-172_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "56dc88af3e40311e9e4fb5ffeb5a197a",
+            "Name": "美国空军",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/AN_ALQ-172_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ALQ172",
+        "predicate": "使用",
+        "object": "AC130H Spectre"
+      },
+      {
+        "subject": "ALQ172",
+        "predicate": "使用",
+        "object": "AC130U Spooky"
+      },
+      {
+        "subject": "ALQ172",
+        "predicate": "使用",
+        "object": "B52H同温层堡垒轰炸机"
+      },
+      {
+        "subject": "ALQ172",
+        "predicate": "使用",
+        "object": "MC130E战斗鹰(Combat Talon)"
+      },
+      {
+        "subject": "ALQ172",
+        "predicate": "使用",
+        "object": "MC130H战斗鹰II(Combat Talon II)"
+      },
+      {
+        "subject": "ITT Avionics",
+        "predicate": "制造",
+        "object": "ALQ172"
+      },
+      {
+        "subject": "L3Harris Technologies",
+        "predicate": "制造",
+        "object": "ALQ172"
+      },
+      {
+        "subject": "美国空军",
+        "predicate": "使用",
+        "object": "ALQ172"
+      }
+    ]
+  }
+}

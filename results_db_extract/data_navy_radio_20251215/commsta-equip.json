@@ -1,0 +1,120 @@
+{
+  "dealStatus": 1,
+  "task_id": "c5451212-7816-4705-8f4f-3022f8187b84",
+  "text_id": "commsta-equip",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AN/FRQ-9",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "d9d4ff1ef6af2184b1f9a13b602bb01f",
+            "Name": "AN/FRQ-9",
+            "Model": "AN/FRQ-9",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "data_navy_radio_20251215/commsta-equip"
+            }
+          }
+        ]
+      },
+      {
+        "name": "R-390分集通信系统",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "79d456b17475a100cafebe211f940d0c",
+            "Name": "R-390分集通信系统",
+            "Model": "R-390分集通信系统",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "技术": "基于AN/FRR-38及AN/FRR-41技术",
+              "数据来源": "data_navy_radio_20251215/commsta-equip"
+            }
+          }
+        ]
+      },
+      {
+        "name": "URA-8A型RTTY调制解调器",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "8e560c5a51b1cd767b1fc1fa1b461526",
+            "Name": "URA-8A型RTTY调制解调器",
+            "Model": "URA-8A型RTTY调制解调器",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "data_navy_radio_20251215/commsta-equip"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "R-390分集通信系统",
+        "predicate": "使用",
+        "object": "AN/FRR-38"
+      },
+      {
+        "subject": "R-390分集通信系统",
+        "predicate": "使用",
+        "object": "AN/FRR-41"
+      },
+      {
+        "subject": "R-390分集通信系统",
+        "predicate": "使用",
+        "object": "URA-8A型RTTY调制解调器"
+      },
+      {
+        "subject": "Salinas地区",
+        "predicate": "使用",
+        "object": "R-390分集通信系统"
+      }
+    ]
+  },
+  "error_msg": ""
+}

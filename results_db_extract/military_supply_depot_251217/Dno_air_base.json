@@ -1,0 +1,137 @@
+{
+  "dealStatus": 1,
+  "task_id": "af804178-f2d1-4819-a39f-00d76c823739",
+  "text_id": "Dno_air_base",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "德诺市机场",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "b984af2095aee67ccd099ee5bb855052",
+            "Name": "德诺市机场",
+            "acquire_time": "",
+            "icao": "XLOD",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "",
+            "apttype_name": "军事基地",
+            "country_code": "",
+            "country_name": "",
+            "state": "",
+            "city": "",
+            "full_name": "",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "253英尺(约77米)",
+            "taf_elevation_m": "",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "airport_use": "",
+            "runways_count": "1",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "运营单位": "苏联空军(Soviet Air Force)",
+              "地理位置": "俄罗斯普斯科夫州德诺市",
+              "所在地区": "普斯科夫州(Pskov Oblast)",
+              "坐标": "未明确给出",
+              "跑道长度/英尺": "9,514英尺(2,900米)",
+              "历史背景": "该机场最初是苏联在二战前为红军空军设立的军事基地,主要隶属于第7集团军(主要由第54和第59战斗机旅组成)。1941年,纳粹德国在巴巴罗萨行动中占领了该基地,并将其更名为Flugplatz Griwotschki。战后,该基地遭到苏联空军的袭击,摧毁了大量德国飞机,导致德国在该地区的航空活动陷入瘫痪。1944年,基地被撤退的德军彻底摧毁,如今仅剩下一片空地",
+              "数据来源": "military_supply_depot_251217/Dno_air_base"
+            }
+          }
+        ]
+      },
+      {
+        "name": "苏联空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "cb5ff57c894ea5ef72452b45ddb37398",
+            "Name": "苏联空军",
+            "ServiceBranch": "空军",
+            "Country": "苏联",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Dno_air_base"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第7集团军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "e546c6956f31cced3cca1ea2d1851afa",
+            "Name": "第7集团军",
+            "ServiceBranch": "陆军",
+            "Country": "苏联",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Dno_air_base"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第54战斗机旅",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "34219079e4f180eb9e57f9cd1ef8acba",
+            "Name": "第54战斗机旅",
+            "ServiceBranch": "空军",
+            "Country": "苏联",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Dno_air_base"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第59战斗机旅",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "51aa6c16cdc88dea9e2440aecbf8ac3a",
+            "Name": "第59战斗机旅",
+            "ServiceBranch": "空军",
+            "Country": "苏联",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Dno_air_base"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "德诺市机场",
+        "predicate": "隶属",
+        "object": "苏联空军"
+      },
+      {
+        "subject": "第7集团军",
+        "predicate": "包含",
+        "object": "第54战斗机旅"
+      },
+      {
+        "subject": "第7集团军",
+        "predicate": "包含",
+        "object": "第59战斗机旅"
+      }
+    ]
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "dealStatus": 1,
+  "task_id": "68910373-a47f-40ad-835e-68df31c47306",
+  "text_id": "Nieuport-Macchi_Parasol_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "NieuportMacchi Parasol",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "1efd14a8351450bc51be0f3c9c2a1f05",
+            "Name": "NieuportMacchi Parasol",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "观测机",
+              "国籍": "意大利",
+              "制造商": "NieuportMacchi",
+              "主要使用者": "意大利皇家陆军",
+              "生产数量": "42架",
+              "长度": "7.20米",
+              "翼展": "13.00米",
+              "高度": "3.10米",
+              "翼面积": "24.0平方米",
+              "空重": "400千克",
+              "总重": "600千克",
+              "发动机": "1台Gnome 7 Lambda型旋转活塞发动机",
+              "功率": "60千瓦(80马力)",
+              "螺旋桨": "双叶片固定螺距螺旋桨",
+              "最大速度": "125公里/小时",
+              "失速速度": "70公里/小时",
+              "续航里程": "400公里",
+              "实用升限": "2,700米",
+              "上升到2,000米所需时间": "26分钟",
+              "机组人员": "2人",
+              "数据来源": "aircraft_weapon_wiki_20251212/Nieuport-Macchi_Parasol_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "意大利皇家陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "cddea3c4e5959ecb6d85bbb85737b0be",
+            "Name": "意大利皇家陆军",
+            "ServiceBranch": "陆军",
+            "Country": "意大利",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Nieuport-Macchi_Parasol_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "意大利",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "15a48a00931c0a965fb101581832dea1",
+            "Name": "意大利",
+            "Code": "Italy",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Nieuport-Macchi_Parasol_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "NieuportMacchi Parasol",
+        "predicate": "制造",
+        "object": "NieuportMacchi"
+      },
+      {
+        "subject": "NieuportMacchi Parasol",
+        "predicate": "使用",
+        "object": "意大利皇家陆军"
+      },
+      {
+        "subject": "意大利皇家陆军",
+        "predicate": "隶属",
+        "object": "意大利"
+      }
+    ]
+  }
+}

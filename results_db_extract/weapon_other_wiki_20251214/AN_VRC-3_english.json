@@ -1,0 +1,153 @@
+{
+  "dealStatus": 1,
+  "task_id": "51752444-8ed9-4848-85fb-1fc532796877",
+  "text_id": "AN_VRC-3_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "SCR-300",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "695bc77da15d5e6c70d686767f9c69af",
+            "Name": "SCR-300",
+            "Model": "SCR-300",
+            "Alias": "对讲机",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "生产厂商": "摩托罗拉公司",
+              "制造时间": "1940年",
+              "工作频率范围": "未提供具体频率数据",
+              "射频功率输出": "0.3 瓦特",
+              "频率校准": "使用晶体振荡器(频率为 4.3 MHz)",
+              "通信范围": "大约 3 英里(4.8 公里)",
+              "电源": "振动器提供(vibrator power supply)",
+              "正式名称": "AN/VRC-3",
+              "使用单位": "美国信号部队(US Signal Corps)",
+              "使用时期": "第二次世界大战期间",
+              "类型": "便携式调频(FM)无线电收发器",
+              "相关技术手册": "TM 11-242, TM 11-983, TM 11-637",
+              "数据来源": "weapon_other_wiki_20251214/AN_VRC-3_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AN/VRC-3",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "1e9cb50c3c7a1b9b4aae0e0677a4751f",
+            "Name": "AN/VRC-3",
+            "Model": "AN/VRC-3",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "正式名称": "AN/VRC-3",
+              "使用单位": "美国信号部队(US Signal Corps)",
+              "使用时期": "第二次世界大战期间",
+              "类型": "便携式调频(FM)无线电收发器",
+              "相关技术手册": "TM 11-637",
+              "数据来源": "weapon_other_wiki_20251214/AN_VRC-3_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "摩托罗拉公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "bde8317931ea0520abc71e86aa8ab569",
+            "Name": "摩托罗拉公司",
+            "Country": "美国",
+            "FoundedYear": "未提供",
+            "BusinessScope": "无线电设备研发与制造",
+            "KeyProducts": "SCR-300, AN/VRC-3",
+            "MajorCustomers": "美国战争部(War Department)",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/AN_VRC-3_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国信号部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "62ea331766f84aaf9caf6ca851df7a74",
+            "Name": "美国信号部队",
+            "ServiceBranch": "美国陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/AN_VRC-3_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "SCR-300",
+        "predicate": "制造",
+        "object": "摩托罗拉公司"
+      },
+      {
+        "subject": "SCR-300",
+        "predicate": "使用",
+        "object": "美国信号部队"
+      },
+      {
+        "subject": "AN/VRC-3",
+        "predicate": "使用",
+        "object": "美国信号部队"
+      },
+      {
+        "subject": "摩托罗拉公司",
+        "predicate": "制造",
+        "object": "SCR-300"
+      },
+      {
+        "subject": "摩托罗拉公司",
+        "predicate": "制造",
+        "object": "AN/VRC-3"
+      },
+      {
+        "subject": "美国战争部",
+        "predicate": "委托",
+        "object": "摩托罗拉公司"
+      }
+    ]
+  },
+  "error_msg": ""
+}

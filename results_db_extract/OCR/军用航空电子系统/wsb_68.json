@@ -1,0 +1,165 @@
+{
+  "dealStatus": 1,
+  "task_id": "c972f6a0-9603-4b12-a782-4e5b0766b776",
+  "text_id": "未识别型号_68",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "VIGIL系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "3900df6a41282a3b30a430f54fe655b7",
+            "Name": "VIGIL系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "23 磅",
+            "image_url": "",
+            "ExtendInfo": {
+              "探测器": "单碲镉汞探测器，工作在8~14微米波段",
+              "扫描速率": "600 行/秒",
+              "角分辨率": "<0.67 毫弧度",
+              "像素数": "8192 元/行,或者近似 4.9 兆像素/秒",
+              "数据来源": "军用航空电子系统/wsb_68"
+            }
+          }
+        ]
+      },
+      {
+        "name": "泰利斯/维丁(Thales/Vinten)公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "4d86fe6348b0d7f251d6bf5b7b8b00e6",
+            "Name": "泰利斯/维丁(Thales/Vinten)公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "VIGIL系统",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "军用航空电子系统/wsb_68"
+            }
+          }
+        ]
+      },
+      {
+        "name": "F-4K 幻影战机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "8c3903562a79fe5289be2ffd0872114f",
+            "Name": "F-4K 幻影战机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "英国皇家空军",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "军用航空电子系统/wsb_68"
+            }
+          }
+        ]
+      },
+      {
+        "name": "狂风GR4a战机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "d1d72b5214d96f1ef7f1958459d0d205",
+            "Name": "狂风GR4a战机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "英国皇家空军",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "军用航空电子系统/wsb_68"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美洲虎超音速攻击机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "2d41bc1cd04ea706899c626aa55425a1",
+            "Name": "美洲虎超音速攻击机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "英国皇家空军",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "军用航空电子系统/wsb_68"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "泰利斯/维丁(Thales/Vinten)公司",
+        "predicate": "制造",
+        "object": "VIGIL系统"
+      },
+      {
+        "subject": "VIGIL系统",
+        "predicate": "使用",
+        "object": "狂风GR4a战机"
+      },
+      {
+        "subject": "VIGIL系统",
+        "predicate": "使用",
+        "object": "美洲虎超音速攻击机"
+      },
+      {
+        "subject": "VIGIL系统",
+        "predicate": "使用",
+        "object": "F-4K 幻影战机"
+      }
+    ]
+  }
+}

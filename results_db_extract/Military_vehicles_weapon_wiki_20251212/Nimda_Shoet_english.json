@@ -1,0 +1,132 @@
+{
+  "dealStatus": 1,
+  "task_id": "3a2545b1-9a84-42ab-b48d-e30a73ff1021",
+  "text_id": "Nimda_Shoet_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Shoet",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "8833cd25d368f0e6a839f50c955a71cc",
+            "Name": "Shoet",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Nimda Group",
+            "length": "",
+            "weight": "8 吨",
+            "image_url": "",
+            "ExtendInfo": {
+              "装甲厚度": "8 至 14 毫米",
+              "装甲类型": "倾斜式装甲",
+              "设计灵感来源": "苏联的 BTR152 型坦克",
+              "现状": "陈列在以色列的 Yad LaShiryon 博物馆中",
+              "动力系统": "一台隶属于通用汽车(General Motors)公司的 6 缸 V53 发动机以及 Allison MT643 自动液力变矩器",
+              "总输出功率": "172 马力",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Nimda_Shoet_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Nimda Group",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "c7f5d9558ab66970cb45551f358f7865",
+            "Name": "Nimda Group",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "研制装甲运兵车",
+            "KeyProducts": "Shoet",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Nimda_Shoet_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Yad LaShiryon 博物馆",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "30611e131c77c5821eb062f9e9f415b5",
+            "Name": "Yad LaShiryon 博物馆",
+            "Location": "以色列",
+            "Description": "陈列 Shoet 装甲运兵车",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Nimda_Shoet_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "以色列国防军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "410697a52f2bb1ae571fd91668f03642",
+            "Name": "以色列国防军",
+            "ServiceBranch": "陆军",
+            "Country": "以色列",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Nimda_Shoet_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "通用汽车",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e6df46d7d7b66091ed9476055e5a3b04",
+            "Name": "通用汽车",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "汽车制造",
+            "KeyProducts": "V53 发动机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Nimda_Shoet_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Shoet",
+        "predicate": "制造",
+        "object": "Nimda Group"
+      },
+      {
+        "subject": "Shoet",
+        "predicate": "位于",
+        "object": "Yad LaShiryon 博物馆"
+      },
+      {
+        "subject": "Shoet",
+        "predicate": "通过测试",
+        "object": "以色列国防军"
+      },
+      {
+        "subject": "V53 发动机",
+        "predicate": "隶属",
+        "object": "通用汽车"
+      }
+    ]
+  }
+}

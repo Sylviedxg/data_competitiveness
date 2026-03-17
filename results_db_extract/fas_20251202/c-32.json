@@ -1,0 +1,130 @@
+{
+  "dealStatus": 1,
+  "task_id": "4fb54b41-690e-4c09-860c-e50d52d123cc",
+  "text_id": "c-32",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "C32A",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "dbba4a8356e58dc744c01a065863fda6",
+            "Name": "C32A",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "否",
+            "friend_foe": "民用",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "长度": "155英尺3英寸(47.3米)",
+              "翼展": "124英尺10英寸(38.0米)",
+              "尾翼高度": "44英尺6英寸(13.6米)",
+              "发动机": "Pratt Whitney PW2000",
+              "最大起飞重量": "220,000磅(99,790千克)",
+              "燃油容量": "11,526美制加仑(43,625升)",
+              "最大航程": "3,950海里(约7,315公里)",
+              "飞行高度上限": "39,000英尺(11,885米)",
+              "巡航速度": "0.80马赫",
+              "搭载人员": "45名乘客和16名机组人员",
+              "设计航程": "4,150海里(约等于从安德鲁斯机场到德国法兰克福的距离)",
+              "制造国家": "美国",
+              "制造商": "波音公司",
+              "所属国家": "美国",
+              "数据来源": "fas_20251202/c-32"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Pratt Whitney PW2000",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "ba5cf1b3732c46395ffd89ee671720a5",
+            "Name": "Pratt Whitney PW2000",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Pratt & Whitney",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "推力": "41,700磅",
+              "数据来源": "fas_20251202/c-32"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国联邦航空管理局",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "d23df6c1c77ed1aa447e6c3bd00df507",
+            "Name": "美国",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/c-32"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波音公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "45a54e2ea8ff12c7dbf0f9c6fe84ef47",
+            "Name": "波音公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "航空航天制造",
+            "KeyProducts": "C32A",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/c-32"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "C32A",
+        "predicate": "制造",
+        "object": "波音公司"
+      },
+      {
+        "subject": "C32A",
+        "predicate": "使用",
+        "object": "Pratt Whitney PW2000"
+      },
+      {
+        "subject": "C32A",
+        "predicate": "符合标准",
+        "object": "美国联邦航空管理局"
+      }
+    ]
+  }
+}

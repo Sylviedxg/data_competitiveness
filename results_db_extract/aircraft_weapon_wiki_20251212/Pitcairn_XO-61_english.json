@@ -1,0 +1,93 @@
+{
+  "dealStatus": 1,
+  "task_id": "900ff8cb-5444-43aa-94ab-58141ae63b29",
+  "text_id": "Pitcairn_XO-61_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Pitcairn XO61",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "9682dbbbd8b4257498708eb354a6004d",
+            "Name": "Pitcairn XO61",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Pitcairn Aircraft Inc.",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "自转旋翼机(Autogyro)",
+              "国家起源": "美国",
+              "主要使用者": "美国陆军航空队(United States Army Air Forces)",
+              "其他型号名称": "PA44",
+              "合同代号": "MX157",
+              "数据来源": "aircraft_weapon_wiki_20251212/Pitcairn_XO-61_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Pitcairn Aircraft Inc.",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "b3a597d7fa679ab048e7d8f2f7ab4f46",
+            "Name": "Pitcairn Aircraft Inc.",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "设计和制造自转旋翼机",
+            "KeyProducts": "Pitcairn XO61",
+            "MajorCustomers": "美国陆军航空队(United States Army Air Forces)",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Pitcairn_XO-61_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "GA Aircraft",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a7e05d60aba1a38e3057465618e5ba17",
+            "Name": "GA Aircraft",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "收购并接管Pitcairn XO61相关合同",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Pitcairn_XO-61_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Pitcairn XO61",
+        "predicate": "制造",
+        "object": "Pitcairn Aircraft Inc."
+      },
+      {
+        "subject": "Pitcairn XO61",
+        "predicate": "被接管",
+        "object": "GA Aircraft"
+      },
+      {
+        "subject": "Pitcairn Aircraft Inc.",
+        "predicate": "制造",
+        "object": "Pitcairn XO61"
+      }
+    ]
+  }
+}

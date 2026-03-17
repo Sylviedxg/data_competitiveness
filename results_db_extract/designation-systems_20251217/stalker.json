@@ -1,0 +1,146 @@
+{
+  "dealStatus": 1,
+  "task_id": "7a26259c-7644-4b7e-a010-406dc6c5582b",
+  "text_id": "stalker",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Stalker",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "e68fd94b16b4c7aaa20199e8cb80078d",
+            "Name": "Stalker",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "2025年4月26日",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "Stalker",
+              "所属公司": "洛克希德马丁公司",
+              "翼展": "约3米(10英尺)",
+              "重量": "约6.4公斤(14磅)",
+              "飞行时长": "最高可飞行2小时",
+              "飞行高度": "可达4600米(15000英尺)",
+              "动力系统": "采用低噪音电动机及专用静音螺旋桨",
+              "传感器配置": "配备可见光弱光环境及红外摄像头,可搭配激光制导装置使用",
+              "传感器更换方式": "传感器模块通过可快速拆卸的旋转塔架进行更换",
+              "着陆方式": "着陆时传感器塔架会缩回机身内部",
+              "整体结构": "整个无人机系统(包括机体传感器模块及备用电池)可拆分为多个便于运输的部分",
+              "应用领域": "固体氧化物燃料电池(SOFC)技术的研发",
+              "衍生型号": "Stalker XE",
+              "燃料": "丙烷",
+              "续航能力": "是传统电池供电版本的4倍",
+              "发射方式": "通过弹射装置或轨道发射器进行发射",
+              "改装套件": "垂直起降(VTOL)改装套件",
+              "实际应用": "检测简易爆炸装置(IED)",
+              "最新版本": "Stalker VXE",
+              "飞行方式": "仅支持垂直起降(VTOL)飞行",
+              "机体结构": "更大的机体结构和重新设计的尾部结构",
+              "参考资料": "FlightGlobal.com, StrategyPage.com, 维基百科, 洛克希德马丁官方网站, 洛克希德马丁Stalker及Stalker VXE产品手册",
+              "数据来源": "designation-systems_20251217/stalker"
+            }
+          }
+        ]
+      },
+      {
+        "name": "洛克希德马丁公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "588157f7b56fad51bbc32d47e4a97ae8",
+            "Name": "洛克希德马丁公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "无人机研发与制造",
+            "KeyProducts": "Stalker无人机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "洛克希德马丁公司",
+              "数据来源": "designation-systems_20251217/stalker"
+            }
+          }
+        ]
+      },
+      {
+        "name": "RQ11 Raven",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "f9b1edfa5104608df8ba5c126760e41d",
+            "Name": "RQ11 Raven",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "RQ11 Raven",
+              "数据来源": "designation-systems_20251217/stalker"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国特种作战司令部",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "cced7349dc574d143dab8df1321e0a8c",
+            "Name": "美国特种作战司令部",
+            "ServiceBranch": "特种作战",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/stalker"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "洛克希德马丁公司",
+        "predicate": "制造",
+        "object": "Stalker"
+      },
+      {
+        "subject": "美国特种作战司令部",
+        "predicate": "计划取代",
+        "object": "RQ11 Raven"
+      },
+      {
+        "subject": "Stalker",
+        "predicate": "使用",
+        "object": "检测简易爆炸装置(IED)"
+      }
+    ]
+  }
+}

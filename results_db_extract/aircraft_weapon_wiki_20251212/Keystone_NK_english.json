@@ -1,0 +1,102 @@
+{
+  "dealStatus": 1,
+  "task_id": "e870b115-ea45-4a3e-b0b9-9da43a897e1b",
+  "text_id": "Keystone_NK_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Keystone NK",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "f933feeb40a4b5f882805ce7e41405c0",
+            "Name": "Keystone NK",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "双翼教练机",
+              "国籍": "美国",
+              "制造商": "Keystone Aircraft",
+              "主要用户": "美国海军(United States Navy)",
+              "生产数量": "20架",
+              "首次亮相": "1930年",
+              "首飞": "1928年",
+              "设计特点": "采用开放式驾驶舱设计,配备可转换的轮式或浮筒式起落架,动力来源为功率为220马力(164千瓦)的Wright R790 Whirlwind发动机",
+              "机组人员": "2人",
+              "长度": "26英尺6英寸(8.08米)",
+              "翼展": "37英尺0英寸(11.28米)",
+              "动力系统": "1台Wright R790 Whirlwind发动机,功率220马力(164千瓦)",
+              "最大速度": "116英里/小时(186公里/小时,101节)",
+              "航程": "375英里(603公里)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Keystone_NK_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "6800281ac106bba5aae4bc2492bc4ad2",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Keystone_NK_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Keystone Aircraft",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "83b948f655329068965d70dbde667d23",
+            "Name": "Keystone Aircraft",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "Keystone NK",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Keystone_NK_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Keystone NK",
+        "predicate": "制造",
+        "object": "Keystone Aircraft"
+      },
+      {
+        "subject": "Keystone NK",
+        "predicate": "使用",
+        "object": "美国海军"
+      }
+    ]
+  }
+}

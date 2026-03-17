@@ -1,0 +1,197 @@
+{
+  "dealStatus": 1,
+  "task_id": "17ce2cdb-9d06-4499-9272-93945b3268a7",
+  "text_id": "Jane_198",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "805SS",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "d346f8a80b30879edee89273896b13f5",
+            "Name": "805SS",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "服役",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "火控",
+              "频段": "I/J",
+              "研制厂商": "Maconi Radar Systems Ltd.",
+              "装备舰型": "护卫舰",
+              "技术特点": "805SS 雷达装备英国皇家海军 Type 22 和 Type 23 护卫舰，并用作 “海狼”(Sea Wolf)轻型导弹系统的跟踪雷达。众多国外客户都对这种适用于小型战舰的火控雷达系统非常感兴趣。",
+              "数据来源": "世界海用雷达手册/Jane_198"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Type 22",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "3771c04df9061a81a1fb97d5e67e5fb5",
+            "Name": "Type 22",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "装备情况": "装备805SS雷达",
+              "数据来源": "世界海用雷达手册/Jane_198"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Type 23",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "9b40eac121ace27ed0c7db2a64a90fd7",
+            "Name": "Type 23",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "装备情况": "装备805SS雷达",
+              "数据来源": "世界海用雷达手册/Jane_198"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Maconi Radar Systems Ltd.",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "6df793d0816e6c14015ad4c331ddcab5",
+            "Name": "Maconi Radar Systems Ltd.",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "研制厂商": "Maconi Radar Systems Ltd.",
+              "研制产品": "805SS雷达",
+              "数据来源": "世界海用雷达手册/Jane_198"
+            }
+          }
+        ]
+      },
+      {
+        "name": "海狼",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "970c8b2457aee2dca496563cd3226752",
+            "Name": "海狼",
+            "c_name": "海狼",
+            "e_name": "Sea Wolf",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "轻型导弹系统",
+              "数据来源": "世界海用雷达手册/Jane_198"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "805SS",
+        "predicate": "使用",
+        "object": "Type 22"
+      },
+      {
+        "subject": "805SS",
+        "predicate": "使用",
+        "object": "Type 23"
+      },
+      {
+        "subject": "805SS",
+        "predicate": "使用",
+        "object": "海狼"
+      },
+      {
+        "subject": "Maconi Radar Systems Ltd.",
+        "predicate": "制造",
+        "object": "805SS"
+      }
+    ]
+  }
+}

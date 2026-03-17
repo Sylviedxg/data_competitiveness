@@ -1,0 +1,152 @@
+{
+  "dealStatus": 1,
+  "task_id": "ac8998ef-6e69-466b-8cb3-1ed8de86e362",
+  "text_id": "Jane_9",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Unified Coastal Surveillance Radar",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "e44847a1b1d92c2fe8544c39bfec7790",
+            "Name": "Unified Coastal Surveillance Radar",
+            "Model": "Unified Coastal Surveillance Radar",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "20km~25km(水雷溅落), 2km~3km(漂浮式水雷), 15km~20km(海上浮标), 35km~45km(固定翼飞机), 45km~50km(直升机), 50km~55km(驱逐舰), 40km~50km(制导导弹舰), 6km~8km(捕渔船)",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "服役",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "标准海岸监视雷达",
+              "研制厂商": "Kintex",
+              "服役时间": "20世纪90年代",
+              "功能": "功能海岸和对空监视",
+              "主要应用": "水雷搜索和探测",
+              "技术特点": "用于对海面和空中目标进行探测的一种移动式多功能雷达系统；主要目的是在空中布雷行动中对布雷点进行探测和定位；对海监视；作为海岸警戒任务的一部分，对小型水上目标进行定位；导航和舰船安全控制；探测和跟踪低空飞行目标；商业航运管制；具有非常高的扫描速率，能够在水雷瞬间溅落时完成探测；波束方向图在水平面上很窄（用于探测水雷），在垂直面上很宽（用于探测布雷飞机）",
+              "安装平台": "ZIL-131越野车（一辆作为雷达车，另一辆作为野外通信中心）",
+              "系统组成": "旋转天线、发射机/接收机、平面位置显示器、截面扫描显示器、记录设备、自动数据采集设备、模拟器、两部汽油机电源（安装在拖车上）、过滤/通风设备、空调",
+              "分辨力": "距离：30m, 方位：0.7°",
+              "发射机": "峰值功率：90kW, 脉冲宽度：0.15μs, 0.3μs, 1.2μs",
+              "数据来源": "世界海用雷达手册/Jane_9"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ZIL-131",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "52abecc846b891246f28a62f5d40cb4a",
+            "Name": "ZIL-131",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "越野车",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "ZIL-131",
+              "描述": "用于安装雷达系统和野外通信中心",
+              "数据来源": "世界海用雷达手册/Jane_9"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Kintex",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a8b51075d217fb88f61893b8c236d41c",
+            "Name": "Kintex",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "雷达和电子战系统研制",
+            "KeyProducts": "Unified Coastal Surveillance Radar",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "Kintex",
+              "数据来源": "世界海用雷达手册/Jane_9"
+            }
+          }
+        ]
+      },
+      {
+        "name": "BULGARIA",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "2dea9b7c3b9d60d8cbee6880141630a4",
+            "Name": "BULGARIA",
+            "Code": "BGR",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "世界海用雷达手册/Jane_9"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Unified Coastal Surveillance Radar",
+        "predicate": "制造",
+        "object": "Kintex"
+      },
+      {
+        "subject": "Unified Coastal Surveillance Radar",
+        "predicate": "使用",
+        "object": "ZIL-131"
+      },
+      {
+        "subject": "Unified Coastal Surveillance Radar",
+        "predicate": "位于",
+        "object": "BULGARIA"
+      }
+    ]
+  }
+}

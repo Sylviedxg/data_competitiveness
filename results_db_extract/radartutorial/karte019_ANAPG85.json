@@ -1,0 +1,136 @@
+{
+  "dealStatus": 1,
+  "task_id": "20747040-9a74-4253-991c-fc0263515321",
+  "text_id": "karte019_ANAPG85",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANAPG85",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "10e2825cac73bc5d0ef17c081b42b3e6",
+            "Name": "ANAPG85",
+            "Model": "ANAPG85",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "诺斯罗普格鲁曼公司",
+            "Comments": "采用主动相控阵天线,由超过2,400个基于氮化镓(GaN)技术的收发模块组成",
+            "Country": "",
+            "Frequency": "K波段(IEEE命名)或J波段(北约命名)",
+            "Range": "225公里",
+            "Altitude": "",
+            "Diameter": "73.5厘米",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "F35闪电隐形多用途战斗机",
+            "Time": "预计2030年前投入使用",
+            "Status": "",
+            "image_url": "l.png",
+            "ExtendInfo": {
+              "英文名称": "ANAPG85",
+              "中文名称": "ANAPG85",
+              "数据来源": "radartutorial/karte019_ANAPG85"
+            }
+          }
+        ]
+      },
+      {
+        "name": "F35闪电隐形多用途战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "a44d371410365d900edc1c1ea8d26cd5",
+            "Name": "F35闪电隐形多用途战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "F35闪电",
+              "数据来源": "radartutorial/karte019_ANAPG85"
+            }
+          }
+        ]
+      },
+      {
+        "name": "诺斯罗普格鲁曼公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e3837df15d1f376cc469aef9c60acfad",
+            "Name": "诺斯罗普格鲁曼公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "ANAPG85雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "诺斯罗普格鲁曼公司",
+              "数据来源": "radartutorial/karte019_ANAPG85"
+            }
+          }
+        ]
+      },
+      {
+        "name": "洛克希德公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "25f2343614bb8712a0e91143868674ef",
+            "Name": "洛克希德公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "洛克希德公司",
+              "数据来源": "radartutorial/karte019_ANAPG85"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANAPG85",
+        "predicate": "使用",
+        "object": "F35闪电隐形多用途战斗机"
+      },
+      {
+        "subject": "诺斯罗普格鲁曼公司",
+        "predicate": "制造",
+        "object": "ANAPG85"
+      },
+      {
+        "subject": "洛克希德公司",
+        "predicate": "设计",
+        "object": "F35闪电隐形多用途战斗机"
+      }
+    ]
+  }
+}

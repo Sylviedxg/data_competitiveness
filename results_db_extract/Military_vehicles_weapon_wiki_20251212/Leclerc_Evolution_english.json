@@ -1,0 +1,77 @@
+{
+  "dealStatus": 1,
+  "task_id": "afed5342-e93c-4af3-9664-a69189ea64d4",
+  "text_id": "Leclerc_Evolution_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Leclerc Evolution",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "60da998694221a42c4d78c0873db1800",
+            "Name": "Leclerc Evolution",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "法国(France)",
+            "manufacturer": "Nexter Systems",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "生产年份": "2024年",
+              "生产数量": "1辆(原型车)",
+              "乘员人数": "4人",
+              "主武器": "ASCALON 120毫米/140毫米坦克炮",
+              "辅助武器": "ARX30 30毫米远程控制武器系统;7.62毫米机枪",
+              "技术特点": "配备自动装填功能的 ASCALON 坦克炮(可发射120毫米或140毫米炮弹),以及 ARX30 远程控制武器系统;同时配备 7.62毫米机枪和 Trophy 主动防护系统,支持使用远程操控的弹药",
+              "装备时间": "2030年",
+              "设计目的": "为那些不适合使用 Leopard 坦克的市场提供替代方案",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Leclerc_Evolution_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "KNDS France",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "33a7ef91e8ae1fc367582db633e6c9c1",
+            "Name": "KNDS France",
+            "Country": "法国",
+            "FoundedYear": "",
+            "BusinessScope": "开发制造第四代主战坦克原型车",
+            "KeyProducts": "Leclerc Evolution",
+            "MajorCustomers": "多个国家",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Leclerc_Evolution_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Leclerc Evolution",
+        "predicate": "制造",
+        "object": "Nexter Systems"
+      },
+      {
+        "subject": "Leclerc Evolution",
+        "predicate": "设计",
+        "object": "KNDS France"
+      },
+      {
+        "subject": "KNDS France",
+        "predicate": "合作谈判",
+        "object": "多个国家"
+      }
+    ]
+  }
+}

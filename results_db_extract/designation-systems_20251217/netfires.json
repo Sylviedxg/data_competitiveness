@@ -1,0 +1,184 @@
+{
+  "dealStatus": 1,
+  "task_id": "2a40dad6-19dd-4fe1-90f9-43e9469a4ad9",
+  "text_id": "netfires",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "雷神公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "1a21c39b73624e805fb7cfad5efd8768",
+            "Name": "雷神公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "导弹系统研发",
+            "KeyProducts": "PAM导弹",
+            "MajorCustomers": "美国陆军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/netfires"
+            }
+          }
+        ]
+      },
+      {
+        "name": "洛克希德马丁公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "60f96969e4acd15fa239f7ad4dd8246b",
+            "Name": "洛克希德马丁公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "导弹系统研发",
+            "KeyProducts": "LAM导弹",
+            "MajorCustomers": "美国陆军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/netfires"
+            }
+          }
+        ]
+      },
+      {
+        "name": "PAM导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "79ca48c498163f91da383e116f6e559a",
+            "Name": "PAM导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "雷神公司",
+            "length": "1.5米(5英尺)",
+            "weight": "45公斤(100磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "推进系统": "变推力固体燃料火箭发动机",
+              "射程": "40公里(25英里)",
+              "弹头类型": "多用途高爆弹头",
+              "数据来源": "designation-systems_20251217/netfires"
+            }
+          }
+        ]
+      },
+      {
+        "name": "LAM导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "1d7437b12172583df665f4b45be22818",
+            "Name": "LAM导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "洛克希德马丁公司",
+            "length": "1.5米(5英尺)",
+            "weight": "45公斤(100磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "推进系统": "涡轮喷气发动机",
+              "射程": "200公里(125英里)",
+              "弹头类型": "多用途高爆弹头",
+              "数据来源": "designation-systems_20251217/netfires"
+            }
+          }
+        ]
+      },
+      {
+        "name": "NetFires NLOSLS",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "ee6c8400617ed5033e575fc86c1fc312",
+            "Name": "NetFires NLOSLS",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "雷神公司、洛克希德马丁公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "射程": "40公里(25英里)/200公里(125英里)",
+              "推进系统": "变推力固体燃料火箭发动机、涡轮喷气发动机",
+              "数据来源": "designation-systems_20251217/netfires"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "4f556012f64581def52a17cf7dc02478",
+            "Name": "美国陆军",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/netfires"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "雷神公司",
+        "predicate": "制造",
+        "object": "PAM导弹"
+      },
+      {
+        "subject": "洛克希德马丁公司",
+        "predicate": "制造",
+        "object": "LAM导弹"
+      },
+      {
+        "subject": "雷神公司",
+        "predicate": "协同",
+        "object": "NetFires NLOSLS"
+      },
+      {
+        "subject": "洛克希德马丁公司",
+        "predicate": "协同",
+        "object": "NetFires NLOSLS"
+      },
+      {
+        "subject": "雷神公司",
+        "predicate": "参与成立",
+        "object": "Netfires LLC"
+      },
+      {
+        "subject": "洛克希德马丁公司",
+        "predicate": "参与成立",
+        "object": "Netfires LLC"
+      },
+      {
+        "subject": "Netfires LLC",
+        "predicate": "负责实施",
+        "object": "NetFires NLOSLS"
+      },
+      {
+        "subject": "DARPA",
+        "predicate": "开展",
+        "object": "Advanced Fire Support System"
+      },
+      {
+        "subject": "美国陆军",
+        "predicate": "使用",
+        "object": "NetFires NLOSLS"
+      }
+    ]
+  }
+}

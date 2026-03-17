@@ -1,0 +1,115 @@
+{
+  "dealStatus": 1,
+  "task_id": "21e06b9d-0f34-473c-aa57-c493018db765",
+  "text_id": "karte013_ARS400",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ARS400",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "332120962b37099caeefb80b08995a31",
+            "Name": "ARS400",
+            "Model": "ARS400",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "Przemysowy Instytut Telekomunikacji S.A.(格但斯克)",
+            "Comments": "本文内容遵循GNU自由文档许可证(GNU Free Documentation License)及Creative Commons Attribution-Share Alike 3.0 Unported许可证的条款。如需更多信息,请参阅相关许可协议",
+            "Country": "",
+            "Frequency": "X波段(IEEE命名)或I波段(NATO命名)",
+            "Range": "130海里(约240公里)",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "海上巡逻机 An28B 1R(M28 Bryza)",
+            "Time": "",
+            "Status": "",
+            "image_url": "picimg08201301s.jpg",
+            "ExtendInfo": {
+              "频率": "9.295 GHz(X波段)",
+              "探测范围": "130海里(约240公里)",
+              "距离分辨率": "15米(在SAR条纹模式(SAR Stripline Mode)下)",
+              "关键技术特点": "脉冲压缩系统(Pulse Compression System): 采用行波管(Traveling Wave Tube)作为发射器,并结合多通道信号处理技术,用于检测海面目标绘制海床地形图以及监测天气和石油污染情况。",
+              "应用领域": "海上巡逻、海洋环境监测",
+              "发展历史": "ARS400于1997年研制完成;其后升级版本被命名为ARS800。",
+              "数据来源": "radartutorial/karte013_ARS400"
+            }
+          }
+        ]
+      },
+      {
+        "name": "An28B 1R(M28 Bryza)",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "f80bd478c9d9b45f4ce0170b5caf7f11",
+            "Name": "An28B 1R(M28 Bryza)",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载平台": "ARS400",
+              "数据来源": "radartutorial/karte013_ARS400"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Przemysowy Instytut Telekomunikacji S.A.",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "2f7c73964e6f9df89a001d95e3df5d82",
+            "Name": "Przemysowy Instytut Telekomunikacji S.A.",
+            "Country": "波兰",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "ARS400雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Przemysowy Instytut Telekomunikacji S.A.",
+              "数据来源": "radartutorial/karte013_ARS400"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ARS400",
+        "predicate": "使用",
+        "object": "An28B 1R(M28 Bryza)"
+      },
+      {
+        "subject": "ARS400",
+        "predicate": "制造",
+        "object": "Przemysowy Instytut Telekomunikacji S.A."
+      }
+    ]
+  }
+}

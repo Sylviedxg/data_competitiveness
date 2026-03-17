@@ -1,0 +1,93 @@
+{
+  "dealStatus": 1,
+  "task_id": "cad48406-c3d2-45b1-99f4-3c7a3839d9a5",
+  "text_id": "CAN_bayonet_2000_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "CAN 2000型刺刀",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "fd4b451b3588dac7a30922d770809735",
+            "Name": "CAN 2000型刺刀",
+            "c_name": "",
+            "e_name": "",
+            "category": "刺刀",
+            "origin_country": "德国",
+            "manufacturer": "AES公司",
+            "length": "",
+            "weight": "310克(11盎司)",
+            "image_url": "",
+            "ExtendInfo": {
+              "总长度": "311毫米(12.2英寸)",
+              "刀刃长度": "184毫米(7.2英寸)",
+              "刀刃类型": "带有切割功能的战斗刺刀",
+              "刀刃厚度": "3.4毫米(0.13英寸)",
+              "枪口环直径": "22.1毫米(0.87英寸)",
+              "适用装备": "C7/C8系列步枪",
+              "备注": "该刺刀兼具战斗功能与切割工具的双重用途(例如用于切割绳索等)",
+              "数据来源": "weapon_other_wiki_20251214/CAN_bayonet_2000_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Eickhorn-Solingen GmbH",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "d1b541e8edd86cac42e0691a7312f2c1",
+            "Name": "Eickhorn-Solingen GmbH",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "武器装备制造",
+            "KeyProducts": "Bayonet 2005",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/CAN_bayonet_2000_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "加拿大武装部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "60c7079a096b5de7bdd366c1801aaa5c",
+            "Name": "加拿大武装部队",
+            "ServiceBranch": "武装部队",
+            "Country": "加拿大",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/CAN_bayonet_2000_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "CAN 2000型刺刀",
+        "predicate": "制造",
+        "object": "AES公司"
+      },
+      {
+        "subject": "CAN 2000型刺刀",
+        "predicate": "使用",
+        "object": "加拿大武装部队"
+      },
+      {
+        "subject": "Bayonet 2005",
+        "predicate": "制造",
+        "object": "Eickhorn-Solingen GmbH"
+      }
+    ]
+  },
+  "error_msg": ""
+}

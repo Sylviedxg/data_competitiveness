@@ -1,0 +1,115 @@
+{
+  "dealStatus": 1,
+  "task_id": "9aa74a94-cfcd-4f6f-b309-676adde78ad0",
+  "text_id": "Morane-Saulnier_MS.221_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "MS.221",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "c43742fcbaa72c646037a2f9cef0b780",
+            "Name": "MS.221",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "单座轻型战斗机",
+              "国籍": "法国",
+              "制造商": "莫拉纳-索尔尼埃(Morane-Saulnier)",
+              "生产数量": "2架",
+              "首飞时间": "1928年初",
+              "长度": "6.50米(21英尺4英寸)",
+              "翼展": "9.80米(32英尺2英寸)",
+              "高度": "2.98米(9英尺9英寸)",
+              "翼面积": "16平方米(170平方英尺)",
+              "空重": "947千克(2,088磅)",
+              "总重": "1,255千克(2,767磅)",
+              "燃油容量": "265升(58英制加仑;70美制加仑)",
+              "动力装置": "1台Gnome-Rhne 9A型涡轮增压九缸发动机(输出功率450千瓦/600马力),工作高度为3,800米(12,500英尺)",
+              "螺旋桨": "两叶式木质螺旋桨,直径2.85米(9英尺4英寸)",
+              "最大速度": "在3,650米(11,980英尺)高度时:267公里/小时(166英里/小时;144节);在海平面高度时:288公里/小时(179英里/小时;156节)",
+              "航程": "1,125公里(699英里;607海里)",
+              "续航时间": "5小时",
+              "升限": "绝对升限为12,000米(39,000英尺)",
+              "爬升时间": "12分钟内可升至7,000米(23,000英尺)",
+              "武器装备": "2挺27.7毫米(0.303英寸)Vickers或Darne机枪,配备700发子弹",
+              "数据来源": "aircraft_weapon_wiki_20251212/Morane-Saulnier_MS.221_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "莫拉纳-索尔尼埃",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "952c8c2c280094fdcd99bb9de830f4b1",
+            "Name": "莫拉纳-索尔尼埃",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "MS.221",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Morane-Saulnier_MS.221_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Gnome-Rhne 9A型发动机",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "d3ae6632035fa4aa357284e3cff8b484",
+            "Name": "Gnome-Rhne 9A型发动机",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "涡轮增压九缸发动机",
+              "输出功率": "450千瓦/600马力",
+              "数据来源": "aircraft_weapon_wiki_20251212/Morane-Saulnier_MS.221_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "MS.221",
+        "predicate": "制造",
+        "object": "莫拉纳-索尔尼埃"
+      },
+      {
+        "subject": "MS.221",
+        "predicate": "使用",
+        "object": "Gnome-Rhne 9A型发动机"
+      }
+    ]
+  }
+}

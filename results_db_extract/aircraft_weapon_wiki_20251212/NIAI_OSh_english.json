@@ -1,0 +1,96 @@
+{
+  "dealStatus": 1,
+  "task_id": "1ed13998-4b8b-4b64-8420-e7a8d23b9fb1",
+  "text_id": "NIAI_OSh_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "OSh",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "30faa7b16bef5bcaca1e6199a3af9172",
+            "Name": "OSh",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "单引擎攻击机",
+              "国家起源": "苏联",
+              "制造商": "NIAI(skiy AeroInstitoot,一家从事航空科研与试验的机构)",
+              "设计者": "阿纳托利格奥尔基耶维奇贝杜诺科维奇",
+              "发展历程": "1930年,列宁格勒船舶与通信工程研究所(LIIPS)成立了专门用于民用航空器培训的中心(UK GVF)。随后,该中心又成立了NIAI(skiy AeroInstitoot),汇聚了一批优秀的航空工程师。1939年,阿纳托利贝杜诺科维奇设计了这款单引擎双翼攻击机。该飞机计划采用轻质合金材料制造,配备重型火炮武器(包括安装在机身尾部的炮塔),同时每个尾翼上还装有由单引擎驱动的螺旋桨(动力通过传动轴和变速箱传递)。遗憾的是,目前没有任何证据表明该飞机真正被制造出来或进行过试飞",
+              "数据来源": "aircraft_weapon_wiki_20251212/NIAI_OSh_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "NIAI(skiy AeroInstitoot)",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "54bfb57c17163c7a975303e6f5dbdf58",
+            "Name": "NIAI(skiy AeroInstitoot)",
+            "Country": "苏联",
+            "FoundedYear": "",
+            "BusinessScope": "航空科研与试验",
+            "KeyProducts": "OSh单引擎攻击机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/NIAI_OSh_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "列宁格勒船舶与通信工程研究所",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "fb505c943750cf84f91241140342e7e3",
+            "Name": "列宁格勒船舶与通信工程研究所",
+            "Country": "苏联",
+            "FoundedYear": "",
+            "BusinessScope": "民用航空器培训",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/NIAI_OSh_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "OSh",
+        "predicate": "制造",
+        "object": "NIAI(skiy AeroInstitoot)"
+      },
+      {
+        "subject": "NIAI(skiy AeroInstitoot)",
+        "predicate": "隶属",
+        "object": "列宁格勒船舶与通信工程研究所"
+      }
+    ]
+  }
+}

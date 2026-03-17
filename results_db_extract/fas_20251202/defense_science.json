@@ -1,0 +1,91 @@
+{
+  "dealStatus": 1,
+  "task_id": "1e35f63b-5d75-405f-893b-92da9944f6a4",
+  "text_id": "defense_science",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "弗吉尼亚级潜艇",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "c4f2de65f4fa9581b04c74f414902c16",
+            "Name": "弗吉尼亚级潜艇",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "攻击型潜艇",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "美国",
+              "数据来源": "fas_20251202/defense_science"
+            }
+          }
+        ]
+      },
+      {
+        "name": "海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "272465a6b92e3be095bbcd4cc7d44e9e",
+            "Name": "海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/defense_science"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "国防科学委员会",
+        "predicate": "隶属",
+        "object": "美国国防部"
+      },
+      {
+        "subject": "国防科学委员会",
+        "predicate": "支援",
+        "object": "未来攻击型潜艇的研发"
+      },
+      {
+        "subject": "国防科学委员会",
+        "predicate": "建议",
+        "object": "海军与国防高级研究计划局(DARPA)全面探索未来潜艇的设计方向"
+      },
+      {
+        "subject": "国防高级研究计划局",
+        "predicate": "签署合作协议",
+        "object": "海军"
+      }
+    ]
+  },
+  "error_msg": ""
+}

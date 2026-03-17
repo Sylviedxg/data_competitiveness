@@ -1,0 +1,153 @@
+{
+  "dealStatus": 1,
+  "task_id": "009e67f9-e630-464e-8425-796a6c95ccf9",
+  "text_id": "karte013_Mk_2",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Mark 2 雷达系统",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "c4975dd83d9e9572d8fb269bd428ac23",
+            "Name": "Mark 2 雷达系统",
+            "Model": "",
+            "Alias": "",
+            "Category": "X波段中程水面搜索雷达",
+            "Role": "",
+            "Manufacturer": "Sperry 公司",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "30 kW",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "picimg11601301s.jpg",
+            "ExtendInfo": {
+              "频率": "93309420 MHz(X波段)",
+              "脉冲重复频率(PRF)": "2 kHz",
+              "脉冲宽度": "0.25 s",
+              "探测范围": "30海里(约55公里)",
+              "距离分辨率": "75米",
+              "精度": "2米",
+              "波束宽度": "2度",
+              "天线旋转速度": "15转/分钟(15 rpm)",
+              "所属公司": "Sperry Marine公司",
+              "波束模式": "扇形波束模式",
+              "垂直波束宽度": "17度",
+              "使用时间": "1950年至1970年间",
+              "被取代型号": "Mk.127E型雷达",
+              "数据来源": "radartutorial/karte013_Mk_2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Sperry 公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "0ce52561dd3125b5b103eaf4ef71cfb1",
+            "Name": "Sperry 公司",
+            "Country": "美国",
+            "FoundedYear": "1910",
+            "BusinessScope": "雷达系统生产",
+            "KeyProducts": "Mark 2 雷达系统",
+            "MajorCustomers": "加拿大皇家海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte013_Mk_2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "加拿大皇家海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "75e3ba70533c130e10d7c5ba16436b79",
+            "Name": "加拿大皇家海军",
+            "ServiceBranch": "海军",
+            "Country": "加拿大",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte013_Mk_2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "HCMS Haida",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "8aa12b040f2831f223140ad12aaf5e03",
+            "Name": "HCMS Haida",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载平台": "加拿大海军舰艇",
+              "装备时间": "1950年至1970年间",
+              "数据来源": "radartutorial/karte013_Mk_2"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Mark 2 雷达系统",
+        "predicate": "使用",
+        "object": "HCMS Haida"
+      },
+      {
+        "subject": "Sperry 公司",
+        "predicate": "制造",
+        "object": "Mark 2 雷达系统"
+      },
+      {
+        "subject": "加拿大皇家海军",
+        "predicate": "使用",
+        "object": "Mark 2 雷达系统"
+      }
+    ]
+  }
+}

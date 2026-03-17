@@ -1,0 +1,148 @@
+{
+  "dealStatus": 1,
+  "task_id": "c525760a-73c4-42d3-80a6-5fa18d33ff3e",
+  "text_id": "ndl-40",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "NDL40",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "f8988f8f6b33ef058e2d466d64ce5ea6",
+            "Name": "NDL40",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "印度尼西亚",
+            "manufacturer": "",
+            "length": "3,595毫米",
+            "weight": "740.0公斤",
+            "image_url": "[Weapon System PT. Industri Pesawat Terbang Nusantara]( )",
+            "ExtendInfo": {
+              "射程": "6000米(使用MK40发动机时)或8000米(使用FZ68发动机时)",
+              "发射口径": "2.75英寸",
+              "发射管数量": "40个",
+              "发射间隔时间": "0.1至9.9秒",
+              "发射仰角范围": "3至65度",
+              "方位角调整范围": "360度",
+              "模块数量": "4个",
+              "每模块火箭数量": "5枚",
+              "总火箭数量": "20枚",
+              "操作距离": "约15米",
+              "制造工艺": "流成型技术",
+              "测试时间": "1985年6月",
+              "研发阶段": "测试阶段",
+              "生产厂商": "IPTN(Indonesian Polyurethane Corporation)",
+              "数据来源": "fas_20251202/ndl-40"
+            }
+          }
+        ]
+      },
+      {
+        "name": "NPU70",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "ac0c8aa1ea36c704610b4a9ccf27f26d",
+            "Name": "NPU70",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "印度尼西亚",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "发射口径": "70毫米",
+              "研发阶段": "研发与测试阶段",
+              "预计投产时间": "1994至1995年",
+              "生产厂商": "IPTN(Indonesian Polyurethane Corporation)",
+              "数据来源": "fas_20251202/ndl-40"
+            }
+          }
+        ]
+      },
+      {
+        "name": "FFAR 2.75英寸火箭系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "367041fb2d652b8d79ff2640645331c2",
+            "Name": "FFAR 2.75英寸火箭系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "发射口径": "2.75英寸",
+              "用途": "支援野战步兵单位",
+              "模块数量": "4个",
+              "每模块火箭数量": "5枚",
+              "总火箭数量": "20枚",
+              "发射管型号": "LAU 97",
+              "发射管数量": "40个",
+              "发射模式": "单发或连发",
+              "发射间隔时间": "0.1至9.9秒",
+              "射程": "6000米(使用MK40发动机时)或8000米(使用FZ68发动机时)",
+              "制造工艺": "流成型技术",
+              "测试时间": "1985年6月",
+              "生产厂商": "IPTN(Indonesian Polyurethane Corporation)",
+              "数据来源": "fas_20251202/ndl-40"
+            }
+          }
+        ]
+      },
+      {
+        "name": "IPTN(Indonesian Polyurethane Corporation)",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "b58bb40944126e39349ff2dbe6c8edde",
+            "Name": "IPTN(Indonesian Polyurethane Corporation)",
+            "Country": "印度尼西亚",
+            "FoundedYear": "",
+            "BusinessScope": "生产火箭系统",
+            "KeyProducts": "FFAR 2.75英寸火箭系统、SUT火箭系统、NPU70火箭系统",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/ndl-40"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "NDL40",
+        "predicate": "制造",
+        "object": "IPTN(Indonesian Polyurethane Corporation)"
+      },
+      {
+        "subject": "NPU70",
+        "predicate": "制造",
+        "object": "IPTN(Indonesian Polyurethane Corporation)"
+      },
+      {
+        "subject": "FFAR 2.75英寸火箭系统",
+        "predicate": "制造",
+        "object": "IPTN(Indonesian Polyurethane Corporation)"
+      },
+      {
+        "subject": "NDL40",
+        "predicate": "使用",
+        "object": "FFAR 2.75英寸火箭系统"
+      }
+    ]
+  },
+  "error_msg": ""
+}

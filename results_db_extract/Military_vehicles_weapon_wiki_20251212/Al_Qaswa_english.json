@@ -1,0 +1,142 @@
+{
+  "dealStatus": 1,
+  "task_id": "947a60b1-136e-4cab-8e42-cd0fb64610eb",
+  "text_id": "Al_Qaswa_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AlQaswa",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "bb97010fd3343afb30b60c531e94d25f",
+            "Name": "AlQaswa",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "巴基斯坦",
+            "manufacturer": "APC Factory",
+            "length": "",
+            "weight": "静止重量:8,500公斤(18,700磅), 战斗重量:14,500公斤(32,000磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "尺寸": "长度:5.6米(220英寸), 宽度:2.54米(100英寸), 高度:2.6米(100英寸)",
+              "乘员": "2人(驾驶员 指挥官)",
+              "材料": "车体采用5083铝合金制造",
+              "次要武器": "1挺12.7毫米M2勃朗宁机枪或DShK重机枪",
+              "发动机": "Detroit Diesel系列53型柴油发动机,输出功率265马力(2800转/分钟)",
+              "传动系统": "三速自动变速箱",
+              "悬挂系统": "扭杆悬挂",
+              "最大速度": "平地行驶时为35公里/小时(22英里/小时)",
+              "转向系统": "差速转向系统",
+              "研发基础": "M113装甲运兵车",
+              "用途": "主要用于军事后勤任务,可运输大量物资;其底盘经过优化,具有更好的重量分布和载货能力。货物舱可根据不同作战需求进行改装,例如用于搭载迫击炮导弹发射器雷达设备战术指挥车或医疗救援车辆等。",
+              "运营商": "巴基斯坦陆军",
+              "设计者": "Heavy Industries Taxila",
+              "设计时间": "2002年",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Al_Qaswa_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "巴基斯坦陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "0410528fe172006df13d6c79b6ee21df",
+            "Name": "巴基斯坦陆军",
+            "ServiceBranch": "陆军",
+            "Country": "巴基斯坦",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Al_Qaswa_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "M113装甲运兵车",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "329f62de744d2dbb3e06e421d1a4ce82",
+            "Name": "M113装甲运兵车",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Al_Qaswa_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Heavy Industries Taxila",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "5e040055ee86cb789c7db485c3c8f710",
+            "Name": "Heavy Industries Taxila",
+            "Country": "巴基斯坦",
+            "FoundedYear": "",
+            "BusinessScope": "军事装备研发与制造",
+            "KeyProducts": "AlQaswa装甲后勤车辆",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Al_Qaswa_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "巴基斯坦",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "87baa3c2ab8bc471f7e53961f6b8680e",
+            "Name": "巴基斯坦",
+            "Code": "PK",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Al_Qaswa_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AlQaswa",
+        "predicate": "制造",
+        "object": "APC Factory"
+      },
+      {
+        "subject": "AlQaswa",
+        "predicate": "研发基础",
+        "object": "M113装甲运兵车"
+      },
+      {
+        "subject": "AlQaswa",
+        "predicate": "使用",
+        "object": "巴基斯坦陆军"
+      },
+      {
+        "subject": "Heavy Industries Taxila",
+        "predicate": "设计",
+        "object": "AlQaswa"
+      }
+    ]
+  }
+}

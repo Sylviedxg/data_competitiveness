@@ -1,0 +1,86 @@
+{
+  "dealStatus": 1,
+  "task_id": "3e183872-a432-4702-9c23-45a388bb5b49",
+  "text_id": "Aero_A.26_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Aero Vodochody",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "f7f7938f84ca9253e27bf5adde6722bd",
+            "Name": "Aero Vodochody",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "侦察机",
+            "MajorCustomers": "捷克斯洛伐克",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Aero Vodochody",
+              "数据来源": "aircraft_weapon_wiki_20251212/Aero_A.26_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "捷克斯洛伐克",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "ebca7fc5a3cdf32aa4b9c1fb22522457",
+            "Name": "捷克斯洛伐克",
+            "Code": "CZ",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "Aero Vodochody",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Aero_A.26_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "侦察机",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "233045dab4a46803ae429ccda41a9a8b",
+            "Name": "侦察机",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "捷克斯洛伐克",
+            "manufacturer": "Aero Vodochody",
+            "length": "8.3米(27英尺3英寸)",
+            "weight": "1,196千克(2,637磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "动力系统": "1台BMW IIIa型六缸水冷活塞发动机(功率:138千瓦/185马力)",
+              "最大速度": "158公里/小时(98英里/小时)",
+              "实用升限": "6,000米(20,000英尺)",
+              "武器配置": "1挺机枪;可携带轻型炸弹",
+              "数据来源": "aircraft_weapon_wiki_20251212/Aero_A.26_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Aero Vodochody",
+        "predicate": "制造",
+        "object": "侦察机"
+      },
+      {
+        "subject": "捷克斯洛伐克",
+        "predicate": "使用",
+        "object": "侦察机"
+      }
+    ]
+  }
+}

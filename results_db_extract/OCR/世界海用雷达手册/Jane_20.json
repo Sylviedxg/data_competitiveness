@@ -1,0 +1,179 @@
+{
+  "dealStatus": 1,
+  "task_id": "51b9e3ee-e8cd-4dd1-8fc6-a23275aa6666",
+  "text_id": "Jane_20",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Fin Curve",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "cb150132e2cebab01d29604634f1be08",
+            "Name": "Fin Curve",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "对海搜索",
+              "频段": "I",
+              "数据来源": "世界海用雷达手册/Jane_20"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Sagar级扫雷艇",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "8cb9166a5a1dd916039645454ffc02f9",
+            "Name": "Sagar级扫雷艇",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "装备情况": "装备Fin Curve雷达",
+              "数据来源": "世界海用雷达手册/Jane_20"
+            }
+          }
+        ]
+      },
+      {
+        "name": "孟加拉国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "a7993ff1106896e5b69f84d075a006d5",
+            "Name": "",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "装备情况": "Sagar级扫雷艇",
+              "数据来源": "世界海用雷达手册/Jane_20"
+            }
+          }
+        ]
+      },
+      {
+        "name": "海军装备论证研究中心",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "948817e7235962b3e78c423c6a5d5d4c",
+            "Name": "海军装备论证研究中心",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "1979—1980：566.",
+              "数据来源": "世界海用雷达手册/Jane_20"
+            }
+          }
+        ]
+      },
+      {
+        "name": "南京船舶雷达研究所",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "515ea114f58a150797c182e6ba012ea7",
+            "Name": "南京船舶雷达研究所",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "国外舰载雷达手册，1982：224.",
+              "数据来源": "世界海用雷达手册/Jane_20"
+            }
+          }
+        ]
+      },
+      {
+        "name": "俄罗斯海军武器装备手册",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e3fe749daff9c1a3e782d8ed883b4fb6",
+            "Name": "俄罗斯海军武器装备手册",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "北京：解放军出版社, 1998：516.",
+              "数据来源": "世界海用雷达手册/Jane_20"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Sagar级扫雷艇",
+        "predicate": "使用",
+        "object": "Fin Curve"
+      },
+      {
+        "subject": "孟加拉国",
+        "predicate": "使用",
+        "object": "Sagar级扫雷艇"
+      }
+    ]
+  }
+}

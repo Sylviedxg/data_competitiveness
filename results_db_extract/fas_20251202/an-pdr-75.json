@@ -1,0 +1,95 @@
+{
+  "dealStatus": 1,
+  "task_id": "c57c5391-8037-46b9-8e8f-6299c9bf4003",
+  "text_id": "an-pdr-75",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANPDR75 辐射监测装置",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "072939cf52657e6ac93827f5af7ebdd1",
+            "Name": "ANPDR75 辐射监测装置",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "[![ANPDR75 的照片](pdr75s.jpg)](pdr75.jpg)",
+            "ExtendInfo": {
+              "关键要求": "ANPDR75 设备具有坚固耐用便于携带的特点; 所使用的剂量计能够长期记录人员的辐射暴露情况; CP696 读数器可通过内置电池车载电源或 M8A1 化学武器警报系统提供的交流/直流转换器供电; 该设备可测量 0 至 1000 cGy 范围内的总辐射剂量; 能够有效检测核爆炸产生的瞬时辐射; 适用于单位内部的辐射状况评估医疗分诊以及设备维护等工作",
+              "分类标准": "1983 年 8 月发布的相应技术规范",
+              "单价": "CP696 读数器:2,900 美元; DT236 剂量计:21 美元",
+              "生产与交付情况": "生产工作始于 1987 年 8 月; 首批设备于 1988 年 11 月完成部署",
+              "相关文件": "物资需求清单(Material Need, MN):1973 年 1 月 22 日",
+              "配发规定": "每家公司将配备一台 CP696PDR75 读数器; 所有战斗人员战斗支援人员及战斗服务保障人员均需配备 DT236PDR75 剂量计",
+              "数据来源": "fas_20251202/an-pdr-75"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DT236PDR75 剂量计",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "c00421d4697f5f68957da1e14a131e5c",
+            "Name": "DT236PDR75 剂量计",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "内部包含一个中子探测二极管以及一个用于检测伽马射线的磷酸盐玻璃传感器; 佩戴在手腕上",
+              "数据来源": "fas_20251202/an-pdr-75"
+            }
+          }
+        ]
+      },
+      {
+        "name": "CP696PDR75 读数器",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "e09be14610bfe7a4fc189c2bb3099311",
+            "Name": "CP696PDR75 读数器",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "可通过内置电池车载电源或 M8A1 化学武器警报系统提供的交流/直流转换器供电; 可查看累积的中子与伽马射线剂量值",
+              "数据来源": "fas_20251202/an-pdr-75"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANPDR75 辐射监测装置",
+        "predicate": "使用",
+        "object": "DT236PDR75 剂量计"
+      },
+      {
+        "subject": "ANPDR75 辐射监测装置",
+        "predicate": "使用",
+        "object": "CP696PDR75 读数器"
+      }
+    ]
+  }
+}

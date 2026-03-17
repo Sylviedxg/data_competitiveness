@@ -1,0 +1,105 @@
+{
+  "dealStatus": 1,
+  "task_id": "36a24be1-8370-4a44-bb9b-fb9275743595",
+  "text_id": "puma",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Puma 4x4",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "408d8689d38d90712bc06873bcd2ec3c",
+            "Name": "Puma 4x4",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "5108毫米",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "乘员人数": "7人(驾驶员6名士兵)",
+              "战斗重量": "5.7吨",
+              "高度": "1900毫米",
+              "宽度": "2090毫米",
+              "武器系统": "反坦克导弹, 7.62毫米/12.7毫米机枪",
+              "数据来源": "fas_20251202/puma"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Puma 6x6",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "2b65c49d424cc05e9a9987511829a9e5",
+            "Name": "Puma 6x6",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "5526毫米",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "乘员人数": "9人(驾驶员8名士兵)",
+              "战斗重量": "7.5吨",
+              "高度": "1900毫米",
+              "宽度": "2284毫米",
+              "武器系统": "反坦克导弹, 7.62毫米/12.7毫米机枪",
+              "数据来源": "fas_20251202/puma"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Iveco Fiat Oto Melara联合体",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "b02cd1c9d7d1b5bdd291b2d2d08fbf7a",
+            "Name": "Iveco Fiat Oto Melara联合体",
+            "Country": "罗马",
+            "FoundedYear": "",
+            "BusinessScope": "开发装甲车",
+            "KeyProducts": "Puma装甲车",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/puma"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Puma 4x4",
+        "predicate": "驻扎",
+        "object": "轻型步兵部队"
+      },
+      {
+        "subject": "Puma 6x6",
+        "predicate": "驻扎",
+        "object": "骑兵单位"
+      },
+      {
+        "subject": "Iveco Fiat Oto Melara联合体",
+        "predicate": "制造",
+        "object": "Puma 4x4"
+      },
+      {
+        "subject": "Iveco Fiat Oto Melara联合体",
+        "predicate": "制造",
+        "object": "Puma 6x6"
+      }
+    ]
+  }
+}

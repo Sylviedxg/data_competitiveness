@@ -1,0 +1,172 @@
+{
+  "dealStatus": 1,
+  "task_id": "28c8343c-8395-4afc-835f-91f21cd2c751",
+  "text_id": "Albatros_L_77v_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Albatros L 77v",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "4b452273d5cf6b2dc7e5a59be428ddde",
+            "Name": "Albatros L 77v",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "侦察机",
+              "制造商": "Albatros Flugzeugwerke",
+              "生产数量": "4架",
+              "首飞时间": "1928年",
+              "机身结构": "焊接钢结构并覆盖织物材料",
+              "机翼结构": "木质结构(夹层板制成),由N型支柱支撑",
+              "动力系统": "1台BMW VI型V12发动机(功率450千瓦/600马力)",
+              "武器配置": "2挺固定在前方的7.92毫米机枪,1挺安装在驾驶舱后部的机枪",
+              "机组人员": "2人(飞行员和观察员)",
+              "长度": "8.45米",
+              "翼展": "12.76米",
+              "高度": "3.9米",
+              "翼面积": "27.8平方米",
+              "最大速度": "220公里/小时(140英里/小时)",
+              "武器装备": "2挺固定在前方的7.92毫米机枪,1挺供观察员使用的可移动式7.92毫米机枪,2枚50公斤炸弹",
+              "数据来源": "aircraft_weapon_wiki_20251212/Albatros_L_77v_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Albatros L 76 Aeolus",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "3f7bbb5fac72b0f248de332266421ef8",
+            "Name": "Albatros L 76 Aeolus",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "侦察教练机",
+              "数据来源": "aircraft_weapon_wiki_20251212/Albatros_L_77v_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Ernst Heinkel Flugzeugwerke",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "8770d13ff2cebd1f706185560fba6ecd",
+            "Name": "Ernst Heinkel Flugzeugwerke",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Ernst Heinkel Flugzeugwerke",
+              "所属国家": "德国",
+              "数据来源": "aircraft_weapon_wiki_20251212/Albatros_L_77v_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Albatros Flugzeugwerke",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "f7a912d4bf4144f1e4efc9fe4b83b0cd",
+            "Name": "Albatros Flugzeugwerke",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Albatros Flugzeugwerke",
+              "所属国家": "德国",
+              "数据来源": "aircraft_weapon_wiki_20251212/Albatros_L_77v_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "BMW VI型V12发动机",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "507d806aa76cd5bb947e8165fe3cc3ff",
+            "Name": "BMW VI型V12发动机",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功率": "450千瓦/600马力",
+              "数据来源": "aircraft_weapon_wiki_20251212/Albatros_L_77v_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Albatros L 77v",
+        "predicate": "制造",
+        "object": "Albatros Flugzeugwerke"
+      },
+      {
+        "subject": "Ernst Heinkel Flugzeugwerke",
+        "predicate": "制造",
+        "object": "Albatros L 77v"
+      },
+      {
+        "subject": "Albatros L 77v",
+        "predicate": "基于设计",
+        "object": "Albatros L 76 Aeolus"
+      },
+      {
+        "subject": "Albatros L 77v",
+        "predicate": "使用",
+        "object": "BMW VI型V12发动机"
+      }
+    ]
+  }
+}

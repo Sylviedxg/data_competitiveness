@@ -1,0 +1,110 @@
+{
+  "dealStatus": 1,
+  "task_id": "b478cc04-8fb5-4346-8b13-2acd25e6dc5c",
+  "text_id": "ST-class_armored_boat_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ST级装甲艇",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "174ac18166fbfe8eef635ec7c5356519",
+            "Name": "ST级装甲艇",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "11米(36.09英尺)",
+            "width": "2.0米(6.56英尺)",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "装甲艇",
+              "吃水深度": "1.1米(3.61英尺)",
+              "动力装置": "柴油发动机(Diesel engine)",
+              "航速": "9.65节(17.9公里/小时)",
+              "武器装备": "1门37毫米坦克炮",
+              "用途": "在中国境内的河流巡逻任务",
+              "制造商": "三菱重工业(Mitsubishi Heavy Industries)",
+              "使用者": "日本帝国陆军(Imperial Japanese Army)",
+              "服役时间": "1940年1945年",
+              "前身": "Skte级炮艇(Skte-class gunboat)",
+              "建造地点": "三菱重工业位于横滨的造船厂",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/ST-class_armored_boat_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "三菱重工业",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "eced8f70c092c527e44f6176e6fb0ea0",
+            "Name": "三菱重工业",
+            "Country": "日本",
+            "FoundedYear": "",
+            "BusinessScope": "造船",
+            "KeyProducts": "ST级装甲艇",
+            "MajorCustomers": "日本帝国陆军(Imperial Japanese Army)",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "三菱重工业(Mitsubishi Heavy Industries)",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/ST-class_armored_boat_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "日本帝国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "b86ff98c8eb8c09d065c4347d035ccf6",
+            "Name": "日本帝国陆军",
+            "ServiceBranch": "陆军",
+            "Country": "日本",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/ST-class_armored_boat_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ST级装甲艇",
+        "predicate": "制造",
+        "object": "三菱重工业"
+      },
+      {
+        "subject": "ST级装甲艇",
+        "predicate": "使用",
+        "object": "日本帝国陆军"
+      }
+    ]
+  }
+}

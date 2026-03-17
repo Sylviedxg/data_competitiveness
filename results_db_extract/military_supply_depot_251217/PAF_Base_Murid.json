@@ -1,0 +1,112 @@
+{
+  "dealStatus": 1,
+  "task_id": "420fe2b4-b513-43e0-8401-3334905ffc03",
+  "text_id": "PAF_Base_Murid",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "穆里德空军基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "64cef559bf12ca0ab4b4cdb512d37f0f",
+            "Name": "穆里德空军基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "巴基斯坦旁遮普省的查克瓦尔区",
+              "代码": "PK0009",
+              "所有者": "巴基斯坦国防部",
+              "运营方": "巴基斯坦空军",
+              "隶属关系": "隶属于巴基斯坦空军北方司令部",
+              "运行状态": "处于正常运行状态",
+              "历史沿革": "该基地由英国殖民政府于1942年建造,随后由巴基斯坦空军接管并投入使用至今",
+              "跑道长度": "3,584.4米(11,760英尺)",
+              "跑道材质": "沥青混凝土",
+              "其他设施": "基地内设有第42飞行联队,负责操作各类无人机和无人作战飞机(UAV/UCAV)",
+              "基地海拔高度": "540米(1,772英尺)",
+              "相关背景": "该基地是巴基斯坦空军的重要作战基地,配备了先进的航空设施与雷达系统。随着巴基斯坦空军无人机力量的不断发展,第42飞行联队已在此基地部署了大量无人机",
+              "数据来源": "military_supply_depot_251217/PAF_Base_Murid"
+            }
+          }
+        ]
+      },
+      {
+        "name": "巴基斯坦空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "aa063e5824e2d361ff57f5b4c31c0831",
+            "Name": "巴基斯坦空军",
+            "ServiceBranch": "空军",
+            "Country": "巴基斯坦",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/PAF_Base_Murid"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第42飞行联队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "db28c8051961aa80f587d42497a67d44",
+            "Name": "第42飞行联队",
+            "ServiceBranch": "",
+            "Country": "巴基斯坦",
+            "image_url": "",
+            "ExtendInfo": {
+              "负责操作": "各类无人机和无人作战飞机(UAV/UCAV)",
+              "数据来源": "military_supply_depot_251217/PAF_Base_Murid"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "穆里德空军基地",
+        "predicate": "隶属",
+        "object": "巴基斯坦空军北方司令部"
+      },
+      {
+        "subject": "穆里德空军基地",
+        "predicate": "运营方",
+        "object": "巴基斯坦空军"
+      },
+      {
+        "subject": "穆里德空军基地",
+        "predicate": "所有者",
+        "object": "巴基斯坦国防部"
+      },
+      {
+        "subject": "第42飞行联队",
+        "predicate": "驻扎",
+        "object": "穆里德空军基地"
+      }
+    ]
+  }
+}

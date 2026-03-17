@@ -1,0 +1,147 @@
+{
+  "dealStatus": 1,
+  "task_id": "c476f606-c1e8-4731-83c4-72f1d77a3bbc",
+  "text_id": "ergm",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ERGM",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "3256b2f452f3dc5cfbe5e4fba68a54b4",
+            "Name": "ERGM",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "雷神公司",
+            "length": "1.55米(5英尺1英寸)",
+            "weight": "50公斤(110磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "直径": "12.7厘米(5英寸)",
+              "速度": "3000公里/小时(1860英里/小时)",
+              "射程": "110公里(60海里)",
+              "推进方式": "固体火箭推进",
+              "弹头配置": "72枚APAM子弹药",
+              "型号": "EX 171 MOD 0",
+              "别名": "Extended Range Guided Munition",
+              "使用时间": "1994年-2008年",
+              "现状": "项目终止",
+              "参考资料": "世界海军武器, 雷神公司官网, 美国海军发展计划概览(2002年版), 维基百科:Extended Range Guided Munition, 美国军事火箭与导弹目录(附录4)",
+              "更新日期": "2024年1月23日",
+              "数据来源": "designation-systems_20251217/ergm"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MK 45型5英寸火炮",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "f98befd114ccb7bfc5cb0280f66e2427",
+            "Name": "MK 45型5英寸火炮",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "MOD 4",
+              "描述": "改进型火炮采用了强化结构以承受ERGM发射时产生的高能量冲击,配备了新的火炮管(口径62毫米)以及先进的控制系统,能够同时兼容ERGM与传统弹药的使用",
+              "数据来源": "designation-systems_20251217/ergm"
+            }
+          }
+        ]
+      },
+      {
+        "name": "APAM子弹药",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "1ce9e2462b07fd437b8160942afde9dd",
+            "Name": "APAM子弹药",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "来源": "美国陆军的XM80 DPICM多用途常规炸弹",
+              "编号": "EX 1",
+              "数据来源": "designation-systems_20251217/ergm"
+            }
+          }
+        ]
+      },
+      {
+        "name": "雷神公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "7f36ead92823b51df967ce73608c329c",
+            "Name": "雷神公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "导弹、武器系统研发与制造",
+            "KeyProducts": "ERGM(Extended Range Guided Munition)",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/ergm"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "45aa4a6d286b182ae95de9e272253375",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/ergm"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ERGM",
+        "predicate": "制造",
+        "object": "雷神公司"
+      },
+      {
+        "subject": "ERGM",
+        "predicate": "使用",
+        "object": "MK 45型5英寸火炮"
+      },
+      {
+        "subject": "APAM子弹药",
+        "predicate": "来源",
+        "object": "XM80 DPICM多用途常规炸弹"
+      },
+      {
+        "subject": "美国海军",
+        "predicate": "使用",
+        "object": "ERGM"
+      }
+    ]
+  }
+}

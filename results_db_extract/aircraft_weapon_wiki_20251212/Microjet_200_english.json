@@ -1,0 +1,108 @@
+{
+  "dealStatus": 1,
+  "task_id": "e8971de7-e1ca-4460-9ca8-59b2710d038e",
+  "text_id": "Microjet_200_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Microjet 200",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "f935d368dbbc6d771181703ac5fc1113",
+            "Name": "Microjet 200",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Microjet SA",
+              "所属国家": "法国",
+              "长度": "6.67米",
+              "翼展": "7.56米",
+              "高度": "2.42米",
+              "翼面积": "6.12平方米",
+              "空重": "780千克",
+              "总重": "1,300千克",
+              "最大速度": "463公里/小时",
+              "巡航速度": "389公里/小时",
+              "续航时间": "2小时",
+              "实用升限": "9,150米",
+              "爬升率": "8.7米/秒",
+              "机组人员": "2人",
+              "备注": "该项目最终未能获得市场认可,因此未投入批量生产",
+              "数据来源": "aircraft_weapon_wiki_20251212/Microjet_200_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Microjet SA",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "bf3390d003b9fa8338fbaebce3229c6b",
+            "Name": "Microjet SA",
+            "Country": "法国",
+            "FoundedYear": "",
+            "BusinessScope": "设计并制造轻型喷气教练机",
+            "KeyProducts": "Microjet 200",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Microjet_200_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Microturbo TRS 18",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "f6c1615da27ce2180b2e03519c79dbe7",
+            "Name": "Microturbo TRS 18",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Microturbo",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Microjet_200_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Microjet 200",
+        "predicate": "制造",
+        "object": "Microjet SA"
+      },
+      {
+        "subject": "Microjet 200",
+        "predicate": "使用",
+        "object": "Microturbo TRS 18"
+      }
+    ]
+  }
+}

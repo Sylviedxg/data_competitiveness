@@ -1,0 +1,102 @@
+{
+  "dealStatus": 1,
+  "task_id": "e879451d-1793-4b70-81e1-fef7e680b7b8",
+  "text_id": "Ilyushin_DB-4_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "DB4",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "f06af805218eb04dff13f6f0757fb8cf",
+            "Name": "DB4",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "远程轰炸机",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "伊利乌申设计局(Ilyushin OKB)",
+              "生产数量": "2架",
+              "首飞时间": "1940年10月15日",
+              "发动机": "2台米库林AM37(Mikulin AM37)液冷V12发动机,每台输出功率1000马力(1400千瓦)",
+              "最大速度": "500公里/小时(310英里/小时,270节)",
+              "航程": "4000公里",
+              "实用升限": "10000米",
+              "机枪": "3挺7.62毫米ShKAS机枪(分别安装在机头背部及腹部)",
+              "载弹量": "最大1000公斤",
+              "数据来源": "aircraft_weapon_wiki_20251212/Ilyushin_DB-4_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "伊利乌申设计局",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "f3072737e07c5a7c368e8a4802883e06",
+            "Name": "伊利乌申设计局",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机设计与制造",
+            "KeyProducts": "DB4, Il-4, Il-6",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Ilyushin_DB-4_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "米库林AM37",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "e1cd7b60100f2b4026b686d8671cd267",
+            "Name": "米库林AM37",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "米库林",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Ilyushin_DB-4_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "DB4",
+        "predicate": "制造",
+        "object": "伊利乌申设计局"
+      },
+      {
+        "subject": "DB4",
+        "predicate": "使用",
+        "object": "米库林AM37"
+      }
+    ]
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "dealStatus": 1,
+  "task_id": "00be12ff-1cee-4c60-9c74-3164ba182269",
+  "text_id": "ssm-n-2",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Triton导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "3b089886fcde542f8a08271839a21fde",
+            "Name": "Triton导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "14.3米(47英尺)",
+            "weight": "13600公斤(30000磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "直径": "1.45米(57英寸)",
+              "飞行速度": "3.5马赫",
+              "最大升限": "24100米(80000英尺)",
+              "射程": "2800公里(1500海里)",
+              "推进系统": "冲压发动机(主推进器) 固体燃料火箭助推器",
+              "弹头类型": "W27热核弹头(当量2兆吨)",
+              "数据来源": "designation-systems_20251217/ssm-n-2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SSMN2",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "bd10b386e3ea2131742f77bb3a3ab82a",
+            "Name": "SSMN2",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "别名": "Triton导弹",
+              "数据来源": "designation-systems_20251217/ssm-n-2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SSMN8RGM6 Regulus导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "97bc28431a06f80b57b89799495d3ca7",
+            "Name": "SSMN8RGM6 Regulus导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/ssm-n-2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "UGM27 Polaris洲际巡航导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "eb719f14423ae6cdc89ae3b25341156c",
+            "Name": "UGM27 Polaris洲际巡航导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/ssm-n-2"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Triton导弹",
+        "predicate": "别称",
+        "object": "SSMN2"
+      },
+      {
+        "subject": "Triton导弹",
+        "predicate": "兼容",
+        "object": "SSMN8RGM6 Regulus导弹"
+      },
+      {
+        "subject": "UGM27 Polaris洲际巡航导弹",
+        "predicate": "使过时",
+        "object": "Triton导弹"
+      }
+    ]
+  }
+}

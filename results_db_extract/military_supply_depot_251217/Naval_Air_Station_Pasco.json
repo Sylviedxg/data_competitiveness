@@ -1,0 +1,142 @@
+{
+  "dealStatus": 1,
+  "task_id": "96f713e1-b28c-431a-9400-a66b944cea05",
+  "text_id": "Naval_Air_Station_Pasco",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "帕斯科海军航空站",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "0bef2a8df393eace08d724e5d333d975",
+            "Name": "帕斯科海军航空站",
+            "acquire_time": "",
+            "icao": "",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "",
+            "apttype_name": "",
+            "country_code": "",
+            "country_name": "",
+            "state": "",
+            "city": "",
+            "full_name": "",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "407英尺",
+            "taf_elevation_m": "约124.1米",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "airport_use": "",
+            "runways_count": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "军事用途",
+              "所有者": "美国海军(United States Navy)",
+              "位置": "华盛顿州特里城",
+              "描述": "珍珠港事件发生后,美国海军开始利用二战前收集的土地测绘数据,规划在帕斯科东北部的沙漠地区建立军事基地。该基地最初被称为海军预备役基地(Navy Reserve Base),主要负责为飞行员提供基础飞行训练(使用Stearman飞机),并负责维修从太平洋战场返回的受损飞机。1942年3月,施工人员开始修建跑道;同年8月3日,基地正式投入使用。由于当地湿度较低,该基地即使在冬季也能持续运行。战后,美国海军将整个基地以1美元的价格出售给了帕斯科市政府,同时保留了基地的训练功能。目前仍有部分海军飞机(如P3 Orion飞机)使用该基地的跑道进行起降训练。帕斯科海军航空站的旧控制塔已被保存下来,并作为博物馆向公众开放",
+              "数据来源": "military_supply_depot_251217/Naval_Air_Station_Pasco"
+            }
+          }
+        ]
+      },
+      {
+        "name": "珍珠港事件",
+        "type": "事件",
+        "attributes": [
+          {
+            "ID": "abf8060c9f6e3eda2cceb36d16f12e29",
+            "Name": "珍珠港事件",
+            "event_name": "珍珠港事件",
+            "event_type": "攻击事件",
+            "occurrence_time": "珍珠港事件(Attack on Pearl Harbor)",
+            "location": "帕斯科东北部的沙漠地区",
+            "initiator": "美国海军",
+            "participant": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Naval_Air_Station_Pasco"
+            }
+          }
+        ]
+      },
+      {
+        "name": "WAVES部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "64add60feeabdb3211f008b4aeb30ed8",
+            "Name": "WAVES部队",
+            "ServiceBranch": "美国海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Naval_Air_Station_Pasco"
+            }
+          }
+        ]
+      },
+      {
+        "name": "P3 Orion飞机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "706debffb9cd7a13998ee6120e2917cc",
+            "Name": "P3 Orion飞机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "无",
+            "ExtendInfo": {
+              "制造国家": "美国",
+              "制造商": "洛克希德·马丁公司",
+              "数据来源": "military_supply_depot_251217/Naval_Air_Station_Pasco"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "帕斯科海军航空站",
+        "predicate": "位于",
+        "object": "华盛顿州特里城"
+      },
+      {
+        "subject": "帕斯科海军航空站",
+        "predicate": "使用",
+        "object": "P3 Orion飞机"
+      },
+      {
+        "subject": "珍珠港事件",
+        "predicate": "位于",
+        "object": "帕斯科东北部的沙漠地区"
+      },
+      {
+        "subject": "WAVES部队",
+        "predicate": "驻扎",
+        "object": "帕斯科海军航空站"
+      }
+    ]
+  }
+}

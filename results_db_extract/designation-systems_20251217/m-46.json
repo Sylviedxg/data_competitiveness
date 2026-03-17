@@ -1,0 +1,168 @@
+{
+  "dealStatus": 1,
+  "task_id": "a5680a5b-3c98-45c7-9aa5-176cfb27ff0e",
+  "text_id": "m-46",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "MIM46 Mauler导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "321bc8fd161dc515556cfe0469faf1f8",
+            "Name": "MIM46 Mauler导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "通用动力公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "最大射程": "8公里(5英里)",
+              "制导方式": "半主动雷达制导",
+              "推进方式": "固体燃料火箭发动机",
+              "速度": "3马赫",
+              "弹头引爆方式": "近炸引信",
+              "命名与编号": "XMIM46A, MIM46A",
+              "项目状态": "终止",
+              "数据来源": "designation-systems_20251217/m-46"
+            }
+          }
+        ]
+      },
+      {
+        "name": "通用动力公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "214f3bfb52f9497088915ee7c7327803",
+            "Name": "通用动力公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "导弹系统研发与制造",
+            "KeyProducts": "MIM46 Mauler导弹",
+            "MajorCustomers": "美国陆军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-46"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MIM72 Chaparral系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "a129d5ffba3f14f5f20dd5151acdda5e",
+            "Name": "MIM72 Chaparral系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "通用动力公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "基础技术": "AIM-9D Sidewinder导弹",
+              "数据来源": "designation-systems_20251217/m-46"
+            }
+          }
+        ]
+      },
+      {
+        "name": "TI雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "8185c6f7f5983fb8bc393c38ba9fd99b",
+            "Name": "TI雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "作用": "目标跟踪与照射",
+              "雷达类型": "连续波(CW)雷达",
+              "数据来源": "designation-systems_20251217/m-46"
+            }
+          }
+        ]
+      },
+      {
+        "name": "XM546型发射车",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "d6cc6633c706d85d21eaa8f62c3ec940",
+            "Name": "XM546型发射车",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "导弹搭载数量": "9枚",
+              "导弹存储方式": "33排列方式存储在发射容器中",
+              "数据来源": "designation-systems_20251217/m-46"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "通用动力公司",
+        "predicate": "制造",
+        "object": "MIM46 Mauler导弹"
+      },
+      {
+        "subject": "通用动力公司",
+        "predicate": "制造",
+        "object": "MIM72 Chaparral系统"
+      },
+      {
+        "subject": "XM546型发射车",
+        "predicate": "使用",
+        "object": "MIM46 Mauler导弹"
+      },
+      {
+        "subject": "XM546型发射车",
+        "predicate": "使用",
+        "object": "TI雷达"
+      },
+      {
+        "subject": "XM546型发射车",
+        "predicate": "使用",
+        "object": "火控系统"
+      }
+    ]
+  }
+}

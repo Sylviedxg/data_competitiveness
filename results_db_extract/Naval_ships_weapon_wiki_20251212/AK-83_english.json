@@ -1,0 +1,158 @@
+{
+  "dealStatus": 1,
+  "task_id": "a45ddcfa-d3a3-49bf-b23c-7e497e671208",
+  "text_id": "AK-83_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "托马斯F法雷尔号",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "daf49073b572752aa0f94cc0205eab47",
+            "Name": "托马斯F法雷尔号",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "1943年",
+            "service_status_code": "预备役",
+            "service_status_name": "",
+            "registry_port": "美国",
+            "country_code": "",
+            "country_name": "美国",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "非军用",
+            "update_time": "1944年8月26日",
+            "image_url": "",
+            "ExtendInfo": {
+              "船体类型": "N3MA1型",
+              "下水日期": "1943年1月28日",
+              "启航日期": "1943年8月29日",
+              "最大排水量": "1,677吨(轻载状态)/ 5,202吨(满载状态)",
+              "船长": "269英尺10英寸(82.25米)",
+              "船宽": "42英尺6英寸(12.95米)",
+              "吃水深度": "20英尺9英寸(6.32米)",
+              "推进系统": "单轴柴油发动机,功率1,300马力",
+              "航速": "10节",
+              "所属国家": "美国",
+              "建造商": "PennJersey造船厂",
+              "改装地点": "Bethlehem Fairfield造船厂",
+              "原定名称": "奥利弗R芒福德号(MV Oliver R. Mumford)",
+              "命名赞助人": "欧内斯特G伯恩海默夫人(Ernest G. Bornheimer)",
+              "合同编号": "4",
+              "签订日期": "1941年9月4日",
+              "所属军种": "陆军",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/AK-83_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "827db32a1f40861d4d096c4ccf193fc2",
+            "Name": "美国",
+            "Code": "US",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/AK-83_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "fe6be93fbc793fc1b483e63491cdf6bf",
+            "Name": "美国陆军",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/AK-83_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "PennJersey造船厂",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "25b71f15ef124aa0c149d44ba139df29",
+            "Name": "PennJersey造船厂",
+            "Location": "新泽西州卡姆登市",
+            "Description": "建造托马斯F法雷尔号的造船厂",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/AK-83_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Bethlehem Fairfield造船厂",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "49bcff3b8c5716361b30d27056a0dfc6",
+            "Name": "Bethlehem Fairfield造船厂",
+            "Location": "马里兰州巴尔的摩市",
+            "Description": "改装托马斯F法雷尔号为港口维修船的造船厂",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/AK-83_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "托马斯F法雷尔号",
+        "predicate": "制造",
+        "object": "PennJersey造船厂"
+      },
+      {
+        "subject": "托马斯F法雷尔号",
+        "predicate": "改装",
+        "object": "Bethlehem Fairfield造船厂"
+      },
+      {
+        "subject": "托马斯F法雷尔号",
+        "predicate": "隶属",
+        "object": "美国海军"
+      },
+      {
+        "subject": "托马斯F法雷尔号",
+        "predicate": "交付",
+        "object": "美国陆军"
+      }
+    ]
+  },
+  "error_msg": ""
+}

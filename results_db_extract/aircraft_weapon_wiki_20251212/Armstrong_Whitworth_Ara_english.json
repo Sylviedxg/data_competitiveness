@@ -1,0 +1,113 @@
+{
+  "dealStatus": 1,
+  "task_id": "9b6f54e5-a794-43e1-b176-b60b7a8461bf",
+  "text_id": "Armstrong_Whitworth_Ara_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "阿拉战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "0db735cfa6921ad67c3638f4591f7674",
+            "Name": "阿拉战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "单座双翼战斗机",
+              "国籍": "英国",
+              "制造商": "阿姆斯特朗惠特沃斯",
+              "状态": "原型机",
+              "生产数量": "2架",
+              "设计师": "弗雷德墨菲",
+              "长度": "6.17米",
+              "翼展": "8.36米",
+              "高度": "2.39米",
+              "翼面积": "23.9平方米",
+              "空重": "599公斤",
+              "总重": "875公斤",
+              "动力系统": "1台ABC Dragonfly型九缸径向发动机,输出功率320马力(240千瓦)",
+              "最大速度": "海平面时速150英里(240公里/小时)",
+              "续航时间": "3小时15分钟",
+              "实用升限": "8,500米",
+              "上升时间": "4分30秒(升至10,000米)",
+              "武器配置": "2挺.303英寸维克斯机枪",
+              "数据来源": "aircraft_weapon_wiki_20251212/Armstrong_Whitworth_Ara_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "阿姆斯特朗惠特沃斯",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "67dffebeabfd12be323da025e130c90f",
+            "Name": "阿姆斯特朗惠特沃斯",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "研制战斗机",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "阿姆斯特朗惠特沃斯",
+              "数据来源": "aircraft_weapon_wiki_20251212/Armstrong_Whitworth_Ara_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ABC Dragonfly型九缸径向发动机",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "f0e2ec9ad4c7154c5978c651c7a60558",
+            "Name": "ABC Dragonfly型九缸径向发动机",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "ABC Dragonfly",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "输出功率": "320马力(240千瓦)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Armstrong_Whitworth_Ara_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "阿拉战斗机",
+        "predicate": "制造",
+        "object": "阿姆斯特朗惠特沃斯"
+      },
+      {
+        "subject": "阿拉战斗机",
+        "predicate": "使用",
+        "object": "ABC Dragonfly型九缸径向发动机"
+      }
+    ]
+  }
+}

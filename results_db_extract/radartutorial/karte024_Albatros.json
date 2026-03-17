@@ -1,0 +1,124 @@
+{
+  "dealStatus": 1,
+  "task_id": "03af31f2-e35e-46d3-87cf-a804d2d028e9",
+  "text_id": "karte024_Albatros",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Rapan",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "4f5d850b060da2280e96a66ebf3df15f",
+            "Name": "Rapan",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "941030 MHz(X波段)",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "25千瓦",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "picimg07202402s.jpg",
+            "ExtendInfo": {
+              "天线旋转速度": "24分钟/圈",
+              "天线类型": "开槽波导(slotted waveguide),长度为2.8米",
+              "垂直波束宽度": "20度",
+              "设计用途": "监测海面环境自动检测并跟踪各类移动目标,同时能够确定这些目标的坐标与运动参数",
+              "数据来源": "radartutorial/karte024_Albatros"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Albatros",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "47c076e31bd49cc6bce2bee042bf0854",
+            "Name": "Albatros",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "卡车",
+            "Time": "",
+            "Status": "",
+            "image_url": "picimg07202402s.jpg",
+            "ExtendInfo": {
+              "配备设备": "光电监控设备AIS接收器及通信模块",
+              "数据来源": "radartutorial/karte024_Albatros"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "792048cb04b59c71de280efd7cf26ed6",
+            "Name": "Christian Wolff",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "出版者",
+              "数据来源": "radartutorial/karte024_Albatros"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Rapan",
+        "predicate": "使用",
+        "object": "Albatros"
+      },
+      {
+        "subject": "Albatros",
+        "predicate": "驻扎",
+        "object": "卡车"
+      },
+      {
+        "subject": "Christian Wolff",
+        "predicate": "制造",
+        "object": "Rapan"
+      }
+    ]
+  }
+}

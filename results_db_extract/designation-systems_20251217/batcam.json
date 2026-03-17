@@ -1,0 +1,76 @@
+{
+  "dealStatus": 1,
+  "task_id": "ed3c94c5-cea8-4d6d-aa13-eb87c01921ad",
+  "text_id": "batcam",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "BATCAM",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "5717043baf6ed4dad068f34e86d0a6ff",
+            "Name": "BATCAM",
+            "c_name": "战场空中目标识别无人机",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "美国空军研究实验室(AFRL)的弹药研发部门",
+            "length": "61厘米(24英寸)",
+            "weight": "0.38千克(0.84磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "翼展": "53厘米(21英寸)",
+              "最大飞行高度": "300米(1000英尺)",
+              "航程": "3公里(1.6海里)",
+              "续航时间": "18分钟",
+              "动力系统": "电池驱动的电动机",
+              "导航系统": "GPS/惯性导航系统(GPS/INS)",
+              "摄像头配置": "1台朝前方/下方的摄像头(用于操作员定位),1台侧向摄像头(用于间接监视)",
+              "操控方式": "操作员通过专用笔记本电脑控制无人机并查看摄像头拍摄的画面",
+              "装备时间": "2003年",
+              "备注": "部分数据来源存在细微差异,因此以下信息可能不完全准确",
+              "更新日期": "2005年9月1日",
+              "数据来源": "designation-systems_20251217/batcam"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国空军研究实验室(AFRL)",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "6248dd67fc19d1fde10c225952e4a5a4",
+            "Name": "美国空军研究实验室(AFRL)",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "弹药研发",
+            "KeyProducts": "BATCAM",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "国家": "美国",
+              "数据来源": "designation-systems_20251217/batcam"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "BATCAM",
+        "predicate": "制造",
+        "object": "美国空军研究实验室(AFRL)"
+      },
+      {
+        "subject": "BATCAM",
+        "predicate": "使用",
+        "object": "美国空军"
+      }
+    ]
+  }
+}

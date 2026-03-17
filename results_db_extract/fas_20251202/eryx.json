@@ -1,0 +1,152 @@
+{
+  "dealStatus": 1,
+  "task_id": "2ce48330-c804-469d-8ee8-85e8416a467d",
+  "text_id": "eryx",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Eryx",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "eea01f407512f5d847cf3ee148c6a7da",
+            "Name": "Eryx",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "法国",
+            "manufacturer": "Aerospatiale",
+            "length": "",
+            "weight": "发射装置:5 千克, 三脚架:5 千克, 热成像仪:3.5 千克, 导弹发射管(含战术包装):12.5 千克",
+            "image_url": "eryxcans.jpg, eryxcat1gs.jpg, eryxcat2gs.jpg, eryxcat3gs.jpg",
+            "ExtendInfo": {
+              "射程": "50 米至 600 米",
+              "最大射程所需时间": "4.3 秒",
+              "制导方式": "光学跟踪制导,半自动瞄准系统",
+              "控制方式": "推力矢量控制",
+              "导弹发射速度": "发射时:约 18 米/秒, 在 600 米距离时:约 245 米/秒",
+              "射速": "每两分钟可发射 5 枚导弹",
+              "工作温度范围": "-31C 至 51C",
+              "瞄准系统": "光学瞄准与热成像系统",
+              "弹头类型": "串联式高爆弹头(Tandem High Explosive)",
+              "导弹口径": "137.4 毫米 / 136 毫米",
+              "数据来源": "fas_20251202/eryx"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Aerospatiale",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "b890e7cdd8c1cf286bacff263d07d850",
+            "Name": "Aerospatiale",
+            "Country": "法国",
+            "FoundedYear": "",
+            "BusinessScope": "武器系统设计与生产",
+            "KeyProducts": "Eryx, EVIGS",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/eryx"
+            }
+          }
+        ]
+      },
+      {
+        "name": "TCOA Saca",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "2cd2700819ae6a73312709d144cbfc91",
+            "Name": "TCOA Saca",
+            "Country": "加拿大",
+            "FoundedYear": "",
+            "BusinessScope": "热成像仪制造",
+            "KeyProducts": "Mirabel 热成像仪",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/eryx"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Simtran",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "5124dcf1c4fc7b7315b60f3bd0528955",
+            "Name": "Simtran",
+            "Country": "加拿大",
+            "FoundedYear": "",
+            "BusinessScope": "射击模拟器制造",
+            "KeyProducts": "EPGS",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/eryx"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Lockheed Martin Solartron Systems",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "5387554f02ba169c291c5cf3d6ebd7b5",
+            "Name": "Lockheed Martin Solartron Systems",
+            "Country": "英国",
+            "FoundedYear": "",
+            "BusinessScope": "射击模拟器制造",
+            "KeyProducts": "EPGS",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/eryx"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Eryx",
+        "predicate": "制造",
+        "object": "Aerospatiale"
+      },
+      {
+        "subject": "Eryx",
+        "predicate": "使用",
+        "object": "Mirabel 热成像仪"
+      },
+      {
+        "subject": "Mirabel 热成像仪",
+        "predicate": "制造",
+        "object": "TCOA Saca"
+      },
+      {
+        "subject": "EVIGS",
+        "predicate": "制造",
+        "object": "Aerospatiale"
+      },
+      {
+        "subject": "EPGS",
+        "predicate": "制造",
+        "object": "Simtran"
+      },
+      {
+        "subject": "EPGS",
+        "predicate": "制造",
+        "object": "Lockheed Martin Solartron Systems"
+      }
+    ]
+  },
+  "error_msg": ""
+}

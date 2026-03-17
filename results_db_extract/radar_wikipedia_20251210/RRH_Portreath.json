@@ -1,0 +1,111 @@
+{
+  "dealStatus": 1,
+  "task_id": "25508792-cab0-4b9f-97a8-652d66021b0f",
+  "text_id": "RRH_Portreath",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "RRH Portreath基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "dbd65e21a22553dae184cb96f094ca0d",
+            "Name": "RRH Portreath基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "英格兰康沃尔郡的Nancekuke Common地区,距离Portreath村东北方向约1.25公里",
+              "数据来源": "radar_wikipedia_20251210/RRH_Portreath"
+            }
+          }
+        ]
+      },
+      {
+        "name": "防空雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "f48b86606365392156d429c58ef1f735",
+            "Name": "防空雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "英格兰康沃尔郡的Nancekuke Common地区,距离Portreath村东北方向约1.25公里",
+              "数据来源": "radar_wikipedia_20251210/RRH_Portreath"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国皇家空军(Royal Air Force)",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "5a710dd579e3aff39707d1cd0f525185",
+            "Name": "英国皇家空军(Royal Air Force)",
+            "ServiceBranch": "空军",
+            "Country": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radar_wikipedia_20251210/RRH_Portreath"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "防空雷达",
+        "predicate": "位于",
+        "object": "RRH Portreath基地"
+      },
+      {
+        "subject": "防空雷达",
+        "predicate": "隶属",
+        "object": "英国皇家空军(Royal Air Force)"
+      }
+    ]
+  },
+  "error_msg": ""
+}

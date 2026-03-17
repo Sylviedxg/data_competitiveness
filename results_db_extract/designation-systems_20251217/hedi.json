@@ -1,0 +1,116 @@
+{
+  "dealStatus": 1,
+  "task_id": "c67f4037-b98b-45b5-9edf-e70f656a16c1",
+  "text_id": "hedi",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "HEDI",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "600c686cf701f25d19c50b8a97f7e17c",
+            "Name": "HEDI",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "麦克唐纳道格拉斯公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "实际并未制造出完整的HEDI导弹",
+              "数据来源": "designation-systems_20251217/hedi"
+            }
+          }
+        ]
+      },
+      {
+        "name": "KITE",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "365c4ef76d6bf50ee0d4dc2edb595a3a",
+            "Name": "KITE",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "基于旧型核武装反导导弹(Sprint)设计",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "推进系统": "Hercules X265和Hercules X271发动机",
+              "加速度": "超过200G",
+              "备注": "用于验证HEDI计划相关拦截技术",
+              "数据来源": "designation-systems_20251217/hedi"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ExoATM拦截子系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "961ebc4aca2edca817111c772fba1512",
+            "Name": "ExoATM拦截子系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "负责拦截高层弹道导弹",
+              "数据来源": "designation-systems_20251217/hedi"
+            }
+          }
+        ]
+      },
+      {
+        "name": "麦克唐纳道格拉斯公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a3b16806339f7cfc920168c8cd550b7f",
+            "Name": "麦克唐纳道格拉斯公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "研发导弹和防御系统",
+            "KeyProducts": "HEDI",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/hedi"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "HEDI",
+        "predicate": "使用",
+        "object": "KITE"
+      },
+      {
+        "subject": "KITE",
+        "predicate": "制造",
+        "object": "麦克唐纳道格拉斯公司"
+      },
+      {
+        "subject": "HEDI",
+        "predicate": "互补",
+        "object": "ExoATM拦截子系统"
+      }
+    ]
+  }
+}

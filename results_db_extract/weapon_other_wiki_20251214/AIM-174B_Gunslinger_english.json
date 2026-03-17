@@ -1,0 +1,86 @@
+{
+  "dealStatus": 1,
+  "task_id": "03169759-5c3e-4671-b4d3-b1b0e9b5eaa9",
+  "text_id": "AIM-174B_Gunslinger_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AIM174B",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "964538104f13600292db020e0840ed2f",
+            "Name": "AIM174B",
+            "c_name": "",
+            "e_name": "",
+            "category": "超远程空对空导弹",
+            "origin_country": "美国",
+            "manufacturer": "雷神公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "装备单位": "美国海军",
+              "射程": "超过2400公里",
+              "最大飞行速度": "3.5马赫(约4287.7公里/小时)",
+              "制导方式": "惯性导航主动雷达制导及半主动雷达制导系统",
+              "质量": "1900磅(860公斤)",
+              "数据来源": "weapon_other_wiki_20251214/AIM-174B_Gunslinger_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "雷神公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "39e92619ae8705525b2938edff90300c",
+            "Name": "雷神公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "导弹研制",
+            "KeyProducts": "AIM174B Gunslinger导弹",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/AIM-174B_Gunslinger_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "5cf0eb047e8140d203994fdbe20f450b",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/AIM-174B_Gunslinger_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AIM174B",
+        "predicate": "制造",
+        "object": "雷神公司"
+      },
+      {
+        "subject": "AIM174B",
+        "predicate": "使用",
+        "object": "美国海军"
+      }
+    ]
+  },
+  "error_msg": ""
+}

@@ -1,0 +1,135 @@
+{
+  "dealStatus": 1,
+  "task_id": "495742b4-4295-470b-9598-11845824953d",
+  "text_id": "Type_3_75_mm_tank_gun_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "3型75毫米坦克炮",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "781d2f568b9841f39275e71e432bc523",
+            "Name": "3型75毫米坦克炮",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "大阪兵工厂",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "口径": "75毫米",
+              "炮管长度": "2.850米",
+              "炮管长径与膛线比": "L38",
+              "仰角范围": "10至25度",
+              "炮弹初速": "680米/秒",
+              "穿甲能力(100米)": "90毫米",
+              "穿甲能力(1000米)": "65毫米",
+              "炮弹重量": "6.6公斤",
+              "设计灵感来源": "日本的90型野战炮",
+              "生产厂商": "大阪兵工厂",
+              "数据来源": "Artillery_weapon_wiki_20251211/Type_3_75_mm_tank_gun_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "3型ChiNu中型坦克",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "c6436196a21b1e1cd2b6e139e5a6c84c",
+            "Name": "3型ChiNu中型坦克",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "大阪兵工厂",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "主要武器": "3型75毫米坦克炮",
+              "开发初衷": "对抗美国的M4谢尔曼坦克",
+              "投产时间": "1944年",
+              "生产数量": "144至166辆",
+              "部署地点": "日本本土",
+              "使用目的": "防御盟军可能的入侵行动",
+              "数据来源": "Artillery_weapon_wiki_20251211/Type_3_75_mm_tank_gun_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "3型HoNi III坦克",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "cf6859130e52fe97381ba9fd05474051",
+            "Name": "3型HoNi III坦克",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "主要武器": "3型75毫米坦克炮",
+              "功能": "自行火炮和坦克歼击车",
+              "战斗舱结构": "全封闭的七边形装甲结构",
+              "数据来源": "Artillery_weapon_wiki_20251211/Type_3_75_mm_tank_gun_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "大阪兵工厂",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "d4c6a21492444565c5c488c49a313e0f",
+            "Name": "大阪兵工厂",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "武器制造",
+            "KeyProducts": "3型75毫米坦克炮",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Artillery_weapon_wiki_20251211/Type_3_75_mm_tank_gun_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "3型75毫米坦克炮",
+        "predicate": "使用",
+        "object": "3型ChiNu中型坦克"
+      },
+      {
+        "subject": "3型75毫米坦克炮",
+        "predicate": "使用",
+        "object": "3型HoNi III坦克"
+      },
+      {
+        "subject": "3型ChiNu中型坦克",
+        "predicate": "制造",
+        "object": "大阪兵工厂"
+      },
+      {
+        "subject": "3型HoNi III坦克",
+        "predicate": "制造",
+        "object": "大阪兵工厂"
+      }
+    ]
+  }
+}

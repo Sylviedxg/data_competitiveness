@@ -1,0 +1,78 @@
+{
+  "dealStatus": 1,
+  "task_id": "f126b1c0-714d-44e4-b91f-2367afa2c472",
+  "text_id": "dardo",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Dardo步兵战车",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "b1b67ca24e8a43c7d52b836a141b45ab",
+            "Name": "Dardo步兵战车",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "意大利",
+            "manufacturer": "Iveco-Fiat-Oto Melara 5050联合企业",
+            "length": "6.7米",
+            "weight": "23吨",
+            "image_url": "",
+            "ExtendInfo": {
+              "宽度": "3.0米",
+              "高度": "2.70米",
+              "乘员人数": "9人",
+              "最大速度": "超过70公里/小时",
+              "通过能力": "能够跨越1.5米深的壕沟，能够越过2.5米宽的障碍物，可攀越0.85米高的垂直障碍物",
+              "主要武器": "25毫米Oerlikon KBA自动稳定火炮",
+              "弹药储备": "200发",
+              "辅助武器": "2挺7.62毫米NATO机枪",
+              "可选装备": "2具TOW反坦克导弹发射器",
+              "发动机": "Iveco生产的520马力柴油发动机",
+              "传动系统": "自动变速箱",
+              "悬挂方式": "扭杆悬挂系统及减震器",
+              "行驶方式": "履带式",
+              "续航里程": "600公里",
+              "数据来源": "fas_20251202/dardo"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Iveco-Fiat-Oto Melara 5050联合企业",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "704700709e105fe73175213c3ea74169",
+            "Name": "Iveco-Fiat-Oto Melara 5050联合企业",
+            "Country": "意大利",
+            "FoundedYear": "1985年",
+            "BusinessScope": "生产各类作战车辆",
+            "KeyProducts": "Dardo步兵战车",
+            "MajorCustomers": "意大利军队",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/dardo"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Dardo步兵战车",
+        "predicate": "制造",
+        "object": "Iveco-Fiat-Oto Melara 5050联合企业"
+      },
+      {
+        "subject": "Iveco-Fiat-Oto Melara 5050联合企业",
+        "predicate": "制造",
+        "object": "Dardo步兵战车"
+      }
+    ]
+  }
+}

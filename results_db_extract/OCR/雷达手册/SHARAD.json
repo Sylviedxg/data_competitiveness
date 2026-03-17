@@ -1,0 +1,171 @@
+{
+  "dealStatus": 1,
+  "task_id": "df8e1854-6861-441b-805a-ee517d8de8c4",
+  "text_id": "SHARAD",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "SHARAD Shallow Radar 探测器",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "13de4943a0279405fe191e18c941c94a",
+            "Name": "SHARAD Shallow Radar 探测器",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中心频率": "20MHz",
+              "带宽": "10MHz",
+              "信号类型": "线性调频信号",
+              "介质常数": "4",
+              "理论垂直分辨率": "7.5m",
+              "天线长度": "10m",
+              "天线类型": "偶极子天线",
+              "双程增益范围": "-5.7~0.2dB",
+              "有效波束脚印（航迹方向）": "约 0.5km",
+              "有效波束脚印（正交于航迹方向）": "约 5km",
+              "额定SNR": "优于 50dB",
+              "设备质量": "约 17kg",
+              "输入功率": "约 45W",
+              "开始测量时间": "2006 年下半年",
+              "数据来源": "雷达手册/SHARAD"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MARSIS 探测器",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "645073afaaa1878a524c33f486c4b481",
+            "Name": "MARSIS 探测器",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "关系": "被 SHARAD Shallow Radar 探测器 补充",
+              "数据来源": "雷达手册/SHARAD"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MRO",
+        "type": "卫星",
+        "attributes": [
+          {
+            "ID": "342fb48575651b49ea82164c04f149e4",
+            "Name": "MRO",
+            "acquire_time": "",
+            "satellite_no": "",
+            "intl_code": "",
+            "e_name": "",
+            "satellite_altname": "",
+            "type_code": "",
+            "type_name": "",
+            "usage_code": "",
+            "usage_name": "",
+            "constellation": "",
+            "country_code": "",
+            "country_name": "",
+            "object_type_code": "",
+            "object_type_name": "",
+            "object_status_code": "",
+            "object_status_name": "",
+            "classification": "",
+            "owner_code": "",
+            "owner_name": "",
+            "dry_mass": "",
+            "total_mass": "",
+            "length": "",
+            "diamet": "",
+            "span": "",
+            "shape": "",
+            "rcs_size": "",
+            "launch_date": "",
+            "lauch_site_code": "",
+            "lauch_site_name": "",
+            "decay_date": "",
+            "period": "",
+            "inclination": "",
+            "apogee": "",
+            "perigee": "",
+            "sat_desc": "",
+            "vehicle": "",
+            "application": "",
+            "operator": "",
+            "contractors": "",
+            "equipment": "",
+            "configuration": "",
+            "propulsion": "",
+            "sat_power": "",
+            "lifetime": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "关系": "搭载 SHARAD Shallow Radar 探测器",
+              "轨道调整时间": "6 个月空中制动后成为圆轨道",
+              "数据来源": "雷达手册/SHARAD"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "SHARAD Shallow Radar 探测器",
+        "predicate": "补充",
+        "object": "MARSIS 探测器"
+      },
+      {
+        "subject": "MRO",
+        "predicate": "使用",
+        "object": "SHARAD Shallow Radar 探测器"
+      }
+    ]
+  }
+}

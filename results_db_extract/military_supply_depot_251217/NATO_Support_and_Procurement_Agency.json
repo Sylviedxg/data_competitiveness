@@ -1,0 +1,73 @@
+{
+  "dealStatus": 1,
+  "task_id": "fa430058-9b11-4ada-85e8-275eaab96056",
+  "text_id": "NATO_Support_and_Procurement_Agency",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "北约支持与采购局",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "f5517a2395fd0047b35e7faff1f848ae",
+            "Name": "北约支持与采购局",
+            "Country": "卢森堡大公国",
+            "FoundedYear": "1958年",
+            "BusinessScope": "多国采购与支援、规模经济、多边合作、武器装备采购、后勤保障、运营管理、国际合作",
+            "KeyProducts": "武器装备采购、住宿餐饮医疗基础设施机场及港口服务、营地建设与相关服务管理",
+            "MajorCustomers": "北约及其盟国",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "北约支持与采购局",
+              "英文名称": "NATO Support and Procurement Agency",
+              "简称": "NSPA",
+              "数据来源": "military_supply_depot_251217/NATO_Support_and_Procurement_Agency"
+            }
+          }
+        ]
+      },
+      {
+        "name": "南方运营中心",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "d5b28b556c4d1839659f9ff2af495d97",
+            "Name": "南方运营中心",
+            "Location": "意大利塔兰托",
+            "Description": "负责北约及其盟国的营地建设与相关服务的管理",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/NATO_Support_and_Procurement_Agency"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "北约支持与采购局",
+        "predicate": "位于",
+        "object": "卢森堡大公国"
+      },
+      {
+        "subject": "南方运营中心",
+        "predicate": "位于",
+        "object": "意大利塔兰托"
+      },
+      {
+        "subject": "北约支持与采购局",
+        "predicate": "隶属",
+        "object": "北大西洋理事会"
+      },
+      {
+        "subject": "NSPA监事会",
+        "predicate": "隶属",
+        "object": "北约支持与采购局"
+      }
+    ]
+  }
+}

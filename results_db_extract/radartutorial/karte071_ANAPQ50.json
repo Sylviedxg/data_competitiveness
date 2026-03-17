@@ -1,0 +1,191 @@
+{
+  "dealStatus": 1,
+  "task_id": "054386db-515c-4571-9f7b-4f87cfa28f07",
+  "text_id": "karte071_ANAPQ50",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANAPQ50",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "5739859ccb571695c1abc54ae180d02a",
+            "Name": "ANAPQ50",
+            "Model": "ANAPQ50",
+            "Alias": "",
+            "Category": "火控雷达",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "93,359,415 MHz(X波段)",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "24英寸(约61厘米)",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "180千瓦",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "19571958年间",
+            "Status": "",
+            "image_url": "l.png",
+            "ExtendInfo": {
+              "探测范围": "数百公里(NM)",
+              "工作频率": "X波段(IEEE命名方式)或I波段(北约命名方式)",
+              "描述": "该雷达于19571958年间投入使用,最初是为麦道F4D1天雷战斗机少量生产的。后续版本采用ANAPQ72雷达替代了ANAPQ50。",
+              "增益": "32分贝",
+              "信号传输方式": "波导",
+              "辐射器类型": "Cutler型馈电装置",
+              "数据来源": "radartutorial/karte071_ANAPQ50"
+            }
+          }
+        ]
+      },
+      {
+        "name": "道格拉斯F4DSkyray战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "89fd83cd00c6ceee4dd7444354e16e69",
+            "Name": "道格拉斯F4DSkyray战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "安装有ANAPQ50雷达",
+              "数据来源": "radartutorial/karte071_ANAPQ50"
+            }
+          }
+        ]
+      },
+      {
+        "name": "麦道F4D1天雷战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "373efc6cd668e72af94fdff60edebea9",
+            "Name": "麦道F4D1天雷战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "最初使用ANAPQ50雷达",
+              "数据来源": "radartutorial/karte071_ANAPQ50"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ANAPQ72",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "0ada8b2f785c85bf4fa9df0b63242f9f",
+            "Name": "ANAPQ72",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "后续版本采用ANAPQ72雷达替代了ANAPQ50",
+              "数据来源": "radartutorial/karte071_ANAPQ50"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "879a3ca89af2a15fd307338a85b43a57",
+            "Name": "Christian Wolff",
+            "FullName": "Christian Wolff",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "作者",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte071_ANAPQ50"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANAPQ50",
+        "predicate": "使用",
+        "object": "道格拉斯F4DSkyray战斗机"
+      },
+      {
+        "subject": "ANAPQ50",
+        "predicate": "驻扎",
+        "object": "麦道F4D1天雷战斗机"
+      },
+      {
+        "subject": "ANAPQ72",
+        "predicate": "替代",
+        "object": "ANAPQ50"
+      }
+    ]
+  }
+}

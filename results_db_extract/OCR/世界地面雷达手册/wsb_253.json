@@ -1,0 +1,171 @@
+{
+  "dealStatus": 1,
+  "task_id": "072bd15c-1fc7-4ed9-abf1-215d77884471",
+  "text_id": "未识别型号_253",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "RC-33",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "ca56196ccbbb0812ac3837be1c948fc5",
+            "Name": "RC-33",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "320 公里",
+            "Altitude": "",
+            "Diameter": "3 米",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "600 千瓦",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功用": "气象探测",
+              "体制": "脉冲",
+              "研制单位": "日本三菱电机公司",
+              "装备情况": "1963年12月架设在澳大利亚墨尔本",
+              "工作频率": "2800 兆赫",
+              "测探高度": "18000 米",
+              "重复频率": "310 赫",
+              "脉冲宽度": "0.5 微秒，2 微秒(可转换)",
+              "天线型式": "圆抛物面",
+              "扫描方式": "方位 自动和手动 (连续或扇扫)",
+              "仰角": "手动可在 -5^{°} − +90^{°} 扇扫 0 − 18^{°} 和 0 − 60^{°} 两种",
+              "天线转速": "10 转/分",
+              "噪声系数": "3 分贝(参放)",
+              "数据来源": "世界地面雷达手册/wsb_253"
+            }
+          }
+        ]
+      },
+      {
+        "name": "日本三菱电机公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "dde9e42be657951ed3d66c4ae6658fbc",
+            "Name": "日本三菱电机公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "雷达研制",
+            "KeyProducts": "RC-33气象探测雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "世界地面雷达手册/wsb_253"
+            }
+          }
+        ]
+      },
+      {
+        "name": "墨尔本大学",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "cc984548b32aa389974896efb7978865",
+            "Name": "墨尔本大学",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "澳大利亚墨尔本",
+              "描述": "RC-33雷达的天线、发射机和接收机架设在此，装有A-R显示器、PPI-RHI显示器和RHI显示器",
+              "数据来源": "世界地面雷达手册/wsb_253"
+            }
+          }
+        ]
+      },
+      {
+        "name": "墨尔本气象台",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "eb8118732caaf3397fa1c4252ad320c1",
+            "Name": "墨尔本气象台",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "澳大利亚墨尔本",
+              "描述": "接收RC-33雷达图像进行实时观察，装有A-R显示器和PPI-RHI显示器",
+              "数据来源": "世界地面雷达手册/wsb_253"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "RC-33",
+        "predicate": "位于",
+        "object": "墨尔本大学"
+      },
+      {
+        "subject": "RC-33",
+        "predicate": "位于",
+        "object": "墨尔本气象台"
+      },
+      {
+        "subject": "RC-33",
+        "predicate": "制造",
+        "object": "日本三菱电机公司"
+      },
+      {
+        "subject": "日本三菱电机公司",
+        "predicate": "制造",
+        "object": "RC-33"
+      }
+    ]
+  }
+}

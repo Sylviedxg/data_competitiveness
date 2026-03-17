@@ -1,0 +1,110 @@
+{
+  "dealStatus": 1,
+  "task_id": "90e7d93d-4b84-420f-a7e5-ebaceaa455bc",
+  "text_id": "Avro_Andover_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "安多弗",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "c601faae967ab994f27b444caccbb0c0",
+            "Name": "安多弗",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "客运/空中救护机",
+              "制造商": "阿夫罗(Avro)",
+              "主要用户": "英国皇家空军(Royal Air Force, RAF)",
+              "生产数量": "4架",
+              "首飞时间": "1924年6月28日",
+              "后续型号": "Type 561(1925年3月), Type 563(基于Avro Aldershot机型改进)",
+              "服役历程": "仅生产了3架Type 561飞机(其中2架部署在Halton基地的皇家空军医院)",
+              "乘坐空间": "可容纳12名乘客(每侧6人)或6副担架",
+              "动力系统": "罗尔斯-罗伊斯Condor III V-12水冷活塞发动机(功率695马力/518千瓦), 双螺旋桨",
+              "机身结构": "采用钢管框架, 外覆帆布和胶合板",
+              "显著特征": "上翼装有大型燃油箱, 发动机配备双排排气管",
+              "数据来源": "weapon_other_wiki_20251214/Avro_Andover_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国皇家空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "616298ceb0a2fca5fbb3d731b818586a",
+            "Name": "英国皇家空军",
+            "ServiceBranch": "空军",
+            "Country": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Avro_Andover_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "阿夫罗公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "fb895c4fbd2ea60d50453a29030e6790",
+            "Name": "阿夫罗公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "安多弗(Andover)",
+            "MajorCustomers": "英国皇家空军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Avro_Andover_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "安多弗",
+        "predicate": "制造",
+        "object": "阿夫罗公司"
+      },
+      {
+        "subject": "安多弗",
+        "predicate": "使用",
+        "object": "英国皇家空军"
+      },
+      {
+        "subject": "安多弗",
+        "predicate": "驻扎",
+        "object": "Halton基地的皇家空军医院"
+      },
+      {
+        "subject": "安多弗",
+        "predicate": "交付",
+        "object": "帝国航空公司"
+      }
+    ]
+  },
+  "error_msg": ""
+}

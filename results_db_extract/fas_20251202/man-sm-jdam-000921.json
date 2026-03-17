@@ -1,0 +1,203 @@
+{
+  "dealStatus": 1,
+  "task_id": "a6e07a98-e583-4a52-bc7b-e802f26a5dc1",
+  "text_id": "man-sm-jdam-000921",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "JDAMER",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "ff7da45f0c4ea49bc26134e86abdcb05",
+            "Name": "JDAMER",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "Alenia Marconi Systems公司,波音公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "射程": "从8英里提升至约24英里",
+              "发射平台": "F-16战斗机",
+              "飞行速度": "0.78马赫",
+              "飞行高度": "21,000英尺",
+              "测试地点": "新墨西哥州的白沙导弹试验场",
+              "技术特征": "Diamond Back附加翼装置",
+              "数据来源": "fas_20251202/man-sm-jdam-000921"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Diamond Back",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "f64050d28ae427c430c290b727a29bee",
+            "Name": "Diamond Back",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "技术特征": "低成本高性能,串联式翼结构设计,可从紧凑的储存状态展开,形成菱形形状",
+              "数据来源": "fas_20251202/man-sm-jdam-000921"
+            }
+          }
+        ]
+      },
+      {
+        "name": "F-16战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "831388cab8cf2760f12e8b43b520e58e",
+            "Name": "F-16战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "使用武器": "JDAMER导弹",
+              "数据来源": "fas_20251202/man-sm-jdam-000921"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Alenia Marconi Systems公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "43838b9539bc7866e70c6fb9b9a037ea",
+            "Name": "Alenia Marconi Systems公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "导弹及相关技术开发",
+            "KeyProducts": "JDAMER导弹",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/man-sm-jdam-000921"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波音公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "3dd71781d57325c14e823671ba242554",
+            "Name": "波音公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "导弹及相关技术开发",
+            "KeyProducts": "JDAMER导弹",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/man-sm-jdam-000921"
+            }
+          }
+        ]
+      },
+      {
+        "name": "约翰梅尔曼",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "1b9d37078d6b727a60e8ee4c163169ba",
+            "Name": "约翰梅尔曼",
+            "FullName": "约翰梅尔曼",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "JDAMER项目负责人",
+            "Organization": "美国空军研究实验室",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/man-sm-jdam-000921"
+            }
+          }
+        ]
+      },
+      {
+        "name": "白沙导弹试验场",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "b071461bf11b9cebb4a30be89cbfbfec",
+            "Name": "白沙导弹试验场",
+            "Location": "新墨西哥州",
+            "Description": "",
+            "FacilityType": "导弹试验场",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/man-sm-jdam-000921"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "JDAMER",
+        "predicate": "使用",
+        "object": "Diamond Back"
+      },
+      {
+        "subject": "F-16战斗机",
+        "predicate": "发射",
+        "object": "JDAMER"
+      },
+      {
+        "subject": "美国空军研究实验室",
+        "predicate": "协同",
+        "object": "Alenia Marconi Systems公司"
+      },
+      {
+        "subject": "美国空军研究实验室",
+        "predicate": "协同",
+        "object": "波音公司"
+      },
+      {
+        "subject": "JDAMER",
+        "predicate": "测试",
+        "object": "白沙导弹试验场"
+      },
+      {
+        "subject": "约翰梅尔曼",
+        "predicate": "负责",
+        "object": "JDAMER项目"
+      }
+    ]
+  }
+}

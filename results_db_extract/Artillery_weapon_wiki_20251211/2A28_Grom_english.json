@@ -1,0 +1,90 @@
+{
+  "dealStatus": 1,
+  "task_id": "19d30774-584f-4fba-8488-70a30b4c0f5c",
+  "text_id": "2A28_Grom_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "2A28 Grom火炮",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "e634b7507ce096e821b6514b01716186",
+            "Name": "2A28 Grom火炮",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "口径": "73毫米",
+              "炮管数量": "1根",
+              "射角范围": "水平方向:4至15(瞄准射击);垂直方向:0至33",
+              "俯仰速度": "电驱动系统下为20秒;手动操作下为6秒",
+              "射速": "每分钟8发",
+              "初速": "使用PG15V弹药时为400米/秒;使用OG15V弹药时为290米/秒",
+              "最大射程": "使用PG15V弹药时为1300米;使用OG15V弹药时为4500米",
+              "瞄准装置": "1PN22M或1PN22M2型瞄准镜",
+              "服役历史": "2A28Grom火炮是苏联设计的BMP1和BMD1步兵战车的主武器。该火炮采用73毫米低压滑膛结构,属于半自动武器类型。其研发过程与SPG9无后坐力炮密切相关两者均使用类似火箭推进榴弹的弹药。",
+              "发展背景": "20世纪60年代初,苏联军队提出了对新型步兵战车的需求:这种车辆需具备高度机动性,并配备足以摧毁西方主力坦克(如M59装甲人员运输车和Schtzenpanzer Lang HS.30)的火力,同时允许车内步兵直接参与战斗。BMP1的设计灵感部分来源于西德的HS.30装甲车。最初,BMP1计划装备23毫米自动炮;但鉴于苏联在反坦克导弹技术上的投入,最终决定为其配备导弹系统。图拉市的KBP仪器设计局提出了一个专门的设计方案:该火炮塔同时安装了低速滑膛炮和9M14Malyutka反坦克导弹发射器前者用于在近距离内摧毁坦克(此时导弹的杀伤效果有限)。",
+              "使用情况": "目前,2A28Grom火炮仍被广泛部署在BMP1和BMD1等步兵战车上。",
+              "其他注意事项": "该火炮的电动驱动系统存在可靠性问题(在高速度行驶或通过崎岖地形时可能发生故障),且自动装弹器的操作存在安全隐患(可能对操作者的手指造成伤害)。弹药包括PG15V高爆反坦克弹和OG15V破片杀伤弹两种类型。",
+              "总结": "2A28Grom火炮是苏联陆军的重要武器,以其强大的火力和可靠的作战性能在现代步兵战车中占据重要地位。尽管存在一些技术缺陷,但其仍在许多军队中得到广泛应用。",
+              "数据来源": "Artillery_weapon_wiki_20251211/2A28_Grom_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "PG15V HEAT 弹药",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "c0d8c4649fd9755d654fe119d576f4c7",
+            "Name": "PG15V HEAT 弹药",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "弹药类型": "PG15V HEAT",
+              "数据来源": "Artillery_weapon_wiki_20251211/2A28_Grom_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "2A28 Grom火炮",
+        "predicate": "驻扎",
+        "object": "BMP1"
+      },
+      {
+        "subject": "2A28 Grom火炮",
+        "predicate": "驻扎",
+        "object": "BMD1"
+      },
+      {
+        "subject": "2A28 Grom火炮",
+        "predicate": "使用",
+        "object": "PG15V HEAT 弹药"
+      },
+      {
+        "subject": "2A28 Grom火炮",
+        "predicate": "使用",
+        "object": "OG15V破片杀伤弹"
+      }
+    ]
+  }
+}

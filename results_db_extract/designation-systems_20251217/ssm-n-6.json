@@ -1,0 +1,95 @@
+{
+  "dealStatus": 1,
+  "task_id": "6bffaa58-0794-4c91-a4f6-6db38567d13c",
+  "text_id": "ssm-n-6",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "SSMN6 Rigel导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "ce6189120e6152812d131d0f5e5623d7",
+            "Name": "SSMN6 Rigel导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "格鲁曼公司",
+            "length": "14.05米(46英尺1英寸)",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "翼展": "4.06米(13英尺4英寸)",
+              "直径": "1.14米(45英寸)",
+              "总重量(含助推器)": "10,800公斤(23,800磅)",
+              "单个助推器重量": "5,890公斤(13,000磅)",
+              "最大飞行高度": "16,000米(52,500英尺)",
+              "射程": "930公里(500海里)",
+              "推进系统": "主推进器:2台马夸特28英寸冲压发动机(推力各26.7千牛顿);助推器:4台固体燃料火箭(推力各35.6千牛顿)",
+              "弹头": "W5核裂变弹头(当量47千吨)",
+              "制导系统": "改进型LORAN导航系统",
+              "精度要求": "圆概率误差(CEP)550米(600码)",
+              "作战方式": "到达预定目标后,进入预先设定的或弹道轨迹进行攻击",
+              "弹头类型": "原计划使用W5核裂变弹头,但最终可能采用W27热核弹头",
+              "数据来源": "designation-systems_20251217/ssm-n-6"
+            }
+          }
+        ]
+      },
+      {
+        "name": "格鲁曼公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "d5233b0acab20c29e1ff228a85359d42",
+            "Name": "格鲁曼公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "导弹制造",
+            "KeyProducts": "SSMN6 Rigel导弹",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/ssm-n-6"
+            }
+          }
+        ]
+      },
+      {
+        "name": "马夸特公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a3709575072491e1c54b6117c67d49c2",
+            "Name": "马夸特公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "冲压发动机制造",
+            "KeyProducts": "71厘米(28英寸)冲压发动机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/ssm-n-6"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "SSMN6 Rigel导弹",
+        "predicate": "制造",
+        "object": "格鲁曼公司"
+      },
+      {
+        "subject": "SSMN6 Rigel导弹",
+        "predicate": "使用",
+        "object": "马夸特公司"
+      }
+    ]
+  }
+}

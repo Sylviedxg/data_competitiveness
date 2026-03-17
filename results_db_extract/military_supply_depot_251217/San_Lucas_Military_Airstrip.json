@@ -1,0 +1,135 @@
+{
+  "dealStatus": 1,
+  "task_id": "c5559487-2b4b-4827-b04a-fc5ecfc6cba9",
+  "text_id": "San_Lucas_Military_Airstrip",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "圣卢卡斯军用机场",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "09503bebb8eff2c57d4bf6f671ef5721",
+            "Name": "圣卢卡斯军用机场",
+            "acquire_time": "",
+            "icao": "",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "军用",
+            "apttype_name": "",
+            "country_code": "墨西哥",
+            "country_name": "墨西哥",
+            "state": "下加利福尼亚州南部",
+            "city": "圣罗萨拉",
+            "full_name": "下加利福尼亚州南部的圣罗萨拉",
+            "fltcat": "军事航空",
+            "fltcat_name": "仅用于军事航空目的",
+            "elevation": "9英尺",
+            "taf_elevation_m": "约3米",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "墨西哥",
+            "position_country_name": "墨西哥",
+            "friend_foe": "",
+            "airport_use": "",
+            "runways_count": "1",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "跑道信息": "长度:4,330英尺(约1,318米);道面材质:泥土",
+              "运营单位": "墨西哥陆军",
+              "隶属": "第16步兵连",
+              "数据来源": "military_supply_depot_251217/San_Lucas_Military_Airstrip"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第16步兵连",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "1d47068a5818c7b7dd51f236f2d6c471",
+            "Name": "第16步兵连",
+            "ServiceBranch": "陆军",
+            "Country": "墨西哥",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/San_Lucas_Military_Airstrip"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第40军事区",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "0400c5942c4ceb1991b9ac2f2eb22fe3",
+            "Name": "第40军事区",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "墨西哥",
+            "country_name": "墨西哥",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "墨西哥",
+            "position_country_name": "墨西哥",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/San_Lucas_Military_Airstrip"
+            }
+          }
+        ]
+      },
+      {
+        "name": "墨西哥陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "c311854be2b22afa745e0922b4c81591",
+            "Name": "墨西哥陆军",
+            "ServiceBranch": "陆军",
+            "Country": "墨西哥",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/San_Lucas_Military_Airstrip"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "圣卢卡斯军用机场",
+        "predicate": "隶属",
+        "object": "第16步兵连"
+      },
+      {
+        "subject": "第16步兵连",
+        "predicate": "隶属",
+        "object": "第40军事区"
+      },
+      {
+        "subject": "圣卢卡斯军用机场",
+        "predicate": "运营单位",
+        "object": "墨西哥陆军"
+      }
+    ]
+  }
+}

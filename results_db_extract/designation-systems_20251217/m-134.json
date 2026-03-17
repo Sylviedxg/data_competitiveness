@@ -1,0 +1,161 @@
+{
+  "dealStatus": 1,
+  "task_id": "e2007d23-75fc-453a-ba57-97c5cbe72664",
+  "text_id": "m-134",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "XMGM134A导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "e39d159c41ca39379a31e7c62a02391c",
+            "Name": "XMGM134A导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "马丁玛丽埃塔公司",
+            "length": "14米(46英尺)",
+            "weight": "13,600公斤(30,000磅)",
+            "image_url": "XMGM134A是一种三级固体燃料导弹,采用冷发射技术(与LGM118Peacekeeper类似):导弹通过气体压力从发射容器中被推出,第一级发动机仅在完全脱离发射容器后才会点火。该导弹专为紧急情况下快速部署而设计,可使用专门的HML(加固型移动发射车)进行运输。",
+            "ExtendInfo": {
+              "直径": "1.17米(3英尺10英寸)",
+              "射程": "11,000公里(6,800英里)",
+              "推进方式": "三级固体燃料火箭",
+              "弹头": "W871热核弹头(当量475千吨,装在Mk.21再入飞行器中)",
+              "惯性制导系统的精度": "90米(300英尺)",
+              "数据来源": "designation-systems_20251217/m-134"
+            }
+          }
+        ]
+      },
+      {
+        "name": "马丁玛丽埃塔公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "f6d59e5354bf9a24e2b8fb22ac12485a",
+            "Name": "马丁玛丽埃塔公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "导弹研发与制造",
+            "KeyProducts": "XMGM134A导弹",
+            "MajorCustomers": "美国空军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-134"
+            }
+          }
+        ]
+      },
+      {
+        "name": "LGM30Minuteman",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "5f8ba9f27eeb7c0f889ca0a37b5d5fa8",
+            "Name": "LGM30Minuteman",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-134"
+            }
+          }
+        ]
+      },
+      {
+        "name": "LGM118Peacekeeper",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "debd171194736ae5bbec6793e13c6d87",
+            "Name": "LGM118Peacekeeper",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-134"
+            }
+          }
+        ]
+      },
+      {
+        "name": "W871热核弹头",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "043134ae360a6abd121d55d4f7e29662",
+            "Name": "W871热核弹头",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "当量": "475千吨",
+              "再入飞行器": "Mk.21",
+              "数据来源": "designation-systems_20251217/m-134"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Mk.21再入飞行器",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "f8dec99600a3a5f7f555c918b92995ae",
+            "Name": "Mk.21再入飞行器",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载弹头": "W871热核弹头",
+              "数据来源": "designation-systems_20251217/m-134"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "马丁玛丽埃塔公司",
+        "predicate": "制造",
+        "object": "XMGM134A导弹"
+      },
+      {
+        "subject": "XMGM134A导弹",
+        "predicate": "使用",
+        "object": "Mk.21再入飞行器"
+      },
+      {
+        "subject": "XMGM134A导弹",
+        "predicate": "使用",
+        "object": "W871热核弹头"
+      }
+    ]
+  }
+}

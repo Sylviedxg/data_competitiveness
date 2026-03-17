@@ -1,0 +1,170 @@
+{
+  "dealStatus": 1,
+  "task_id": "a825caa7-4cf5-4b73-875c-e74c3a753e88",
+  "text_id": "Jane_186",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Aparna",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "63bbef296cfa825ac7f2a8149cae03e0",
+            "Name": "Aparna",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "服役",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "火控",
+              "频段": "I/J",
+              "研制厂商": "印度 Bharat 公司",
+              "装备情况": "已装备印度 Shivalik 级导弹护卫舰、 BRAHMAPUTRA 级护卫舰",
+              "装备舰型": "导弹护卫舰",
+              "技术特点": "Aparna 雷达是基于俄罗斯 “板片”(Plank Shave)雷达改进而来的，装备印度 Shivalik 级导弹护卫舰",
+              "数据来源": "世界海用雷达手册/Jane_186"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Bharat 公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a2d1f7d3f2b8c48a47327dd1587c7181",
+            "Name": "Bharat 公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "研制雷达",
+            "KeyProducts": "Aparna 雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "国家": "印度",
+              "数据来源": "世界海用雷达手册/Jane_186"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Shivalik 级导弹护卫舰",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "97d737ec5dc9165aecb9a303ad1602d2",
+            "Name": "Shivalik 级导弹护卫舰",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "装备情况": "已装备 Aparna 雷达",
+              "数据来源": "世界海用雷达手册/Jane_186"
+            }
+          }
+        ]
+      },
+      {
+        "name": "BRAHMAPUTRA 级护卫舰",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "f6d9312b8e3b6823bcbe1ce09e85af3c",
+            "Name": "BRAHMAPUTRA 级护卫舰",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "装备情况": "已装备 Aparna 雷达",
+              "数据来源": "世界海用雷达手册/Jane_186"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Aparna",
+        "predicate": "使用",
+        "object": "Shivalik 级导弹护卫舰"
+      },
+      {
+        "subject": "Aparna",
+        "predicate": "使用",
+        "object": "BRAHMAPUTRA 级护卫舰"
+      },
+      {
+        "subject": "Bharat 公司",
+        "predicate": "制造",
+        "object": "Aparna"
+      }
+    ]
+  }
+}

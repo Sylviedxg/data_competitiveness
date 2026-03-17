@@ -1,0 +1,87 @@
+{
+  "dealStatus": 1,
+  "task_id": "a0e3a0b0-cfb3-4aa9-885f-d2fdc0f2c81c",
+  "text_id": "未识别型号_75",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "法国汤姆逊—CSF公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "eb68c53a84035e264ca7220c65e8e321",
+            "Name": "法国汤姆逊—CSF公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "研制雷达",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "法国汤姆逊—CSF公司",
+              "数据来源": "世界地面雷达手册/wsb_75"
+            }
+          }
+        ]
+      },
+      {
+        "name": "空中交通管制雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "5eedf1e609f72a2ad98ec6532fff5a61",
+            "Name": "空中交通管制雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "空中交通管制",
+            "Role": "",
+            "Manufacturer": "法国汤姆逊—CSF公司",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "370多里(σ=10米²), 287公里(σ=3米²)",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "2兆瓦×2",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "探测高度": "25500米",
+              "重复频率": "400, 250, 700 赫",
+              "脉冲宽度": "1.5~2.5 微秒，4 微秒",
+              "天线尺寸": "11.8×5.4 米",
+              "天线增益": "34 分贝",
+              "波束形状": "余割平方",
+              "波束宽度": "水平 1.3°",
+              "极化形式": "园",
+              "天线转速": "3、6 转/分",
+              "抗干扰措施": "频率分集，脉冲重复频率 参差",
+              "体制": "脉冲",
+              "工作波长": "23厘米",
+              "研制时间": "六十年代初",
+              "数据来源": "世界地面雷达手册/wsb_75"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "法国汤姆逊—CSF公司",
+        "predicate": "制造",
+        "object": "空中交通管制雷达"
+      }
+    ]
+  }
+}

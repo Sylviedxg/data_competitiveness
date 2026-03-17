@@ -1,0 +1,127 @@
+{
+  "dealStatus": 1,
+  "task_id": "979735ae-a2ef-48c3-b150-a31641d196d9",
+  "text_id": "Globe_KD5G_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "KD5G",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "ec8110c57147a364e0e87eb423683ceb",
+            "Name": "KD5G",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Globe Aircraft Corporation",
+            "length": "13英尺6英寸(4.11米)",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "国籍": "美国",
+              "主要使用者": "美国海军",
+              "动力来源": "脉冲喷气发动机(Pulsejet)",
+              "研发开始时间": "1949年",
+              "设计特点": "传统的高翼布局(双尾翼结构),发动机(Marquardt PJ46)安装在机身外部",
+              "最高时速": "345英里(555公里/小时)",
+              "回收方式": "可通过降落伞回收后重新使用",
+              "首次飞行时间": "1950年",
+              "测试地点": "加利福尼亚州Point Mugu的海军航空测试中心(Naval Air Station Point Mugu)",
+              "取消时间": "1952年",
+              "现存状况": "唯一一架KD5G靶机于1966年由美国海军捐赠给国家航空航天博物馆(National Air and Space Museum),目前陈列在史蒂文F乌德瓦哈齐中心(Steven F. UdvarHazy Center)内",
+              "翼展": "9英尺(2.7米)",
+              "动力系统": "1台Marquardt PJ46脉冲喷气发动机(推力:175磅力/0.78千牛)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Globe_KD5G_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "史蒂文F乌德瓦哈齐中心",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "263dd0e31e5f6f1ec645d3ce80bef859",
+            "Name": "史蒂文F乌德瓦哈齐中心",
+            "Location": "",
+            "Description": "陈列KD5G靶机",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "位置": "美国",
+              "数据来源": "aircraft_weapon_wiki_20251212/Globe_KD5G_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Globe Aircraft Corporation",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "bcdecb4d8868f7e46f1a278de9d33d19",
+            "Name": "Globe Aircraft Corporation",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "制造靶机",
+            "KeyProducts": "KD5G靶机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Globe Aircraft Corporation",
+              "数据来源": "aircraft_weapon_wiki_20251212/Globe_KD5G_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "b20b9d44f38d5b784c08058c6457a6a1",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Globe_KD5G_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "KD5G",
+        "predicate": "制造",
+        "object": "Globe Aircraft Corporation"
+      },
+      {
+        "subject": "KD5G",
+        "predicate": "使用",
+        "object": "美国海军"
+      },
+      {
+        "subject": "KD5G",
+        "predicate": "位于",
+        "object": "史蒂文F乌德瓦哈齐中心"
+      },
+      {
+        "subject": "KD5G",
+        "predicate": "赠送",
+        "object": "国家航空航天博物馆"
+      },
+      {
+        "subject": "国家航空航天博物馆",
+        "predicate": "位于",
+        "object": "史蒂文F乌德瓦哈齐中心"
+      }
+    ]
+  }
+}

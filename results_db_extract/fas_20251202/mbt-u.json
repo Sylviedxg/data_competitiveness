@@ -1,0 +1,112 @@
+{
+  "dealStatus": 1,
+  "task_id": "c020b026-5361-45b2-8e2e-128f04ab323a",
+  "text_id": "mbt-u",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "乌拉尔汽车制造厂",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "85e9569f1348aef8ed50af35efbb068a",
+            "Name": "乌拉尔汽车制造厂",
+            "Country": "俄罗斯",
+            "FoundedYear": "",
+            "BusinessScope": "坦克制造",
+            "KeyProducts": "T-34坦克, 主战坦克",
+            "MajorCustomers": "俄罗斯",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/mbt-u"
+            }
+          }
+        ]
+      },
+      {
+        "name": "T-34坦克",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "18f58388d3f00db811808e2894ca3132",
+            "Name": "T-34坦克",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "俄罗斯",
+            "manufacturer": "乌拉尔汽车制造厂",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/mbt-u"
+            }
+          }
+        ]
+      },
+      {
+        "name": "库宾卡试验场",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "b2fe5086396e4fc9bfa0887dcd99d573",
+            "Name": "库宾卡试验场",
+            "Location": "库宾卡",
+            "Description": "用于坦克国家验收测试",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/mbt-u"
+            }
+          }
+        ]
+      },
+      {
+        "name": "T-80UM2黑鹰",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "3f07900adbb5be5c69e378811f6c2543",
+            "Name": "T-80UM2黑鹰",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "俄罗斯",
+            "manufacturer": "乌拉尔汽车制造厂",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/mbt-u"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "乌拉尔汽车制造厂",
+        "predicate": "制造",
+        "object": "T-34坦克"
+      },
+      {
+        "subject": "乌拉尔汽车制造厂",
+        "predicate": "制造",
+        "object": "T-80UM2黑鹰"
+      },
+      {
+        "subject": "乌拉尔汽车制造厂",
+        "predicate": "制造",
+        "object": "主战坦克"
+      },
+      {
+        "subject": "主战坦克",
+        "predicate": "位于",
+        "object": "库宾卡试验场"
+      }
+    ]
+  }
+}

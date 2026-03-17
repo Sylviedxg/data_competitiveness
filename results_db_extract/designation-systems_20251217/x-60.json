@@ -1,0 +1,97 @@
+{
+  "dealStatus": 1,
+  "task_id": "cdb05d28-4eb5-4e65-8232-4ebc637eaa26",
+  "text_id": "x-60",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "X60A",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "546f0fda39e3b4f8ea03a089ae9708d4",
+            "Name": "X60A",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "助推器部分4.9米(16英尺);有效载荷舱最长可达3米(10英尺)",
+            "weight": "约1360公斤(3000磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "飞行速度": "可达5马赫(Mach 5)",
+              "最大飞行高度": "21,300米(70,000英尺)",
+              "推进系统": "采用Hadley型液体燃料火箭",
+              "有效载荷": "可容纳重达320公斤(700磅)的各种设备(例如小型超燃冲压发动机)",
+              "运输方式": "可由大型商务喷气式飞机(如Gulfstream III)携带升空",
+              "发射过程": "在以亚音速飞行的过程中,X60A会点燃其液体燃料火箭发动机,从而加速至高超音速巡航状态或达到最大飞行高度",
+              "项目状态": "已完成的项目",
+              "所属公司": "SpaceWorks",
+              "更新日期": "2024年1月25日",
+              "数据来源": "designation-systems_20251217/x-60"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Generation Orbit",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "4e9d117810c922f57eea2530503ea9f2",
+            "Name": "Generation Orbit",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "火箭研发与制造",
+            "KeyProducts": "GOLauncher 1火箭,X60A",
+            "MajorCustomers": "美国空军研究实验室",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/x-60"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SpaceWorks",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "942d3efdbddfe37de9187061de1dd986",
+            "Name": "SpaceWorks",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "航天与国防技术",
+            "KeyProducts": "X60A,X60C",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/x-60"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "X60A",
+        "predicate": "制造",
+        "object": "Generation Orbit"
+      },
+      {
+        "subject": "美国空军研究实验室",
+        "predicate": "资助",
+        "object": "Generation Orbit"
+      },
+      {
+        "subject": "X60A",
+        "predicate": "隶属",
+        "object": "SpaceWorks"
+      }
+    ]
+  }
+}

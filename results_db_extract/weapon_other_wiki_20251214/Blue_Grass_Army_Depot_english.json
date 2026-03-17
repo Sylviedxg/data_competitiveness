@@ -1,0 +1,88 @@
+{
+  "dealStatus": 1,
+  "task_id": "387de287-a191-4581-b4ec-f642f4295f83",
+  "text_id": "Blue_Grass_Army_Depot_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "蓝草军用物资仓库",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "7675dd582905f3dd7a49bf1b43d1db55",
+            "Name": "蓝草军用物资仓库",
+            "Location": "肯塔基州中东部地区,地处列克星敦和里士满(Richmond)两座城市的东南方向",
+            "Description": "",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "占地面积": "14,494英亩(约58.66平方公里)",
+              "主要功能": "弹药储存与分发,物资维修,化学武器销毁",
+              "历史沿革": "成立时间: 1941年; 初始名称: 蓝草军械仓库(Blue Grass Ordnance Depot); 合并过程: 1964年与位于肯塔基州埃文顿(Avon)的列克星敦信号仓库(Lexington Signal Depot)合并,更名为列克星敦-蓝草军用物资仓库; 关闭与重组: 根据基地重组与关闭计划(BRAC),列克星敦分库被关闭后,现有仓库获得了现在的名称",
+              "设施规模": "占地面积: 14,594英亩(5,906公顷); 建筑数量: 1,153栋建筑物及902个储藏设施; 储存容量: 总面积为3,233,598平方英尺(300,411.1平方米)",
+              "化学武器销毁进程": "根据化学武器公约,BGAD曾储存少量化学武器(包括523短吨的神经性毒剂GB/Sarin和VX,以及芥子气),这些武器总量约占美国化学武器总量的2。2019年6月,销毁工作正式开始,首先销毁的是芥子气;整个销毁过程于2023年完成。该仓库内的化学销毁设施计划于2027年停止运行",
+              "其他安全事件": "2021年12月13日:因龙卷风导致系统受损,发生两次芥子气泄漏; 2008年7月25日至8月6日期间:连续发生多次芥子气泄漏; 2007年8月27日2008年7月12日及2012年8月6日:多次发生沙林气体泄漏; 2013年10月:再次发生芥子气泄漏",
+              "数据来源": "weapon_other_wiki_20251214/Blue_Grass_Army_Depot_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "蓝草化学活动组织",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "6df5c1b4e8cfe4d48d239df947ebf024",
+            "Name": "蓝草化学活动组织",
+            "Country": "马里兰州埃奇伍德(Edgewood)",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属机构": "美国陆军化学材料部门(Chemical Materials Activity)",
+              "数据来源": "weapon_other_wiki_20251214/Blue_Grass_Army_Depot_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "组装式化学武器处理机构",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "b744dfa2b61c2e5a47c88c5a93e40f17",
+            "Name": "组装式化学武器处理机构",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "主要职能": "负责化学武器的最终销毁工作",
+              "数据来源": "weapon_other_wiki_20251214/Blue_Grass_Army_Depot_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "蓝草军用物资仓库",
+        "predicate": "管理",
+        "object": "蓝草化学活动组织"
+      },
+      {
+        "subject": "蓝草军用物资仓库",
+        "predicate": "协作",
+        "object": "组装式化学武器处理机构"
+      }
+    ]
+  },
+  "error_msg": ""
+}

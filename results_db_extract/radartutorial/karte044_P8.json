@@ -1,0 +1,175 @@
+{
+  "dealStatus": 1,
+  "task_id": "f009a51e-90f9-443b-8808-1c62cb27867a",
+  "text_id": "karte044_P8",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "P8型雷达设备",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "5e5e1613feb343063e8686c71af3e74c",
+            "Name": "P8型雷达设备",
+            "Model": "P8",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "7075千瓦",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "1951年",
+            "Status": "",
+            "image_url": "picprv10p8.jpg",
+            "ExtendInfo": {
+              "频率": "VHF频段",
+              "探测距离": "150公里",
+              "波束宽度": "24度",
+              "天线旋转速度": "2分钟/圈",
+              "英文名称": "P8 radar",
+              "中文名称": "P8型雷达设备",
+              "描述": "P8雷达(俄文名称:Volga,西里尔字母拼写:)于1949-1950年间研制完成,并于1951年正式投入苏联军队的使用。该雷达系统安装在两辆ZiL-157型卡车上,其天线采用Yagi结构,安装在一根高度为30米的细管式桅杆上。P8雷达还配备了Kremnij-1型二次雷达以及两台发电机(作为备用电源)。",
+              "工作原理": "通过相位比较技术(利用两个天线的信号差异),可以粗略确定目标的高度;二次雷达尚未与主雷达实现同步;其天线安装在单独的桅杆上,可通过手动曲柄进行远程旋转以接收目标信号;目标的识别信息由Ascope显示器显示,该显示器与雷达系统协同使用以完成高度测量。",
+              "天线结构": "Yagi结构",
+              "安装平台": "ZiL-157型卡车",
+              "桅杆高度": "30米",
+              "二次雷达型号": "Kremnij-1",
+              "备用电源": "两台发电机",
+              "数据来源": "radartutorial/karte044_P8"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ZiL-157型卡车",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "2c8166388f4d8a11f64541170430b878",
+            "Name": "ZiL-157型卡车",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "用于安装P8雷达系统",
+              "数据来源": "radartutorial/karte044_P8"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Kremnij-1型二次雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "49c4345f3caeefef4f028b02da133e84",
+            "Name": "Kremnij-1型二次雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "P8雷达系统配备的二次雷达",
+              "数据来源": "radartutorial/karte044_P8"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Ascope显示器",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "23fac139e8cca26bd305d062bb3eb46c",
+            "Name": "Ascope显示器",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "用于显示目标识别信息，与P8雷达系统协同使用以完成高度测量",
+              "数据来源": "radartutorial/karte044_P8"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "P8型雷达设备",
+        "predicate": "使用",
+        "object": "ZiL-157型卡车"
+      },
+      {
+        "subject": "P8型雷达设备",
+        "predicate": "使用",
+        "object": "Kremnij-1型二次雷达"
+      },
+      {
+        "subject": "P8型雷达设备",
+        "predicate": "使用",
+        "object": "Ascope显示器"
+      }
+    ]
+  }
+}

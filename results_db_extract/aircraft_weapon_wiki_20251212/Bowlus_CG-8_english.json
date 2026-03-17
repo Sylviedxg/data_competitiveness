@@ -1,0 +1,166 @@
+{
+  "dealStatus": 1,
+  "task_id": "46241709-51a3-408e-a2ce-38d3d54c4e8b",
+  "text_id": "Bowlus_CG-8_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Bowlus CG8",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "62d57b37acf9e6bee7b5cf5bfbf85291",
+            "Name": "Bowlus CG8",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "运输滑翔机",
+              "国家起源": "美国",
+              "制造商": "Bowlus Sailplanes",
+              "生产数量": "1架",
+              "首飞时间": "1942年",
+              "所属国家": "美国",
+              "所属军种": "陆军",
+              "长度": "45英尺0英寸(13.72米)",
+              "翼展": "90英尺0英寸(27.43米)",
+              "翼面积": "880平方英尺(82平方米)",
+              "空重": "7,450磅(3,379千克)",
+              "最大起飞重量": "11,050磅(5,012千克)",
+              "巡航速度": "在牵引状态下为120英里/小时(190公里/小时,100节)",
+              "载客量": "7名全副武装的士兵",
+              "机组人员": "2人(飞行员副驾驶)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Bowlus_CG-8_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "XCG7",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "6b7bab31474b245b9882b4cf3afe297d",
+            "Name": "XCG7",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "运输滑翔机",
+              "国家起源": "美国",
+              "制造商": "Bowlus Sailplanes",
+              "生产数量": "1架",
+              "载客量": "8名乘客",
+              "数据来源": "aircraft_weapon_wiki_20251212/Bowlus_CG-8_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Bowlus Sailplanes",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "7807ef37fd032b8c7c2daa501d6bae02",
+            "Name": "Bowlus Sailplanes",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "滑翔机制造",
+            "KeyProducts": "Bowlus CG8, XCG7",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Bowlus_CG-8_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "e9c81d6f89768e29dc12d0541271d553",
+            "Name": "美国陆军",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Bowlus_CG-8_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "道格拉斯飞机公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "32785b95e5e48285fec7f58f782d9e5d",
+            "Name": "道格拉斯飞机公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Bowlus_CG-8_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Bowlus CG8",
+        "predicate": "制造",
+        "object": "Bowlus Sailplanes"
+      },
+      {
+        "subject": "XCG7",
+        "predicate": "制造",
+        "object": "Bowlus Sailplanes"
+      },
+      {
+        "subject": "美国陆军",
+        "predicate": "采购",
+        "object": "Bowlus CG8"
+      },
+      {
+        "subject": "Bowlus Sailplanes",
+        "predicate": "寻求帮助",
+        "object": "道格拉斯飞机公司"
+      }
+    ]
+  }
+}

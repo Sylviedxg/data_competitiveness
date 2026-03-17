@@ -1,0 +1,115 @@
+{
+  "dealStatus": 1,
+  "task_id": "4ffe0542-de1b-4533-9f4d-2870b9dc2546",
+  "text_id": "Reggiane_Re.2006_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Re.2006",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "8870611cb266b0b60d831ac694e1eb6c",
+            "Name": "Re.2006",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "战斗机(Fighter aircraft)",
+              "国家起源": "意大利(Italy)",
+              "制造商": "雷吉安内公司(Reggiane)",
+              "现状": "已被废弃",
+              "制造数量": "1架",
+              "数据来源": "aircraft_weapon_wiki_20251212/Reggiane_Re.2006_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "雷吉安内公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "bc8e1e4e6cb723f426e704bedcc3c277",
+            "Name": "雷吉安内公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "Re.2006",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Reggiane_Re.2006_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国皇家空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "c5f3f14eb3135408338ccdb5a707d774",
+            "Name": "英国皇家空军",
+            "ServiceBranch": "空军",
+            "Country": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Reggiane_Re.2006_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "莱昂纳多达芬奇国家科学技术博物馆",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "ee0fff76efbb10dd15bb8d122beb34c4",
+            "Name": "莱昂纳多达芬奇国家科学技术博物馆",
+            "Location": "意大利",
+            "Description": "保存了Re.2006的起落架部件",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Reggiane_Re.2006_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Re.2006",
+        "predicate": "制造",
+        "object": "雷吉安内公司"
+      },
+      {
+        "subject": "英国皇家空军",
+        "predicate": "评估",
+        "object": "Re.2006"
+      },
+      {
+        "subject": "Re.2006",
+        "predicate": "位于",
+        "object": "莱昂纳多达芬奇国家科学技术博物馆"
+      }
+    ]
+  }
+}

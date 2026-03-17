@@ -1,0 +1,122 @@
+{
+  "dealStatus": 1,
+  "task_id": "afee60ea-0cf0-4b95-a251-a5ec8eb72cf4",
+  "text_id": "981221-Navywire",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "梅里马克号",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "d2c5bb9a6e036c86dcf9bf5dc58bd97d",
+            "Name": "梅里马克号",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "编号": "AO-179",
+              "服役时间": "1981年11月14日",
+              "退役时间": "1998年12月18日",
+              "服役地点": "新奥尔良",
+              "退役地点": "诺福克海军基地",
+              "任务": "运输大宗石油产品、舰队所需货物以及人员，将物资从岸上仓库运送到海上的作战部队及支援单位",
+              "参与行动": "北大西洋、地中海、东太平洋、阿拉伯湾、北约军事演习、黎巴嫩中东、波斯尼亚维和行动、海地太子港恢复民主行动(Operation Restore Democracy)、红海多国联合海上拦截部队任务",
+              "国家": "美国",
+              "数据来源": "fas_20251202/981221-Navywire"
+            }
+          }
+        ]
+      },
+      {
+        "name": "诺福克海军基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "404fdce55568664d9ed9e82e7aae3327",
+            "Name": "诺福克海军基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "诺福克",
+              "数据来源": "fas_20251202/981221-Navywire"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "22f9287b10f56c39b3a282c315f9d5af",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/981221-Navywire"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "梅里马克号",
+        "predicate": "退役",
+        "object": "诺福克海军基地"
+      },
+      {
+        "subject": "梅里马克号",
+        "predicate": "隶属",
+        "object": "美国海军"
+      }
+    ]
+  },
+  "error_msg": ""
+}

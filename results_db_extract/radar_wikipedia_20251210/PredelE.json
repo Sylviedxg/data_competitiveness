@@ -1,0 +1,123 @@
+{
+  "dealStatus": 1,
+  "task_id": "290bbc5b-9aa6-45af-97c3-a79970a17051",
+  "text_id": "PredelE",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "PredelE超视距雷达系统",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "67b7e67fe3e8ab2936aee62fe828b2c7",
+            "Name": "PredelE超视距雷达系统",
+            "Model": "",
+            "Alias": "",
+            "Category": "军事装备",
+            "Role": "",
+            "Manufacturer": "公司",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "3 GHz以上频率",
+            "Range": "超过400公里",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "利用大气导波现象增强信号传播距离，探测沿海地区舰船",
+              "数据来源": "radar_wikipedia_20251210/PredelE"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Salyut科研生产联合体",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "4397e0fff3a025a28aa46e547fa40e9c",
+            "Name": "Salyut科研生产联合体",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "设计雷达系统",
+            "KeyProducts": "PredelE雷达系统",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radar_wikipedia_20251210/PredelE"
+            }
+          }
+        ]
+      },
+      {
+        "name": "K300P BastionP导弹系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "4ae6da367a52acf51b147dc1c8726f2d",
+            "Name": "K300P BastionP导弹系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "支持系统": "PredelE雷达系统",
+              "数据来源": "radar_wikipedia_20251210/PredelE"
+            }
+          }
+        ]
+      },
+      {
+        "name": "乌克兰军方",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "7ba55ca97510a6abba1a8065630e8d76",
+            "Name": "乌克兰军方",
+            "ServiceBranch": "陆军",
+            "Country": "乌克兰",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radar_wikipedia_20251210/PredelE"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "PredelE超视距雷达系统",
+        "predicate": "支援",
+        "object": "K300P BastionP导弹系统"
+      },
+      {
+        "subject": "乌克兰军方",
+        "predicate": "打击",
+        "object": "PredelE雷达站"
+      },
+      {
+        "subject": "Salyut科研生产联合体",
+        "predicate": "设计",
+        "object": "PredelE超视距雷达系统"
+      }
+    ]
+  },
+  "error_msg": ""
+}

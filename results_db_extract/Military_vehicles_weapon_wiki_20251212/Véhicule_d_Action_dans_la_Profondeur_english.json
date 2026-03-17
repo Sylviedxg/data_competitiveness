@@ -1,0 +1,95 @@
+{
+  "dealStatus": 1,
+  "task_id": "69ed911a-7fa8-4666-8587-7040f7145c0a",
+  "text_id": "Véhicule_d_Action_dans_la_Profondeur_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Vhicule dAction dans la Profondeur",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "863b5546da8d9c97638b4107b7453589",
+            "Name": "Vhicule dAction dans la Profondeur",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Panhard 公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "空重": "2500 千克",
+              "有效载荷": "1500 千克",
+              "设计特点": "专为在敌对地区深处执行任务而设计的隐形型车辆",
+              "改进自": "Vhicule Blind Lger",
+              "防护特征": "保留了用于防护地雷的装甲地板，但去除了侧面的装甲结构及车门",
+              "动力系统": "Steyr 公司生产的柴油发动机",
+              "武器配置": "可安装多种武器",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Véhicule_d_Action_dans_la_Profondeur_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Panhard 公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "64e6e1a6fd46fa2af09d396b4d6bcd29",
+            "Name": "Panhard 公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "制造军用车辆",
+            "KeyProducts": "Vhicule dAction dans la Profondeur",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Véhicule_d_Action_dans_la_Profondeur_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Steyr 公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "8b35eea4e59eaa794eb082f95c135d7d",
+            "Name": "Steyr 公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "生产柴油发动机",
+            "KeyProducts": "用于 Vhicule dAction dans la Profondeur 的柴油发动机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Véhicule_d_Action_dans_la_Profondeur_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Vhicule dAction dans la Profondeur",
+        "predicate": "制造",
+        "object": "Panhard 公司"
+      },
+      {
+        "subject": "Vhicule dAction dans la Profondeur",
+        "predicate": "使用",
+        "object": "Steyr 公司生产的柴油发动机"
+      },
+      {
+        "subject": "Steyr 公司",
+        "predicate": "制造",
+        "object": "柴油发动机"
+      }
+    ]
+  }
+}

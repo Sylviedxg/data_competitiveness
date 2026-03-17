@@ -1,0 +1,143 @@
+{
+  "dealStatus": 1,
+  "task_id": "e4267f01-3680-4d0a-b871-b0be041b0cb7",
+  "text_id": "x-48",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "波音X48A",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "3dbf45e3196ffa5e1f7923d44ef6a20b",
+            "Name": "波音X48A",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "翼展": "10.7米",
+              "重量": "1130公斤",
+              "速度": "265公里/小时",
+              "推进系统": "3台Williams J248涡轮喷气发动机(每台推力1.07千牛顿)",
+              "数据来源": "designation-systems_20251217/x-48"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波音X48B",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "c9e8a3aed7cb66d8392eb6316c514d21",
+            "Name": "波音X48B",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "翼展": "6.25米",
+              "重量": "225公斤",
+              "速度": "220公里/小时",
+              "推进系统": "3台JetCat P200涡轮喷气发动机 2台SPT15轴流式风扇",
+              "数据来源": "designation-systems_20251217/x-48"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波音公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "cb3f891f623e31eafcd29ce6e87a2071",
+            "Name": "波音公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "航空航天制造",
+            "KeyProducts": "波音X48系列",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/x-48"
+            }
+          }
+        ]
+      },
+      {
+        "name": "克兰菲尔德航空航天公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "09edd6c9c0f0b3a8d074b081ff23c243",
+            "Name": "克兰菲尔德航空航天公司",
+            "Country": "英国",
+            "FoundedYear": "",
+            "BusinessScope": "航空航天设计与制造",
+            "KeyProducts": "X48B",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/x-48"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "波音公司",
+        "predicate": "制造",
+        "object": "波音X48A"
+      },
+      {
+        "subject": "波音公司",
+        "predicate": "制造",
+        "object": "波音X48B"
+      },
+      {
+        "subject": "NASA",
+        "predicate": "协同",
+        "object": "波音公司"
+      },
+      {
+        "subject": "克兰菲尔德航空航天公司",
+        "predicate": "制造",
+        "object": "波音X48B"
+      },
+      {
+        "subject": "美国空军研究实验室(AFRL)",
+        "predicate": "参与",
+        "object": "波音X48B"
+      }
+    ]
+  }
+}

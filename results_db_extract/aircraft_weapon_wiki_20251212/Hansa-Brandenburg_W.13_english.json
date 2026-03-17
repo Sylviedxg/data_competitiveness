@@ -1,0 +1,132 @@
+{
+  "dealStatus": 1,
+  "task_id": "ea644a4e-59d0-42dc-a319-77844b327562",
+  "text_id": "Hansa-Brandenburg_W.13_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "HansaBrandenburg W.13",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "bdf353c071b504beb47115cffeeeb62c",
+            "Name": "HansaBrandenburg W.13",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "水上飞机轰炸机",
+            "country_code": "",
+            "country_name": "德国",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "UFAG公司",
+              "设计师": "恩斯特亨克尔(Ernst Heinkel)",
+              "主要使用者": "奥匈帝国海军(Austro-Hungarian Navy)",
+              "生产数量": "130架",
+              "首飞时间": "1917年",
+              "机组人员": "2人(飞行员和炮手)",
+              "长度": "13.70米",
+              "翼展": "20.40米",
+              "高度": "4.23米",
+              "总重量": "2,850千克",
+              "动力系统": "1台AustroDaimler 360马力发动机",
+              "最大速度": "150公里/小时",
+              "航程": "950公里",
+              "实用升限": "2,000米",
+              "武器装备": "1挺安装在机头处的可旋转机枪",
+              "数据来源": "aircraft_weapon_wiki_20251212/Hansa-Brandenburg_W.13_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "奥匈帝国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "305dbd49b71427df23588422fd28f5cc",
+            "Name": "奥匈帝国海军",
+            "ServiceBranch": "海军",
+            "Country": "奥匈帝国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Hansa-Brandenburg_W.13_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "UFAG公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "7e4f832d71a6276b7fedb92e2a9a1dc6",
+            "Name": "UFAG公司",
+            "Country": "德国",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "HansaBrandenburg W.13",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Hansa-Brandenburg_W.13_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AustroDaimler",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "9cb8d841372d123ea47bd1d37877d178",
+            "Name": "AustroDaimler",
+            "Country": "奥地利",
+            "FoundedYear": "",
+            "BusinessScope": "发动机制造",
+            "KeyProducts": "AustroDaimler 360马力发动机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Hansa-Brandenburg_W.13_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "HansaBrandenburg W.13",
+        "predicate": "制造",
+        "object": "UFAG公司"
+      },
+      {
+        "subject": "HansaBrandenburg W.13",
+        "predicate": "使用",
+        "object": "奥匈帝国海军"
+      },
+      {
+        "subject": "HansaBrandenburg W.13",
+        "predicate": "使用",
+        "object": "AustroDaimler 360马力发动机"
+      },
+      {
+        "subject": "AustroDaimler 360马力发动机",
+        "predicate": "制造",
+        "object": "AustroDaimler"
+      }
+    ]
+  }
+}

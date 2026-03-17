@@ -1,0 +1,107 @@
+{
+  "dealStatus": 1,
+  "task_id": "fdd12fc7-a431-4bf4-a46b-e8cd096d196a",
+  "text_id": "Legionnaire_E33k_UAV_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Legionnaire E33k",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "02fac8dd97b9ea634153176d6c084d87",
+            "Name": "Legionnaire E33k",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "俄罗斯",
+            "manufacturer": "俄罗斯卡拉什尼科夫集团(Kalashnikov Concern)旗下的子公司Tikhiye Krylya(Quiet Wings)公司",
+            "length": "",
+            "weight": "29.9公斤",
+            "image_url": "",
+            "ExtendInfo": {
+              "翼展": "4米",
+              "航程": "载载3公斤货物时:200公里; 载载10公斤货物时:50公里",
+              "飞行时间": "最长可达150分钟(约2.5小时)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Legionnaire_E33k_UAV_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "俄罗斯地面部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "c133835d507ee24cd66fab5d1c697384",
+            "Name": "俄罗斯地面部队",
+            "ServiceBranch": "地面部队",
+            "Country": "俄罗斯",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Legionnaire_E33k_UAV_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "俄罗斯卡拉什尼科夫集团",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "ad550b0cfbe5716cd24be5700c5f43cf",
+            "Name": "俄罗斯卡拉什尼科夫集团",
+            "Country": "俄罗斯",
+            "FoundedYear": "",
+            "BusinessScope": "制造武器装备",
+            "KeyProducts": "Legionnaire E33k无人机",
+            "MajorCustomers": "俄罗斯地面部队",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Legionnaire_E33k_UAV_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Tikhiye Krylya",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "c7a23f9eacffd9753e088572f75fb9dd",
+            "Name": "Tikhiye Krylya",
+            "Country": "俄罗斯",
+            "FoundedYear": "",
+            "BusinessScope": "制造无人机",
+            "KeyProducts": "Legionnaire E33k",
+            "MajorCustomers": "俄罗斯地面部队",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Legionnaire_E33k_UAV_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Legionnaire E33k",
+        "predicate": "制造",
+        "object": "Tikhiye Krylya"
+      },
+      {
+        "subject": "Legionnaire E33k",
+        "predicate": "驻扎",
+        "object": "俄罗斯地面部队"
+      },
+      {
+        "subject": "Tikhiye Krylya",
+        "predicate": "隶属",
+        "object": "俄罗斯卡拉什尼科夫集团"
+      }
+    ]
+  }
+}

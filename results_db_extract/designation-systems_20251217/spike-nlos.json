@@ -1,0 +1,153 @@
+{
+  "dealStatus": 1,
+  "task_id": "1935b14f-b3d3-435e-904c-11d5dceae418",
+  "text_id": "spike-nlos",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Spike NLOS反坦克导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "202969b846ff9e813771ef637c8ebaaa",
+            "Name": "Spike NLOS反坦克导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "以色列",
+            "manufacturer": "Rafael公司",
+            "length": "1.7米(5.6英尺)",
+            "weight": "71公斤(156磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "直径": "17厘米(6.7英寸)",
+              "翼展": "1.2米(3.9英尺)",
+              "射程": "32公里(20英里)",
+              "推进系统": "固体燃料火箭发动机",
+              "弹头类型": "破甲弹头(HEAT),高爆反坦克弹头(HEAT),穿透型破甲/破片弹头(PBF)",
+              "导引方式": "电光导引头,主动指令制导模式",
+              "导航系统": "GPS/INS(全球定位系统与惯性导航系统)",
+              "通信方式": "无线电数据链路",
+              "射程更远": "作为该系列中的远程型号",
+              "应用": "装备在AH64E阿帕奇直升机上",
+              "最新版本": "第六代(Mk.6)",
+              "特点": "发射后锁定(LOAL),红外成像(IIR)导引头,多种弹头选择",
+              "更新日期": "2024年6月26日",
+              "数据来源": "designation-systems_20251217/spike-nlos"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Rafael公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "9cd5b9e4046b87e23b35e819f67dbc03",
+            "Name": "Rafael公司",
+            "Country": "以色列",
+            "FoundedYear": "",
+            "BusinessScope": "研发并生产反坦克导弹",
+            "KeyProducts": "Spike系列反坦克导弹",
+            "MajorCustomers": "美国陆军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/spike-nlos"
+            }
+          }
+        ]
+      },
+      {
+        "name": "洛克希德马丁公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "27ac631b29e99e233cae41284bf7a6dd",
+            "Name": "洛克希德马丁公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "军事装备研发与生产",
+            "KeyProducts": "Spike NLOS反坦克导弹",
+            "MajorCustomers": "美国陆军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/spike-nlos"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AH64E阿帕奇直升机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "f4479ceeaef4c0df487090d20338c65e",
+            "Name": "AH64E阿帕奇直升机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "阿帕奇直升机",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "美国",
+              "装备": "Spike NLOS反坦克导弹",
+              "数据来源": "designation-systems_20251217/spike-nlos"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "bea7241ab684f28626e4f0cb7cbd2d5a",
+            "Name": "美国陆军",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/spike-nlos"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Spike NLOS反坦克导弹",
+        "predicate": "制造",
+        "object": "Rafael公司"
+      },
+      {
+        "subject": "Spike NLOS反坦克导弹",
+        "predicate": "驻扎",
+        "object": "AH64E阿帕奇直升机"
+      },
+      {
+        "subject": "Spike NLOS反坦克导弹",
+        "predicate": "使用",
+        "object": "美国陆军"
+      },
+      {
+        "subject": "洛克希德马丁公司",
+        "predicate": "协同",
+        "object": "Rafael公司"
+      }
+    ]
+  }
+}

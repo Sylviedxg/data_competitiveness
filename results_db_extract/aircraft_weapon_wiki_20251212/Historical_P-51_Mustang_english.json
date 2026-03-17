@@ -1,0 +1,109 @@
+{
+  "dealStatus": 1,
+  "task_id": "3e3ac6de-358f-4beb-83a6-304b3b375c1c",
+  "text_id": "Historical_P-51_Mustang_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "P51野马",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "f68e54a33687d2e1b6fe89a872a0ea27",
+            "Name": "P51野马",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "自制飞机",
+              "产地": "美国",
+              "制造商": "Historical Aircraft Corporation",
+              "生产状态": "已停产",
+              "机身结构": "采用悬臂式低翼设计(Low-wing),配备封闭式驾驶舱可收放的传统起落架以及安装在发动机后方的单引擎(tractor configuration)",
+              "材料": "机身由焊接钢管制成,外层覆盖聚氨酯泡沫与玻璃纤维材料",
+              "翼展": "24.00英尺(7.32米)",
+              "翼面积": "100.00平方英尺(9.290平方米)",
+              "驾驶舱尺寸": "宽度为21英寸(53厘米)",
+              "动力系统": "搭载福特汽车公司(Ford Motor Company)生产的230马力(172千瓦)V6发动机",
+              "重量参数": "空重1,354磅(614千克),总重1,954磅(886千克),有效载荷为600磅(270千克)",
+              "航程": "最大航程达650英里(1,050公里)",
+              "起飞/降落距离": "标准海平面条件下的起飞距离为1,200英尺(366米),降落距离为1,500英尺(457米)",
+              "配套组件": "套件包含预组装的机身部件、发动机、固定螺距的复合材料螺旋桨、各类仪表及航空电子设备(Avionics)",
+              "建造时间": "根据制造商估计,使用该套件完成整机组装大约需要2,000小时",
+              "其他特点": "低翼设计:提升飞行稳定性和机动性。宽敞的驾驶舱:为飞行员提供舒适的操作空间。强大的动力系统:确保飞机具备良好的加速和巡航性能",
+              "数据来源": "aircraft_weapon_wiki_20251212/Historical_P-51_Mustang_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Historical Aircraft Corporation",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "c161bcb1e0ac02768bcc2041ac0a290a",
+            "Name": "Historical Aircraft Corporation",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "制造自制飞机模型",
+            "KeyProducts": "P51野马",
+            "MajorCustomers": "航空爱好者",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Historical Aircraft Corporation",
+              "数据来源": "aircraft_weapon_wiki_20251212/Historical_P-51_Mustang_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "福特汽车公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "dde0729166538c0ae34bb3f987afc9e0",
+            "Name": "福特汽车公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "生产V6发动机",
+            "KeyProducts": "230马力(172千瓦)V6发动机",
+            "MajorCustomers": "Historical Aircraft Corporation",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "福特汽车公司",
+              "数据来源": "aircraft_weapon_wiki_20251212/Historical_P-51_Mustang_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "P51野马",
+        "predicate": "制造",
+        "object": "Historical Aircraft Corporation"
+      },
+      {
+        "subject": "P51野马",
+        "predicate": "使用",
+        "object": "福特汽车公司"
+      }
+    ]
+  }
+}

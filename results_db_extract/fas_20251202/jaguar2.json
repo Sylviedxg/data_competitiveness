@@ -1,0 +1,68 @@
+{
+  "dealStatus": 1,
+  "task_id": "a77df92b-7928-4c0a-a146-bd6e34de9ce5",
+  "text_id": "jaguar2",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Jaguar 2型反坦克歼击车",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "6eab819a014e7ce1c8bf68b4b589c2b7",
+            "Name": "Jaguar 2型反坦克歼击车",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "约25吨",
+            "image_url": "jaguar2.jpg",
+            "ExtendInfo": {
+              "最高时速": "约70公里",
+              "公路行驶里程": "约400公里",
+              "乘员人数": "4人",
+              "武器配置": "TOW反坦克导弹, 1挺7.62毫米机枪",
+              "作战距离": "最远可达3750米",
+              "发动机功率": "368千瓦(500马力)",
+              "数据来源": "fas_20251202/jaguar2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "TOW反坦克导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "b95848bb01b548cf4412398ac7b03efc",
+            "Name": "TOW反坦克导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "武器配置": "Jaguar 2型反坦克歼击车",
+              "数据来源": "fas_20251202/jaguar2"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Jaguar 2型反坦克歼击车",
+        "predicate": "使用",
+        "object": "TOW反坦克导弹"
+      }
+    ]
+  }
+}

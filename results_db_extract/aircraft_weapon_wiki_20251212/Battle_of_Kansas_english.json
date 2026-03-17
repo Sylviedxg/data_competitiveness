@@ -1,0 +1,137 @@
+{
+  "dealStatus": 1,
+  "task_id": "2f5a5b86-b474-4eea-82d9-eec1db133903",
+  "text_id": "Battle_of_Kansas_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "B29超级堡垒轰炸机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "0655477a9ff1984297da3458fe422be9",
+            "Name": "B29超级堡垒轰炸机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "1944年4月15日",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "B29",
+              "中文名称": "B29超级堡垒轰炸机",
+              "制造国家": "美国",
+              "制造商": "波音公司",
+              "数据来源": "aircraft_weapon_wiki_20251212/Battle_of_Kansas_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波音公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "14567614c3ae3dc92a14967ade00addb",
+            "Name": "波音公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "B29超级堡垒轰炸机",
+            "MajorCustomers": "美国陆军航空队",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Battle_of_Kansas_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军航空队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "d97dec52de1190bde3fa4ad05168e954",
+            "Name": "美国陆军航空队",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Battle_of_Kansas_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "APQ13型雷达设备",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "fc038e1b1d44663ce806d4334742c5a4",
+            "Name": "APQ13型雷达设备",
+            "Model": "APQ13",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Battle_of_Kansas_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "波音公司",
+        "predicate": "制造",
+        "object": "B29超级堡垒轰炸机"
+      },
+      {
+        "subject": "美国陆军航空队",
+        "predicate": "使用",
+        "object": "B29超级堡垒轰炸机"
+      },
+      {
+        "subject": "B29超级堡垒轰炸机",
+        "predicate": "使用",
+        "object": "APQ13型雷达设备"
+      },
+      {
+        "subject": "B29超级堡垒轰炸机",
+        "predicate": "位于",
+        "object": "堪萨斯州威奇托市"
+      }
+    ]
+  }
+}

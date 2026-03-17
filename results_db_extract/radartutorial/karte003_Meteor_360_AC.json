@@ -1,0 +1,164 @@
+{
+  "dealStatus": 1,
+  "task_id": "d72d6b6d-f8dc-498b-8bd1-59577d86e89a",
+  "text_id": "karte003_Meteor_360_AC",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Meteor 360 AC",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "048407f08ea22961dd69cdf65da5071f",
+            "Name": "Meteor 360 AC",
+            "Model": "Meteor 360 AC",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "GEMATRONIK",
+            "Comments": "该雷达每 15 分钟进行一次全面扫描,并在距离雷达站 100 公里或 250 公里范围内的区域每 5 分钟采集一次地面降水量数据。所有原始数据均在美因河畔奥芬巴赫(Offenbach am Main)进行集中处理与发布;同时,这些数据也会与地面降水测量网络的数据进行对比分析(因为并非所有从云层中落下的降水都能到达地面)。",
+            "Country": "德国",
+            "Frequency": "5.6 GHz",
+            "Range": "250 公里",
+            "Altitude": "",
+            "Diameter": "4.2 米",
+            "Azimuth": "1",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "250 kW",
+            "AveragePower": "",
+            "RPM": "3 转/分钟",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "s.svg",
+            "ExtendInfo": {
+              "探测范围": "250 公里",
+              "地理位置": "德国 Neuheilenbach",
+              "雷达罩直径": "6.7 米",
+              "雷达塔高度": "37 米",
+              "被取代型号": "DWSR 5001 SDP CE",
+              "取代制造商": "EEC/美国",
+              "数据来源": "radartutorial/karte003_Meteor_360_AC"
+            }
+          }
+        ]
+      },
+      {
+        "name": "GEMATRONIK",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "aacbe01e5716aef1b995e35f6d73e930",
+            "Name": "GEMATRONIK",
+            "Country": "德国",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "Meteor 360 AC",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "GEMATRONIK",
+              "数据来源": "radartutorial/karte003_Meteor_360_AC"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Neuheilenbach 雷达站",
+        "type": "雷达站",
+        "attributes": [
+          {
+            "ID": "c0a28fe2be6d28508aea35cb548c73ab",
+            "Name": "Neuheilenbach 雷达站",
+            "Location": "德国 Neuheilenbach",
+            "Operator": "德国气象服务局",
+            "Description": "该雷达站的雷达塔高度约为 37 米,内部装有直径为 4.2 米的抛物面天线(天线位于直径为 6.7 米的雷达罩内),雷达罩下方是用于操作该系统的所有技术设备。",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte003_Meteor_360_AC"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DWSR 5001 SDP CE",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "bcad115347a30799d132b228e4d58337",
+            "Name": "DWSR 5001 SDP CE",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "EEC/美国",
+            "Comments": "目前,这些雷达已被更先进的 DWSR 5001 SDP CE 型极化雷达所取代",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte003_Meteor_360_AC"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "aa63c42e420f2e3f5b11fbf82577af4b",
+            "Name": "德国",
+            "Code": "DE",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte003_Meteor_360_AC"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Meteor 360 AC",
+        "predicate": "制造",
+        "object": "GEMATRONIK"
+      },
+      {
+        "subject": "德国气象服务局",
+        "predicate": "驻扎",
+        "object": "Meteor 360 AC"
+      },
+      {
+        "subject": "德国气象服务局",
+        "predicate": "位于",
+        "object": "Neuheilenbach 雷达站"
+      },
+      {
+        "subject": "Meteor 360 AC",
+        "predicate": "替代",
+        "object": "DWSR 5001 SDP CE"
+      }
+    ]
+  }
+}

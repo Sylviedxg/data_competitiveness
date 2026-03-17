@@ -1,0 +1,88 @@
+{
+  "dealStatus": 1,
+  "task_id": "ec373c02-3cea-4f19-98e2-fb7f52bcc677",
+  "text_id": "Culver_PQ-10_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "PQ10",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "dbfbb34795e42eb7cdaf3d493dc83f23",
+            "Name": "PQ10",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Culver Aircraft Company",
+            "length": "16英尺7英寸(5.05米)",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "靶机",
+              "主要使用者": "美国陆军航空队(United States Army Air Forces)",
+              "生产数量": "0架",
+              "翼展": "30英尺(9.1米)",
+              "高度": "4英尺6英寸(1.37米)",
+              "动力系统": "2台Franklin O300活塞发动机,每台输出功率175马力(130千瓦)",
+              "机组人员": "1人(可选)",
+              "备注": "虽然PQ10的设计计划曾包括批量生产,但由于项目提前终止,最终并未有该机型投入实际使用",
+              "数据来源": "aircraft_weapon_wiki_20251212/Culver_PQ-10_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Culver Aircraft Company",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "b40430a364be7c9ccc805a4d0e2e4563",
+            "Name": "Culver Aircraft Company",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "靶机设计与制造",
+            "KeyProducts": "PQ10",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Culver_PQ-10_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军航空队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "a4e39042074b670397646706f7d598b5",
+            "Name": "美国陆军航空队",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Culver_PQ-10_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "PQ10",
+        "predicate": "制造",
+        "object": "Culver Aircraft Company"
+      },
+      {
+        "subject": "PQ10",
+        "predicate": "使用",
+        "object": "美国陆军航空队"
+      }
+    ]
+  }
+}

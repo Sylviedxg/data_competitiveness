@@ -1,0 +1,145 @@
+{
+  "dealStatus": 1,
+  "task_id": "c48e7857-9465-4433-8dfe-762aeef1d1d1",
+  "text_id": "Camp_Melchor_F_dela_Cruz",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "梅尔科尔F德拉库兹军营",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "009695af3d15de7aa6475e34fab12284",
+            "Name": "梅尔科尔F德拉库兹军营",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "菲律宾陆军",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "位于伊莎贝拉省加穆市，吕宋岛",
+              "名称": "梅尔科尔F德拉库兹军营",
+              "总部所在地": "菲律宾陆军第5步兵师",
+              "建造年份": "1936年",
+              "所属军种": "陆军",
+              "国家": "菲律宾",
+              "设施类型": "军事基地",
+              "描述": "设有纪念梅尔科尔F德拉库兹生平的博物馆，展示第5步兵师历史的展品，以及纪念碑缅怀牺牲士兵",
+              "现状": "根据加强防务合作协议向美军开放，美国承诺建设仓库、直升机停机坪、联合训练设施及指挥中心等基础设施",
+              "数据来源": "military_supply_depot_251217/Camp_Melchor_F_dela_Cruz"
+            }
+          }
+        ]
+      },
+      {
+        "name": "菲律宾陆军第5步兵师",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "b3e485322309ec73ad1a4f436482deb7",
+            "Name": "菲律宾陆军第5步兵师",
+            "ServiceBranch": "陆军",
+            "Country": "菲律宾",
+            "image_url": "",
+            "ExtendInfo": {
+              "总部所在地": "梅尔科尔F德拉库兹军营",
+              "数据来源": "military_supply_depot_251217/Camp_Melchor_F_dela_Cruz"
+            }
+          }
+        ]
+      },
+      {
+        "name": "菲律宾陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "1bbcc1638012465e1cd938ac24a1dcd3",
+            "Name": "菲律宾陆军",
+            "ServiceBranch": "陆军",
+            "Country": "菲律宾",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Camp_Melchor_F_dela_Cruz"
+            }
+          }
+        ]
+      },
+      {
+        "name": "菲律宾武装部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "d631d02773cb80da849faa38cafe2fca",
+            "Name": "菲律宾武装部队",
+            "ServiceBranch": "武装部队",
+            "Country": "菲律宾",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Camp_Melchor_F_dela_Cruz"
+            }
+          }
+        ]
+      },
+      {
+        "name": "加强防务合作协议",
+        "type": "事件",
+        "attributes": [
+          {
+            "ID": "1c479998523cd33688fff2a992d88f8b",
+            "Name": "加强防务合作协议",
+            "event_name": "加强防务合作协议",
+            "event_type": "协议",
+            "occurrence_time": "2023年",
+            "location": "",
+            "initiator": "菲律宾与美国",
+            "participant": "",
+            "ExtendInfo": {
+              "描述": "旨在提升两国军事合作水平，尤其是考虑到该基地与台湾的地理位置",
+              "数据来源": "military_supply_depot_251217/Camp_Melchor_F_dela_Cruz"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "梅尔科尔F德拉库兹军营",
+        "predicate": "隶属",
+        "object": "菲律宾陆军"
+      },
+      {
+        "subject": "菲律宾陆军第5步兵师",
+        "predicate": "位于",
+        "object": "梅尔科尔F德拉库兹军营"
+      },
+      {
+        "subject": "梅尔科尔F德拉库兹军营",
+        "predicate": "驻扎",
+        "object": "菲律宾陆军第5步兵师"
+      },
+      {
+        "subject": "梅尔科尔F德拉库兹军营",
+        "predicate": "根据",
+        "object": "加强防务合作协议"
+      }
+    ]
+  }
+}

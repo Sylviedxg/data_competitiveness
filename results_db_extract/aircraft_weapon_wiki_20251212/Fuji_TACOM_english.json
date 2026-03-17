@@ -1,0 +1,93 @@
+{
+  "dealStatus": 1,
+  "task_id": "e4de5fb6-bb44-4360-a1d0-4cdd98a6d6cb",
+  "text_id": "Fuji_TACOM_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Fuji TACOM",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "91fa79f42de1dcb05aff043c1027fa0b",
+            "Name": "Fuji TACOM",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "斯巴鲁公司(Subaru Corporation)",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "空投式无人机(Unmanned Aerial Vehicle, UAV)",
+              "国家起源": "日本",
+              "现状": "已退役",
+              "主要使用者": "日本自卫队(Japan Air Self-Defense Force, JASDF)",
+              "生产数量": "6架",
+              "制造时间": "1995-1998年",
+              "首飞时间": "1999年5月7日",
+              "退役时间": "2011年",
+              "机体设计": "采用可折叠翼结构三角翼布局,配备单台涡轮风扇发动机",
+              "雷达特性": "通过特殊进气口设计及减少雷达反射面积的措施降低被探测概率",
+              "航电系统": "包含任务管理计算机(Mission Management Computer, MMC)红外传感器等",
+              "安全机制": "配备气囊与降落伞以确保安全着陆",
+              "数据来源": "aircraft_weapon_wiki_20251212/Fuji_TACOM_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "斯巴鲁公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "09cfac6f16686ccd4bb76ecffea7110c",
+            "Name": "斯巴鲁公司",
+            "Country": "日本",
+            "FoundedYear": "",
+            "BusinessScope": "研发无人机及相关军事技术",
+            "KeyProducts": "Fuji TACOM无人机",
+            "MajorCustomers": "日本自卫队",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "斯巴鲁公司(Subaru Corporation)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Fuji_TACOM_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "日本自卫队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "5a4527c593cae5be68c533e6af906f44",
+            "Name": "日本自卫队",
+            "ServiceBranch": "空军",
+            "Country": "日本",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Fuji_TACOM_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Fuji TACOM",
+        "predicate": "制造",
+        "object": "斯巴鲁公司"
+      },
+      {
+        "subject": "Fuji TACOM",
+        "predicate": "使用",
+        "object": "日本自卫队"
+      }
+    ]
+  }
+}

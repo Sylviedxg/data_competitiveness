@@ -1,0 +1,96 @@
+{
+  "dealStatus": 1,
+  "task_id": "a7b785d5-ad84-414e-88ee-7eaad392b133",
+  "text_id": "Bell_XP-77_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "XP-77",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "d8d4780024c7debd2597d30854d51396",
+            "Name": "XP-77",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "战斗机",
+              "制造商": "贝尔飞机公司(Bell Aircraft Corporation)",
+              "主要使用者": "美国陆军航空队(U.S. Army Air Forces)",
+              "生产数量": "2架原型机",
+              "首飞时间": "1944年4月1日",
+              "退役时间": "1944年12月",
+              "数据来源": "weapon_other_wiki_20251214/Bell_XP-77_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "贝尔飞机公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "ddcde3e44682ec05ab2b48e8e0520130",
+            "Name": "贝尔飞机公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "贝尔飞机公司(Bell Aircraft Corporation)",
+              "数据来源": "weapon_other_wiki_20251214/Bell_XP-77_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军航空队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "ed9c2da2440550b64cddbfd172b5fe79",
+            "Name": "美国陆军航空队",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Bell_XP-77_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "XP-77",
+        "predicate": "制造",
+        "object": "贝尔飞机公司"
+      },
+      {
+        "subject": "XP-77",
+        "predicate": "使用",
+        "object": "美国陆军航空队"
+      }
+    ]
+  },
+  "error_msg": ""
+}

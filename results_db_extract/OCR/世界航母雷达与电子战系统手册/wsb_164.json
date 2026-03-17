@@ -1,0 +1,200 @@
+{
+  "dealStatus": 1,
+  "task_id": "3fa8d520-75e5-4233-b138-63780d9e7e98",
+  "text_id": "未识别型号_164",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "SH-3A/D Sea King",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "f1a5151708f33c484c398a60f0578bb2",
+            "Name": "SH-3A/D Sea King",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类 型": "旋转翼反潜/舰飞机",
+              "生产厂商": "西科斯基飞机公司(Sikorsky Aircraft Co.)",
+              "服役时间": "20世纪60年代",
+              "数据来源": "世界航母雷达与电子战系统手册/wsb_164"
+            }
+          }
+        ]
+      },
+      {
+        "name": "A-4KU 天鹰",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "2be90563f396ede63215d19188ebb2c2",
+            "Name": "A-4KU 天鹰",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类 型": "轻型攻击机",
+              "生产厂商": "麦道公司",
+              "服役时间": "20世纪60年代",
+              "重新命名": "AF-1(单座型) 和 AF-1A(双座型)",
+              "部署单位": "巴西海军第 1 截击和攻击机中队(VF-1 中队)",
+              "部署舰船": "圣保罗号航母",
+              "数据来源": "世界航母雷达与电子战系统手册/wsb_164"
+            }
+          }
+        ]
+      },
+      {
+        "name": "圣保罗号航母",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "d16de9cc42a8af905f47c08bb67156be",
+            "Name": "圣保罗号航母",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "部署飞机": "A-4KU 天鹰",
+              "数据来源": "世界航母雷达与电子战系统手册/wsb_164"
+            }
+          }
+        ]
+      },
+      {
+        "name": "巴西海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "b4e570946580a9a68efc6724cc096618",
+            "Name": "巴西海军",
+            "ServiceBranch": "海军",
+            "Country": "巴西",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "世界航母雷达与电子战系统手册/wsb_164"
+            }
+          }
+        ]
+      },
+      {
+        "name": "麦道公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "546d3653113a7f6e9b2bc009284ef2f4",
+            "Name": "麦道公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "生产A-4KU 天鹰攻击机",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "世界航母雷达与电子战系统手册/wsb_164"
+            }
+          }
+        ]
+      },
+      {
+        "name": "西科斯基飞机公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "db15f1ae0567347b57963894fb082a69",
+            "Name": "西科斯基飞机公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "生产SH-3A/D Sea King直升机",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "世界航母雷达与电子战系统手册/wsb_164"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "A-4KU 天鹰",
+        "predicate": "驻扎",
+        "object": "圣保罗号航母"
+      },
+      {
+        "subject": "A-4KU 天鹰",
+        "predicate": "隶属",
+        "object": "巴西海军第 1 截击和攻击机中队(VF-1 中队)"
+      },
+      {
+        "subject": "A-4KU 天鹰",
+        "predicate": "制造",
+        "object": "麦道公司"
+      },
+      {
+        "subject": "SH-3A/D Sea King",
+        "predicate": "制造",
+        "object": "西科斯基飞机公司"
+      },
+      {
+        "subject": "巴西海军第 1 截击和攻击机中队(VF-1 中队)",
+        "predicate": "隶属",
+        "object": "巴西海军"
+      }
+    ]
+  }
+}

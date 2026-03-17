@@ -1,0 +1,86 @@
+{
+  "dealStatus": 1,
+  "task_id": "19aebb75-c79f-4bbc-ab51-f606730ad215",
+  "text_id": "San_Jacinto_Ordnance_Depot",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "圣哈辛托军火仓库",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "8f0b0dcb590b9d67a34f9661eea6e580",
+            "Name": "圣哈辛托军火仓库",
+            "Location": "位于休斯顿航道沿线,距离德克萨斯州休斯顿市中心约15英里(24公里)",
+            "Description": "",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "占地面积": "近5000英亩(2000公顷)",
+              "主要职责": "为美国陆军和美国海军提供后勤支持,负责接收通过休斯顿港运抵的弹药,并对这些弹药进行储存与检验;同时也会接收来自美国国内军事基地及海外作战地区的弹药,并对其进行相应的处理",
+              "管理权与维护责任": "交由美国陆军工程兵团(United States Army Corps of Engineers)接管",
+              "关闭时间": "1964年10月",
+              "后续处理": "土地及所有设施被出售给了休斯顿航道工业公司(Houston Channel Industrial Corporation)",
+              "数据来源": "military_supply_depot_251217/San_Jacinto_Ordnance_Depot"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军工程兵团",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "a13a9358d2212ebd49bb35ebb38315c2",
+            "Name": "美国陆军工程兵团",
+            "ServiceBranch": "美国陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/San_Jacinto_Ordnance_Depot"
+            }
+          }
+        ]
+      },
+      {
+        "name": "休斯顿航道工业公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "77c3d8211e425bd556015aecb1f98acd",
+            "Name": "休斯顿航道工业公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "接收圣哈辛托军火仓库的土地及所有设施",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/San_Jacinto_Ordnance_Depot"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "圣哈辛托军火仓库",
+        "predicate": "位于",
+        "object": "休斯顿航道沿线"
+      },
+      {
+        "subject": "圣哈辛托军火仓库",
+        "predicate": "隶属",
+        "object": "美国陆军工程兵团"
+      },
+      {
+        "subject": "圣哈辛托军火仓库",
+        "predicate": "出售",
+        "object": "休斯顿航道工业公司"
+      }
+    ]
+  }
+}

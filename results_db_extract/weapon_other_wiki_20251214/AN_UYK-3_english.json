@@ -1,0 +1,89 @@
+{
+  "dealStatus": 1,
+  "task_id": "e5e903f7-bba6-4b05-b83e-8aabc499b19e",
+  "text_id": "AN_UYK-3_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Bunker Ramo Corporation",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "f6f5e0ba8f852c3b7deeb7c6615b0cb7",
+            "Name": "Bunker Ramo Corporation",
+            "Country": "美国",
+            "FoundedYear": "1964年",
+            "BusinessScope": "电子制造",
+            "KeyProducts": "军用电子产品、数字计算机（如BR-133型号，军方代号为AN/UYK-3）、视频显示终端产品",
+            "MajorCustomers": "军方、金融行业",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/AN_UYK-3_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AlliedSignal",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "23e3b97b75d2fc6665f875901f0680e0",
+            "Name": "AlliedSignal",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "1981年收购Bunker Ramo Corporation，后更名为Honeywell集团",
+              "数据来源": "weapon_other_wiki_20251214/AN_UYK-3_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Honeywell集团",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "96a495bbf771f32218cb085d34646255",
+            "Name": "Honeywell集团",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "现为Bunker Ramo Corporation的母公司",
+              "数据来源": "weapon_other_wiki_20251214/AN_UYK-3_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Bunker Ramo Corporation",
+        "predicate": "被收购",
+        "object": "AlliedSignal"
+      },
+      {
+        "subject": "AlliedSignal",
+        "predicate": "更名",
+        "object": "Honeywell集团"
+      },
+      {
+        "subject": "Bunker Ramo Corporation",
+        "predicate": "隶属",
+        "object": "Honeywell集团"
+      }
+    ]
+  },
+  "error_msg": ""
+}

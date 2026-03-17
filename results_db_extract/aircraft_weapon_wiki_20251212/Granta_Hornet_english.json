@@ -1,0 +1,112 @@
+{
+  "dealStatus": 1,
+  "task_id": "c77ae3ed-e40b-464c-ba0e-705d95d27817",
+  "text_id": "Granta_Hornet_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Hornet",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "6dd0efa5c4182c8f22b1dd7ef4da8518",
+            "Name": "Hornet",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "漫游式弹药(Loitering Munition)",
+              "产地": "立陶宛",
+              "服役历史": "自2024年起一直在服役中",
+              "参与过的战争": "俄罗斯入侵乌克兰(Russian Invasion of Ukraine)",
+              "生产情况": "由立陶宛国防技术公司Granta Autonomy负责研发与生产,自2023年起持续生产至今",
+              "型号": "Granta Hornet, Granta Hornet XR",
+              "作战范围": "标准型:60公里(37英里), XR型:160公里(99英里)",
+              "制导系统": "自主导航或手动控制",
+              "简介": "Hornet是一款紧凑型便携式的无人侦察机(UAV),由立陶宛的Granta Autonomy公司开发",
+              "特点": "Hornet无人机以其隐身性能高度自主性及出色的便携性而著称,专为前线情报收集监视及侦察任务设计。即使在GPS信号受阻或存在电子干扰的环境中,它仍能顺利完成任务",
+              "用户": "立陶宛武装部队(Lithuanian Armed Forces), 乌克兰武装部队(Ukrainian Armed Forces)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Granta_Hornet_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Granta Autonomy",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e854faae21425e9c1dcd49fb83e3b2ea",
+            "Name": "Granta Autonomy",
+            "Country": "立陶宛",
+            "FoundedYear": "2015年",
+            "BusinessScope": "无人机研发与生产",
+            "KeyProducts": "Hornet无人机",
+            "MajorCustomers": "立陶宛武装部队, 乌克兰武装部队",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Granta_Hornet_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "立陶宛武装部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "feb50017f3fc4e87030aa2c885c3e94c",
+            "Name": "立陶宛武装部队",
+            "ServiceBranch": "",
+            "Country": "立陶宛",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Granta_Hornet_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "乌克兰武装部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "5417242a30090258f5d631f551856bc3",
+            "Name": "乌克兰武装部队",
+            "ServiceBranch": "",
+            "Country": "乌克兰",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Granta_Hornet_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Hornet",
+        "predicate": "制造",
+        "object": "Granta Autonomy"
+      },
+      {
+        "subject": "立陶宛武装部队",
+        "predicate": "使用",
+        "object": "Hornet"
+      },
+      {
+        "subject": "乌克兰武装部队",
+        "predicate": "使用",
+        "object": "Hornet"
+      }
+    ]
+  }
+}

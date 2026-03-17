@@ -1,0 +1,122 @@
+{
+  "dealStatus": 1,
+  "task_id": "bb6ddb60-7041-4e74-915c-f4f44440911a",
+  "text_id": "C-20 Gulfstream",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "C20G",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "53db5617d37d3ad29df33fa9db4902cf",
+            "Name": "C20G",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属单位": "美国海军及海军陆战队",
+              "主要用途": "为高级领导人员、重要政要以及舰队战斗群提供远程全球范围内的空运与后勤支持",
+              "制造商": "Gulfstream Aerospace",
+              "项目现状": "已进入量产阶段,并已正式投入实际使用",
+              "服役时间": "1994年",
+              "动力系统": "配备两台Rolls-Royce Tay MK6118涡轮风扇发动机(均配有推力反向装置)",
+              "长度": "88英尺4英寸(26.92米)",
+              "翼展": "77英尺10英寸(23.72米)",
+              "高度": "24英尺5英寸(7.44米)",
+              "最大起飞重量": "73,200磅(33,202.96千克)",
+              "机组人员": "飞行员、副驾驶、乘务长;根据需要可额外配备空乘人员或货物装卸员",
+              "载客量": "26人",
+              "海军/海军陆战队装备数量": "海军:1架;海军陆战队:2架",
+              "数据来源": "weapon_equipment_navair_20251210/C-20 Gulfstream"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "d4320902bb48a313d8433bb64fc31f16",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_equipment_navair_20251210/C-20 Gulfstream"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军陆战队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "2332bbec0cad345b1a89aba21e657601",
+            "Name": "美国海军陆战队",
+            "ServiceBranch": "海军陆战队",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_equipment_navair_20251210/C-20 Gulfstream"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Gulfstream Aerospace",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "71f2fdde53b6ae92485e197a1c1c9129",
+            "Name": "Gulfstream Aerospace",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "制造军用飞机",
+            "KeyProducts": "C20G",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_equipment_navair_20251210/C-20 Gulfstream"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "C20G",
+        "predicate": "隶属",
+        "object": "美国海军"
+      },
+      {
+        "subject": "C20G",
+        "predicate": "隶属",
+        "object": "美国海军陆战队"
+      },
+      {
+        "subject": "C20G",
+        "predicate": "制造",
+        "object": "Gulfstream Aerospace"
+      }
+    ]
+  }
+}

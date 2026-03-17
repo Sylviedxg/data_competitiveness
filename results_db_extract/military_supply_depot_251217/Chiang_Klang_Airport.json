@@ -1,0 +1,120 @@
+{
+  "dealStatus": 1,
+  "task_id": "fd4fb790-09a6-4d4f-b655-45665eb6d3f7",
+  "text_id": "Chiang_Klang_Airport",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "樟朗机场",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "7b782091a4aac0add7e909f4442c92f3",
+            "Name": "樟朗机场",
+            "acquire_time": "",
+            "icao": "",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "",
+            "apttype_name": "",
+            "country_code": "",
+            "country_name": "",
+            "state": "",
+            "city": "",
+            "full_name": "",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "",
+            "taf_elevation_m": "",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "airport_use": "",
+            "runways_count": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "军事跑道",
+              "运营方": "美国空军(United States Air Force)及泰国皇家空军(Royal Thai Air Force)",
+              "现状": "已停止使用,现由Wat Phra That Cho Hae寺庙管理",
+              "地理位置": "泰国境内",
+              "建设时间": "1957年",
+              "建设背景": "由美国在泰国政府的支持下建造,主要用于中央情报局(CIA)的军事行动及越南战争期间的航空支援",
+              "使用时间": "自1957年开始投入使用,直至1976年8月1日美国军队撤离后关闭",
+              "跑道编号": "0119",
+              "长度与材质": "采用Marston Matting材料铺设",
+              "国际民航组织代码": "VTCD",
+              "其他备注": "该机场现已不再用于商业航空运输,成为当地宗教场所Wat Phra That Cho Hae的管理用地。所有权转让手续于1976年8月1日正式完成",
+              "数据来源": "military_supply_depot_251217/Chiang_Klang_Airport"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "64c39b6b719a5fdc37d7b3d5e4208dd9",
+            "Name": "美国空军",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Chiang_Klang_Airport"
+            }
+          }
+        ]
+      },
+      {
+        "name": "泰国皇家空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "4a35a4c0826773c8c00840e28a9105cf",
+            "Name": "泰国皇家空军",
+            "ServiceBranch": "空军",
+            "Country": "泰国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Chiang_Klang_Airport"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "樟朗机场",
+        "predicate": "位于",
+        "object": "泰国"
+      },
+      {
+        "subject": "樟朗机场",
+        "predicate": "运营方",
+        "object": "美国空军"
+      },
+      {
+        "subject": "樟朗机场",
+        "predicate": "运营方",
+        "object": "泰国皇家空军"
+      },
+      {
+        "subject": "Wat Phra That Cho Hae寺庙",
+        "predicate": "管理",
+        "object": "樟朗机场"
+      },
+      {
+        "subject": "中央情报局",
+        "predicate": "位于",
+        "object": "樟朗机场"
+      }
+    ]
+  }
+}

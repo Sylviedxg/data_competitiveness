@@ -1,0 +1,90 @@
+{
+  "dealStatus": 1,
+  "task_id": "97a73da3-5fe3-4f87-842f-b3feef78b13e",
+  "text_id": "pac-3",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "PAC3导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "1905e651a28d75fa35f9d06958620953",
+            "Name": "PAC3导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "洛克希德马丁公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "研发开始时间": "1986年",
+              "数据来源": "designation-systems_20251217/pac-3"
+            }
+          }
+        ]
+      },
+      {
+        "name": "爱国者防空系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "25bbdd530b4e85d77896cf270887ceb0",
+            "Name": "爱国者防空系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "组成部分": "PAC3导弹",
+              "数据来源": "designation-systems_20251217/pac-3"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MIM104型爱国者导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "7caebc00af1fe7ee4623813953178287",
+            "Name": "MIM104型爱国者导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "补充系统": "PAC3导弹",
+              "数据来源": "designation-systems_20251217/pac-3"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "PAC3导弹",
+        "predicate": "组成部分",
+        "object": "爱国者防空系统"
+      },
+      {
+        "subject": "PAC3导弹",
+        "predicate": "补充",
+        "object": "MIM104型爱国者导弹"
+      }
+    ]
+  }
+}

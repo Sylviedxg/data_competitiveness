@@ -1,0 +1,137 @@
+{
+  "dealStatus": 1,
+  "task_id": "e4e606cd-ce63-48a1-a139-084331bbddaa",
+  "text_id": "sam-a-19",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Sylvania Electric",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "71d14f2be5df5366de8949a3eb409e41",
+            "Name": "Sylvania Electric",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "与康奈尔航空实验室共同参与了SAMA19系统的设计工作",
+              "数据来源": "designation-systems_20251217/sam-a-19"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Nike Hercules导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "113190e750cbe5b871dc5b49db0a307b",
+            "Name": "Nike Hercules导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "被用于临时替代Plato导弹",
+              "数据来源": "designation-systems_20251217/sam-a-19"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Field Army Ballistic Missile Defense System (FABMDS)",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "02acea3a86aec879336f60173f6959e5",
+            "Name": "Field Army Ballistic Missile Defense System (FABMDS)",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "作为Plato导弹的长期替代方案启动，但被终止",
+              "数据来源": "designation-systems_20251217/sam-a-19"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Plato导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "912751805fc521ac189d93aa29c00709",
+            "Name": "Plato导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "设计目标为飞行速度达到6至8马赫，但项目在任何原型机建成之前被取消",
+              "数据来源": "designation-systems_20251217/sam-a-19"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SAMA19",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "1a37f68d4571ee4d679a40cb9800878f",
+            "Name": "SAMA19",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "美国陆军未来移动式反导系统的技术规格",
+              "数据来源": "designation-systems_20251217/sam-a-19"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Sylvania Electric",
+        "predicate": "参与设计",
+        "object": "SAMA19"
+      },
+      {
+        "subject": "Nike Hercules导弹",
+        "predicate": "替代",
+        "object": "Plato导弹"
+      },
+      {
+        "subject": "Field Army Ballistic Missile Defense System (FABMDS)",
+        "predicate": "替代",
+        "object": "Plato导弹"
+      }
+    ]
+  }
+}

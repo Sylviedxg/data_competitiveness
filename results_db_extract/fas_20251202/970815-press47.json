@@ -1,0 +1,184 @@
+{
+  "dealStatus": 1,
+  "task_id": "2db3c38a-c14c-43cc-b2b1-b0bd1a8db2d9",
+  "text_id": "970815-press47",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "USNS Shughart",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "eed1b60c11b2c0da853ab3f61237a56c",
+            "Name": "USNS Shughart",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "服役",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "美国",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "大型中速运输舰",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属部队": "第四海上预备舰队",
+              "数据来源": "fas_20251202/970815-press47"
+            }
+          }
+        ]
+      },
+      {
+        "name": "USNS Gordon",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "d10d831b7147bc12db3c8d403082ba4a",
+            "Name": "USNS Gordon",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "服役",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "美国",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "大型中速运输舰",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属部队": "第四海上预备舰队",
+              "数据来源": "fas_20251202/970815-press47"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第四海上预备舰队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "36b3df348b5dc08ce19c730c80af78fc",
+            "Name": "第四海上预备舰队",
+            "ServiceBranch": "美国海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/970815-press47"
+            }
+          }
+        ]
+      },
+      {
+        "name": "约翰A约翰逊",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "908327f4ec00e723e81b041a2004dd02",
+            "Name": "约翰A约翰逊",
+            "FullName": "约翰A约翰逊",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "第四海上预备舰队指挥官",
+            "Organization": "美国海军预备役",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/970815-press47"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MSC公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "8b702b7e8169ccd66046eb04d307e956",
+            "Name": "MSC公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "军事运输与后勤支援",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/970815-press47"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "USNS Shughart",
+        "predicate": "隶属",
+        "object": "第四海上预备舰队"
+      },
+      {
+        "subject": "USNS Gordon",
+        "predicate": "隶属",
+        "object": "第四海上预备舰队"
+      },
+      {
+        "subject": "第四海上预备舰队",
+        "predicate": "指挥",
+        "object": "约翰A约翰逊"
+      },
+      {
+        "subject": "USNS Shughart",
+        "predicate": "驻扎",
+        "object": "阿拉伯湾"
+      },
+      {
+        "subject": "MSC公司",
+        "predicate": "运营",
+        "object": "USNS Shughart"
+      },
+      {
+        "subject": "MSC公司",
+        "predicate": "运营",
+        "object": "USNS Gordon"
+      }
+    ]
+  }
+}

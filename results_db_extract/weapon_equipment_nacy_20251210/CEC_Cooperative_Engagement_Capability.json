@@ -1,0 +1,96 @@
+{
+  "dealStatus": 1,
+  "task_id": "fa62208e-3bd2-4eb5-a814-6a918ab4e557",
+  "text_id": "CEC_Cooperative_Engagement_Capability",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "CEC",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "7da364ace4d21753e7f4eefe3bc9a6e6",
+            "Name": "CEC",
+            "c_name": "合作交战能力",
+            "e_name": "Cooperative Engagement Capability",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "CEC是一种实时传感器网络系统,能够提供高质量的环境感知能力与综合火力控制功能。该系统旨在通过整合分散在各地的传感器数据,为美国海军舰艇海军飞机以及海军陆战队(USMC)的复合跟踪网络(CTN)单位提供统一的空中态势信息,从而提升其防空作战能力。",
+              "主要特点": "硬件与软件集成: CEC由硬件和软件组成,支持各装备该系统的单位之间共享雷达数据及敌我识别信息。 传感器网络: 其核心组件包括合作交战处理器(CEP,Cooperative Engagement Processor),用于构建传感器网络; 实时通信: 数据分发系统(DDS,Data Distribution System)负责实现各参与单位之间的实时数据传输(具备抗干扰能力)。 数据一致性: 所有装备CEC的单位均使用相同的传感器数据处理算法,确保所有单位显示的空中目标信息一致。 自主打击能力: 基于CEC传感器网络提供的远程数据,单艘舰艇可对威胁目标发动防空攻击。 联合作战: 多艘水面舰艇飞机及海军陆战队地面部队可通过实时共享雷达数据共同构建防空网络。",
+              "系统接口": "CEC系统可与舰艇/飞机的传感器及战斗系统无缝对接。",
+              "配套设备": "基本配置包括天线子系统信号数据处理器备用电池及技术员操作界面。",
+              "适用平台": "ANUSG2:适用于海军水面舰艇; ANUSG3:适用于海军E2型侦察机; ANUSG4:适用于海军陆战队的复合跟踪网络(CTN)",
+              "通用特性": "主要功能: 实时整合传感器数据以提升战场感知能力。 适用平台: 海军水面舰艇及各类海军航空器。",
+              "联系方式": "美国海军海系统司令部(Sea Systems Command)企业通信办公室(SEA 00D)",
+              "地址": "华盛顿特区20376",
+              "电话": "(202) 7814123",
+              "数据来源": "weapon_equipment_nacy_20251210/CEC_Cooperative_Engagement_Capability"
+            }
+          }
+        ]
+      },
+      {
+        "name": "CTN",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "421926bf18c0434f6652855caeb46f52",
+            "Name": "CTN",
+            "c_name": "海军陆战队复合跟踪网络",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "CTN是海军陆战队的专用项目,将CEC系统与移动式高机动多用途轮式车辆(HMMWV)结合使用,该车辆配备了专用的高架式传感器。CTN能够融入海军陆战队的指挥控制系统,并与其他CTN单位或海军装备CEC的系统协同作战。",
+              "数据来源": "weapon_equipment_nacy_20251210/CEC_Cooperative_Engagement_Capability"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "CEC",
+        "predicate": "驻扎",
+        "object": "ANUSG2"
+      },
+      {
+        "subject": "CEC",
+        "predicate": "驻扎",
+        "object": "ANUSG3"
+      },
+      {
+        "subject": "CEC",
+        "predicate": "驻扎",
+        "object": "ANUSG4"
+      },
+      {
+        "subject": "CTN",
+        "predicate": "使用",
+        "object": "CEC"
+      },
+      {
+        "subject": "CTN",
+        "predicate": "驻扎",
+        "object": "HMMWV"
+      },
+      {
+        "subject": "美国海军海系统司令部",
+        "predicate": "联系",
+        "object": "CEC"
+      }
+    ]
+  }
+}

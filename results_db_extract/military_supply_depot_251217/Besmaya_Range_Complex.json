@@ -1,0 +1,105 @@
+{
+  "dealStatus": 1,
+  "task_id": "5506f4cb-e2f7-4387-9f2c-83508e1cf780",
+  "text_id": "Besmaya_Range_Complex",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "贝斯马亚山脉军事基地群",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "f27ed53547b4e5b19608aca9b4419561",
+            "Name": "贝斯马亚山脉军事基地群",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "目前,该基地主要驻扎着联军部队(Coalition Forces),其中包括军人及约60名承包商",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "位于伊拉克的迪亚拉省(Diyala Governorate)",
+              "所有权与运营方": "该基地归伊拉克国防部(Ministry of Defence)所有,由伊拉克武装部队(Iraqi Armed Forces)负责日常运营",
+              "建设与使用历史": "该基地建于2007年,自建成以来一直处于使用状态。在美军占领伊拉克期间(2003-2011年),它曾被称作哈默前哨基地(Forward Operating Base Hammer)",
+              "功能与结构": "贝斯马亚山脉军事基地群最初是伊拉克的训练中心,也曾被伊拉克共和国卫队(Republican Guard)使用。美军撤离后,附近新建了哈默前哨基地,但两者为独立运行的军事设施",
+              "数据来源": "military_supply_depot_251217/Besmaya_Range_Complex"
+            }
+          }
+        ]
+      },
+      {
+        "name": "伊拉克武装部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "d6ebd91c5fe5f471e72b20f5921fd818",
+            "Name": "伊拉克武装部队",
+            "ServiceBranch": "",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "运营方": "由伊拉克武装部队(Iraqi Armed Forces)负责日常运营",
+              "数据来源": "military_supply_depot_251217/Besmaya_Range_Complex"
+            }
+          }
+        ]
+      },
+      {
+        "name": "联军部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "588e4de1bb2957187ad81b8653b28f10",
+            "Name": "联军部队",
+            "ServiceBranch": "",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "驻扎部队": "目前,该基地主要驻扎着联军部队(Coalition Forces),其中包括军人及约60名承包商",
+              "数据来源": "military_supply_depot_251217/Besmaya_Range_Complex"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "贝斯马亚山脉军事基地群",
+        "predicate": "隶属",
+        "object": "伊拉克国防部"
+      },
+      {
+        "subject": "贝斯马亚山脉军事基地群",
+        "predicate": "运营",
+        "object": "伊拉克武装部队"
+      },
+      {
+        "subject": "贝斯马亚山脉军事基地群",
+        "predicate": "驻扎",
+        "object": "联军部队"
+      },
+      {
+        "subject": "联军部队",
+        "predicate": "保障",
+        "object": "多国安全过渡指挥部伊拉克"
+      }
+    ]
+  }
+}

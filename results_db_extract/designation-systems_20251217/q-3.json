@@ -1,0 +1,177 @@
+{
+  "dealStatus": 1,
+  "task_id": "ffe893cc-e161-4ac5-956f-bfa88fdd1a6a",
+  "text_id": "q-3",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "RQ3A",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "51207165a21ab59d7295e385f630b30b",
+            "Name": "RQ3A",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "2003年3月至4月",
+            "image_url": "",
+            "ExtendInfo": {
+              "长度": "4.57米(15英尺0英寸)",
+              "翼展": "21.03米(69英尺0英寸)",
+              "高度": "1.52米(5英尺0英寸)",
+              "最大重量": "3,900千克(8,600磅)",
+              "最大飞行速度": "460公里/小时(285英里/小时)",
+              "最大飞行高度": "19,800米(65,000英尺)",
+              "续航时间": "12小时",
+              "动力系统": "威廉姆斯F129涡轮风扇发动机(推力8.45千牛顿/1,900磅力)",
+              "导航系统": "GPS/惯性导航系统(GPS/INS)",
+              "通信方式": "通过双向数据链路进行通信(包括指令传输与传感器数据回传),支持宽带视距链路或J波段卫星通信(SATCOM)",
+              "载荷能力": "机身下部的载荷舱可搭载多种类型的传感器,常见配置包括诺斯罗普格鲁曼公司的ANZPQ1 TESAR战术侦察雷达或ReconOptical公司的CA236光电摄像系统",
+              "所属国家": "美国",
+              "数据来源": "designation-systems_20251217/q-3"
+            }
+          }
+        ]
+      },
+      {
+        "name": "洛克希德马丁公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e6f9abcb71da93f024a41d5db628073e",
+            "Name": "洛克希德马丁公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "无人机研发与制造",
+            "KeyProducts": "RQ3A无人机",
+            "MajorCustomers": "美国国防高级研究计划局(DARPA)",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/q-3"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波音公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "2ab6965d1d862b86d4737459cbe4471c",
+            "Name": "波音公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "无人机部件设计与生产",
+            "KeyProducts": "RQ3A无人机机翼",
+            "MajorCustomers": "洛克希德马丁公司",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/q-3"
+            }
+          }
+        ]
+      },
+      {
+        "name": "诺斯罗普格鲁曼公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e3c49dccaf5ff1af8da6e6176af9385c",
+            "Name": "诺斯罗普格鲁曼公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "雷达系统研发与制造",
+            "KeyProducts": "ANZPQ1 TESAR战术侦察雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/q-3"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ReconOptical公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "376b5061582e1ef1ece167acfbfa0b79",
+            "Name": "ReconOptical公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "光电摄像系统研发与制造",
+            "KeyProducts": "CA236光电摄像系统",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/q-3"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "94a600b64d28e9a580eb2c6e122cdba1",
+            "Name": "美国空军",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/q-3"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "洛克希德马丁公司",
+        "predicate": "制造",
+        "object": "RQ3A"
+      },
+      {
+        "subject": "波音公司",
+        "predicate": "制造",
+        "object": "RQ3A"
+      },
+      {
+        "subject": "诺斯罗普格鲁曼公司",
+        "predicate": "制造",
+        "object": "ANZPQ1 TESAR战术侦察雷达"
+      },
+      {
+        "subject": "ReconOptical公司",
+        "predicate": "制造",
+        "object": "CA236光电摄像系统"
+      },
+      {
+        "subject": "美国国防高级研究计划局(DARPA)",
+        "predicate": "委托",
+        "object": "洛克希德马丁公司"
+      },
+      {
+        "subject": "美国空军",
+        "predicate": "使用",
+        "object": "RQ3A"
+      }
+    ]
+  }
+}

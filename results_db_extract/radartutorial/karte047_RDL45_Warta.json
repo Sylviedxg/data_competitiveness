@@ -1,0 +1,112 @@
+{
+  "dealStatus": 1,
+  "task_id": "c894c07d-1348-4930-aa86-8c339e0e1bdd",
+  "text_id": "karte047_RDL45_Warta",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "RDL45",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "02c4ee2b4016d9d0b3c3b7766be985ed",
+            "Name": "RDL45",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "L波段",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "logospitradwar.png",
+            "ExtendInfo": {
+              "探测距离": "470公里",
+              "平均修复时间(MTTR)": "小于1小时",
+              "天线旋转速度": "机械方式实现天线的方位角旋转",
+              "敌我识别": "支持Mark A(军用型号)和Mark S(民用型号)标准",
+              "描述": "RDL45 Warta是一款基于软件定义的多功能L波段雷达,采用主动式相控阵天线,并配备了分布式固态电子模块(TR模块)。该雷达通过机械方式实现天线的方位角旋转,并通过电子控制手段调整波束在高度方向上的指向。其设计具有容错能力,采用了先进的软故障管理机制。",
+              "数据来源": "radartutorial/karte047_RDL45_Warta"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Jelcz 88型高机动性卡车",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "debd0471c0fb4bf7eb882814e577d029",
+            "Name": "Jelcz 88型高机动性卡车",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "整个RDL45 WA系统由两辆Jelcz 88型高机动性卡车及拖车共同运输。",
+              "数据来源": "radartutorial/karte047_RDL45_Warta"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "2246829cb37f15340dd45e8110b3a340",
+            "Name": "Christian Wolff",
+            "FullName": "Christian Wolff",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "描述": "发布者",
+              "数据来源": "radartutorial/karte047_RDL45_Warta"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "RDL45",
+        "predicate": "使用",
+        "object": "Jelcz 88型高机动性卡车"
+      },
+      {
+        "subject": "RDL45",
+        "predicate": "发布者",
+        "object": "Christian Wolff"
+      }
+    ]
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "dealStatus": 1,
+  "task_id": "7d672017-2087-4172-bf0d-6fa9c8ac5202",
+  "text_id": "General_Atomics_Gnat_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Gnat无人机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "5ace9e42f3991a3762073b1e9da12272",
+            "Name": "Gnat无人机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "侦察型无人机",
+              "国籍": "美国",
+              "制造商": "General Atomics Aeronautical Systems",
+              "现状": "已退役",
+              "主要使用者": "中央情报局(CIA)",
+              "生产数量": "22架",
+              "动力系统": "使用Rotax 912四冲程活塞发动机,输出功率为85马力(63千瓦)",
+              "飞行距离": "最大航程达1,200英里(2,000公里)",
+              "续航时间": "超过48小时",
+              "升限": "25,000英尺(7,600米)",
+              "技术改进": "后续版本IGnat配备了涡轮增压发动机及多项改进措施,提升了可靠性降低了维护成本并增强了作战能力",
+              "衍生型号": "MQ1 Predator无人机",
+              "展示记录": "1架Gnat 750无人机现陈列在加利福尼亚州帕索罗布尔斯市的Estrella Warbirds博物馆中",
+              "备注": "该无人机在研发过程中遭遇过技术难题(如软件故障导致的错误判断),但最终成功投入实际应用",
+              "数据来源": "aircraft_weapon_wiki_20251212/General_Atomics_Gnat_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Estrella Warbirds博物馆",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "bf15da5eab2266033b1f712aa3a5bc39",
+            "Name": "Estrella Warbirds博物馆",
+            "Location": "加利福尼亚州帕索罗布尔斯市",
+            "Description": "",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/General_Atomics_Gnat_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "General Atomics Aeronautical Systems",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "2503bd206eae21c1fd9a10939d1010d7",
+            "Name": "General Atomics Aeronautical Systems",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "无人机研发与制造",
+            "KeyProducts": "Gnat无人机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "General Atomics Aeronautical Systems",
+              "数据来源": "aircraft_weapon_wiki_20251212/General_Atomics_Gnat_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "土耳其空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "8bbb1eab9fc0e9f5f6881dbd035f2528",
+            "Name": "土耳其空军",
+            "ServiceBranch": "空军",
+            "Country": "土耳其",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/General_Atomics_Gnat_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "TAI Anka",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "3256b568616cb83534010a43e923aa44",
+            "Name": "TAI Anka",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "使用情况": "土耳其空军曾更换为TAI Anka机型",
+              "数据来源": "aircraft_weapon_wiki_20251212/General_Atomics_Gnat_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Gnat无人机",
+        "predicate": "制造",
+        "object": "General Atomics Aeronautical Systems"
+      },
+      {
+        "subject": "Gnat无人机",
+        "predicate": "使用",
+        "object": "中央情报局"
+      },
+      {
+        "subject": "Gnat无人机",
+        "predicate": "使用",
+        "object": "土耳其空军"
+      },
+      {
+        "subject": "Gnat无人机",
+        "predicate": "展示",
+        "object": "Estrella Warbirds博物馆"
+      },
+      {
+        "subject": "Gnat无人机",
+        "predicate": "衍生",
+        "object": "MQ1 Predator无人机"
+      }
+    ]
+  }
+}

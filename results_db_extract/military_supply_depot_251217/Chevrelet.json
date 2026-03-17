@@ -1,0 +1,97 @@
+{
+  "dealStatus": 1,
+  "task_id": "561955b3-83fb-4189-8801-cf48918425fe",
+  "text_id": "Chevrelet",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Chevrelet军事基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "b4f3207dd5210103bb9ecb00afe28374",
+            "Name": "Chevrelet军事基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "快速支援部队",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "2025年6月",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "苏丹境内，地处利比亚-苏丹边境附近",
+              "装备时间": "2014年",
+              "描述": "配备了水井医疗设施等基础设施",
+              "数据来源": "military_supply_depot_251217/Chevrelet"
+            }
+          }
+        ]
+      },
+      {
+        "name": "快速支援部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "8afadaf235f81643980e134bf5ed3b24",
+            "Name": "快速支援部队",
+            "ServiceBranch": "快速支援部队",
+            "Country": "苏丹",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Chevrelet"
+            }
+          }
+        ]
+      },
+      {
+        "name": "苏丹武装部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "a9d904f2474092bed81de1c605e0d575",
+            "Name": "苏丹武装部队",
+            "ServiceBranch": "苏丹武装部队",
+            "Country": "苏丹",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Chevrelet"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Chevrelet军事基地",
+        "predicate": "隶属",
+        "object": "快速支援部队"
+      },
+      {
+        "subject": "苏丹武装部队",
+        "predicate": "夺取",
+        "object": "Chevrelet军事基地"
+      },
+      {
+        "subject": "快速支援部队",
+        "predicate": "重新夺回",
+        "object": "Chevrelet军事基地"
+      }
+    ]
+  }
+}

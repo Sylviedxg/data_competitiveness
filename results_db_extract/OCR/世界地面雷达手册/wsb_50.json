@@ -1,0 +1,76 @@
+{
+  "dealStatus": 1,
+  "task_id": "9bfc7418-0a0e-4c2b-ba0d-b2547ae40ed6",
+  "text_id": "未识别型号_50",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "OSV",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "399c8a492a85abd7192183ac7bbc405c",
+            "Name": "OSV",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "180公里",
+            "Altitude": "",
+            "Diameter": "2 米",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "80千瓦",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "工作频率": "9376 兆赫",
+              "测角精度": "0.10",
+              "脉冲宽度": "0.4、(微秒)",
+              "数据来源": "世界地面雷达手册/wsb_50"
+            }
+          }
+        ]
+      },
+      {
+        "name": "法国汤姆逊—CSF公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e088dbffa495612819d8a2cdc4e33a54",
+            "Name": "法国汤姆逊—CSF公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "研制单位",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "世界地面雷达手册/wsb_50"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "OSV",
+        "predicate": "制造",
+        "object": "法国汤姆逊—CSF公司"
+      }
+    ]
+  }
+}

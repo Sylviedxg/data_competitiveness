@@ -1,0 +1,147 @@
+{
+  "dealStatus": 1,
+  "task_id": "ccc5fe6b-7bd2-46ab-b9b6-c3ab0a715ecd",
+  "text_id": "990120-Navywire3",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "USS Narwhal",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "18529fd8266652b538be5bd8183c1dee",
+            "Name": "USS Narwhal",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "SSN 671",
+              "服役时间": "1969年7月12日",
+              "母港": "康涅狄格州的新伦敦, 南卡罗来纳州的查尔斯顿, 汉普顿路斯",
+              "退役时间": "1999年1月20日",
+              "退役地点": "诺福克海军基地",
+              "荣誉": "海军单位嘉奖, 三次优秀单位嘉奖, 五次战斗效率E级",
+              "部署次数": "17次",
+              "最近部署地区": "地中海地区",
+              "参与行动": "多次国际军事演习, 两项对国家安全至关重要的长期行动",
+              "技术特点": "先进的噪音抑制系统, 核推进系统, 战斗系统",
+              "退役程序启动地点": "新港纽斯造船厂",
+              "数据来源": "fas_20251202/990120-Navywire3"
+            }
+          }
+        ]
+      },
+      {
+        "name": "诺福克海军基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "1cf7da4eda91fcd0c3949bfd75b28ef8",
+            "Name": "诺福克海军基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "美国",
+              "描述": "USS Narwhal潜艇退役仪式举办地",
+              "数据来源": "fas_20251202/990120-Navywire3"
+            }
+          }
+        ]
+      },
+      {
+        "name": "新港纽斯造船厂",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "314821411ccabcb236b1937784af1e72",
+            "Name": "新港纽斯造船厂",
+            "Location": "美国",
+            "Description": "USS Narwhal潜艇退役程序启动地点",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/990120-Navywire3"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "9efb12b80b84b9979d063fecbff4f8f0",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/990120-Navywire3"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "USS Narwhal",
+        "predicate": "位于",
+        "object": "诺福克海军基地"
+      },
+      {
+        "subject": "USS Narwhal",
+        "predicate": "隶属",
+        "object": "美国海军"
+      },
+      {
+        "subject": "USS Narwhal",
+        "predicate": "退役程序启动于",
+        "object": "新港纽斯造船厂"
+      }
+    ]
+  }
+}

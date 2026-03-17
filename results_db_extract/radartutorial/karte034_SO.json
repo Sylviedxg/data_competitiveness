@@ -1,0 +1,147 @@
+{
+  "dealStatus": 1,
+  "task_id": "858964fd-ceca-4472-a746-30b0096583c7",
+  "text_id": "karte034_SO",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "美国海军研究实验室",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "7867fc48020f2fa200d2c03c7d2409b8",
+            "Name": "美国海军研究实验室",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "雷达设备研发",
+            "KeyProducts": "SO雷达",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "美国海军研究实验室(U.S. Naval Research Laboratory)",
+              "数据来源": "radartutorial/karte034_SO"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Packard Bell公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "9821fb6b23268d3fe08b98a8f4dc6f70",
+            "Name": "Packard Bell公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "雷达设备生产",
+            "KeyProducts": "SO雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Packard Bell公司",
+              "数据来源": "radartutorial/karte034_SO"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SO雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "8d9bb3c1aac70a2c459364305cb5e097",
+            "Name": "SO雷达",
+            "Model": "SO雷达",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "3 GHz(S波段), F波段(NATO命名)",
+            "Range": "17海里(约32公里)",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "160米",
+            "AzimuthAccuracy": "",
+            "PeakPower": "80千瓦",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "探测范围": "17海里(约32公里)",
+              "每次扫描可检测到的目标数量": "17个",
+              "数据来源": "radartutorial/karte034_SO"
+            }
+          }
+        ]
+      },
+      {
+        "name": "巡逻艇",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "be3797f67bd8fff0b6a1cd2f1bd81754",
+            "Name": "巡逻艇",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载平台": "巡逻艇",
+              "装备时间": "二战末期",
+              "数据来源": "radartutorial/karte034_SO"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "美国海军研究实验室",
+        "predicate": "制造",
+        "object": "SO雷达"
+      },
+      {
+        "subject": "Packard Bell公司",
+        "predicate": "制造",
+        "object": "SO雷达"
+      },
+      {
+        "subject": "SO雷达",
+        "predicate": "使用",
+        "object": "巡逻艇"
+      }
+    ]
+  }
+}

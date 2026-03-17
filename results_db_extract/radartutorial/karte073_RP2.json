@@ -1,0 +1,87 @@
+{
+  "dealStatus": 1,
+  "task_id": "a132c082-5c72-40e0-aa83-acad7b1867b2",
+  "text_id": "karte073_RP2",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "RP2",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "6551b1f1389a2c87e13669f87b055fe6",
+            "Name": "RP2",
+            "Model": "RP2E",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "TESLA Pardubice",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "200 kW",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "logostesla.png",
+            "ExtendInfo": {
+              "频率": "94009600 MHz(X波段)",
+              "脉冲重复频率(PRF)": "2 kHz",
+              "脉冲宽度": "0.5 s",
+              "探测范围": "10海里(约18公里)",
+              "工作波段及频率": "X波段(IEEE命名方式)或I波段(北约命名方式)",
+              "研制时间": "20世纪50年代末",
+              "部署地点": "捷克斯洛伐克的所有机场",
+              "描述": "RP2是一款精密进近雷达,工作在X波段(IEEE命名方式)或I波段(北约命名方式)。该雷达由TESLA Pardubice公司在20世纪50年代末研制,随后被安装在捷克斯洛伐克的所有机场中。RP2E型号配备了两个独立的天线系统,用于同时服务于不同的跑道;整个雷达系统可通过塔台进行远程操控。",
+              "数据来源": "radartutorial/karte073_RP2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "TESLA Pardubice",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "6c3b991187c606938c645a7314d3a999",
+            "Name": "TESLA Pardubice",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "RP2雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "TESLA Pardubice",
+              "数据来源": "radartutorial/karte073_RP2"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "RP2",
+        "predicate": "制造",
+        "object": "TESLA Pardubice"
+      },
+      {
+        "subject": "RP2",
+        "predicate": "驻扎",
+        "object": "捷克斯洛伐克的所有机场"
+      }
+    ]
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "dealStatus": 1,
+  "task_id": "982fd436-eb18-465d-b6f2-98fd3573f3e7",
+  "text_id": "skokie",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Skokie I",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "7e8bd2e0741d749e632519e1a2627158",
+            "Name": "Skokie I",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "长度": "7.6米(25英尺)",
+              "直径": "51厘米(20英寸)",
+              "重量": "空载时1100公斤(2400磅)",
+              "最大飞行速度": "马赫1",
+              "推进方式": "无动力",
+              "数据来源": "designation-systems_20251217/skokie"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Skokie II",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "8538522c8e28e6b8ae1c951a37342b34",
+            "Name": "Skokie II",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "长度": "9.8米(32英尺)",
+              "重量": "空载时1360公斤(3000磅)",
+              "最大飞行速度": "马赫2",
+              "推进方式": "3台固体燃料火箭发动机(每台推力49千牛顿,合计11000磅)",
+              "数据来源": "designation-systems_20251217/skokie"
+            }
+          }
+        ]
+      },
+      {
+        "name": "B-29轰炸机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "8fa04c4545741649badcf611be38eba6",
+            "Name": "B-29轰炸机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/skokie"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "e86f20b98127cca97d49011c683c4c6e",
+            "Name": "美国空军",
+            "ServiceBranch": "",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/skokie"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Skokie I",
+        "predicate": "释放",
+        "object": "B-29轰炸机"
+      },
+      {
+        "subject": "Skokie II",
+        "predicate": "使用",
+        "object": "固体燃料火箭发动机"
+      },
+      {
+        "subject": "美国空军",
+        "predicate": "使用",
+        "object": "Skokie I"
+      },
+      {
+        "subject": "美国空军",
+        "predicate": "使用",
+        "object": "Skokie II"
+      }
+    ]
+  }
+}

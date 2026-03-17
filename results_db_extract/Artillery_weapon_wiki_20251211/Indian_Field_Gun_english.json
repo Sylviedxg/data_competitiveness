@@ -1,0 +1,158 @@
+{
+  "dealStatus": 1,
+  "task_id": "8649e350-6108-4078-82ff-bd71fb72e63b",
+  "text_id": "Indian_Field_Gun_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "印度野战炮",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "c59b5852ad772bf0ad70ef6e09c5f353",
+            "Name": "印度野战炮",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "印度",
+            "manufacturer": "印度武器研究与发展机构(Armament Research and Development Establishment, ARDE)",
+            "length": "5.94米",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "质量": "3,450公斤",
+              "炮管长度": "2.31米(IFG型号)/ 3.89米(LFG型号)",
+              "宽度": "2.21米",
+              "射程": "17,400米(IFG型号)/ 17,200米至20,000米(LFG型号)",
+              "射速": "常规情况下为每分钟4发;连续高射速可持续10分钟;持续低射速可持续1小时",
+              "枪口初速": "475米/秒",
+              "弹药类型": "105毫米榴弹(包括高爆弹、照明弹、烟雾弹等)",
+              "后坐力控制方式": "液压缓冲系统",
+              "适用温度范围": "-27C至60C",
+              "特点": "该野战炮具有出色的便携性,非常适合在山区等复杂地形中使用。设计时充分考虑了印巴边境的作战需求。",
+              "衍生型号": "印度野战炮Mark 1, 印度野战炮Mark 2, 轻型野战炮(LFG), OFB 105毫米自行反坦克炮(OFB 105 mm SPG), Garuda 105(版本2)",
+              "展览记录": "该野战炮曾在新德里的Pragati Maidan国防展览会上展出。",
+              "数据来源": "Artillery_weapon_wiki_20251211/Indian_Field_Gun_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "火炮制造厂(IFG)",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "12999ff7957062b0101a469813c6413e",
+            "Name": "火炮制造厂(IFG)",
+            "Country": "印度",
+            "FoundedYear": "",
+            "BusinessScope": "火炮制造",
+            "KeyProducts": "印度野战炮(IFG)",
+            "MajorCustomers": "印度军队",
+            "image_url": "",
+            "ExtendInfo": {
+              "所在地": "坎普尔(Kanpur)",
+              "数据来源": "Artillery_weapon_wiki_20251211/Indian_Field_Gun_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "炮架制造厂(LFG)",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "6ac758eb1826dbf0e4542efdb88c3ec8",
+            "Name": "炮架制造厂(LFG)",
+            "Country": "印度",
+            "FoundedYear": "",
+            "BusinessScope": "炮架制造",
+            "KeyProducts": "轻型野战炮(LFG)",
+            "MajorCustomers": "印度军队",
+            "image_url": "",
+            "ExtendInfo": {
+              "所在地": "贾巴尔普尔(Jabalpur)",
+              "数据来源": "Artillery_weapon_wiki_20251211/Indian_Field_Gun_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "OFB 105毫米自行反坦克炮(OFB 105 mm SPG)",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "9d868833dd688bd533e6880f8936782d",
+            "Name": "OFB 105毫米自行反坦克炮(OFB 105 mm SPG)",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "印度",
+            "manufacturer": "基于BMP-2装甲车改装",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "底盘类型": "BMP-2装甲车",
+              "列装状态": "尚未正式列装印度陆军",
+              "数据来源": "Artillery_weapon_wiki_20251211/Indian_Field_Gun_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Garuda 105(版本2)",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "58d3689c56e403317041c9e6d6450d25",
+            "Name": "Garuda 105(版本2)",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "底盘类型": "4x4轮式底盘",
+              "特点": "具备优异的全地形机动性能",
+              "数据来源": "Artillery_weapon_wiki_20251211/Indian_Field_Gun_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "印度野战炮",
+        "predicate": "制造",
+        "object": "火炮制造厂(IFG)"
+      },
+      {
+        "subject": "印度野战炮",
+        "predicate": "制造",
+        "object": "炮架制造厂(LFG)"
+      },
+      {
+        "subject": "印度野战炮",
+        "predicate": "驻扎",
+        "object": "印度军队"
+      },
+      {
+        "subject": "OFB 105毫米自行反坦克炮(OFB 105 mm SPG)",
+        "predicate": "基于",
+        "object": "BMP-2装甲车"
+      },
+      {
+        "subject": "印度野战炮",
+        "predicate": "位于",
+        "object": "Pragati Maidan"
+      }
+    ]
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "dealStatus": 1,
+  "task_id": "245f385e-44e9-4e29-9d6c-4d3c18724800",
+  "text_id": "Republic_XP-69_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "XP69",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "4e36df3423ee073148c3aae59612e868",
+            "Name": "XP69",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "战斗机",
+              "制造商": "Republic Aviation",
+              "状态": "已取消",
+              "主要使用者": "美国陆军航空队(原计划使用)",
+              "生产数量": "仅制造了1架(未完成)",
+              "最大飞行速度": "720公里/小时",
+              "航程": "2,900公里",
+              "实用升限": "14,900米",
+              "爬升率": "14.0米/分钟",
+              "机组人员": "1人",
+              "长度": "15.70米",
+              "翼展": "15.75米",
+              "高度": "5.2米",
+              "翼面积": "46.9平方米",
+              "空重": "7,074千克",
+              "总重": "8,462千克",
+              "最大起飞重量": "11,868千克",
+              "动力装置": "Wright R2160 Tornado发动机(2,500马力)",
+              "螺旋桨": "Hamilton Standard公司制造的共轴反向旋转螺旋桨(直径4.2米)",
+              "武器配置": "4挺12毫米机枪(共1,280发子弹), 2门37毫米火炮(共80发子弹)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Republic_XP-69_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军航空队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "232322e712be3b5a7ea88fc42f06760d",
+            "Name": "美国陆军航空队",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Republic_XP-69_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Republic Aviation",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "430a6e476e8682ef4a040fdb7a191c2c",
+            "Name": "Republic Aviation",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "XP69",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Republic_XP-69_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Wright R2160 Tornado",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "d533152f710a5cc5a6bec601574a11a9",
+            "Name": "Wright R2160 Tornado",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Wright",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功率": "2,500马力",
+              "数据来源": "aircraft_weapon_wiki_20251212/Republic_XP-69_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Hamilton Standard",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "164b26426f3bdc4a6a5cabc8ba7742d4",
+            "Name": "Hamilton Standard",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "螺旋桨制造",
+            "KeyProducts": "共轴反向旋转螺旋桨",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Republic_XP-69_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "XP69",
+        "predicate": "制造",
+        "object": "Republic Aviation"
+      },
+      {
+        "subject": "XP69",
+        "predicate": "使用",
+        "object": "美国陆军航空队"
+      },
+      {
+        "subject": "Wright R2160 Tornado",
+        "predicate": "制造",
+        "object": "Wright"
+      },
+      {
+        "subject": "Hamilton Standard",
+        "predicate": "制造",
+        "object": "共轴反向旋转螺旋桨"
+      }
+    ]
+  }
+}

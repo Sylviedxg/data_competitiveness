@@ -1,0 +1,88 @@
+{
+  "dealStatus": 1,
+  "task_id": "217d6b7d-3c7c-49a5-892b-8c1eebc99fe7",
+  "text_id": "FNSS_Kunduz_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "昆杜兹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "bd389261b22daffe2ee618929dc5f3c6",
+            "Name": "昆杜兹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "FNSS Defence Systems",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "两栖装甲推土机",
+              "生产时间": "2013年至今",
+              "最大时速": "45公里(28英里/小时)",
+              "应用场景": "搬运土方、清除地形障碍物、平整陡坡、稳定河岸",
+              "操作人员": "两名驾驶员及一名辅助人员",
+              "历史背景": "研发与生产仅耗时不到四年",
+              "技术规格": "采用连续履带设计,适用于两栖作战环境,能够有效抵御地雷以及穿甲弹的攻击,配备日光摄像系统、夜视设备、多功能LED显示屏以及空调系统",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/FNSS_Kunduz_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "FNSS Defence Systems",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "bbc44d1c37e35f99b6e2f051ee27bb74",
+            "Name": "FNSS Defence Systems",
+            "Country": "土耳其",
+            "FoundedYear": "",
+            "BusinessScope": "研发和生产装甲推土机等军事装备",
+            "KeyProducts": "昆杜兹",
+            "MajorCustomers": "土耳其武装部队(TSK)",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "FNSS Defence Systems",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/FNSS_Kunduz_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "土耳其武装部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "7fbcb087bd0fb83c9af4dd6d0e88fa7e",
+            "Name": "土耳其武装部队",
+            "ServiceBranch": "陆军",
+            "Country": "土耳其",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/FNSS_Kunduz_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "昆杜兹",
+        "predicate": "制造",
+        "object": "FNSS Defence Systems"
+      },
+      {
+        "subject": "昆杜兹",
+        "predicate": "使用",
+        "object": "土耳其武装部队"
+      }
+    ]
+  }
+}

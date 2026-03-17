@@ -1,0 +1,147 @@
+{
+  "dealStatus": 1,
+  "task_id": "a0b6af4e-b27e-4cae-b991-83406e303fff",
+  "text_id": "Landing_Zone_Margo",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "马戈登陆区",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "2019dcbaa396ee0daf124a69c4ca7785",
+            "Name": "马戈登陆区",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "用途": "美国海军陆战队基地",
+              "位置": "位于越南中部,琼特省(Qung Tr Province)的罗克派尔(The Rockpile)西北部",
+              "建立时间": "1968年",
+              "投入使用时间": "1968年",
+              "现状": "目前该基地已沦为丛林地带,不再有人类活动",
+              "数据来源": "military_supply_depot_251217/Landing_Zone_Margo"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第3陆战师",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "f55d4ba328b98996f01a075359972aba",
+            "Name": "第3陆战师",
+            "ServiceBranch": "美国海军陆战队",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Landing_Zone_Margo"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第26陆战团",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "5fce673e740a09a6c242e8e7739f64ef",
+            "Name": "第26陆战团",
+            "ServiceBranch": "美国海军陆战队",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Landing_Zone_Margo"
+            }
+          }
+        ]
+      },
+      {
+        "name": "越南战争",
+        "type": "事件",
+        "attributes": [
+          {
+            "ID": "f62319137e556da918d9e2b79e733310",
+            "Name": "越南战争",
+            "event_name": "越南战争",
+            "event_type": "战争",
+            "occurrence_time": "1968年",
+            "location": "越南中部",
+            "initiator": "",
+            "participant": "美国海军陆战队",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Landing_Zone_Margo"
+            }
+          }
+        ]
+      },
+      {
+        "name": "兰开斯特二号行动",
+        "type": "事件",
+        "attributes": [
+          {
+            "ID": "ed7166b8271768e601350101afbe03a2",
+            "Name": "兰开斯特二号行动",
+            "event_name": "兰开斯特二号行动",
+            "event_type": "军事行动",
+            "occurrence_time": "1968年7月27日",
+            "location": "马戈登陆区",
+            "initiator": "",
+            "participant": "第3陆战师的第3营",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Landing_Zone_Margo"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "第3陆战师",
+        "predicate": "驻扎",
+        "object": "马戈登陆区"
+      },
+      {
+        "subject": "第26陆战团",
+        "predicate": "驻扎",
+        "object": "马戈登陆区"
+      },
+      {
+        "subject": "第3陆战师的第3营",
+        "predicate": "参与",
+        "object": "兰开斯特二号行动"
+      },
+      {
+        "subject": "马戈登陆区",
+        "predicate": "位于",
+        "object": "越南中部"
+      },
+      {
+        "subject": "马戈登陆区",
+        "predicate": "参与",
+        "object": "越南战争"
+      }
+    ]
+  }
+}

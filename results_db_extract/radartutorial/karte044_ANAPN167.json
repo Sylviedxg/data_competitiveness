@@ -1,0 +1,149 @@
+{
+  "dealStatus": 1,
+  "task_id": "2384f454-336c-40cd-a022-f6b261901d6e",
+  "text_id": "karte044_ANAPN167",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANAPN167",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "66c9736ae7302947ce5c1fadea79b4f5",
+            "Name": "ANAPN167",
+            "Model": "ANAPN167",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "42,904,310 MHz(C波段)",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "100 W",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "F111AAardvark战斗机",
+            "Time": "",
+            "Status": "",
+            "image_url": "s.svg",
+            "ExtendInfo": {
+              "测量范围": "5,000 英尺(约 1.5 公里)",
+              "工作频率": "C波段(IEEE命名方式)或G波段(北约命名方式)",
+              "组件": "两个收发单元,两根天线,一个信号分配盒,一个雷达高度计指示器,以及必要的控制装置",
+              "天线安装位置": "机头的雷达罩内",
+              "收发单元安装位置": "前部的电子设备舱中",
+              "发射器功率(极低空飞行)": "2瓦特",
+              "功能": "提供精确的绝对高度、高度变化率以及最低穿透高度数据",
+              "显示位置": "左侧主仪表板的右上角",
+              "数据传输": "高度变化率传输至地形跟随雷达系统,最低穿透高度信息传输至集成飞行仪表系统",
+              "数据来源": "radartutorial/karte044_ANAPN167"
+            }
+          }
+        ]
+      },
+      {
+        "name": "F111AAardvark",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "a12c80942f41b1da5dbc2e876ffcdf54",
+            "Name": "F111AAardvark",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "F111AAardvark",
+              "搭载设备": "ANAPN167雷达系统",
+              "数据来源": "radartutorial/karte044_ANAPN167"
+            }
+          }
+        ]
+      },
+      {
+        "name": "General Dynamics",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "5533009943314fd63e32dc4c07c7cd3b",
+            "Name": "General Dynamics",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "F111AAardvark战斗机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte044_ANAPN167"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "1f50772f9d4c87beb353906cc89e99e0",
+            "Name": "Christian Wolff",
+            "FullName": "Christian Wolff",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "职业": "作者",
+              "数据来源": "radartutorial/karte044_ANAPN167"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANAPN167",
+        "predicate": "使用",
+        "object": "F111AAardvark"
+      },
+      {
+        "subject": "General Dynamics",
+        "predicate": "制造",
+        "object": "F111AAardvark"
+      },
+      {
+        "subject": "Christian Wolff",
+        "predicate": "作者",
+        "object": "ANAPN167雷达教程"
+      }
+    ]
+  }
+}

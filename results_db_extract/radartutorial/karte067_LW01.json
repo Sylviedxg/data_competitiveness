@@ -1,0 +1,152 @@
+{
+  "dealStatus": 1,
+  "task_id": "9f7c18b4-22ed-4006-88a2-9bebe6bea392",
+  "text_id": "karte067_LW01",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "LW01雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "336276b0cae4ffc7571f6fe8e5b20665",
+            "Name": "LW01雷达",
+            "Model": "LW01",
+            "Alias": "",
+            "Category": "空中预警雷达",
+            "Role": "",
+            "Manufacturer": "Hollandse Signaalapparaten BV(SIGNAAL)",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "12201350 MHz(L波段)",
+            "Range": "140海里(约260公里)",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "500米",
+            "AzimuthAccuracy": "",
+            "PeakPower": "600 kW",
+            "AveragePower": "2 kW",
+            "RPM": "0.8转/分钟",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "picimg11506701.jpg",
+            "ExtendInfo": {
+              "描述": "LW01雷达属于荷兰空中预警雷达系列,专为大型舰船设计,工作在L波段。其抛物面反射器的尺寸为:宽11米高4.88米,重量约为1.45公吨;天线背面装有两个用于调节风向的装置。该雷达的发射器采用了5J26型磁控管。",
+              "研发时间": "1949年至1952年",
+              "制造商内部编号": "SGR11406",
+              "数据来源": "radartutorial/karte067_LW01"
+            }
+          }
+        ]
+      },
+      {
+        "name": "De Zeven Provincin号军舰",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "3523222615f93e7bfc1fc6699b556fd0",
+            "Name": "De Zeven Provincin号军舰",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "logossignaal.png",
+            "ExtendInfo": {
+              "描述": "LW01雷达设备在De Zeven Provincin号军舰上的安装情况",
+              "数据来源": "radartutorial/karte067_LW01"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Hollandse Signaalapparaten BV(SIGNAAL)",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a0fdf9a5e72db4e31faa60ab83250479",
+            "Name": "Hollandse Signaalapparaten BV(SIGNAAL)",
+            "Country": "荷兰",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Hollandse Signaalapparaten BV(SIGNAAL)",
+              "数据来源": "radartutorial/karte067_LW01"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "67aabfb2aa29acc7c4afe51e0aececf7",
+            "Name": "Christian Wolff",
+            "FullName": "Christian Wolff",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "作者",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte067_LW01"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "LW01雷达",
+        "predicate": "驻扎",
+        "object": "De Zeven Provincin号军舰"
+      },
+      {
+        "subject": "LW01雷达",
+        "predicate": "制造",
+        "object": "Hollandse Signaalapparaten BV(SIGNAAL)"
+      },
+      {
+        "subject": "Christian Wolff",
+        "predicate": "撰写",
+        "object": "LW01雷达教程"
+      }
+    ]
+  }
+}

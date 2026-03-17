@@ -1,0 +1,153 @@
+{
+  "dealStatus": 1,
+  "task_id": "b2b73a72-5f73-42e6-950f-4d6e49cc4c6a",
+  "text_id": "Barrage_jamming_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "卡西诺顿电子设备",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "17451107cb27905ba590737c4a0d698f",
+            "Name": "卡西诺顿电子设备",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/Barrage_jamming_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "齐射式干扰",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "718c12dbf3e7dad78d4e32956c2614fc",
+            "Name": "齐射式干扰",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/Barrage_jamming_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "卡西诺顿电子管",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "0525fb224e47ba3b016da7edcf5b2674",
+            "Name": "卡西诺顿电子管",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/Barrage_jamming_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "光电倍增管",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "95c68ee0c63d9f42da63f91fd4276858",
+            "Name": "光电倍增管",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/Barrage_jamming_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "RX12874雷达系统",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "baa316987b9cf8464c2fb720e627882a",
+            "Name": "RX12874雷达系统",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/Barrage_jamming_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "卡西诺顿电子设备",
+        "predicate": "使用",
+        "object": "卡西诺顿电子管"
+      },
+      {
+        "subject": "齐射式干扰",
+        "predicate": "使用",
+        "object": "卡西诺顿电子设备"
+      },
+      {
+        "subject": "齐射式干扰",
+        "predicate": "干扰",
+        "object": "雷达系统"
+      },
+      {
+        "subject": "RX12874雷达系统",
+        "predicate": "追踪",
+        "object": "携带干扰设备的飞机"
+      }
+    ]
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "dealStatus": 1,
+  "task_id": "e1ca93ca-2a7a-4613-89d8-4fe428296895",
+  "text_id": "karte044_Dog_House",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Dunay3雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "227c88d1b07b68614d4203ba884e5739",
+            "Name": "Dunay3雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "Christian Wolff",
+            "Comments": "本文遵循 GNU 自由文档许可证以及知识共享署名-相同方式共享 3.0 未本地化版本许可协议进行发布",
+            "Country": "",
+            "Frequency": "UHF频段(IEEE标准)或C频段(北约命名)",
+            "Range": "1350海里(约2500公里)",
+            "Altitude": "",
+            "Diameter": "200米",
+            "Azimuth": "覆盖南北两个方向",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "3 MW",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "接收天线于1988年5月8日被烧毁",
+            "image_url": "picimg0104402s.jpg",
+            "ExtendInfo": {
+              "频率": "388,429 MHz(UHF频段)",
+              "探测范围": "1350海里(约2500公里)",
+              "地理位置": "库宾卡(Kubinka),距离莫斯科以西约60公里",
+              "发射机天线尺寸": "长度为200米高度为30米的相控阵天线",
+              "接收机位置": "安装在一个面积为100100米的建筑物内",
+              "所属系统": "A-35反导系统的指挥与控制系统",
+              "升级版本": "Dunay3M",
+              "服役时间": "1978年大规模现代化改造后正式投入服役",
+              "数据来源": "radartutorial/karte044_Dog_House"
+            }
+          }
+        ]
+      },
+      {
+        "name": "A-35M反导系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "9a36944275e0a0e5b68f95c688566677",
+            "Name": "A-35M反导系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "组成部分": "Dunay3M雷达",
+              "升级版本": "A-35M",
+              "数据来源": "radartutorial/karte044_Dog_House"
+            }
+          }
+        ]
+      },
+      {
+        "name": "前苏联",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "562eb0bb2bef830f48adce507696cdc8",
+            "Name": "前苏联",
+            "Code": "SU",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte044_Dog_House"
+            }
+          }
+        ]
+      },
+      {
+        "name": "库宾卡",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "c3d585bae51bab6eee13a22cbbd62546",
+            "Name": "库宾卡",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "库宾卡(Kubinka),距离莫斯科以西约60公里",
+              "数据来源": "radartutorial/karte044_Dog_House"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Dunay3雷达",
+        "predicate": "位于",
+        "object": "库宾卡"
+      },
+      {
+        "subject": "Dunay3雷达",
+        "predicate": "隶属",
+        "object": "A-35反导系统的指挥与控制系统"
+      },
+      {
+        "subject": "Dunay3雷达",
+        "predicate": "升级为",
+        "object": "Dunay3M雷达"
+      },
+      {
+        "subject": "Dunay3M雷达",
+        "predicate": "隶属",
+        "object": "A-35M反导系统"
+      },
+      {
+        "subject": "Dunay3雷达",
+        "predicate": "制造",
+        "object": "Christian Wolff"
+      }
+    ]
+  }
+}

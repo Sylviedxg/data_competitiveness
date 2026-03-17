@@ -1,0 +1,189 @@
+{
+  "dealStatus": 1,
+  "task_id": "35077821-6451-4240-8fb2-b8fc1d7130c6",
+  "text_id": "karte077_ANSPN10",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANSPN10",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "45ca387b0b2728e4dd9b97be32d079dd",
+            "Name": "ANSPN10",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "贝尔公司",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "33.14 GHz(Ka波段)",
+            "Range": "4海里(约7.5公里)",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "picimg11807701s.jpg",
+            "ExtendInfo": {
+              "探测范围": "4海里(约7.5公里)",
+              "波束宽度": "0.57",
+              "使用场景": "美国军用航空母舰",
+              "操作模式": "全自动、半自动、手动着陆辅助模式",
+              "升级版本": "ANSPN42",
+              "升级时间": "1966年",
+              "系统稳定性": "较差（最初版本）",
+              "升级后版本": "ANSPN46",
+              "探测范围升级后": "大约翻了一倍",
+              "天线类型": "抛物面天线",
+              "设备数量": "两套独立的雷达设备",
+              "检测能力": "理论上每分钟两次着陆",
+              "技术改进": "引入半导体技术和数字化技术",
+              "雷达反射截面积(RCS)增强方式": "飞机前部安装可伸缩的角反射器",
+              "数据来源": "radartutorial/karte077_ANSPN10"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ANSPN42",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "9734ad6238938897f2fc5a426129af30",
+            "Name": "ANSPN42",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "贝尔公司",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "升级自": "ANSPN10",
+              "使用原有部件": "雷达头和天线",
+              "数据来源": "radartutorial/karte077_ANSPN10"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ANSPN46",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "340e728fb692af80749fe046f1771172",
+            "Name": "ANSPN46",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "探测范围": "大约翻了一倍",
+              "工作原理": "与ANSPN10相同",
+              "升级自": "ANSPN42",
+              "数据来源": "radartutorial/karte077_ANSPN10"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "e2095d33bc6b7213d86d547a91c0259e",
+            "Name": "Christian Wolff",
+            "FullName": "Christian Wolff",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "职业": "作者",
+              "数据来源": "radartutorial/karte077_ANSPN10"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANSPN10",
+        "predicate": "升级为",
+        "object": "ANSPN42"
+      },
+      {
+        "subject": "ANSPN42",
+        "predicate": "升级为",
+        "object": "ANSPN46"
+      },
+      {
+        "subject": "ANSPN10",
+        "predicate": "使用",
+        "object": "抛物面天线"
+      },
+      {
+        "subject": "ANSPN10",
+        "predicate": "驻扎",
+        "object": "美国军用航空母舰"
+      },
+      {
+        "subject": "Christian Wolff",
+        "predicate": "撰写",
+        "object": "ANSPN10雷达简介"
+      }
+    ]
+  }
+}

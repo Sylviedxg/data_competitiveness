@@ -1,0 +1,110 @@
+{
+  "dealStatus": 1,
+  "task_id": "b1201e39-0ece-4a61-81db-e8ec67f1d5a8",
+  "text_id": "rattlrs",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "RATTLRS",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "4e940a4c52fecc738385dba2c54824e5",
+            "Name": "RATTLRS",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "洛克希德马丁公司",
+            "length": "",
+            "weight": "",
+            "image_url": "RATTLRS的模型由KastonSkyshadow提供",
+            "ExtendInfo": {
+              "典型载荷": "具有高穿透能力的弹头",
+              "动力来源": "Allison YJ102R涡轮喷气发动机",
+              "加速性能": "能够在亚音速状态下以0.25g的加速度加速至至少3马赫的速度",
+              "持续飞行速度": "3马赫的速度下持续飞行至少5分钟",
+              "计划首次飞行测试时间": "2007年底",
+              "性能目标": "达到4马赫的速度0.5g的加速度以及15分钟的巡航时间(相应射程约为1000公里)",
+              "数据来源": "designation-systems_20251217/rattlrs"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Allison YJ102R涡轮喷气发动机",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "3f316211bc4f3a5fdc08488bfc5aff14",
+            "Name": "Allison YJ102R涡轮喷气发动机",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "更轻",
+            "image_url": "",
+            "ExtendInfo": {
+              "性能范围": "与20世纪60年代用于SR-71侦察机的J58发动机相当",
+              "体积": "更小",
+              "燃油消耗": "更低",
+              "加速能力": "无需使用加力燃烧室即可将导弹加速至3马赫",
+              "数据来源": "designation-systems_20251217/rattlrs"
+            }
+          }
+        ]
+      },
+      {
+        "name": "洛克希德马丁公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "0d1d3005ab6a4717eff9d52256631e76",
+            "Name": "洛克希德马丁公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "导弹系统设计制造及飞行测试",
+            "KeyProducts": "RATTLRS导弹系统",
+            "MajorCustomers": "美国海军研究办公室(ONR)",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/rattlrs"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "洛克希德马丁公司",
+        "predicate": "制造",
+        "object": "RATTLRS"
+      },
+      {
+        "subject": "洛克希德马丁公司",
+        "predicate": "设计",
+        "object": "RATTLRS"
+      },
+      {
+        "subject": "洛克希德马丁公司",
+        "predicate": "测试",
+        "object": "RATTLRS"
+      },
+      {
+        "subject": "美国海军研究办公室",
+        "predicate": "牵头",
+        "object": "RATTLRS项目"
+      },
+      {
+        "subject": "Allison YJ102R涡轮喷气发动机",
+        "predicate": "使用",
+        "object": "RATTLRS"
+      }
+    ]
+  }
+}

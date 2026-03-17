@@ -1,0 +1,202 @@
+{
+  "dealStatus": 1,
+  "task_id": "34b4239b-fa36-47df-a416-c5e4e6527dcb",
+  "text_id": "man-ac-jsf-010606",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "联合攻击战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "974767358a0151b8529b4aa33f65fd1e",
+            "Name": "联合攻击战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/man-ac-jsf-010606"
+            }
+          }
+        ]
+      },
+      {
+        "name": "普拉特惠特尼公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "78b8dc80c55ec47db92029331a475a51",
+            "Name": "普拉特惠特尼公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "军用发动机",
+            "KeyProducts": "JSF119发动机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/man-ac-jsf-010606"
+            }
+          }
+        ]
+      },
+      {
+        "name": "通用电气航空发动机公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "40620c741e2e27c3094c7f7b8f30018c",
+            "Name": "通用电气航空发动机公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "军用发动机",
+            "KeyProducts": "JSF F120发动机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/man-ac-jsf-010606"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波音公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e3f0d01aa35e2ba095a6176633a2e70a",
+            "Name": "波音公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "航空器制造",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/man-ac-jsf-010606"
+            }
+          }
+        ]
+      },
+      {
+        "name": "洛克希德马丁公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a3cb2e2950b5f735c2e1bc3b0cfdcafe",
+            "Name": "洛克希德马丁公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "航空器制造",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/man-ac-jsf-010606"
+            }
+          }
+        ]
+      },
+      {
+        "name": "JSF119发动机",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "c235b4f8a9115b179cc68140451e0166",
+            "Name": "JSF119发动机",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "普拉特惠特尼公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/man-ac-jsf-010606"
+            }
+          }
+        ]
+      },
+      {
+        "name": "JSF F120发动机",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "9ee9aa52f55b40df0aea6c67377245af",
+            "Name": "JSF F120发动机",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "通用电气航空发动机公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/man-ac-jsf-010606"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "普拉特惠特尼公司",
+        "predicate": "制造",
+        "object": "JSF119发动机"
+      },
+      {
+        "subject": "通用电气航空发动机公司",
+        "predicate": "制造",
+        "object": "JSF F120发动机"
+      },
+      {
+        "subject": "波音公司",
+        "predicate": "使用",
+        "object": "JSF119发动机"
+      },
+      {
+        "subject": "洛克希德马丁公司",
+        "predicate": "使用",
+        "object": "JSF119发动机"
+      },
+      {
+        "subject": "美国国防部",
+        "predicate": "签署",
+        "object": "联合攻击战斗机协议"
+      },
+      {
+        "subject": "普拉特惠特尼公司",
+        "predicate": "签署",
+        "object": "联合攻击战斗机协议"
+      },
+      {
+        "subject": "通用电气航空发动机公司",
+        "predicate": "签署",
+        "object": "联合攻击战斗机协议"
+      },
+      {
+        "subject": "JSF项目办公室",
+        "predicate": "管理",
+        "object": "联合攻击战斗机项目"
+      }
+    ]
+  },
+  "error_msg": ""
+}

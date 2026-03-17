@@ -1,0 +1,118 @@
+{
+  "dealStatus": 1,
+  "task_id": "d150aad7-c37c-44ae-9a85-a33abf70b1c8",
+  "text_id": "UC_12_Huron_Logistics_Aircraft",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "UC12 Huron",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "1fc8bb33f6f9d55923c71fdd85d75355",
+            "Name": "UC12 Huron",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型/型号/系列": "UC12FMWRC12M",
+              "主要用途": "轻型客运及货运运输",
+              "制造商": "泰雷特朗航空(Textron Aviation)",
+              "服役时间": "UC12F:1986年, UC12M:1987年, UC12W:2010年",
+              "动力系统": "UC12FM:配备两台 PT6A42 涡轮螺旋桨发动机(每台输出850轴马力), UC12W:配备两台 Pratt Whitney PT6A60A 涡轮螺旋桨发动机",
+              "尺寸": "长度:43英尺10英寸(13.3米), 高度:15英尺(4.57米)",
+              "重量": "UC12FM:最大起飞重量为12,500磅, UC12W:最大起飞重量为16,500磅",
+              "机组人员": "两名",
+              "数据来源": "weapon_equipment_nacy_20251210/UC_12_Huron_Logistics_Aircraft"
+            }
+          }
+        ]
+      },
+      {
+        "name": "泰雷特朗航空",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "06e544887609e7ab402a75fcdf94de28",
+            "Name": "泰雷特朗航空",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "航空器制造",
+            "KeyProducts": "UC12 Huron",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "泰雷特朗航空(Textron Aviation)",
+              "数据来源": "weapon_equipment_nacy_20251210/UC_12_Huron_Logistics_Aircraft"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "38cda3f34563a3f658e321295ef029f1",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_equipment_nacy_20251210/UC_12_Huron_Logistics_Aircraft"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军陆战队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "46757ade2395dcb8bb0d0ab12989209f",
+            "Name": "美国海军陆战队",
+            "ServiceBranch": "海军陆战队",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_equipment_nacy_20251210/UC_12_Huron_Logistics_Aircraft"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "UC12 Huron",
+        "predicate": "隶属",
+        "object": "美国海军"
+      },
+      {
+        "subject": "UC12 Huron",
+        "predicate": "隶属",
+        "object": "美国海军陆战队"
+      },
+      {
+        "subject": "UC12 Huron",
+        "predicate": "制造",
+        "object": "泰雷特朗航空"
+      }
+    ]
+  }
+}

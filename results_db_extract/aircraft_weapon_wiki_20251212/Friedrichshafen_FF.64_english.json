@@ -1,0 +1,137 @@
+{
+  "dealStatus": 1,
+  "task_id": "5d5e0e68-d4d3-4b03-afff-5c610825f350",
+  "text_id": "Friedrichshafen_FF.64_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "FF.64",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "2ce3d06c0877d55ce4528b97f78fe2ab",
+            "Name": "FF.64",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "双座舰载巡逻浮筒飞机",
+              "制造商": "Flugzeugbau Friedrichshafen",
+              "生产数量": "至少1架",
+              "首飞时间": "1918年5月5日",
+              "用途": "德国帝国海军(Kaiserliche Marine)的海上巡逻机",
+              "设计特点": "配备可折叠的机翼,便于在舰船上使用",
+              "动力系统": "1台梅赛德斯D.IIIa型六缸水冷活塞发动机(170马力/125千瓦)",
+              "武器装备": "后部驾驶舱配备7.92毫米Parabellum MG14机枪",
+              "机翼结构": "三段式双翼结构,可向后折叠并平行于机身存放",
+              "其他特点": "浮筒设计便于装卸",
+              "备注": "据照片证据显示,Friedrichshafen公司在同一架飞机上测试了至少三种不同的尾部结构设计方案。1918年12月,协约国视察德国海基时在Warnemunde基地发现了一架FF.64;其最终命运不明(可能已被报废)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Friedrichshafen_FF.64_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Flugzeugbau Friedrichshafen",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "6d1a9bce7a7cb7e8023c7ff9bb700bd8",
+            "Name": "Flugzeugbau Friedrichshafen",
+            "Country": "德国",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "FF.64",
+            "MajorCustomers": "德国帝国海军(Kaiserliche Marine)",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Friedrichshafen_FF.64_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国帝国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "44a5b40fec680eef16b91229a5050a70",
+            "Name": "德国帝国海军",
+            "ServiceBranch": "海军",
+            "Country": "德国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Friedrichshafen_FF.64_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Warnemunde基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "bf0e88104d19ca95898ca59148bdd20b",
+            "Name": "Warnemunde基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "德国",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Friedrichshafen_FF.64_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "FF.64",
+        "predicate": "制造",
+        "object": "Flugzeugbau Friedrichshafen"
+      },
+      {
+        "subject": "FF.64",
+        "predicate": "驻扎",
+        "object": "德国帝国海军"
+      },
+      {
+        "subject": "FF.64",
+        "predicate": "位于",
+        "object": "Warnemunde基地"
+      }
+    ]
+  }
+}

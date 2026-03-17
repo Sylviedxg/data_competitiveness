@@ -1,0 +1,126 @@
+{
+  "dealStatus": 1,
+  "task_id": "ab19efd3-7ef5-41ec-942c-f5eef55bfe5f",
+  "text_id": "XC2200_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "NORTHBENZ Tiema XC2200",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "848e0369d3c736c82f79472adbf6f67f",
+            "Name": "NORTHBENZ Tiema XC2200",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "中国",
+            "manufacturer": "NorthBenz Truck Corporation",
+            "length": "9,422厘米",
+            "weight": "7.5吨",
+            "image_url": "",
+            "ExtendInfo": {
+              "驱动形式": "6x6",
+              "最大行驶重量(平坦路面)": "20,000公斤",
+              "最大行驶重量(越野地形)": "19,000公斤",
+              "空载重量": "11,000公斤",
+              "最大载货重量(平坦路面)": "9,000公斤",
+              "最大载荷重量(越野地形)": "8,000公斤",
+              "宽度": "2,500厘米",
+              "高度": "3,200厘米",
+              "轴距": "4,100毫米",
+              "最高时速": "85公里/小时",
+              "发动机": "BF8L413FG风冷柴油发动机(功率188千瓦,转速1200转/分钟)",
+              "变速器": "ZF5S111GPA(9个前进挡1个倒挡)",
+              "轮胎规格": "14.00 20英寸",
+              "座位数": "1 2(驾驶员乘客)",
+              "衍生型号": "WZ551型装甲车",
+              "使用单位": "中国人民解放军(PLA)",
+              "生产开始时间": "20世纪80年代",
+              "研发开始时间": "20世纪70年代",
+              "出口国家": "巴基斯坦,泰国,印度尼西亚,斯里兰卡",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/XC2200_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "NorthBenz Truck Corporation",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "2d2fb6cb4cd9daf2f7a951ab22f32c8f",
+            "Name": "NorthBenz Truck Corporation",
+            "Country": "中国",
+            "FoundedYear": "",
+            "BusinessScope": "军用车辆制造",
+            "KeyProducts": "NORTHBENZ Tiema XC2200",
+            "MajorCustomers": "中国人民解放军(PLA)",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/XC2200_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "中国人民解放军(PLA)",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "e45b1261a51df3bb87149a93fa5763ae",
+            "Name": "中国人民解放军(PLA)",
+            "ServiceBranch": "",
+            "Country": "中国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/XC2200_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "WZ551型装甲车",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "ef09188f41886f8320a68cd0cc081540",
+            "Name": "WZ551型装甲车",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "中国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "底盘": "NORTHBENZ Tiema XC2200",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/XC2200_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "NORTHBENZ Tiema XC2200",
+        "predicate": "制造",
+        "object": "NorthBenz Truck Corporation"
+      },
+      {
+        "subject": "NORTHBENZ Tiema XC2200",
+        "predicate": "使用",
+        "object": "中国人民解放军(PLA)"
+      },
+      {
+        "subject": "WZ551型装甲车",
+        "predicate": "基于",
+        "object": "NORTHBENZ Tiema XC2200"
+      }
+    ]
+  }
+}

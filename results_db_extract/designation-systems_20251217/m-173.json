@@ -1,0 +1,149 @@
+{
+  "dealStatus": 1,
+  "task_id": "fc2a142b-8aca-4363-951f-15945c547353",
+  "text_id": "m-173",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Alliant Techsystems",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "c57e21fb59a8b5a7abc251eb94eecfc1",
+            "Name": "Alliant Techsystems",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "导弹及相关武器系统研发",
+            "KeyProducts": "GQM173A靶弹",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-173"
+            }
+          }
+        ]
+      },
+      {
+        "name": "GQM173A",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "ab4583fcf934b49f9674cd48db56d8c0",
+            "Name": "GQM173A",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "Alliant Techsystems",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "设计目标": "模拟俄罗斯3M54E反舰导弹性能",
+              "末端攻击速度": "2.8马赫",
+              "飞行方式": "亚音速巡航导弹主体 + 超音速末端攻击装置",
+              "测试时间": "2011年首次飞行测试",
+              "项目状态": "项目终止",
+              "数据来源": "designation-systems_20251217/m-173"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Composites Engineering Inc.",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "5d8f0850688f1e54bb775deff7fc9e93",
+            "Name": "Composites Engineering Inc.",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "导弹末端攻击装置制造",
+            "KeyProducts": "GQM173A末端攻击装置",
+            "MajorCustomers": "Alliant Techsystems",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-173"
+            }
+          }
+        ]
+      },
+      {
+        "name": "GQM173B",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "230a2082b6b21f52e6c356f2c981f3d0",
+            "Name": "GQM173B",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "设计特点": "由火箭发射的超音速末端攻击装置",
+              "项目状态": "未实施，项目终止",
+              "数据来源": "designation-systems_20251217/m-173"
+            }
+          }
+        ]
+      },
+      {
+        "name": "3M54E",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "6fe29f4c630d703aaa2e8594a376b54f",
+            "Name": "3M54E",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "别名": "SSN27 Sizzler",
+              "性能特点": "亚音速巡航导弹，末端攻击阶段超音速飞行",
+              "数据来源": "designation-systems_20251217/m-173"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Alliant Techsystems",
+        "predicate": "制造",
+        "object": "GQM173A"
+      },
+      {
+        "subject": "Composites Engineering Inc.",
+        "predicate": "制造",
+        "object": "GQM173A"
+      },
+      {
+        "subject": "GQM173A",
+        "predicate": "设计目标",
+        "object": "3M54E"
+      },
+      {
+        "subject": "美国海军",
+        "predicate": "启动",
+        "object": "MSST项目"
+      },
+      {
+        "subject": "美国海军",
+        "predicate": "终止",
+        "object": "MSST项目"
+      }
+    ]
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "dealStatus": 1,
+  "task_id": "a770128b-536f-43ae-a564-01288adb3322",
+  "text_id": "karte077_RTN10X",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "RTN10X Orion",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "fe0c7b4f4e5dc5fd873b6b9e00eeadea",
+            "Name": "RTN10X Orion",
+            "Model": "",
+            "Alias": "MMSPG70",
+            "Category": "跟踪与火控雷达",
+            "Role": "",
+            "Manufacturer": "Selenia Rom",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "logosselenia2.png",
+            "ExtendInfo": {
+              "工作频率": "I波段",
+              "探测距离": "最大40公里",
+              "在英国皇家海军中的名称": "Type 912",
+              "天线结构": "栅格状抛物面反射器结构",
+              "波束类型": "圆锥扫描型窄波束雷达",
+              "馈电系统": "三端口馈电系统",
+              "磁控管": "具有快速调谐功能的磁控管",
+              "适用平台": "从快速攻击艇到大型军舰等各种类型的船舶",
+              "工作模式": "脉冲模式、连续波模式",
+              "脉冲模式用途": "目标搜索",
+              "连续波模式用途": "为目标提供照明(即帮助半主动制导导弹进行定位)",
+              "作者": "Christian Wolff",
+              "数据来源": "radartutorial/karte077_RTN10X"
+            }
+          }
+        ]
+      },
+      {
+        "name": "RTN12X Sirio",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "96dfba9e57c04dd264ce33db6459aac2",
+            "Name": "RTN12X Sirio",
+            "Model": "",
+            "Alias": "MMSPG73",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "RTN10X的简化版本,专为半主动制导导弹设计,仅用于为目标提供照明信号",
+              "天线": "使用与RTN10X相同的天线",
+              "附件": "去除了摄像头及相关附件",
+              "数据来源": "radartutorial/karte077_RTN10X"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "RTN10X Orion",
+        "predicate": "使用",
+        "object": "火控系统"
+      },
+      {
+        "subject": "RTN10X Orion",
+        "predicate": "驻扎",
+        "object": "英国皇家海军"
+      },
+      {
+        "subject": "RTN12X Sirio",
+        "predicate": "使用",
+        "object": "RTN10X的天线"
+      }
+    ]
+  }
+}

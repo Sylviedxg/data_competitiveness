@@ -1,0 +1,111 @@
+{
+  "dealStatus": 1,
+  "task_id": "cb2b51dc-1c5e-4a44-8097-0eb22be2f617",
+  "text_id": "Canadair_CL-227_Sentinel_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "CL227 Sentinel",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "51c90e9f36813f07e34533a7394bd228",
+            "Name": "CL227 Sentinel",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "无人侦察直升机",
+              "国籍": "加拿大",
+              "制造商": "Canadair",
+              "生产数量": "1架",
+              "首飞时间": "1978年8月25日",
+              "特点": "遥控式无人机(UAV),外形类似飞行的花生(Flying Peanut),升力由同轴旋翼提供,废气向上排放以降低红外信号强度,叶片外壳及起落架采用复合材料,主体结构由铝制成",
+              "数据来源": "aircraft_weapon_wiki_20251212/Canadair_CL-227_Sentinel_english",
+              "机组人员": "无",
+              "最大起飞重量": "190公斤(419磅)",
+              "燃油容量": "54公斤(119磅)",
+              "动力系统": "1台Williams International公司的WTS3416涡轮轴发动机(功率:50.0马力/37.3千瓦)",
+              "主旋翼面积": "6.16平方米(66.3平方英尺)",
+              "最大飞行速度": "130公里/小时(81英里/小时)",
+              "爬升率": "在海拔1,500米处为每分钟591英尺(3.00米/秒)",
+              "替代机型": "CL327",
+              "开发背景": "CL327是CL227的升级版本,由Bombardier Aerospace公司开发(该公司于1996年收购了原制造商Canadair的资产)"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Canadair",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e87754e5faec8f5ad7ede1684f860271",
+            "Name": "Canadair",
+            "Country": "加拿大",
+            "FoundedYear": "",
+            "BusinessScope": "制造飞机",
+            "KeyProducts": "CL227 Sentinel",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Canadair_CL-227_Sentinel_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Bombardier Aerospace",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "60b2b82eb02c7b137670b709eef52981",
+            "Name": "Bombardier Aerospace",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "开发升级版无人机",
+            "KeyProducts": "CL327",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Canadair_CL-227_Sentinel_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "CL227 Sentinel",
+        "predicate": "制造",
+        "object": "Canadair"
+      },
+      {
+        "subject": "CL327",
+        "predicate": "制造",
+        "object": "Bombardier Aerospace"
+      },
+      {
+        "subject": "Bombardier Aerospace",
+        "predicate": "收购",
+        "object": "Canadair"
+      }
+    ]
+  }
+}

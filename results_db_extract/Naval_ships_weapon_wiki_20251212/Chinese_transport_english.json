@@ -1,0 +1,216 @@
+{
+  "dealStatus": 1,
+  "task_id": "5c162d11-7e3b-4100-80eb-0e7b86a6f771",
+  "text_id": "Chinese_transport_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "伏波号",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "8019554aa6dd4654de05c4e06c376f78",
+            "Name": "伏波号",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "200英尺(61.0米)",
+            "width": "32.8英尺(10.0米)",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "建造单位": "福州造船厂",
+              "下水时间": "1870年12月22日",
+              "类型": "武装木制运输舰",
+              "排水量": "1,258长吨(1,278吨)",
+              "吃水深度": "11.5英尺(3.5米)",
+              "推进系统": "单轴复合膨胀式蒸汽机",
+              "航速": "11节(20公里/小时;13英里/小时)",
+              "船员编制": "100人",
+              "武器装备": "1门16厘米口径火炮,4门40磅口径火炮",
+              "服役时间": "甲午战争期间",
+              "隶属": "张佩伦指挥的福建舰队",
+              "参与战役": "福州海战",
+              "后续用途": "被改装为接收新舰员的军用船体,后转战台湾等地",
+              "再次改装时间": "1890年",
+              "再次改装用途": "运输舰,用于运送船员",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Chinese_transport_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "福州造船厂",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "0ad635c5f1d4374e6c9b41e46eb25bad",
+            "Name": "福州造船厂",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "建造舰船": "伏波号",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Chinese_transport_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "张佩伦",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "07c2eec1bf0a46e4f881585de767a6c5",
+            "Name": "张佩伦",
+            "FullName": "",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "所属部队": "福建舰队",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Chinese_transport_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "福建舰队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "ba69871221be5bdc08f9132f4badc06f",
+            "Name": "福建舰队",
+            "ServiceBranch": "海军",
+            "Country": "中国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Chinese_transport_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "福州海战",
+        "type": "事件",
+        "attributes": [
+          {
+            "ID": "b65b72d4ca33bd228b57a8783140f3a1",
+            "Name": "福州海战",
+            "event_name": "",
+            "event_type": "",
+            "occurrence_time": "1884年8月23日",
+            "location": "",
+            "initiator": "",
+            "participant": "",
+            "ExtendInfo": {
+              "参与方": "中国舰队,法国远东舰队",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Chinese_transport_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "沈葆祯",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "0fd6b70c11e3ea99d25d111183fc9dbc",
+            "Name": "沈葆祯",
+            "FullName": "",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "职务": "监督造船工作",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Chinese_transport_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "伏波号",
+        "predicate": "制造",
+        "object": "福州造船厂"
+      },
+      {
+        "subject": "伏波号",
+        "predicate": "隶属",
+        "object": "福建舰队"
+      },
+      {
+        "subject": "伏波号",
+        "predicate": "参与",
+        "object": "福州海战"
+      },
+      {
+        "subject": "伏波号",
+        "predicate": "改装",
+        "object": "接收新舰员的军用船体"
+      },
+      {
+        "subject": "伏波号",
+        "predicate": "再次改装为",
+        "object": "运输舰"
+      },
+      {
+        "subject": "福州造船厂",
+        "predicate": "制造",
+        "object": "伏波号"
+      },
+      {
+        "subject": "张佩伦",
+        "predicate": "指挥",
+        "object": "福建舰队"
+      },
+      {
+        "subject": "沈葆祯",
+        "predicate": "监督",
+        "object": "伏波号的建造"
+      }
+    ]
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "dealStatus": 1,
+  "task_id": "65bfa02b-5721-4495-bdd7-5aad15496145",
+  "text_id": "Rononia_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Rononia",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "f1e7e6e17ca05c511d40b464dbc28777",
+            "Name": "Rononia",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "117.1英尺(35.7米)",
+            "width": "21.5英尺(6.6米)",
+            "height": "",
+            "gross_tonnage": "213吨",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "Kottingham Trawling Co Ltd",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "建造商": "Cook, Welton Gemmell Ltd",
+              "船体编号": "271",
+              "下水时间": "1913年4月24日",
+              "服役时间": "1913-1942年",
+              "净吨位": "89吨",
+              "吃水深度": "12.1英尺(3.7米)",
+              "动力系统": "由C.D. Holmes有限公司制造的430马力(320千瓦)三缸发动机;锅炉同样由该公司提供",
+              "用途": "蒸汽拖网渔船",
+              "结局": "1942年3月6日被德国潜艇U701击沉",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Rononia_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Kottingham Trawling Co Ltd",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "85652665492407ef02f0a1c9a1939fb9",
+            "Name": "Kottingham Trawling Co Ltd",
+            "Country": "英国",
+            "FoundedYear": "",
+            "BusinessScope": "渔业",
+            "KeyProducts": "Rononia",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Rononia_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Cook, Welton Gemmell Ltd",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "be6c9df1970dc8a0b7ed95901417a3e5",
+            "Name": "Cook, Welton Gemmell Ltd",
+            "Country": "英国",
+            "FoundedYear": "",
+            "BusinessScope": "船舶建造",
+            "KeyProducts": "Rononia",
+            "MajorCustomers": "Pelham Steam Fishing Co Ltd",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Rononia_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "C.D. Holmes有限公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "759a3c5d9306b9fe537f2cba28763051",
+            "Name": "C.D. Holmes有限公司",
+            "Country": "英国",
+            "FoundedYear": "",
+            "BusinessScope": "船舶动力系统制造",
+            "KeyProducts": "430马力(320千瓦)三缸发动机",
+            "MajorCustomers": "Rononia",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Rononia_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国潜艇U701",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "21ebcb2666b15878b8584083187a292e",
+            "Name": "德国潜艇U701",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "德国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "用途": "鱼雷攻击",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Rononia_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Rononia",
+        "predicate": "制造",
+        "object": "Cook, Welton Gemmell Ltd"
+      },
+      {
+        "subject": "Rononia",
+        "predicate": "制造",
+        "object": "C.D. Holmes有限公司"
+      },
+      {
+        "subject": "Rononia",
+        "predicate": "所有者",
+        "object": "Kottingham Trawling Co Ltd"
+      },
+      {
+        "subject": "德国潜艇U701",
+        "predicate": "打击",
+        "object": "Rononia"
+      }
+    ]
+  }
+}

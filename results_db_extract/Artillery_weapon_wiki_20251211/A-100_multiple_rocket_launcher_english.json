@@ -1,0 +1,85 @@
+{
+  "dealStatus": 1,
+  "task_id": "f5b09e49-371d-4f5e-a60f-5a043099d204",
+  "text_id": "A-100_multiple_rocket_launcher_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "A100多管火箭发射系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "eebd7cca15d8062b931be5acf40fefb3",
+            "Name": "A100多管火箭发射系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "中国",
+            "manufacturer": "",
+            "length": "9米",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "服役时间": "自2000年起投入使用至今",
+              "质量": "45吨",
+              "数据来源": "Artillery_weapon_wiki_20251211/A-100_multiple_rocket_launcher_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "中国航天科技集团公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "df11470abb5d80f8ddac53b506a634ba",
+            "Name": "中国航天科技集团公司",
+            "Country": "中国",
+            "FoundedYear": "",
+            "BusinessScope": "航天科技相关业务",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Artillery_weapon_wiki_20251211/A-100_multiple_rocket_launcher_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "中国运载火箭技术研究院",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "edd9d2fa76d4a8a19c60a0f59dce6750",
+            "Name": "中国运载火箭技术研究院",
+            "Country": "中国",
+            "FoundedYear": "",
+            "BusinessScope": "运载火箭技术研究",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Artillery_weapon_wiki_20251211/A-100_multiple_rocket_launcher_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "A100多管火箭发射系统",
+        "predicate": "制造",
+        "object": "中国运载火箭技术研究院"
+      },
+      {
+        "subject": "中国运载火箭技术研究院",
+        "predicate": "隶属",
+        "object": "中国航天科技集团公司"
+      }
+    ]
+  }
+}

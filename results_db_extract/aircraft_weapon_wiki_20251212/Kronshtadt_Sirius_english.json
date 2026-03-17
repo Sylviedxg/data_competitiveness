@@ -1,0 +1,114 @@
+{
+  "dealStatus": 1,
+  "task_id": "713982b5-7d51-4d0b-bd80-5f1f40923460",
+  "text_id": "Kronshtadt_Sirius_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "天狼星",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "42af8cd7b21ab1c2a3b24816b6fb257a",
+            "Name": "天狼星",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "无人作战飞行器",
+            "country_code": "",
+            "country_name": "俄罗斯",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "天狼星",
+              "英文名称": "Sirius",
+              "所属机构": "克伦施塔特集团",
+              "制造国家": "俄罗斯",
+              "所属军种": "俄罗斯航空航天部队",
+              "长度": "9米(29英尺6英寸)",
+              "翼展": "20米(65英尺7英寸)",
+              "最大起飞重量": "2,500千克(5,512磅)",
+              "巡航速度": "180公里/小时(110英里/小时,97节)",
+              "实用升限": "7,700米(25,300英尺)",
+              "配备": "两台涡轮螺旋桨发动机",
+              "载荷能力": "可携带KAB100FAB100高爆炸弹RBK500U自由落体炸弹以及ODAB500PMV体积爆炸炸弹",
+              "研发状态": "正在开发中",
+              "研发时间": "2023年",
+              "首次公开亮相": "2019年",
+              "制造时间": "2021年11月9日",
+              "签订合同时间": "2021年8月24日",
+              "交付时间": "2023年",
+              "首次飞行测试时间": "2023年8月",
+              "数据来源": "aircraft_weapon_wiki_20251212/Kronshtadt_Sirius_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "克伦施塔特集团",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "61658fe0c7281b216bb7460356dbf503",
+            "Name": "克伦施塔特集团",
+            "Country": "俄罗斯",
+            "FoundedYear": "",
+            "BusinessScope": "无人机研发与制造",
+            "KeyProducts": "天狼星无人机、克伦施塔特奥里昂无人机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "克伦施塔特集团",
+              "英文名称": "Kronshtadt Group",
+              "数据来源": "aircraft_weapon_wiki_20251212/Kronshtadt_Sirius_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "俄罗斯航空航天部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "5c9e532267106a205596087c8902059c",
+            "Name": "俄罗斯航空航天部队",
+            "ServiceBranch": "航空航天",
+            "Country": "俄罗斯",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Kronshtadt_Sirius_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "天狼星",
+        "predicate": "制造",
+        "object": "克伦施塔特集团"
+      },
+      {
+        "subject": "天狼星",
+        "predicate": "隶属",
+        "object": "俄罗斯航空航天部队"
+      },
+      {
+        "subject": "克伦施塔特集团",
+        "predicate": "制造",
+        "object": "天狼星"
+      }
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "dealStatus": 1,
+  "task_id": "e48752f4-c4e7-4984-80cd-f7777df6f7e0",
+  "text_id": "K-31_truck_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "SCR270雷达系统",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "b55a2c9a97b42bdc9791e47a750bfeaf",
+            "Name": "SCR270雷达系统",
+            "Model": "",
+            "Alias": "",
+            "Category": "早期预警系统",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "美国",
+              "电力来源": "PE74发电机",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/K-31_truck_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "K31型动力卡车",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "f072ffbb56b6b719386a84a2148d00f2",
+            "Name": "K31型动力卡车",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "YorkHoover公司",
+            "length": "300英寸(7.62米)",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "5至6吨级4x4厢式卡车",
+              "产地": "美国",
+              "生产历史": "1941-1945年",
+              "生产数量": "607辆",
+              "变体": "K30、K62、K62A",
+              "空车重量": "19,280磅(8,750公斤)",
+              "宽度": "98英寸(2.49米)",
+              "高度": "130-120英寸(3.31-3.05米)",
+              "发动机": "Hercules RXC",
+              "功率": "112马力(84千瓦)",
+              "变速箱": "5速手动变速箱",
+              "悬挂系统": "钢板弹簧",
+              "燃油容量": "90美制加仑(340升)",
+              "行驶里程": "满载状态下可达270英里(430公里)",
+              "最高时速": "45英里/小时(72公里/小时)",
+              "用途": "用于SCR270雷达系统的运输和运行维护",
+              "设计优化": "多次设计优化",
+              "车身结构特点": "两侧车身面板可折叠，后部车身面板可上下折叠",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/K-31_truck_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "PE74发电机",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "2aef8f6f7cc7585995492d37dcb73a3d",
+            "Name": "PE74发电机",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/K-31_truck_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国信号部队(US Signal Corps)",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "3764af84c9a7f8248a7786c7c9f7f174",
+            "Name": "美国信号部队(US Signal Corps)",
+            "ServiceBranch": "",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/K-31_truck_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "YorkHoover公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "5837a464b6f36f223e0eb48228972668",
+            "Name": "YorkHoover公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "卡车制造",
+            "KeyProducts": "K30、K31、K62、K62A型卡车",
+            "MajorCustomers": "美国信号部队",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/K-31_truck_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "K31型动力卡车",
+        "predicate": "使用",
+        "object": "SCR270雷达系统"
+      },
+      {
+        "subject": "美国信号部队(US Signal Corps)",
+        "predicate": "使用",
+        "object": "SCR270雷达系统"
+      },
+      {
+        "subject": "美国信号部队(US Signal Corps)",
+        "predicate": "使用",
+        "object": "K31型动力卡车"
+      },
+      {
+        "subject": "K31型动力卡车",
+        "predicate": "制造",
+        "object": "YorkHoover公司"
+      },
+      {
+        "subject": "SCR270雷达系统",
+        "predicate": "电力来源",
+        "object": "PE74发电机"
+      }
+    ]
+  }
+}

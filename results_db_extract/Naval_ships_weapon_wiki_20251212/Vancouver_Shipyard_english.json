@@ -1,0 +1,128 @@
+{
+  "dealStatus": 1,
+  "task_id": "64374714-5f57-443c-97af-319aca3a31fe",
+  "text_id": "Vancouver_Shipyard_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "温哥华造船厂",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "34918c6ad9137c709d0eb43785085f8e",
+            "Name": "温哥华造船厂",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "造船",
+            "KeyProducts": "Casablanca级护航航母",
+            "MajorCustomers": "美国海事委员会",
+            "image_url": "",
+            "ExtendInfo": {
+              "建造年份": "1942年",
+              "地理位置": "华盛顿州温哥华市哥伦比亚河沿岸",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Vancouver_Shipyard_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "USS Gambier Bay",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "ac0be4ce896258c37e7b6428c86caf6e",
+            "Name": "USS Gambier Bay",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "1943年",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "护航航母",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "温哥华造船厂",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Vancouver_Shipyard_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Kaiser公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "8b98e8f6abf4faab0817d331360069a3",
+            "Name": "Kaiser公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "造船",
+            "KeyProducts": "温哥华造船厂",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Vancouver_Shipyard_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Gilmore Steel公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "812f2f8d9506eb859b9a1c8eb0b862c9",
+            "Name": "Gilmore Steel公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "钢铁制造",
+            "KeyProducts": "收购温哥华造船厂",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Vancouver_Shipyard_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "温哥华造船厂",
+        "predicate": "隶属",
+        "object": "Kaiser公司"
+      },
+      {
+        "subject": "温哥华造船厂",
+        "predicate": "制造",
+        "object": "USS Gambier Bay"
+      },
+      {
+        "subject": "温哥华造船厂",
+        "predicate": "被收购",
+        "object": "Gilmore Steel公司"
+      }
+    ]
+  }
+}

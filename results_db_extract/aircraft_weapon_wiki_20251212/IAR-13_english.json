@@ -1,0 +1,137 @@
+{
+  "dealStatus": 1,
+  "task_id": "20f579db-82cd-4c1b-ac6b-06f9319ab024",
+  "text_id": "IAR-13_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "IAR 13",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "b1f34a4e36225fc9ca716b94dbde1f71",
+            "Name": "IAR 13",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "战斗/教练机",
+              "制造商": "Industria Aeronautic Romn (IAR)",
+              "长度": "7.34米",
+              "翼展": "11.70米",
+              "高度": "3.5米",
+              "翼面积": "19.8平方米",
+              "空重": "1,150千克",
+              "总重": "1,530千克",
+              "发动机": "1台Hispano-Suiza 12Mc发动机(500马力/373千瓦)",
+              "最大速度": "海平面高度时330公里/小时",
+              "续航时间": "2小时10分钟",
+              "实用升限": "7,900米",
+              "武器配置": "飞机机头处装有2挺7.7毫米维克斯机枪(Vickers machineguns),可通过螺旋桨射击",
+              "数据来源": "aircraft_weapon_wiki_20251212/IAR-13_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Hispano-Suiza 12Mc",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "f8dcb80dc08b3a640a0bde568b601a5c",
+            "Name": "Hispano-Suiza 12Mc",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "输出功率": "500马力(373千瓦)",
+              "转速": "2,200转/分钟",
+              "数据来源": "aircraft_weapon_wiki_20251212/IAR-13_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "维克斯机枪",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "7f5dd181e7dd8dbd95f419b0b40893b3",
+            "Name": "维克斯机枪",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "口径": "7.7毫米",
+              "数据来源": "aircraft_weapon_wiki_20251212/IAR-13_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "罗马尼亚皇家空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "17e884f902614e7574735115a9f55006",
+            "Name": "罗马尼亚皇家空军",
+            "ServiceBranch": "空军",
+            "Country": "罗马尼亚",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/IAR-13_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "IAR 13",
+        "predicate": "制造",
+        "object": "Industria Aeronautic Romn (IAR)"
+      },
+      {
+        "subject": "IAR 13",
+        "predicate": "使用",
+        "object": "Hispano-Suiza 12Mc"
+      },
+      {
+        "subject": "IAR 13",
+        "predicate": "使用",
+        "object": "维克斯机枪"
+      },
+      {
+        "subject": "IAR 13",
+        "predicate": "驻扎",
+        "object": "罗马尼亚皇家空军"
+      }
+    ]
+  }
+}

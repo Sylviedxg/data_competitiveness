@@ -1,0 +1,131 @@
+{
+  "dealStatus": 1,
+  "task_id": "d35f3a4c-20f3-41e2-83a0-42b3b002f123",
+  "text_id": "German_auxiliary_raider_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Adjutant号",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "d0ab575853e6129be8c9c95fe0b7b15a",
+            "Name": "Adjutant号",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "42.80米",
+            "width": "8.02米",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "商船袭击舰",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "敌方",
+            "update_time": "1941年7月1日",
+            "image_url": "",
+            "ExtendInfo": {
+              "注册港": "拉尔维克(Larvik)",
+              "建造商": "Smiths Dock Company",
+              "船体编号": "1050",
+              "下水时间": "1937年",
+              "结局": "1941年7月1日在库克海峡被自沉",
+              "服役开始": "1941年2月10日正式投入作战",
+              "重新分类": "1941年5月24日",
+              "名称变更": "1941年1月14日更名为Adjutant",
+              "吨位": "354吨",
+              "吃水深度": "3.47米",
+              "动力系统": "蒸汽发动机,输出功率1,600马力(1,200千瓦)",
+              "航速": "15节(28公里/小时;17英里/小时)",
+              "续航里程": "在14节航速下可航行5,000海里(9,300公里;5,800英里)",
+              "船员编制": "2名军官14名水手",
+              "武器装备": "1门6厘米口径舰炮, 2门2厘米口径高射炮",
+              "所属国家": "德国",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/German_auxiliary_raider_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Pol IX",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "7d94407cd66244a92e9f110a512ebc65",
+            "Name": "Pol IX",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "捕鲸船",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "t Polaris AS",
+            "friend_foe": "中立/敌方",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "原名": "Pol IX",
+              "结局": "1941年1月14日被德国海军俘获并作为战利品使用",
+              "所属国家": "挪威",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/German_auxiliary_raider_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Pol IX",
+        "predicate": "被俘获",
+        "object": "德国海军"
+      },
+      {
+        "subject": "Pol IX",
+        "predicate": "更名",
+        "object": "Adjutant号"
+      },
+      {
+        "subject": "Adjutant号",
+        "predicate": "隶属",
+        "object": "德国海军"
+      },
+      {
+        "subject": "Adjutant号",
+        "predicate": "沉没",
+        "object": "库克海峡"
+      }
+    ]
+  }
+}

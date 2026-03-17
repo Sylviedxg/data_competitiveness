@@ -1,0 +1,169 @@
+{
+  "dealStatus": 1,
+  "task_id": "e4c7c021-9f47-4740-bd6e-2cf2e3ad509a",
+  "text_id": "karte098_T38",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "T38雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "c3ca641a7e27671fd8a24fc2fd1ec5ed",
+            "Name": "T38雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "火控雷达",
+            "Role": "",
+            "Manufacturer": "Sperry Corporation(19101986)",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "X波段",
+            "Range": "22公里",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "M51Skysweeper防空炮",
+            "Time": "1951年",
+            "Status": "",
+            "image_url": "picimg11709801s.jpg",
+            "ExtendInfo": {
+              "英文名称": "T38 Radar",
+              "描述": "T38雷达属于火控雷达,用于M51Skysweeper防空炮的作战系统。该雷达工作在X波段(IEEE命名方式)或IJ波段(北约命名方式)。雷达装置安装在炮架的左侧;由于T38雷达仅能扫描前方区域,因此M51防空炮通常需与具有更远探测范围的雷达(如ANMPQ10)配合使用。其天线采用圆锥形扫描模式。该雷达系统于1951年首次完成研发并立即投入实战使用。",
+              "数据来源": "radartutorial/karte098_T38"
+            }
+          }
+        ]
+      },
+      {
+        "name": "M51Skysweeper防空炮",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "54fb2814d888d94636053b4074206ef5",
+            "Name": "M51Skysweeper防空炮",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "M51Skysweeper防空炮通常需与具有更远探测范围的雷达(如ANMPQ10)配合使用。",
+              "数据来源": "radartutorial/karte098_T38"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ANMPQ10",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "793622edd5b1c7aa12c704e42db78561",
+            "Name": "ANMPQ10",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "与M51Skysweeper防空炮配合使用。",
+              "数据来源": "radartutorial/karte098_T38"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Sperry Corporation",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a99c81ee5724f81b608d531369615010",
+            "Name": "Sperry Corporation",
+            "Country": "",
+            "FoundedYear": "1910",
+            "BusinessScope": "",
+            "KeyProducts": "T38雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Sperry Corporation",
+              "数据来源": "radartutorial/karte098_T38"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "f1e637ce2124b29d45b126d8b1901622",
+            "Name": "Christian Wolff",
+            "FullName": "Christian Wolff",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "作者",
+            "Organization": "YouTube频道",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte098_T38"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "T38雷达",
+        "predicate": "使用",
+        "object": "M51Skysweeper防空炮"
+      },
+      {
+        "subject": "T38雷达",
+        "predicate": "制造",
+        "object": "Sperry Corporation"
+      },
+      {
+        "subject": "M51Skysweeper防空炮",
+        "predicate": "使用",
+        "object": "ANMPQ10"
+      }
+    ]
+  }
+}

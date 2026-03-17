@@ -1,0 +1,171 @@
+{
+  "dealStatus": 1,
+  "task_id": "d2348d33-f3f0-445b-9b9e-73522965af4b",
+  "text_id": "未识别型号_469",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "GSN018 MK1",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "d6469b26d4627520afe8b948ab4df34c",
+            "Name": "GSN018 MK1",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "https：//pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl//f549048b-ed82-40e9-8624-83138a76f556/markdown_57/imgs/img_in_image_box_68_197_364_597.jpg?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2025-11-20T07%3A49%3A16Z%2F-1%2F%2F5ca8f52189f46a4313be2eddae56b6658af26ba5df560cd93189ccae6a658010",
+            "ExtendInfo": {
+              "功用": "步兵作战雷达",
+              "研制单位": "英国马可尼雷达公司",
+              "数据来源": "世界地面雷达手册/wsb_469"
+            }
+          }
+        ]
+      },
+      {
+        "name": "GS20",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "ddd14545706cc8a5bacd973eaaa937b2",
+            "Name": "GS20",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "I/J波段",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功用": "火炮定位",
+              "体制": "连续波",
+              "研制单位": "英国微波电子系统公司",
+              "研制时间": "1978年",
+              "设备类型": "连续波",
+              "发射机类型": "耿氏二极管微波发射机",
+              "电路类型": "全固态电路",
+              "覆盖方式": "环形排列的多个敏感器提供周围覆盖",
+              "显示方式": "环形显示30°扇形区内的敌人火炮位置",
+              "显示器数量": "两台",
+              "功能": "能同时识别两组击手在不同位置发射的火炮",
+              "标定装置功能": "标定那些紧跟狙击手射击后移动的目标",
+              "信息传输": "将目标信息和识别编码送往指挥站",
+              "典型配置": "四个雷达头、指挥员显示单元、其他人员使用显示器、标定单元、中心处理器和电源",
+              "数据来源": "世界地面雷达手册/wsb_469"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "768096aa1f4ff626923df977e918c0f0",
+            "Name": "英国陆军",
+            "ServiceBranch": "",
+            "Country": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "世界地面雷达手册/wsb_469"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国微波电子系统公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "c1e662588281e433aee0b048825ba797",
+            "Name": "英国微波电子系统公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "国家": "英国",
+              "数据来源": "世界地面雷达手册/wsb_469"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国马可尼雷达公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "59e6f588651a3e10655e52487cd2e2e1",
+            "Name": "英国马可尼雷达公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "国家": "英国",
+              "数据来源": "世界地面雷达手册/wsb_469"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "GS20",
+        "predicate": "使用",
+        "object": "英国陆军"
+      },
+      {
+        "subject": "GSN018 MK1",
+        "predicate": "制造",
+        "object": "英国马可尼雷达公司"
+      },
+      {
+        "subject": "GS20",
+        "predicate": "制造",
+        "object": "英国微波电子系统公司"
+      }
+    ]
+  }
+}

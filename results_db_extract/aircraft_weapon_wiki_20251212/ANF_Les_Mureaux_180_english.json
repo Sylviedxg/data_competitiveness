@@ -1,0 +1,91 @@
+{
+  "dealStatus": 1,
+  "task_id": "e28a6319-be72-424f-87b5-7d45f3a81694",
+  "text_id": "ANF_Les_Mureaux_180_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANF Les Mureaux 180",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "b332fe8bee38b405f80bfa00ec4ea6cf",
+            "Name": "ANF Les Mureaux 180",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "战斗机",
+              "国籍": "法国",
+              "制造商": "ANF Les Mureaux",
+              "生产数量": "1架",
+              "首飞时间": "1935年2月10日",
+              "长度": "7.83米",
+              "翼展": "11.38米",
+              "高度": "3.26米",
+              "翼面积": "19.56平方米",
+              "空重": "1,266千克",
+              "总重": "1,953千克",
+              "发动机": "HispanoSuiza 12Xcrs(V12发动机,510千瓦)",
+              "最大速度": "379公里/小时",
+              "航程": "750公里",
+              "武器配置": "机枪 2门7.7毫米机枪(翼部安装), 加农炮 1门20毫米机枪(通过螺旋桨轴发射)",
+              "备注": "相关图纸及详细数据来源于NACASR26数据库",
+              "数据来源": "aircraft_weapon_wiki_20251212/ANF_Les_Mureaux_180_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "HispanoSuiza 12Xcrs",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "ffbc0a9bec32e7505e34fb29662c7d93",
+            "Name": "HispanoSuiza 12Xcrs",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "HispanoSuiza",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功率": "510千瓦",
+              "数据来源": "aircraft_weapon_wiki_20251212/ANF_Les_Mureaux_180_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANF Les Mureaux 180",
+        "predicate": "制造",
+        "object": "ANF Les Mureaux"
+      },
+      {
+        "subject": "ANF Les Mureaux 180",
+        "predicate": "使用",
+        "object": "HispanoSuiza 12Xcrs"
+      }
+    ]
+  }
+}

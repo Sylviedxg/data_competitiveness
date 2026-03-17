@@ -1,0 +1,132 @@
+{
+  "dealStatus": 1,
+  "task_id": "8036648b-f5f9-4adf-86cf-28ee2546b30b",
+  "text_id": "Bristol_Badger_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "布里斯托尔獾战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "7133129e09bbb420c2c7b95dd4b00d71",
+            "Name": "布里斯托尔獾战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "战斗机和侦察机",
+              "国籍": "英国",
+              "制造商": "British Colonial Aeroplane Co. Ltd",
+              "设计师": "弗兰克巴恩韦尔",
+              "生产数量": "5架",
+              "首飞时间": "1919年2月4日",
+              "长度": "23英尺8英寸(7.21米)",
+              "翼展": "36英尺9英寸(11.20米)",
+              "高度": "9英尺1英寸(2.77米)",
+              "翼面积": "357平方英尺(33.2平方米)",
+              "空重": "1,950磅(885千克)",
+              "总重": "3,153磅(1,430千克)",
+              "动力系统": "1台Cosmos Jupiter I发动机(400马力)",
+              "最大速度": "142英里/小时(228公里/小时)",
+              "实用升限": "20,600英尺(6,280米)",
+              "机组人员": "2人",
+              "数据来源": "aircraft_weapon_wiki_20251212/Bristol_Badger_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Cosmos Jupiter I发动机",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "3fbf0ecbf86e243fc1e95afe8b4cad0d",
+            "Name": "Cosmos Jupiter I发动机",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "巴西",
+            "manufacturer": "巴西Cosmos Engineering公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功率": "400马力",
+              "数据来源": "aircraft_weapon_wiki_20251212/Bristol_Badger_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "British Colonial Aeroplane Co. Ltd",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "519caa17f5fdb59ef5c0ef04294cdb12",
+            "Name": "British Colonial Aeroplane Co. Ltd",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "布里斯托尔獾战斗机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Bristol_Badger_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "7e12385ec68f4e17ff7da6442297acf8",
+            "Name": "英国",
+            "Code": "GB",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Bristol_Badger_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "布里斯托尔獾战斗机",
+        "predicate": "制造",
+        "object": "British Colonial Aeroplane Co. Ltd"
+      },
+      {
+        "subject": "布里斯托尔獾战斗机",
+        "predicate": "使用",
+        "object": "Cosmos Jupiter I发动机"
+      },
+      {
+        "subject": "British Colonial Aeroplane Co. Ltd",
+        "predicate": "位于",
+        "object": "英国"
+      }
+    ]
+  }
+}

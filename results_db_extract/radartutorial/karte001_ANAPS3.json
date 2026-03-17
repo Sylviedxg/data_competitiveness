@@ -1,0 +1,112 @@
+{
+  "dealStatus": 1,
+  "task_id": "7c15e6e4-7c4d-43da-8362-0e7ff5b4c7d8",
+  "text_id": "karte001_ANAPS3",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANAPS3",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "7a9360811a83ed61dea45dbee21304cd",
+            "Name": "ANAPS3",
+            "Model": "",
+            "Alias": "",
+            "Category": "空中对地搜索与轰炸雷达",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "93109375 MHz(X波段)",
+            "Range": "18公里(km)",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "160度",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "25千瓦(kW)",
+            "AveragePower": "",
+            "RPM": "约35圈(160度)",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "(雷达安装位置示意图)",
+            "ExtendInfo": {
+              "导航功能": "具备导航功能",
+              "锁定雷达信标": "可锁定雷达信标",
+              "天线系统": "抛物面反射器及波导",
+              "显示屏类型": "矩形结构(B型显示器)",
+              "研发时间": "1943年至1946年之间",
+              "数据来源": "radartutorial/karte001_ANAPS3"
+            }
+          }
+        ]
+      },
+      {
+        "name": "PV2鱼叉(Harpoon)",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "d59c7396e7cb91e805d4181b91098c76",
+            "Name": "PV2鱼叉(Harpoon)",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "picimg11500101.jpg",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte001_ANAPS3"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "18bdd6be0641406b9898a2e29ea9a6dd",
+            "Name": "Christian Wolff",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "picimg11500101.jpg",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte001_ANAPS3"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANAPS3",
+        "predicate": "使用",
+        "object": "PV2鱼叉(Harpoon)"
+      },
+      {
+        "subject": "ANAPS3",
+        "predicate": "制造",
+        "object": "Christian Wolff"
+      }
+    ]
+  }
+}

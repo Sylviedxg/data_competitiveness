@@ -1,0 +1,182 @@
+{
+  "dealStatus": 1,
+  "task_id": "ad99272d-306b-42de-a5a4-25eb826c26ef",
+  "text_id": "rtv-g-1",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "WAC Corporal",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "66cff5d6f9d8332ad0bdc06cc0fd59a5",
+            "Name": "WAC Corporal",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "4.93米",
+            "weight": "310公斤",
+            "image_url": "",
+            "ExtendInfo": {
+              "最大飞行高度": "80公里",
+              "推进系统": "Aerojet液体燃料发动机(推力6.7千牛顿,持续时间47秒), Tiny Tim固体燃料火箭(推力222千牛顿,持续时间0.6秒)",
+              "数据来源": "designation-systems_20251217/rtv-g-1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "RTVG1",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "24dcdaabda1b9ef70719569f3f16679c",
+            "Name": "RTVG1",
+            "c_name": "WAC Corporal",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/rtv-g-1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "RVA1",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "2475c31af4c03198c49f43b22900ff76",
+            "Name": "RVA1",
+            "c_name": "WAC Corporal",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/rtv-g-1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Tiny Tim",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "3269574af3dac75cec0e9fbb4b2fd518",
+            "Name": "Tiny Tim",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "推力": "222千牛顿",
+              "持续时间": "0.6秒",
+              "数据来源": "designation-systems_20251217/rtv-g-1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Aerojet",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "3393a3eb7272256496aa65aa1da0a419",
+            "Name": "Aerojet",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "液体燃料发动机",
+            "KeyProducts": "Aerojet液体燃料发动机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/rtv-g-1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "dc2c3ca631e5bc6577602acba283f347",
+            "Name": "美国",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/rtv-g-1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "加州理工学院",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "47020ddf8d1263f5193add90127213b9",
+            "Name": "加州理工学院",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "火箭研发",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/rtv-g-1"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "美国陆军",
+        "predicate": "资助",
+        "object": "加州理工学院"
+      },
+      {
+        "subject": "WAC Corporal",
+        "predicate": "使用",
+        "object": "Aerojet液体燃料发动机"
+      },
+      {
+        "subject": "WAC Corporal",
+        "predicate": "使用",
+        "object": "Tiny Tim"
+      },
+      {
+        "subject": "RTVG1",
+        "predicate": "中文名称",
+        "object": "WAC Corporal"
+      },
+      {
+        "subject": "RVA1",
+        "predicate": "中文名称",
+        "object": "WAC Corporal"
+      }
+    ]
+  }
+}

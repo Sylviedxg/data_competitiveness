@@ -1,0 +1,144 @@
+{
+  "dealStatus": 1,
+  "task_id": "8801e41b-4659-4123-a9ee-2824628a61e3",
+  "text_id": "gam",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "全球定位系统辅助制导弹药",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "3619988aca5b88b6eaf5ab10859805c9",
+            "Name": "全球定位系统辅助制导弹药",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "用途": "近距离空中支援,空中拦截,对空防御,空中打击,压制敌方防空系统",
+              "目标类型": "移动式硬目标,移动式软目标,固定式硬目标,固定式软目标,海上目标",
+              "服役单位": "美国空军",
+              "项目状态": "已正式投入使用",
+              "首次应用时间": "1996年",
+              "制导方式": "GPS/惯性导航系统(GPS/INS)",
+              "最大射程": "超过5海里",
+              "定位精度": "圆概率误差(Circular Error Probable, CEP)1218米",
+              "生产数量": "128枚",
+              "开发成本": "GAM弹药的研发费用包含在全球定位系统辅助制导系统的整体研发成本中",
+              "生产成本": "每枚弹药的生产成本为2960万美元",
+              "总采购成本": "2960万美元",
+              "单位采购价格": "231,250美元",
+              "适用平台": "B-2轰炸机",
+              "数据来源": "fas_20251202/gam"
+            }
+          }
+        ]
+      },
+      {
+        "name": "B-2轰炸机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "7c87aacc2027d8ae28ceca63a1b852fe",
+            "Name": "B-2轰炸机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "适用平台": "全球定位系统辅助制导弹药",
+              "数据来源": "fas_20251202/gam"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第509轰炸机联队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "07c5d48a75b229afd2cd47396666083b",
+            "Name": "第509轰炸机联队",
+            "ServiceBranch": "",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "驻扎地点": "密苏里州怀特曼空军基地",
+              "数据来源": "fas_20251202/gam"
+            }
+          }
+        ]
+      },
+      {
+        "name": "密苏里州怀特曼空军基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "0b5d21daf3707dd283d01e8c91feeb14",
+            "Name": "密苏里州怀特曼空军基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "第509轰炸机联队",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/gam"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "全球定位系统辅助制导弹药",
+        "predicate": "适用平台",
+        "object": "B-2轰炸机"
+      },
+      {
+        "subject": "全球定位系统辅助制导弹药",
+        "predicate": "驻扎",
+        "object": "第509轰炸机联队"
+      },
+      {
+        "subject": "第509轰炸机联队",
+        "predicate": "位于",
+        "object": "密苏里州怀特曼空军基地"
+      }
+    ]
+  }
+}

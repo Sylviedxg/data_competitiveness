@@ -1,0 +1,154 @@
+{
+  "dealStatus": 1,
+  "task_id": "400ec8f6-0c8c-45ae-a8ef-d3005bae19e5",
+  "text_id": "Camp_Bonifas",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "邦尼法斯营",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "9307785115430157d994c4d41eb28226",
+            "Name": "邦尼法斯营",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "联合安全区(Joint Security Area, JSA)部队",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "联合国司令部(United Nations Command, Korea)",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "邦尼法斯营",
+              "地理位置": "非军事区(Korean Demilitarized Zone,简称DMZ)内",
+              "主入口方向": "北方向",
+              "距离非军事区南界": "约400米",
+              "距离军事分界线": "以南2400米",
+              "移交时间": "2006年正式移交给韩国政府管理",
+              "主要职责": "监督并执行1953年签署的朝鲜停战协定",
+              "设施": "礼品店、三洞高尔夫球场",
+              "高尔夫球场特点": "球道采用人造草坪铺设，三面被雷区环绕",
+              "高尔夫球场评价": "被体育画报(Sports Illustrated)称为全球最危险的高尔夫球场",
+              "历史名称": "基蒂霍克营(Camp Kitty Hawk)",
+              "更名时间": "1986年8月18日",
+              "更名原因": "纪念美国陆军上尉亚瑟G邦尼法斯(Arthur G. Bonifas)与少尉马克T巴雷特(Mark T. Barrett)",
+              "事件": "斧头谋杀案(Axe Murder Incident)",
+              "相关报道": "华盛顿邮报(The Washington Post)的凯文沙利文(Kevin Sullivan)报道称邦尼法斯营实际上只是一组由铁丝网围起来的小型建筑群，距离非军事区仅440米；若没有雷区的存在，这片基地看起来简直就像一个普通的童子军营地罢了",
+              "数据来源": "military_supply_depot_251217/Camp_Bonifas"
+            }
+          }
+        ]
+      },
+      {
+        "name": "联合安全区",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "976a840abead45a33432c88e9f287f44",
+            "Name": "联合安全区",
+            "acquire_time": "",
+            "e_name": "Joint Security Area, JSA",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "联合国司令部的联合安全区部队",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "联合安全区",
+              "职责": "监督并执行1953年签署的朝鲜停战协定",
+              "数据来源": "military_supply_depot_251217/Camp_Bonifas"
+            }
+          }
+        ]
+      },
+      {
+        "name": "非军事区",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "b43fcc026ebbb08aedd1c5f5f02a9ded",
+            "Name": "非军事区",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "非军事区",
+              "简称": "DMZ",
+              "地理位置": "韩国",
+              "相关设施": "邦尼法斯营位于其内",
+              "数据来源": "military_supply_depot_251217/Camp_Bonifas"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "邦尼法斯营",
+        "predicate": "位于",
+        "object": "非军事区"
+      },
+      {
+        "subject": "邦尼法斯营",
+        "predicate": "隶属",
+        "object": "联合国司令部"
+      },
+      {
+        "subject": "联合安全区部队",
+        "predicate": "驻扎",
+        "object": "邦尼法斯营"
+      },
+      {
+        "subject": "联合国司令部",
+        "predicate": "驻扎",
+        "object": "联合安全区部队"
+      }
+    ]
+  }
+}

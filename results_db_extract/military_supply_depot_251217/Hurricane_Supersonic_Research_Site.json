@@ -1,0 +1,102 @@
+{
+  "dealStatus": 1,
+  "task_id": "b8a8ddc6-0572-480e-84ac-a6a650779442",
+  "text_id": "Hurricane_Supersonic_Research_Site",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "美国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "8fe76fa1e0e9bd00609b96ee0829464d",
+            "Name": "美国空军",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Hurricane_Supersonic_Research_Site"
+            }
+          }
+        ]
+      },
+      {
+        "name": "试验场",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "334709717de7a6f6b445a83a709a3eb4",
+            "Name": "试验场",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "美国空军(USAF)",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "犹他州华盛顿县的飓风梅萨地区",
+              "描述": "配备了一条专门用于测试火箭及弹射座椅的专用跑道",
+              "数据来源": "military_supply_depot_251217/Hurricane_Supersonic_Research_Site"
+            }
+          }
+        ]
+      },
+      {
+        "name": "试验跑道",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "b9ea2a6127f62f1358568135f1af8061",
+            "Name": "试验跑道",
+            "Location": "犹他州华盛顿县的飓风梅萨地区",
+            "Description": "全长12,000英尺(3,700米),采用连续焊接工艺制造;其轨道的精度极高(误差控制在千分之一英寸以内),是美国最长的此类跑道",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Hurricane_Supersonic_Research_Site"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "试验场",
+        "predicate": "位于",
+        "object": "犹他州华盛顿县的飓风梅萨地区"
+      },
+      {
+        "subject": "试验场",
+        "predicate": "隶属",
+        "object": "美国空军(USAF)"
+      },
+      {
+        "subject": "试验跑道",
+        "predicate": "位于",
+        "object": "犹他州华盛顿县的飓风梅萨地区"
+      },
+      {
+        "subject": "试验场",
+        "predicate": "驻扎",
+        "object": "试验跑道"
+      }
+    ]
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "dealStatus": 1,
+  "task_id": "c6340cc1-74cb-48f3-a76a-0d4a81320681",
+  "text_id": "b-3",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "道格拉斯SLV2雷神运载火箭",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "89fa638cb31fefd3001e234f195991d4",
+            "Name": "道格拉斯SLV2雷神运载火箭",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "道格拉斯飞机公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/b-3"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波音SB3德尔塔运载火箭",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "e9b7d1266a445919977a5a7850a4295d",
+            "Name": "波音SB3德尔塔运载火箭",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "波音公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/b-3"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SM75PGM17雷神中程导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "aafaf4f6741a365c0bee4041cd92e928",
+            "Name": "SM75PGM17雷神中程导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "道格拉斯飞机公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/b-3"
+            }
+          }
+        ]
+      },
+      {
+        "name": "麦道公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "2caad7d4a72322de410c1c96d8ca0f8e",
+            "Name": "麦道公司",
+            "Country": "美国",
+            "FoundedYear": "1967",
+            "BusinessScope": "航空航天制造",
+            "KeyProducts": "雷神运载火箭、德尔塔运载火箭",
+            "MajorCustomers": "美国空军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/b-3"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波音公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "bb6ef09279453fbc21df95bcd3c23917",
+            "Name": "波音公司",
+            "Country": "美国",
+            "FoundedYear": "1997",
+            "BusinessScope": "航空航天制造",
+            "KeyProducts": "德尔塔运载火箭",
+            "MajorCustomers": "麦道公司",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/b-3"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "道格拉斯SLV2雷神运载火箭",
+        "predicate": "衍生",
+        "object": "波音SB3德尔塔运载火箭"
+      },
+      {
+        "subject": "道格拉斯SLV2雷神运载火箭",
+        "predicate": "制造",
+        "object": "SM75PGM17雷神中程导弹"
+      },
+      {
+        "subject": "道格拉斯飞机公司",
+        "predicate": "合并",
+        "object": "麦道公司"
+      },
+      {
+        "subject": "麦道公司",
+        "predicate": "被收购",
+        "object": "波音公司"
+      }
+    ]
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "dealStatus": 1,
+  "task_id": "0090ae3b-f211-4a11-b5df-afae56970a01",
+  "text_id": "an-ast-6",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANAST6(V) (AST6) 雷达辐射模拟装置",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "7fc36c3de49db440b0658d348c5e3052",
+            "Name": "ANAST6(V) (AST6) 雷达辐射模拟装置",
+            "c_name": "ANAST6(V) (AST6) 雷达辐射模拟装置",
+            "e_name": "ANAST6(V) (AST6) Radar Emitters Simulation System",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "是一种主动式机载雷达发射器,专为模拟最新最复杂的敌方反舰导弹威胁而设计。该系统由一个或多个模拟模块通用控制盒(UCB,详见 ucb2.html)以及相应的接口电缆组成。这些模拟模块可以安装在亚音速或超音速飞机的机翼或机身部位,并通过驾驶舱内的控制系统实现实时操控。单架飞机最多可安装四个此类模块,所有模块均通过同一控制系统进行统一管理;通过添加扩展模块,该系统的最大安装数量可提升至十二个。",
+              "威胁模拟机制": "生成与真实威胁完全相同的射频(RF)信号脉冲重复频率(PRF)及脉冲宽度(PW)。具体而言,系统会通过按预设时间间隔开启/关闭射频信号来模拟目标的扫描过程。",
+              "相关资源": "[通用控制盒 (UCB)](ucb.html) [ANUPT2A 雷达发射装置](anupt2.html) ![AST6 雷达辐射模拟装置示意图](ast6.gif)",
+              "数据来源": "fas_20251202/an-ast-6"
+            }
+          }
+        ]
+      },
+      {
+        "name": "通用控制盒",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "9b51e32a1f4d4444b0bbe0b18cb3bb81",
+            "Name": "通用控制盒",
+            "c_name": "通用控制盒",
+            "e_name": "Universal Control Box",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "详见 ucb2.html",
+              "数据来源": "fas_20251202/an-ast-6"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ANUPT2A 雷达发射装置",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "82d6ac98b4a01184c42cfb5ab3ea65da",
+            "Name": "ANUPT2A 雷达发射装置",
+            "c_name": "ANUPT2A 雷达发射装置",
+            "e_name": "ANUPT2A Radar Emitter System",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/an-ast-6"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANAST6(V) (AST6) 雷达辐射模拟装置",
+        "predicate": "使用",
+        "object": "通用控制盒"
+      },
+      {
+        "subject": "ANAST6(V) (AST6) 雷达辐射模拟装置",
+        "predicate": "相关",
+        "object": "ANUPT2A 雷达发射装置"
+      }
+    ]
+  }
+}

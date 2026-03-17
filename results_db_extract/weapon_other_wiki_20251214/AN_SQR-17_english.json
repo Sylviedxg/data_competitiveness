@@ -1,0 +1,141 @@
+{
+  "dealStatus": 1,
+  "task_id": "1e78d424-3149-49fe-b827-79cdfd1e3737",
+  "text_id": "AN_SQR-17_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AN/SQR-17",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "dc45304bd7dcb52d76c9743ed81018c0",
+            "Name": "AN/SQR-17",
+            "Model": "AN/SQR-17",
+            "Alias": "",
+            "Category": "四通道低频频谱分析器",
+            "Role": "",
+            "Manufacturer": "Diagnostic/Retrieval Systems, Inc.",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "Light Airborne Multi-Purpose System (LAMPS)直升机",
+            "Time": "",
+            "Status": "至今仍在使用中",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属军种": "海军",
+              "描述": "被动式潜艇探测系统",
+              "数据来源": "weapon_other_wiki_20251214/AN_SQR-17_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Leonardo DRS公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "41d0397abfd5fdf433398f1f1cc26c82",
+            "Name": "Leonardo DRS公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "AN/SQR-17",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "Leonardo DRS公司",
+              "数据来源": "weapon_other_wiki_20251214/AN_SQR-17_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Light Airborne Multi-Purpose System (LAMPS)",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "c4d16782666e8db51be9027234f016fc",
+            "Name": "Light Airborne Multi-Purpose System (LAMPS)",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "英文名称": "Light Airborne Multi-Purpose System",
+              "类型名称": "LAMPS",
+              "所属国家": "美国",
+              "描述": "直升机",
+              "数据来源": "weapon_other_wiki_20251214/AN_SQR-17_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "2ec092665e62408d28ab34069aff08f0",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/AN_SQR-17_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AN/SQR-17",
+        "predicate": "使用",
+        "object": "Light Airborne Multi-Purpose System (LAMPS)"
+      },
+      {
+        "subject": "AN/SQR-17",
+        "predicate": "制造",
+        "object": "Diagnostic/Retrieval Systems, Inc."
+      },
+      {
+        "subject": "Diagnostic/Retrieval Systems, Inc.",
+        "predicate": "隶属",
+        "object": "Leonardo DRS公司"
+      },
+      {
+        "subject": "AN/SQR-17",
+        "predicate": "使用",
+        "object": "美国海军"
+      }
+    ]
+  },
+  "error_msg": ""
+}

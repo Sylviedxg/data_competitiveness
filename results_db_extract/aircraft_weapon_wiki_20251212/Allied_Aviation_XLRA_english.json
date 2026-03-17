@@ -1,0 +1,97 @@
+{
+  "dealStatus": 1,
+  "task_id": "c740bbe1-7c83-417f-a76e-54de30005632",
+  "text_id": "Allied_Aviation_XLRA_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Allied Aviation XLRA",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "5dbf025c7271f962979ed83cde38f1dd",
+            "Name": "Allied Aviation XLRA",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "运输型飞艇滑翔机",
+              "制造商": "Allied Aviation",
+              "主要用户": "美国海军(U.S. Navy)",
+              "生产数量": "2架",
+              "机组人员": "2名飞行员",
+              "载客量": "10名士兵",
+              "长度": "40英尺0英寸(12.2米)",
+              "翼展": "72英尺0英寸(22.0米)",
+              "高度": "12英尺3英寸(3.7米)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Allied_Aviation_XLRA_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "988b93147855e76b2f6d29379f34bc91",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Allied_Aviation_XLRA_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Allied Aviation",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "28e42808ac6875aac210e78294f72dec",
+            "Name": "Allied Aviation",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "Allied Aviation XLRA",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Allied_Aviation_XLRA_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Allied Aviation XLRA",
+        "predicate": "制造",
+        "object": "Allied Aviation"
+      },
+      {
+        "subject": "Allied Aviation XLRA",
+        "predicate": "使用",
+        "object": "美国海军"
+      }
+    ]
+  }
+}

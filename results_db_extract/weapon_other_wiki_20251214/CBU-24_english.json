@@ -1,0 +1,146 @@
+{
+  "dealStatus": 1,
+  "task_id": "897cfbec-4312-4911-b6e1-4de44206364a",
+  "text_id": "CBU-24_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "F-105野鼬战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "052bfffe3b1bd523dfbc4f2d45e30594",
+            "Name": "F-105野鼬战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "美国",
+              "数据来源": "weapon_other_wiki_20251214/CBU-24_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "CBU-24集束炸弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "a9bf2fe19c76563bf1df843f2c9e3644",
+            "Name": "CBU-24集束炸弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "美国",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "子炸弹类型": "BLU-26或BLU-36型破片杀伤子炸弹",
+              "子炸弹数量": "665枚",
+              "子炸弹大小": "约相当于网球",
+              "数据来源": "weapon_other_wiki_20251214/CBU-24_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "BLU-26型子炸弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "4aad0bf90ef04475a727652c100bcb90",
+            "Name": "BLU-26型子炸弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "引爆方式": "撞击地面时立即爆炸",
+              "引爆模式": "可设置为空中爆炸或延迟爆炸",
+              "数据来源": "weapon_other_wiki_20251214/CBU-24_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "BLU-36型子炸弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "7d203c817486bb1902d72094c62efda7",
+            "Name": "BLU-36型子炸弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "引爆方式": "撞击后一段时间后引爆",
+              "引爆机制": "随机延时引信",
+              "数据来源": "weapon_other_wiki_20251214/CBU-24_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SA-2地对空导弹阵地",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "5f97b1090ca91cea1047ed2b08e22e60",
+            "Name": "SA-2地对空导弹阵地",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/CBU-24_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "F-105野鼬战斗机",
+        "predicate": "使用",
+        "object": "CBU-24集束炸弹"
+      },
+      {
+        "subject": "CBU-24集束炸弹",
+        "predicate": "打击",
+        "object": "SA-2地对空导弹阵地"
+      }
+    ]
+  },
+  "error_msg": ""
+}

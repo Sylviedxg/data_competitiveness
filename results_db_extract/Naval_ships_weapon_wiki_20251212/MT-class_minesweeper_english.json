@@ -1,0 +1,154 @@
+{
+  "dealStatus": 1,
+  "task_id": "5939e1ce-6f25-468e-9dc9-0031a2383d61",
+  "text_id": "MT-class_minesweeper_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "MT级扫雷舰",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "8e6eaabeea136947c785993eeaa71011",
+            "Name": "MT级扫雷舰",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "38米",
+            "width": "5.7米",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "建造方": "苏联海军",
+              "服役时间": "1943-1956年",
+              "建造数量": "92艘",
+              "损失情况": "1艘",
+              "退役状态": "91艘",
+              "排水量": "126.6吨(MT1型)/ 141.3吨(MT2型)",
+              "吃水深度": "1.4米",
+              "动力系统": "3台230马力(170千瓦)柴油发动机,驱动三轴螺旋桨",
+              "航速": "14节(26公里/小时)",
+              "续航里程": "在8.6节(15.9公里/小时)航速下可达2,500海里(4,600公里)",
+              "武器装备": "2门45毫米高射炮, 2挺12.7毫米机枪",
+              "防护性能": "装甲厚度为8毫米(仅限于控制舱区域)",
+              "设计背景": "专为苏联海军设计的近海扫雷舰,设计工作始于1942年4月,由海军上将列夫加勒(Lev Galler)负责制定相关规范。最初的设计方案由TsKB32团队提出,但未能满足实际需求,随后设计工作移交至TsKB51团队进行改进,最终形成了MT253L型号(以首席设计师N.G.洛申斯基命名)",
+              "生产过程": "共建造了92艘MT级扫雷舰,全部部署在波罗的海舰队中。舰艇编号依次为T222至T249T351至T391T434至T441T459至T479。其中仅T387号舰在1944年11月28日被德国潜艇U481击沉。1946年,7艘MT级扫雷舰(T225T228T231T241T244T465T467)被转交给波兰海军。这些舰艇在1956年退役后,大多被改装为潜水支援舰使用",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/MT-class_minesweeper_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波罗的海舰队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "65dbf86b00d509497dc2eb9fa68c5959",
+            "Name": "波罗的海舰队",
+            "ServiceBranch": "海军",
+            "Country": "苏联",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/MT-class_minesweeper_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波兰海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "7a30bcc891af6ba1b6203d2436066dd1",
+            "Name": "波兰海军",
+            "ServiceBranch": "海军",
+            "Country": "波兰",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/MT-class_minesweeper_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国潜艇U481",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "073811e6f45d0787794cbf74185a5597",
+            "Name": "德国潜艇U481",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "国家": "德国",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/MT-class_minesweeper_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "MT级扫雷舰",
+        "predicate": "驻扎",
+        "object": "波罗的海舰队"
+      },
+      {
+        "subject": "MT级扫雷舰",
+        "predicate": "交付",
+        "object": "波兰海军"
+      },
+      {
+        "subject": "德国潜艇U481",
+        "predicate": "打击",
+        "object": "MT级扫雷舰"
+      }
+    ]
+  }
+}

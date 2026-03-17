@@ -1,0 +1,85 @@
+{
+  "dealStatus": 1,
+  "task_id": "c003a1ee-b0a1-4d8e-ab71-c366b1e2f82e",
+  "text_id": "sm-62",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "SM62 Snark导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "00cd51aa434f694bf6b93f419c687206",
+            "Name": "SM62 Snark导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "诺斯罗普公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/sm-62"
+            }
+          }
+        ]
+      },
+      {
+        "name": "诺斯罗普公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "852f736bed689b40d21d21d51a23fb1c",
+            "Name": "诺斯罗普公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "导弹研发与制造",
+            "KeyProducts": "SM62 Snark导弹",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/sm-62"
+            }
+          }
+        ]
+      },
+      {
+        "name": "W39热核弹头",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "1da649138504af13aaa34541abb0ca4d",
+            "Name": "W39热核弹头",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/sm-62"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "诺斯罗普公司",
+        "predicate": "制造",
+        "object": "SM62 Snark导弹"
+      },
+      {
+        "subject": "SM62 Snark导弹",
+        "predicate": "使用",
+        "object": "W39热核弹头"
+      }
+    ]
+  }
+}

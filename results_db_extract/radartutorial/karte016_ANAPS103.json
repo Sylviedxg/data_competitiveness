@@ -1,0 +1,160 @@
+{
+  "dealStatus": 1,
+  "task_id": "92d5d21f-a511-470f-ae52-ebc1e7c95adc",
+  "text_id": "karte016_ANAPS103",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANAPS103",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "84c4857b22159d68a22ca399c079966f",
+            "Name": "ANAPS103",
+            "Model": "ANAPS103",
+            "Alias": "",
+            "Category": "机载高度测量雷达",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "X波段",
+            "Range": "160海里(约300公里)",
+            "Altitude": "",
+            "Diameter": "-",
+            "Azimuth": "-",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "-",
+            "AveragePower": "-",
+            "RPM": "-",
+            "Platform": "洛克希德ECRC121QWarning Star预警与控制飞机",
+            "Time": "服役至1978年",
+            "Status": "已退役",
+            "image_url": "picimg11601603s.jpg",
+            "ExtendInfo": {
+              "探测范围": "160海里(约300公里)",
+              "描述": "ANAPS103是一款工作在X波段的机载高度测量雷达,安装在洛克希德ECRC121QWarning Star预警与控制飞机上。该雷达与EC121Q下方的ANAPS95空中搜索雷达协同工作,使机组人员能够准确判断不明飞行物的海拔高度距离及方向。ANAPS103取代了之前的ANAPS45型号,并一直服役至1978年。相比ANAPS45,其显著改进之处在于更远的探测范围以及更先进的运动目标检测(MTI)系统该系统能够在固定杂波背景下有效识别移动目标。",
+              "英文名称": "ANAPS103",
+              "中文名称": "ANAPS103",
+              "数据来源": "radartutorial/karte016_ANAPS103"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ANAPS95",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "387a57ccca807e641a67825f6fb71050",
+            "Name": "ANAPS95",
+            "Model": "ANAPS95",
+            "Alias": "",
+            "Category": "空中搜索雷达",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "洛克希德ECRC121QWarning Star预警与控制飞机",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "与EC121Q下方的ANAPS95空中搜索雷达协同工作",
+              "数据来源": "radartutorial/karte016_ANAPS103"
+            }
+          }
+        ]
+      },
+      {
+        "name": "洛克希德ECRC121QWarning Star",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "d869cdaa2500cf78fb167246c9a7bc93",
+            "Name": "洛克希德ECRC121QWarning Star",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "预警与控制飞机",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "ECRC121QWarning Star",
+              "描述": "安装有ANAPS103雷达和ANAPS95雷达",
+              "数据来源": "radartutorial/karte016_ANAPS103"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "c9a233c4c06814a8c8efeaa7c1b43611",
+            "Name": "Christian Wolff",
+            "FullName": "Christian Wolff",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "本文作者",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte016_ANAPS103"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANAPS103",
+        "predicate": "使用",
+        "object": "洛克希德ECRC121QWarning Star"
+      },
+      {
+        "subject": "ANAPS95",
+        "predicate": "使用",
+        "object": "洛克希德ECRC121QWarning Star"
+      },
+      {
+        "subject": "ANAPS103",
+        "predicate": "协同",
+        "object": "ANAPS95"
+      }
+    ]
+  }
+}

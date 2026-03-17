@@ -1,0 +1,111 @@
+{
+  "dealStatus": 1,
+  "task_id": "c75a3c23-2ea5-480b-abab-eec44f201e11",
+  "text_id": "karte007_ANTPX46",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANTPX46(V) 雷达设备",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "dad2e371e04e789e78949da62ebc4942",
+            "Name": "ANTPX46(V) 雷达设备",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "Hazeltine Corporation",
+            "Comments": "隶属于 GEC-Marconi Electronic Systems Corporation,总部位于美国纽约州格林劳恩",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "1,000 或 2,000 瓦(可选择性配置)",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "logoshazeltine.png",
+            "ExtendInfo": {
+              "频率": "10301090 MHz",
+              "数据来源": "radartutorial/karte007_ANTPX46"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Hazeltine Corporation",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "1fff1e4ca6ee4d5472c8aa5d9c8413a8",
+            "Name": "Hazeltine Corporation",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "隶属于 GEC-Marconi Electronic Systems Corporation,总部位于美国纽约州格林劳恩",
+              "数据来源": "radartutorial/karte007_ANTPX46"
+            }
+          }
+        ]
+      },
+      {
+        "name": "IFF(Identification Friend or Foe)",
+        "type": "敌我识别系统",
+        "attributes": [
+          {
+            "ID": "673ebfcd1c0376edd0dde861a4852db5",
+            "Name": "IFF(Identification Friend or Foe)",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "ANTPX46(V) 系列 IFF(Identification Friend or Foe,敌我识别)询问器可与多种导弹系统兼容,包括改进型 HAWK 导弹系统。",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Mode": "",
+            "Crypto": "",
+            "ReplyDelay": "",
+            "Sensitivity": "",
+            "PeakPower": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte007_ANTPX46"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANTPX46(V) 雷达设备",
+        "predicate": "制造",
+        "object": "Hazeltine Corporation"
+      },
+      {
+        "subject": "ANTPX46(V) 雷达设备",
+        "predicate": "使用",
+        "object": "IFF(Identification Friend or Foe)"
+      }
+    ]
+  }
+}

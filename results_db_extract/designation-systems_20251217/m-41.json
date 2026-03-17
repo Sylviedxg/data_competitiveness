@@ -1,0 +1,127 @@
+{
+  "dealStatus": 1,
+  "task_id": "cb3ddb06-9312-4db0-82d1-bf4a0e861d31",
+  "text_id": "m-41",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Fairchild AQM41 Petrel",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "87b4b7b7a0ce8e27458a04e07ec80076",
+            "Name": "Fairchild AQM41 Petrel",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "Fairchild公司",
+            "length": "7.31米(24英尺)",
+            "weight": "1700千克(3800磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "速度": "600公里/小时(325节)",
+              "射程": "32公里(20英里)",
+              "推进系统": "Fairchild J44涡轮喷气发动机(推力4.4千牛顿)",
+              "弹头": "AUMN2型号使用MK21自导鱼雷(重900千克);AQM41A型号未配备弹头",
+              "更新日期": "2005年9月17日",
+              "数据来源": "designation-systems_20251217/m-41"
+            }
+          }
+        ]
+      },
+      {
+        "name": "洛克希德P2V6BNeptune",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "3986ff5b5a5297626c07e4c479880f46",
+            "Name": "洛克希德P2V6BNeptune",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "P2V6BNeptune",
+            "category_code": "P2V6BNeptune",
+            "category_name": "P2V6BNeptune",
+            "country_code": "美国",
+            "country_name": "美国",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "是",
+            "friend_foe": "友方",
+            "update_time": "2005年9月17日",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-41"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MK21",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "f240f322a215e5934061034dcb782818",
+            "Name": "MK21",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "900千克",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-41"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Fairchild J44",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "3eb1bfb8459830d5b0611ed698039e44",
+            "Name": "Fairchild J44",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "推力": "4.4千牛顿",
+              "数据来源": "designation-systems_20251217/m-41"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Fairchild AQM41 Petrel",
+        "predicate": "使用",
+        "object": "洛克希德P2V6BNeptune"
+      },
+      {
+        "subject": "Fairchild AQM41 Petrel",
+        "predicate": "使用",
+        "object": "Fairchild J44"
+      },
+      {
+        "subject": "Fairchild AQM41 Petrel",
+        "predicate": "使用",
+        "object": "MK21"
+      }
+    ]
+  }
+}

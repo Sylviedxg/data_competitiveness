@@ -1,0 +1,137 @@
+{
+  "dealStatus": 1,
+  "task_id": "2fcbd5dd-7c32-4b2f-b16b-4eadaf0c37c0",
+  "text_id": "at-1",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AT1SNAPPER",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "8d21d6c70a64f5d6d9e5dd57dd3210c1",
+            "Name": "AT1SNAPPER",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "华沙条约军队",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "(at1model001s.jpg), (at1brdm001s.jpg), (at1image7.gif)",
+            "ExtendInfo": {
+              "最大射程": "2000米",
+              "制导方式": "有线制导(MCLOS,即Manual Command to Line of Sight)",
+              "战斗头部穿透能力": "380毫米厚的装甲",
+              "燃料类型": "固体燃料",
+              "发射装置": "铁轨式发射架",
+              "服役状态": "已退役(Out of Service)",
+              "别名": "Shmet(意为大黄蜂)",
+              "型号": "AT1",
+              "北约代号": "Snapper",
+              "美国代号": "AT1",
+              "数据来源": "fas_20251202/at-1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "UAZ-69",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "c841e3ad7569ce4d98cf1c10eb6fbcd4",
+            "Name": "UAZ-69",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "吉普车",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载平台": "AT1SNAPPER反坦克导弹",
+              "描述": "四个导弹发射器可垂直旋转至发射状态;导弹与发射器均覆盖有帆布材质的防护罩,使整车外观类似婴儿车。发射时,帆布罩会被折叠至车辆后部,发射器也会向下旋转至车辆后方。由于UAZ-69属于小型车辆,因此并未配备备用弹药。导弹的操作人员(两名)位于车辆前部,那里还配备了火控系统;同时,该导弹也可通过外部遥控装置进行发射。",
+              "数据来源": "fas_20251202/at-1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "BRDM",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "598262c48dc242ca1a8178e020910045",
+            "Name": "BRDM",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "两栖侦察车",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载平台": "AT1SNAPPER反坦克导弹",
+              "描述": "改装车型配备了三个可垂直旋转的发射器,发射时装甲板会自动向两侧打开。与UAZ-69类似,BRDM型号也支持外部遥控操作,不过通常仍由车内的两名操作员负责发射任务。这类发射车在20世纪70年代仍被多支华沙条约军队所使用。",
+              "数据来源": "fas_20251202/at-1"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AT1SNAPPER",
+        "predicate": "使用",
+        "object": "UAZ-69"
+      },
+      {
+        "subject": "AT1SNAPPER",
+        "predicate": "使用",
+        "object": "BRDM"
+      }
+    ]
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "dealStatus": 1,
+  "task_id": "22686674-99a1-4ab9-a216-cd73b0cc1e89",
+  "text_id": "srd_alr69srd",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANALR69 雷达告警接收器",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "75d1417fc86cdcbc754778a7f8676d53",
+            "Name": "ANALR69 雷达告警接收器",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "ANALR69",
+              "类别": "雷达告警接收器",
+              "搭载平台": "AC130U 飞机",
+              "发布日期": "1998年4月30日",
+              "发布机构": "特种作战部队任务领域组航空系统中心",
+              "地址": "威特帕特森空军基地,俄亥俄州 454337233",
+              "数据来源": "fas_20251202/srd_alr69srd"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AC130U 飞机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "e34f0a039a9eebe331b6bb71b51b97ef",
+            "Name": "AC130U 飞机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "AC130U",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/srd_alr69srd"
+            }
+          }
+        ]
+      },
+      {
+        "name": "威特帕特森空军基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "95fbd4eb91cab1f3b0419d37beed01ca",
+            "Name": "威特帕特森空军基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "美国",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地址": "威特帕特森空军基地,俄亥俄州 454337233",
+              "数据来源": "fas_20251202/srd_alr69srd"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANALR69 雷达告警接收器",
+        "predicate": "使用",
+        "object": "AC130U 飞机"
+      },
+      {
+        "subject": "ANALR69 雷达告警接收器",
+        "predicate": "位于",
+        "object": "威特帕特森空军基地"
+      },
+      {
+        "subject": "AC130U 飞机",
+        "predicate": "位于",
+        "object": "威特帕特森空军基地"
+      }
+    ]
+  },
+  "error_msg": ""
+}

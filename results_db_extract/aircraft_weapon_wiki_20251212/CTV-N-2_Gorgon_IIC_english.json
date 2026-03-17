@@ -1,0 +1,137 @@
+{
+  "dealStatus": 1,
+  "task_id": "ffc531f8-be1c-4f22-ab97-bc2f9d7fe0d7",
+  "text_id": "CTV-N-2_Gorgon_IIC_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "CTVN2 Gorgon IIC",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "40cf4c5918dd56de45befccf4810b479",
+            "Name": "CTVN2 Gorgon IIC",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "Singer Manufacturing Company",
+            "length": "19英尺7英寸(5.97米)",
+            "weight": "1,950磅(880公斤)",
+            "image_url": "",
+            "ExtendInfo": {
+              "翼展": "11英尺6英寸(3.51米)",
+              "发动机": "脉冲喷气发动机(Pulsejet),推力为330磅力(1,500牛顿)",
+              "作战范围": "80英里(130公里)",
+              "最大速度": "450英里/小时(720公里/小时)",
+              "制导方式": "主动雷达制导(Active radar homing)",
+              "备注": "CTVN2 Gorgon IIC还曾被命名为KGNKUN和CTV2。它最初是一款实验性无人机,由美国海军在二战末期研制,主要用于测试导弹的制导系统。该机型既可作为攻击性武器使用,也可作为目标无人机使用(型号TD3N/KD2N)。",
+              "数据来源": "aircraft_weapon_wiki_20251212/CTV-N-2_Gorgon_IIC_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "RTVN15",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "5ce93303bedc13f65287b1abdb10725f",
+            "Name": "RTVN15",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "发动机": "脉冲喷气发动机移至机身内部",
+              "制导方式": "雷达与红外制导相结合的复合制导系统",
+              "备注": "RTVN15仅进行了三次试飞后便被终止开发。唯一一架RTVN15飞机由美国海军捐赠给国家航空航天博物馆(Steven F. Udvar-Hazy Center),目前在该博物馆展出。",
+              "数据来源": "aircraft_weapon_wiki_20251212/CTV-N-2_Gorgon_IIC_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Singer Manufacturing Company",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "fda02511a07b018ad5fc5bf4af51fa46",
+            "Name": "Singer Manufacturing Company",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "导弹生产",
+            "KeyProducts": "Gorgon IIC导弹",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/CTV-N-2_Gorgon_IIC_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "25afd19def51b7b4e45f377cd011570b",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/CTV-N-2_Gorgon_IIC_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "国家航空航天博物馆(Steven F. Udvar-Hazy Center)",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "d4a6969f597b1f0ff53a406c2644c442",
+            "Name": "国家航空航天博物馆(Steven F. Udvar-Hazy Center)",
+            "Location": "美国",
+            "Description": "收藏了唯一一架RTVN15飞机",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/CTV-N-2_Gorgon_IIC_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "CTVN2 Gorgon IIC",
+        "predicate": "制造",
+        "object": "Singer Manufacturing Company"
+      },
+      {
+        "subject": "CTVN2 Gorgon IIC",
+        "predicate": "使用",
+        "object": "美国海军"
+      },
+      {
+        "subject": "RTVN15",
+        "predicate": "位于",
+        "object": "国家航空航天博物馆(Steven F. Udvar-Hazy Center)"
+      },
+      {
+        "subject": "RTVN15",
+        "predicate": "基于",
+        "object": "Gorgon II"
+      }
+    ]
+  }
+}

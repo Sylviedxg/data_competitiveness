@@ -1,0 +1,145 @@
+{
+  "dealStatus": 1,
+  "task_id": "d7acf3be-c526-45d0-a1e0-ff839f72cd56",
+  "text_id": "Falie_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Falie",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "839142ca1264ad261e2e01f9bf14ba15",
+            "Name": "Falie",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "33.4米(110英尺)",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "Spencers Gulf Transport Company(1922-1982年), 南澳大利亚政府(1980年至今)",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "Falie",
+              "建造时间": "1919-1920年",
+              "建造者": "W. Richter Uitdenbogaardt公司",
+              "建造地点": "荷兰马斯卢伊斯",
+              "船型": "纵帆船(schooner)",
+              "历史用途": "沿海贸易, 军需运输舰, 巡逻任务(悉尼港区域)",
+              "服役时间": "1922年至今",
+              "退役时间": "1982年",
+              "现状": "被南澳大利亚政府用于文物保护",
+              "曾用名": "Hollands Trouw(1919-1922年)",
+              "所属国家": "澳大利亚",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Falie_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "南澳大利亚政府",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "c0fb9530a569bf08966dc7b94405c905",
+            "Name": "南澳大利亚政府",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "所属国家": "澳大利亚",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Falie_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Spencers Gulf Transport Company",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "2f7de1ceccb740198d4f9a44a8d42d91",
+            "Name": "Spencers Gulf Transport Company",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "运输",
+            "KeyProducts": "Falie号帆船",
+            "MajorCustomers": "南澳大利亚政府",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "Spencers Gulf Transport Company",
+              "所属国家": "澳大利亚",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Falie_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "澳大利亚皇家海军(RAN)",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "799c5f096cedf8ebc64f996aed9c4c7c",
+            "Name": "澳大利亚皇家海军(RAN)",
+            "ServiceBranch": "海军",
+            "Country": "澳大利亚",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Falie_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Falie",
+        "predicate": "隶属",
+        "object": "Spencers Gulf Transport Company"
+      },
+      {
+        "subject": "Falie",
+        "predicate": "被征用",
+        "object": "澳大利亚皇家海军(RAN)"
+      },
+      {
+        "subject": "Falie",
+        "predicate": "被收购",
+        "object": "南澳大利亚政府"
+      },
+      {
+        "subject": "Spencers Gulf Transport Company",
+        "predicate": "拥有",
+        "object": "Falie"
+      },
+      {
+        "subject": "南澳大利亚政府",
+        "predicate": "拥有",
+        "object": "Falie"
+      }
+    ]
+  },
+  "error_msg": ""
+}

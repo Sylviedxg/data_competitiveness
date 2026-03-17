@@ -1,0 +1,98 @@
+{
+  "dealStatus": 1,
+  "task_id": "3b647e3b-dfaa-4a81-8845-bf5ef2eccbef",
+  "text_id": "EMGEPRON_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "EMGEPRON",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a55563bf36010b59e3e0c6ff0d4e218f",
+            "Name": "EMGEPRON",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "公司类型": "国有企业",
+              "所属行业": "造船、海军工程、海军武器装备、核推进技术",
+              "成立时间": "1982年",
+              "总部所在地": "巴西里约热内卢州的Ilha das Cobras岛",
+              "主要负责人": "弗朗西斯科安东尼奥德马加莱斯拉兰热拉(Francisco Antonio de Magalhes Laranjeira),海军预备役中将,现任首席执行官",
+              "母公司": "巴西海军",
+              "官方网站": "http://www.emgepron.com.br/",
+              "主要业务范围": "项目管理、武器制造、海洋服务、舰艇制造",
+              "代表性项目/产品": "Niteroi级护卫舰现代化改造项目、Barroso级护卫舰(Barroso V34)、Maca级巡逻艇、Tupi级潜艇(Tikuna S34)、FAJCMC、核技术支持、大陆架勘测、快速反应艇(LAR)的研制",
+              "其他重要业务": "FAJCMC、核技术合作",
+              "全球影响力": "产品主要出口至南美洲、非洲和亚洲地区",
+              "数据来源": "weapon_other_wiki_20251214/EMGEPRON_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "安哥拉海军发展计划(PRONAVAL)",
+        "type": "事件",
+        "attributes": [
+          {
+            "ID": "d29c34d773596e06ba2713c026cb1e27",
+            "Name": "安哥拉海军发展计划(PRONAVAL)",
+            "event_name": "",
+            "event_type": "",
+            "occurrence_time": "",
+            "location": "",
+            "initiator": "",
+            "participant": "",
+            "ExtendInfo": {
+              "备注": "旨在为安哥拉海军配备7艘Maca级巡逻艇",
+              "数据来源": "weapon_other_wiki_20251214/EMGEPRON_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SAMID",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "5dcea377c221542547e31f64aff3bd6b",
+            "Name": "SAMID",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "别名": "Ships Anti-missile Integrated Defense System",
+              "国家/地区": "德国、荷兰、塞尔维亚、匈牙利、意大利、法国、英国",
+              "数据来源": "weapon_other_wiki_20251214/EMGEPRON_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "EMGEPRON",
+        "predicate": "制造",
+        "object": "SAMID"
+      },
+      {
+        "subject": "EMGEPRON",
+        "predicate": "执行",
+        "object": "安哥拉海军发展计划(PRONAVAL)"
+      }
+    ]
+  },
+  "error_msg": ""
+}

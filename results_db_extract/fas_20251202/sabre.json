@@ -1,0 +1,92 @@
+{
+  "dealStatus": 1,
+  "task_id": "be5392cc-4c16-4f34-b4c3-2a239e5c5c52",
+  "text_id": "sabre",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Sabre装甲车",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "c2f8a8dc51b0d55b705f79a5c7badd61",
+            "Name": "Sabre装甲车",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "英国",
+            "manufacturer": "Scorpion底盘制造商, CVR(W)Fox型号制造商",
+            "length": "5.15米",
+            "weight": "8.13吨",
+            "image_url": "sabre.jpg",
+            "ExtendInfo": {
+              "宽度": "2.17米",
+              "高度": "2.17米",
+              "发动机": "Jaguar品牌排量为4.2升",
+              "乘员人数": "3人",
+              "武器配置": "30毫米Rarden火炮, 7.62毫米Hughes链式机枪",
+              "数据来源": "fas_20251202/sabre"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Rarden型30毫米火炮",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "6fc0b54d9227f5a9771f118bde4f71f2",
+            "Name": "Rarden型30毫米火炮",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Rarden公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/sabre"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Hughes公司制造的链式机枪",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "1c18a2a697b05a3fbf55730ba86d0742",
+            "Name": "Hughes公司制造的链式机枪",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Hughes公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/sabre"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Sabre装甲车",
+        "predicate": "使用",
+        "object": "Rarden型30毫米火炮"
+      },
+      {
+        "subject": "Sabre装甲车",
+        "predicate": "使用",
+        "object": "Hughes公司制造的链式机枪"
+      }
+    ]
+  }
+}

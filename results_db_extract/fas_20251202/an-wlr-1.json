@@ -1,0 +1,164 @@
+{
+  "dealStatus": 1,
+  "task_id": "1167022d-83e7-4e50-8239-7085306ad12d",
+  "text_id": "an-wlr-1",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANWLR1",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "be2d1c04fc9401772ff01b8f1290aedb",
+            "Name": "ANWLR1",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "第一种解决方案是对 ANWLR1H(V) 软件进行修改,使其能够识别 JTIDS 发射器,并防止这些信号被报告给操作员。第二种解决方案则是在软件基础上添加硬件模块,用于检测传入信号的功率水平;必要时,会将信号功率降低到一定程度,以避免其在 ANWLR1H(V) 放大器中产生干扰信号(即杂散信号)。这两种解决方案均采用了信号屏蔽技术(blanking)作为手动分析模式下的辅助手段。",
+              "数据来源": "fas_20251202/an-wlr-1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "USS CARL VINSON",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "408fb4ad01f3ca6e361029340061c466",
+            "Name": "USS CARL VINSON",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "这两个原型系统于 1995 年 9 月在USS CARL VINSON号军舰上进行了海上测试。",
+              "数据来源": "fas_20251202/an-wlr-1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "USS NIMITZ",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "0f25b8b505e0d9afdb7bcd277bc9a2be",
+            "Name": "USS NIMITZ",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "研究人员又在USS NIMITZ号军舰上对这两种方案进行了进一步测试,比较了它们在手动处理与自动处理模式下的性能差异。",
+              "数据来源": "fas_20251202/an-wlr-1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "JTIDS",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "d3d3f67d33cbbe33371b6547087979e6",
+            "Name": "JTIDS",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "第一种解决方案是对 ANWLR1H(V) 软件进行修改,使其能够识别 JTIDS 发射器,并防止这些信号被报告给操作员。",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/an-wlr-1"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANWLR1",
+        "predicate": "驻扎",
+        "object": "USS CARL VINSON"
+      },
+      {
+        "subject": "ANWLR1",
+        "predicate": "驻扎",
+        "object": "USS NIMITZ"
+      },
+      {
+        "subject": "ANWLR1",
+        "predicate": "使用",
+        "object": "信号屏蔽技术"
+      },
+      {
+        "subject": "ANWLR1",
+        "predicate": "识别",
+        "object": "JTIDS"
+      }
+    ]
+  }
+}

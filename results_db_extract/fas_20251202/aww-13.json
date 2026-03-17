@@ -1,0 +1,146 @@
+{
+  "dealStatus": 1,
+  "task_id": "50d20b04-a954-4ac0-91db-52d957574980",
+  "text_id": "aww-13",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANAWW13",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "4e92d489904a05c53228cebea02beebf",
+            "Name": "ANAWW13",
+            "Model": "ANAWW13",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "L波段",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "指挥控制及数据传输",
+              "数据来源": "fas_20251202/aww-13"
+            }
+          }
+        ]
+      },
+      {
+        "name": "FA18战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "3b6ae4d1ff08ae6c1175d27deb932c8a",
+            "Name": "FA18战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "FA18",
+            "category_code": "",
+            "category_name": "战斗机",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/aww-13"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Rapid Targeting System",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "2eb275d774b7591bf53e6136fd8fceb7",
+            "Name": "Rapid Targeting System",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "快速目标定位系统",
+              "功能": "将目标信息及图像直接传输至FA18战斗机的驾驶舱",
+              "数据来源": "fas_20251202/aww-13"
+            }
+          }
+        ]
+      },
+      {
+        "name": "无人机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "aba54ed9ffcbc5a78fc0707addd5eea1",
+            "Name": "无人机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "无人机",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/aww-13"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Rapid Targeting System",
+        "predicate": "传输",
+        "object": "FA18战斗机"
+      },
+      {
+        "subject": "ANAWW13",
+        "predicate": "使用",
+        "object": "FA18战斗机"
+      },
+      {
+        "subject": "无人机",
+        "predicate": "提供",
+        "object": "图像"
+      }
+    ]
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "dealStatus": 1,
+  "task_id": "ca238b1b-c867-4a6f-a3f9-c8ebd7624b21",
+  "text_id": "未识别型号_221",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "MASC 海上预警机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "33ef5415a9c3b6c4fed36e26816e3b71",
+            "Name": "MASC 海上预警机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "旋转翼舰载空中监视与控制飞机",
+              "生产厂商": "阿古斯特-韦斯特兰公司(Agusta Westland)",
+              "服役时间": "2018年(暂定)",
+              "备注": "原计划能在 2018 年以此取代现役“海王”(Sea King)ASAC MK7 预警直升机。由于资金短缺，现行 MASC 计划将推迟 5 年。",
+              "数据来源": "世界航母雷达与电子战系统手册/wsb_221"
+            }
+          }
+        ]
+      },
+      {
+        "name": "默林",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "61c6999334d44f1b805b284c1eb87ee9",
+            "Name": "默林",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "“默林”直升机的改型是 MASC 预警机的候选平台",
+              "数据来源": "世界航母雷达与电子战系统手册/wsb_221"
+            }
+          }
+        ]
+      },
+      {
+        "name": "海王",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "395417085c201e2f704ba12ddc9cfe0b",
+            "Name": "海王",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "Sea King",
+              "备注": "现役“海王”(Sea King)ASAC MK7 预警直升机",
+              "数据来源": "世界航母雷达与电子战系统手册/wsb_221"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "默林",
+        "predicate": "改装",
+        "object": "MASC 海上预警机"
+      },
+      {
+        "subject": "MASC 海上预警机",
+        "predicate": "替代",
+        "object": "海王"
+      }
+    ]
+  }
+}

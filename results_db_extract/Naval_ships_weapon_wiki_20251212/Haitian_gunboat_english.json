@@ -1,0 +1,183 @@
+{
+  "dealStatus": 1,
+  "task_id": "f874ac2c-108b-4393-b272-d3a8447390ec",
+  "text_id": "Haitian_gunboat_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "La Libert号",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "1bcec59766d3bc723ff02c06623cf061",
+            "Name": "La Libert号",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "196英尺(60米)",
+            "width": "26英尺(7.9米)",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "La Libert",
+              "建造时间": "1910年",
+              "退役时间": "1911年",
+              "母港": "太子港(Port-au-Prince)",
+              "最终命运": "在太子港港口发生爆炸事故后沉没",
+              "类型": "货船(Cargo ship)",
+              "排水量": "500吨",
+              "吃水深度": "13英尺(4.0米)",
+              "推进方式": "蒸汽发动机,单螺旋桨",
+              "航速": "12节(约22公里/小时)",
+              "武器装备": "2门5740型霍奇基斯火炮(Hotchkiss guns)",
+              "服役经历": "最初作为Earl King号货船投入使用,但在1911年的海地革命期间被改装成炮艇",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Haitian_gunboat_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Earl King",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "918afaf71b94f90e2be4ea8fc9d95571",
+            "Name": "Earl King",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "Earl King",
+              "建造时间": "1909年",
+              "下水时间": "1910年",
+              "退役时间": "1910年",
+              "最终命运": "同年被海地海军(Haitian Navy)接收并投入使用",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Haitian_gunboat_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "太子港",
+        "type": "港口",
+        "attributes": [
+          {
+            "ID": "6417addc23ff883dc2b13d56320ea5aa",
+            "Name": "太子港",
+            "e_name": "",
+            "c_name": "",
+            "alt_name": "",
+            "country_code": "",
+            "country_name": "海地",
+            "continent_e_name": "",
+            "continent_c_name": "",
+            "locode": "",
+            "longitude": "",
+            "latitude": "",
+            "port_type": "",
+            "port_type_name": "",
+            "port_type_c_name": "",
+            "related_anch_id": "",
+            "related_anch_name": "",
+            "related_anch_c_name": "",
+            "area_code_name": "",
+            "area_name": "",
+            "area_c_name": "",
+            "anchorages": "",
+            "ports": "",
+            "terminals_cnt": "",
+            "berths_cnt": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "太子港",
+              "最终命运": "La Libert号在太子港港口发生爆炸事故后沉没",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Haitian_gunboat_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "海地海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "34929b8bf38e817d8e0e277b8616d5c6",
+            "Name": "海地海军",
+            "ServiceBranch": "海军",
+            "Country": "海地",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Haitian_gunboat_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "La Libert号",
+        "predicate": "位于",
+        "object": "太子港"
+      },
+      {
+        "subject": "La Libert号",
+        "predicate": "隶属",
+        "object": "海地海军"
+      },
+      {
+        "subject": "Earl King",
+        "predicate": "更名",
+        "object": "La Libert号"
+      }
+    ]
+  }
+}

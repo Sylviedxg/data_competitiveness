@@ -1,0 +1,123 @@
+{
+  "dealStatus": 1,
+  "task_id": "fe6d4297-a70e-4e5a-9254-26e8dce41ce2",
+  "text_id": "x-61",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Dynetics X61 Gremlins",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "114f068ca24750f4d6eddbad400b797a",
+            "Name": "Dynetics X61 Gremlins",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "Dynetics公司",
+            "length": "4.2米(13.8英尺)",
+            "weight": "680公斤(1500磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "宽度": "57厘米(22英寸)",
+              "载荷能力": "66公斤(145磅)",
+              "飞行性能": "最大飞行速度:0.6马赫;航程:560公里(350英里)",
+              "动力系统": "配备1台Williams F107涡轮风扇发动机,推力为3.1千牛顿(700磅力)",
+              "回收机制": "任务结束后,该无人机可由发射它的C-130运输机在空中直接回收;若回收失败,其内置的降落伞系统可确保其安全着陆",
+              "模块化设计": "该无人机具备高度模块化的结构,可搭载各种传感器电子战设备以及微型智能武器",
+              "数据来源": "designation-systems_20251217/x-61"
+            }
+          }
+        ]
+      },
+      {
+        "name": "C-130赫拉克勒斯运输机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "0e7ec2761a3ddf9997833170c34ae62d",
+            "Name": "C-130赫拉克勒斯运输机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "C-130赫拉克勒斯",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/x-61"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Kratos公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "093299b2dbb7a536be1cce67a0ab8944",
+            "Name": "Kratos公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "无人机制造",
+            "KeyProducts": "X61A无人机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/x-61"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Dynetics公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "30b6b4df5c72f536620576e277002725",
+            "Name": "Dynetics公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "无人机研发与制造",
+            "KeyProducts": "X61A无人机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/x-61"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Dynetics X61 Gremlins",
+        "predicate": "制造",
+        "object": "Kratos公司"
+      },
+      {
+        "subject": "Dynetics X61 Gremlins",
+        "predicate": "使用",
+        "object": "C-130赫拉克勒斯运输机"
+      },
+      {
+        "subject": "Dynetics公司",
+        "predicate": "制造",
+        "object": "Dynetics X61 Gremlins"
+      }
+    ]
+  }
+}

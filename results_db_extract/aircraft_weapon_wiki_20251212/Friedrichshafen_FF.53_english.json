@@ -1,0 +1,103 @@
+{
+  "dealStatus": 1,
+  "task_id": "98ca3a3b-f6c4-47c3-a460-6133dac5107e",
+  "text_id": "Friedrichshafen_FF.53_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "FF.53",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "872442acb18e6aa78e2da71802e9243a",
+            "Name": "FF.53",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "鱼雷轰炸水上飞机",
+              "制造商": "弗里德里希斯哈芬飞机制造公司(Flugzeugbau Friedrichshafen)",
+              "生产数量": "3架",
+              "首次飞行": "1918年7月30日",
+              "所属部队": "德国帝国海军(Kaiserliche Marine)的海军航空部队",
+              "设计基础": "G.IIIa和G.IV重型轰炸机",
+              "发动机类型": "梅赛德斯D.IVa型直列六缸水冷发动机",
+              "发动机数量": "2台",
+              "单台发动机功率": "190千瓦(260马力)",
+              "螺旋桨类型": "双叶螺旋桨",
+              "机组人员": "3人",
+              "武器": "1枚鱼雷",
+              "后续用途": "远程海上巡逻机",
+              "数据来源": "aircraft_weapon_wiki_20251212/Friedrichshafen_FF.53_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "弗里德里希斯哈芬飞机制造公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "9f7ff8afadeaa1bc186b2b1186992006",
+            "Name": "弗里德里希斯哈芬飞机制造公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "弗里德里希斯哈芬飞机制造公司",
+              "英文名称": "Flugzeugbau Friedrichshafen GmbH",
+              "数据来源": "aircraft_weapon_wiki_20251212/Friedrichshafen_FF.53_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国帝国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "0de78f55871f7ac2feac1fdc62501e39",
+            "Name": "德国帝国海军",
+            "ServiceBranch": "海军",
+            "Country": "德国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Friedrichshafen_FF.53_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "FF.53",
+        "predicate": "制造",
+        "object": "弗里德里希斯哈芬飞机制造公司"
+      },
+      {
+        "subject": "FF.53",
+        "predicate": "隶属",
+        "object": "德国帝国海军"
+      }
+    ]
+  }
+}

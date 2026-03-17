@@ -1,0 +1,117 @@
+{
+  "dealStatus": 1,
+  "task_id": "6c17624f-73a6-4157-a2eb-d45d6d97a362",
+  "text_id": "SatNOGS",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "SatNOGS卫星地面站网络",
+        "type": "卫通站",
+        "attributes": [
+          {
+            "ID": "b6398cbb94d3c43593aecb99f0ddebf5",
+            "Name": "SatNOGS卫星地面站网络",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "status": "",
+            "antenna_count": "",
+            "antenna_diameter": "",
+            "antenna_manufacturer": "",
+            "uplink": "",
+            "downlink": "",
+            "datefiled": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "SatNOGS(Satellite Networked Open Ground Stations)是一个基于开源软件和硬件的平台,旨在构建一个用于低地球轨道卫星地面站的分布式观测网络。该项目通过开发多个子项目来实现其目标: - 网络管理工具(Web应用程序): 用于调度各地面站之间的观测任务。 - 数据库: 允许用户提交当前在轨卫星的发射器信息;相关数据可通过API获取。 - 地面站客户端软件: 运行在地面站(通常为嵌入式系统上),负责接收观测数据并将其发送回网络管理系统。 - 地面站硬件: 采用开源设计,包含旋转装置天线及电子设备;这些组件大多由3D打印技术制造而成。",
+              "数据来源": "satellite_station_20251217/SatNOGS"
+            }
+          }
+        ]
+      },
+      {
+        "name": "OPSSAT立方体卫星",
+        "type": "卫星",
+        "attributes": [
+          {
+            "ID": "c949bac67b69e67945e493bb83d2b3e1",
+            "Name": "OPSSAT立方体卫星",
+            "acquire_time": "",
+            "satellite_no": "",
+            "intl_code": "",
+            "e_name": "",
+            "satellite_altname": "",
+            "type_code": "",
+            "type_name": "",
+            "usage_code": "",
+            "usage_name": "",
+            "constellation": "",
+            "country_code": "",
+            "country_name": "",
+            "object_type_code": "",
+            "object_type_name": "",
+            "object_status_code": "",
+            "object_status_name": "",
+            "classification": "",
+            "owner_code": "",
+            "owner_name": "",
+            "dry_mass": "",
+            "total_mass": "",
+            "length": "",
+            "diamet": "",
+            "span": "",
+            "shape": "",
+            "rcs_size": "",
+            "launch_date": "",
+            "lauch_site_code": "",
+            "lauch_site_name": "",
+            "decay_date": "",
+            "period": "",
+            "inclination": "",
+            "apogee": "",
+            "perigee": "",
+            "sat_desc": "欧洲航天局(ESA)在2019年12月利用SatNOGS网络,对OPSSAT立方体卫星进行了初步状态监测",
+            "vehicle": "",
+            "application": "",
+            "operator": "",
+            "contractors": "",
+            "equipment": "",
+            "configuration": "",
+            "propulsion": "",
+            "sat_power": "",
+            "lifetime": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "satellite_station_20251217/SatNOGS"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "欧洲航天局",
+        "predicate": "监测",
+        "object": "OPSSAT立方体卫星"
+      },
+      {
+        "subject": "SatNOGS卫星地面站网络",
+        "predicate": "使用",
+        "object": "OPSSAT立方体卫星"
+      }
+    ]
+  }
+}

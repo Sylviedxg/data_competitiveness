@@ -1,0 +1,169 @@
+{
+  "dealStatus": 1,
+  "task_id": "b953d20c-1098-4421-913d-c6a287553ccd",
+  "text_id": "Bristol_Bagshot_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "95型Bagshot战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "c3b1737f12fe463cafd6752dc60a0048",
+            "Name": "95型Bagshot战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "战斗机",
+            "category_name": "",
+            "country_code": "英国",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "布里斯托尔飞机公司(Bristol Aeroplane Company)",
+              "设计师": "弗兰克巴恩韦尔(Frank Barnwell)",
+              "生产数量": "1架",
+              "首飞时间": "1927年7月15日",
+              "所属国家": "英国",
+              "长度": "44英尺11英寸(13.69米)",
+              "翼展": "70英尺0英寸(21.34米)",
+              "高度": "9英尺6英寸(2.89米)",
+              "翼面积": "840平方英尺(78.04平方米)",
+              "空重": "5,100磅(2,313千克)",
+              "总重": "8,195磅(3,717千克)",
+              "动力系统": "2台布里斯托尔朱庇特VI型发动机(每台450马力/336千瓦)",
+              "最大时速": "125英里/小时(201公里/小时)",
+              "武器配置": "2门科文垂兵工厂制造的37毫米火炮, 2挺刘易斯.303毫米机枪",
+              "机组人员": "3人",
+              "数据来源": "aircraft_weapon_wiki_20251212/Bristol_Bagshot_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "布里斯托尔朱庇特VI型发动机",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "af178ae1100955dc21cce75e700558ba",
+            "Name": "布里斯托尔朱庇特VI型发动机",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "布里斯托尔飞机公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功率": "450马力(340千瓦)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Bristol_Bagshot_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "科文垂兵工厂",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "2e513fe7f46c67b31430865f8f890158",
+            "Name": "科文垂兵工厂",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "制造火炮",
+            "KeyProducts": "37毫米火炮",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Bristol_Bagshot_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "刘易斯机枪",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "ea8eadb3aa2c8a1696e97a1196482e00",
+            "Name": "刘易斯机枪",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "刘易斯机枪公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Bristol_Bagshot_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "布里斯托尔飞机公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "5d9442e2b4e1906b6a5c6f86d5a7dcff",
+            "Name": "布里斯托尔飞机公司",
+            "Country": "英国",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "95型Bagshot战斗机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Bristol_Bagshot_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "95型Bagshot战斗机",
+        "predicate": "制造",
+        "object": "布里斯托尔飞机公司"
+      },
+      {
+        "subject": "95型Bagshot战斗机",
+        "predicate": "使用",
+        "object": "布里斯托尔朱庇特VI型发动机"
+      },
+      {
+        "subject": "95型Bagshot战斗机",
+        "predicate": "使用",
+        "object": "科文垂兵工厂制造的37毫米火炮"
+      },
+      {
+        "subject": "95型Bagshot战斗机",
+        "predicate": "使用",
+        "object": "刘易斯.303毫米机枪"
+      },
+      {
+        "subject": "科文垂兵工厂制造的37毫米火炮",
+        "predicate": "制造",
+        "object": "科文垂兵工厂"
+      },
+      {
+        "subject": "刘易斯.303毫米机枪",
+        "predicate": "制造",
+        "object": "刘易斯机枪公司"
+      }
+    ]
+  }
+}

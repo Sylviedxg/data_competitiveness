@@ -1,0 +1,157 @@
+{
+  "dealStatus": 1,
+  "task_id": "2efc9a2b-74fa-408e-9386-0d0252292a14",
+  "text_id": "karte084_Cobra_Judy",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANSPQ11 Cobra Judy",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "647156b330482bcf3d6099ca5ece6678",
+            "Name": "ANSPQ11 Cobra Judy",
+            "Model": "ANSPQ11",
+            "Alias": "Cobra Judy",
+            "Category": "远程监视雷达",
+            "Role": "",
+            "Manufacturer": "Raytheon",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "S波段(IEEE命名方式)或EF波段(北约命名方式)",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "7米",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "USNS Observation Island号军舰",
+            "Time": "1981年",
+            "Status": "",
+            "image_url": "logosRaytheon.logo.png",
+            "ExtendInfo": {
+              "频率": "29003100 MHz(S波段)",
+              "探测范围": "2000海里(约3700公里)",
+              "重量": "250吨",
+              "高度": "超过40英尺",
+              "天线单元数量": "12,288个",
+              "信号源": "16个行波管",
+              "描述": "该雷达专为探测和跟踪俄罗斯从西向东发射的洲际弹道导弹而设计。",
+              "数据来源": "radartutorial/karte084_Cobra_Judy"
+            }
+          }
+        ]
+      },
+      {
+        "name": "USNS Observation Island",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "f834e8799722f819cfc016055c990aa1",
+            "Name": "USNS Observation Island",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载平台": "ANSPQ11 Cobra Judy雷达",
+              "数据来源": "radartutorial/karte084_Cobra_Judy"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Raytheon",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "d336ff22046d57f65bade07372977935",
+            "Name": "Raytheon",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "logosRaytheon.logo.png",
+            "ExtendInfo": {
+              "制造商": "Raytheon",
+              "数据来源": "radartutorial/karte084_Cobra_Judy"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "e1f9631ecc2f9fd402540ba2908af435",
+            "Name": "Christian Wolff",
+            "FullName": "Christian Wolff",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "作者": "Christian Wolff",
+              "数据来源": "radartutorial/karte084_Cobra_Judy"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANSPQ11 Cobra Judy",
+        "predicate": "使用",
+        "object": "USNS Observation Island"
+      },
+      {
+        "subject": "ANSPQ11 Cobra Judy",
+        "predicate": "制造",
+        "object": "Raytheon"
+      },
+      {
+        "subject": "Christian Wolff",
+        "predicate": "发布",
+        "object": "YouTube"
+      }
+    ]
+  }
+}

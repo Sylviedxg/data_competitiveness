@@ -1,0 +1,207 @@
+{
+  "dealStatus": 1,
+  "task_id": "c1fb262d-9a19-46dd-9a3f-8ef13419a962",
+  "text_id": "m-26",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AIM26猎鹰",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "d93089ad8f25d96404a0a0f377acdefc",
+            "Name": "AIM26猎鹰",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "休斯公司",
+            "length": "2.14米",
+            "weight": "92公斤",
+            "image_url": "",
+            "ExtendInfo": {
+              "射程": "816公里",
+              "弹头": "W54核裂变弹头(爆炸当量0.25千吨)",
+              "推进系统": "Thiokol M60固体燃料火箭发动机(推力26千牛顿)",
+              "最大飞行速度": "2马赫",
+              "数据来源": "designation-systems_20251217/m-26"
+            }
+          }
+        ]
+      },
+      {
+        "name": "休斯公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "3eb308009c62e4f80aac0252fa98744c",
+            "Name": "休斯公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "导弹研发与制造",
+            "KeyProducts": "AIM26猎鹰导弹",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-26"
+            }
+          }
+        ]
+      },
+      {
+        "name": "W54核裂变弹头",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "bfa16c59eae1503a0bbcfc0be11aa920",
+            "Name": "W54核裂变弹头",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "爆炸当量": "0.25千吨",
+              "数据来源": "designation-systems_20251217/m-26"
+            }
+          }
+        ]
+      },
+      {
+        "name": "F-102截击机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "9c51506dc7ec89723b9ebf2900801af8",
+            "Name": "F-102截击机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-26"
+            }
+          }
+        ]
+      },
+      {
+        "name": "RB27",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "30bc61d6d8d56660231d4ca40a4b8af4",
+            "Name": "RB27",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "瑞典",
+            "manufacturer": "休斯公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "别名": "AIM26B",
+              "数据来源": "designation-systems_20251217/m-26"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AIM7麻雀导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "473110bf7f2fecefb77cb177682c892f",
+            "Name": "AIM7麻雀导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-26"
+            }
+          }
+        ]
+      },
+      {
+        "name": "J-35龙战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "b0be3196d7055981b976c8df49719c68",
+            "Name": "J-35龙战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "瑞典",
+              "数据来源": "designation-systems_20251217/m-26"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "休斯公司",
+        "predicate": "制造",
+        "object": "AIM26猎鹰"
+      },
+      {
+        "subject": "休斯公司",
+        "predicate": "制造",
+        "object": "RB27"
+      },
+      {
+        "subject": "F-102截击机",
+        "predicate": "使用",
+        "object": "AIM26猎鹰"
+      },
+      {
+        "subject": "J-35龙战斗机",
+        "predicate": "使用",
+        "object": "RB27"
+      },
+      {
+        "subject": "AIM26猎鹰",
+        "predicate": "使用",
+        "object": "W54核裂变弹头"
+      }
+    ]
+  }
+}

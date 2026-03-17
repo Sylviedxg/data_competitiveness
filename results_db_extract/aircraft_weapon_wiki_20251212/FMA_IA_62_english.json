@@ -1,0 +1,93 @@
+{
+  "dealStatus": 1,
+  "task_id": "db384c19-59d2-4d2f-89ec-19c061fd1171",
+  "text_id": "FMA_IA_62_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "FMA IA 62",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "80a4c301dd5a4a9e07d81aded78d1442",
+            "Name": "FMA IA 62",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "教练机",
+              "制造商": "阿根廷FMA(Fabrica Militar de Aviones)",
+              "状态": "已取消的项目",
+              "设计阶段": "设计阶段",
+              "机组人员": "2人(飞行员和教练员)",
+              "长度": "11.30米",
+              "翼展": "10.53米",
+              "高度": "3.45米",
+              "翼面积": "19.4平方米",
+              "空重": "1,460千克",
+              "总重": "2,528千克",
+              "动力系统": "1台Turbomeca Astazou XIV F发动机,功率405千瓦(543马力)",
+              "最大速度": "412公里/小时(256英里/小时,222节)",
+              "航程": "1,080公里",
+              "实用升限": "6,750米",
+              "武器装备": "2挺固定式前射7.62毫米机枪(安装在机翼上),可挂载副油箱(位于机翼下方)",
+              "用途": "初级教练机,侦察机,轻型攻击机",
+              "数据来源": "aircraft_weapon_wiki_20251212/FMA_IA_62_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Turbomeca Astazou XIV F",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "0ee13e360cbbbb57c36fc0e8275204eb",
+            "Name": "Turbomeca Astazou XIV F",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "发动机",
+              "功率": "405千瓦(543马力)",
+              "数据来源": "aircraft_weapon_wiki_20251212/FMA_IA_62_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "FMA IA 62",
+        "predicate": "制造",
+        "object": "阿根廷FMA(Fabrica Militar de Aviones)"
+      },
+      {
+        "subject": "FMA IA 62",
+        "predicate": "使用",
+        "object": "Turbomeca Astazou XIV F"
+      }
+    ]
+  }
+}

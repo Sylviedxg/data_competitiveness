@@ -1,0 +1,158 @@
+{
+  "dealStatus": 1,
+  "task_id": "288638f6-89f2-49d8-9237-51c8abe4a7bf",
+  "text_id": "Victoria_Barracks_Windsor",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "维多利亚军营",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "38d93a4286ccdd9de6eb058f1121cc6c",
+            "Name": "维多利亚军营",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "冷流卫队(Coldstream Guards)第1营(1st Battalion, Coldstream Guards)",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "第11步兵旅及东南总部(11th Infantry Brigade and Headquarters South East)",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "英格兰伯克郡的温莎市(Windsor)",
+              "历史沿革": "该军营最初建于1853年,后于1911年进行了扩建。旧军营于1988年被完全拆除,新的军营则建于1989年至1993年间",
+              "运营者": "英国陆军(British Army)",
+              "管理者": "英国国防部(Ministry of Defence)",
+              "其他信息": "这里仍是英国军队执行换岗仪式的基地。温莎城堡的换岗仪式每周二周四和周六上午11点举行",
+              "数据来源": "military_supply_depot_251217/Victoria_Barracks_Windsor"
+            }
+          }
+        ]
+      },
+      {
+        "name": "冷流卫队第1营",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "ceb8dd1eed67e6ded913cbe175fd2046",
+            "Name": "冷流卫队第1营",
+            "ServiceBranch": "陆军",
+            "Country": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Victoria_Barracks_Windsor"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "14a3b419ea8c10495e015eb94e19c814",
+            "Name": "英国陆军",
+            "ServiceBranch": "",
+            "Country": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Victoria_Barracks_Windsor"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国国防部",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a4c2584517d701294bc2dc8bcc74a727",
+            "Name": "英国国防部",
+            "Country": "英国",
+            "FoundedYear": "",
+            "BusinessScope": "国防管理与运营",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Victoria_Barracks_Windsor"
+            }
+          }
+        ]
+      },
+      {
+        "name": "克鲁兹",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "3ed886e24a51fd2f109115ee1e646563",
+            "Name": "克鲁兹",
+            "FullName": "克鲁兹",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "英国",
+            "BirthPlace": "",
+            "CurrentPosition": "自称神父的入侵者",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Victoria_Barracks_Windsor"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "维多利亚军营",
+        "predicate": "驻扎",
+        "object": "冷流卫队第1营"
+      },
+      {
+        "subject": "冷流卫队第1营",
+        "predicate": "隶属",
+        "object": "第11步兵旅及东南总部"
+      },
+      {
+        "subject": "维多利亚军营",
+        "predicate": "运营",
+        "object": "英国陆军"
+      },
+      {
+        "subject": "维多利亚军营",
+        "predicate": "管理",
+        "object": "英国国防部"
+      },
+      {
+        "subject": "克鲁兹",
+        "predicate": "事件涉及",
+        "object": "维多利亚军营"
+      },
+      {
+        "subject": "泰晤士河谷警察",
+        "predicate": "处理",
+        "object": "克鲁兹"
+      }
+    ]
+  }
+}

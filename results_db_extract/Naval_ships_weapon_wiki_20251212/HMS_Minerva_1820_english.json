@@ -1,0 +1,130 @@
+{
+  "dealStatus": 1,
+  "task_id": "36b77627-cda6-4990-a1d9-b4b1c8a04678",
+  "text_id": "HMS_Minerva_1820_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "HMS Minerva",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "d8ec94ebfe388c63b02d7466bda75eab",
+            "Name": "HMS Minerva",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "1820年6月13日",
+            "service_status_code": "退役",
+            "service_status_name": "被拆解",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "五级护卫舰",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "建造地点": "朴茨茅斯造船厂",
+              "所属国家名称": "英国",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/HMS_Minerva_1820_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "朴茨茅斯造船厂",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "2853737639797e9e96873f38d8a84e51",
+            "Name": "朴茨茅斯造船厂",
+            "Location": "朴茨茅斯",
+            "Description": "造船厂",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/HMS_Minerva_1820_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "朴茨茅斯皇家海军博物馆",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "de1e0f88762f7fd0e9bd27c78abb3828",
+            "Name": "朴茨茅斯皇家海军博物馆",
+            "Location": "朴茨茅斯",
+            "Description": "收藏HMS Minerva船首像的博物馆",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/HMS_Minerva_1820_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Edward Hellyer",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "ca7f8d6984406a64fa91ef3b6e1530b6",
+            "Name": "Edward Hellyer",
+            "FullName": "Edward Hellyer",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "Hellyer Sons",
+            "PoliticalParty": "",
+            "CareerHistory": "雕刻师",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/HMS_Minerva_1820_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "HMS Minerva",
+        "predicate": "制造",
+        "object": "朴茨茅斯造船厂"
+      },
+      {
+        "subject": "船首像",
+        "predicate": "制造",
+        "object": "Edward Hellyer"
+      },
+      {
+        "subject": "船首像",
+        "predicate": "收藏",
+        "object": "朴茨茅斯皇家海军博物馆"
+      }
+    ]
+  },
+  "error_msg": ""
+}

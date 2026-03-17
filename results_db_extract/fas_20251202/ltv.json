@@ -1,0 +1,85 @@
+{
+  "dealStatus": 1,
+  "task_id": "af74f3f9-4d1d-4e2b-a2dc-e437936098a0",
+  "text_id": "ltv",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "轻型战术车辆",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "bd83c034bf7b23dde9a7f2d414d37252",
+            "Name": "轻型战术车辆",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "最大载荷能力": "2600磅（轻型配置）/4500磅（重型配置，理想目标为4999磅）",
+              "适配车辆": "轻型多用途车辆（轻型底盘）/重型多用途车辆及装甲车辆（重型底盘）",
+              "运输方式": "C-130运输机及其他大型飞机、铁路或海运",
+              "燃料类型": "JP8",
+              "性能要求": "能在公路及越野环境中正常运行，承受冲击振动等恶劣条件，持续承载规定载荷",
+              "防护性能": "装甲车辆抗穿透概率0.95（90%置信度，7.62毫米NATO穿甲弹，100米/秒，0度至360度方向），底部防护抵御12磅TNT炸药爆炸，乘员舱在车轮下方12磅TNT爆炸时保持完好",
+              "武器系统": "车顶配备武器支架，可安装M2、M60、M240、M249机枪或MK19榴弹发射器及其弹药箱",
+              "项目目标": "替代HMMWV，延长使用寿命，提升性能，引入先进安全技术",
+              "数据来源": "fas_20251202/ltv"
+            }
+          }
+        ]
+      },
+      {
+        "name": "HMMWV",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "a80678b275d0b9015d9faa80778db15f",
+            "Name": "HMMWV",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "项目目标": "被轻型战术车辆替代",
+              "数据来源": "fas_20251202/ltv"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "轻型战术车辆",
+        "predicate": "替代",
+        "object": "HMMWV"
+      },
+      {
+        "subject": "轻型战术车辆",
+        "predicate": "适配",
+        "object": "轻型多用途车辆"
+      },
+      {
+        "subject": "轻型战术车辆",
+        "predicate": "适配",
+        "object": "重型多用途车辆"
+      },
+      {
+        "subject": "轻型战术车辆",
+        "predicate": "适配",
+        "object": "装甲车辆"
+      }
+    ]
+  }
+}

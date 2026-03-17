@@ -1,0 +1,136 @@
+{
+  "dealStatus": 1,
+  "task_id": "a8ea4333-6e59-4c54-b775-397f8b5c405c",
+  "text_id": "m551a1",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "M551A1装甲侦察空降突击车(谢里丹型)",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "0f00c3fe4c057736ccab6caa591611d0",
+            "Name": "M551A1装甲侦察空降突击车(谢里丹型)",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "22英尺4英寸(约6.8米)",
+            "weight": "17吨",
+            "image_url": "",
+            "ExtendInfo": {
+              "宽度": "13英尺6英寸(约4.1米)",
+              "高度": "12英尺6英寸(约3.8米)",
+              "前进速度": "45英里/小时(约72公里/小时)",
+              "后退速度": "10英里/小时(约16公里/小时)",
+              "发动机": "Detroit Diesel 6V53T涡轮增压柴油发动机(300马力)",
+              "传动系统": "Allison TG2502A自动变速器(4速前进/1速后退)",
+              "越障能力": "能攀越49英寸(约1.2米)高的垂直障碍物",
+              "涉水深度": "48英寸(约1.2米)",
+              "主武器": "152毫米火炮及MGM51反坦克导弹发射器(20发常规弹药8枚反坦克导弹)",
+              "其他武器": "7.62毫米M240机枪、12.7毫米M2高射机枪",
+              "传感器与火控系统": "M129瞄准镜(放大倍率8倍,视野范围8度)、M44红外夜视仪(放大倍率9倍,视野范围6度)",
+              "维护信息": "由Robert Sherman负责维护;最初由John Pike设计",
+              "更新日期": "1998年9月12日星期六上午6:35:55",
+              "数据来源": "fas_20251202/m551a1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MGM51Shillelagh反坦克导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "5714c751748b89109c1483532be08406",
+            "Name": "MGM51Shillelagh反坦克导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "问题": "发射装置容易堵塞、发射过程可能干扰导弹的电子系统",
+              "数据来源": "fas_20251202/m551a1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第82空降师",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "7ca4fadc3a3f1470cfe1f54964f49c00",
+            "Name": "第82空降师",
+            "ServiceBranch": "空降部队",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/m551a1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Fort Irwin",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "05866ce3cf27cea925210c1fffc6da58",
+            "Name": "Fort Irwin",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "国家": "美国",
+              "描述": "国家训练中心中,仍有约330辆经过改装的M551车辆被用作模拟敌军坦克或装甲车辆的训练工具",
+              "数据来源": "fas_20251202/m551a1"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "M551A1装甲侦察空降突击车(谢里丹型)",
+        "predicate": "使用",
+        "object": "MGM51Shillelagh反坦克导弹"
+      },
+      {
+        "subject": "第82空降师",
+        "predicate": "使用",
+        "object": "M551A1装甲侦察空降突击车(谢里丹型)"
+      },
+      {
+        "subject": "Fort Irwin",
+        "predicate": "驻扎",
+        "object": "M551A1装甲侦察空降突击车(谢里丹型)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "dealStatus": 1,
+  "task_id": "0d484b95-3055-4ce2-9b1c-2c2b7c38d0b0",
+  "text_id": "x-rod",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "XROD项目",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "a5a0b1ae37c587e7cef09090a4dd6cc4",
+            "Name": "XROD项目",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "ARDEC公司的第一支援武器中心,近战武器中心",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "核心目标": "研发一种具备自主制导能力高精度打击能力的动能弹丸",
+              "作用距离": "至少4公里",
+              "杀伤力": "能够有效摧毁现有的或未来可能出现的各种装甲目标",
+              "应用场景": "提升M1A1坦克的作战效能,扩大美军在战斗中的先发制人优势",
+              "技术特点": "无需对坦克的火控系统进行任何改造",
+              "开发阶段": "开发阶段",
+              "测试内容": "验证其制导技术(包括制导命中试验),使用无制导替代弹药进行的发射测试",
+              "应用范围": "其他武器系统,如直升机发射的空对地/空对空导弹",
+              "来源与资源": "(DOD 101 Systems Land Warfare 120mm Ammunition) ( siteindx.html search.html Join FAS)",
+              "维护者": "Robert Sherman",
+              "原始创建者": "John Pike",
+              "更新时间": "1998年9月12日,星期六,上午6:35:55",
+              "数据来源": "fas_20251202/x-rod"
+            }
+          }
+        ]
+      },
+      {
+        "name": "M1A1坦克",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "d03bc0b92ab30277d7b0cf5b0a8a34ce",
+            "Name": "M1A1坦克",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "应用场景": "提升作战效能,延长使用寿命",
+              "数据来源": "fas_20251202/x-rod"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "XROD项目",
+        "predicate": "制造",
+        "object": "动能弹丸"
+      },
+      {
+        "subject": "XROD项目",
+        "predicate": "提升",
+        "object": "M1A1坦克"
+      },
+      {
+        "subject": "XROD项目",
+        "predicate": "使用",
+        "object": "直升机发射的空对地/空对空导弹"
+      }
+    ]
+  },
+  "error_msg": ""
+}

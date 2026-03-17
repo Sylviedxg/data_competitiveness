@@ -1,0 +1,79 @@
+{
+  "dealStatus": 1,
+  "task_id": "81c4a9b3-b118-4725-bc12-9f0acd1b0a93",
+  "text_id": "b-7",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "惯性上面级",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "76e373ddeb3804072af2a150039df548",
+            "Name": "惯性上面级",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "3.50米",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "SSB7A",
+              "直径": "2.30米",
+              "发动机类型": "United Tech. Orbus21(固体燃料发动机)",
+              "燃料类型": "固体燃料",
+              "推力": "173,500牛顿",
+              "发动机类型2": "United Tech. Orbus6E(固体燃料发动机)",
+              "燃料类型2": "固体燃料",
+              "推力2": "74,730牛顿",
+              "有效载荷": "2750公斤",
+              "首次投入使用": "1982年10月30日",
+              "服役状态": "仍在继续服役",
+              "执行发射任务次数": "25次",
+              "失败次数": "1次",
+              "使用运载火箭": "泰坦34D(Titan 34D)及泰坦IV(Titan IV)",
+              "备注": "该推进级被专门设计用于与航天飞机泰坦34D(Titan 34D)及泰坦IV(Titan IV)运载火箭配合使用,以实现卫星的发射任务",
+              "数据来源": "designation-systems_20251217/b-7"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波音公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "d763b2fdbe2af22909d195037b9ed486",
+            "Name": "波音公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "惯性上面级(IUS)的设计与制造",
+            "KeyProducts": "惯性上面级(IUS)",
+            "MajorCustomers": "航天飞机泰坦34D(Titan 34D)及泰坦IV(Titan IV)运载火箭",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/b-7"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "惯性上面级",
+        "predicate": "制造",
+        "object": "波音公司"
+      },
+      {
+        "subject": "惯性上面级",
+        "predicate": "使用",
+        "object": "泰坦34D(Titan 34D)及泰坦IV(Titan IV)运载火箭"
+      }
+    ]
+  }
+}

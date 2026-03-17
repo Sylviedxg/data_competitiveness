@@ -1,0 +1,87 @@
+{
+  "dealStatus": 1,
+  "task_id": "2565c0d3-9909-4a41-8bbd-f9b663ececce",
+  "text_id": "Farman_F.45_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "法曼F.45",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "eb47e79c777e5bbfd5058bb30ae254c1",
+            "Name": "法曼F.45",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "军用侦察机",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "法国",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "是",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "法曼(Farman)",
+              "生产数量": "1架",
+              "首飞时间": "1916年",
+              "机组人员": "2人",
+              "长度": "8.62米",
+              "翼展": "15.47米",
+              "高度": "3.79米",
+              "翼面积": "49平方米",
+              "空重": "760千克",
+              "总重": "1,200千克",
+              "动力装置": "一台雷诺8G型液冷八缸V型发动机(输出功率130千瓦/170马力)",
+              "最大速度": "153公里/小时(95英里/小时)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Farman_F.45_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "雷诺8G型液冷八缸V型发动机",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "fa06499c48a10c961f1bd8faae51d865",
+            "Name": "雷诺8G型液冷八缸V型发动机",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "法国",
+            "manufacturer": "雷诺",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "输出功率": "130千瓦/170马力",
+              "数据来源": "aircraft_weapon_wiki_20251212/Farman_F.45_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "法曼F.45",
+        "predicate": "制造",
+        "object": "法曼(Farman)"
+      },
+      {
+        "subject": "法曼F.45",
+        "predicate": "使用",
+        "object": "雷诺8G型液冷八缸V型发动机"
+      }
+    ]
+  }
+}

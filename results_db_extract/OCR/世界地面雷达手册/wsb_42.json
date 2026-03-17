@@ -1,0 +1,84 @@
+{
+  "dealStatus": 1,
+  "task_id": "51b09420-c7b1-4dfc-ab1b-c75d687d5ece",
+  "text_id": "未识别型号_42",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "MVV10",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "0e5c89b643075950268f8c500d022316",
+            "Name": "MVV10",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "400 公里",
+            "Altitude": "",
+            "Diameter": "4米",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "800 千瓦",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "重复频率": "250赫，1000赫",
+              "脉冲宽度": "0.5、2微秒",
+              "波束宽度": "水平 1.75°",
+              "噪声系数": "4.5分贝",
+              "终端显示": "PPI、RHI、A/R",
+              "数据来源": "世界地面雷达手册/wsb_42"
+            }
+          }
+        ]
+      },
+      {
+        "name": "法国RTC公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "665169d199188fcbee4a009815ba7eac",
+            "Name": "法国RTC公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "雷达产品制造",
+            "KeyProducts": "Miniradars Micro-ondes a Diode Gunn MRX09/AC, MRX09/SC",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "国家": "法国",
+              "数据来源": "世界地面雷达手册/wsb_42"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "MVV10",
+        "predicate": "使用",
+        "object": "法国气象局"
+      },
+      {
+        "subject": "法国RTC公司",
+        "predicate": "制造",
+        "object": "MVV10"
+      }
+    ]
+  }
+}

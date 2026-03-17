@@ -1,0 +1,158 @@
+{
+  "dealStatus": 1,
+  "task_id": "c9ac931d-886e-466d-95ca-0a0eae8cebc3",
+  "text_id": "Kayaba_Ka-1_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Ka1 / Ka2",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "30dc283e96a52ab34f2ea34777890493",
+            "Name": "Ka1 / Ka2",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Kayaba Industry",
+            "length": "9.2米",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "自转旋翼机",
+              "主要使用者": "日本帝国陆军航空队",
+              "生产数量": "98架",
+              "空重": "775千克",
+              "最大起飞重量": "1,170千克",
+              "动力系统": "1台240马力(180千瓦)的Argus As 10发动机",
+              "主旋翼直径": "12.2米",
+              "最大航程": "280公里",
+              "升限": "3,500米",
+              "爬升率": "5米/秒",
+              "飞行速度": "最大165公里/小时;巡航速度115公里/小时",
+              "武器系统": "未配备武器(主要用于侦察与反潜任务)",
+              "用途": "主要用于炮兵侦察及反潜作战",
+              "官方军用代号": "KaG观察机(号観測機)",
+              "变体": "KaG:基于修复后的Kellett KD1原型机开发而成。Ka2:升级版,搭载245马力(183千瓦)的Jacobs R755发动机。",
+              "武器装备": "2枚60公斤(130磅)的重型水雷(这些水雷被安装在观察员的座位处)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Kayaba_Ka-1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "KaG",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "835a0a66f58474671e61e442dc33e221",
+            "Name": "KaG",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "变体": "基于修复后的Kellett KD1原型机开发而成",
+              "数据来源": "aircraft_weapon_wiki_20251212/Kayaba_Ka-1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Ka2",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "18fc0146a6bff17fb56fda886fde5688",
+            "Name": "Ka2",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "变体": "升级版,搭载245马力(183千瓦)的Jacobs R755发动机",
+              "数据来源": "aircraft_weapon_wiki_20251212/Kayaba_Ka-1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "日本帝国陆军航空队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "792d8f4e17bb2cfe9ed7160a03139849",
+            "Name": "日本帝国陆军航空队",
+            "ServiceBranch": "陆军",
+            "Country": "日本",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Kayaba_Ka-1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Kellett KD1",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "b6aee5a126a25414ecd8d0d65bf6e923",
+            "Name": "Kellett KD1",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "美国",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "自转旋翼机",
+              "数据来源": "aircraft_weapon_wiki_20251212/Kayaba_Ka-1_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Ka1 / Ka2",
+        "predicate": "制造",
+        "object": "Kayaba Industry"
+      },
+      {
+        "subject": "Ka1 / Ka2",
+        "predicate": "使用",
+        "object": "日本帝国陆军航空队"
+      },
+      {
+        "subject": "Ka1 / Ka2",
+        "predicate": "基于",
+        "object": "Kellett KD1"
+      },
+      {
+        "subject": "KaG",
+        "predicate": "基于",
+        "object": "Kellett KD1"
+      },
+      {
+        "subject": "Ka2",
+        "predicate": "基于",
+        "object": "Ka1 / Ka2"
+      }
+    ]
+  }
+}

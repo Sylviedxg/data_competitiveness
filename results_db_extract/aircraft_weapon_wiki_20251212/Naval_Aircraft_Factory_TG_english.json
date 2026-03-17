@@ -1,0 +1,104 @@
+{
+  "dealStatus": 1,
+  "task_id": "f143a6eb-972e-42fa-b9b8-6d53ba7d23eb",
+  "text_id": "Naval_Aircraft_Factory_TG_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "TG系列水上飞机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "e174dec47c91d616cef95140e6553967",
+            "Name": "TG系列水上飞机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "水上飞机射击训练机",
+            "category_name": "水上飞机射击训练机",
+            "country_code": "美国",
+            "country_name": "美国",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "是",
+            "friend_foe": "友方",
+            "update_time": "注:部分技术参数可能基于历史资料整理,部分数据可能存在缺失或误差。",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "水上飞机射击训练机",
+              "国籍": "美国",
+              "制造商": "海军飞机制造厂(Naval Aircraft Factory)",
+              "主要使用者": "美国海军(United States Navy)",
+              "生产数量": "5架",
+              "机组人员": "2人(飞行员学员)",
+              "长度": "30英尺0英寸(9.14米)",
+              "翼展": "36英尺0英寸(10.97米)",
+              "翼面积": "339.9平方英尺(31.58平方米)",
+              "空重": "2,401磅(1,089千克)",
+              "总重": "2,996磅(1,359千克)",
+              "动力系统": "1台200马力的Liberty活塞发动机",
+              "最大速度": "97英里/小时(156公里/小时)",
+              "巡航速度": "78英里/小时(125公里/小时)",
+              "升限": "13,000英尺(4,000米)",
+              "武器配置": "1挺7.62毫米机枪",
+              "数据来源": "aircraft_weapon_wiki_20251212/Naval_Aircraft_Factory_TG_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "c1d544211a19ddfa6d8d906ab3045510",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Naval_Aircraft_Factory_TG_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "海军飞机制造厂",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "73971e08c4c6ff1152f503985f699126",
+            "Name": "海军飞机制造厂",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "TG系列水上飞机",
+            "MajorCustomers": "美国海军(United States Navy)",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Naval_Aircraft_Factory_TG_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "TG系列水上飞机",
+        "predicate": "制造",
+        "object": "海军飞机制造厂"
+      },
+      {
+        "subject": "TG系列水上飞机",
+        "predicate": "使用",
+        "object": "美国海军"
+      }
+    ]
+  }
+}

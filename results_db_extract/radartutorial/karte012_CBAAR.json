@@ -1,0 +1,80 @@
+{
+  "dealStatus": 1,
+  "task_id": "f0a6dde4-6e86-4009-8dad-d0d2fb3ea032",
+  "text_id": "karte012_CBAAR",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "CBAAR",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "83f85c7a513a50ddf038e3b536b45a71",
+            "Name": "CBAAR",
+            "Model": "CBAAR",
+            "Alias": "",
+            "Category": "主动相控阵雷达系统",
+            "Role": "水面搜索、空中交通管制、反舰导弹防御、导航",
+            "Manufacturer": "DRS Technologies, Inc.",
+            "Comments": "适用于小型舰船，采用四面阵列配置，旨在取代AN/SPS-67雷达系统",
+            "Country": "",
+            "Frequency": "C波段",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "舰船",
+            "Time": "信息来源: 制造商宣传手册",
+            "Status": "",
+            "image_url": "logosdrs.gif",
+            "ExtendInfo": {
+              "英文名称": "CBand Active Array Radar",
+              "中文名称": "C波段主动阵列雷达",
+              "数据来源": "radartutorial/karte012_CBAAR"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DRS Technologies, Inc.",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "0159c3351e9d8507b0daa3dcbc961c46",
+            "Name": "DRS Technologies, Inc.",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "雷达系统设计与制造",
+            "KeyProducts": "CBAAR雷达",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte012_CBAAR"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "CBAAR",
+        "predicate": "制造",
+        "object": "DRS Technologies, Inc."
+      },
+      {
+        "subject": "CBAAR",
+        "predicate": "驻扎",
+        "object": "舰船"
+      }
+    ]
+  }
+}

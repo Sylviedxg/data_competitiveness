@@ -1,0 +1,96 @@
+{
+  "dealStatus": 1,
+  "task_id": "a9e128c9-b311-4a24-8d86-3cf02f2e7cda",
+  "text_id": "Douglas_XT3D_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "道格拉斯XT3D",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "11fe7ccda63bc13d6be039c4946b293c",
+            "Name": "道格拉斯XT3D",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属类别": "三座鱼雷轰炸机",
+              "国籍": "美国",
+              "制造商": "道格拉斯飞机公司(Douglas Aircraft Company)",
+              "主要使用者": "美国海军(United States Navy)",
+              "生产数量": "1架",
+              "首飞时间": "1931年",
+              "退役时间": "1941年",
+              "数据来源": "weapon_other_wiki_20251214/Douglas_XT3D_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "道格拉斯飞机公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "1e2266e7ddbc7c3a98a0a61f6d9041c1",
+            "Name": "道格拉斯飞机公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "研制三座鱼雷轰炸机",
+            "KeyProducts": "道格拉斯XT3D",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Douglas_XT3D_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "521ce25b86b7b59f107b6acafee78e4c",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Douglas_XT3D_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "道格拉斯XT3D",
+        "predicate": "制造",
+        "object": "道格拉斯飞机公司"
+      },
+      {
+        "subject": "道格拉斯XT3D",
+        "predicate": "使用",
+        "object": "美国海军"
+      }
+    ]
+  },
+  "error_msg": ""
+}

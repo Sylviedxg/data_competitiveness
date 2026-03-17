@@ -1,0 +1,88 @@
+{
+  "dealStatus": 1,
+  "task_id": "ef993d7c-f294-4a7f-b913-575be48a644d",
+  "text_id": "AN_TPX-42",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AN/TPX-42",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "c47c0c17bf4159441821980e3458faa1",
+            "Name": "AN/TPX-42",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "200公里",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "工作频率": "1030~1090 兆赫",
+              "重复频率": "25~1000赫",
+              "数据来源": "世界地面雷达手册/AN_TPX-42"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Mark10",
+        "type": "敌我识别系统",
+        "attributes": [
+          {
+            "ID": "f75c350ab705cc3b080ec6c541e6e024",
+            "Name": "Mark10",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Mode": "",
+            "Crypto": "",
+            "ReplyDelay": "",
+            "Sensitivity": "",
+            "PeakPower": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "敌我识别": "选择性敌我识别装置",
+              "数据来源": "世界地面雷达手册/AN_TPX-42"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AN/TPX-42",
+        "predicate": "使用",
+        "object": "Mark10"
+      }
+    ]
+  }
+}

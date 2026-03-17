@@ -1,0 +1,171 @@
+{
+  "dealStatus": 1,
+  "task_id": "2c3995a5-8924-45ad-8d41-9705c32e4ae0",
+  "text_id": "Aeronautica_Umbra_Trojani_AUT.18_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AUT.18",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "2439e67ca31680a0a9ea55211ad4f072",
+            "Name": "AUT.18",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "战斗机",
+              "国籍": "意大利",
+              "制造商": "Aeronautica Umbra",
+              "设计师": "Felice Trojani",
+              "生产数量": "1架",
+              "首飞时间": "1939年4月22日",
+              "长度": "8.56米",
+              "翼展": "11.5米",
+              "高度": "2.88米",
+              "机翼面积": "18.70平方米",
+              "空重": "2,320千克",
+              "总重": "2,975千克",
+              "动力装置": "1台Fiat A.80 R.C.41发动机(780千瓦)",
+              "最大速度": "480公里/小时",
+              "航程": "800公里",
+              "实用升限": "10,000米",
+              "武器配置": "2挺12.7毫米口径Breda SAFAT机枪",
+              "数据来源": "aircraft_weapon_wiki_20251212/Aeronautica_Umbra_Trojani_AUT.18_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Aeronautica Umbra",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "25f68d1966b20c94b0c16ccad6b53882",
+            "Name": "Aeronautica Umbra",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "AUT.18",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Aeronautica Umbra",
+              "数据来源": "aircraft_weapon_wiki_20251212/Aeronautica_Umbra_Trojani_AUT.18_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "意大利",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "c170f221511d2a2149a475df52c11d03",
+            "Name": "意大利",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Aeronautica_Umbra_Trojani_AUT.18_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Fiat A.80 R.C.41",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "9fca4327ae3c15a34eada8b06b973aac",
+            "Name": "Fiat A.80 R.C.41",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "意大利",
+            "manufacturer": "Fiat",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功率": "780千瓦",
+              "数据来源": "aircraft_weapon_wiki_20251212/Aeronautica_Umbra_Trojani_AUT.18_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Breda SAFAT",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "466868a4f1f33c7833ee195d7650914e",
+            "Name": "Breda SAFAT",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "口径": "12.7毫米",
+              "数据来源": "aircraft_weapon_wiki_20251212/Aeronautica_Umbra_Trojani_AUT.18_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AUT.18",
+        "predicate": "制造",
+        "object": "Aeronautica Umbra"
+      },
+      {
+        "subject": "AUT.18",
+        "predicate": "使用",
+        "object": "Fiat A.80 R.C.41"
+      },
+      {
+        "subject": "AUT.18",
+        "predicate": "使用",
+        "object": "Breda SAFAT"
+      },
+      {
+        "subject": "Aeronautica Umbra",
+        "predicate": "位于",
+        "object": "意大利"
+      },
+      {
+        "subject": "Fiat A.80 R.C.41",
+        "predicate": "制造",
+        "object": "Fiat"
+      },
+      {
+        "subject": "Breda SAFAT",
+        "predicate": "制造",
+        "object": "Breda"
+      }
+    ]
+  }
+}

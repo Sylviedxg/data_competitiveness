@@ -1,0 +1,177 @@
+{
+  "dealStatus": 1,
+  "task_id": "a5fb6a59-2b06-489e-ad2d-e0548488f27b",
+  "text_id": "rtty-demod",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "RTTY",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "e43032a2aa18315cd5193f7513ed4509",
+            "Name": "RTTY",
+            "Model": "NavShips 91355",
+            "Alias": "RATT",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "Hoffman公司",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属系统": "RCA AN/URA-8 分集系统",
+              "组成部分": "CV-60/URR 设备、CM-14/URR 对比器",
+              "使用系统": "AN/FRR-38 双路 diversity 接收系统",
+              "相关系统": "AN/FRR-24 收发系统",
+              "频率": "455 kHz",
+              "安装方式": "高处安装，可倾斜旋转",
+              "相关设备": "IP-352/UR监控设备系列，配有调谐指示器",
+              "数据来源": "data_navy_radio_20251215/rtty-demod"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AN/FRR-38",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "9d487715b9d5a66120d1aa25ba778488",
+            "Name": "AN/FRR-38",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "双路 diversity 接收系统",
+              "组成部分": "RTTY 转换器",
+              "使用单位": "美国海军(USN)",
+              "数据来源": "data_navy_radio_20251215/rtty-demod"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AN/FRR-24",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "abd9fb725251ffb7484ae9fbc9932c28",
+            "Name": "AN/FRR-24",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "收发系统",
+              "组成部分": "CV-127/FRR-24 接收系统",
+              "相关文档": "rcvrs/frr24.htm",
+              "数据来源": "data_navy_radio_20251215/rtty-demod"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "5f29d6822f134b32f957c2f3c66e1e8c",
+            "Name": "美国",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "相关设备": "RTTY 解调器/FSK 转换器、AN/FRR-38、AN/FRR-24",
+              "数据来源": "data_navy_radio_20251215/rtty-demod"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Nick K4NYW",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "74aa8fe5ced31853d53182dd3be33124",
+            "Name": "Nick K4NYW",
+            "FullName": "Nick K4NYW",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "联系方式": "mailto:nicknavy-radio.com?subjectFSK Converters",
+              "职责": "提供美国海军 RTTY 设备信息",
+              "数据来源": "data_navy_radio_20251215/rtty-demod"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "RTTY",
+        "predicate": "隶属",
+        "object": "RCA AN/URA-8 分集系统"
+      },
+      {
+        "subject": "RTTY",
+        "predicate": "使用",
+        "object": "455 kHz 频段"
+      },
+      {
+        "subject": "美国海军",
+        "predicate": "使用",
+        "object": "RTTY"
+      },
+      {
+        "subject": "Nick K4NYW",
+        "predicate": "提供信息",
+        "object": "RTTY"
+      }
+    ]
+  },
+  "error_msg": ""
+}

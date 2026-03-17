@@ -1,0 +1,157 @@
+{
+  "dealStatus": 1,
+  "task_id": "39a6e448-1064-440c-9ab6-d919db2353bd",
+  "text_id": "karte097_ANAPS147",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANAPS147",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "2f8450f8742eacab6b7b0328caceeecd",
+            "Name": "ANAPS147",
+            "Model": "ANAPS147",
+            "Alias": "",
+            "Category": "多模式海上雷达",
+            "Role": "",
+            "Manufacturer": "Telephonics",
+            "Comments": "信息来源:制造商宣传手册,制造商官方网站",
+            "Country": "",
+            "Frequency": "X波段(IEEE命名方式)或I波段(北约命名方式)",
+            "Range": "200海里(约370公里)",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "-",
+            "AveragePower": "-",
+            "RPM": "",
+            "Platform": "Sikorsky MH60R直升机",
+            "Time": "",
+            "Status": "",
+            "image_url": "picimg0809702s.jpg",
+            "ExtendInfo": {
+              "功能": "自动雷达潜望镜检测与识别能力(ARPDD),合成孔径雷达(ISAR)成像技术,完整集成的敌我识别(IFF)系统",
+              "数据来源": "radartutorial/karte097_ANAPS147"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ANAPS153",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "fc05916f992247b49c789f37edf76a18",
+            "Name": "ANAPS153",
+            "Model": "ANAPS153",
+            "Alias": "",
+            "Category": "多模式海上雷达",
+            "Role": "",
+            "Manufacturer": "Telephonics",
+            "Comments": "信息来源:制造商宣传手册,制造商官方网站",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "Sikorsky MH60R直升机",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "自动雷达潜望镜检测与识别能力(ARPDD),合成孔径雷达(ISAR)成像技术,全面集成的敌我识别(IFF)系统",
+              "数据来源": "radartutorial/karte097_ANAPS147"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Sikorsky MH60R直升机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "9c9c8ade6b3e18cd6ef235d10d0f5c13",
+            "Name": "Sikorsky MH60R直升机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "直升机",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "Sikorsky MH60R",
+              "搭载设备": "ANAPS147雷达,ANAPS153雷达",
+              "数据来源": "radartutorial/karte097_ANAPS147"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Telephonics",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "af12c11056cba33ce7408d2e734e56bf",
+            "Name": "Telephonics",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "ANAPS147雷达,ANAPS153雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Telephonics",
+              "数据来源": "radartutorial/karte097_ANAPS147"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANAPS147",
+        "predicate": "使用",
+        "object": "Sikorsky MH60R直升机"
+      },
+      {
+        "subject": "ANAPS153",
+        "predicate": "使用",
+        "object": "Sikorsky MH60R直升机"
+      },
+      {
+        "subject": "ANAPS147",
+        "predicate": "制造",
+        "object": "Telephonics"
+      },
+      {
+        "subject": "ANAPS153",
+        "predicate": "制造",
+        "object": "Telephonics"
+      }
+    ]
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "dealStatus": 1,
+  "task_id": "7db05dd7-bf46-46b0-a9dc-c96c2394c887",
+  "text_id": "Märkische_D.I_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Mrkische D.I",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "9ec715c12d3920df2b0725bcdab7d7d9",
+            "Name": "Mrkische D.I",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "战斗机",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Mrkische Flugzeugwerke",
+              "生产数量": "1架",
+              "首飞时间": "1918年",
+              "长度": "6.88米(22英尺7英寸)",
+              "翼展": "8.78米(28英尺10英寸)",
+              "高度": "2.8米(9英尺2英寸)",
+              "总重量": "912千克(2,011磅)",
+              "动力系统": "1台Benz Bz.IIIb型V8水冷活塞发动机,输出功率145千瓦(195马力)",
+              "螺旋桨": "2叶固定螺距木质螺旋桨",
+              "最大速度": "215公里/小时(134英里/小时,116节)",
+              "巡航速度": "185公里/小时(115英里/小时,100节)",
+              "续航时间": "2小时30分钟",
+              "武器配置": "2挺前置安装的7.92毫米(0.312英寸)LMG 0815机枪",
+              "数据来源": "aircraft_weapon_wiki_20251212/Märkische_D.I_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Mrkische Flugzeugwerke",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "b62ea7e20815f721776a974763bc5e6b",
+            "Name": "Mrkische Flugzeugwerke",
+            "Country": "",
+            "FoundedYear": "1916年",
+            "BusinessScope": "飞机维修与飞行员培训",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Märkische_D.I_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Wilhelm Hillman",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "bdcae644231f22926a21b0fba0b06359",
+            "Name": "Wilhelm Hillman",
+            "FullName": "Wilhelm Hillman",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "设计师",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Märkische_D.I_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Benz Bz.IIIb",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "2fe4aaac48d0c9cf524b25710adb48aa",
+            "Name": "Benz Bz.IIIb",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "输出功率": "145千瓦(195马力)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Märkische_D.I_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Mrkische D.I",
+        "predicate": "制造",
+        "object": "Mrkische Flugzeugwerke"
+      },
+      {
+        "subject": "Mrkische Flugzeugwerke",
+        "predicate": "设计",
+        "object": "Wilhelm Hillman"
+      },
+      {
+        "subject": "Mrkische D.I",
+        "predicate": "使用",
+        "object": "Benz Bz.IIIb"
+      }
+    ]
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "dealStatus": 1,
+  "task_id": "ce82a4da-c1e8-4aa2-9c41-d51c4476ee97",
+  "text_id": "Scotia_Naval_Supply_Depot",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Scotia海军补给站",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "ade07091ff784d68ab279ffff84569c0",
+            "Name": "Scotia海军补给站",
+            "Location": "纽约州Scotia市",
+            "Description": "曾是美国海军的补给基地，运营时间为1942年至1971年",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "占地": "310英亩",
+              "现状": "该区域后来被重新命名为Glenville商业与技术园区",
+              "数据来源": "military_supply_depot_251217/Scotia_Naval_Supply_Depot"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Glenville商业与技术园区",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "c836391c17f7010303d1ca775282102f",
+            "Name": "Glenville商业与技术园区",
+            "Location": "纽约州Scotia市",
+            "Description": "原Scotia海军补给站所在地，现为商业与技术园区",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Scotia_Naval_Supply_Depot"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Schenectady县工业发展局",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "0df90dbf0e51936f4be2802e5b7a39f3",
+            "Name": "Schenectady县工业发展局",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "Glenville商业与技术园区内最大的土地所有者",
+              "数据来源": "military_supply_depot_251217/Scotia_Naval_Supply_Depot"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Galesi集团",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "7c7e0ab296a53729f39969f64ac5d8ce",
+            "Name": "Galesi集团",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "负责管理Glenville商业与技术园区的相关土地",
+              "数据来源": "military_supply_depot_251217/Scotia_Naval_Supply_Depot"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "26fe4cc6de8c3488cbd8a24572abcd26",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Scotia_Naval_Supply_Depot"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Scotia海军补给站",
+        "predicate": "位于",
+        "object": "纽约州Scotia市"
+      },
+      {
+        "subject": "Scotia海军补给站",
+        "predicate": "隶属",
+        "object": "美国海军"
+      },
+      {
+        "subject": "Glenville商业与技术园区",
+        "predicate": "位于",
+        "object": "纽约州Scotia市"
+      },
+      {
+        "subject": "Schenectady县工业发展局",
+        "predicate": "位于",
+        "object": "Glenville商业与技术园区"
+      },
+      {
+        "subject": "Galesi集团",
+        "predicate": "管理",
+        "object": "Glenville商业与技术园区"
+      }
+    ]
+  }
+}

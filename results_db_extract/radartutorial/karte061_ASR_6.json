@@ -1,0 +1,162 @@
+{
+  "dealStatus": 1,
+  "task_id": "677a7234-cbdf-4f65-9dec-bf9b404b7bee",
+  "text_id": "karte061_ASR_6",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ASR6",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "f659aef43f50494ca7d5d0264f5e401b",
+            "Name": "ASR6",
+            "Model": "ASR6",
+            "Alias": "",
+            "Category": "空中监视雷达",
+            "Role": "",
+            "Manufacturer": "雷神公司(Raytheon)",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "S波段",
+            "Range": "60海里(约110公里)",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "400 kW",
+            "AveragePower": "400 W",
+            "RPM": "15",
+            "Platform": "",
+            "Time": "1986年",
+            "Status": "被数字式ASR9雷达所取代",
+            "image_url": "logostilogo.png",
+            "ExtendInfo": {
+              "频率": "27002900 MHz(S波段)",
+              "脉冲重复频率(PRF)": "7001200 Hz",
+              "脉冲宽度": "0.833 s",
+              "探测距离": "60海里(约110公里)",
+              "天线旋转速度": "15转/分钟(15 rpm)",
+              "描述": "ASR6是一款工作在S波段的模拟式空中监视雷达,用于空中交通管制。它是对ASR4的升级版本,仍使用相同的天线。部署在军事基地的ASR6雷达被命名为ANFPS55。该雷达的天线增益为34 dBi,具有余弦平方型辐射模式;其极化方式可通过远程控制切换为线性垂直极化或圆极化。发射机采用雷神公司(Raytheon)生产的5586型磁控管,并采用双脉冲交错式脉冲重复频率(PRF)工作模式(即信号以特定间隔开启或关闭)。ASR6雷达于1986年被数字式ASR9雷达所取代。",
+              "英文名称": "ASR6",
+              "中文名称": "ASR6",
+              "数据来源": "radartutorial/karte061_ASR_6"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ANFPS55",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "693d39d8fcc2a9dd40319ed2fb225cf4",
+            "Name": "ANFPS55",
+            "Model": "ANFPS55",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "部署在军事基地的ASR6雷达被命名为ANFPS55。",
+              "数据来源": "radartutorial/karte061_ASR_6"
+            }
+          }
+        ]
+      },
+      {
+        "name": "雷神公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "81ed1a8322570a3f1a86f9c77951ff80",
+            "Name": "雷神公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "5586型磁控管",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "雷神公司",
+              "数据来源": "radartutorial/karte061_ASR_6"
+            }
+          }
+        ]
+      },
+      {
+        "name": "军事基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "27750bc6b2f12783c4ec6a704f917cc1",
+            "Name": "军事基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "部署在军事基地的ASR6雷达被命名为ANFPS55。",
+              "数据来源": "radartutorial/karte061_ASR_6"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ASR6",
+        "predicate": "驻扎",
+        "object": "军事基地"
+      },
+      {
+        "subject": "ASR6",
+        "predicate": "命名",
+        "object": "ANFPS55"
+      },
+      {
+        "subject": "雷神公司",
+        "predicate": "制造",
+        "object": "ASR6"
+      }
+    ]
+  }
+}

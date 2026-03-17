@@ -1,0 +1,108 @@
+{
+  "dealStatus": 1,
+  "task_id": "445360d8-414d-4709-925b-245c5aeecfc6",
+  "text_id": "Sky_Shield_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Sky Shield",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "7accc15d24e37982e934e87005e065ca",
+            "Name": "Sky Shield",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "拉斐尔先进防御系统公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "工作频率": "D波段到Ku波段",
+              "功能": "干扰敌方雷达信号，实施电子攻击",
+              "技术": "DRFM技术的信号生成器，模块化固态主动电子扫描阵列(AESA)发射器",
+              "应用场景": "电子对抗(SEAD)任务",
+              "研发时间": "2022年2月",
+              "客户": "巴西空军",
+              "装备时间": "2006年",
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/Sky_Shield_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "拉斐尔先进防御系统公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "d05091d77b457670cd77dfb8337ca260",
+            "Name": "拉斐尔先进防御系统公司",
+            "Country": "以色列",
+            "FoundedYear": "",
+            "BusinessScope": "研发电子战系统",
+            "KeyProducts": "Sky Shield",
+            "MajorCustomers": "巴西空军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/Sky_Shield_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AMX国际型A1战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "4e021a124dc72ac3782da415d619c9cd",
+            "Name": "AMX国际型A1战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "巴西",
+              "装备系统": "Sky Shield",
+              "装备时间": "2006年",
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/Sky_Shield_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Sky Shield",
+        "predicate": "制造",
+        "object": "拉斐尔先进防御系统公司"
+      },
+      {
+        "subject": "Sky Shield",
+        "predicate": "使用",
+        "object": "AMX国际型A1战斗机"
+      },
+      {
+        "subject": "拉斐尔先进防御系统公司",
+        "predicate": "制造",
+        "object": "Sky Shield"
+      }
+    ]
+  }
+}

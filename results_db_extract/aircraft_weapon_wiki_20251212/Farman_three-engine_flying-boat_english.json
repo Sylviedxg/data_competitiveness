@@ -1,0 +1,163 @@
+{
+  "dealStatus": 1,
+  "task_id": "b3ff0d14-f90d-4c17-aab2-ae0d7bae405a",
+  "text_id": "Farman_three-engine_flying-boat_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "远海飞艇",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "a06fb1f96f49a09b6675372323a20651",
+            "Name": "远海飞艇",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "巡逻飞艇",
+            "country_code": "",
+            "country_name": "法国",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "远海飞艇",
+              "制造商": "法尔曼公司",
+              "设计者": "莫里斯布兰查德",
+              "主要使用者": "法国海军",
+              "生产数量": "2架",
+              "首飞时间": "1921年",
+              "飞行特性": "飞艇采用传统的双翼结构,配备两台活塞发动机(总功率250千瓦),其中一台发动机驱动推进式螺旋桨,另外两台发动机驱动牵引式螺旋桨",
+              "服役情况": "1921年首次试飞后,这两架原型机被部署到圣拉法尔(Saint-Raphal)基地进行测试,并组建了H401飞行中队(Escadrille H401)",
+              "尺寸": "长度:18.00米,翼展:33.00米,翼面积:200平方米",
+              "空重": "4,500千克",
+              "总重": "7,000千克",
+              "动力系统": "3台潘哈德-勒瓦索尔(Panhard-Levasseur)活塞发动机(每台功率250千瓦)",
+              "性能": "续航时间:8小时,升空高度:2,000米(6,600英尺),用时20分钟",
+              "武器装备": "4挺7.7毫米机枪,载弹量:500千克",
+              "数据来源": "aircraft_weapon_wiki_20251212/Farman_three-engine_flying-boat_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "法尔曼公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "930be8b0069da3538b997dc17cb9577a",
+            "Name": "法尔曼公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "远海飞艇",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "法尔曼公司",
+              "数据来源": "aircraft_weapon_wiki_20251212/Farman_three-engine_flying-boat_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "法国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "8856adef7ac0b68fa69a6c1d4a3350d8",
+            "Name": "法国海军",
+            "ServiceBranch": "海军",
+            "Country": "法国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Farman_three-engine_flying-boat_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "圣拉法尔基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "4486c184ba902979678b1f22013fb427",
+            "Name": "圣拉法尔基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "H401飞行中队(Escadrille H401)",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "圣拉法尔(Saint-Raphal)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Farman_three-engine_flying-boat_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "H401飞行中队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "b2df5f4b92716b1c08cf21ce2050bf03",
+            "Name": "H401飞行中队",
+            "ServiceBranch": "海军航空兵",
+            "Country": "法国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Farman_three-engine_flying-boat_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "远海飞艇",
+        "predicate": "制造",
+        "object": "法尔曼公司"
+      },
+      {
+        "subject": "远海飞艇",
+        "predicate": "隶属",
+        "object": "法国海军"
+      },
+      {
+        "subject": "远海飞艇",
+        "predicate": "驻扎",
+        "object": "圣拉法尔基地"
+      },
+      {
+        "subject": "H401飞行中队",
+        "predicate": "位于",
+        "object": "圣拉法尔基地"
+      }
+    ]
+  }
+}

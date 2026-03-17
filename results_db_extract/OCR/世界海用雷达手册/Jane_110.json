@@ -1,0 +1,105 @@
+{
+  "dealStatus": 1,
+  "task_id": "8eb221ac-0093-402a-b12e-a0dead652678",
+  "text_id": "Jane_110",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "MBAR",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "51ea542fc45982d6f64f754de24ab109",
+            "Name": "MBAR",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "累积探测概率为 90%, “斯怀林” I 类目标 55.6km (σ=1m²) 37km (σ=0.2m²)",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "70kW",
+            "AveragePower": "2.1kW",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl//07223d89-cf93-4afc-9dcf-58bc42675d88/markdown_27/imgs/img_in_image_box_130_117_560_460.jpg?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2025-11-20T08%3A16%3A25Z%2F-1%2F%2F650e17efc6d730dd58ed1ee8c65d87593bfee5560c5682702a8f824e5cae9f7e",
+            "ExtendInfo": {
+              "功能": "火控、对空搜索、导航",
+              "体制": "多波束、3D",
+              "频段及频率": "G/H(4GHz~8GHz)",
+              "研制厂商": "Raytheon Co.",
+              "装备舰型": "巡逻艇、大型舰艇",
+              "技术特点": "可探测舰艇上空整个半球区域内任一位置的目标；自动地进行边搜索边跟踪；精确地测出距离、方位、仰角和速度数据；仅通过一次扫描(1.5s)就可分析目标的威胁程度，完成目标威胁评估；多目标容量；极低角度的覆盖；可在全天候和严重的电子干扰及杂波环境中工作；照射器随动；远程对空搜索工作方式；导航工作方式；控制对海火炮工作方式；高可靠性；严重海情下工作；在桅杆上安装天线和工作时，所占空间极小",
+              "测量精度": "距离：61m；方位：<0.4°；仰角：<1.0°；速度：<7m/s",
+              "分辨力": "距离：274m",
+              "数据率": "威胁估计的一次扫描径向速度测量为 1.5s；从首次检测到指明目标的时间 1.5s(最短) 3.0s(最长)；目标速度 1189m/s(进入) 336m/s(离去)",
+              "同时跟踪目标容量": "100 个",
+              "天馈线": "天线类别：发射 扇形波束；接收 波束成形透镜；天线尺寸：2.6m(宽)×0.91m(高)；天线稳定：横摇 机械稳定；纵摇 电子稳定；天线转速：40r/min；天线增益：26dB(发射) 32dB(接收)；波束宽度：方位 1.75°；仰角 5°(低角度)~ 8°(高角度)；波束数：1 个(发射) 个(接收，16 个运行，1 个电子稳定用)；副瓣电平：方位 -50dB；仰角 -25dB",
+              "发射机类别": "行波管",
+              "脉冲波形": "4个一组的32个(或16个) 脉冲群，每种有不同的脉冲",
+              "重复频率": "17.2kHz(平均)",
+              "接收机": "噪声系数：3.5dB",
+              "信号处理": "杂波下的可见度 60dB(仰角低于 5°) 40dB(仰角高于 5°)",
+              "数据处理": "采用微处理机，方位波束分裂，用波束内插法测定仰角，边跟踪边扫描处理，自动标志方位角、仰角、距离、速度，威胁顺序排列",
+              "终端显示": "操纵员有选择地显示所有的波束或显示所挑选的波束，在显示器上可获得跟踪变化过程",
+              "质量": "总质量：2724kg；甲板下：2043kg(发射机、激励器、冷却系统 908kg，信号处理机 545kg，显示器、控制装置 136kg，配电部分、电缆、驱动控制部分 454kg)；桅杆上：681kg",
+              "数据来源": "世界海用雷达手册/Jane_110"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "cc9d0151ebb4d004665cedec58a07ad1",
+            "Name": "美国",
+            "Code": "USA",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "世界海用雷达手册/Jane_110"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "MBAR",
+        "predicate": "制造",
+        "object": "Raytheon Co."
+      },
+      {
+        "subject": "MBAR",
+        "predicate": "使用",
+        "object": "巡逻艇"
+      },
+      {
+        "subject": "MBAR",
+        "predicate": "使用",
+        "object": "大型舰艇"
+      },
+      {
+        "subject": "MBAR",
+        "predicate": "位于",
+        "object": "美国"
+      }
+    ]
+  }
+}

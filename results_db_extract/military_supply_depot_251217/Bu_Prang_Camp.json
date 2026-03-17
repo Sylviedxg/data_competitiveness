@@ -1,0 +1,163 @@
+{
+  "dealStatus": 1,
+  "task_id": "155b82b4-1748-4562-9e33-aa7eb539bf30",
+  "text_id": "Bu_Prang_Camp",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "美国军事营地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "1f00f361e93e86b9293469db16746c1b",
+            "Name": "美国军事营地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "美国陆军(United States Army)的第5特种部队集团(5th Special Forces Group)",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "越南广德省(Quang Duc Province)的图伊区(Tuy C District)",
+              "建立时间": "1967年",
+              "使用时间": "1967年10月至1970年",
+              "参与战争": "越南战争(Vietnam War)",
+              "距离越南与柬埔寨边境": "约5公里",
+              "历史事件": "1967年10月5日,美国特种部队通过空降行动占领了该地区;1969年11月21日,越南人民军(PAVN)第3师对该营地发动了围攻;1969年11月28日,美军开始撤离;同年11月18日,越南人民军的迫击炮火力摧毁了营地的弹药库;1969年12月16日,越南共和国军队成功打破了围攻",
+              "现状": "已被废弃,转为农田使用",
+              "数据来源": "military_supply_depot_251217/Bu_Prang_Camp"
+            }
+          }
+        ]
+      },
+      {
+        "name": "越南共和国军队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "83f6867e443b476aaa5aa26ac6333409",
+            "Name": "越南共和国军队",
+            "ServiceBranch": "越南共和国军队(ARVN)",
+            "Country": "越南",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Bu_Prang_Camp"
+            }
+          }
+        ]
+      },
+      {
+        "name": "越南人民军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "60417cb6b38ab32c0be056c0e41b5b27",
+            "Name": "越南人民军",
+            "ServiceBranch": "越南人民军(PAVN)",
+            "Country": "越南",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Bu_Prang_Camp"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "c8e56bca72203de94cb3174da5c65579",
+            "Name": "美国陆军",
+            "ServiceBranch": "美国陆军(United States Army)",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Bu_Prang_Camp"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第5特种部队集团",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "3925d04cdb10d5ac8eda40d802d4cdd5",
+            "Name": "第5特种部队集团",
+            "ServiceBranch": "美国陆军(United States Army)的第5特种部队集团(5th Special Forces Group)",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Bu_Prang_Camp"
+            }
+          }
+        ]
+      },
+      {
+        "name": "越南战争",
+        "type": "事件",
+        "attributes": [
+          {
+            "ID": "b4c6de1fb92d6c8b919ecb719c747735",
+            "Name": "越南战争",
+            "event_name": "越南战争",
+            "event_type": "",
+            "occurrence_time": "1967年",
+            "location": "",
+            "initiator": "",
+            "participant": "",
+            "ExtendInfo": {
+              "参与部队": "美国陆军及越南共和国军队(ARVN)",
+              "数据来源": "military_supply_depot_251217/Bu_Prang_Camp"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "美国军事营地",
+        "predicate": "位于",
+        "object": "越南广德省(Quang Duc Province)的图伊区(Tuy C District)"
+      },
+      {
+        "subject": "美国军事营地",
+        "predicate": "驻扎",
+        "object": "美国陆军(United States Army)的第5特种部队集团(5th Special Forces Group)"
+      },
+      {
+        "subject": "美国军事营地",
+        "predicate": "参与",
+        "object": "越南战争(Vietnam War)"
+      },
+      {
+        "subject": "越南人民军第3师",
+        "predicate": "打击",
+        "object": "美国军事营地"
+      },
+      {
+        "subject": "越南共和国军队",
+        "predicate": "打破围攻",
+        "object": "美国军事营地"
+      }
+    ]
+  }
+}

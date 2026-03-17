@@ -1,0 +1,139 @@
+{
+  "dealStatus": 1,
+  "task_id": "8ed2668b-ab45-4137-97ab-1949e4a769b6",
+  "text_id": "250_men_ferry_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "INS Manjula",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "1eb7c60b9d757a55d4b64eb3bfc6a371",
+            "Name": "INS Manjula",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "2022年11月23日",
+            "service_status_code": "正式服役",
+            "service_status_name": "隶属于印度海军东部舰队",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "印度",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "渡轮",
+            "vessel_type_code": "",
+            "vessel_type_name": "渡轮",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "建造商": "Shalimar Works (1980) Ltd",
+              "运营商": "印度海军(Indian Navy)",
+              "所属军种": "海军",
+              "排水量": "175吨",
+              "设计用途": "主要用于在海军基地与停泊中的舰艇或潜艇之间运送人员和物资",
+              "交付时间": "2023年12月29日",
+              "地理位置": "加尔各答的Shalimar Works Ltd工厂",
+              "所属国家": "印度",
+              "建造合同金额": "14.52亿卢比",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/250_men_ferry_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "印度海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "f71b8d90af00917eda63511751e4dc04",
+            "Name": "印度海军",
+            "ServiceBranch": "海军",
+            "Country": "印度",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/250_men_ferry_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Shalimar Works Ltd",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "00706f7c4375972a60e0300bee41bebe",
+            "Name": "Shalimar Works Ltd",
+            "Country": "印度",
+            "FoundedYear": "",
+            "BusinessScope": "舰船建造",
+            "KeyProducts": "Shalimar级渡轮",
+            "MajorCustomers": "印度海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/250_men_ferry_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "印度",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "48f9b562117ab228dc4b98d3642f46c7",
+            "Name": "印度",
+            "Code": "IN",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "Shalimar Works Ltd",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/250_men_ferry_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "INS Manjula",
+        "predicate": "隶属",
+        "object": "印度海军东部舰队"
+      },
+      {
+        "subject": "INS Manjula",
+        "predicate": "制造",
+        "object": "Shalimar Works Ltd"
+      },
+      {
+        "subject": "INS Manjula",
+        "predicate": "运营商",
+        "object": "印度海军"
+      },
+      {
+        "subject": "印度海军",
+        "predicate": "隶属",
+        "object": "印度"
+      },
+      {
+        "subject": "Shalimar Works Ltd",
+        "predicate": "主要客户",
+        "object": "印度海军"
+      }
+    ]
+  }
+}

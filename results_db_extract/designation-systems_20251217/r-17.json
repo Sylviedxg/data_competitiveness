@@ -1,0 +1,144 @@
+{
+  "dealStatus": 1,
+  "task_id": "abc4c3c1-2b1b-4565-98bb-3c31fd773dad",
+  "text_id": "r-17",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "FGR17 Viper",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "4a5850e30aa54b081ad1258127373ca4",
+            "Name": "FGR17 Viper",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "通用动力公司",
+            "length": "0.7米",
+            "weight": "3.73千克",
+            "image_url": "",
+            "ExtendInfo": {
+              "射速": "257米/秒",
+              "射程": "250米",
+              "推进方式": "固体火箭",
+              "弹头类型": "高爆弹",
+              "型号": "FGR17 Viper",
+              "别名": "XM132 Viper",
+              "装备时间": "1975年",
+              "现状": "项目终止",
+              "更新日期": "2006年9月12日",
+              "数据来源": "designation-systems_20251217/r-17"
+            }
+          }
+        ]
+      },
+      {
+        "name": "通用动力公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "256fdfd64d4429bc282dada61abd0f87",
+            "Name": "通用动力公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "武器装备研发与制造",
+            "KeyProducts": "FGR17 Viper反坦克火箭",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/r-17"
+            }
+          }
+        ]
+      },
+      {
+        "name": "M72 LAW",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "5fc7434ca6c6ebc11c0f5224096da566",
+            "Name": "M72 LAW",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "被取代": "FGR17 Viper",
+              "数据来源": "designation-systems_20251217/r-17"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AT4",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "15bb9ea4699be70f09b8c943899c87dd",
+            "Name": "AT4",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "瑞典",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "被采用": "M136 LMPW",
+              "数据来源": "designation-systems_20251217/r-17"
+            }
+          }
+        ]
+      },
+      {
+        "name": "M136 LMPW",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "6a60b5da993a2dae79a303e049d68f14",
+            "Name": "M136 LMPW",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "瑞典",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "被采用": "美国陆军",
+              "数据来源": "designation-systems_20251217/r-17"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "FGR17 Viper",
+        "predicate": "替代",
+        "object": "M72 LAW"
+      },
+      {
+        "subject": "通用动力公司",
+        "predicate": "制造",
+        "object": "FGR17 Viper"
+      },
+      {
+        "subject": "美国陆军",
+        "predicate": "使用",
+        "object": "M136 LMPW"
+      }
+    ]
+  }
+}

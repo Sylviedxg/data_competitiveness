@@ -1,0 +1,130 @@
+{
+  "dealStatus": 1,
+  "task_id": "24a8858e-5f00-4e4c-81f6-3101c52291c7",
+  "text_id": "man-sh-dd21-010110",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "通用动力公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "fcfb1259ebe34396f358454cab9e2423",
+            "Name": "通用动力公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "国防产品与服务",
+            "KeyProducts": "DD-21驱逐舰",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/man-sh-dd21-010110"
+            }
+          }
+        ]
+      },
+      {
+        "name": "洛克希德马丁公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "53d4d4a5916051086b1ef78b7ef45a03",
+            "Name": "洛克希德马丁公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "国防产品与服务",
+            "KeyProducts": "DD-21驱逐舰",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/man-sh-dd21-010110"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DD-21驱逐舰",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "39193fe7fd288c385392b0234023c960",
+            "Name": "DD-21驱逐舰",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "2001年",
+            "service_status_code": "设计阶段",
+            "service_status_name": "设计阶段",
+            "registry_port": "华盛顿特区",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "美国",
+              "船员编制": "减少约70%",
+              "运营及维护成本": "降低42%",
+              "推进系统": "电动推进系统",
+              "雷达特征": "降低雷达反射信号",
+              "自动化程度": "高度自动化",
+              "设施": "现代化生活与娱乐设施",
+              "餐饮服务": "高效餐饮服务系统",
+              "数据来源": "fas_20251202/man-sh-dd21-010110"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "ae6c1472da9833444714db44d1231490",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/man-sh-dd21-010110"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "通用动力公司",
+        "predicate": "制造",
+        "object": "DD-21驱逐舰"
+      },
+      {
+        "subject": "洛克希德马丁公司",
+        "predicate": "制造",
+        "object": "DD-21驱逐舰"
+      },
+      {
+        "subject": "DD-21驱逐舰",
+        "predicate": "驻扎",
+        "object": "美国海军"
+      }
+    ]
+  }
+}

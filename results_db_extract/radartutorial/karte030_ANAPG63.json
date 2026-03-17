@@ -1,0 +1,174 @@
+{
+  "dealStatus": 1,
+  "task_id": "3ce17ca3-fe8d-429a-85cf-4ec35a7de679",
+  "text_id": "karte030_ANAPG63",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANAPG63",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "087f3c1a4e76c95cddb182690cc9bc07",
+            "Name": "ANAPG63",
+            "Model": "ANAPG63",
+            "Alias": "",
+            "Category": "脉冲多模雷达",
+            "Role": "",
+            "Manufacturer": "Raytheon",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "X波段",
+            "Range": "90海里(约175公里)",
+            "Altitude": "",
+            "Diameter": "-",
+            "Azimuth": "-",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "-",
+            "AveragePower": "-",
+            "RPM": "-",
+            "Platform": "F-15AB及早期型号的F-15CD超音速战斗机",
+            "Time": "1973年",
+            "Status": "停产",
+            "image_url": "logosRaytheon_logo.png",
+            "ExtendInfo": {
+              "英文名称": "ANAPG63",
+              "中文名称": "ANAPG63",
+              "描述": "ANAPG63是一款工作在X波段的脉冲多模雷达,被安装在美国空军的F-15AB及早期型号的F-15CD超音速战斗机上。该雷达采用脉冲多普勒原理进行工作,支持多种可选的工作频率;其发射器采用了行波管(Traveling Wave Tube)作为信号发生装置。天线采用平面阵列结构,并通过三轴万向节系统实现机械移动。ANAPG63是首款内置软件可编程信号处理器的机载雷达系统。",
+              "版本": "ANAPG63(V)1, ANAPG63(V)2, ANAPG63(V)3",
+              "停产时间": "1986年",
+              "数据来源": "radartutorial/karte030_ANAPG63"
+            }
+          }
+        ]
+      },
+      {
+        "name": "F-15AB",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "f309b9fc03e6a59fc2ee0d3a91b0b227",
+            "Name": "F-15AB",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载平台": "ANAPG63雷达",
+              "数据来源": "radartutorial/karte030_ANAPG63"
+            }
+          }
+        ]
+      },
+      {
+        "name": "F-15CD",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "6dede34508343d4c867576cd7753d62c",
+            "Name": "F-15CD",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载平台": "ANAPG63雷达",
+              "数据来源": "radartutorial/karte030_ANAPG63"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Raytheon",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "24e0b76da6773fa42a2a0d69c4b29b1d",
+            "Name": "Raytheon",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "logosRaytheon_logo.png",
+            "ExtendInfo": {
+              "制造商": "Raytheon",
+              "数据来源": "radartutorial/karte030_ANAPG63"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Hughes",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "b23659a8539d1175ae25c6404df6d181",
+            "Name": "Hughes",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "logoshughes.png",
+            "ExtendInfo": {
+              "制造商": "Hughes",
+              "数据来源": "radartutorial/karte030_ANAPG63"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANAPG63",
+        "predicate": "使用",
+        "object": "F-15AB"
+      },
+      {
+        "subject": "ANAPG63",
+        "predicate": "使用",
+        "object": "F-15CD"
+      },
+      {
+        "subject": "ANAPG63",
+        "predicate": "制造",
+        "object": "Raytheon"
+      },
+      {
+        "subject": "ANAPG63",
+        "predicate": "制造",
+        "object": "Hughes"
+      }
+    ]
+  }
+}

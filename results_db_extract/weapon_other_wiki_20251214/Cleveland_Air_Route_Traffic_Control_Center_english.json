@@ -1,0 +1,129 @@
+{
+  "dealStatus": 1,
+  "task_id": "789442fd-db9a-4c8c-845b-a4b2c35d7489",
+  "text_id": "Cleveland_Air_Route_Traffic_Control_Center_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "克利夫兰空中交通管制中心",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "60d5951b2529f44b366e3c46547c0af2",
+            "Name": "克利夫兰空中交通管制中心",
+            "acquire_time": "",
+            "icao": "",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "",
+            "apttype_name": "",
+            "country_code": "",
+            "country_name": "",
+            "state": "",
+            "city": "",
+            "full_name": "",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "",
+            "taf_elevation_m": "",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "airport_use": "",
+            "runways_count": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "美国俄亥俄州奥伯林市的东洛兰街326号",
+              "管辖范围": "马里兰州、密歇根州、纽约州、俄亥俄州、宾夕法尼亚州西弗吉尼亚州的部分地区，以及加拿大安大略省的最南端区域",
+              "处理飞行任务数量": "2,104,758架飞机",
+              "繁忙程度排名": "第11位",
+              "建设计划开始时间": "1958年",
+              "选址考虑因素": "奥伯林市与克利夫兰市的地理位置虽然距离较近,但足以确保在战争情况下的安全性",
+              "相关事件": "911恐怖袭击事件期间负责协调联合航空公司93号航班的无线电通信指令",
+              "数据来源": "weapon_other_wiki_20251214/Cleveland_Air_Route_Traffic_Control_Center_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Cleveland Center",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "e31575abfff07de6c6a5efe28d22f40b",
+            "Name": "Cleveland Center",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属设施": "克利夫兰空中交通管制中心",
+              "数据来源": "weapon_other_wiki_20251214/Cleveland_Air_Route_Traffic_Control_Center_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "联合航空公司93号航班",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "44ff173817066ae06afaafaab556b110",
+            "Name": "联合航空公司93号航班",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "事件关联": "911恐怖袭击事件期间被劫持并坠毁",
+              "数据来源": "weapon_other_wiki_20251214/Cleveland_Air_Route_Traffic_Control_Center_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "克利夫兰空中交通管制中心",
+        "predicate": "使用",
+        "object": "Cleveland Center"
+      },
+      {
+        "subject": "克利夫兰空中交通管制中心",
+        "predicate": "指挥",
+        "object": "联合航空公司93号航班"
+      }
+    ]
+  },
+  "error_msg": ""
+}

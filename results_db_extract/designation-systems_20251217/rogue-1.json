@@ -1,0 +1,121 @@
+{
+  "dealStatus": 1,
+  "task_id": "cb6b3593-e746-4d94-80f1-fb7acd7f4388",
+  "text_id": "rogue-1",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Rogue 1",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "645af7f78349834cdbaf95d815d02256",
+            "Name": "Rogue 1",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "Teledyne FLIR",
+            "length": "",
+            "weight": "4.5 公斤(10 磅)",
+            "image_url": "Teledyne FLIR",
+            "ExtendInfo": {
+              "速度": "113 公里/小时(70 英里/小时)",
+              "航程": "10 公里(6 英里)",
+              "续航时间": "30 分钟",
+              "推进方式": "电动机驱动",
+              "更新日期": "2025 年 12 月 13 日",
+              "数据来源": "designation-systems_20251217/rogue-1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Teledyne FLIR",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "35928588bffd66958d874e55877a8ffc",
+            "Name": "Teledyne FLIR",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "研发和生产无人机及传感器系统",
+            "KeyProducts": "Rogue 1",
+            "MajorCustomers": "美国特种作战司令部(SOCOM), 美国海军陆战队",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/rogue-1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国特种作战司令部",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "0ed074e26889f032d93347907c1cd5bb",
+            "Name": "美国特种作战司令部",
+            "ServiceBranch": "特种作战",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/rogue-1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军陆战队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "e223335375706781d6b1da78ae814b95",
+            "Name": "美国海军陆战队",
+            "ServiceBranch": "海军陆战队",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/rogue-1"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Rogue 1",
+        "predicate": "制造",
+        "object": "Teledyne FLIR"
+      },
+      {
+        "subject": "Rogue 1",
+        "predicate": "使用",
+        "object": "GPS 导航系统"
+      },
+      {
+        "subject": "Rogue 1",
+        "predicate": "使用",
+        "object": "地面图像匹配导航功能"
+      },
+      {
+        "subject": "Rogue 1",
+        "predicate": "使用",
+        "object": "EOIIR"
+      },
+      {
+        "subject": "美国海军陆战队",
+        "predicate": "采购",
+        "object": "Rogue 1"
+      },
+      {
+        "subject": "美国特种作战司令部",
+        "predicate": "测试",
+        "object": "Rogue 1"
+      }
+    ]
+  }
+}

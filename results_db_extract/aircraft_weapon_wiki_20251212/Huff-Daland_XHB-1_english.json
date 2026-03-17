@@ -1,0 +1,99 @@
+{
+  "dealStatus": 1,
+  "task_id": "c5399bb7-b899-484a-beea-b47756df1a9d",
+  "text_id": "Huff-Daland_XHB-1_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "XHB1 Cyclops",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "ac69302d95d3fd2d3bc5e988a9b2b64e",
+            "Name": "XHB1 Cyclops",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "重型单引擎轰炸机",
+              "国籍": "美国",
+              "制造商": "HuffDaland",
+              "主要使用者": "美国陆军航空队(United States Army Air Corps)",
+              "机组人员": "4人(飞行员副驾驶后部机枪手导航员/腹部机枪手)",
+              "长度": "59英尺7英寸(18.17米)",
+              "翼展": "84英尺7英寸(25.79米)",
+              "高度": "17英尺2英寸(5.23米)",
+              "总重量": "16,834磅(7,636千克)",
+              "动力系统": "1台Packard 2A2540发动机(750马力/560千瓦)",
+              "最大速度": "109英里/小时(175公里/小时)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Huff-Daland_XHB-1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "HuffDaland",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "9f92e7361a4a2713d51b89e9dd992fee",
+            "Name": "HuffDaland",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "XHB1 Cyclops",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Huff-Daland_XHB-1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军航空队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "bf567d492ac1ca7083511f876d87655e",
+            "Name": "美国陆军航空队",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Huff-Daland_XHB-1_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "XHB1 Cyclops",
+        "predicate": "制造",
+        "object": "HuffDaland"
+      },
+      {
+        "subject": "XHB1 Cyclops",
+        "predicate": "使用",
+        "object": "美国陆军航空队"
+      }
+    ]
+  }
+}

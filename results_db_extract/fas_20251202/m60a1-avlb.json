@@ -1,0 +1,103 @@
+{
+  "dealStatus": 1,
+  "task_id": "c80e9f80-dfd4-418d-8929-2417c60d1e86",
+  "text_id": "m60a1-avlb",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "M60A1 AVLB",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "ab311cd287af6c380e3615fec70b9ce1",
+            "Name": "M60A1 AVLB",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "通用动力公司",
+            "length": "",
+            "weight": "58吨",
+            "image_url": "",
+            "ExtendInfo": {
+              "合同方": "安尼斯顿陆军仓库",
+              "动力系统": "12缸柴油发动机AVOS179020",
+              "主要功能": "用于架设及回收长度为60英尺的桥梁",
+              "功率": "750马力",
+              "乘员数量": "两名",
+              "列装时间": "20世纪80年代末",
+              "替代装备": "WOLVERINE",
+              "适用部队": "搭载阿布拉姆斯主战坦克的部队",
+              "桥梁间隙宽度": "15米",
+              "通行速度": "受到限制",
+              "数据来源": "fas_20251202/m60a1-avlb"
+            }
+          }
+        ]
+      },
+      {
+        "name": "通用动力公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "322c2d1dbad68cb70fb688ba1ab4cb1a",
+            "Name": "通用动力公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "装甲车辆制造",
+            "KeyProducts": "M60A1 AVLB",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "通用动力公司",
+              "数据来源": "fas_20251202/m60a1-avlb"
+            }
+          }
+        ]
+      },
+      {
+        "name": "安尼斯顿陆军仓库",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "5fb1aee019f65de843a66f184400254c",
+            "Name": "安尼斯顿陆军仓库",
+            "Location": "安尼斯顿",
+            "Description": "合同方",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/m60a1-avlb"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "M60A1 AVLB",
+        "predicate": "制造",
+        "object": "通用动力公司"
+      },
+      {
+        "subject": "M60A1 AVLB",
+        "predicate": "驻扎",
+        "object": "搭载阿布拉姆斯主战坦克的部队"
+      },
+      {
+        "subject": "M60A1 AVLB",
+        "predicate": "替代",
+        "object": "WOLVERINE"
+      },
+      {
+        "subject": "M60A1 AVLB",
+        "predicate": "合同方",
+        "object": "安尼斯顿陆军仓库"
+      }
+    ]
+  },
+  "error_msg": ""
+}

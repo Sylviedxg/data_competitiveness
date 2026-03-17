@@ -1,0 +1,174 @@
+{
+  "dealStatus": 1,
+  "task_id": "dcbf7dcc-5c52-4165-8d4d-8fead14a2311",
+  "text_id": "swallow",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Swallow无人机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "227526cf05f1abc75ee160bf3192719d",
+            "Name": "Swallow无人机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "长度": "1.8米(6英尺)",
+              "翼展": "4.6米(15英尺)",
+              "高度": "66厘米(26英寸)",
+              "重量": "28公斤(62磅)",
+              "最大飞行速度": "111公里/小时(69英里/小时)",
+              "最大飞行高度": "9100米(30000英尺)",
+              "续航时间": "15分钟",
+              "载荷重量": "4.5公斤(10磅)",
+              "制造商": "海军研究实验室",
+              "搭载平台": "NRLBAI(海军研究实验室的无人机平台)",
+              "使用情况": "用于检测化学/生物制剂的传感器测试",
+              "通信系统": "双向卫星通信系统, UHF/VHF数据传输模块",
+              "导航系统": "基于GPS的导航系统(计划)",
+              "电池类型": "镍镉电池(原),锂离子电池(计划)",
+              "起落架类型": "固定式三轮结构",
+              "起飞方式": "常规跑道起降,弹射起飞,降落伞回收",
+              "所属国家": "美国",
+              "数据来源": "designation-systems_20251217/swallow"
+            }
+          }
+        ]
+      },
+      {
+        "name": "海军研究实验室",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a6c91ed9662eade609af25c0c7094d33",
+            "Name": "海军研究实验室",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "无人机研发与测试",
+            "KeyProducts": "Swallow无人机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "海军研究实验室",
+              "所属国家": "美国",
+              "数据来源": "designation-systems_20251217/swallow"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Viper自动狙击手探测系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "c38574ddef561893925b7ae3986bedb8",
+            "Name": "Viper自动狙击手探测系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "使用情况": "用于识别狙击步枪发射时的闪光信号",
+              "搭载平台": "Swallow无人机",
+              "所属国家": "美国",
+              "数据来源": "designation-systems_20251217/swallow"
+            }
+          }
+        ]
+      },
+      {
+        "name": "马里兰先进发展实验室",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "897983daa51ad235ab4b8e8f14aec71f",
+            "Name": "马里兰先进发展实验室",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "开发和测试Viper自动狙击手探测系统",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "马里兰",
+              "数据来源": "designation-systems_20251217/swallow"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Swallow无人机",
+        "predicate": "使用",
+        "object": "双向卫星通信系统"
+      },
+      {
+        "subject": "Swallow无人机",
+        "predicate": "使用",
+        "object": "UHF/VHF数据传输模块"
+      },
+      {
+        "subject": "Swallow无人机",
+        "predicate": "使用",
+        "object": "基于GPS的导航系统"
+      },
+      {
+        "subject": "Swallow无人机",
+        "predicate": "驻扎",
+        "object": "马里兰先进发展实验室"
+      },
+      {
+        "subject": "海军研究实验室",
+        "predicate": "制造",
+        "object": "Swallow无人机"
+      },
+      {
+        "subject": "DARPA",
+        "predicate": "发起",
+        "object": "Swallow无人机项目"
+      },
+      {
+        "subject": "Viper自动狙击手探测系统",
+        "predicate": "使用",
+        "object": "Swallow无人机"
+      }
+    ]
+  }
+}

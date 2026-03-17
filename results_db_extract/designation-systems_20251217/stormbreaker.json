@@ -1,0 +1,86 @@
+{
+  "dealStatus": 1,
+  "task_id": "ccd87c50-78d3-4b69-836f-60b535d1cc6e",
+  "text_id": "stormbreaker",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "GBU53B StormBreaker",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "a3ea5dc83a764a2cd9c33dc100bac6c6",
+            "Name": "GBU53B StormBreaker",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "雷神公司",
+            "length": "1.76米(69英寸)",
+            "weight": "93公斤(204磅)",
+            "image_url": "雷神公司提供",
+            "ExtendInfo": {
+              "翼展": "1.68米(66英寸)",
+              "直径": "1518毫米(67英寸)",
+              "弹头重量": "48公斤(105磅)",
+              "制导方式": "毫米波(MMW)雷达成像、红外(IIR)、半主动激光(SAL)",
+              "搭载平台": "F22、F35、F15E、FA18EF",
+              "资料来源": "雷神公司SDB II产品手册、维基百科:[GBU53B StormBreaker]、美国军用火箭与导弹目录(附录5)",
+              "最后更新时间": "2024年9月11日",
+              "数据来源": "designation-systems_20251217/stormbreaker"
+            }
+          }
+        ]
+      },
+      {
+        "name": "雷神公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "1be8fe6b65c5ba98b0d063dd98a06072",
+            "Name": "雷神公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "导弹研发与制造",
+            "KeyProducts": "GBU53B StormBreaker",
+            "MajorCustomers": "美国空军、美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/stormbreaker"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "GBU53B StormBreaker",
+        "predicate": "制造",
+        "object": "雷神公司"
+      },
+      {
+        "subject": "GBU53B StormBreaker",
+        "predicate": "使用",
+        "object": "F22"
+      },
+      {
+        "subject": "GBU53B StormBreaker",
+        "predicate": "使用",
+        "object": "F35"
+      },
+      {
+        "subject": "GBU53B StormBreaker",
+        "predicate": "使用",
+        "object": "F15E"
+      },
+      {
+        "subject": "GBU53B StormBreaker",
+        "predicate": "使用",
+        "object": "FA18EF"
+      }
+    ]
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "dealStatus": 1,
+  "task_id": "44cfc647-d9ba-45f3-a6bd-037828ea4513",
+  "text_id": "VK3001P_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "VK3001P",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "c89714953cb7955dd09baab2a39c14d2",
+            "Name": "VK3001P",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "保时捷(Porsche)",
+            "length": "6.58米",
+            "weight": "30吨",
+            "image_url": "",
+            "ExtendInfo": {
+              "原产地": "纳粹德国",
+              "制造数量": "仅制造了两辆无炮塔的原型车",
+              "宽度": "2.8米",
+              "高度": "3.05米",
+              "乘员人数": "5人",
+              "装甲厚度": "约4075毫米(1.630英寸)",
+              "主武器": "88毫米KwK 36 L56火炮",
+              "副武器": "7.92毫米MG34机枪",
+              "动力系统": "采用两台保时捷(Porsche)制造的Type 100型10缸风冷发动机,每台发动机输出功率为210马力;这些发动机同时作为发电机,为车辆的两台电动马达提供动力",
+              "其他特点": "坦克的炮塔由克鲁伯(Krupp)公司负责制造,车体则由保时捷与克鲁伯共同设计开发。尽管炮塔的设计已于1941年3月完成,但由于整个项目的计划被取消,炮塔的实际制造工作并未继续进行;该项目后来被转移到了VK4501P(即所谓的保时捷虎式坦克)的研发上",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/VK3001P_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "克鲁伯(Krupp)",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "6cd7cdc4193f3b8c57dde10cabbecfdf",
+            "Name": "克鲁伯(Krupp)",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "制造坦克炮塔",
+            "KeyProducts": "VK3001P炮塔",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/VK3001P_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "保时捷(Porsche)",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "7d9f764bcd5a0a3dc7b00c3e7a339c26",
+            "Name": "保时捷(Porsche)",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "制造坦克动力系统、设计开发坦克车体",
+            "KeyProducts": "Type 100型10缸风冷发动机、VK3001P车体",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/VK3001P_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "VK3001P",
+        "predicate": "制造",
+        "object": "保时捷(Porsche)"
+      },
+      {
+        "subject": "VK3001P",
+        "predicate": "制造",
+        "object": "克鲁伯(Krupp)"
+      },
+      {
+        "subject": "克鲁伯(Krupp)",
+        "predicate": "制造",
+        "object": "VK3001P"
+      },
+      {
+        "subject": "保时捷(Porsche)",
+        "predicate": "制造",
+        "object": "VK3001P"
+      }
+    ]
+  }
+}

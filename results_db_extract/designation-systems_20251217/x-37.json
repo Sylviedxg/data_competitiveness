@@ -1,0 +1,156 @@
+{
+  "dealStatus": 1,
+  "task_id": "4ee3cced-9930-4ca8-bb20-2645c1fc93a9",
+  "text_id": "x-37",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "X37B",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "2e8045ac329ce174a1608041f00086c9",
+            "Name": "X37B",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "X37B",
+              "所属国家": "美国",
+              "制造商": "波音公司",
+              "发射载具": "Atlas V (501), Falcon 9 (Block",
+              "任务编号": "OTV1, OTV2, OTV3, OTV4, OTV5",
+              "发射国家": "美国",
+              "COSPAR编号": "212, 226, 240, 261, 277",
+              "发射日期": "2010年4月22日, 2011年3月5日, 2012年12月11日, 2015年5月20日, 2017年9月7日",
+              "返回日期": "2010年12月3日, 2012年6月16日, 2014年10月17日, 2017年5月7日, 2019年10月27日",
+              "在轨时间": "225天, 443天, 777天, 733天, 909天",
+              "轨道高度": "400公里, 323公里和38838公里",
+              "轨道倾角": "40度, 59.1度",
+              "任务描述": "验证可重复使用航天器的相关技术",
+              "实验载荷": "卫星间激光通信系统, 无GPS环境下的高精度导航系统(基于量子惯性技术的传感器)",
+              "管理机构": "美国太空军",
+              "所属公司全称": "波音公司",
+              "所属国家名称": "美国",
+              "数据来源": "designation-systems_20251217/x-37"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波音公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "0c579ba241dbb49e84ae27e64c330f6c",
+            "Name": "波音公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "航空航天器研发与制造",
+            "KeyProducts": "X37B, X40A, X40B",
+            "MajorCustomers": "美国空军, NASA",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/x-37"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "87b5b72348854d777b131df6713b2398",
+            "Name": "美国空军",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/x-37"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国太空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "c452a6c6c244185966ac835118ed3e24",
+            "Name": "美国太空军",
+            "ServiceBranch": "太空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/x-37"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "X37B",
+        "predicate": "制造",
+        "object": "波音公司"
+      },
+      {
+        "subject": "X37B",
+        "predicate": "使用",
+        "object": "Atlas V (501), Falcon 9 (Block"
+      },
+      {
+        "subject": "X37B",
+        "predicate": "驻扎",
+        "object": "美国太空军"
+      },
+      {
+        "subject": "波音公司",
+        "predicate": "制造",
+        "object": "X37B"
+      },
+      {
+        "subject": "波音公司",
+        "predicate": "制造",
+        "object": "X40A"
+      },
+      {
+        "subject": "波音公司",
+        "predicate": "制造",
+        "object": "X40B"
+      },
+      {
+        "subject": "X37B",
+        "predicate": "隶属",
+        "object": "美国空军"
+      },
+      {
+        "subject": "X37B",
+        "predicate": "隶属",
+        "object": "NASA"
+      },
+      {
+        "subject": "X37B",
+        "predicate": "隶属",
+        "object": "DARPA"
+      }
+    ]
+  }
+}

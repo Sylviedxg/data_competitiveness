@@ -1,0 +1,171 @@
+{
+  "dealStatus": 1,
+  "task_id": "6ba32b66-53f0-4f10-90fd-767d1ab88450",
+  "text_id": "Friedrichshafen_FF.46_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Friedrichshafen D.I",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "a89656c82d129593877f9a29955d40a2",
+            "Name": "Friedrichshafen D.I",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "德国",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属类别": "战斗机",
+              "长度": "7.1 米(23 英尺 4 英寸)",
+              "翼展": "9 米(29 英尺 6 英寸)",
+              "高度": "2.7 米(8 英尺 10 英寸)",
+              "翼面积": "25.8 平方米(278 平方英尺)",
+              "空重": "686 千克(1,512 磅)",
+              "总重": "901 千克(1,986 磅)",
+              "动力系统": "1 台梅赛德斯(Mercedes)D.III 水冷直列六缸发动机(输出功率 120 千瓦/160 马力)",
+              "武器配置": "2 架 7.92 毫米(0.312 英寸)LMG 08/15 同步机枪(前置安装)",
+              "制造国家": "德国",
+              "制造商": "Flugzeugbau Friedrichshafen 公司",
+              "数据来源": "weapon_other_wiki_20251214/Friedrichshafen_FF.46_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Flugzeugbau Friedrichshafen 公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "6474506273672ff1aabe33fcfb6b73e7",
+            "Name": "Flugzeugbau Friedrichshafen 公司",
+            "Country": "德国",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "Friedrichshafen D.I",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Friedrichshafen_FF.46_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Albatros D.III",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "c4c2078c16f4d4431634be88d50b8067",
+            "Name": "Albatros D.III",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "德国",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属类别": "战斗机",
+              "数据来源": "weapon_other_wiki_20251214/Friedrichshafen_FF.46_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德军海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "ff0de5667d01b6062b990debeadf780a",
+            "Name": "德军海军",
+            "ServiceBranch": "海军",
+            "Country": "德国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Friedrichshafen_FF.46_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德军陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "0ca6ebeea09efdaf63a6ad480a18d060",
+            "Name": "德军陆军",
+            "ServiceBranch": "陆军",
+            "Country": "德国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Friedrichshafen_FF.46_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Friedrichshafen D.I",
+        "predicate": "制造",
+        "object": "Flugzeugbau Friedrichshafen 公司"
+      },
+      {
+        "subject": "Friedrichshafen D.I",
+        "predicate": "使用",
+        "object": "梅赛德斯(D.III) 水冷直列六缸发动机"
+      },
+      {
+        "subject": "Friedrichshafen D.I",
+        "predicate": "使用",
+        "object": "LMG 08/15 同步机枪"
+      },
+      {
+        "subject": "Friedrichshafen D.I",
+        "predicate": "对比",
+        "object": "Albatros D.III"
+      },
+      {
+        "subject": "Flugzeugbau Friedrichshafen 公司",
+        "predicate": "研发",
+        "object": "Friedrichshafen D.I"
+      },
+      {
+        "subject": "德军海军",
+        "predicate": "未采购",
+        "object": "Friedrichshafen D.I"
+      },
+      {
+        "subject": "德军陆军",
+        "predicate": "订购",
+        "object": "Friedrichshafen D.I"
+      }
+    ]
+  },
+  "error_msg": ""
+}

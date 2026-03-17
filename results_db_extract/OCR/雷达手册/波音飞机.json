@@ -1,0 +1,138 @@
+{
+  "dealStatus": 1,
+  "task_id": "23efca50-ad8e-4ff8-8536-0fc6efc268b1",
+  "text_id": "飞机的后续",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "波音 737-700",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "b139ef237836ad76f98fc1570974b880",
+            "Name": "波音 737-700",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型名称": "波音 737-700",
+              "描述": "天线安装在机身上的波音 737-700 \"楔尾\" 飞机",
+              "数据来源": "雷达手册/波音飞机"
+            }
+          }
+        ]
+      },
+      {
+        "name": "楔尾计划",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "7f80b27a65b7a57e184980603f966182",
+            "Name": "楔尾计划",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "https：//pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl//a2636f07-dab5-498a-9a64-2d3905f44646/markdown_49/imgs/img_in_image_box_280_851_754_1222.jpg?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2025-11-20T06%3A54%3A29Z%2F-1%2F%2F222d5487c3db5a737649c08e490942bc4b6d1072b62f17eb08c790f3da8cb91e",
+            "ExtendInfo": {
+              "描述": "澳大利亚“楔尾计划”",
+              "数据来源": "雷达手册/波音飞机"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AN/APY-9雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "fcd7a9bb438bbd4e482e705538087493",
+            "Name": "AN/APY-9雷达",
+            "Model": "AN/APY-9",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "正在为E-2D(海军E-2C飞机的后续型号)飞机上的AN/APY-9雷达开发一种将机扫和电扫结合的替代解决方案",
+              "数据来源": "雷达手册/波音飞机"
+            }
+          }
+        ]
+      },
+      {
+        "name": "诺德鲁普·格鲁曼公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a0a21159cd60dd6b82e286a863eb4736",
+            "Name": "诺德鲁普·格鲁曼公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "研制多功能电扫阵列雷达",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "诺德鲁普·格鲁曼公司",
+              "数据来源": "雷达手册/波音飞机"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "诺德鲁普·格鲁曼公司",
+        "predicate": "制造",
+        "object": "楔尾计划"
+      },
+      {
+        "subject": "楔尾计划",
+        "predicate": "使用",
+        "object": "波音 737-700"
+      },
+      {
+        "subject": "AN/APY-9雷达",
+        "predicate": "使用",
+        "object": "E-2D"
+      }
+    ]
+  }
+}

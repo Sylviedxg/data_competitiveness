@@ -1,0 +1,122 @@
+{
+  "dealStatus": 1,
+  "task_id": "2d84eb16-bcc6-43a4-ace3-cdd46b412c3c",
+  "text_id": "q-67",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "XQ67A",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "a3929d9bb22a7ff00665c9edaf276a64",
+            "Name": "XQ67A",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "机载传感器站",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "XQ67A",
+              "所属国家": "美国",
+              "首次飞行时间": "2024年2月28日",
+              "制造商": "通用原子能公司",
+              "描述": "采用传统的翼身尾部设计，整体布局与 contemporaneous UAVs(如[XQ58A Valkyrie](q58.html)和[MQ25A Stingray](q25.html)等机型)相似。它由一台涡轮风扇发动机驱动。",
+              "数据来源": "designation-systems_20251217/q-67"
+            }
+          }
+        ]
+      },
+      {
+        "name": "通用原子能公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "d618c8f104fa8e020b63a4ae7fe0a48b",
+            "Name": "通用原子能公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "研发无人机及相关传感器系统",
+            "KeyProducts": "XQ67A型机载传感器站",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "通用原子能公司",
+              "英文名称": "General Atomics",
+              "数据来源": "designation-systems_20251217/q-67"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Kratos公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "3745a16952a45b61b22cea90a3323d05",
+            "Name": "Kratos公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "Kratos公司",
+              "英文名称": "Kratos",
+              "备注": "曾参与XQ67A项目，但于2023年退出竞争",
+              "数据来源": "designation-systems_20251217/q-67"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "2af6d2f62f8537ecd8cd75107f1e110a",
+            "Name": "美国空军",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/q-67"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "美国空军",
+        "predicate": "启动",
+        "object": "XQ67A"
+      },
+      {
+        "subject": "通用原子能公司",
+        "predicate": "制造",
+        "object": "XQ67A"
+      },
+      {
+        "subject": "Kratos公司",
+        "predicate": "退出",
+        "object": "XQ67A"
+      }
+    ]
+  }
+}

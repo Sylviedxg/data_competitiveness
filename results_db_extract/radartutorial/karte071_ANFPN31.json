@@ -1,0 +1,174 @@
+{
+  "dealStatus": 1,
+  "task_id": "e41496dd-4924-4b50-80db-f6ed135293f9",
+  "text_id": "karte071_ANFPN31",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ASDE1",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "8cf94fbdcd4f26504e61ad520bbc4115",
+            "Name": "ASDE1",
+            "Model": "ASDE1",
+            "Alias": "",
+            "Category": "短距离地面移动雷达(Surface Movement Radar, SMR)",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "24 GHz(K波段)",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "40 kW",
+            "AveragePower": "",
+            "RPM": "每60分钟旋转一周",
+            "Platform": "",
+            "Time": "",
+            "Status": "被ASDE3取代",
+            "image_url": "s.svg",
+            "ExtendInfo": {
+              "描述": "专为在高流量机场中全天候监控飞机及地面车辆而设计",
+              "维护与局限性": "由于采用真空管技术,存在较高的维护成本(尤其是因真空管故障导致的设备损坏)",
+              "技术发展": "原型最初被称为ANCPS8(XW1)",
+              "后续型号": "ASDE2",
+              "所属国家": "美国",
+              "数据来源": "radartutorial/karte071_ANFPN31"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ASDE2",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "1bffac236b5739a3a4c232fe8f875e02",
+            "Name": "ASDE2",
+            "Model": "ASDE2",
+            "Alias": "AN/FPN-31",
+            "Category": "短距离地面移动雷达(Surface Movement Radar, SMR)",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "24 GHz(K波段)",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "每60分钟旋转一周",
+            "Platform": "",
+            "Time": "",
+            "Status": "被ASDE3取代",
+            "image_url": "..picnofigure.png",
+            "ExtendInfo": {
+              "描述": "专为在高流量机场中全天候监控飞机及地面车辆而设计",
+              "维护与局限性": "在大雨天气中,探测效果会严重下降:雨水滴会反射雷达信号,导致图像模糊不清;同时,雨水还会吸收雷达发射的电磁波,进一步降低雷达的探测能力",
+              "技术发展": "后续型号",
+              "所属国家": "美国",
+              "数据来源": "radartutorial/karte071_ANFPN31"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ASDE3",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "8c9e42428a4408a8b0841feb3018a17a",
+            "Name": "ASDE3",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "由西屋公司开发,取代ASDE1/ASDE2",
+              "所属国家": "美国",
+              "数据来源": "radartutorial/karte071_ANFPN31"
+            }
+          }
+        ]
+      },
+      {
+        "name": "西屋公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "8ddbab59ad8e5826fc04e74c0758a488",
+            "Name": "西屋公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "雷达设备开发",
+            "KeyProducts": "ASDE3",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte071_ANFPN31"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ASDE1",
+        "predicate": "后续型号",
+        "object": "ASDE2"
+      },
+      {
+        "subject": "ASDE2",
+        "predicate": "后续型号",
+        "object": "ASDE3"
+      },
+      {
+        "subject": "ASDE1",
+        "predicate": "制造",
+        "object": "西屋公司"
+      },
+      {
+        "subject": "ASDE2",
+        "predicate": "制造",
+        "object": "西屋公司"
+      },
+      {
+        "subject": "ASDE3",
+        "predicate": "制造",
+        "object": "西屋公司"
+      }
+    ]
+  }
+}

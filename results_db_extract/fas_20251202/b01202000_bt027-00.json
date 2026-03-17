@@ -1,0 +1,157 @@
+{
+  "dealStatus": 1,
+  "task_id": "d35f3267-f8cb-4f0d-ae39-8656cc707273",
+  "text_id": "b01202000_bt027-00",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "新泽西号",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "faff6eb102804daf2d3ee0ba62a31342",
+            "Name": "新泽西号",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "美国",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/b01202000_bt027-00"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Home Port Alliance",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "df0724a4df648137a4ba62d622cbc4b9",
+            "Name": "Home Port Alliance",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "博物馆运营与维护",
+            "KeyProducts": "新泽西号战列舰博物馆",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/b01202000_bt027-00"
+            }
+          }
+        ]
+      },
+      {
+        "name": "USS New Jersey Battleship Commission",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "31aaeadd20eeb08994490d0b5629710d",
+            "Name": "USS New Jersey Battleship Commission",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "博物馆运营与维护",
+            "KeyProducts": "新泽西号战列舰博物馆",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/b01202000_bt027-00"
+            }
+          }
+        ]
+      },
+      {
+        "name": "乔阿佐利纳",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "9da262dbfae4f9de49de6a3d69fe9e57",
+            "Name": "乔阿佐利纳",
+            "FullName": "乔阿佐利纳",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "美国",
+            "BirthPlace": "",
+            "CurrentPosition": "USS New Jersey Battleship Commission主席",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/b01202000_bt027-00"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "98a9e737f8859397aa14cb7b1413fb63",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/b01202000_bt027-00"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "新泽西号",
+        "predicate": "赠送",
+        "object": "Home Port Alliance"
+      },
+      {
+        "subject": "Home Port Alliance",
+        "predicate": "位于",
+        "object": "卡姆登市"
+      },
+      {
+        "subject": "USS New Jersey Battleship Commission",
+        "predicate": "位于",
+        "object": "贝永市"
+      },
+      {
+        "subject": "乔阿佐利纳",
+        "predicate": "领导",
+        "object": "USS New Jersey Battleship Commission"
+      },
+      {
+        "subject": "美国海军",
+        "predicate": "赠送",
+        "object": "新泽西号"
+      }
+    ]
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "dealStatus": 1,
+  "task_id": "4f7baa86-451b-488e-ac5b-b3d897577c80",
+  "text_id": "PMSS_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "USCGC Grand Isle (WPB1338)",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "cdeceb19de355728baa886a3cf3468eb",
+            "Name": "USCGC Grand Isle (WPB1338)",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "110英尺(34米)",
+            "width": "21英尺(6.4米)",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "美国",
+              "建造商": "Bollinger造船厂",
+              "服役时间": "1991年",
+              "退役时间": "2015年",
+              "类别": "Island-class巡逻艇",
+              "排水量": "满载时154吨(长吨),半载时137吨",
+              "吃水深度": "6.5英尺(2.0米)",
+              "动力系统": "两台Caterpillar公司生产的3516型柴油发动机",
+              "航速": "最高29.5节(54.6公里/小时)",
+              "续航里程": "3,300海里(6,100公里)",
+              "续航时间": "5天",
+              "武器装备": "1门25毫米链炮, 2挺.50口径机枪, 2挺7.62毫米机枪",
+              "船员编制": "16人(包括2名军官和14名船员)",
+              "部署地点": "马萨诸塞州格洛斯特(Gloucester, Massachusetts)基地",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/PMSS_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Sabqat",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "a10aa29fa007c3c8681ab9eb5b0fcf67",
+            "Name": "Sabqat",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "110英尺(34米)",
+            "width": "21英尺(6.4米)",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "巴基斯坦海事安全局(Pakistan Maritime Security Agency)",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "购置时间": "2016年",
+              "类别": "Island-class巡逻艇",
+              "排水量": "满载时154吨(长吨),半载时137吨",
+              "吃水深度": "6.5英尺(2.0米)",
+              "动力系统": "两台Caterpillar公司生产的3516型柴油发动机",
+              "航速": "最高29.5节(54.6公里/小时)",
+              "续航里程": "3,300海里(6,100公里)",
+              "续航时间": "5天",
+              "武器装备": "1门25毫米链炮, 2挺.50口径机枪, 2挺7.62毫米机枪",
+              "船员编制": "16人(包括2名军官和14名船员)",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/PMSS_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Bollinger造船厂",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "99f5ddef2beebff45c0d76fea8ae9d43",
+            "Name": "Bollinger造船厂",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "造船",
+            "KeyProducts": "Island-class巡逻艇",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/PMSS_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "USCGC Grand Isle (WPB1338)",
+        "predicate": "制造",
+        "object": "Bollinger造船厂"
+      },
+      {
+        "subject": "USCGC Grand Isle (WPB1338)",
+        "predicate": "驻扎",
+        "object": "马萨诸塞州格洛斯特(Gloucester, Massachusetts)基地"
+      },
+      {
+        "subject": "USCGC Grand Isle (WPB1338)",
+        "predicate": "转让",
+        "object": "Sabqat"
+      },
+      {
+        "subject": "Sabqat",
+        "predicate": "隶属",
+        "object": "巴基斯坦海事安全局(Pakistan Maritime Security Agency)"
+      }
+    ]
+  },
+  "error_msg": ""
+}

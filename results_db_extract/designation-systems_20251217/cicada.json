@@ -1,0 +1,72 @@
+{
+  "dealStatus": 1,
+  "task_id": "356771dc-ef25-4b12-b59f-82e3216133ff",
+  "text_id": "cicada",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "CICADA",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "42ba73f662beb584b1caa895799a2942",
+            "Name": "CICADA",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "海军研究实验室(NRL)",
+            "length": "体积极小",
+            "weight": "单位制造成本也非常低",
+            "image_url": "无",
+            "ExtendInfo": {
+              "应用场景": "气象研究，战场传感器部署",
+              "释放方式": "从任何空中平台投放",
+              "技术特点": "GPS导航功能，可大量部署，3D打印技术制造，嵌入式传感器及电路板",
+              "数据来源": "designation-systems_20251217/cicada"
+            }
+          }
+        ]
+      },
+      {
+        "name": "海军研究实验室(NRL)",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "3ab1cc35556234da1140ba975c663a12",
+            "Name": "海军研究实验室(NRL)",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "军事技术研发",
+            "KeyProducts": "CICADA微型飞行器",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/cicada"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "海军研究实验室(NRL)",
+        "predicate": "制造",
+        "object": "CICADA"
+      },
+      {
+        "subject": "CICADA",
+        "predicate": "驻扎",
+        "object": "战场"
+      },
+      {
+        "subject": "CICADA",
+        "predicate": "使用",
+        "object": "气象研究"
+      }
+    ]
+  }
+}

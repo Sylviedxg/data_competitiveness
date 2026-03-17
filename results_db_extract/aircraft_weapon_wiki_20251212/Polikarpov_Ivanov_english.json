@@ -1,0 +1,159 @@
+{
+  "dealStatus": 1,
+  "task_id": "9dcc9657-49a5-494f-bd33-b1b6ffc0a4f2",
+  "text_id": "Polikarpov_Ivanov_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "伊万诺夫",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "5284a3fc88c0531c7daf7fc2b7c50f3e",
+            "Name": "伊万诺夫",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "地面攻击单翼机",
+              "国籍": "苏联",
+              "制造商": "波利卡波夫",
+              "生产数量": "1架",
+              "设计特点": "全金属结构低翼布局; 采用可收放的传统起落架; 动力装置为功率为830马力的谢夫佐夫ASh62(Shvetsov ASh62)径向发动机; 机翼上装有4挺ShKAS机枪; 驾驶舱后方配备了一挺贝列津UB(Berezin UB)旋转式机枪",
+              "长度": "9.4米",
+              "翼展": "14.0米",
+              "翼面积": "28.07平方米",
+              "空重": "2,662千克",
+              "最大起飞重量": "3,930千克",
+              "动力系统": "1台谢夫佐夫ASh62径向活塞发动机(功率630千瓦/840马力)",
+              "武器配置": "4挺固定式ShKAS机枪(机翼上各装1挺); 1挺贝列津UB旋转式机枪(安装在驾驶舱后方)",
+              "载弹能力": "内置炸弹舱可携带400公斤炸弹; 机翼下可挂载500公斤炸弹",
+              "数据来源": "aircraft_weapon_wiki_20251212/Polikarpov_Ivanov_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波利卡波夫",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e42c8eba5c91cec58f0f93ab72162806",
+            "Name": "波利卡波夫",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机设计与制造",
+            "KeyProducts": "伊万诺夫",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Polikarpov_Ivanov_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "谢夫佐夫ASh62",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "53ba93ee35678f7d18e0dc612c0248ab",
+            "Name": "谢夫佐夫ASh62",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "苏联",
+            "manufacturer": "谢夫佐夫",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功率": "830马力",
+              "数据来源": "aircraft_weapon_wiki_20251212/Polikarpov_Ivanov_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ShKAS机枪",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "0e7c7eef5db4757a4383ff2ba503bf1f",
+            "Name": "ShKAS机枪",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "ShKAS",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Polikarpov_Ivanov_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "贝列津UB旋转式机枪",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "bc3d13a11786c7829e8a78ff988ba08a",
+            "Name": "贝列津UB旋转式机枪",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "贝列津",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Polikarpov_Ivanov_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "伊万诺夫",
+        "predicate": "制造",
+        "object": "波利卡波夫"
+      },
+      {
+        "subject": "伊万诺夫",
+        "predicate": "使用",
+        "object": "谢夫佐夫ASh62"
+      },
+      {
+        "subject": "伊万诺夫",
+        "predicate": "使用",
+        "object": "ShKAS机枪"
+      },
+      {
+        "subject": "伊万诺夫",
+        "predicate": "使用",
+        "object": "贝列津UB旋转式机枪"
+      }
+    ]
+  }
+}

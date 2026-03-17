@@ -1,0 +1,201 @@
+{
+  "dealStatus": 1,
+  "task_id": "716fb473-29a8-4b0f-bc03-179f6e832146",
+  "text_id": "New_Fighter_Aircraft_Project_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "CF18大黄蜂",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "5c27908aaf3e7d2bb7c0de31f5a8a379",
+            "Name": "CF18大黄蜂",
+            "acquire_time": "1982年至1988年",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "FA18",
+            "category_code": "",
+            "category_name": "大黄蜂",
+            "country_code": "CA",
+            "country_name": "加拿大",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "是",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/New_Fighter_Aircraft_Project_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "F16 Fighting Falcon",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "d19d55cf640558e28e03c2b985363a7e",
+            "Name": "F16 Fighting Falcon",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "F16",
+            "category_code": "",
+            "category_name": "战隼",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "是",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/New_Fighter_Aircraft_Project_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "FA18 Hornet",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "e09bf9358158df4305e489b1e16cc5e1",
+            "Name": "FA18 Hornet",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "FA18",
+            "category_code": "",
+            "category_name": "大黄蜂",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "是",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/New_Fighter_Aircraft_Project_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "加拿大军队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "b6c5bd7ec5829958b79f94f0ef78bc0d",
+            "Name": "加拿大军队",
+            "ServiceBranch": "",
+            "Country": "加拿大",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/New_Fighter_Aircraft_Project_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "加拿大",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "985d67732ed15586ea6cf868cfcc64a4",
+            "Name": "加拿大",
+            "Code": "CA",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/New_Fighter_Aircraft_Project_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "麦道FA18大黄蜂",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "da3a7c4bfa11484fade0efd0a65f6575",
+            "Name": "麦道FA18大黄蜂",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "麦道公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/New_Fighter_Aircraft_Project_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "通用动力F16战隼",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "f95292472f00c66323dfa07d5bb7b4a8",
+            "Name": "通用动力F16战隼",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "通用动力公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/New_Fighter_Aircraft_Project_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "加拿大军队",
+        "predicate": "采购",
+        "object": "CF18大黄蜂"
+      },
+      {
+        "subject": "加拿大军队",
+        "predicate": "采购",
+        "object": "麦道FA18大黄蜂"
+      },
+      {
+        "subject": "加拿大军队",
+        "predicate": "采购",
+        "object": "通用动力F16战隼"
+      },
+      {
+        "subject": "麦道FA18大黄蜂",
+        "predicate": "隶属",
+        "object": "FA18 Hornet"
+      },
+      {
+        "subject": "FA18 Hornet",
+        "predicate": "隶属",
+        "object": "CF18大黄蜂"
+      }
+    ]
+  }
+}

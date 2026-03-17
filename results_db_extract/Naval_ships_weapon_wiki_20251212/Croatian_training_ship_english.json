@@ -1,0 +1,156 @@
+{
+  "dealStatus": 1,
+  "task_id": "94296351-da76-44ad-b534-d2cd10c8a57a",
+  "text_id": "Croatian_training_ship_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "安德烈亚莫霍罗维伊号",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "a341904ac40aeeefced50dabd489669a",
+            "Name": "安德烈亚莫霍罗维伊号",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "73.3米",
+            "width": "11.2米",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "1971年",
+            "service_status_code": "服役",
+            "service_status_name": "训练舰、海岸警卫队巡逻与救援任务",
+            "registry_port": "格达斯克",
+            "country_code": "克罗地亚",
+            "country_name": "克罗地亚",
+            "ais_type_code": "水文测量船",
+            "ais_type_name": "莫玛级水文测量船",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "吃水深度": "3.9米",
+              "推进系统": "两台Zgoda Sulzer柴油发动机,总功率为2,500千瓦(3,300马力)",
+              "航速": "17节(31公里/小时)",
+              "续航里程": "在11节航速下可达9,000海里(17,000公里)",
+              "船员人数": "27人(其中4名为军官)",
+              "武器装备": "两门20毫米口径火炮",
+              "所属部队": "克罗地亚海军(Hrvatska ratna mornarica, HRM)",
+              "所属国家": "克罗地亚",
+              "建造商": "格达斯克造船厂",
+              "建造国家": "波兰人民共和国",
+              "改装时间": "1993年底",
+              "服役时间": "1972年9月10日",
+              "历史事件": "1991年被克罗地亚军队俘获,1994年1月正式成为克罗地亚海军训练舰,2015年参与特里同行动(Operation Triton),救助2,500多名移民",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Croatian_training_ship_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "格达斯克造船厂",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e2b50b8a9c0cbde090b8877f7151da67",
+            "Name": "格达斯克造船厂",
+            "Country": "波兰人民共和国",
+            "FoundedYear": "",
+            "BusinessScope": "造船",
+            "KeyProducts": "安德烈亚莫霍罗维伊号",
+            "MajorCustomers": "南斯拉夫海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Croatian_training_ship_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "克罗地亚海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "41b88862a8e8641dfde9507aeff124b9",
+            "Name": "克罗地亚海军",
+            "ServiceBranch": "海军",
+            "Country": "克罗地亚",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Croatian_training_ship_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "克罗地亚海岸警卫队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "6d28ed88ceebddd99f8f1ee1f2f42392",
+            "Name": "克罗地亚海岸警卫队",
+            "ServiceBranch": "海岸警卫队",
+            "Country": "克罗地亚",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Croatian_training_ship_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "特里同行动",
+        "type": "事件",
+        "attributes": [
+          {
+            "ID": "debdf1f53b63bc8935116afbda640039",
+            "Name": "特里同行动",
+            "event_name": "特里同行动",
+            "event_type": "移民救援行动",
+            "occurrence_time": "2015年",
+            "location": "意大利海域",
+            "initiator": "欧盟",
+            "participant": "安德烈亚莫霍罗维伊号",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Croatian_training_ship_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "安德烈亚莫霍罗维伊号",
+        "predicate": "制造",
+        "object": "格达斯克造船厂"
+      },
+      {
+        "subject": "安德烈亚莫霍罗维伊号",
+        "predicate": "隶属",
+        "object": "克罗地亚海军"
+      },
+      {
+        "subject": "安德烈亚莫霍罗维伊号",
+        "predicate": "参与",
+        "object": "特里同行动"
+      },
+      {
+        "subject": "安德烈亚莫霍罗维伊号",
+        "predicate": "驻扎",
+        "object": "克罗地亚海岸警卫队"
+      }
+    ]
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "dealStatus": 1,
+  "task_id": "8fc3d882-78b6-45c5-a607-f84057f24c65",
+  "text_id": "Italian_training_vessel_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Stella Polare",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "b0dfa54a342afd2696dd983bcb0b114b",
+            "Name": "Stella Polare",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "总长21.47米;垂线间长度15.24米",
+            "width": "4.89米",
+            "height": "主桅高度24.08米;后桅高度12.76米",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "服役",
+            "service_status_name": "训练舰",
+            "registry_port": "利沃诺(Livorno)",
+            "country_code": "",
+            "country_name": "意大利",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "双桅纵帆船(Yawl)",
+              "吨位": "满载时为48吨(47长吨)",
+              "吃水深度": "3.01米",
+              "动力系统": "配备一台Iveco制造的柴油发动机(功率101.4千瓦/136马力),以及一台Onan制造的发电机(功率7千瓦)",
+              "帆面积": "迎风航行时为205平方米;总帆面积为488平方米",
+              "航速": "依靠柴油发动机驱动时可达7节(13公里/小时)",
+              "续航里程": "在柴油发动机驱动模式下可航行500海里(930公里)",
+              "用途": "Stella Polare主要用作意大利海军学员的帆船训练舰,每年都会参加多项经典帆船比赛和赛事",
+              "所属军种": "海军",
+              "建造商": "Sparkman Stephens Designs公司",
+              "建造商所在地": "美国纽约市",
+              "项目编号": "1505.1",
+              "姊妹舰": "Corsaro II",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Italian_training_vessel_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Sparkman Stephens Designs公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "88ee4a797e75058dc7872f7ce6109f38",
+            "Name": "Sparkman Stephens Designs公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "帆船设计",
+            "KeyProducts": "Stella Polare",
+            "MajorCustomers": "英国皇家海洋赛艇俱乐部(Royal Ocean Racing Club)",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Italian_training_vessel_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Stella Polare",
+        "predicate": "隶属",
+        "object": "意大利海军"
+      },
+      {
+        "subject": "Stella Polare",
+        "predicate": "位于",
+        "object": "利沃诺(Livorno)"
+      },
+      {
+        "subject": "Stella Polare",
+        "predicate": "制造",
+        "object": "Sparkman Stephens Designs公司"
+      },
+      {
+        "subject": "Sparkman Stephens Designs公司",
+        "predicate": "制造",
+        "object": "Stella Polare"
+      },
+      {
+        "subject": "Sparkman Stephens Designs公司",
+        "predicate": "制造",
+        "object": "Corsaro II"
+      }
+    ]
+  }
+}

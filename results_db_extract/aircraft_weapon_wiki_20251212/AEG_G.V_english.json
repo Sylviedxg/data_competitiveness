@@ -1,0 +1,160 @@
+{
+  "dealStatus": 1,
+  "task_id": "012a99c7-513d-4144-ab37-30d68b9f556e",
+  "text_id": "AEG_G.V_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AEG G.V",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "b7b7625b8f69860dfbfd058b51ff071f",
+            "Name": "AEG G.V",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "双翼轰炸机",
+              "国籍": "德意志帝国",
+              "制造商": "AEG(德国公司)",
+              "主要使用者": "德意志帝国陆军航空部队,瑞典空军",
+              "生产数量": "37架",
+              "机组人员": "3至4人",
+              "载客量": "6人",
+              "长度": "10.8米",
+              "翼展": "上翼展27.24米,下翼展26.3米",
+              "高度": "4.5米",
+              "翼面积": "127.2平方米",
+              "空重": "2,700千克",
+              "总重": "4,800千克",
+              "动力系统": "2台梅赛德斯D.IVa水冷直列六缸活塞发动机(每台功率190千瓦/260马力)",
+              "最大速度": "145公里/小时",
+              "升空时间": "1,000米:6分钟,2,000米:12分钟",
+              "武器装备": "2至3挺7.92毫米机枪",
+              "载弹量": "1,000千克",
+              "备注": "现存资料显示,该飞机在1918年5月携带2,100公斤炸弹时能够升至4,000米的高度。飞行部队检查部门(Inspektion der Fliegertruppen)当月订购了50架该机型,前9架于同年8月交付,其余34架在8月至10月间完成交付。G5版本是为航空运输用途特别改装的型号:乘客区位于飞行员后方的开放式座舱内,后来加装了封闭式客舱及行李存放空间。",
+              "数据来源": "aircraft_weapon_wiki_20251212/AEG_G.V_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德意志帝国陆军航空部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "fcb49d02dae8ab794ee9eae0fc746b88",
+            "Name": "德意志帝国陆军航空部队",
+            "ServiceBranch": "陆军",
+            "Country": "德意志帝国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/AEG_G.V_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "瑞典空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "0fed23979c1261fbed720bd4aac12e6a",
+            "Name": "瑞典空军",
+            "ServiceBranch": "空军",
+            "Country": "瑞典",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/AEG_G.V_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AEG",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "d30cbe9d318b2b6bba74ddb83e04fd16",
+            "Name": "AEG",
+            "Country": "德国",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "AEG G.V",
+            "MajorCustomers": "德意志帝国陆军航空部队",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/AEG_G.V_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "梅赛德斯D.IVa",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "98f41d6aa6e367b985208223478e9dda",
+            "Name": "梅赛德斯D.IVa",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "德国",
+            "manufacturer": "梅赛德斯",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功率": "190千瓦/260马力",
+              "数据来源": "aircraft_weapon_wiki_20251212/AEG_G.V_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AEG G.V",
+        "predicate": "制造",
+        "object": "AEG"
+      },
+      {
+        "subject": "AEG G.V",
+        "predicate": "使用",
+        "object": "梅赛德斯D.IVa"
+      },
+      {
+        "subject": "AEG G.V",
+        "predicate": "驻扎",
+        "object": "德意志帝国陆军航空部队"
+      },
+      {
+        "subject": "AEG G.V",
+        "predicate": "驻扎",
+        "object": "瑞典空军"
+      },
+      {
+        "subject": "AEG G.V",
+        "predicate": "驻扎",
+        "object": "德意志航空公司"
+      }
+    ]
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "dealStatus": 1,
+  "task_id": "9e2c663f-d3b9-4088-904c-511baf3571e4",
+  "text_id": "an-ulq-19",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANULQ19(V)",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "070693a6c7633e14be49bd2f50cab29c",
+            "Name": "ANULQ19(V)",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "ANULQ19(V)",
+              "工作频率": "甚高频(VHF)",
+              "功能": "信号干扰器",
+              "目标频道数量": "16个",
+              "适用平台": "卡车",
+              "运输与使用限制": "需要专门的防护装置(如避难所)来保护设备免受外界环境的影响",
+              "数据来源": "fas_20251202/an-ulq-19"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ANULQ19(V)3 HACJ",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "30d73b4ff61a12726777763806992537",
+            "Name": "ANULQ19(V)3 HACJ",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "ANULQ19(V)3 HACJ",
+              "适用平台": "直升机",
+              "功能": "信号干扰器",
+              "数据来源": "fas_20251202/an-ulq-19"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军作战司令部(FORSCOM)",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "bab8ff4b411f1270ad90b6fb92be5186",
+            "Name": "美国陆军作战司令部(FORSCOM)",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/an-ulq-19"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国中央司令部(CECOM)",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "ad2abf1562537fa203a124a1b49808c0",
+            "Name": "美国中央司令部(CECOM)",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/an-ulq-19"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ILS(Instrument Landing System)",
+        "type": "导航系统",
+        "attributes": [
+          {
+            "ID": "439f4f066d74f881db381a5a164dba71",
+            "Name": "ILS(Instrument Landing System)",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "AidType": "仪表着陆系统",
+            "Frequency": "",
+            "Channel": "",
+            "Range": "",
+            "Modulation": "",
+            "Azimuth": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "用途": "辅助直升机导航",
+              "数据来源": "fas_20251202/an-ulq-19"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "美国陆军作战司令部(FORSCOM)",
+        "predicate": "采购",
+        "object": "ANULQ19(V)"
+      },
+      {
+        "subject": "美国中央司令部(CECOM)",
+        "predicate": "制造",
+        "object": "ILS(Instrument Landing System)"
+      },
+      {
+        "subject": "国防部(DA)",
+        "predicate": "发布",
+        "object": "消息编号:032045Z"
+      }
+    ]
+  }
+}

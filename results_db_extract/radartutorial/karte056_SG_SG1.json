@@ -1,0 +1,83 @@
+{
+  "dealStatus": 1,
+  "task_id": "fe9445f5-4d46-405f-bc69-7a6a8905fba7",
+  "text_id": "karte056_SG_SG1",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "SG雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "64b241dfc4b347a9d823157eb8761292",
+            "Name": "SG雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "雷神公司(Raytheon)",
+            "Comments": "后更名为SG1",
+            "Country": "",
+            "Frequency": "3000 MHz(S波段)",
+            "Range": "10,000码",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "驱逐舰及更大型舰艇",
+            "Time": "1942-1943年",
+            "Status": "许多雷达在后续近二十年的时间里仍持续服役",
+            "image_url": "picimg11405601.jpg",
+            "ExtendInfo": {
+              "探测距离": "64公里",
+              "英文名称": "SG Radar",
+              "中文名称": "SG雷达",
+              "数据来源": "radartutorial/karte056_SG_SG1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "雷神公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "fcbcc7833fc9b875e368e82ac484361f",
+            "Name": "雷神公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "SG雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "英文名称": "Raytheon",
+              "中文名称": "雷神公司",
+              "数据来源": "radartutorial/karte056_SG_SG1"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "SG雷达",
+        "predicate": "制造",
+        "object": "雷神公司"
+      },
+      {
+        "subject": "SG雷达",
+        "predicate": "使用",
+        "object": "驱逐舰及更大型舰艇"
+      }
+    ]
+  }
+}

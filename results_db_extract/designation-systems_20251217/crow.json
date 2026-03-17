@@ -1,0 +1,183 @@
+{
+  "dealStatus": 1,
+  "task_id": "10413f49-c689-416b-b571-ba62012f17ac",
+  "text_id": "crow",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Crow I",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "12dbd0954d7b1756a02996883ba99f4b",
+            "Name": "Crow I",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "2.91米(9英尺6.4英寸)",
+            "weight": "140千克(300磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "直径": "20厘米(8英寸)",
+              "翼展": "71厘米(28英寸)",
+              "最大速度": "3马赫",
+              "推进系统": "集成式固体燃料火箭-冲压发动机",
+              "火箭发动机推力": "44.5千牛顿(10,000磅力,持续2秒)",
+              "冲压发动机推力": "0.98千牛顿(220磅力)",
+              "数据来源": "designation-systems_20251217/crow"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Crow",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "9a5311000ce00a27b99cad758763022f",
+            "Name": "Crow",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "技术参数": "配备了H形排列的尾部翼片及可移动的控制面",
+              "数据来源": "designation-systems_20251217/crow"
+            }
+          }
+        ]
+      },
+      {
+        "name": "F4D1 Skyray",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "bc5609d39176c6708e20334dc8002370",
+            "Name": "F4D1 Skyray",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/crow"
+            }
+          }
+        ]
+      },
+      {
+        "name": "F4B Phantom II",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "3eab407e3cc8e0c31488da98024c2568",
+            "Name": "F4B Phantom II",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/crow"
+            }
+          }
+        ]
+      },
+      {
+        "name": "海军导弹中心",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "db7d5d86fb6b010d9197c6b372626b65",
+            "Name": "海军导弹中心",
+            "Country": "",
+            "FoundedYear": "1956年7月",
+            "BusinessScope": "导弹研究与开发",
+            "KeyProducts": "Crow I, Crow",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "国家": "美国",
+              "数据来源": "designation-systems_20251217/crow"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "5d82fad68121bce25a869cf719b47de9",
+            "Name": "美国",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/crow"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Crow I",
+        "predicate": "使用",
+        "object": "F4D1 Skyray"
+      },
+      {
+        "subject": "Crow",
+        "predicate": "使用",
+        "object": "F4B Phantom II"
+      },
+      {
+        "subject": "海军导弹中心",
+        "predicate": "制造",
+        "object": "Crow I"
+      },
+      {
+        "subject": "海军导弹中心",
+        "predicate": "制造",
+        "object": "Crow"
+      },
+      {
+        "subject": "海军导弹中心",
+        "predicate": "位于",
+        "object": "穆古角"
+      }
+    ]
+  }
+}

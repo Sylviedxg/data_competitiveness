@@ -1,0 +1,156 @@
+{
+  "dealStatus": 1,
+  "task_id": "b4cd53b3-f5da-46ad-ba3c-b30f380006d3",
+  "text_id": "man-sh-ddg51-001109",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "英格尔斯造船公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "c2cd159b78d09d77a59a007656ecb7e2",
+            "Name": "英格尔斯造船公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "造船与维修",
+            "KeyProducts": "USS Cole号军舰修复",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/man-sh-ddg51-001109"
+            }
+          }
+        ]
+      },
+      {
+        "name": "USS Cole号军舰",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "f5f8fc53b1cc4ac0bc9d6b35ec102786",
+            "Name": "USS Cole号军舰",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "受损待修复",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "美国",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "军用",
+            "update_time": "2000年11月9日",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/man-sh-ddg51-001109"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "c622ef4a680274ffaf5f6705e33ab794",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/man-sh-ddg51-001109"
+            }
+          }
+        ]
+      },
+      {
+        "name": "诺福克基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "5fb73786cb4b5350e5e3f6a30c8e8d67",
+            "Name": "诺福克基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "美国",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "美国",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/man-sh-ddg51-001109"
+            }
+          }
+        ]
+      },
+      {
+        "name": "巴斯铁厂",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "47580a6d3c4aed4ec75a3e88236a3744",
+            "Name": "巴斯铁厂",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "造船与维修",
+            "KeyProducts": "阿利伯克级驱逐舰",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/man-sh-ddg51-001109"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "美国海军",
+        "predicate": "选择",
+        "object": "英格尔斯造船公司"
+      },
+      {
+        "subject": "英格尔斯造船公司",
+        "predicate": "负责修复",
+        "object": "USS Cole号军舰"
+      },
+      {
+        "subject": "巴斯铁厂",
+        "predicate": "支援",
+        "object": "英格尔斯造船公司"
+      }
+    ]
+  },
+  "error_msg": ""
+}

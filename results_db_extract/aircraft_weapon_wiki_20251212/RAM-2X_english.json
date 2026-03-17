@@ -1,0 +1,90 @@
+{
+  "dealStatus": 1,
+  "task_id": "11af02e9-570d-47b4-9822-eaab5de0d811",
+  "text_id": "RAM-2X_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "RAM2X",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "cca86dc45a38c74d50546d8f2399d226",
+            "Name": "RAM2X",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "乌克兰",
+            "manufacturer": "Ukrspecsystems公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/RAM-2X_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Ukrspecsystems公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "b904dbb2decb0cee4518e1699830373a",
+            "Name": "Ukrspecsystems公司",
+            "Country": "乌克兰",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "Shark无人机系统",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/RAM-2X_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Shark无人机系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "df748d601c7337d5db6538eaef0f323a",
+            "Name": "Shark无人机系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "乌克兰",
+            "manufacturer": "Ukrspecsystems公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/RAM-2X_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "RAM2X",
+        "predicate": "制造",
+        "object": "Ukrspecsystems公司"
+      },
+      {
+        "subject": "RAM2X",
+        "predicate": "集成",
+        "object": "Shark无人机系统"
+      },
+      {
+        "subject": "RAM2X",
+        "predicate": "使用",
+        "object": "乌克兰"
+      }
+    ]
+  }
+}

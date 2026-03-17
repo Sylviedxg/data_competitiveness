@@ -1,0 +1,152 @@
+{
+  "dealStatus": 1,
+  "task_id": "3b56c206-c3c7-4f58-99df-be24233aec5d",
+  "text_id": "hh-65",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "HH65A海豚直升机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "cd5902ed1565d795fc2217cdda049905",
+            "Name": "HH65A海豚直升机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "短程救援直升机(Short-Range Recovery, SRR)",
+              "最大起飞重量": "9,200磅",
+              "空重": "6,092磅",
+              "最大航程": "400海里",
+              "燃油容量": "291加仑",
+              "全长": "38英尺",
+              "货物吊运能力": "2,000磅",
+              "总高度": "13英尺",
+              "救援吊升能力": "600磅",
+              "旋翼直径": "39英尺",
+              "最大速度": "165节",
+              "巡航速度": "120节",
+              "最大续航时间": "3.5小时",
+              "发动机": "两台Lycoming LTS101750B2涡轮轴发动机(每台输出742轴马力)",
+              "制造商": "Aerospatiale Helicopter Corporation",
+              "所属国家": "美国",
+              "数据来源": "fas_20251202/hh-65"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Aerospatiale Helicopter Corporation",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "072a328eab42045ab2ce466bc640649c",
+            "Name": "Aerospatiale Helicopter Corporation",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "直升机制造",
+            "KeyProducts": "HH65A海豚直升机",
+            "MajorCustomers": "美国海岸警卫队",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/hh-65"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Textron Lycoming",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "bf0d5fd10cc2a97d2d73358c991aa602",
+            "Name": "Textron Lycoming",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "发动机制造",
+            "KeyProducts": "Lycoming LTS101750B2涡轮轴发动机",
+            "MajorCustomers": "Aerospatiale Helicopter Corporation",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/hh-65"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Rockwell International/Collins Avionics Group",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "475049d44cbfd71067ef32905f68adc9",
+            "Name": "Rockwell International/Collins Avionics Group",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "电子系统制造",
+            "KeyProducts": "集成通信与导航设备",
+            "MajorCustomers": "Aerospatiale Helicopter Corporation",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/hh-65"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海岸警卫队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "c2fc8a1f6c14a8085e35aea39b50bfa2",
+            "Name": "美国海岸警卫队",
+            "ServiceBranch": "海岸警卫队",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/hh-65"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "HH65A海豚直升机",
+        "predicate": "制造",
+        "object": "Aerospatiale Helicopter Corporation"
+      },
+      {
+        "subject": "HH65A海豚直升机",
+        "predicate": "使用",
+        "object": "美国海岸警卫队"
+      },
+      {
+        "subject": "Lycoming LTS101750B2涡轮轴发动机",
+        "predicate": "制造",
+        "object": "Textron Lycoming"
+      },
+      {
+        "subject": "集成通信与导航设备",
+        "predicate": "制造",
+        "object": "Rockwell International/Collins Avionics Group"
+      }
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "dealStatus": 1,
+  "task_id": "eb861e9d-c7f4-4c51-8557-ca60336cedca",
+  "text_id": "Pratt-Read_LBE_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "LBE1",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "20bc777136ddbeca4d7f7b1e5f887f77",
+            "Name": "LBE1",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "普拉特惠特尼公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "主要使用者": "美国海军",
+              "生产数量": "仅制造了4架",
+              "最大速度": "俯冲状态下可达300英里/小时(480公里/小时)",
+              "载荷能力": "可携带2,000至4,000磅(910至1,810公斤)的炸弹",
+              "机体结构": "采用传统的低翼设计,配备固定式三轮起落架及类似俯冲轰炸机使用的穿孔式减速装置",
+              "数据来源": "aircraft_weapon_wiki_20251212/Pratt-Read_LBE_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "普拉特惠特尼公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "0cd6b2c989006ecbb4e8aa9ed7c92eb5",
+            "Name": "普拉特惠特尼公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "开发滑翔炸弹",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "普拉特惠特尼公司",
+              "数据来源": "aircraft_weapon_wiki_20251212/Pratt-Read_LBE_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "94dd3076380b42a7592d2b2f201975fb",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Pratt-Read_LBE_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "LBE1",
+        "predicate": "制造",
+        "object": "普拉特惠特尼公司"
+      },
+      {
+        "subject": "LBE1",
+        "predicate": "使用",
+        "object": "美国海军"
+      }
+    ]
+  }
+}

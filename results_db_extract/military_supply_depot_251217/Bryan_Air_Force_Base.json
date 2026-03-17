@@ -1,0 +1,121 @@
+{
+  "dealStatus": 1,
+  "task_id": "3b1680a1-42e4-43a5-9a4b-44cbbc29b6d6",
+  "text_id": "Bryan_Air_Force_Base",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "布莱恩空军基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "4a74c51b4ccb22247b04c83870b53bf0",
+            "Name": "布莱恩空军基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "美国空军训练司令部",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "布莱恩空军基地",
+              "地理位置": "德克萨斯州布莱恩市附近,布拉佐斯县",
+              "历史沿革": "建于1942年,最初名为布莱恩陆军机场,1947年更名为布莱恩空军基地,1961年美国空军完全撤离,1962年租给Texas AM大学,现为Texas AM大学RELLIS校区",
+              "备注": "部分信息来源为维基百科,部分数据可能需要进一步核实",
+              "数据来源": "military_supply_depot_251217/Bryan_Air_Force_Base"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国空军训练司令部",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "4a46ec19328604424b2c25fa2e8effb6",
+            "Name": "美国空军训练司令部",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Bryan_Air_Force_Base"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德克萨斯州兰多夫空军基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "99cddc659ab830fbb580d33bca554866",
+            "Name": "德克萨斯州兰多夫空军基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "德克萨斯州兰多夫",
+              "数据来源": "military_supply_depot_251217/Bryan_Air_Force_Base"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "布莱恩空军基地",
+        "predicate": "隶属",
+        "object": "美国空军训练司令部"
+      },
+      {
+        "subject": "布莱恩空军基地",
+        "predicate": "位于",
+        "object": "德克萨斯州布莱恩市附近"
+      },
+      {
+        "subject": "美国空军历史与研究办公室",
+        "predicate": "位于",
+        "object": "德克萨斯州兰多夫空军基地"
+      },
+      {
+        "subject": "Texas AM University",
+        "predicate": "租借",
+        "object": "布莱恩空军基地"
+      }
+    ]
+  }
+}

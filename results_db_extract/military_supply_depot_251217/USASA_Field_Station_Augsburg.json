@@ -1,0 +1,146 @@
+{
+  "dealStatus": 1,
+  "task_id": "e7f2fa37-7bf2-478a-aa6f-278873ae5d28",
+  "text_id": "USASA_Field_Station_Augsburg",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Wullenweber ANFLR9",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "290740e8dcbdc8ec374c78efab58a142",
+            "Name": "Wullenweber ANFLR9",
+            "Model": "Wullenweber ANFLR9",
+            "Alias": "",
+            "Category": "无线电测向仪",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/USASA_Field_Station_Augsburg"
+            }
+          }
+        ]
+      },
+      {
+        "name": "USASA 奥格斯堡野外站",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "ce739b265af1787fc96966be8dbae69f",
+            "Name": "USASA 奥格斯堡野外站",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "美国陆军安全局（后更名为美国陆军情报与安全司令部 INSCOM）",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "实时收集、分析并传递相关情报",
+            "army_type": "美国国家安全局",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "截至 2024 年 7 月",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "冷战期间美国武装部队设立的野外监测站之一，主要用于监听敌对国家、其盟友及附属国的通信活动",
+              "现状": "目前可能由德国联邦情报机构使用",
+              "数据来源": "military_supply_depot_251217/USASA_Field_Station_Augsburg"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第 204 军事情报营",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "abc76bdea3c1de62869d9f4a7ce0be37",
+            "Name": "第 204 军事情报营",
+            "ServiceBranch": "军事情报",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/USASA_Field_Station_Augsburg"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第 66 军事情报营",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "ac9b142d57334b0b49457944c09126b2",
+            "Name": "第 66 军事情报营",
+            "ServiceBranch": "军事情报",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/USASA_Field_Station_Augsburg"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "USASA 奥格斯堡野外站",
+        "predicate": "驻扎",
+        "object": "Wullenweber ANFLR9"
+      },
+      {
+        "subject": "USASA 奥格斯堡野外站",
+        "predicate": "隶属",
+        "object": "美国国家安全局"
+      },
+      {
+        "subject": "USASA 奥格斯堡野外站",
+        "predicate": "运营单位",
+        "object": "美国陆军安全局"
+      },
+      {
+        "subject": "美国陆军安全局",
+        "predicate": "更名",
+        "object": "美国陆军情报与安全司令部 INSCOM"
+      },
+      {
+        "subject": "第 204 军事情报营",
+        "predicate": "驻扎",
+        "object": "USASA 奥格斯堡野外站"
+      },
+      {
+        "subject": "第 66 军事情报营",
+        "predicate": "隶属",
+        "object": "INSCOM"
+      }
+    ]
+  }
+}

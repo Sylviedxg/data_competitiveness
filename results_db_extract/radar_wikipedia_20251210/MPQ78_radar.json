@@ -1,0 +1,130 @@
+{
+  "dealStatus": 1,
+  "task_id": "1b79010c-31fa-414a-9793-c4e2910cd51d",
+  "text_id": "MPQ78_radar",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "羚羊防空系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "e45e05568d36ee79fda209c749ff3b37",
+            "Name": "羚羊防空系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "台湾",
+            "manufacturer": "国立中山科学研究院",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "射程": "最大有效射程为9公里",
+              "主要武器": "TC1L型导弹",
+              "拦截范围": "最大9公里",
+              "目标类型": "低空飞行的直升机、战斗机、攻击机及轰炸机",
+              "制导方式": "使用红外制导技术",
+              "操作人员": "需要两名操作员(一名炮手和一名观察员)",
+              "控制方式": "可通过卡车驾驶室或远程控制台进行操作(控制台可设置在距离车辆70米以外的位置,以提高操作安全性)",
+              "雷达系统": "CSMPQ78雷达",
+              "雷达参数": "最大探测距离为46.3公里,最大探测高度为30,480米",
+              "数据来源": "radar_wikipedia_20251210/MPQ78_radar"
+            }
+          }
+        ]
+      },
+      {
+        "name": "CSMPQ78雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "9e3f1a6c111729492bfd51a76f63a3c5",
+            "Name": "CSMPQ78雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "最大探测距离为46.3公里",
+            "Altitude": "最大探测高度为30,480米",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radar_wikipedia_20251210/MPQ78_radar"
+            }
+          }
+        ]
+      },
+      {
+        "name": "中华民国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "b997dafee17a92edf3d9b7edb9099b28",
+            "Name": "中华民国陆军",
+            "ServiceBranch": "陆军",
+            "Country": "台湾",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radar_wikipedia_20251210/MPQ78_radar"
+            }
+          }
+        ]
+      },
+      {
+        "name": "国立中山科学研究院",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "ca96d2c97771ddbbd431601b5f7ec107",
+            "Name": "国立中山科学研究院",
+            "Country": "台湾",
+            "FoundedYear": "",
+            "BusinessScope": "研发军事装备",
+            "KeyProducts": "羚羊防空系统",
+            "MajorCustomers": "中华民国陆军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radar_wikipedia_20251210/MPQ78_radar"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "羚羊防空系统",
+        "predicate": "驻扎",
+        "object": "中华民国陆军"
+      },
+      {
+        "subject": "羚羊防空系统",
+        "predicate": "制造",
+        "object": "国立中山科学研究院"
+      },
+      {
+        "subject": "羚羊防空系统",
+        "predicate": "使用",
+        "object": "CSMPQ78雷达"
+      }
+    ]
+  },
+  "error_msg": ""
+}

@@ -1,0 +1,191 @@
+{
+  "dealStatus": 1,
+  "task_id": "8a9a6171-e709-413e-ac55-40e85826c175",
+  "text_id": "Nakajima_Ki-62_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Ki62",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "2cc7d1dd3098cf1c97ed9aae39b0bbd7",
+            "Name": "Ki62",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "战斗机",
+              "国籍": "日本",
+              "制造商": "中岛飞机公司(Nakajima Aircraft Company)",
+              "设计师": "T. Koyama",
+              "主要使用者": "日本帝国陆军航空队(Imperial Japanese Army Air Force)",
+              "长度": "8.75米(28英尺8英寸)",
+              "翼展": "12米(39英尺4英寸)",
+              "动力装置": "1台川崎Ha40 V12型液冷活塞发动机(功率877千瓦/1,175马力)",
+              "备注": "Ki63是Ki62的改进版本,计划使用功率为784千瓦(1,051马力)的三菱Ha102星形发动机,但该项目同样未被继续推进",
+              "数据来源": "aircraft_weapon_wiki_20251212/Nakajima_Ki-62_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Ki84",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "41d522ae2f971b16f32ceeda0ae8d832",
+            "Name": "Ki84",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "Ki62的设计元素后来被中岛飞机公司应用于Ki84战斗机上",
+              "数据来源": "aircraft_weapon_wiki_20251212/Nakajima_Ki-62_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "日本帝国陆军航空队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "12649383b753e2dda5a2e086165cdbac",
+            "Name": "日本帝国陆军航空队",
+            "ServiceBranch": "陆军",
+            "Country": "日本",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Nakajima_Ki-62_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "中岛飞机公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "51b0647c7a036229c0ffd5807b1d2359",
+            "Name": "中岛飞机公司",
+            "Country": "日本",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "Ki62, Ki84",
+            "MajorCustomers": "日本帝国陆军航空队",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Nakajima_Ki-62_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "川崎Ha40",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "95c11fd1b2f1c0a5ca8724d10f378922",
+            "Name": "川崎Ha40",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "日本",
+            "manufacturer": "川崎重工",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功率": "877千瓦(1,175马力)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Nakajima_Ki-62_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "三菱Ha102",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "7b561a9f3936da32cec3ad788cc8a8f3",
+            "Name": "三菱Ha102",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "日本",
+            "manufacturer": "三菱重工",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功率": "784千瓦(1,051马力)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Nakajima_Ki-62_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Ki62",
+        "predicate": "制造",
+        "object": "中岛飞机公司"
+      },
+      {
+        "subject": "Ki62",
+        "predicate": "使用",
+        "object": "日本帝国陆军航空队"
+      },
+      {
+        "subject": "Ki62",
+        "predicate": "设计影响",
+        "object": "Ki84"
+      },
+      {
+        "subject": "中岛飞机公司",
+        "predicate": "制造",
+        "object": "Ki62"
+      },
+      {
+        "subject": "中岛飞机公司",
+        "predicate": "制造",
+        "object": "Ki84"
+      },
+      {
+        "subject": "日本帝国陆军航空队",
+        "predicate": "使用",
+        "object": "Ki62"
+      }
+    ]
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "dealStatus": 1,
+  "task_id": "df1073bf-575d-4fec-b555-1f8150a5b663",
+  "text_id": "karte017_ANAPG77",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANAPG77",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "b8053cc257ff65671bb95b2d212de005",
+            "Name": "ANAPG77",
+            "Model": "ANAPG77",
+            "Alias": "",
+            "Category": "低截获概率雷达",
+            "Role": "",
+            "Manufacturer": "洛克希德马丁公司",
+            "Comments": "雷达截面非常小，有助于提升F22战斗机的隐身性能",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "20千瓦",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "F22猛禽战斗机",
+            "Time": "",
+            "Status": "",
+            "image_url": "l.png",
+            "ExtendInfo": {
+              "频率": "X波段",
+              "探测距离": "460公里",
+              "数据来源": "radartutorial/karte017_ANAPG77"
+            }
+          }
+        ]
+      },
+      {
+        "name": "F22猛禽战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "016dfa9820f0a9f820f66b0565e8bf55",
+            "Name": "F22猛禽战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "F22猛禽战斗机",
+              "所属国家": "美国",
+              "所属军种": "空军",
+              "制造商": "洛克希德马丁公司",
+              "数据来源": "radartutorial/karte017_ANAPG77"
+            }
+          }
+        ]
+      },
+      {
+        "name": "洛克希德马丁公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "051181a6b1676eb8f4a3f205ac180c68",
+            "Name": "洛克希德马丁公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "制造战斗机及相关军事装备",
+            "KeyProducts": "F22猛禽战斗机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte017_ANAPG77"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANAPG77",
+        "predicate": "使用",
+        "object": "F22猛禽战斗机"
+      },
+      {
+        "subject": "F22猛禽战斗机",
+        "predicate": "制造",
+        "object": "洛克希德马丁公司"
+      },
+      {
+        "subject": "ANAPG77",
+        "predicate": "制造",
+        "object": "洛克希德马丁公司"
+      }
+    ]
+  }
+}

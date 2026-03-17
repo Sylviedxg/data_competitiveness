@@ -1,0 +1,163 @@
+{
+  "dealStatus": 1,
+  "task_id": "a91a7529-959f-43be-8c3a-8077d22b262b",
+  "text_id": "tern",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "XPV1无人机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "9fab2124a4bfc05b285489aa7c45d1cb",
+            "Name": "XPV1无人机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "长度": "2.71米(8英尺10.8英寸)",
+              "翼展": "3.45米(11英尺4英寸)",
+              "高度": "1.02米(3英尺4英寸)",
+              "重量": "59公斤(130磅)",
+              "最大飞行速度": "125公里/小时(78英里/小时)",
+              "巡航速度": "84公里/小时(52英里/小时)",
+              "最大升限": "3000米(10000英尺)",
+              "航程": "75公里(40海里)",
+              "续航时间": "4小时",
+              "动力系统": "3瓦活塞发动机(输出功率9千瓦/12马力)",
+              "备注": "XPV1这一名称很可能属于企业内部编号,并非官方军事代号;作为微型无人机,它应获得正式的RQnn/MDS系列命名。不同资料中的技术参数可能存在细微差异。",
+              "数据来源": "designation-systems_20251217/tern"
+            }
+          }
+        ]
+      },
+      {
+        "name": "BAI Aerosystems公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "ffa092f1106545ec5d9ad011ba62af6a",
+            "Name": "BAI Aerosystems公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "该项目于1993年被BAI Aerosystems公司收购。",
+              "数据来源": "designation-systems_20251217/tern"
+            }
+          }
+        ]
+      },
+      {
+        "name": "HCubed Corporation",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "b25f35065491ef52f156a3e109e6423f",
+            "Name": "HCubed Corporation",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "BAI XPV1 Tern 这款低成本微型无人机的研发工作最初由HCubed Corporation负责",
+              "数据来源": "designation-systems_20251217/tern"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "14c4e9f552b466e126dea8346fb34ec6",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/tern"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "9bddd98afebaf11130e76adbd463a229",
+            "Name": "美国陆军",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/tern"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "75a7c356f775f191c240b1bfce8cd586",
+            "Name": "美国",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/tern"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "BAI XPV1 Tern",
+        "predicate": "制造",
+        "object": "HCubed Corporation"
+      },
+      {
+        "subject": "BAI XPV1 Tern",
+        "predicate": "收购",
+        "object": "BAI Aerosystems公司"
+      },
+      {
+        "subject": "美国陆军",
+        "predicate": "改装",
+        "object": "XPV1无人机"
+      },
+      {
+        "subject": "美国海军",
+        "predicate": "使用",
+        "object": "XPV1无人机"
+      }
+    ]
+  }
+}

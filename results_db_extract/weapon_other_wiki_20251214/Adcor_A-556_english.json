@@ -1,0 +1,146 @@
+{
+  "dealStatus": 1,
+  "task_id": "5c54861e-5acb-4a92-b25a-84cc48727b3b",
+  "text_id": "Adcor_A-556_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ADCOR A556",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "9f5b995ac320723946474b0f22c77111",
+            "Name": "ADCOR A556",
+            "c_name": "",
+            "e_name": "",
+            "category": "突击步枪",
+            "origin_country": "美国",
+            "manufacturer": "Adcor Defense",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "弹药类型": "5.5645mm NATO",
+              "枪机类型": "旋转式枪机",
+              "初速": "2,800 英尺/秒(使用 14.5 英寸长的枪管时)",
+              "供弹系统": "符合 STANAG 标准的弹匣",
+              "设计特点": "基于 M16/M4 系列突击步枪设计",
+              "型号变体": "ADCOR A556 Elite",
+              "生产时间": "2010 至 2020 年",
+              "数据来源": "weapon_other_wiki_20251214/Adcor_A-556_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Adcor Defense",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "0dbb40333323fa0feb3e1bc65c01d9fe",
+            "Name": "Adcor Defense",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "武器设计与制造",
+            "KeyProducts": "ADCOR A556 突击步枪",
+            "MajorCustomers": "美国陆军、希腊武装部队、马来西亚特种任务与救援部队(STAR)",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Adcor_A-556_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ADCOR A556 Elite",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "84509e5e2bcab3d62ae05f87495f724b",
+            "Name": "ADCOR A556 Elite",
+            "c_name": "",
+            "e_name": "",
+            "category": "突击步枪",
+            "origin_country": "美国",
+            "manufacturer": "Adcor Defense",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "设计特点": "改进型 A556",
+              "数据来源": "weapon_other_wiki_20251214/Adcor_A-556_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "马来西亚特种任务与救援部队(STAR)",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "b8617d7967b6662430384c249e7b828e",
+            "Name": "马来西亚特种任务与救援部队(STAR)",
+            "ServiceBranch": "特种部队",
+            "Country": "马来西亚",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Adcor_A-556_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "希腊武装部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "2836b70579216382810667bc906ece48",
+            "Name": "希腊武装部队",
+            "ServiceBranch": "常规部队",
+            "Country": "希腊",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Adcor_A-556_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ADCOR A556",
+        "predicate": "制造",
+        "object": "Adcor Defense"
+      },
+      {
+        "subject": "ADCOR A556 Elite",
+        "predicate": "制造",
+        "object": "Adcor Defense"
+      },
+      {
+        "subject": "Adcor Defense",
+        "predicate": "供应",
+        "object": "马来西亚特种任务与救援部队(STAR)"
+      },
+      {
+        "subject": "Adcor Defense",
+        "predicate": "供应",
+        "object": "希腊武装部队"
+      },
+      {
+        "subject": "ADCOR A556",
+        "predicate": "使用",
+        "object": "马来西亚特种任务与救援部队(STAR)"
+      },
+      {
+        "subject": "ADCOR A556",
+        "predicate": "参与",
+        "object": "美国陆军关于替代 M4 卡宾枪的招标竞赛"
+      }
+    ]
+  },
+  "error_msg": ""
+}

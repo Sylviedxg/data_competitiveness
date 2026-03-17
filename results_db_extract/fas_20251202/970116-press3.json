@@ -1,0 +1,106 @@
+{
+  "dealStatus": 1,
+  "task_id": "537c32e2-58e8-4746-8b46-f6deed45486d",
+  "text_id": "970116-press3",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "MV Green Ridge号",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "3043c0584617c5692cea3a94131d26e1",
+            "Name": "MV Green Ridge号",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "1988年",
+            "service_status_code": "服役",
+            "service_status_name": "为MSC公司提供服务",
+            "registry_port": "路易斯安那州新奥尔良",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "多功能船舶",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "美国",
+              "主要用途": "运输集装箱货物、散装货物及车辆，运送医院设施",
+              "自主作业能力": "具备自主作业能力，可完成装卸作业",
+              "数据来源": "fas_20251202/970116-press3"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Central Gulf Lines",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "9360af156be030ba50cd3ad23870a332",
+            "Name": "Central Gulf Lines",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "船舶租赁服务",
+            "KeyProducts": "MV Green Ridge号",
+            "MajorCustomers": "美国海军的军事海运司令部",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/970116-press3"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军的军事海运司令部",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "a12d2be3f1f7c28a6f53255633af7ddc",
+            "Name": "美国海军的军事海运司令部",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/970116-press3"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "美国海军的军事海运司令部",
+        "predicate": "授予合同",
+        "object": "Central Gulf Lines"
+      },
+      {
+        "subject": "MV Green Ridge号",
+        "predicate": "隶属",
+        "object": "美国海军的军事海运司令部"
+      },
+      {
+        "subject": "MV Green Ridge号",
+        "predicate": "驻扎",
+        "object": "迪戈加西亚岛"
+      }
+    ]
+  }
+}

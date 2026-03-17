@@ -1,0 +1,78 @@
+{
+  "dealStatus": 1,
+  "task_id": "04a5961a-06f5-4dc5-9fd6-c248ec11bffc",
+  "text_id": "m-94",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "M94 PlamenS",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "5bc0a5f4900357fbb5526067cf8f56f5",
+            "Name": "M94 PlamenS",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Kis Aleksanda",
+            "length": "",
+            "weight": "23.1公斤",
+            "image_url": "",
+            "ExtendInfo": {
+              "射程": "12.8公里",
+              "弹头": "含2.3公斤炸药",
+              "导弹数量": "64枚",
+              "发射时间": "0.2至0.6秒",
+              "搭载平台": "SteyerDeimler 6x6卡车",
+              "数据来源": "fas_20251202/m-94"
+            }
+          }
+        ]
+      },
+      {
+        "name": "M63 Plamen VBR",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "39358e2489399f4a13e7a133ab89ccf3",
+            "Name": "M63 Plamen VBR",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Kis Aleksanda",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载平台": "SteyerDeimler 6x6卡车",
+              "数据来源": "fas_20251202/m-94"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "M94 PlamenS",
+        "predicate": "基于",
+        "object": "M63 Plamen VBR"
+      },
+      {
+        "subject": "M94 PlamenS",
+        "predicate": "使用",
+        "object": "SteyerDeimler 6x6卡车"
+      },
+      {
+        "subject": "M63 Plamen VBR",
+        "predicate": "使用",
+        "object": "SteyerDeimler 6x6卡车"
+      }
+    ]
+  },
+  "error_msg": ""
+}

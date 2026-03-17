@@ -1,0 +1,136 @@
+{
+  "dealStatus": 1,
+  "task_id": "87b9a3cd-6c7d-4ed6-87ce-10242ce074c5",
+  "text_id": "Flyer_Light_Strike_Vehicle_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "LSV Mark II",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "70c15b6d0a0b3fff50f1b6001295cfc4",
+            "Name": "LSV Mark II",
+            "c_name": "",
+            "e_name": "",
+            "category": "轻型快速攻击车辆",
+            "origin_country": "新加坡",
+            "manufacturer": "ST Kinetics",
+            "length": "4,900毫米",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "宽度": "2,100毫米",
+              "高度": "1,800毫米",
+              "质量": "1,800公斤",
+              "乘员人数": "4人",
+              "主武器": "1挺STK 40自动榴弹发射器及Spike反坦克导弹",
+              "副武器": "1-2挺FN MAG机枪",
+              "发动机": "PSA DW10B涡轮增压中冷四缸柴油发动机(功率136马力/101千瓦)",
+              "载荷能力": "1,000公斤",
+              "最大速度": "110公里/小时",
+              "服役时间": "2013年至今",
+              "使用者": "新加坡陆军",
+              "产地": "新加坡",
+              "数据来源": "weapon_other_wiki_20251214/Flyer_Light_Strike_Vehicle_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ST Kinetics",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "adda84ea31e8045c2adf5a0d7bedfae2",
+            "Name": "ST Kinetics",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "武器装备制造",
+            "KeyProducts": "LSV Mark II",
+            "MajorCustomers": "新加坡陆军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Flyer_Light_Strike_Vehicle_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "新加坡陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "90be2073d4d8ff070b46eb9a763de352",
+            "Name": "新加坡陆军",
+            "ServiceBranch": "陆军",
+            "Country": "新加坡",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Flyer_Light_Strike_Vehicle_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Flyer",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "14de5b516c1d1c0906ce0318f0da69e1",
+            "Name": "Flyer",
+            "c_name": "",
+            "e_name": "",
+            "category": "轻型攻击车辆",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "使用者": "美国特种部队",
+              "数据来源": "weapon_other_wiki_20251214/Flyer_Light_Strike_Vehicle_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国特种部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "bbaebe0c8d418066f92ac348c12d3270",
+            "Name": "美国特种部队",
+            "ServiceBranch": "特种部队",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Flyer_Light_Strike_Vehicle_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "LSV Mark II",
+        "predicate": "使用",
+        "object": "新加坡陆军"
+      },
+      {
+        "subject": "ST Kinetics",
+        "predicate": "制造",
+        "object": "LSV Mark II"
+      },
+      {
+        "subject": "Flyer",
+        "predicate": "使用",
+        "object": "美国特种部队"
+      }
+    ]
+  },
+  "error_msg": ""
+}

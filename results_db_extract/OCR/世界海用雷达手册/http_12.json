@@ -1,0 +1,108 @@
+{
+  "dealStatus": 1,
+  "task_id": "0df684cc-8691-408e-be40-ce6118f7bd7c",
+  "text_id": "http_12",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "SCORADS",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "cda007c49850f7f8f94dd8a0d6c7998d",
+            "Name": "SCORADS",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "105km(海面) 120km(对空)",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "1996 年 8 月",
+            "Status": "服役，不再生产",
+            "image_url": "https：//pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl//b4da6f9f-c033-467d-a6dc-b722f199e294/markdown_30/imgs/img_in_image_box_185_1193_534_1528.jpg?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2025-11-20T07%3A40%3A29Z%2F-1%2F%2F3e5f8f2c622512438908e54334fe17ad1e90ba042d516c4aba3bfc7c2e5f4ffe",
+            "ExtendInfo": {
+              "功能": "海岸监视",
+              "体制": "脉冲",
+              "频段及频率": "G(4GHz~6GHz)",
+              "研制厂商": "Thales Nederland",
+              "装备情况": "希腊海军",
+              "覆盖范围": "方位：360° 高度：3048m",
+              "测量精度": "距离：50m 方位：0.25°",
+              "分辨力": "距离：100m 方位：2°",
+              "处理目标数": "400 个航迹/扫描",
+              "天馈线": "天线转速：10r/min 天线增益：40dB 波束宽度：方位 0.75° 仰角 2.75° 副瓣电平：-40dB (峰值)",
+              "发射机": "峰值功率：2kW 脉冲宽度：压缩前 10μs(海面模式) 24μs(对空模式) 压缩后 550 ns 重复频率：中(对空模式) 低(海面模式)",
+              "体积": "天线/发射机单元：4980mm × 4815mm × 世界海用雷达手册 荷兰 SMART-L 3126mm 接收机/处理器机柜： 745mm × 1496mm × 445mm 本机控制工作站：750mm × 555mm × 650mm",
+              "质量": "天线/发射机单元：2950kg 接收机/处理器机柜：160kg 本机控制工作站：50kg",
+              "数据来源": "世界海用雷达手册/http_12"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Thales Nederland",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a0027efb6ee714109713acd4d28b0b85",
+            "Name": "Thales Nederland",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "雷达系统研制",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Thales Nederland",
+              "数据来源": "世界海用雷达手册/http_12"
+            }
+          }
+        ]
+      },
+      {
+        "name": "希腊海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "230c6ef9644c885c20215432969f21aa",
+            "Name": "希腊海军",
+            "ServiceBranch": "海军",
+            "Country": "希腊",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "世界海用雷达手册/http_12"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "SCORADS",
+        "predicate": "制造",
+        "object": "Thales Nederland"
+      },
+      {
+        "subject": "SCORADS",
+        "predicate": "驻扎",
+        "object": "希腊海军"
+      }
+    ]
+  }
+}

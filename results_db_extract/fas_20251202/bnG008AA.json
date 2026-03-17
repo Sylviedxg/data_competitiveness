@@ -1,0 +1,70 @@
+{
+  "dealStatus": 1,
+  "task_id": "ad80d3c0-a9b1-4d0e-ad00-127d070bbb31",
+  "text_id": "bnG008AA",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANPDR75",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "ae11618ec4674dd981076e8acce78d0b",
+            "Name": "ANPDR75",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "ANPDR75",
+              "测量范围": "0至1000毫伦琴",
+              "每小时数据读取次数": "60次以上",
+              "使用场景": "为指挥官和医疗人员提供有关人员所受伽马射线及中子辐射总量的信息",
+              "电源要求": "24伏直流电源;也可使用1224伏锂离子电池(型号BA5590U)或24伏车载电池",
+              "发放标准": "每个作战单位配备一台;每个独立运作或与母单位保持远程连接的部队/分队也需配备一台;每个负责处理核弹药或其他辐射源的排级单位也应配备一台;每个指挥部或基层作战单位均需配备一台;每个核生化防护训练学校需配备四台;每个军事理论培训机构需配备一台用于驻校培训",
+              "特殊说明": "并非ANPDR27辐射测量设备的替代品(型号Q19339)",
+              "数据来源": "fas_20251202/bnG008AA"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Q19339",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "6f2c7774383231d55921346aafdb9848",
+            "Name": "Q19339",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "Q19339",
+              "特殊说明": "被用作ANPDR75初始发放计划制定过程中的参考依据",
+              "数据来源": "fas_20251202/bnG008AA"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANPDR75",
+        "predicate": "非替代",
+        "object": "Q19339"
+      }
+    ]
+  }
+}

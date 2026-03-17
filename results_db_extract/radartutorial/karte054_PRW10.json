@@ -1,0 +1,128 @@
+{
+  "dealStatus": 1,
+  "task_id": "3cd1fcdf-652d-4c74-9346-844e0d0663ce",
+  "text_id": "karte054_PRW10",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "PRV10型雷达设备",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "382ea9d5d26af5b7ccdd28ba9893ac2d",
+            "Name": "PRV10型雷达设备",
+            "Model": "PRV10",
+            "Alias": "Rock Cake",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "E波段",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "1.82兆瓦(MW)",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "picpic9153.jpg",
+            "ExtendInfo": {
+              "测量范围": "300公里",
+              "距离分辨率": "3公里",
+              "波束宽度(方位角)": "35度",
+              "波束宽度(仰角)": "1度",
+              "所属国家": "苏联",
+              "服役时间": "1956年",
+              "升级时间": "1957年",
+              "升级型号": "PRV10M",
+              "最大测量高度": "34,000米",
+              "弱点": "抗干扰能力较弱",
+              "替代型号": "PRV11",
+              "俄文代号": "1RL12",
+              "北约代号": "Rock Cake",
+              "类型": "移动式雷达系统",
+              "用途": "作为各种二维空中监视雷达的辅助设备",
+              "作者/发布者": "Christian Wolff",
+              "版权信息": "本文采用GNU自由文档许可证(GNU Free Documentation License)及Creative Commons Attribution-Share Alike 3.0 Unported许可证进行发布;可能适用其他附加条款",
+              "数据来源": "radartutorial/karte054_PRW10"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Kremnij1",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "0fe9e792719951a9490b389f290c9396",
+            "Name": "Kremnij1",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "picprv10p8.jpg",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte054_PRW10"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Sarja博物馆",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "47c4b10a357c325395f86a1a0548f722",
+            "Name": "Sarja博物馆",
+            "Location": "莫斯科附近的Sarja博物馆",
+            "Description": "",
+            "FacilityType": "",
+            "image_url": "picpic9153.jpg",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte054_PRW10"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "PRV10型雷达设备",
+        "predicate": "组合配置",
+        "object": "Kremnij1"
+      },
+      {
+        "subject": "PRV10M雷达",
+        "predicate": "位于",
+        "object": "Sarja博物馆"
+      }
+    ]
+  }
+}

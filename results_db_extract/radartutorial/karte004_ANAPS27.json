@@ -1,0 +1,176 @@
+{
+  "dealStatus": 1,
+  "task_id": "62efb724-db74-4ee9-af19-2720511635c9",
+  "text_id": "karte004_ANAPS27",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANAPS27",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "b058aa32f732e3bb7c590c14eebb612b",
+            "Name": "ANAPS27",
+            "Model": "",
+            "Alias": "",
+            "Category": "机载对地雷达",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "93109330 MHz(X波段)",
+            "Range": "170海里(约320公里)",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "100 kW",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "波音B52同温层轰炸机,道格拉斯RB66驱逐机,洛克希德C130大力神运输机,波音C135同温层运输机",
+            "Time": "",
+            "Status": "",
+            "image_url": "picimg11700401s.jpg",
+            "ExtendInfo": {
+              "探测距离": "170海里(约320公里)",
+              "设计时间": "20世纪50年代末",
+              "技术特点": "相干接收式雷达,移动目标检测功能,汞延迟线或存储管技术消除地面杂波,平面位置显示器(PPI)显示移动目标回波信号",
+              "发射装置": "4J52型磁控管",
+              "调制器": "填充氢气的5C22型闸流管",
+              "数据来源": "radartutorial/karte004_ANAPS27"
+            }
+          }
+        ]
+      },
+      {
+        "name": "道格拉斯 RB66",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "63d890b2c0e5e710bca041fdb001ea42",
+            "Name": "道格拉斯 RB66",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "picimg11700401s.jpg",
+            "ExtendInfo": {
+              "搭载平台": "ANAPS27",
+              "数据来源": "radartutorial/karte004_ANAPS27"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波音XB52",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "0a2c6c771f900747f83145559db5d92c",
+            "Name": "波音XB52",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "图2",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte004_ANAPS27"
+            }
+          }
+        ]
+      },
+      {
+        "name": "4J52型磁控管",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "e5a4b81118a02bbe1231ae8bef362206",
+            "Name": "4J52型磁控管",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "图3",
+            "ExtendInfo": {
+              "图片来源": "Ostron",
+              "数据来源": "radartutorial/karte004_ANAPS27"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "13177648d22974b0283835fbbd7608f5",
+            "Name": "Christian Wolff",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "出版商": "Christian Wolff",
+              "YouTube频道": "Christian Wolff",
+              "数据来源": "radartutorial/karte004_ANAPS27"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANAPS27",
+        "predicate": "使用",
+        "object": "道格拉斯 RB66"
+      },
+      {
+        "subject": "ANAPS27",
+        "predicate": "使用",
+        "object": "4J52型磁控管"
+      },
+      {
+        "subject": "波音XB52",
+        "predicate": "相关图片",
+        "object": "图2"
+      },
+      {
+        "subject": "4J52型磁控管",
+        "predicate": "图片来源",
+        "object": "Ostron"
+      }
+    ]
+  }
+}

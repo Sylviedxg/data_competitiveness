@@ -1,0 +1,178 @@
+{
+  "dealStatus": 1,
+  "task_id": "21696a30-5d3e-45e6-9cb5-8647e941bae5",
+  "text_id": "q-29",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "RQ29A",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "785e0f3737bc2338623c276c61a3b870",
+            "Name": "RQ29A",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "2024年8月2日",
+            "image_url": "",
+            "ExtendInfo": {
+              "长度": "15米(49英尺)",
+              "翼展": "7米(23英尺)",
+              "高度": "2米(6.5英尺)",
+              "最大飞行高度": "5180米(17000英尺)",
+              "续航时间": "空载状态:约40小时; 满载状态:约24小时",
+              "动力系统": "Rotax 912iS活塞发动机",
+              "英文名称": "RQ29A",
+              "数据来源": "designation-systems_20251217/q-29"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Technology Service Corporation",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "31f67b05f8d5abddf377068c33d4d5da",
+            "Name": "Technology Service Corporation",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "开发无人侦察机",
+            "KeyProducts": "RQ29A",
+            "MajorCustomers": "SOCOM, JSOC",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "Technology Service Corporation",
+              "数据来源": "designation-systems_20251217/q-29"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Pipistrel Sinus 912",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "dba3c8ddfacfeb950b20348424a96488",
+            "Name": "Pipistrel Sinus 912",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "Pipistrel Sinus 912",
+              "类型": "超轻型动力滑翔机",
+              "数据来源": "designation-systems_20251217/q-29"
+            }
+          }
+        ]
+      },
+      {
+        "name": "JSOC",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "4d41762dc8a1c836179113524b7e5509",
+            "Name": "JSOC",
+            "ServiceBranch": "联合特种作战司令部",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/q-29"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SOCOM",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "3d64c264de06cba483fd6c45a388db84",
+            "Name": "SOCOM",
+            "ServiceBranch": "特种作战司令部",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/q-29"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Joseph Trevithick",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "bc1902660a0aa60232a9c5d9eac14088",
+            "Name": "Joseph Trevithick",
+            "FullName": "Joseph Trevithick",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "The War Zone杂志作者",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/q-29"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Technology Service Corporation",
+        "predicate": "制造",
+        "object": "RQ29A"
+      },
+      {
+        "subject": "Technology Service Corporation",
+        "predicate": "使用",
+        "object": "Pipistrel Sinus 912"
+      },
+      {
+        "subject": "JSOC",
+        "predicate": "使用",
+        "object": "RQ29A"
+      },
+      {
+        "subject": "Joseph Trevithick",
+        "predicate": "撰写",
+        "object": "The War Zone"
+      }
+    ]
+  }
+}

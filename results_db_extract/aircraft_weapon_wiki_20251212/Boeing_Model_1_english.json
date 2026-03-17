@@ -1,0 +1,106 @@
+{
+  "dealStatus": 1,
+  "task_id": "ac4fc59e-5bb5-408a-a37f-df2e79c85aa8",
+  "text_id": "Boeing_Model_1_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "B-W水上飞机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "834df84b25d995545d01e358063b8248",
+            "Name": "B-W水上飞机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "波音Model 1A在飞行博物馆(Museum of Flight)中的展示",
+            "ExtendInfo": {
+              "类别": "水上飞机(Seaplane)",
+              "制造商": "波音公司(Boeing)",
+              "设计师": "威廉爱德华波音(William Edward Boeing)与乔治康拉德韦斯特维尔特(George Conrad Westervelt)",
+              "主要使用者": "新西兰飞行学校(New Zealand Flying School)",
+              "生产数量": "3架",
+              "首飞时间": "1916年6月15日",
+              "长度": "27英尺6英寸(8.38米)",
+              "翼展": "52英尺0英寸(15.86米)",
+              "翼面积": "580平方英尺(53.9平方米)",
+              "空重": "2,100磅(953千克)",
+              "总重": "2,800磅(1,272千克)",
+              "动力系统": "单台Hall Scott A5活塞发动机(功率125马力/93千瓦)",
+              "最大速度": "75英里/小时(121公里/小时)",
+              "巡航速度": "67英里/小时(109公里/小时)",
+              "航程": "320英里(518公里)",
+              "爬升率": "每分钟700英尺(3.56米/秒)",
+              "机组人员": "2人",
+              "数据来源": "aircraft_weapon_wiki_20251212/Boeing_Model_1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波音公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "83a2569b9100720685cbab0fe985c177",
+            "Name": "波音公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "B-W水上飞机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "波音公司(Boeing)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Boeing_Model_1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "新西兰飞行学校",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "96207f415a36d373fd2b90ac332451c2",
+            "Name": "新西兰飞行学校",
+            "ServiceBranch": "航空",
+            "Country": "新西兰",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Boeing_Model_1_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "B-W水上飞机",
+        "predicate": "制造",
+        "object": "波音公司"
+      },
+      {
+        "subject": "B-W水上飞机",
+        "predicate": "使用",
+        "object": "新西兰飞行学校"
+      }
+    ]
+  }
+}

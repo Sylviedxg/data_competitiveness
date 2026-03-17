@@ -1,0 +1,127 @@
+{
+  "dealStatus": 1,
+  "task_id": "8cf9c5df-2bc4-4955-aa40-ab0bcec46f4d",
+  "text_id": "karte010_S_511",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Marconi S511",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "906982e85649993fec1ef2c9fdbc9c09",
+            "Name": "Marconi S511",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "5米",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "650 kW",
+            "AveragePower": "550 W",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "picimg0301003s.jpg",
+            "ExtendInfo": {
+              "频率": "S波段",
+              "脉冲重复频率(PRF)": "1000 Hz(脉冲发射呈交错模式)",
+              "脉冲宽度": "0.85 s",
+              "探测距离": "200 NM",
+              "天线旋转速度": "4秒(15转/分钟)",
+              "所属系列": "Marconi S500系列雷达产品的远程版本",
+              "技术特点": "采用高功率同轴S波段磁控管作为发射源，支持频率分集技术，配备模块化塔架结构，支持远程控制和监控功能",
+              "天线设计": "采用直径5米的碳纤维反射器，采用双角锥结构以实现双波束发射功能；下波束支持线性(垂直)极化与圆极化切换，上波束则固定为圆极化模式",
+              "配套显示系统": "S361:新型多处理器栅格显示系统,提供彩色或单色显示选项; ASTRID PPI显示系统: 高性能显示系统,适用于低成本应用场景",
+              "在加拿大的命名": "ANFPS509",
+              "数据来源": "radartutorial/karte010_S_511"
+            }
+          }
+        ]
+      },
+      {
+        "name": "诺福克机场",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "774d6424ed7afe883bab0e2472306821",
+            "Name": "诺福克机场",
+            "acquire_time": "",
+            "icao": "",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "",
+            "apttype_name": "",
+            "country_code": "",
+            "country_name": "",
+            "state": "",
+            "city": "",
+            "full_name": "",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "",
+            "taf_elevation_m": "",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "airport_use": "",
+            "runways_count": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "英格兰诺福克",
+              "数据来源": "radartutorial/karte010_S_511"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "c21c7247cba04868cd38a578940b7cf6",
+            "Name": "Christian Wolff",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "出版",
+            "KeyProducts": "S511 雷达教程",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte010_S_511"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Marconi S511",
+        "predicate": "位于",
+        "object": "诺福克机场"
+      },
+      {
+        "subject": "Christian Wolff",
+        "predicate": "出版",
+        "object": "Marconi S511"
+      }
+    ]
+  }
+}

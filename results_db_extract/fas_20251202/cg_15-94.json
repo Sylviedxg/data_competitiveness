@@ -1,0 +1,196 @@
+{
+  "dealStatus": 1,
+  "task_id": "6bb1b9b5-bb24-462d-865b-e12906825bda",
+  "text_id": "cg_15-94",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Aegis系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "b6750e2b2c616a4d73b35770a244d26b",
+            "Name": "Aegis系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "问题": "Hot Recovery功能失效",
+              "数据来源": "fas_20251202/cg_15-94"
+            }
+          }
+        ]
+      },
+      {
+        "name": "USS Hue City号舰",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "e3ccf2aad512e5b68c55db0bd5d1478b",
+            "Name": "USS Hue City号舰",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "美国",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/cg_15-94"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AWS Baseline 4.2",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "5b7af24af2c0d6c03ccb493059809e03",
+            "Name": "AWS Baseline 4.2",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "问题": "存在CGTN信息丢失",
+              "数据来源": "fas_20251202/cg_15-94"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AWS Baseline 5.0",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "43bd6e543d2fed86833ce16cb39108ca",
+            "Name": "AWS Baseline 5.0",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "修复": "修复AWS Baseline 4.2的CGTN信息丢失问题",
+              "数据来源": "fas_20251202/cg_15-94"
+            }
+          }
+        ]
+      },
+      {
+        "name": "N. Smithson",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "1c4753b7da35049e54a9cffaaf28cd1e",
+            "Name": "N. Smithson",
+            "FullName": "N. Smithson",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "PMS400F511",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "联系方式": "DSN 3325981/COM (703)6025981, 分机133",
+              "数据来源": "fas_20251202/cg_15-94"
+            }
+          }
+        ]
+      },
+      {
+        "name": "CDR Jeffrey W. Wilson",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "278d421dec037b729b4e24196869cf15",
+            "Name": "CDR Jeffrey W. Wilson",
+            "FullName": "CDR Jeffrey W. Wilson",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "PMS400B30A",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "联系方式": "DSN 3327090/COM (703)6027090, 分机222",
+              "数据来源": "fas_20251202/cg_15-94"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Aegis系统",
+        "predicate": "位于",
+        "object": "USS Hue City号舰"
+      },
+      {
+        "subject": "AWS Baseline 4.2",
+        "predicate": "存在",
+        "object": "Aegis系统"
+      },
+      {
+        "subject": "AWS Baseline 5.0",
+        "predicate": "修复",
+        "object": "AWS Baseline 4.2"
+      },
+      {
+        "subject": "N. Smithson",
+        "predicate": "提出",
+        "object": "Aegis系统问题"
+      },
+      {
+        "subject": "CDR Jeffrey W. Wilson",
+        "predicate": "负责",
+        "object": "Aegis系统问题"
+      }
+    ]
+  }
+}

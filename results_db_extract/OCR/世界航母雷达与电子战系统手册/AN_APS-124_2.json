@@ -1,0 +1,115 @@
+{
+  "dealStatus": 1,
+  "task_id": "85fa7b93-98f2-4bd5-a979-8005be70b4b7",
+  "text_id": "AN_APS-124_2",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AN/APS-124",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "1e2f0c2c3021b3490e3a7f7c3e2d5658",
+            "Name": "AN/APS-124",
+            "Model": "AN/APS-124",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "雷声宇航和机载系统公司",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "360°",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "3.8~4kW",
+            "RPM": "",
+            "Platform": "SH-60B直升机",
+            "Time": "1983年",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "机载搜索雷达",
+              "处理机": "双延迟对消 DMTI 加 16 点 MTD",
+              "显示器": "AN/APA-172显示控制台",
+              "ECCM": "低旁瓣天线，MTD，4点跳频，无源定位等",
+              "输入功率": "180kVA",
+              "数据来源": "世界航母雷达与电子战系统手册/AN_APS-124_2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SH-60B",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "98aee9b26358d016a70db4a76b224f01",
+            "Name": "SH-60B",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "轻型机载多用途MKⅢ直升机",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "SH-60B",
+              "所属国家": "美国",
+              "数据来源": "世界航母雷达与电子战系统手册/AN_APS-124_2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "雷声宇航和机载系统公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "136d61cf352a8a755bf3cc3cc1f546ad",
+            "Name": "雷声宇航和机载系统公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "雷达和电子战系统研制",
+            "KeyProducts": "AN/APS-124机载搜索雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "雷声宇航和机载系统公司",
+              "数据来源": "世界航母雷达与电子战系统手册/AN_APS-124_2"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AN/APS-124",
+        "predicate": "使用",
+        "object": "SH-60B"
+      },
+      {
+        "subject": "AN/APS-124",
+        "predicate": "制造",
+        "object": "雷声宇航和机载系统公司"
+      }
+    ]
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "dealStatus": 1,
+  "task_id": "1e5ab6c6-5e7c-4b90-99bb-f34e01a856a6",
+  "text_id": "karte015_ANAPQ72",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANAPQ72",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "af577b0e17a8f94788d9567f0d74ab3e",
+            "Name": "ANAPQ72",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "X波段",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "32英寸(81厘米)",
+            "Azimuth": "120度",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "麦道F4B幻影战斗机",
+            "Time": "",
+            "Status": "",
+            "image_url": "l.png",
+            "ExtendInfo": {
+              "探测范围": "200海里(约370公里)",
+              "仰角最大偏离": "60度",
+              "数据来源": "radartutorial/karte015_ANAPQ72"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ANAPA128",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "58a6de591af4d8f64d4792deb037839f",
+            "Name": "ANAPA128",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "作用": "引导AIM-7麻雀导弹",
+              "数据来源": "radartutorial/karte015_ANAPQ72"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ANAPX76",
+        "type": "敌我识别系统",
+        "attributes": [
+          {
+            "ID": "8d568881668a57d3b05a033115555f21",
+            "Name": "ANAPX76",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Mode": "",
+            "Crypto": "",
+            "ReplyDelay": "",
+            "Sensitivity": "",
+            "PeakPower": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "组件": "偶极子",
+              "数据来源": "radartutorial/karte015_ANAPQ72"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANAPQ72",
+        "predicate": "使用",
+        "object": "麦道F4B幻影战斗机"
+      },
+      {
+        "subject": "ANAPQ72",
+        "predicate": "集成",
+        "object": "ANAPA128"
+      },
+      {
+        "subject": "ANAPX76",
+        "predicate": "使用",
+        "object": "麦道F4B幻影战斗机"
+      }
+    ]
+  }
+}

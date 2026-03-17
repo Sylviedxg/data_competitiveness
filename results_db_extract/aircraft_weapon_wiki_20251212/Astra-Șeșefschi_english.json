@@ -1,0 +1,140 @@
+{
+  "dealStatus": 1,
+  "task_id": "61dc6c62-1b19-4ce9-9352-3df4c4334f38",
+  "text_id": "Astra-Șeșefschi_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Astraeefschi",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "ad1228bff46d6240559df8fee82c0e14",
+            "Name": "Astraeefschi",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "军用侦察机",
+              "国籍": "罗马尼亚",
+              "制造商": "Astra飞机工厂(Astra Aircraft Factory)",
+              "设计师": "斯坦尼斯拉夫埃夫斯基(Stanislav Eefschi)",
+              "生产数量": "1架",
+              "机身材料": "全木结构",
+              "翼型": "双翼飞机",
+              "动力系统": "配备一台190千瓦(250马力)的MartaBenz发动机(六缸水冷式),冷却系统采用Lamblin散热器",
+              "起落架": "单轮尾橇式起落架,主轮安装在同一轴上,每个轮子都装有减震器",
+              "控制系统": "飞行员位于机翼后缘后方,拥有良好的视野;观察员位于其后方的独立驾驶舱内,配备机枪和无线电设备",
+              "最大速度": "185公里/小时(115英里/小时)",
+              "升限": "5,500米",
+              "滑翔比": "8:1",
+              "爬升时间": "13分52秒(升至2,000米高度)",
+              "武器配置": "1挺固定式机枪(通过螺旋桨盘射击)以及后驾驶舱内的两挺可旋转机枪",
+              "数据来源": "aircraft_weapon_wiki_20251212/Astra-Șeșefschi_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Astra飞机工厂",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "1322ed6ff50bbaa20e211088c22d7fba",
+            "Name": "Astra飞机工厂",
+            "Country": "",
+            "FoundedYear": "1923年至1925年间",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "Astraeefschi侦察机",
+            "MajorCustomers": "罗马尼亚",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Astra飞机工厂(Astra Aircraft Factory)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Astra-Șeșefschi_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MartaBenz发动机",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "48c773eabd149f6d31c03dec4138c5bc",
+            "Name": "MartaBenz发动机",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "罗马尼亚",
+            "manufacturer": "MartaBenz",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "动力": "190千瓦(250马力),六缸水冷式",
+              "数据来源": "aircraft_weapon_wiki_20251212/Astra-Șeșefschi_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "斯坦尼斯拉夫埃夫斯基",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "3ec532c08b3045e8fbbbbd33a25a190f",
+            "Name": "斯坦尼斯拉夫埃夫斯基",
+            "FullName": "斯坦尼斯拉夫埃夫斯基",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "罗马尼亚",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "Astraeefschi侦察机设计师",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Astra-Șeșefschi_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Astraeefschi",
+        "predicate": "制造",
+        "object": "Astra飞机工厂"
+      },
+      {
+        "subject": "Astra飞机工厂",
+        "predicate": "制造",
+        "object": "Astraeefschi"
+      },
+      {
+        "subject": "Astraeefschi",
+        "predicate": "使用",
+        "object": "MartaBenz发动机"
+      }
+    ]
+  }
+}

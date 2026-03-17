@@ -1,0 +1,129 @@
+{
+  "dealStatus": 1,
+  "task_id": "e61c41d7-57a7-4f95-86fe-4400bfbec8f9",
+  "text_id": "North_American_MQM-42_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "MQM42 Redhead/Roadrunner",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "a6cf7977bd906c515afc5552bfb3cd5f",
+            "Name": "MQM42 Redhead/Roadrunner",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "North American Aviation",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "靶机",
+              "国籍": "美国",
+              "主要使用者": "美国陆军",
+              "发展历史": "MQM42是一款由North American Aviation(后更名为Rockwell International)开发的超音速靶机,首次飞行于1961年。该机型共衍生出两种型号:Redhead和Roadrunner,并在20世纪60至70年代被美国陆军广泛使用。",
+              "设计特点": "MQM42采用传统的飞机设计,配备三角翼(delta wing)和后掠式尾翼(anhedral tailplane);其垂直安定器(vertical stabilizer)同时充当发动机(ramjet engine)的支撑结构。起飞时,固体燃料火箭(solidpropellant rocket)提供推力,直到发动机达到工作速度。该靶机的发射装置与MGR3 Little John战场火箭相同。",
+              "作战性能": "- 最大速度:2马赫(Mach 2) - 航程:250英里(400公里) - 升限:60,000英尺(18,000米)",
+              "控制方式": "无人机配备自动驾驶系统,可维持预设高度;地面控制站可通过无线电指令(radiocommand guidance)对无人机进行操控。若飞行结束后未被击落,可通过地面指令或自动机制动系统使无人机减速并释放降落伞进行回收。",
+              "退役情况": "MQM42于20世纪70年代中期停止服役,主要用于训练士兵如何追踪和拦截目标(尤其是MIM23 Hawk地对空导弹)",
+              "数据来源": "aircraft_weapon_wiki_20251212/North_American_MQM-42_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "North American Aviation",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "9391aed1a16cf659daaf55c2ec7ebb2a",
+            "Name": "North American Aviation",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "航空器制造",
+            "KeyProducts": "MQM42 Redhead/Roadrunner靶机",
+            "MajorCustomers": "美国陆军",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "North American Aviation",
+              "数据来源": "aircraft_weapon_wiki_20251212/North_American_MQM-42_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MGR3 Little John",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "ee1a2e0c3a6007bf5068ed0290e08773",
+            "Name": "MGR3 Little John",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "North American Aviation",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "战场火箭",
+              "主要使用者": "美国陆军",
+              "数据来源": "aircraft_weapon_wiki_20251212/North_American_MQM-42_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MIM23 Hawk",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "81bf4bdc53993e64b19e8d0807409af0",
+            "Name": "MIM23 Hawk",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "地对空导弹",
+              "主要使用者": "美国陆军",
+              "数据来源": "aircraft_weapon_wiki_20251212/North_American_MQM-42_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "MQM42 Redhead/Roadrunner",
+        "predicate": "制造",
+        "object": "North American Aviation"
+      },
+      {
+        "subject": "MQM42 Redhead/Roadrunner",
+        "predicate": "使用",
+        "object": "美国陆军"
+      },
+      {
+        "subject": "MQM42 Redhead/Roadrunner",
+        "predicate": "使用",
+        "object": "MGR3 Little John"
+      },
+      {
+        "subject": "MQM42 Redhead/Roadrunner",
+        "predicate": "训练",
+        "object": "MIM23 Hawk"
+      }
+    ]
+  }
+}

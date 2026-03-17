@@ -1,0 +1,150 @@
+{
+  "dealStatus": 1,
+  "task_id": "84aaa9f6-4e39-494c-8e55-7d0c3476145a",
+  "text_id": "-class_boat_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "海达尔级快艇",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "704e9ea48448b40af2ffd4c2fb68a80e",
+            "Name": "海达尔级快艇",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类别": "巡逻艇",
+              "制造商": "海洋工业组织",
+              "运营商": "伊朗边境卫队;伊斯兰革命卫队海军",
+              "船体材料": "铝合金",
+              "功能": "海上巡逻及搜救任务",
+              "自动扶正功能": "具备",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/-class_boat_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "海洋工业组织",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "592ef6045d47e7b3240195881b5bc645",
+            "Name": "海洋工业组织",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "造船",
+            "KeyProducts": "海达尔级快艇",
+            "MajorCustomers": "伊朗边境卫队;伊斯兰革命卫队海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/-class_boat_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "沙希德达尔维希造船厂",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "50a259b85badc103938c64afd1902fa8",
+            "Name": "沙希德达尔维希造船厂",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "造船",
+            "KeyProducts": "海达尔级快艇",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属公司": "海洋工业组织",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/-class_boat_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "伊朗边境卫队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "6a318c479e390a22a5715e304ee9b599",
+            "Name": "伊朗边境卫队",
+            "ServiceBranch": "海军",
+            "Country": "伊朗",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/-class_boat_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "伊斯兰革命卫队海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "9087f28b0116dc5c05e5da7ee881707d",
+            "Name": "伊斯兰革命卫队海军",
+            "ServiceBranch": "海军",
+            "Country": "伊朗",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/-class_boat_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "海达尔级快艇",
+        "predicate": "制造",
+        "object": "海洋工业组织"
+      },
+      {
+        "subject": "海达尔级快艇",
+        "predicate": "驻扎",
+        "object": "伊朗边境卫队"
+      },
+      {
+        "subject": "海达尔级快艇",
+        "predicate": "驻扎",
+        "object": "伊斯兰革命卫队海军"
+      },
+      {
+        "subject": "沙希德达尔维希造船厂",
+        "predicate": "隶属",
+        "object": "海洋工业组织"
+      }
+    ]
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "dealStatus": 1,
+  "task_id": "0357baec-03bc-4a67-b7b7-f8c2dacbdd91",
+  "text_id": "karte025_ANAPG71",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANAPG71",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "2ba6ccba9bcdc3f06310da301a6a1a83",
+            "Name": "ANAPG71",
+            "Model": "ANAPG71",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "ANAPG71 是 ANAWG9 雷达系统的数字化升级版本",
+            "Country": "",
+            "Frequency": "X波段",
+            "Range": "140海里(约260公里)",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "10千瓦",
+            "AveragePower": "500瓦",
+            "RPM": "",
+            "Platform": "F-14雄猫战斗机",
+            "Time": "",
+            "Status": "",
+            "image_url": "logoshughes.png",
+            "ExtendInfo": {
+              "脉冲宽度": "0.4秒至50秒",
+              "数据来源": "radartutorial/karte025_ANAPG71"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ANAWG9",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "7758f444762024f04b9e0efe8bfa97ed",
+            "Name": "ANAWG9",
+            "Model": "ANAWG9",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "F-14雄猫战斗机",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte025_ANAPG71"
+            }
+          }
+        ]
+      },
+      {
+        "name": "F-14雄猫战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "ef44aa459e01bff3b2ad209bc44c8cf4",
+            "Name": "F-14雄猫战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "F-14雄猫战斗机",
+              "搭载平台": "ANAWG9",
+              "数据来源": "radartutorial/karte025_ANAPG71"
+            }
+          }
+        ]
+      },
+      {
+        "name": "敌我识别系统",
+        "type": "敌我识别系统",
+        "attributes": [
+          {
+            "ID": "b28021f5e53638a8f0b7165af5f3756e",
+            "Name": "敌我识别系统",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "图1中可见的偶极子属于敌我识别(IFF, Identification Friend or Foe)系统的一部分",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Mode": "",
+            "Crypto": "",
+            "ReplyDelay": "",
+            "Sensitivity": "",
+            "PeakPower": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "敌我识别系统",
+              "英文名称": "Identification Friend or Foe",
+              "数据来源": "radartutorial/karte025_ANAPG71"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANAPG71",
+        "predicate": "使用",
+        "object": "F-14雄猫战斗机"
+      },
+      {
+        "subject": "ANAWG9",
+        "predicate": "使用",
+        "object": "F-14雄猫战斗机"
+      },
+      {
+        "subject": "敌我识别系统",
+        "predicate": "位于",
+        "object": "ANAPG71"
+      }
+    ]
+  }
+}

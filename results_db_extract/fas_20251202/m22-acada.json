@@ -1,0 +1,91 @@
+{
+  "dealStatus": 1,
+  "task_id": "81e4bfaa-55f3-493b-bc2e-9b9b53bc0573",
+  "text_id": "m22-acada",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "XM22",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "fa1627e0774c9f3896428d540d66dcd5",
+            "Name": "XM22",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "配备电池后为 15 磅(约 6.8 公斤)",
+            "image_url": "m22acada2s.jpg",
+            "ExtendInfo": {
+              "体积": "0.38 立方英尺(约 0.11 立方米)",
+              "电源": "使用标准 BA5590 型电池及交流电源适配器",
+              "工作温度范围": "30 至 52 摄氏度(约 -1.8 至 11 摄氏度)",
+              "应用场景": "点式采样(point sampling), 移动式或固定式部署, 野外环境或掩体内部",
+              "关键要求": "能够检测并识别神经剂与水疱剂, 可用于区域预警侦察及监测任务, 便于携带, 采用电池供电或交流电源适配器作为能源来源",
+              "数据来源": "fas_20251202/m22-acada"
+            }
+          }
+        ]
+      },
+      {
+        "name": "M8A1",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "098739f936cd73ca085f2397cc92ba0f",
+            "Name": "M8A1",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/m22-acada"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "XM22",
+        "predicate": "替代",
+        "object": "M8A1"
+      },
+      {
+        "subject": "XM22",
+        "predicate": "驻扎",
+        "object": "陆军"
+      },
+      {
+        "subject": "XM22",
+        "predicate": "驻扎",
+        "object": "海军"
+      },
+      {
+        "subject": "XM22",
+        "predicate": "驻扎",
+        "object": "空军"
+      },
+      {
+        "subject": "XM22",
+        "predicate": "驻扎",
+        "object": "海军陆战队"
+      },
+      {
+        "subject": "XM22",
+        "predicate": "使用",
+        "object": "车辆"
+      }
+    ]
+  }
+}

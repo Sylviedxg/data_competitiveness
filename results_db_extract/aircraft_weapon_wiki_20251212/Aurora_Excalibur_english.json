@@ -1,0 +1,94 @@
+{
+  "dealStatus": 1,
+  "task_id": "7214b9b0-154a-4b63-b0bb-0c5071559075",
+  "text_id": "Aurora_Excalibur_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "极光剑",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "c90cca7930b1a0fde741bc004f0e982d",
+            "Name": "极光剑",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Aurora Flight Sciences公司",
+            "length": "13英尺(4.0米)",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "装备时间": "2005年至2010年间",
+              "携带武器": "四枚AGM114地狱火导弹",
+              "速度": "每小时460英里(740公里/小时)",
+              "其他信息": "具备垂直起降(VTOL)能力，设计结合了导管式风扇与混合动力驱动系统",
+              "数据来源": "aircraft_weapon_wiki_20251212/Aurora_Excalibur_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Aurora Flight Sciences公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "9c832aa20fd766257b26c2c4d0d34f16",
+            "Name": "Aurora Flight Sciences公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "研发无人驾驶飞行器",
+            "KeyProducts": "极光剑",
+            "MajorCustomers": "美国国防高级研究计划局(DARPA)",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Aurora_Excalibur_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AGM114地狱火导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "561f31ae833dced2e015beb01352bb49",
+            "Name": "AGM114地狱火导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Aurora_Excalibur_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "极光剑",
+        "predicate": "制造",
+        "object": "Aurora Flight Sciences公司"
+      },
+      {
+        "subject": "Aurora Flight Sciences公司",
+        "predicate": "支援",
+        "object": "美国国防高级研究计划局"
+      },
+      {
+        "subject": "极光剑",
+        "predicate": "使用",
+        "object": "AGM114地狱火导弹"
+      }
+    ]
+  }
+}

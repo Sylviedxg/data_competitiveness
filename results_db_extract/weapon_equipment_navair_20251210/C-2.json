@@ -1,0 +1,116 @@
+{
+  "dealStatus": 1,
+  "task_id": "359b83ed-f354-44d1-9c48-2fe14b7d5a01",
+  "text_id": "C-2",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "C2A灰狗运输机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "be9159fd9407eb5bdb496412ef30d6d2",
+            "Name": "C2A灰狗运输机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "C2A Greyhound Transport Aircraft",
+              "长度": "56英尺10英寸(17.3米)",
+              "高度": "17英尺2英寸(5.28米)",
+              "翼展": "80英尺7英寸(24.56米)",
+              "最大起飞重量": "57,500磅(26,082公斤)",
+              "巡航速度": "约260节(true airspeed)",
+              "最大飞行速度": "约343节",
+              "最大升限": "30,000英尺(9,144米)",
+              "制造商": "诺斯罗普格鲁曼公司",
+              "单位成本": "3,896万美元(US38.96 million)",
+              "应用价值": "为海军舰载作战力量提供了高效的空中物流支持,适用于各种海上军事行动",
+              "辅助系统": "机载辅助动力单元(APU)确保飞机在偏远机场的独立运行能力",
+              "装卸方式": "货物可通过后部装卸坡道快速装卸;货物在运输过程中由专用固定装置进行固定。装卸坡道可在飞行中打开,便于空投补给物资或人员",
+              "数据来源": "weapon_equipment_navair_20251210/C-2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "E2C鹰眼",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "8579d60f14fff3a98424d477757a1cc6",
+            "Name": "E2C鹰眼",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "E2C Hawkeye",
+              "应用价值": "C2A灰狗运输机的衍生型号",
+              "数据来源": "weapon_equipment_navair_20251210/C-2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "诺斯罗普格鲁曼公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "6640c7bfc98d716f367cab34041e918f",
+            "Name": "诺斯罗普格鲁曼公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "制造C2A灰狗运输机",
+            "KeyProducts": "C2A灰狗运输机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_equipment_navair_20251210/C-2"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "C2A灰狗运输机",
+        "predicate": "制造",
+        "object": "诺斯罗普格鲁曼公司"
+      },
+      {
+        "subject": "C2A灰狗运输机",
+        "predicate": "衍生",
+        "object": "E2C鹰眼"
+      }
+    ]
+  }
+}

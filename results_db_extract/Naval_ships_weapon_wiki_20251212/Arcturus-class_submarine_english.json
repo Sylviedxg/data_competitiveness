@@ -1,0 +1,161 @@
+{
+  "dealStatus": 1,
+  "task_id": "d43398c4-1c33-4e16-afb9-36d8419507f8",
+  "text_id": "Arcturus-class_submarine_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "北极星级潜艇",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "96670a45c69db7837eff700a8f442e96",
+            "Name": "北极星级潜艇",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "134米",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "2037",
+            "service_status_code": "计划中",
+            "service_status_name": "计划中",
+            "registry_port": "俄罗斯",
+            "country_code": "RU",
+            "country_name": "俄罗斯",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "弹道导弹潜艇",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "俄罗斯",
+              "所属军种": "海军",
+              "排水量": "比现有弹道导弹潜艇小20",
+              "船员人数": "约100人",
+              "装备时间": "2037年",
+              "描述": "俄罗斯海军计划中的新一代弹道导弹潜艇,旨在取代现有的北方级潜艇",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Arcturus-class_submarine_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "北方级潜艇",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "2a6fd6374cc23278efef43baeeed7e4a",
+            "Name": "北方级潜艇",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "弹道导弹潜艇",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "俄罗斯",
+              "所属军种": "海军",
+              "描述": "被北极星级潜艇逐步取代的现有弹道导弹潜艇",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Arcturus-class_submarine_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "鲁宾设计局",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "176bf1f9b62500b84335fe746600bd3f",
+            "Name": "鲁宾设计局",
+            "Country": "俄罗斯",
+            "FoundedYear": "",
+            "BusinessScope": "潜艇设计",
+            "KeyProducts": "北极星级潜艇",
+            "MajorCustomers": "俄罗斯海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Arcturus-class_submarine_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SurrogatV",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "49e6632aa0b30827f484b8dbad567142",
+            "Name": "SurrogatV",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "俄罗斯",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Arcturus-class_submarine_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "北极星级潜艇",
+        "predicate": "制造",
+        "object": "鲁宾设计局"
+      },
+      {
+        "subject": "北极星级潜艇",
+        "predicate": "驻扎",
+        "object": "俄罗斯海军"
+      },
+      {
+        "subject": "北极星级潜艇",
+        "predicate": "替代",
+        "object": "北方级潜艇"
+      },
+      {
+        "subject": "北极星级潜艇",
+        "predicate": "使用",
+        "object": "SurrogatV"
+      }
+    ]
+  }
+}

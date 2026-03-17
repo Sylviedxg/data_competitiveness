@@ -1,0 +1,163 @@
+{
+  "dealStatus": 1,
+  "task_id": "2a3abd3a-438b-4328-9d9e-2c54b8ad46a3",
+  "text_id": "karte020_ANAPG80",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANAPG80",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "a52fb801c2cecae3300d9d0b21d30fb2",
+            "Name": "ANAPG80",
+            "Model": "ANAPG80",
+            "Alias": "",
+            "Category": "机载多模雷达",
+            "Role": "",
+            "Manufacturer": "诺斯罗普格鲁曼公司(Northrop Grumman)",
+            "Comments": "",
+            "Country": "阿拉伯联合酋长国",
+            "Frequency": "X波段",
+            "Range": "220海里(约410公里)",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "F-16E战斗机",
+            "Time": "",
+            "Status": "",
+            "image_url": "l.png",
+            "ExtendInfo": {
+              "技术": "主动电子扫描阵列(AESA)",
+              "TR模块数量": "约1000个",
+              "探测距离": "220海里(约410公里)",
+              "数据来源": "radartutorial/karte020_ANAPG80"
+            }
+          }
+        ]
+      },
+      {
+        "name": "F-16E战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "3ac31b88476125f575f1ca550526ed9e",
+            "Name": "F-16E战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "战斗机",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "F-16E",
+              "所属国家": "阿拉伯联合酋长国",
+              "装备": "ANAPG80雷达",
+              "数据来源": "radartutorial/karte020_ANAPG80"
+            }
+          }
+        ]
+      },
+      {
+        "name": "诺斯罗普格鲁曼公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "ba0152fe78e4d2d494b2a19bf2a457e1",
+            "Name": "诺斯罗普格鲁曼公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "雷达系统制造",
+            "KeyProducts": "ANAPG80雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "诺斯罗普格鲁曼公司",
+              "英文名称": "Northrop Grumman",
+              "数据来源": "radartutorial/karte020_ANAPG80"
+            }
+          }
+        ]
+      },
+      {
+        "name": "洛克希德公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "be7de76af7c57a4d65464d0bb7d0ce7d",
+            "Name": "洛克希德公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "战斗机制造",
+            "KeyProducts": "F-16E战斗机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "洛克希德公司",
+              "英文名称": "Lockheed",
+              "数据来源": "radartutorial/karte020_ANAPG80"
+            }
+          }
+        ]
+      },
+      {
+        "name": "阿拉伯联合酋长国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "4b0f7077b81bfff735700f5d2334f3c2",
+            "Name": "阿拉伯联合酋长国",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte020_ANAPG80"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANAPG80",
+        "predicate": "使用",
+        "object": "F-16E战斗机"
+      },
+      {
+        "subject": "ANAPG80",
+        "predicate": "制造",
+        "object": "诺斯罗普格鲁曼公司"
+      },
+      {
+        "subject": "F-16E战斗机",
+        "predicate": "设计",
+        "object": "洛克希德公司"
+      },
+      {
+        "subject": "F-16E战斗机",
+        "predicate": "使用",
+        "object": "阿拉伯联合酋长国"
+      }
+    ]
+  }
+}

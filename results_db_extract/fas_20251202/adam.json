@@ -1,0 +1,119 @@
+{
+  "dealStatus": 1,
+  "task_id": "056c2a53-807a-48e4-92ee-1f9711bcc472",
+  "text_id": "adam",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "M67M72 面域封锁型反人员地雷",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "906d83ef45ad38b74e5b1ffc3580d11e",
+            "Name": "M67M72 面域封锁型反人员地雷",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "工作原理": "通过预先设置的触发装置(即绊线)来引爆",
+              "杀伤范围": "15 英尺",
+              "自毁时间": "M731 型地雷为 4 小时,M692 型地雷为 48 小时",
+              "数据来源": "fas_20251202/adam"
+            }
+          }
+        ]
+      },
+      {
+        "name": "M692",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "37ce28e6d43e9f1df42e0eaa66e1c762",
+            "Name": "M692",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "自毁时间": "48 小时",
+              "数据来源": "fas_20251202/adam"
+            }
+          }
+        ]
+      },
+      {
+        "name": "M731",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "e95c94f263f5d4d5c8e87e1f22fa2a40",
+            "Name": "M731",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "自毁时间": "4 小时",
+              "数据来源": "fas_20251202/adam"
+            }
+          }
+        ]
+      },
+      {
+        "name": "155 毫米榴弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "6df6a71c38a23d983d70aee2c180eac1",
+            "Name": "155 毫米榴弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "内含地雷数量": "36 颗楔形地雷",
+              "数据来源": "fas_20251202/adam"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "M67M72 面域封锁型反人员地雷",
+        "predicate": "使用",
+        "object": "155 毫米榴弹"
+      },
+      {
+        "subject": "M692",
+        "predicate": "使用",
+        "object": "155 毫米榴弹"
+      },
+      {
+        "subject": "M731",
+        "predicate": "使用",
+        "object": "155 毫米榴弹"
+      }
+    ]
+  }
+}

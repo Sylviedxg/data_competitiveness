@@ -1,0 +1,174 @@
+{
+  "dealStatus": 1,
+  "task_id": "a63bdd65-1072-460c-958c-926c60bab517",
+  "text_id": "sum-n-2",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "SUMN2",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "e00953a61f67f9764996399abe712b51",
+            "Name": "SUMN2",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "5.00米(16英尺5英寸)",
+            "weight": "1360千克(3000磅)(仅含火箭部分时为1130千克)",
+            "image_url": "",
+            "ExtendInfo": {
+              "翼展": "4.27米(14英尺)",
+              "尾鳍展开宽度": "1.52米(5英尺)",
+              "直径": "53毫米(21英寸)",
+              "飞行速度": "马赫0.26(仅含火箭部分时为马赫0.5)",
+              "射程": "36,500米(40,000码)(仅含火箭部分时为4,500米)",
+              "推进系统": "主推进器采用脉冲喷气发动机;助推器为固体燃料火箭",
+              "弹头": "搭载68千克的高爆炸药,或600千克重的MK 41自导鱼雷",
+              "数据来源": "designation-systems_20251217/sum-n-2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Kingfisher",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "f6de5b5bc1b672513f6e46e3d4a9d68e",
+            "Name": "Kingfisher",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/sum-n-2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国国家标准局",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "1d8a9427833e8ff2c47c47f41ea89f47",
+            "Name": "美国国家标准局",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "主持研发Kingfisher反潜导弹系列",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "美国国家标准局",
+              "英文名称": "National Bureau of Standards",
+              "数据来源": "designation-systems_20251217/sum-n-2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "固特异公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "655586a2b169b98f8720209c421ff234",
+            "Name": "固特异公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "负责SUMN2导弹后续设计工作",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "固特异公司",
+              "英文名称": "Goodyear",
+              "数据来源": "designation-systems_20251217/sum-n-2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MK 35重型鱼雷",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "fc21d0f27ba9ed6da07c0e72fe0a19fe",
+            "Name": "MK 35重型鱼雷",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "根据1946年的设计规范,Kingfisher E应使用该鱼雷进行发射",
+              "数据来源": "designation-systems_20251217/sum-n-2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MK 41自导鱼雷",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "9ade81b90d567696c4cf0d7e7a85adf5",
+            "Name": "MK 41自导鱼雷",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "SUMN2导弹搭载该鱼雷",
+              "数据来源": "designation-systems_20251217/sum-n-2"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "SUMN2",
+        "predicate": "隶属",
+        "object": "Kingfisher"
+      },
+      {
+        "subject": "SUMN2",
+        "predicate": "制造",
+        "object": "固特异公司"
+      },
+      {
+        "subject": "Kingfisher",
+        "predicate": "制造",
+        "object": "美国国家标准局"
+      },
+      {
+        "subject": "SUMN2",
+        "predicate": "使用",
+        "object": "MK 41自导鱼雷"
+      },
+      {
+        "subject": "Kingfisher E",
+        "predicate": "使用",
+        "object": "MK 35重型鱼雷"
+      }
+    ]
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "dealStatus": 1,
+  "task_id": "d3a07a50-79d3-4c83-83de-2cc23539b5b2",
+  "text_id": "mk-36",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "MK 36 SRBOC诱饵系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "7d9a1f6655d5a95e9053ef70045397df",
+            "Name": "MK 36 SRBOC诱饵系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "MK 36 SRBOC",
+              "描述": "主要用于防御已经成功躲避雷达探测并侵入舰船终端防御区域的反舰导弹，通过生成虚假信号来干扰敌方的导弹制导与火控系统。该系统属于RBOC系列产品的升级版本，具备更强的作战能力。MK 36是一种安装在舰面上的便携式发射装置，能够发射多种类型的诱饵弹。每个发射单元包含六根固定角度的发射管：其中四根发射管的发射角度为45度，另外两根为60度。诱饵的选择与发射过程可通过舰桥上的电子战(EW)控制台进行操作。该系统能够发射以下三种类型的诱饵：1. SRBOC:利用金属箔片干扰敌方雷达; 2. NATO Sea Gnat:功能类似SRBOC,但具有更远的射程及更大的金属箔片载荷; 3. TORCH:通过释放热信号来欺骗红外制导导弹。目前,MK 36诱饵系统正在接受改造,以支持新型Nulka诱饵弹的发射功能;安装完相关设备后,该系统将被重新命名为MK 53 DLS。MK 53 DLS仍保留了MK 36 Mod 12的所有原有功能。",
+              "数据来源": "fas_20251202/mk-36"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MK 53 DLS",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "3cefc64688db769c96cc386c2b723aeb",
+            "Name": "MK 53 DLS",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "MK 53 DLS",
+              "描述": "MK 53 DLS是MK 36诱饵系统改造后的版本，支持新型Nulka诱饵弹的发射功能，保留了MK 36 Mod 12的所有原有功能。",
+              "数据来源": "fas_20251202/mk-36"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Nulka诱饵弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "2f2bfbbb066f3164ee8638b84b89e8fc",
+            "Name": "Nulka诱饵弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "新型诱饵弹，将被MK 53 DLS系统支持发射。",
+              "数据来源": "fas_20251202/mk-36"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "MK 36 SRBOC诱饵系统",
+        "predicate": "发射",
+        "object": "SRBOC"
+      },
+      {
+        "subject": "MK 36 SRBOC诱饵系统",
+        "predicate": "发射",
+        "object": "NATO Sea Gnat"
+      },
+      {
+        "subject": "MK 36 SRBOC诱饵系统",
+        "predicate": "发射",
+        "object": "TORCH"
+      },
+      {
+        "subject": "MK 36 SRBOC诱饵系统",
+        "predicate": "升级为",
+        "object": "MK 53 DLS"
+      },
+      {
+        "subject": "MK 53 DLS",
+        "predicate": "发射",
+        "object": "Nulka诱饵弹"
+      }
+    ]
+  },
+  "error_msg": ""
+}

@@ -1,0 +1,131 @@
+{
+  "dealStatus": 1,
+  "task_id": "c9ce96ab-45b5-4c43-97f6-baafa26bd73f",
+  "text_id": "Hattfjelldal_Airport",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "哈特菲耶尔达尔机场",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "0c95bfbd72fa7485f47813f82fb9fa2c",
+            "Name": "哈特菲耶尔达尔机场",
+            "acquire_time": "",
+            "icao": "",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "",
+            "apttype_name": "",
+            "country_code": "",
+            "country_name": "",
+            "state": "",
+            "city": "",
+            "full_name": "",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "",
+            "taf_elevation_m": "210.3",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "airport_use": "",
+            "runways_count": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "哈特菲耶尔达尔机场",
+              "位置": "挪威诺德兰省哈特菲耶尔达尔市",
+              "跑道编号": "09/27",
+              "长度/米": "930",
+              "材质": "混凝土",
+              "历史背景": "该机场最初建于1933年,作为简易的降落场使用。第二次世界大战期间,德国空军将其升级为一条长930米的混凝土跑道,并将其用作战略空军基地(主要用于飞机在中途停留)。德国人修建的这条混凝土跑道至今仍在使用,由哈特菲耶尔达尔航空俱乐部负责运营。",
+              "备注": "该机场是挪威现存唯一一座未经过大规模改造的二战时期修建的机场所有其他机场要么已被拆除,要么已进行了现代化改造。",
+              "地理位置": "挪威境内",
+              "数据来源": "military_supply_depot_251217/Hattfjelldal_Airport"
+            }
+          }
+        ]
+      },
+      {
+        "name": "泰勒克拉夫特Auster Mark 5型飞机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "30af16c9ffb0dea994a5556ab331ab26",
+            "Name": "泰勒克拉夫特Auster Mark 5型飞机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "泰勒克拉夫特Auster Mark 5型飞机",
+              "数据来源": "military_supply_depot_251217/Hattfjelldal_Airport"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Arbor公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "0a897e650d0991c9853c8ba72bd133a9",
+            "Name": "Arbor公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "刨花板制造",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "Arbor公司",
+              "地理位置": "机场附近",
+              "数据来源": "military_supply_depot_251217/Hattfjelldal_Airport"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "哈特菲耶尔达尔机场",
+        "predicate": "位于",
+        "object": "挪威诺德兰省哈特菲耶尔达尔市"
+      },
+      {
+        "subject": "哈特菲耶尔达尔机场",
+        "predicate": "运营者",
+        "object": "哈特菲耶尔达尔航空俱乐部"
+      },
+      {
+        "subject": "哈特菲耶尔达尔航空俱乐部",
+        "predicate": "拥有",
+        "object": "泰勒克拉夫特Auster Mark 5型飞机"
+      },
+      {
+        "subject": "Arbor公司",
+        "predicate": "位于",
+        "object": "哈特菲耶尔达尔机场"
+      }
+    ]
+  }
+}

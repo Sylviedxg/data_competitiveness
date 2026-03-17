@@ -1,0 +1,139 @@
+{
+  "dealStatus": 1,
+  "task_id": "aba80b96-ead2-43c0-acca-dc8c76efad9c",
+  "text_id": "Sky_Shadow_radar_jammer_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Sky Shadow",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "6991105e57c400c84099b5e00085aa0d",
+            "Name": "Sky Shadow",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "GECMarconi Defence Systems",
+            "length": "3米",
+            "weight": "200公斤",
+            "image_url": "",
+            "ExtendInfo": {
+              "类别": "雷达干扰系统",
+              "研发时间": "1972年",
+              "生产时间": "1979年",
+              "停产时间": "1996年",
+              "工作频段": "NATO的G波段至J波段",
+              "设计目的": "干扰采用主动雷达制导方式的空对空导弹、地对空导弹以及雷达控制的防空火炮",
+              "使用情况": "专为英国皇家空军的Panavia Tornado战斗机(GR1和GR4型号)设计并配备在机上",
+              "采购数量": "约225套",
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/Sky_Shadow_radar_jammer_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "GECMarconi Defence Systems",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e138d0952521da0d269b9c079d822ef3",
+            "Name": "GECMarconi Defence Systems",
+            "Country": "英国",
+            "FoundedYear": "",
+            "BusinessScope": "电子战系统研发",
+            "KeyProducts": "Sky Shadow雷达干扰系统",
+            "MajorCustomers": "英国皇家空军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/Sky_Shadow_radar_jammer_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Panavia Tornado",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "6283002420f15be7e23404f2c058b1cd",
+            "Name": "Panavia Tornado",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "Tornado",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "GR1和GR4型号",
+              "所属国家": "英国",
+              "所属部队": "英国皇家空军",
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/Sky_Shadow_radar_jammer_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Hawker Siddeley Harrier",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "1834808f29a04f91236338c95be72ac1",
+            "Name": "Hawker Siddeley Harrier",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "Hawker Siddeley Harrier",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "英国",
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/Sky_Shadow_radar_jammer_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Sky Shadow",
+        "predicate": "使用",
+        "object": "Panavia Tornado"
+      },
+      {
+        "subject": "Sky Shadow",
+        "predicate": "制造",
+        "object": "GECMarconi Defence Systems"
+      },
+      {
+        "subject": "Sky Shadow",
+        "predicate": "驻扎",
+        "object": "Hawker Siddeley Harrier"
+      }
+    ]
+  }
+}

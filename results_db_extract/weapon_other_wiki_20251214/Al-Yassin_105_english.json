@@ -1,0 +1,104 @@
+{
+  "dealStatus": 1,
+  "task_id": "3b09f09c-0864-4ed6-82cd-bb82af76d4da",
+  "text_id": "Al-Yassin_105_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AlYassin 105",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "49fdbb3ce70eb7409c129a3fa36fe0dd",
+            "Name": "AlYassin 105",
+            "c_name": "",
+            "e_name": "",
+            "category": "反坦克火箭榴弹",
+            "origin_country": "巴勒斯坦",
+            "manufacturer": "",
+            "length": "95厘米",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "质量": "4.5公斤",
+              "弹药口径": "64毫米(含火箭发动机部分)",
+              "爆炸装药重量": "105毫米",
+              "出口初速": "约300米/秒",
+              "实际射程": "500米",
+              "瞄准装置": "采用机械瞄准镜或望远镜式瞄准镜",
+              "主要使用者": "哈马斯(Hamas)的卡萨姆旅(Qassam Brigades)以及巴勒斯坦伊斯兰圣战组织(Palestinian Islamic Jihad)的Al-Quds部队",
+              "研发时间": "2023年",
+              "生产方": "哈马斯旗下的卡萨姆旅",
+              "服役时间": "2023年10月29日",
+              "命名由来": "该武器以哈马斯的精神领袖艾哈迈德亚辛(Ahmed Yassin)的名字命名",
+              "数据来源": "weapon_other_wiki_20251214/Al-Yassin_105_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "卡萨姆旅",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "b54f5752e363241d7e80fa53f04c03c4",
+            "Name": "卡萨姆旅",
+            "ServiceBranch": "哈马斯",
+            "Country": "巴勒斯坦",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Al-Yassin_105_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Al-Quds部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "99ffedee2713dfdfd14680c752180066",
+            "Name": "Al-Quds部队",
+            "ServiceBranch": "巴勒斯坦伊斯兰圣战组织",
+            "Country": "巴勒斯坦",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Al-Yassin_105_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AlYassin 105",
+        "predicate": "使用",
+        "object": "哈马斯"
+      },
+      {
+        "subject": "AlYassin 105",
+        "predicate": "使用",
+        "object": "巴勒斯坦伊斯兰圣战组织"
+      },
+      {
+        "subject": "卡萨姆旅",
+        "predicate": "制造",
+        "object": "AlYassin 105"
+      },
+      {
+        "subject": "哈马斯",
+        "predicate": "隶属",
+        "object": "卡萨姆旅"
+      },
+      {
+        "subject": "巴勒斯坦伊斯兰圣战组织",
+        "predicate": "隶属",
+        "object": "Al-Quds部队"
+      }
+    ]
+  },
+  "error_msg": ""
+}

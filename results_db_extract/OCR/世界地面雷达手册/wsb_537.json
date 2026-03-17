@@ -1,0 +1,80 @@
+{
+  "dealStatus": 1,
+  "task_id": "0743cd94-b284-4661-a39a-9bf0c148c9da",
+  "text_id": "未识别型号_537",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "英国普莱赛雷达公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "c3634321f8bb4fbefd617ab2eb462c1b",
+            "Name": "英国普莱赛雷达公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "研制雷达",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "英国普莱赛雷达公司",
+              "数据来源": "世界地面雷达手册/wsb_537"
+            }
+          }
+        ]
+      },
+      {
+        "name": "空中交通管制雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "e23c06c41f8bc257e2fa2ef1f479171b",
+            "Name": "空中交通管制雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "45公里",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "1%",
+            "AzimuthAccuracy": "±0.5°",
+            "PeakPower": "20千瓦",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "重复频率": "1000赫",
+              "天线型式": "抛物面反射器",
+              "波束宽度": "水平 0.6°, 垂直 2.5°",
+              "天线转速": "20~24转/分",
+              "工作频率": "9300~9500兆赫",
+              "分辨力": "方位 0.6°",
+              "数据来源": "世界地面雷达手册/wsb_537"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "空中交通管制雷达",
+        "predicate": "制造",
+        "object": "英国普莱赛雷达公司"
+      }
+    ]
+  }
+}

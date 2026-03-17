@@ -1,0 +1,127 @@
+{
+  "dealStatus": 1,
+  "task_id": "9d839d5c-7332-49ff-ad94-c2d8c66294d7",
+  "text_id": "ACAR_Ground_Surveillance_Radar",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ACAR地面监视雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "ccb3e525c9b0a1c538f0661a3bea0811",
+            "Name": "ACAR地面监视雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "ASELSAN公司",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "用途": "地面监视及火炮火力调整",
+              "功能": "探测跟踪和识别移动目标",
+              "反馈功能": "提供关于炮弹命中目标的精确反馈",
+              "部署方式": "既可以作为独立系统使用,也可以集成到车辆高架桅杆或塔架上",
+              "数据来源": "radar_wikipedia_20251210/ACAR_Ground_Surveillance_Radar"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ASELSAN公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "f072463dbe9abafea7c4f222102b00ee",
+            "Name": "ASELSAN公司",
+            "Country": "土耳其",
+            "FoundedYear": "",
+            "BusinessScope": "为土耳其武装部队生产电子系统",
+            "KeyProducts": "ACAR地面监视雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radar_wikipedia_20251210/ACAR_Ground_Surveillance_Radar"
+            }
+          }
+        ]
+      },
+      {
+        "name": "乌拉圭军方",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "75623b3bb67d0ab0df88832502860f2b",
+            "Name": "乌拉圭军方",
+            "ServiceBranch": "",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "乌拉圭",
+              "数据来源": "radar_wikipedia_20251210/ACAR_Ground_Surveillance_Radar"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Otokar Cobra装甲车",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "cc2983c8e519a3d2db8afae0286302df",
+            "Name": "Otokar Cobra装甲车",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "部署设备": "ACAR雷达",
+              "数据来源": "radar_wikipedia_20251210/ACAR_Ground_Surveillance_Radar"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ACAR地面监视雷达",
+        "predicate": "制造",
+        "object": "ASELSAN公司"
+      },
+      {
+        "subject": "ACAR地面监视雷达",
+        "predicate": "驻扎",
+        "object": "乌拉圭军方"
+      },
+      {
+        "subject": "ACAR地面监视雷达",
+        "predicate": "集成",
+        "object": "Otokar Cobra装甲车"
+      }
+    ]
+  },
+  "error_msg": ""
+}

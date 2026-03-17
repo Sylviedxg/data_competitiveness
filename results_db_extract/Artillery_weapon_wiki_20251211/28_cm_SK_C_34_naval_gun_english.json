@@ -1,0 +1,157 @@
+{
+  "dealStatus": 1,
+  "task_id": "75c21082-4ecc-4c3e-a4b8-6bb401a0f100",
+  "text_id": "28_cm_SK_C_34_naval_gun_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "28厘米SK C34型海军炮",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "749e6b2586439937bc1f9fb03a8e7b14",
+            "Name": "28厘米SK C34型海军炮",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "德国",
+            "manufacturer": "",
+            "length": "15.4米",
+            "weight": "53,250千克",
+            "image_url": "",
+            "ExtendInfo": {
+              "口径": "283毫米",
+              "最大射程": "40,930米",
+              "枪口初速": "890米/秒",
+              "装填速度": "约每17秒可发射一次",
+              "弹道性能": "能够在标准战斗距离内有效打击法国敦刻尔克级战列舰的装甲",
+              "部署情况": "1942年至1943年间被重新部署用于挪威菲尔要塞的海岸防御任务",
+              "弹药信息": "SK C28与SK C34型火炮使用的炮弹类型包括穿甲弹、半穿甲弹、点燃弹",
+              "射程": "0米至40,930米",
+              "射角范围": "0至40",
+              "弹丸速度": "890米/秒",
+              "备注": "SK C34型火炮是德国在20世纪30年代设计的283毫米口径海军炮,主要用于重型战列舰及巡洋舰的武装配置",
+              "数据来源": "Artillery_weapon_wiki_20251211/28_cm_SK_C_34_naval_gun_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "菲尔要塞",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "a081c21ed2370742dac189f501bd3fa4",
+            "Name": "菲尔要塞",
+            "Location": "挪威菲尔要塞",
+            "Description": "1942年至1943年间,部分28厘米SK C34型火炮被重新部署用于此处的海岸防御任务",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Artillery_weapon_wiki_20251211/28_cm_SK_C_34_naval_gun_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "格奈森瑙号",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "9959b66950867b7d95ae70fe1b877dd6",
+            "Name": "格奈森瑙号",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "部署情况": "1942年至1943年间,其火炮被拆除并更换为38厘米SK C34型火炮",
+              "数据来源": "Artillery_weapon_wiki_20251211/28_cm_SK_C_34_naval_gun_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "奥斯特特要塞",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "4951af5f1c20f7fe32dded2d992a733a",
+            "Name": "奥斯特特要塞",
+            "Location": "挪威兰德兰的奥斯特特要塞",
+            "Description": "格奈森瑙设计的沙皇式炮塔依然保存完好,该炮塔配备了三门火炮",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Artillery_weapon_wiki_20251211/28_cm_SK_C_34_naval_gun_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "安东炮塔",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "2f0ba9b1cab99bf4343aeb535e507cca",
+            "Name": "安东炮塔",
+            "Location": "荷兰胡克角地区的旧要塞遗址",
+            "Description": "部分火炮部件保存于此",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Artillery_weapon_wiki_20251211/28_cm_SK_C_34_naval_gun_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "28厘米SK C34型海军炮",
+        "predicate": "驻扎",
+        "object": "菲尔要塞"
+      },
+      {
+        "subject": "格奈森瑙号",
+        "predicate": "更换",
+        "object": "38厘米SK C34型火炮"
+      },
+      {
+        "subject": "28厘米SK C34型海军炮",
+        "predicate": "保存",
+        "object": "奥斯特特要塞"
+      },
+      {
+        "subject": "28厘米SK C34型海军炮",
+        "predicate": "保存",
+        "object": "安东炮塔"
+      }
+    ]
+  }
+}

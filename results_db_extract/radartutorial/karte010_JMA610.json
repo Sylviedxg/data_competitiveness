@@ -1,0 +1,99 @@
+{
+  "dealStatus": 1,
+  "task_id": "777b42a6-d065-45b6-9f0e-1284e010985d",
+  "text_id": "karte010_JMA610",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "JMA610 雷达设备",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "dcf03f9ec96548c8273c94fd2390d6b3",
+            "Name": "JMA610 雷达设备",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "logosalphatron.print.png",
+            "ExtendInfo": {
+              "频率": "941030 MHz(X波段)",
+              "脉冲重复时间(PRT)": "-",
+              "脉冲重复频率(PRF)": "4 kHz2 kHz1 kHz",
+              "脉冲宽度(PW)": "-",
+              "数据来源": "radartutorial/karte010_JMA610"
+            }
+          }
+        ]
+      },
+      {
+        "name": "维也纳水上警察局",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "4e466bed1af9479d9958022f5f39afc8",
+            "Name": "维也纳水上警察局",
+            "ServiceBranch": "警察",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte010_JMA610"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Alphatron Marine B.V.",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "0c3e439b11680606ddd41aa265070bbf",
+            "Name": "Alphatron Marine B.V.",
+            "Country": "荷兰",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "鹿特丹",
+              "数据来源": "radartutorial/karte010_JMA610"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "JMA610 雷达设备",
+        "predicate": "使用",
+        "object": "维也纳水上警察局"
+      },
+      {
+        "subject": "JMA610 雷达设备",
+        "predicate": "制造",
+        "object": "Alphatron Marine B.V."
+      }
+    ]
+  }
+}

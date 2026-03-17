@@ -1,0 +1,129 @@
+{
+  "dealStatus": 1,
+  "task_id": "805c2b49-6891-45d5-8486-c9dc554a799c",
+  "text_id": "CFAV_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Tillicum",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "036d389074c1d6edd70bfe069cce58ba",
+            "Name": "Tillicum",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "21.03米",
+            "width": "7.28米",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "识别编号": "YTM 555",
+              "排水量": "140吨",
+              "动力系统": "2台8V149型Detroit柴油发动机(每台输出635马力)",
+              "推进方式": "采用Kort喷嘴进行推进控制",
+              "母港": "CFB Esquimalt",
+              "备注": "Tillicum(识别编号YTM 555)是一艘隶属于Kings Harbour Master的港口拖轮,目前驻扎在温哥华岛的CFB Esquimalt基地。Kings Harbour Master还运营着另外十艘拖轮,其中包括五艘45吨级的Villeclass拖轮五艘250吨级的Glenclass拖轮以及两艘140吨级的Fireclass消防船。Villeclass级别的拖轮通过旋转其Kort喷嘴来实现转向;而Tillicum则使用传统的舵来控制方向",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/CFAV_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Kings Harbour Master",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "1a0fb87f1e969752658db2d2656d2e9a",
+            "Name": "Kings Harbour Master",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "Kings Harbour Master还运营着另外十艘拖轮,其中包括五艘45吨级的Villeclass拖轮五艘250吨级的Glenclass拖轮以及两艘140吨级的Fireclass消防船",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/CFAV_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "CFB Esquimalt",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "2a3ff16bf7fdf40bb8713e47c921fe60",
+            "Name": "CFB Esquimalt",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "温哥华岛",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/CFAV_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Tillicum",
+        "predicate": "隶属",
+        "object": "Kings Harbour Master"
+      },
+      {
+        "subject": "Tillicum",
+        "predicate": "驻扎",
+        "object": "CFB Esquimalt"
+      },
+      {
+        "subject": "Kings Harbour Master",
+        "predicate": "运营",
+        "object": "Tillicum"
+      }
+    ]
+  },
+  "error_msg": ""
+}

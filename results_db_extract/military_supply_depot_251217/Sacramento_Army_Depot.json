@@ -1,0 +1,63 @@
+{
+  "dealStatus": 1,
+  "task_id": "9263706c-08f3-42b2-86a8-e0f44f8af6ab",
+  "text_id": "Sacramento_Army_Depot",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "联合军火司令部",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "66d7e2fc40f25ca773da2b566300d0dd",
+            "Name": "联合军火司令部",
+            "ServiceBranch": "美国",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "运营时间": "1941年-1995年3月3日",
+              "数据来源": "military_supply_depot_251217/Sacramento_Army_Depot"
+            }
+          }
+        ]
+      },
+      {
+        "name": "萨克拉门托陆军仓库",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "5faae4ead22ad5873254f4ae7016a26c",
+            "Name": "萨克拉门托陆军仓库",
+            "Location": "位于当前城市范围内,距离市中心东南方向7英里(11公里),隶属于萨克拉门托县(Sacramento County)",
+            "Description": "占地485英亩(1.96平方公里)的军事设施",
+            "FacilityType": "军事后勤设施",
+            "image_url": "",
+            "ExtendInfo": {
+              "成立时间": "1941年",
+              "关闭日期": "1995年3月3日",
+              "列入清单时间": "1987年7月22日",
+              "清单名称": "美国国家优先处理清单(National Priorities List)",
+              "场地分类": "超级基金受污染场地",
+              "数据来源": "military_supply_depot_251217/Sacramento_Army_Depot"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "萨克拉门托陆军仓库",
+        "predicate": "隶属",
+        "object": "萨克拉门托县"
+      },
+      {
+        "subject": "萨克拉门托陆军仓库",
+        "predicate": "位于",
+        "object": "萨克拉门托市"
+      }
+    ]
+  }
+}

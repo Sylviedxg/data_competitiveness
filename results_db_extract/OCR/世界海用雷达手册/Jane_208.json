@@ -1,0 +1,121 @@
+{
+  "dealStatus": 1,
+  "task_id": "cde53928-5696-4ff1-b1f0-8dd1788dd77f",
+  "text_id": "Jane_208",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Bridgemaster",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "aee781135afa0cde8803aa40d64be693",
+            "Name": "Bridgemaster",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "对海搜索",
+              "频段": "I",
+              "研制厂商": "Northrop Grumman",
+              "数据来源": "世界海用雷达手册/Jane_208"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Northrop Grumman",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "49acf2b2e8e9b52feeee4046c2843a75",
+            "Name": "Northrop Grumman",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "研制雷达系统",
+            "KeyProducts": "Bridgemaster",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "世界海用雷达手册/Jane_208"
+            }
+          }
+        ]
+      },
+      {
+        "name": "新西兰 MOA 级巡逻艇/教练船",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "1779d36bab010c072bcaf8965cd37d0a",
+            "Name": "新西兰 MOA 级巡逻艇/教练船",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "装备": "Bridgemaster",
+              "数据来源": "世界海用雷达手册/Jane_208"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Northrop Grumman",
+        "predicate": "制造",
+        "object": "Bridgemaster"
+      },
+      {
+        "subject": "Bridgemaster",
+        "predicate": "使用",
+        "object": "新西兰 MOA 级巡逻艇/教练船"
+      }
+    ]
+  }
+}

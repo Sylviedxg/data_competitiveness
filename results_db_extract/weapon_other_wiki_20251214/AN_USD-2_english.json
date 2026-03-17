@@ -1,0 +1,141 @@
+{
+  "dealStatus": 1,
+  "task_id": "9f508844-b508-4222-bc91-4d3f3b2aefef",
+  "text_id": "AN_USD-2_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "SD-2 Overseer",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "54255b2a164600d15168836c0c599156",
+            "Name": "SD-2 Overseer",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "美国",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类别中文名称": "侦察无人机",
+              "制造商": "Aerojet General",
+              "主要用户": "美国陆军",
+              "生产数量": "35架",
+              "服役历史": "首次飞行约于1959年;退役时间:20世纪60年代末",
+              "设计与发展": "SD-2无人机由Aerojet General公司与Rheem Manufacturing Company联合开发,主要用于美国陆军的侦察任务。该无人机采用固体火箭助推器进行发射,起飞后由活塞发动机提供推进动力;完成任务后通过降落伞回收。其导航系统类似于后来的差分GPS技术,允许无人机按照预先设定的航线飞行。",
+              "长度": "16英尺1英寸(4.9米)",
+              "翼展": "13英尺4英寸(4.06米)",
+              "高度": "3英尺7英寸(1.09米)",
+              "翼面积": "27.8平方英尺(2.58平方米)",
+              "最大起飞重量": "1,124磅(510公斤)(不含助推器);1,334磅(605公斤)(含助推器)",
+              "动力装置": "1台Lycoming LIO-360-B1B活塞发动机(225马力/168千瓦)",
+              "最大速度": "345英里/小时(556公里/小时)",
+              "作战范围": "115英里(185公里)",
+              "续航时间": "45分钟",
+              "升限": "20,000英尺(6,100米)",
+              "服役情况": "尽管共生产了35架SD-2无人机,但由于其导航系统的性能不佳,该项目于1966年被终止,所有该型无人机均未实际投入作战使用。1963年,SD-2被重新命名为MQM-58A。",
+              "参考资料": "Janes All The Worlds Aircraft 19651966",
+              "数据来源": "weapon_other_wiki_20251214/AN_USD-2_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Aerojet General",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "7a88220adda4669eb21025e57ab1055d",
+            "Name": "Aerojet General",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "无人机制造",
+            "KeyProducts": "SD-2 Overseer",
+            "MajorCustomers": "美国陆军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/AN_USD-2_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Rheem Manufacturing Company",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "615a6280890f89bc6cb8eaa180754eda",
+            "Name": "Rheem Manufacturing Company",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "无人机联合开发",
+            "KeyProducts": "SD-2 Overseer",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/AN_USD-2_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "dc7356cc5f115d3206bb14634c6ba3fa",
+            "Name": "美国陆军",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/AN_USD-2_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "SD-2 Overseer",
+        "predicate": "制造",
+        "object": "Aerojet General"
+      },
+      {
+        "subject": "SD-2 Overseer",
+        "predicate": "协同",
+        "object": "Rheem Manufacturing Company"
+      },
+      {
+        "subject": "SD-2 Overseer",
+        "predicate": "使用",
+        "object": "美国陆军"
+      },
+      {
+        "subject": "Aerojet General",
+        "predicate": "制造",
+        "object": "SD-2 Overseer"
+      },
+      {
+        "subject": "Rheem Manufacturing Company",
+        "predicate": "协同",
+        "object": "SD-2 Overseer"
+      }
+    ]
+  },
+  "error_msg": ""
+}

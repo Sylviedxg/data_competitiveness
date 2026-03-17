@@ -1,0 +1,156 @@
+{
+  "dealStatus": 1,
+  "task_id": "53b5a0fe-6809-4bda-bed8-f6c0d6fb8c27",
+  "text_id": "Hansa-Brandenburg_W.32_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Hansa-Brandenburg W.27",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "0b5b5dcc6068d971f408538604cbc4b5",
+            "Name": "Hansa-Brandenburg W.27",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "Hansa-Brandenburg W.27",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "德国",
+              "动力装置": "Benz Bz.IIIb发动机",
+              "发动机功率": "195马力",
+              "发动机类型": "水冷式V型八缸发动机",
+              "螺旋桨类型": "双叶片螺旋桨",
+              "冷却系统位置": "机身上方，垂直安装",
+              "数据来源": "weapon_other_wiki_20251214/Hansa-Brandenburg_W.32_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Hansa-Brandenburg W.32",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "ce97ed28cdba66ad7953d3e7c70fcb16",
+            "Name": "Hansa-Brandenburg W.32",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "Hansa-Brandenburg W.32",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "德国",
+              "动力装置": "Mercedes D.III发动机",
+              "数据来源": "weapon_other_wiki_20251214/Hansa-Brandenburg_W.32_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "汉莎-勃兰登堡(Hansa-Brandenburg)飞机公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "61f66fe8b8d8f9e043c3253b2d211c62",
+            "Name": "汉莎-勃兰登堡(Hansa-Brandenburg)飞机公司",
+            "Country": "德国",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "Hansa-Brandenburg W.27、W.32",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Hansa-Brandenburg_W.32_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国帝国海军(Kaiserliche Marine)",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "f52c6e3424e0fcb684c9c0719778924a",
+            "Name": "德国帝国海军(Kaiserliche Marine)",
+            "ServiceBranch": "海军",
+            "Country": "德国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Hansa-Brandenburg_W.32_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "海军航空部队(Marine-Fliegerabteilung)",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "7e79c1b86424603642b43bb2d1f6b0c2",
+            "Name": "海军航空部队(Marine-Fliegerabteilung)",
+            "ServiceBranch": "海军航空",
+            "Country": "德国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Hansa-Brandenburg_W.32_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "汉莎-勃兰登堡(Hansa-Brandenburg)飞机公司",
+        "predicate": "制造",
+        "object": "Hansa-Brandenburg W.27"
+      },
+      {
+        "subject": "汉莎-勃兰登堡(Hansa-Brandenburg)飞机公司",
+        "predicate": "制造",
+        "object": "Hansa-Brandenburg W.32"
+      },
+      {
+        "subject": "德国帝国海军(Kaiserliche Marine)",
+        "predicate": "使用",
+        "object": "Hansa-Brandenburg W.27"
+      },
+      {
+        "subject": "德国帝国海军(Kaiserliche Marine)",
+        "predicate": "使用",
+        "object": "Hansa-Brandenburg W.32"
+      },
+      {
+        "subject": "海军航空部队(Marine-Fliegerabteilung)",
+        "predicate": "隶属",
+        "object": "德国帝国海军(Kaiserliche Marine)"
+      }
+    ]
+  }
+}

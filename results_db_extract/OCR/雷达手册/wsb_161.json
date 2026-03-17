@@ -1,0 +1,77 @@
+{
+  "dealStatus": 1,
+  "task_id": "1057146d-d9aa-46c1-a564-c6c099d58134",
+  "text_id": "未识别型号_161",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ISAR",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "5d4c7adc08f3076ce66dce4be4f60a22",
+            "Name": "ISAR",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "作用": "在距离和横向距离(多普勒)域上重建运动目标(如船舶、飞机)高分辨率二维 EM 强度图像",
+              "数据来源": "雷达手册/wsb_161"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ECCM",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "6741ba7e8dd6b877d45fe90795bb662c",
+            "Name": "ECCM",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "作用": "对抗 ISAR 干扰信号",
+              "数据来源": "雷达手册/wsb_161"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ISAR",
+        "predicate": "对抗",
+        "object": "ECCM"
+      }
+    ]
+  }
+}

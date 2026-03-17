@@ -1,0 +1,168 @@
+{
+  "dealStatus": 1,
+  "task_id": "c18ed200-edbf-404b-b5c5-263163d21b0b",
+  "text_id": "Euler_D.I_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Euler D.I",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "bd39102375c3f38afbb6390cc22e48e2",
+            "Name": "Euler D.I",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "战斗机",
+              "制造商": "EulerWerke(德国航空航天制造商)",
+              "设计师": "奥古斯特欧拉(August Euler)",
+              "主要使用者": "德国空军(Luftstreitkrfte)",
+              "生产数量": "约75架",
+              "首次亮相": "1917年",
+              "首飞": "1916年秋季",
+              "退役": "1920年",
+              "衍生型号": "Euler D.II",
+              "长度": "8.1米(26英尺7英寸)",
+              "翼展": "13米(42英尺8英寸)",
+              "高度": "2.66米(8英尺9英寸)",
+              "翼面积": "13平方米(140平方英尺)",
+              "空重": "380千克(838磅)",
+              "总重": "600千克(1,323磅)",
+              "动力系统": "1台Oberursel U.0型7缸风冷活塞发动机(功率60千瓦/80马力)",
+              "螺旋桨": "双叶木质固定螺距螺旋桨",
+              "最大速度": "140公里/小时(87英里/小时)",
+              "升空时间": "12.5分钟(升至2,000米高度)",
+              "武器": "1挺安装在发动机上的7.92毫米机枪",
+              "数据来源": "aircraft_weapon_wiki_20251212/Euler_D.I_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "4d2ca93534a140d800db715ad0f14e04",
+            "Name": "德国空军",
+            "ServiceBranch": "空军",
+            "Country": "德国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Euler_D.I_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "EulerWerke",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "d974f7f68eba9ccc88ccbcdf3feda27f",
+            "Name": "EulerWerke",
+            "Country": "德国",
+            "FoundedYear": "",
+            "BusinessScope": "航空航天制造",
+            "KeyProducts": "Euler D.I战斗机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Euler_D.I_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "奥古斯特欧拉",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "8e0510e4c519b0bffa883884469c931e",
+            "Name": "奥古斯特欧拉",
+            "FullName": "奥古斯特欧拉",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "德国战斗机设计师",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Euler_D.I_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Nieuport 11",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "9e9777b253e52cba5691cb3643bffb9e",
+            "Name": "Nieuport 11",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "国家": "法国",
+              "数据来源": "aircraft_weapon_wiki_20251212/Euler_D.I_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Euler D.I",
+        "predicate": "制造",
+        "object": "EulerWerke"
+      },
+      {
+        "subject": "Euler D.I",
+        "predicate": "使用",
+        "object": "德国空军"
+      },
+      {
+        "subject": "Euler D.I",
+        "predicate": "基于",
+        "object": "Nieuport 11"
+      }
+    ]
+  }
+}

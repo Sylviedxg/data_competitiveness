@@ -1,0 +1,161 @@
+{
+  "dealStatus": 1,
+  "task_id": "f96065ee-2e35-45b5-8383-efbbe540cccb",
+  "text_id": "Dassault_Mystère_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "MD.452 Mystre",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "48b5771041a0ff4ce8e43e8cd7841fb8",
+            "Name": "MD.452 Mystre",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "法国",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类别中文名称": "战斗轰炸机",
+              "制造商": "达索航空(Dassault Aviation)",
+              "主要用户": "法国空军(French Air Force)",
+              "生产数量": "171架",
+              "制造时间": "1951-1957年",
+              "首飞日期": "1951年2月23日",
+              "退役时间": "1963年",
+              "后续型号": "达索Mystre IV(Dassault Mystre IV)",
+              "发动机": "罗尔斯罗伊斯Tay 250离心式涡轮喷气发动机(推力28.0 kN/6,300 lbf),该发动机由Hispano-Suiza公司根据罗尔斯罗伊斯Nene发动机授权生产",
+              "武器配置": "配备4门20毫米DEFA机关炮",
+              "退役原因": "随着航空技术的快速发展,MD.452 Mystre逐渐被更先进的机型取代,最终仅用于高级训练任务",
+              "备注": "以色列曾考虑购买24架该机型,但最终改购了达索Mystre IV;该机型从未参与过实战",
+              "数据来源": "weapon_other_wiki_20251214/Dassault_Mystère_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "达索Mystre IV",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "71ab7df790a5291d2ec73120d6b9d5a8",
+            "Name": "达索Mystre IV",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类别中文名称": "战斗轰炸机",
+              "制造商": "达索航空(Dassault Aviation)",
+              "数据来源": "weapon_other_wiki_20251214/Dassault_Mystère_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "法国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "b9369903e9778f1fa52a02ede29260e5",
+            "Name": "法国空军",
+            "ServiceBranch": "空军",
+            "Country": "法国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Dassault_Mystère_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "达索航空",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "05d2c5888f0c561b3b6947df616ba2c8",
+            "Name": "达索航空",
+            "Country": "法国",
+            "FoundedYear": "",
+            "BusinessScope": "航空器制造",
+            "KeyProducts": "MD.452 Mystre,达索Mystre IV",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Dassault_Mystère_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Hispano-Suiza公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "81b3ea216bbab913977cd3d8cb0eef96",
+            "Name": "Hispano-Suiza公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "航空发动机生产",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Dassault_Mystère_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "MD.452 Mystre",
+        "predicate": "制造",
+        "object": "达索航空"
+      },
+      {
+        "subject": "MD.452 Mystre",
+        "predicate": "使用",
+        "object": "法国空军"
+      },
+      {
+        "subject": "达索Mystre IV",
+        "predicate": "后续型号",
+        "object": "MD.452 Mystre"
+      },
+      {
+        "subject": "Hispano-Suiza公司",
+        "predicate": "制造",
+        "object": "罗尔斯罗伊斯Tay 250离心式涡轮喷气发动机"
+      }
+    ]
+  },
+  "error_msg": ""
+}

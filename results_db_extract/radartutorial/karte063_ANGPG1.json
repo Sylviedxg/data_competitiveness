@@ -1,0 +1,108 @@
+{
+  "dealStatus": 1,
+  "task_id": "fda3861d-929b-4354-b0e2-a799c40e949b",
+  "text_id": "karte063_ANGPG1",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANGPG1",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "e8b5e0a2fc99991824c065d60ff7e6d6",
+            "Name": "ANGPG1",
+            "Model": "ANGPG1",
+            "Alias": "",
+            "Category": "火控雷达",
+            "Role": "",
+            "Manufacturer": "斯佩里公司",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "8.496 GHz(X波段)",
+            "Range": "22 km",
+            "Altitude": "",
+            "Diameter": "32英寸(81厘米)",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "40 kW",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "T83E1型75毫米火炮",
+            "Time": "",
+            "Status": "",
+            "image_url": "picimg11706301s.jpg",
+            "ExtendInfo": {
+              "探测距离": "22 km",
+              "精度": "3 m;0.03 m",
+              "天线旋转速度": "60 转/分钟(60 r.p.m.)",
+              "描述": "ANGPG1是一款用于T83E1型75毫米火炮的火控雷达,工作在X波段。其抛物面反射器的直径为32英寸(81厘米)。射频信号通过波导传输,并由Cutler公司提供的馈电系统进行分配。",
+              "数据来源": "radartutorial/karte063_ANGPG1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "斯佩里公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "5ce8b2c49c162551b1c296fc34d08532",
+            "Name": "斯佩里公司",
+            "Country": "",
+            "FoundedYear": "19101986",
+            "BusinessScope": "雷达系统制造",
+            "KeyProducts": "ANGPG1雷达系统",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "斯佩里公司",
+              "数据来源": "radartutorial/karte063_ANGPG1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Cutler公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "f3c77c596ae69c6d25af416373094f79",
+            "Name": "Cutler公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "馈电系统制造",
+            "KeyProducts": "ANGPG1雷达系统馈电系统",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Cutler公司",
+              "数据来源": "radartutorial/karte063_ANGPG1"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANGPG1",
+        "predicate": "制造",
+        "object": "斯佩里公司"
+      },
+      {
+        "subject": "ANGPG1",
+        "predicate": "使用",
+        "object": "T83E1型75毫米火炮"
+      },
+      {
+        "subject": "ANGPG1",
+        "predicate": "使用",
+        "object": "Cutler公司"
+      }
+    ]
+  }
+}

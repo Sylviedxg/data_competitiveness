@@ -1,0 +1,129 @@
+{
+  "dealStatus": 1,
+  "task_id": "252fc33a-12a0-414c-bc56-2821284cffe2",
+  "text_id": "Renault_Sherpa_5_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "雷诺Sherpa 5",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "e11e1ee765e3e366ae5a7c5d936d7b27",
+            "Name": "雷诺Sherpa 5",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "雷诺卡车公司(Renault Trucks)",
+            "length": "7.32米",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "战术军用卡车",
+              "产地": "法国",
+              "服役历史": "自2000年代起投入使用",
+              "使用者": "法国陆军",
+              "生产时间": "2004年至今",
+              "质量": "14.2吨",
+              "宽度": "2.5米",
+              "高度": "3米",
+              "乘员人数": "2人(另有15名额外人员可乘坐)",
+              "发动机": "雷诺6缸柴油发动机,功率为240马力",
+              "续航里程": "850公里",
+              "最高时速": "88公里/小时",
+              "特点与用途": "采用全轮驱动系统(共有44种或66种不同的配置方案),能够承载高达7吨的货物。主要用于军事运输任务,例如作为自行榴弹炮CAESAR的底盘基础",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Renault_Sherpa_5_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "雷诺卡车公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "8d93e34486450abfec7def6d1fa2ec53",
+            "Name": "雷诺卡车公司",
+            "Country": "法国",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "雷诺卡车公司(Renault Trucks)",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Renault_Sherpa_5_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Arquus",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "9e784cfe7e574e0bec803b476d5d732b",
+            "Name": "Arquus",
+            "Country": "法国",
+            "FoundedYear": "2018年",
+            "BusinessScope": "军用车辆制造",
+            "KeyProducts": "雷诺Sherpa 5",
+            "MajorCustomers": "法国陆军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Renault_Sherpa_5_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "自行榴弹炮CAESAR",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "3d09c2d04530666eaa3584fa5a396089",
+            "Name": "自行榴弹炮CAESAR",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "底盘基础": "雷诺Sherpa 5",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Renault_Sherpa_5_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "雷诺Sherpa 5",
+        "predicate": "制造",
+        "object": "雷诺卡车公司"
+      },
+      {
+        "subject": "雷诺卡车公司",
+        "predicate": "更名",
+        "object": "Arquus"
+      },
+      {
+        "subject": "雷诺Sherpa 5",
+        "predicate": "驻扎",
+        "object": "法国陆军"
+      },
+      {
+        "subject": "雷诺Sherpa 5",
+        "predicate": "作为底盘基础",
+        "object": "自行榴弹炮CAESAR"
+      }
+    ]
+  }
+}

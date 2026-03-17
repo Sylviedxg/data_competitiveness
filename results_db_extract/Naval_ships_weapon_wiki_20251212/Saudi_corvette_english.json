@@ -1,0 +1,164 @@
+{
+  "dealStatus": 1,
+  "task_id": "e0805e38-5517-423a-9c5e-fba09250ede1",
+  "text_id": "Saudi_corvette_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Al Jubail",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "c3b613d46e0ff46a2c552401f2af8d12",
+            "Name": "Al Jubail",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "99米",
+            "width": "13.6米",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "建造方": "Navantia(西班牙)及San Fernando(西班牙)",
+              "下水时间": "2019年1月15日",
+              "服役时间": "2020年7月22日",
+              "交付时间": "2022年3月31日",
+              "识别编号": "828",
+              "舰级": "Avante 2200型护卫舰",
+              "排水量": "2,419吨",
+              "吃水深度": "3.8米",
+              "推进系统": "4台MTU Friedrichshafen公司生产的12V1163TB93柴油发动机(每台功率4,440千瓦/5,950马力), 2个螺旋桨(配备可变螺距装置)",
+              "最高航速": "24节(44公里/小时)",
+              "巡航航速": "22节",
+              "续航里程": "在18节航速下可达3,500海里(6,500公里)",
+              "船员编制": "60人",
+              "武器装备": "1门Oto Melara 76毫米舰炮(位于A位置), 1门Oerlikon Millennium 35毫米舰炮, 4挺12.7毫米机枪, 16单元垂直发射系统(VLS),配备VL Mica导弹, 8枚RGM-84鱼叉反舰导弹",
+              "建造开始时间": "2018年7月",
+              "建造地点": "Navantia公司的San Fernando造船厂",
+              "建造与设计工作": "Navantia公司负责",
+              "合同总金额": "20亿欧元",
+              "预计完成交付时间": "2022年前",
+              "所属国家": "沙特阿拉伯",
+              "所属军种": "皇家海军",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Saudi_corvette_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Navantia",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "77118a22617ab529ce08af787ad3d666",
+            "Name": "Navantia",
+            "Country": "西班牙",
+            "FoundedYear": "",
+            "BusinessScope": "舰船建造与设计",
+            "KeyProducts": "Avante 2200型护卫舰",
+            "MajorCustomers": "沙特阿拉伯皇家海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Saudi_corvette_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "San Fernando",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "b64e33ab8da960fbc7fb29693ff2be78",
+            "Name": "San Fernando",
+            "Country": "西班牙",
+            "FoundedYear": "",
+            "BusinessScope": "舰船建造",
+            "KeyProducts": "Al Jubail护卫舰",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Saudi_corvette_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "沙特阿拉伯",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "6f053fb0a234b30e422c3a6f32ba7246",
+            "Name": "沙特阿拉伯",
+            "Code": "SA",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "皇家海军",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Saudi_corvette_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Al Jubail",
+        "predicate": "制造",
+        "object": "Navantia"
+      },
+      {
+        "subject": "Al Jubail",
+        "predicate": "制造",
+        "object": "San Fernando"
+      },
+      {
+        "subject": "Navantia",
+        "predicate": "制造",
+        "object": "Al Jubail"
+      },
+      {
+        "subject": "San Fernando",
+        "predicate": "制造",
+        "object": "Al Jubail"
+      },
+      {
+        "subject": "Al Jubail",
+        "predicate": "隶属",
+        "object": "沙特阿拉伯皇家海军"
+      },
+      {
+        "subject": "Navantia",
+        "predicate": "位于",
+        "object": "西班牙"
+      },
+      {
+        "subject": "San Fernando",
+        "predicate": "位于",
+        "object": "西班牙"
+      }
+    ]
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "dealStatus": 1,
+  "task_id": "9ff2e306-b892-4a64-9a31-22f01ca74e17",
+  "text_id": "IVL_K.1_Kurki_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "K.1 Kurki",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "c2e66a0f7b09d698253ecc4e1a368b20",
+            "Name": "K.1 Kurki",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "教练机",
+              "制造商": "Ilmailuvoimien Lentokonetehdas(芬兰飞机制造公司)",
+              "主要使用者": "芬兰空军(Finnish Air Force)",
+              "生产数量": "1架",
+              "长度": "7.5 米(24 英尺 7 英寸)",
+              "翼展": "12.3 米(40 英尺 4 英寸)",
+              "空重": "660 千克(1,455 磅)",
+              "动力系统": "1 台 SiemensHalske Sh 12 发动机(9 缸风冷式活塞发动机,功率 90 千瓦/120 马力)",
+              "螺旋桨": "双叶固定螺距螺旋桨",
+              "最大速度": "140 公里/小时(87 英里/小时,76 海里/小时)",
+              "机组人员": "1 名",
+              "数据来源": "aircraft_weapon_wiki_20251212/IVL_K.1_Kurki_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "芬兰空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "ff5a2e4760b30a94e910fda5e0532ce9",
+            "Name": "芬兰空军",
+            "ServiceBranch": "空军",
+            "Country": "芬兰",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/IVL_K.1_Kurki_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Ilmailuvoimien Lentokonetehdas",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "34ae03893a497358c2c4d1815bbceb0b",
+            "Name": "Ilmailuvoimien Lentokonetehdas",
+            "Country": "芬兰",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "K.1 Kurki",
+            "MajorCustomers": "芬兰空军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/IVL_K.1_Kurki_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "PijtHme 航空博物馆",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "552316babbb709b7ec86294659ab7d22",
+            "Name": "PijtHme 航空博物馆",
+            "Location": "PijtHme",
+            "Description": "保存有唯一现存的 K.1 Kurki 原型机",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/IVL_K.1_Kurki_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "K.1 Kurki",
+        "predicate": "制造",
+        "object": "Ilmailuvoimien Lentokonetehdas"
+      },
+      {
+        "subject": "K.1 Kurki",
+        "predicate": "驻扎",
+        "object": "PijtHme 航空博物馆"
+      },
+      {
+        "subject": "K.1 Kurki",
+        "predicate": "使用",
+        "object": "芬兰空军"
+      }
+    ]
+  }
+}

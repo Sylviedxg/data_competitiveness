@@ -1,0 +1,110 @@
+{
+  "dealStatus": 1,
+  "task_id": "9ccb123a-9868-49b7-a7d3-f08cdf4bca7e",
+  "text_id": "bnK056AA",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "重型攻击桥(26M MLC 70)",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "909ce0426e37500c13800c03179442c9",
+            "Name": "重型攻击桥(26M MLC 70)",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "103,000磅",
+            "image_url": "",
+            "ExtendInfo": {
+              "体积": "2250.6立方英尺",
+              "数据来源": "fas_20251202/bnK056AA"
+            }
+          }
+        ]
+      },
+      {
+        "name": "发射装置",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "25fac48a7c61342e139014d14785e9ac",
+            "Name": "发射装置",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "124,000磅",
+            "image_url": "",
+            "ExtendInfo": {
+              "体积": "7588.1立方英尺",
+              "底盘设计": "艾布拉姆斯坦克底盘",
+              "功能": "能够在敌对环境中快速运输并部署重型攻击桥,同时为乘员提供防护,使其免受敌方火力的攻击",
+              "配置": "配备给使用重型攻击桥(26M MLC 70)的部队,作为L43664型号装备的替代品",
+              "维护需求": "较低",
+              "功耗要求": "无特殊能耗要求",
+              "运输方式": "可通过重型装备运输车进行运输;也可通过铁路或航空方式(C5A型飞机)进行空运",
+              "操作人员": "需具备MOS 12F级别的专业技能",
+              "操作员数量": "两名操作员共同操作",
+              "适用单位类型": "31U52C63E63J等部队单位",
+              "相关编制": "29E39E52C63J63H等岗位",
+              "其他相关编制": "35H39E63J63H等岗位",
+              "特殊说明": "该装备符合AR 7113标准的要求,可被正式列装使用",
+              "数据来源": "fas_20251202/bnK056AA"
+            }
+          }
+        ]
+      },
+      {
+        "name": "C5A型飞机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "8502f806749996c1ac1270138619d066",
+            "Name": "C5A型飞机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "用途": "运输",
+              "数据来源": "fas_20251202/bnK056AA"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "发射装置",
+        "predicate": "使用",
+        "object": "重型攻击桥(26M MLC 70)"
+      },
+      {
+        "subject": "发射装置",
+        "predicate": "运输",
+        "object": "C5A型飞机"
+      }
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "dealStatus": 1,
+  "task_id": "4e625955-21b0-4631-844d-bf1c23aaa2af",
+  "text_id": "La_Coloma_Airport",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "拉科洛玛机场",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "8c4e4717338219bc694e572ecbacf5d3",
+            "Name": "拉科洛玛机场",
+            "acquire_time": "",
+            "icao": "",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "",
+            "apttype_name": "",
+            "country_code": "",
+            "country_name": "",
+            "state": "",
+            "city": "",
+            "full_name": "",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "",
+            "taf_elevation_m": "40",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "airport_use": "",
+            "runways_count": "1",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "IATA代码": "LCL",
+              "ICAO代码": "MULM",
+              "机场类型": "公共机场",
+              "服务城市": "皮纳德尔罗(Pinar del Ro,古巴)",
+              "地理位置": "拉科洛玛(La Coloma)",
+              "跑道长度": "2,000米",
+              "跑道表面材料": "沥青混凝土",
+              "隶属": "古巴民用航空局(Instituto de Aeronutica Civil de Cuba)",
+              "描述": "该机场没有定期航班服务,主要服务于皮纳德尔罗市及周边地区",
+              "数据来源": "military_supply_depot_251217/La_Coloma_Airport"
+            }
+          }
+        ]
+      },
+      {
+        "name": "古巴革命武装部队第1660初级训练中队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "64c2b7305c2e68734df3ad04da3a0334",
+            "Name": "古巴革命武装部队第1660初级训练中队",
+            "ServiceBranch": "古巴革命武装部队",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "使用L39C飞机进行训练",
+              "数据来源": "military_supply_depot_251217/La_Coloma_Airport"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "古巴革命武装部队第1660初级训练中队",
+        "predicate": "位于",
+        "object": "拉科洛玛机场"
+      },
+      {
+        "subject": "拉科洛玛机场",
+        "predicate": "隶属",
+        "object": "古巴民用航空局(Instituto de Aeronutica Civil de Cuba)"
+      }
+    ]
+  }
+}

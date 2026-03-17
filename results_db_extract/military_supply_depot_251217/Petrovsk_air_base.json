@@ -1,0 +1,87 @@
+{
+  "dealStatus": 1,
+  "task_id": "c642f737-6303-4dd2-a022-6ecf1f1399bc",
+  "text_id": "Petrovsk_air_base",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "佩特罗夫斯克机场",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "f1edafa8536ccf94f03e4fa22de768f8",
+            "Name": "佩特罗夫斯克机场",
+            "acquire_time": "",
+            "icao": "",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "",
+            "apttype_name": "",
+            "country_code": "",
+            "country_name": "",
+            "state": "",
+            "city": "",
+            "full_name": "",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "",
+            "taf_elevation_m": "",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "airport_use": "",
+            "runways_count": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "机场类型": "空军基地",
+              "所有者": "俄罗斯国防部",
+              "运营方": "俄罗斯空军",
+              "地理位置": "佩特罗夫斯克机场坐落于萨拉托夫州境内;同时,它也属于俄罗斯的领土范围",
+              "历史沿革": "该机场建于1960年,并自同年起投入使用,直至1998年停止使用",
+              "跑道信息": "- 长度:1432米 - 材质:混凝土",
+              "相关背景": "佩特罗夫斯克机场曾是一处重要的军事基地。1960年至1971年间,第478训练航空团(该部队最初使用伊尔-12和伊尔-14型飞机)驻扎于此。1971年后,该部队迁至佩特罗夫斯克,并隶属于巴拉绍夫高级军事航空学校。1994年,该基地的规模被缩减,最终于1998年正式解散。自第478训练航空团解散后,该机场便再未被使用",
+              "数据来源": "military_supply_depot_251217/Petrovsk_air_base"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第478训练航空团",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "a7dbc5186cfb6b40d177360a94e5e200",
+            "Name": "第478训练航空团",
+            "ServiceBranch": "空军",
+            "Country": "俄罗斯",
+            "image_url": "",
+            "ExtendInfo": {
+              "驻扎时间": "1960年至1971年",
+              "使用飞机": "伊尔-12和伊尔-14型飞机",
+              "数据来源": "military_supply_depot_251217/Petrovsk_air_base"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "第478训练航空团",
+        "predicate": "驻扎",
+        "object": "佩特罗夫斯克机场"
+      },
+      {
+        "subject": "第478训练航空团",
+        "predicate": "隶属",
+        "object": "巴拉绍夫高级军事航空学校"
+      }
+    ]
+  }
+}

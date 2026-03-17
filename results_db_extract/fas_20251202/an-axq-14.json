@@ -1,0 +1,102 @@
+{
+  "dealStatus": 1,
+  "task_id": "9a30f1d1-20af-4da9-b7fb-c8976037d9c2",
+  "text_id": "an-axq-14",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANAXQ14数据链路系统",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "92fa864157e13c2cd1d9331e20578a8a",
+            "Name": "ANAXQ14数据链路系统",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "休斯公司",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "生产时间": "20世纪70年代中期开始研发，80年代升级",
+              "首次交付时间": "1982年4月16日",
+              "生产转移时间": "1993年",
+              "生产转移地点": "南卡罗来纳州奥兰治堡的子公司Hughes Aircraft South Carolina",
+              "最新交付时间": "去年8月",
+              "最新交付数量": "128套",
+              "数据来源": "fas_20251202/an-axq-14"
+            }
+          }
+        ]
+      },
+      {
+        "name": "休斯公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "4a4c689bbfc3a03c94b114219b2de24f",
+            "Name": "休斯公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "研发和生产通信系统",
+            "KeyProducts": "AXQ14数据链路系统",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/an-axq-14"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Hughes Aircraft South Carolina",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "bac2345dc29bef9cc14d9a30fd041811",
+            "Name": "Hughes Aircraft South Carolina",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "生产AXQ14数据链路系统",
+            "KeyProducts": "AXQ14数据链路系统",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/an-axq-14"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "休斯公司",
+        "predicate": "制造",
+        "object": "ANAXQ14数据链路系统"
+      },
+      {
+        "subject": "Hughes Aircraft South Carolina",
+        "predicate": "制造",
+        "object": "ANAXQ14数据链路系统"
+      },
+      {
+        "subject": "休斯公司",
+        "predicate": "转移生产",
+        "object": "Hughes Aircraft South Carolina"
+      }
+    ]
+  },
+  "error_msg": ""
+}

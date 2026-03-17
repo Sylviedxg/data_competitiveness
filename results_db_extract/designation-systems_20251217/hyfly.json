@@ -1,0 +1,145 @@
+{
+  "dealStatus": 1,
+  "task_id": "4a36d0fb-861b-4544-a036-1a4be378dd5e",
+  "text_id": "hyfly",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "波音HyFly项目",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "619bca947938196d6bd99f5b838d2ed7",
+            "Name": "波音HyFly项目",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "波音公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "美国",
+              "最大射程": "1,100公里(600海里)(马赫数6时)或1,500公里(800海里)(马赫数4时)",
+              "推进系统": "超音速冲压发动机(马赫数6)",
+              "燃料类型": "常规的液态碳氢化合物燃料(JP10)",
+              "测试时间": "2002年",
+              "测试内容": "研发并测试一种采用超音速冲压发动机驱动的巡航导弹",
+              "测试结果": "2005年12月,一枚实尺寸的HyFly导弹在超燃冲压发动机驱动下成功完成了15秒的飞行,最高速度达到5,815公里/小时(5,300英尺/秒),飞行高度为19,200米(63,000英尺)",
+              "数据来源": "designation-systems_20251217/hyfly"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Aerojet公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a5e44d5834c379609b921ff2b46d8ae2",
+            "Name": "Aerojet公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "制造导弹的持续推进引擎",
+            "KeyProducts": "双燃烧冲压发动机(DCR)",
+            "MajorCustomers": "波音HyFly项目",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/hyfly"
+            }
+          }
+        ]
+      },
+      {
+        "name": "F-15E战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "1f234ca7d49c523f8b28bf5cace66cc0",
+            "Name": "F-15E战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "是",
+            "friend_foe": "友方",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "美国",
+              "数据来源": "designation-systems_20251217/hyfly"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ATK公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "d33f63ecbf62edd05341e8327f02af16",
+            "Name": "ATK公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "制造探空火箭",
+            "KeyProducts": "两级Terrier-Orion探空火箭",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/hyfly"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "波音HyFly项目",
+        "predicate": "制造",
+        "object": "Aerojet公司"
+      },
+      {
+        "subject": "波音HyFly项目",
+        "predicate": "使用",
+        "object": "F-15E战斗机"
+      },
+      {
+        "subject": "波音HyFly项目",
+        "predicate": "测试",
+        "object": "ATK公司"
+      },
+      {
+        "subject": "波音HyFly项目",
+        "predicate": "发起",
+        "object": "美国国防高级研究计划局(DARPA)"
+      },
+      {
+        "subject": "波音HyFly项目",
+        "predicate": "发起",
+        "object": "美国海军研究办公室(ONR)"
+      },
+      {
+        "subject": "Aerojet公司",
+        "predicate": "制造",
+        "object": "双燃烧冲压发动机(DCR)"
+      },
+      {
+        "subject": "约翰霍普金斯大学的应用物理实验室(APL)",
+        "predicate": "提出",
+        "object": "DCR技术"
+      }
+    ]
+  }
+}

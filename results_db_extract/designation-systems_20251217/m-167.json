@@ -1,0 +1,191 @@
+{
+  "dealStatus": 1,
+  "task_id": "e0ab79ec-4100-4216-b0b3-b0b526419328",
+  "text_id": "m-167",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "BQM167A",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "54c2711b4f9d1137971965e710535294",
+            "Name": "BQM167A",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "Composite Engineering Inc.(CEI)",
+            "length": "6.1米(20英尺)",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "翼展": "3.3米(11英尺)",
+              "直径": "61厘米(24英寸)",
+              "飞行速度": "0.91马赫",
+              "最大飞行高度": "15000米(50000英尺)",
+              "续航时间": "3小时",
+              "推进系统": "三台Microturbo Tri 605型涡轮喷气发动机",
+              "携带载荷": "雷达干扰装置、红外发射源、对抗措施设备、拖曳式目标模拟器",
+              "发射方式": "空中方式、地面方式",
+              "用途": "防空系统的测试与评估、空对空导弹训练任务",
+              "数据来源": "designation-systems_20251217/m-167"
+            }
+          }
+        ]
+      },
+      {
+        "name": "BQM34A Firebee",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "9cdff0c956ac19eb03959e7f9db35075",
+            "Name": "BQM34A Firebee",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-167"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MQM107DE Streaker",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "88795a727f0097e2e0d8f0f0e77e1142",
+            "Name": "MQM107DE Streaker",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-167"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MQM107 Streaker",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "a12453384082d8eef058869badc61ce2",
+            "Name": "MQM107 Streaker",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-167"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Composite Engineering Inc.(CEI)",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "daabfd817a85f285a0cd896a8be918d1",
+            "Name": "Composite Engineering Inc.(CEI)",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "靶机研发与制造",
+            "KeyProducts": "BQM167A",
+            "MajorCustomers": "美国空军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-167"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波音公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "39ab2de79e90da534b6dfc088e6c3074",
+            "Name": "波音公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "无人机研发与制造",
+            "KeyProducts": "BGM167",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-167"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "ca467463e08fdd87f77d215e2d96d0d4",
+            "Name": "美国空军",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-167"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "BQM167A",
+        "predicate": "替代",
+        "object": "BQM34A Firebee"
+      },
+      {
+        "subject": "BQM167A",
+        "predicate": "替代",
+        "object": "MQM107DE Streaker"
+      },
+      {
+        "subject": "BQM167A",
+        "predicate": "制造",
+        "object": "Composite Engineering Inc.(CEI)"
+      },
+      {
+        "subject": "BGM167",
+        "predicate": "基于",
+        "object": "BQM167A"
+      },
+      {
+        "subject": "波音公司",
+        "predicate": "参与",
+        "object": "BQM167A"
+      },
+      {
+        "subject": "美国空军",
+        "predicate": "使用",
+        "object": "BQM167A"
+      }
+    ]
+  }
+}

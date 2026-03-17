@@ -1,0 +1,155 @@
+{
+  "dealStatus": 1,
+  "task_id": "5ab87bdd-4dfe-4faf-a064-df4e3f6d69fb",
+  "text_id": "Price_Barracks",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "普莱斯军营",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "ea687a9b1665b2fb190fd0c6e3f98f9b",
+            "Name": "普莱斯军营",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "普莱斯军营位于伯利兹境内,具体坐标为......(此处应提供精确的经纬度信息)",
+              "所有者": "伯利兹政府",
+              "运营者": "伯利兹国防军",
+              "用途": "主要用于军事训练及部队驻扎",
+              "数据来源": "military_supply_depot_251217/Price_Barracks"
+            }
+          }
+        ]
+      },
+      {
+        "name": "菲利普SW戈德森国际机场",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "6c6e8284e6fa2d3e38504435a728335d",
+            "Name": "菲利普SW戈德森国际机场",
+            "acquire_time": "",
+            "icao": "",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "",
+            "apttype_name": "",
+            "country_code": "",
+            "country_name": "",
+            "state": "",
+            "city": "",
+            "full_name": "",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "",
+            "taf_elevation_m": "",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "airport_use": "",
+            "runways_count": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "位于莱迪维尔地区,距离伯利兹城(Belize City)西北方向约8英里",
+              "数据来源": "military_supply_depot_251217/Price_Barracks"
+            }
+          }
+        ]
+      },
+      {
+        "name": "伯利兹国防军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "06fb39f5e1e3d06b5a385886d6de9655",
+            "Name": "伯利兹国防军",
+            "ServiceBranch": "国防军",
+            "Country": "伯利兹",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Price_Barracks"
+            }
+          }
+        ]
+      },
+      {
+        "name": "伯利兹政府",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "258a8914c49d84c9f516a9f15d00506a",
+            "Name": "伯利兹政府",
+            "Code": "BZ",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Price_Barracks"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国陆军训练与支援单位",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "51626927ea6a8b6235c549b983524921",
+            "Name": "英国陆军训练与支援单位",
+            "Location": "普莱斯军营附近",
+            "Description": "曾在此开展丛林训练任务",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Price_Barracks"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "普莱斯军营",
+        "predicate": "位于",
+        "object": "菲利普SW戈德森国际机场"
+      },
+      {
+        "subject": "伯利兹国防军",
+        "predicate": "驻扎",
+        "object": "普莱斯军营"
+      },
+      {
+        "subject": "英国陆军训练与支援单位",
+        "predicate": "位于",
+        "object": "普莱斯军营"
+      }
+    ]
+  }
+}

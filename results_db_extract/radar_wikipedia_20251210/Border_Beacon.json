@@ -1,0 +1,197 @@
+{
+  "dealStatus": 1,
+  "task_id": "dc193679-9a49-4905-93cb-36b4d11b2541",
+  "text_id": "Border_Beacon",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "边境雷达站",
+        "type": "雷达站",
+        "attributes": [
+          {
+            "ID": "66165ad099b07c2a053ec8375699d565",
+            "Name": "边境雷达站",
+            "Location": "拉布拉多地区的边境雷达站",
+            "Operator": "美国空军",
+            "Description": "该设施属于中加航线(MidCanada Line)系统的一部分，位于纽芬兰与拉布拉多省境内",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radar_wikipedia_20251210/Border_Beacon"
+            }
+          }
+        ]
+      },
+      {
+        "name": "中加航线",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "d4c3b4e78b3bb51d22fc8b2bfa5932ac",
+            "Name": "中加航线",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "中加航线系统的东部部分于1965年停止运行，该设施也随之关闭",
+              "数据来源": "radar_wikipedia_20251210/Border_Beacon"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "aa92635a63751c460894d164f714852e",
+            "Name": "美国空军",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radar_wikipedia_20251210/Border_Beacon"
+            }
+          }
+        ]
+      },
+      {
+        "name": "加拿大政府",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "bec59986f9509e0ff4097af10ec9014a",
+            "Name": "加拿大",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "radar_wikipedia_20251210/Border_Beacon"
+            }
+          }
+        ]
+      },
+      {
+        "name": "De Havilland Canada DHC2 Beaver",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "ac7512cf217d875718a10b31717c3d03",
+            "Name": "De Havilland Canada DHC2 Beaver",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "De Havilland Canada DHC2 Beaver",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radar_wikipedia_20251210/Border_Beacon"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Goose Bay空军基地",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "0d60c731d6958b0c6fee0d79af290d32",
+            "Name": "Goose Bay空军基地",
+            "acquire_time": "",
+            "icao": "",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "",
+            "apttype_name": "",
+            "country_code": "",
+            "country_name": "",
+            "state": "",
+            "city": "",
+            "full_name": "",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "",
+            "taf_elevation_m": "",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "airport_use": "",
+            "runways_count": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "Goose Bay空军基地",
+              "数据来源": "radar_wikipedia_20251210/Border_Beacon"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "边境雷达站",
+        "predicate": "位于",
+        "object": "纽芬兰与拉布拉多省"
+      },
+      {
+        "subject": "边境雷达站",
+        "predicate": "隶属",
+        "object": "中加航线"
+      },
+      {
+        "subject": "加拿大政府",
+        "predicate": "接管",
+        "object": "边境雷达站"
+      },
+      {
+        "subject": "加拿大运输部",
+        "predicate": "运营",
+        "object": "气象站"
+      },
+      {
+        "subject": "De Havilland Canada DHC2 Beaver",
+        "predicate": "坠毁",
+        "object": "边境雷达站"
+      },
+      {
+        "subject": "De Havilland Canada DHC2 Beaver",
+        "predicate": "起飞",
+        "object": "Goose Bay空军基地"
+      }
+    ]
+  },
+  "error_msg": ""
+}

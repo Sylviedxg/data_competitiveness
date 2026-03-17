@@ -1,0 +1,166 @@
+{
+  "dealStatus": 1,
+  "task_id": "26d59c75-5a0f-4ca3-be10-a977ec847ef6",
+  "text_id": "BAE_SkyEye_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "SkyEye",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "0abb2d9b14c228e7bf0d21ae22184be7",
+            "Name": "SkyEye",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "侦察型无人机",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Developmental Sciences Inc",
+              "所属国家": "美国英国",
+              "所属公司全称": "BAE Systems",
+              "发动机": "UEL 39千瓦(52马力)旋转式发动机",
+              "载荷能力": "可携带2个副翼下的悬挂载荷",
+              "着陆方式": "采用可伸缩的中线滑橇装置,或通过降落伞回收",
+              "续航时间": "8小时",
+              "飞行高度": "15,000英尺(4,600米)",
+              "描述": "采用了常见的推进式螺旋桨布局(双尾梁结构),具有略微后掠的机翼以及安装在水平尾翼上的天线",
+              "数据来源": "weapon_other_wiki_20251214/BAE_SkyEye_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Developmental Sciences Inc",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "f38fe325d9bad425ca6ca05655ead5e2",
+            "Name": "Developmental Sciences Inc",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "无人机研发制造",
+            "KeyProducts": "SkyEye系列无人机",
+            "MajorCustomers": "美国陆军南部分部,埃及,摩洛哥",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/BAE_SkyEye_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "BAE Systems",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "f82c5e56896f27dcd5eba2b1d7b0ece5",
+            "Name": "BAE Systems",
+            "Country": "英国",
+            "FoundedYear": "",
+            "BusinessScope": "国防系统集成",
+            "KeyProducts": "SkyEye系列无人机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/BAE_SkyEye_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军南部分部",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "33c98998bda92f25f43ba2f18e1a9e56",
+            "Name": "美国陆军南部分部",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/BAE_SkyEye_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "埃及",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "32aa25ce6a0972385fa11bb86992cd8d",
+            "Name": "埃及",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/BAE_SkyEye_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "摩洛哥",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "c2ecb3c973736449e8aecf0e71b007bb",
+            "Name": "摩洛哥",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/BAE_SkyEye_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "SkyEye",
+        "predicate": "制造",
+        "object": "Developmental Sciences Inc"
+      },
+      {
+        "subject": "Developmental Sciences Inc",
+        "predicate": "隶属",
+        "object": "BAE Systems"
+      },
+      {
+        "subject": "美国陆军南部分部",
+        "predicate": "使用",
+        "object": "SkyEye"
+      },
+      {
+        "subject": "SkyEye",
+        "predicate": "驻扎",
+        "object": "埃及"
+      },
+      {
+        "subject": "SkyEye",
+        "predicate": "驻扎",
+        "object": "摩洛哥"
+      }
+    ]
+  },
+  "error_msg": ""
+}

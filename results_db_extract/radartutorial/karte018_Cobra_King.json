@@ -1,0 +1,160 @@
+{
+  "dealStatus": 1,
+  "task_id": "44a3fc6f-1f78-429b-9ee7-714dc6938ad4",
+  "text_id": "karte018_Cobra_King",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Cobra King",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "e0a8aed977907ad1f8685b43b59f36b5",
+            "Name": "Cobra King",
+            "Model": "Cobra King",
+            "Alias": "Cobra Judy Replacement, CJR",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "Northrop Grumman, Raytheon",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "S波段, X波段",
+            "Range": "-",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "-",
+            "AveragePower": "-",
+            "RPM": "",
+            "Platform": "美国海军舰艇USNS Howard O. Lorenzen",
+            "Time": "",
+            "Status": "",
+            "image_url": "l.png",
+            "ExtendInfo": {
+              "频率范围": "S波段X波段",
+              "探测距离": "-",
+              "距离分辨率": "-",
+              "测量精度": "-",
+              "波束宽度": "-",
+              "每次扫描可检测到的目标数量": "-",
+              "天线旋转速度": "-",
+              "平均故障间隔时间(MTBCF,Mean Time Between Consecutive Failures)": "-",
+              "平均修复时间(MTTR,Mean Time To Repair)": "-",
+              "描述": "Cobra King(原名Cobra Judy Replacement, CJR)是一款双频段的移动式雷达系统,安装在美国海军舰艇USNS Howard O. Lorenzen上。该雷达系统取代了已达到使用寿命极限的Cobra Judy系统。",
+              "上层雷达": "采用S波段工作;为相位阵列雷达(Phased Array Radar),由Northrop Grumman公司设计,具备不受天气影响的长距离监视能力。",
+              "下层雷达": "采用X波段工作;由Raytheon公司开发,专为更精确的目标跟踪而设计,同时具备搜索功能。",
+              "信息来源": "制造商官方网站",
+              "发布者": "Christian Wolff",
+              "文本许可": "本文档遵循GNU自由文档许可证(GNU Free Documentation License)以及知识共享署名-相同方式共享3.0未本地化版本许可(Creative Commons Attribution-Share Alike 3.0 Unported License);可能还适用其他附加条款",
+              "数据来源": "radartutorial/karte018_Cobra_King"
+            }
+          }
+        ]
+      },
+      {
+        "name": "USNS Howard O. Lorenzen",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "829e853e7660299627f6becf6d092d7d",
+            "Name": "USNS Howard O. Lorenzen",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载平台": "Cobra King",
+              "描述": "美国海军舰艇USNS Howard O. Lorenzen",
+              "数据来源": "radartutorial/karte018_Cobra_King"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Northrop Grumman",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "ce147c61bfdfc5eeea1e2cce5bc7736a",
+            "Name": "Northrop Grumman",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "Cobra King上层雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Northrop Grumman",
+              "数据来源": "radartutorial/karte018_Cobra_King"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Raytheon",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "5b046590a0f8230c5de67f13a0f8a507",
+            "Name": "Raytheon",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "Cobra King下层雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Raytheon",
+              "数据来源": "radartutorial/karte018_Cobra_King"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Cobra King",
+        "predicate": "使用",
+        "object": "USNS Howard O. Lorenzen"
+      },
+      {
+        "subject": "Cobra King",
+        "predicate": "制造",
+        "object": "Northrop Grumman"
+      },
+      {
+        "subject": "Cobra King",
+        "predicate": "制造",
+        "object": "Raytheon"
+      }
+    ]
+  }
+}

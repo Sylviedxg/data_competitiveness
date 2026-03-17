@@ -1,0 +1,128 @@
+{
+  "dealStatus": 1,
+  "task_id": "0fae5281-0db3-4135-bf8f-b8ff368f34fe",
+  "text_id": "phoenix",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Phoenix探空火箭",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "7633b01acae66a355d40b99d7080e62a",
+            "Name": "Phoenix探空火箭",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "5.50米(18英尺0.6英寸)",
+            "weight": "150公斤(330磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "最大飞行高度": "365公里(225英里)",
+              "飞行速度": "9550公里/小时(5930英里/小时)",
+              "数据来源": "designation-systems_20251217/phoenix"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Rocket Power Inc.",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "86810bbcf9e6f88e914c47e12522c81c",
+            "Name": "Rocket Power Inc.",
+            "Country": "美国",
+            "FoundedYear": "1959年",
+            "BusinessScope": "制造探空火箭",
+            "KeyProducts": "Phoenix探空火箭",
+            "MajorCustomers": "美国空军剑桥研究实验室(AFCRL)",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/phoenix"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Kiva",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "317b830e4777fd8d48a62466012eb01d",
+            "Name": "Kiva",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/phoenix"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Hopi",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "cb1dd49c01a31c08f4c27bc7f1a82eb3",
+            "Name": "Hopi",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/phoenix"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Rocket Power Inc.",
+        "predicate": "制造",
+        "object": "Phoenix探空火箭"
+      },
+      {
+        "subject": "美国空军剑桥研究实验室",
+        "predicate": "委托",
+        "object": "密歇根大学"
+      },
+      {
+        "subject": "密歇根大学",
+        "predicate": "委托",
+        "object": "Rocket Power Inc."
+      },
+      {
+        "subject": "Phoenix探空火箭",
+        "predicate": "位于",
+        "object": "穆古角"
+      },
+      {
+        "subject": "Phoenix探空火箭",
+        "predicate": "使用",
+        "object": "Kiva"
+      },
+      {
+        "subject": "Phoenix探空火箭",
+        "predicate": "使用",
+        "object": "Hopi"
+      }
+    ]
+  }
+}

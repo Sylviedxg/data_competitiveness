@@ -1,0 +1,163 @@
+{
+  "dealStatus": 1,
+  "task_id": "931d2783-a0f4-4316-88ec-977a78e1e7e7",
+  "text_id": "Http_49",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "CS/UPS-60X",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "4322d792300abaea71190a494b9d1b96",
+            "Name": "CS/UPS-60X",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "59 km",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "90 kW",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "服役",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "对海搜索",
+              "体制": "固态脉冲",
+              "频段及频率": "E/F，I/J",
+              "装备情况": "已装备中国台湾 “武胜” 级扫雷舰、乌丘大丘海防雷达站和大金门壕壳墩雷达站",
+              "装备舰型": "扫雷舰",
+              "技术特点": "该雷达是中国台湾自行研制的双频(E/F 和 I/J)近程对海搜索雷达，采用固态脉冲技术，有舰载型和岸上机动型",
+              "数据来源": "世界海用雷达手册/Http_49"
+            }
+          }
+        ]
+      },
+      {
+        "name": "中国台湾",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "33787f118719445fbcc6da40e1cc6de8",
+            "Name": "中国台湾",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "世界海用雷达手册/Http_49"
+            }
+          }
+        ]
+      },
+      {
+        "name": "武胜级扫雷舰",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "b76bb44661a5e03cd1ceac47eac0a54e",
+            "Name": "武胜级扫雷舰",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "装备情况": "已装备中国台湾 CS/UPS-60X 雷达",
+              "数据来源": "世界海用雷达手册/Http_49"
+            }
+          }
+        ]
+      },
+      {
+        "name": "乌丘大丘海防雷达站",
+        "type": "雷达站",
+        "attributes": [
+          {
+            "ID": "79cf33209dfc7d175687bf43f2c3473b",
+            "Name": "乌丘大丘海防雷达站",
+            "Location": "乌丘大丘",
+            "Operator": "",
+            "Description": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "装备情况": "装备 CS/UPS-60X 雷达",
+              "数据来源": "世界海用雷达手册/Http_49"
+            }
+          }
+        ]
+      },
+      {
+        "name": "大金门壕壳墩雷达站",
+        "type": "雷达站",
+        "attributes": [
+          {
+            "ID": "361baf3ffb3622fb336a611b585f334f",
+            "Name": "大金门壕壳墩雷达站",
+            "Location": "大金门壕壳墩",
+            "Operator": "",
+            "Description": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "装备情况": "装备 CS/UPS-60X 雷达",
+              "数据来源": "世界海用雷达手册/Http_49"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "CS/UPS-60X",
+        "predicate": "使用",
+        "object": "武胜级扫雷舰"
+      },
+      {
+        "subject": "CS/UPS-60X",
+        "predicate": "驻扎",
+        "object": "乌丘大丘海防雷达站"
+      },
+      {
+        "subject": "CS/UPS-60X",
+        "predicate": "驻扎",
+        "object": "大金门壕壳墩雷达站"
+      }
+    ]
+  }
+}

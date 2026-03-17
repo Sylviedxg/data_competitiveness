@@ -1,0 +1,72 @@
+{
+  "dealStatus": 1,
+  "task_id": "eed13f57-3980-4055-8936-0db1ead69b2b",
+  "text_id": "M864_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "M864 DPICM",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "7c14d7561aca07c4e01073cb822036e1",
+            "Name": "M864 DPICM",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "通用动力公司(General Dynamics Ordnance and Tactical Systems)",
+            "length": "装有引信时为36英寸(920毫米)",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "服役时间": "自1987年起投入使用",
+              "设计时间": "20世纪80年代",
+              "衍生型号": "M864A1",
+              "质量": "未装引信时为102磅(46.3公斤)",
+              "口径": "155毫米",
+              "初速": "2,700英尺/秒(830米/秒)",
+              "最大射程": "18.3英里(29.4公里)",
+              "内部填充物": "24枚M42型双用途手榴弹; 48枚M46型双用途手榴弹(每枚重量分别为7.3盎司/208克或7.5盎司/213克)",
+              "工作原理": "采用底部排气技术来减少空气阻力,从而提升射程。该技术通过位于弹体底部的气体发生器产生高温气体,这些气体进入弹体尾流区域后能够降低空气流动的湍流程度。湍流的减少显著降低了空气阻力(空气阻力通常占总阻力的50)",
+              "兼容性": "由于M864与现有炮弹的弹道特性相似,其射击数据可通过M549型炮弹的射击数据进行参考",
+              "数据来源": "Artillery_weapon_wiki_20251211/M864_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "M549型炮弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "0aea9739b545cbc35b42262416243812",
+            "Name": "M549型炮弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "兼容性": "M864的射击数据可通过其射击数据进行参考",
+              "数据来源": "Artillery_weapon_wiki_20251211/M864_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "M864 DPICM",
+        "predicate": "兼容",
+        "object": "M549型炮弹"
+      }
+    ]
+  }
+}

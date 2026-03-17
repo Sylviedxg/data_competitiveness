@@ -1,0 +1,161 @@
+{
+  "dealStatus": 1,
+  "task_id": "497c9f76-896c-4a44-8e12-19b7d1310678",
+  "text_id": "AN_WQX-2_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AN/WQX-2",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "ed5ead99b31f5f02c0c19f8af0b27d0b",
+            "Name": "AN/WQX-2",
+            "Model": "AN/WQX-2",
+            "Alias": "",
+            "Category": "声纳系统",
+            "Role": "",
+            "Manufacturer": "德克萨斯大学奥斯汀分校的应用研究实验室",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "800码(约730米)",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "360度",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "用于探测潜水员的声纳系统，由美国海军开发，主要用于防范潜在的游泳者入侵。该系统的主要功能是确定被探测到的游泳目标与声纳之间的距离及方位。",
+              "数据来源": "weapon_other_wiki_20251214/AN_WQX-2_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Waterside Security System",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "6df4ef0eeda4958a23b8a900f616ceea",
+            "Name": "Waterside Security System",
+            "Location": "",
+            "Description": "集成AN/WQX-2的系统，用于海军基地的安全防护。",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/AN_WQX-2_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Integrated Anti-swimmer System",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "c37783ddf9c454309ea09bcb1008ce38",
+            "Name": "Integrated Anti-swimmer System",
+            "Location": "",
+            "Description": "采用改进版AN/WQX-2技术的综合反游泳者系统，声呐模块重量从原来的1,100磅(500公斤)大幅减轻至不到200磅(91公斤)。",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/AN_WQX-2_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德克萨斯大学奥斯汀分校的应用研究实验室",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "8ed648ddc386e647376cf1ff738d4578",
+            "Name": "德克萨斯大学奥斯汀分校的应用研究实验室",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "应用研究",
+            "KeyProducts": "AN/WQX-2声纳系统",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/AN_WQX-2_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "b2bbf70c8b718bb372593a204504ce57",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/AN_WQX-2_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海岸警卫队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "651a2629a19b908359c5a01e4357f786",
+            "Name": "美国海岸警卫队",
+            "ServiceBranch": "海岸警卫队",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/AN_WQX-2_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AN/WQX-2",
+        "predicate": "部署",
+        "object": "Waterside Security System"
+      },
+      {
+        "subject": "AN/WQX-2",
+        "predicate": "升级",
+        "object": "Integrated Anti-swimmer System"
+      },
+      {
+        "subject": "德克萨斯大学奥斯汀分校的应用研究实验室",
+        "predicate": "制造",
+        "object": "AN/WQX-2"
+      },
+      {
+        "subject": "美国海军",
+        "predicate": "使用",
+        "object": "AN/WQX-2"
+      },
+      {
+        "subject": "美国海岸警卫队",
+        "predicate": "使用",
+        "object": "Integrated Anti-swimmer System"
+      }
+    ]
+  },
+  "error_msg": ""
+}

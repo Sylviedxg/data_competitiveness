@@ -1,0 +1,101 @@
+{
+  "dealStatus": 1,
+  "task_id": "91c5c680-c5d7-4064-b435-c1bee4672fb1",
+  "text_id": "http_10",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Rice Lamp",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "cbcb42fe8e1d72c459fc7bc1da942462",
+            "Name": "Rice Lamp",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "火控",
+              "频段": "H/I",
+              "数据来源": "世界海用雷达手册/http_10"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Huangfen (TYPE 021) 级导弹攻击快艇",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "7c532e4795fe7e86715463344d8f181b",
+            "Name": "Huangfen (TYPE 021) 级导弹攻击快艇",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "装备情况": "装备也门巡逻部队的 Rice Lamp 雷达",
+              "数据来源": "世界海用雷达手册/http_10"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Rice Lamp",
+        "predicate": "使用",
+        "object": "Huangfen (TYPE 021) 级导弹攻击快艇"
+      },
+      {
+        "subject": "Huangfen (TYPE 021) 级导弹攻击快艇",
+        "predicate": "使用",
+        "object": "Rice Lamp"
+      }
+    ]
+  }
+}

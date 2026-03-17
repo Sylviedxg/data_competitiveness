@@ -1,0 +1,104 @@
+{
+  "dealStatus": 1,
+  "task_id": "59290280-059b-4f72-80e5-2fb7de47e0ed",
+  "text_id": "Comte_AC-1_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AC1",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "b7edd121a36a5962dbc2c96783c3f052",
+            "Name": "AC1",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "单座战斗机",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Flugzeugbau A. Comte(瑞士飞机制造公司)",
+              "所属国家": "瑞士",
+              "所属军种": "空军",
+              "生产数量": "1架",
+              "首飞时间": "1927年4月2日",
+              "长度": "7.13米",
+              "翼展": "12米",
+              "高度": "3.12米",
+              "翼面积": "24平方米",
+              "空重": "920公斤",
+              "最大起飞重量": "1,320公斤",
+              "发动机": "Gnome et Rhne 9A Jupiter IX型九缸风冷活塞发动机",
+              "功率": "313千瓦(420马力)",
+              "螺旋桨": "双叶固定螺距螺旋桨",
+              "最大速度": "245公里/小时(152英里/小时,132节)",
+              "航程": "450公里",
+              "数据来源": "aircraft_weapon_wiki_20251212/Comte_AC-1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "瑞士空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "d30fcba23b56e2cc2a99067eacea8622",
+            "Name": "瑞士空军",
+            "ServiceBranch": "空军",
+            "Country": "瑞士",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Comte_AC-1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Flugzeugbau A. Comte(瑞士飞机制造公司)",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "61075c2cb849dd9bf05da2ab139d949b",
+            "Name": "Flugzeugbau A. Comte(瑞士飞机制造公司)",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "AC1战斗机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Comte_AC-1_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AC1",
+        "predicate": "制造",
+        "object": "Flugzeugbau A. Comte(瑞士飞机制造公司)"
+      },
+      {
+        "subject": "AC1",
+        "predicate": "隶属",
+        "object": "瑞士空军"
+      }
+    ]
+  }
+}

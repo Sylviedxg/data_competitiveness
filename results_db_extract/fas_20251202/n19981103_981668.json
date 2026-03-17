@@ -1,0 +1,197 @@
+{
+  "dealStatus": 1,
+  "task_id": "c48f680e-9308-40ca-8b02-164ce135de43",
+  "text_id": "n19981103_981668",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "F16战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "b8c59c181a79daf75f6adb27fce9401c",
+            "Name": "F16战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/n19981103_981668"
+            }
+          }
+        ]
+      },
+      {
+        "name": "激光制导吊舱",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "1841c5a8f49b32270b8f9d5a82ff0f59",
+            "Name": "激光制导吊舱",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "洛克希德·马丁公司",
+            "length": "",
+            "weight": "",
+            "image_url": "http://..3nafn.gif",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/n19981103_981668"
+            }
+          }
+        ]
+      },
+      {
+        "name": "希尔空军基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "ab30d9a32be2b115eb9e8142c2200652",
+            "Name": "希尔空军基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "第466战斗机中队",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "战斗机训练与作战",
+            "army_type": "第419战斗机联队",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "犹他州",
+              "数据来源": "fas_20251202/n19981103_981668"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第419战斗机联队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "689fb50f6ea7638380e4fa3a9c5ba24a",
+            "Name": "第419战斗机联队",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/n19981103_981668"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第466战斗机中队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "79b95efd7266d3f7e4dc8dc86a120f5c",
+            "Name": "第466战斗机中队",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/n19981103_981668"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第388战斗机联队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "c46994a7b7cfa4f9325f712f1a9b901b",
+            "Name": "第388战斗机联队",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/n19981103_981668"
+            }
+          }
+        ]
+      },
+      {
+        "name": "迈克尔布里尔",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "af4c35ec8339b05741a2ccabf4ce0db3",
+            "Name": "迈克尔布里尔",
+            "FullName": "迈克尔布里尔",
+            "Gender": "男",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "少校",
+            "Organization": "第466战斗机中队",
+            "PoliticalParty": "",
+            "CareerHistory": "F16飞行员，累计飞行时间达4000小时",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/n19981103_981668"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "第466战斗机中队",
+        "predicate": "隶属",
+        "object": "第419战斗机联队"
+      },
+      {
+        "subject": "第466战斗机中队",
+        "predicate": "驻扎",
+        "object": "希尔空军基地"
+      },
+      {
+        "subject": "F16战斗机",
+        "predicate": "使用",
+        "object": "激光制导吊舱"
+      },
+      {
+        "subject": "第388战斗机联队",
+        "predicate": "提供",
+        "object": "激光制导吊舱"
+      },
+      {
+        "subject": "第388战斗机联队",
+        "predicate": "协同",
+        "object": "第419战斗机联队"
+      }
+    ]
+  },
+  "error_msg": ""
+}

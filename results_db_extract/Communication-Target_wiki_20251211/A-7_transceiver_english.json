@@ -1,0 +1,145 @@
+{
+  "dealStatus": 1,
+  "task_id": "a3e3a1e5-ca91-4517-a133-51fa9aa2207d",
+  "text_id": "A-7_transceiver_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "A7型VHF无线电收发器",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "1cc14dce01142f9833f30cf460b66c58",
+            "Name": "A7型VHF无线电收发器",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "苏联",
+            "Comments": "采用便携式设计,适合单兵使用;可在有线网络中作为无线电电话使用,并支持远程控制;通过一个控制手柄同时调节接收机和发射机的频率;采用超外差接收机结构,包含8个相同的2K2M真空管;采用具有可调反馈功能的再生检波器;包含2K2M调制管CO257缓冲放大管及CO257功率放大管;通过切换接收机与发射机电路的电源来实现接收/发射模式的切换;整个设备装在一个木制箱内,配有肩带,可像背包一样携带;在长距离通信时,通常需要两名士兵共同搬运",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "窄带频率调制技术",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "工作频率范围": "2732 MHz",
+              "频率频道数量": "101个",
+              "发射功率": "1瓦",
+              "接收灵敏度": "11.5伏",
+              "中频频率": "1100 kHz",
+              "天线类型": "2.5米高的鞭状天线或6.4米长的柔性天线",
+              "通信距离": "在崎岖地形中:最远78公里;在城市环境中:最远34公里;在建筑物外的开阔地带:最远10公里以上",
+              "电源配置": "两节BAS80干阳极电池(总电压160伏)及两节2NKN10镍镉电池",
+              "连续使用时间": "约3540小时",
+              "尺寸(不含突出部件)": "285 135 165毫米",
+              "包装盒尺寸": "210 385 330毫米",
+              "整机重量": "15.5公斤(含电池)",
+              "数据来源": "Communication-Target_wiki_20251211/A-7_transceiver_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "A7a型收发器",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "6db4229d29040552b9cdce90e24cd2a9",
+            "Name": "A7a型收发器",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "苏联",
+            "Comments": "A7型的简化版本,减少了电子元件的数量(共9个真空管);发射机部分将调制功能与功率放大功能整合到同一只真空管中;接收机部分则使用一只真空管同时承担高频与低频放大任务(即反射式接收机结构);该型号取消了电报通信功能,能耗降低了约30,其他主要性能保持不变;有多种变体,如是否配备音调按钮是否配备测量仪器等",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Communication-Target_wiki_20251211/A-7_transceiver_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "A7b型收发器",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "75e75865402ef8861e40f721aa6a4477",
+            "Name": "A7b型收发器",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "捷克斯洛伐克的Tesla公司(Pardubice工厂)",
+            "Comments": "发射机部分采用了双输出真空管设计,通信距离提升了约50;检测电路不具备反馈调节功能;由捷克斯洛伐克的Tesla公司(Pardubice工厂)在1950年至1956年间生产",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "工作频率范围": "2428 MHz",
+              "数据来源": "Communication-Target_wiki_20251211/A-7_transceiver_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Tesla公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e025411dd99a6a089b83cf5cbcd69265",
+            "Name": "Tesla公司",
+            "Country": "捷克斯洛伐克",
+            "FoundedYear": "",
+            "BusinessScope": "生产A7b型收发器",
+            "KeyProducts": "A7b型收发器",
+            "MajorCustomers": "苏联",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Communication-Target_wiki_20251211/A-7_transceiver_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "A7b型收发器",
+        "predicate": "制造",
+        "object": "Tesla公司"
+      },
+      {
+        "subject": "A7型VHF无线电收发器",
+        "predicate": "后续型号包括",
+        "object": "A7a型收发器"
+      },
+      {
+        "subject": "A7型VHF无线电收发器",
+        "predicate": "后续型号包括",
+        "object": "A7b型收发器"
+      }
+    ]
+  }
+}

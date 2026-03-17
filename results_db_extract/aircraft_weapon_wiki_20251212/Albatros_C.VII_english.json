@@ -1,0 +1,114 @@
+{
+  "dealStatus": 1,
+  "task_id": "3b3928eb-c25e-48e0-b5e8-12d2e557f69b",
+  "text_id": "Albatros_C.VII_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Albatros C.VII",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "6460abb32ffa6d6a3a1a7561d3e6eb83",
+            "Name": "Albatros C.VII",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "侦察机",
+              "制造商": "德国阿尔巴特罗斯飞机制造公司(Albatros Flugzeugwerke)",
+              "主要使用者": "德国空军(Luftstreitkrfte)",
+              "生产数量": "400架",
+              "设计时间": "1916年",
+              "首飞时间": "1916年初",
+              "退役时间": "1918年",
+              "基于型号": "Albatros C.V",
+              "发动机": "从不可靠的Mercedes D.IV升级为更可靠的Benz Bz.IV活塞发动机",
+              "飞行控制系统": "经过改进,具备出色的操控性能",
+              "长度": "8.70米",
+              "翼展": "12.78米",
+              "高度": "3.8米",
+              "翼面积": "43.4平方米",
+              "空重": "989千克",
+              "最大起飞重量": "1,550千克",
+              "最大速度": "170公里/小时",
+              "续航时间": "313小时",
+              "升限": "5,000米",
+              "武器配置": "前置7.92毫米LMG 0815机枪,观察员专用7.92毫米Parabellum MG14机枪",
+              "载弹量": "90千克炸弹",
+              "数据来源": "aircraft_weapon_wiki_20251212/Albatros_C.VII_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "665113af666c51502161cdd9df92cd5f",
+            "Name": "德国空军",
+            "ServiceBranch": "空军",
+            "Country": "德国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Albatros_C.VII_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国阿尔巴特罗斯飞机制造公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "0964c06445192c93622c9121e1c9052d",
+            "Name": "德国阿尔巴特罗斯飞机制造公司",
+            "Country": "德国",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "Albatros C.VII",
+            "MajorCustomers": "德国空军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Albatros_C.VII_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Albatros C.VII",
+        "predicate": "制造",
+        "object": "德国阿尔巴特罗斯飞机制造公司"
+      },
+      {
+        "subject": "Albatros C.VII",
+        "predicate": "驻扎",
+        "object": "德国空军"
+      },
+      {
+        "subject": "德国空军",
+        "predicate": "隶属",
+        "object": "德国"
+      }
+    ]
+  }
+}

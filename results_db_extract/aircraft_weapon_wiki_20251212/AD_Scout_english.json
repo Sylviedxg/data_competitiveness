@@ -1,0 +1,125 @@
+{
+  "dealStatus": 1,
+  "task_id": "d311dee3-d5da-4c13-8e37-ee3ea6a26b43",
+  "text_id": "AD_Scout_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AD Scout",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "c3127de3843eae1501d0182df008f685",
+            "Name": "AD Scout",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "战斗机",
+              "制造商": "英国海军航空队(Royal Naval Air Service)",
+              "设计师": "哈里斯布斯(Harris Booth)",
+              "主要使用者": "仅用于测试",
+              "生产数量": "4架",
+              "长度": "22英尺9英寸(6.93米)",
+              "翼展": "33英尺5英寸(10.19米)",
+              "高度": "10英尺3英寸(3.12米)",
+              "动力装置": "1台Gnome Monosoupape 9 Type B2型9缸风冷活塞发动机,输出功率100马力(75千瓦)",
+              "螺旋桨": "双叶固定螺距螺旋桨",
+              "最大速度": "84英里/小时(135公里/小时)",
+              "航程": "210英里(340公里)",
+              "备注": "部分数据来源于维基百科",
+              "数据来源": "aircraft_weapon_wiki_20251212/AD_Scout_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "皇家海军航空队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "38ead093493cab53c1b62ef0975449f1",
+            "Name": "皇家海军航空队",
+            "ServiceBranch": "海军",
+            "Country": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/AD_Scout_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "赫威莱特-布隆多公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "0764d819be0c269576b740e3ca518d9a",
+            "Name": "赫威莱特-布隆多公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "AD Scout",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/AD_Scout_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "布莱克本飞机公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "951bfedc6779c86c318cbf1ab0ed45f2",
+            "Name": "布莱克本飞机公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "AD Scout",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/AD_Scout_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AD Scout",
+        "predicate": "制造",
+        "object": "赫威莱特-布隆多公司"
+      },
+      {
+        "subject": "AD Scout",
+        "predicate": "制造",
+        "object": "布莱克本飞机公司"
+      },
+      {
+        "subject": "AD Scout",
+        "predicate": "隶属",
+        "object": "皇家海军航空队"
+      }
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "dealStatus": 1,
+  "task_id": "4f022fce-c65f-40aa-83cc-00b3ca3e374b",
+  "text_id": "未识别型号_369",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "试加雷达站",
+        "type": "雷达站",
+        "attributes": [
+          {
+            "ID": "c3d08655fe470b7e65694ffb7f8f47b2",
+            "Name": "试加雷达站",
+            "Location": "莫斯科近郊",
+            "Operator": "",
+            "Description": "它是莫斯科反导系统中的导弹场地雷达。每部‘试加’雷达站是由三部雷达组成，即一部大型的目标跟踪雷达和两部较小的‘契可夫’导弹跟踪和制导雷达，能同时跟踪一至两个目标。作用距离较近，精度很高。",
+            "image_url": "",
+            "ExtendInfo": {
+              "装备时间": "六十年代初研制，1969年",
+              "数据来源": "世界地面雷达手册/wsb_369"
+            }
+          }
+        ]
+      },
+      {
+        "name": "契可夫雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "7d524c1308bd14802b6c0d20c2f166fc",
+            "Name": "契可夫雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "导弹跟踪和制导雷达",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "世界地面雷达手册/wsb_369"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "试加雷达站",
+        "predicate": "驻扎",
+        "object": "莫斯科反导系统"
+      },
+      {
+        "subject": "试加雷达站",
+        "predicate": "包含",
+        "object": "契可夫雷达"
+      }
+    ]
+  }
+}

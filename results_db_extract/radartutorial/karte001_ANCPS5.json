@@ -1,0 +1,150 @@
+{
+  "dealStatus": 1,
+  "task_id": "b7fee45f-6d47-4f8b-9545-17f5cb87a179",
+  "text_id": "karte001_ANCPS5",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANCPS5",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "752f75aa3067836ddba1e73d78256587",
+            "Name": "ANCPS5",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "贝尔电话实验室(Bell Telephone Laboratories)和通用电气公司(General Electric)",
+            "Comments": "专为早期预警任务设计,可与高度测量设备ANTPS10配合使用,以实现地面控制飞机(包括空中交通管制功能)",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "750 kW",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "logosGE.png",
+            "ExtendInfo": {
+              "频率": "1300 MHz(L波段)",
+              "脉冲重复频率(PRF)": "400 Hz",
+              "探测范围": "210海里(约389公里)",
+              "距离分辨率": "300米",
+              "天线旋转速度": "3.35或10转/分钟",
+              "设计目标": "在40,000英尺的高度范围内实现最大60英里的有效探测范围",
+              "实际使用探测范围": "远至210英里外的目标",
+              "操作人员数量": "十名",
+              "工作原理": "采用了经过改良的抛物面反射器(高度14英尺宽度25英尺),通过改变反射器的形状来产生特定的信号模式。雷达信号通过锥形喇叭天线进行发射与接收",
+              "数据来源": "radartutorial/karte001_ANCPS5"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ANTPS10",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "57bfb413c360124c9de25da74e65fee1",
+            "Name": "ANTPS10",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "与ANCPS5配合使用,以实现地面控制飞机(包括空中交通管制功能)",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte001_ANCPS5"
+            }
+          }
+        ]
+      },
+      {
+        "name": "贝尔电话实验室",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "dab143bbd7c44d18853cfb450bc3cb81",
+            "Name": "贝尔电话实验室",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "贝尔电话实验室(Bell Telephone Laboratories)",
+              "备注": "与通用电气公司联合开发ANCPS5雷达",
+              "数据来源": "radartutorial/karte001_ANCPS5"
+            }
+          }
+        ]
+      },
+      {
+        "name": "通用电气公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "ad298ee60c21f70fb0b8301d1d071a85",
+            "Name": "通用电气公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "通用电气公司(General Electric)",
+              "备注": "于1945年1月开始批量生产ANCPS5雷达",
+              "数据来源": "radartutorial/karte001_ANCPS5"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANCPS5",
+        "predicate": "协同",
+        "object": "ANTPS10"
+      },
+      {
+        "subject": "ANCPS5",
+        "predicate": "制造",
+        "object": "贝尔电话实验室"
+      },
+      {
+        "subject": "ANCPS5",
+        "predicate": "制造",
+        "object": "通用电气公司"
+      }
+    ]
+  }
+}

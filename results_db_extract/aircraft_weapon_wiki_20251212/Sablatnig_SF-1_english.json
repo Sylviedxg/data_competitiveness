@@ -1,0 +1,103 @@
+{
+  "dealStatus": 1,
+  "task_id": "3a3cbd5c-96c6-4bff-abce-097c06b5e42d",
+  "text_id": "Sablatnig_SF-1_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "SF1",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "443b83effeda9cc854915c44adcc65cb",
+            "Name": "SF1",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "侦察水上飞机",
+            "country_code": "",
+            "country_name": "德国",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Aerospace Manufacturer;Sablatnig",
+              "设计师": "Josef Sablatnig",
+              "主要使用者": "德意志帝国海军",
+              "生产数量": "1架",
+              "首飞时间": "1915年",
+              "设计特点": "这款侦察水上飞机由Sablatnig公司在第一次世界大战期间研制。它采用传统的双翼结构,机翼间距不等;机身设计极为流线型。飞行员与观察员并排坐在开放式驾驶舱内;起落架由两个浮筒组成,这些浮筒固定在机身及机翼下方。",
+              "服役情况": "原型机于1915年10月被交付给德意志帝国海军的海航试验司令部(SVK),编号为490;直到两年后的1917年10月才正式投入海军服役。尽管该机型被批准投入使用,但实际上仅制造了这架原型机,后续并未再生产任何批次。",
+              "数据来源": "aircraft_weapon_wiki_20251212/Sablatnig_SF-1_english",
+              "机组人员": "2人(飞行员 观察员)",
+              "翼展": "19.10米",
+              "高度": "4.35米",
+              "空重": "1,015千克",
+              "总重": "1,650千克",
+              "动力装置": "1台Mercedes D.III发动机(功率120千瓦/160马力)",
+              "最大速度": "125公里/小时",
+              "爬升率": "1.7米/秒"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德意志帝国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "68fa7a937fbb2a3aa9459fc6775880c6",
+            "Name": "德意志帝国海军",
+            "ServiceBranch": "海军",
+            "Country": "德国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Sablatnig_SF-1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Sablatnig",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "277f17cb6b73eace2ed036f969bd6dfb",
+            "Name": "Sablatnig",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "SF1侦察水上飞机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Sablatnig_SF-1_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "SF1",
+        "predicate": "制造",
+        "object": "Sablatnig"
+      },
+      {
+        "subject": "SF1",
+        "predicate": "驻扎",
+        "object": "德意志帝国海军"
+      }
+    ]
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "dealStatus": 1,
+  "task_id": "cba06aef-642f-46f0-a873-7f26cf62797e",
+  "text_id": "Army_No._108_Wireless_Set_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "无线电台",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "5a59bbf57336c761449105c8e42d7352",
+            "Name": "无线电台",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "编号": "108",
+              "所属部队": "新几内亚部队信号学校",
+              "使用单位": "澳大利亚陆军",
+              "历史时期": "二战期间",
+              "设计基础": "早期的18号无线电台",
+              "衍生型号": "Mk1, Mk2, Mk3",
+              "数据来源": "Communication-Target_wiki_20251211/Army_No._108_Wireless_Set_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "新几内亚部队信号学校",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "3ec4903deb5d1934cd926d7af5ba3ffa",
+            "Name": "新几内亚部队信号学校",
+            "ServiceBranch": "信号部队",
+            "Country": "澳大利亚",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Communication-Target_wiki_20251211/Army_No._108_Wireless_Set_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "澳大利亚陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "e42d8ef4e46f490287d6949035e441c2",
+            "Name": "澳大利亚陆军",
+            "ServiceBranch": "陆军",
+            "Country": "澳大利亚",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Communication-Target_wiki_20251211/Army_No._108_Wireless_Set_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "无线电台",
+        "predicate": "使用",
+        "object": "新几内亚部队信号学校"
+      },
+      {
+        "subject": "无线电台",
+        "predicate": "使用",
+        "object": "澳大利亚陆军"
+      },
+      {
+        "subject": "无线电台",
+        "predicate": "隶属",
+        "object": "二战期间澳大利亚军队的标准通信装备"
+      },
+      {
+        "subject": "无线电台",
+        "predicate": "设计基础",
+        "object": "18号无线电台"
+      }
+    ]
+  }
+}

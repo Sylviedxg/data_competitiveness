@@ -1,0 +1,152 @@
+{
+  "dealStatus": 1,
+  "task_id": "e070459f-aa70-426a-8d4d-4afbd1eba0f6",
+  "text_id": "Fokker_V.6_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "福克V.6战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "f54709c5d9204251afb6430f68a5c54f",
+            "Name": "福克V.6战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "战斗机",
+            "category_name": "战斗机",
+            "country_code": "DE",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "福克飞机公司(Fokker Flugzeugwerke)",
+              "所属国家": "德国",
+              "总长度": "5.75米",
+              "上翼展": "7.9米",
+              "中翼展": "6.6米",
+              "下翼展": "6米",
+              "高度": "2.725米",
+              "机翼面积": "22.5平方米",
+              "空重": "637千克",
+              "总重": "880千克",
+              "动力系统": "1台梅赛德斯D.III水冷六缸活塞发动机(120马力/120千瓦)",
+              "推进装置": "2个螺旋桨",
+              "升至1,000米所需时间": "3分钟",
+              "升至2,000米所需时间": "6.5分钟",
+              "武器配置": "配备2挺机枪",
+              "数据来源": "aircraft_weapon_wiki_20251212/Fokker_V.6_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "福克飞机公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "513c9912fbd7b8a614d44edc3928a3da",
+            "Name": "福克飞机公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "福克V.6战斗机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Fokker_V.6_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国帝国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "b35cfb9a823285af2706a3d9c30e32cb",
+            "Name": "德国帝国陆军",
+            "ServiceBranch": "陆军",
+            "Country": "德国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Fokker_V.6_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "帝国德国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "9f60f1b9929ac9c673117a0a4854e195",
+            "Name": "帝国德国空军",
+            "ServiceBranch": "空军",
+            "Country": "德国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Fokker_V.6_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "梅赛德斯D.III",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "cc0d5d0a5708f806cd3ed9892c6bbf78",
+            "Name": "梅赛德斯D.III",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "德国",
+            "manufacturer": "梅赛德斯",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "动力": "水冷六缸活塞发动机",
+              "功率": "120马力/120千瓦",
+              "数据来源": "aircraft_weapon_wiki_20251212/Fokker_V.6_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "福克V.6战斗机",
+        "predicate": "制造",
+        "object": "福克飞机公司"
+      },
+      {
+        "subject": "福克V.6战斗机",
+        "predicate": "驻扎",
+        "object": "德国帝国陆军"
+      },
+      {
+        "subject": "福克V.6战斗机",
+        "predicate": "驻扎",
+        "object": "帝国德国空军"
+      },
+      {
+        "subject": "福克V.6战斗机",
+        "predicate": "使用",
+        "object": "梅赛德斯D.III"
+      }
+    ]
+  }
+}

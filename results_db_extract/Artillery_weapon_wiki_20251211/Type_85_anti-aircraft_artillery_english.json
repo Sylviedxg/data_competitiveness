@@ -1,0 +1,157 @@
+{
+  "dealStatus": 1,
+  "task_id": "2a3ac62c-d442-435a-8db1-3880a725c67c",
+  "text_id": "Type_85_anti-aircraft_artillery_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "85式高射炮",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "70aad72c392a99dd63104a4b3dd61b04",
+            "Name": "85式高射炮",
+            "c_name": "85式23毫米双管高射炮",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "工业代号": "YW306",
+              "口径": "23毫米",
+              "设计灵感来源": "苏联的ZU232高射炮",
+              "弹药类型": "WBO44P燃烧曳光弹, WB148P穿甲燃烧曳光弹",
+              "瞄准装置": "WPO12光学瞄准镜",
+              "指挥控制系统": "配备电光火控系统的专用指挥车",
+              "击中概率": "当目标速度为250米/秒时,命中率为95%",
+              "推动方式": "牵引式",
+              "最大长度": "2.555米",
+              "最大重量": "950公斤(含风冷炮管)",
+              "最大有效射程": "2.5英里",
+              "最大有效射高": "1.5英里",
+              "实际最大射速": "每分钟800发(使用水冷炮管时)",
+              "最大目标速度": "略高于音速(约1马赫)",
+              "弹药重量": "0.45公斤",
+              "部署国家": "中国, 厄瓜多尔, 缅甸(装备87式高射炮)",
+              "数据来源": "Artillery_weapon_wiki_20251211/Type_85_anti-aircraft_artillery_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "WZ554自行高射炮",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "a1e219202dac20ff914ee9ccd99f3aa6",
+            "Name": "WZ554自行高射炮",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "基于型号": "85式高射炮",
+              "炮塔安装平台": "WZ551型装甲车",
+              "装备情况": "仅少量装备部队中",
+              "数据来源": "Artillery_weapon_wiki_20251211/Type_85_anti-aircraft_artillery_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SG ADS防空系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "bf0eb89ecddf26ddceaf0e5419366a64",
+            "Name": "SG ADS防空系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "基于型号": "85式高射炮",
+              "改进版本年份": "2005年",
+              "组成": "8门85式双管高射炮及一辆指挥车",
+              "指挥车基础": "铁马(Tiema)卡车",
+              "火控系统": "电光火控系统(包括红外激光测距等功能)",
+              "操作员": "专门的操作员",
+              "高射炮瞄准装置": "独立的光学瞄准装置",
+              "炮管冷却方式": "标准配置采用风冷炮管",
+              "射速": "实际射速会相应降低",
+              "数据来源": "Artillery_weapon_wiki_20251211/Type_85_anti-aircraft_artillery_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "87式高射炮",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "64b678a33bda263929614ba8fcbb4433",
+            "Name": "87式高射炮",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "部署国家": "缅甸",
+              "数据来源": "Artillery_weapon_wiki_20251211/Type_85_anti-aircraft_artillery_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "WZ554自行高射炮",
+        "predicate": "基于",
+        "object": "85式高射炮"
+      },
+      {
+        "subject": "SG ADS防空系统",
+        "predicate": "基于",
+        "object": "85式高射炮"
+      },
+      {
+        "subject": "SG ADS防空系统",
+        "predicate": "包含",
+        "object": "85式高射炮"
+      },
+      {
+        "subject": "SG ADS防空系统",
+        "predicate": "包含",
+        "object": "指挥车"
+      },
+      {
+        "subject": "指挥车",
+        "predicate": "基于",
+        "object": "铁马(Tiema)卡车"
+      },
+      {
+        "subject": "87式高射炮",
+        "predicate": "驻扎",
+        "object": "缅甸"
+      }
+    ]
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "dealStatus": 1,
+  "task_id": "26a13882-f968-494a-8443-ca148f44c8d0",
+  "text_id": "r-18",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "GTR18A",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "e28b4799300ea88ebc297cb4a919e9cb",
+            "Name": "GTR18A",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "38厘米(15英寸)",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "翼展": "15厘米(6英寸)",
+              "直径": "5厘米(2英寸)",
+              "最大飞行高度": "550米(1800英尺)",
+              "推进方式": "固体火箭",
+              "昵称": "Smokey Sam",
+              "数据来源": "designation-systems_20251217/r-18"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DGTR18A",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "d9b84a7f555277dca6dd4368e45b4ce2",
+            "Name": "DGTR18A",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "别名": "DGTR18A",
+              "数据来源": "designation-systems_20251217/r-18"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AN/VPQ-1",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "111992b51775eaa117d051a4492452d5",
+            "Name": "AN/VPQ-1",
+            "Model": "AN/VPQ-1",
+            "Alias": "",
+            "Category": "跟踪雷达",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/r-18"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SMU124E",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "b2f3e72b43ee9a695f9eaed805536c20",
+            "Name": "SMU124E",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "编号": "SMU124E",
+              "数据来源": "designation-systems_20251217/r-18"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "GTR18A",
+        "predicate": "使用",
+        "object": "AN/VPQ-1"
+      },
+      {
+        "subject": "GTR18A",
+        "predicate": "隶属",
+        "object": "SMU124E"
+      },
+      {
+        "subject": "DGTR18A",
+        "predicate": "隶属",
+        "object": "GTR18A"
+      }
+    ]
+  }
+}

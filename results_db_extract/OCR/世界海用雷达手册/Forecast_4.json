@@ -1,0 +1,134 @@
+{
+  "dealStatus": 1,
+  "task_id": "a42874db-9ee6-4cad-9dce-73d1a6a6c547",
+  "text_id": "Forecast_4",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "W-120",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "56e926b3367ad85e6218ab4d2fadbefd",
+            "Name": "W-120",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "56km (σ=1m²)",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "W-120 火控系统中的 W-120 雷达已被 W-160 替代",
+            "image_url": "https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl//07223d89-cf93-4afc-9dcf-58bc42675d88/markdown_42/imgs/img_in_image_box_141_1115_579_1431.jpg?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2025-11-20T08%3A16%3A32Z%2F-1%2F%2Fdf53e16b51c1d11f4f8865c9fa4878be1fde3e962f7ba5c3a5c9a8d1b0c70ce1",
+            "ExtendInfo": {
+              "功能": "火炮控制",
+              "频段": "I/J",
+              "研制厂商": "Westinghouse Electric Corporation, Electronic Systems Group",
+              "装备情况": "韩国的一些Tacoma PSMM 5级巡逻快艇",
+              "装备舰型": "100t~2000t 的水面舰艇，如巡逻快艇",
+              "测量精度": "距离：18.4m(4.6km) ±2% (>4.6km), 角度：<2 m rad(方位和仰角)",
+              "覆盖范围": "方位：360°, 仰角：-30° ~ +90°",
+              "跟踪能力": "可跟踪具有角速度 45(°)/s 和速度 2500kn 的目标",
+              "天馈线": "天线类别：抛物面反射体, 天线尺寸：81cm, 极化形式：线极化(垂直)、圆极化(右旋)、圆极化(左旋), 天线增益：34.5dB, 波束宽度：2.8°, 搜索辐射图：10°(方位)×30°(仰角)扫描, 10°(方位)×15°(仰角)扫描",
+              "发射机": "峰值功率：165kW, 脉冲宽度：2μs，0.4μs, 重复频率：500Hz，1000Hz",
+              "接收机": "噪声系数：6.5dB(最大), 灵敏度：-95dBm",
+              "可靠性": "MTBF：300h, MTTR：30min(有机内测试装置)",
+              "电源及功耗": "115V/200V，三相，400Hz，4 线 Y 形接法，6.5kW, 128V(直流)，450W",
+              "体积": "发射机/接收机机柜：1.22m³, 天线/基座组件：1.35m(直径) 2.16m(高度), 显示/控制装置：0.155m³",
+              "质量": "发射机/接收机机柜：327kg, 天线/基座组件：390kg, 显示/控制装置：45.6kg",
+              "数据来源": "世界海用雷达手册/Forecast_4"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Westinghouse Electric Corporation, Electronic Systems Group",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "75b5996411694fd5e49eda338ca6f659",
+            "Name": "Westinghouse Electric Corporation, Electronic Systems Group",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "W-120 雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "研制厂商": "Westinghouse Electric Corporation, Electronic Systems Group",
+              "数据来源": "世界海用雷达手册/Forecast_4"
+            }
+          }
+        ]
+      },
+      {
+        "name": "W-160",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "920cb3b2abf16034af4e9b20549dd690",
+            "Name": "W-160",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "W-120 火控系统中的 W-120 雷达已被 W-160 替代",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "世界海用雷达手册/Forecast_4"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "W-120",
+        "predicate": "制造",
+        "object": "Westinghouse Electric Corporation, Electronic Systems Group"
+      },
+      {
+        "subject": "W-120",
+        "predicate": "使用",
+        "object": "Tacoma PSMM 5级巡逻快艇"
+      },
+      {
+        "subject": "W-120",
+        "predicate": "替代",
+        "object": "W-160"
+      }
+    ]
+  }
+}

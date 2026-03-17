@@ -1,0 +1,95 @@
+{
+  "dealStatus": 1,
+  "task_id": "243d2b94-9666-4ca1-b28a-6f8d1850a415",
+  "text_id": "m197",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "M197自动炮",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "c258f6513a41a0e21affc07e90cd673e",
+            "Name": "M197自动炮",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "通用电气公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/m197"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AH1直升机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "79ef4f62dc17cbab869dc4c9663df0a0",
+            "Name": "AH1直升机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "AH1",
+            "category_code": "",
+            "category_name": "眼镜蛇直升机",
+            "country_code": "",
+            "country_name": "美国",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "是",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/m197"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AA49E7炮塔",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "63fed60d56fdf35142641ac20e4b5c42",
+            "Name": "AA49E7炮塔",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/m197"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "M197自动炮",
+        "predicate": "使用",
+        "object": "AH1直升机"
+      },
+      {
+        "subject": "M197自动炮",
+        "predicate": "使用",
+        "object": "AA49E7炮塔"
+      }
+    ]
+  }
+}

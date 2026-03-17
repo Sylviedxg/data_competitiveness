@@ -1,0 +1,164 @@
+{
+  "dealStatus": 1,
+  "task_id": "edb616b8-0ca8-4182-88de-28c74eb4ab56",
+  "text_id": "000225-takr317",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "National Steel and Shipbuilding Company (NASSCO)",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e2ab86dddad8524dff3a65bee59a34b0",
+            "Name": "National Steel and Shipbuilding Company (NASSCO)",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "造船",
+            "KeyProducts": "大型中速滚装船(LMSR)",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/000225-takr317"
+            }
+          }
+        ]
+      },
+      {
+        "name": "General Dynamics",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "46bc244347324d2bd2dfcffdf0f41381",
+            "Name": "General Dynamics",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "造船、海洋系统、陆地及两栖作战系统、信息系统、商务航空",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/000225-takr317"
+            }
+          }
+        ]
+      },
+      {
+        "name": "大型中速滚装船(LMSR)",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "2928e5a34dfd9e6d8d34cfeba705bb10",
+            "Name": "大型中速滚装船(LMSR)",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "950英尺",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "货物载运空间": "390,000平方英尺",
+              "数据来源": "fas_20251202/000225-takr317"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "3089432016c07276e220ac9d2489f5f4",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/000225-takr317"
+            }
+          }
+        ]
+      },
+      {
+        "name": "圣地亚哥",
+        "type": "港口",
+        "attributes": [
+          {
+            "ID": "6b75e66afce36fe890a03cad06ac8af7",
+            "Name": "圣地亚哥",
+            "e_name": "",
+            "c_name": "",
+            "alt_name": "",
+            "country_code": "",
+            "country_name": "美国",
+            "continent_e_name": "",
+            "continent_c_name": "",
+            "locode": "",
+            "longitude": "",
+            "latitude": "",
+            "port_type": "",
+            "port_type_name": "",
+            "port_type_c_name": "",
+            "related_anch_id": "",
+            "related_anch_name": "",
+            "related_anch_c_name": "",
+            "area_code_name": "",
+            "area_name": "",
+            "area_c_name": "",
+            "anchorages": "",
+            "ports": "",
+            "terminals_cnt": "",
+            "berths_cnt": "",
+            "position_country_code2": "",
+            "position_country_name": "美国",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/000225-takr317"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "National Steel and Shipbuilding Company (NASSCO)",
+        "predicate": "隶属",
+        "object": "General Dynamics"
+      },
+      {
+        "subject": "National Steel and Shipbuilding Company (NASSCO)",
+        "predicate": "制造",
+        "object": "大型中速滚装船(LMSR)"
+      },
+      {
+        "subject": "大型中速滚装船(LMSR)",
+        "predicate": "驻扎",
+        "object": "美国海军"
+      }
+    ]
+  }
+}

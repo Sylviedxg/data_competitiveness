@@ -1,0 +1,85 @@
+{
+  "dealStatus": 1,
+  "task_id": "525ca9df-bbd2-4c05-a8d2-1ed0f337cd5d",
+  "text_id": "q-28",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "RQ28A",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "766f62326d385be65e092362b61bfbd4",
+            "Name": "RQ28A",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "Skydio",
+            "length": "",
+            "weight": "1325克",
+            "image_url": "PEO Aviation(美国陆军), Skydio",
+            "ExtendInfo": {
+              "速度": "最大飞行速度40公里/小时(25英里/小时)",
+              "升限": "3660米(12000英尺)",
+              "航程": "10公里",
+              "续航时间": "约35分钟",
+              "动力系统": "采用电动机驱动",
+              "数据来源": "designation-systems_20251217/q-28"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Skydio",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "0750ff3b75be97f93f028f86cdda0923",
+            "Name": "Skydio",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "无人机研发与制造",
+            "KeyProducts": "RQ28A, X2D",
+            "MajorCustomers": "美国陆军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/q-28"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "1e7d689334cf15be3c1a07a0db386c8d",
+            "Name": "美国陆军",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/q-28"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Skydio",
+        "predicate": "制造",
+        "object": "RQ28A"
+      },
+      {
+        "subject": "美国陆军",
+        "predicate": "采购",
+        "object": "RQ28A"
+      }
+    ]
+  }
+}

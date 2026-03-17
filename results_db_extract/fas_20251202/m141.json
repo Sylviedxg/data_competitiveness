@@ -1,0 +1,192 @@
+{
+  "dealStatus": 1,
+  "task_id": "e15b5ef4-f520-403e-9eb1-fb8344c6eed7",
+  "text_id": "m141",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "M141 地堡摧毁弹药",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "27b2706bff7706bfe3f9cd3e9c7ae988",
+            "Name": "M141 地堡摧毁弹药",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "TACOMARDEC 公司与 Talley Defense Systems (TDS) 公司",
+            "length": "32 英寸",
+            "weight": "15.7 磅",
+            "image_url": "",
+            "ExtendInfo": {
+              "有效射程": "15,500 米",
+              "使用场景": "摧毁由泥土和木材建造的防御工事（如地堡）",
+              "弹头类型": "高爆弹头",
+              "发射器设计": "一次性使用设计",
+              "配备装置": "夜视瞄准装置",
+              "采购数量上限": "6,000 发",
+              "使用时间": "1999 财年",
+              "备注": "仅作为应急储备物资使用",
+              "数据来源": "fas_20251202/m141"
+            }
+          }
+        ]
+      },
+      {
+        "name": "TACOMARDEC 公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "32ccded5963b9e8bd2e30da5116c2169",
+            "Name": "TACOMARDEC 公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "武器系统开发",
+            "KeyProducts": "M141 地堡摧毁弹药",
+            "MajorCustomers": "美国海军陆战队",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/m141"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Talley Defense Systems (TDS) 公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "c1d3b42a8ba5376b1b9da6f1daf31555",
+            "Name": "Talley Defense Systems (TDS) 公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "武器系统开发",
+            "KeyProducts": "M141 地堡摧毁弹药",
+            "MajorCustomers": "美国海军陆战队",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/m141"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军陆战队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "beaa5c18f2ac72c39454bccbb236a4ed",
+            "Name": "美国海军陆战队",
+            "ServiceBranch": "海军陆战队",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/m141"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "6315a71694d3853d4ad1cdb97d9f8085",
+            "Name": "美国陆军",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/m141"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SRAW",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "5f1e1ad11b0d890a9725649b48099cea",
+            "Name": "SRAW",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "使用单位": "美国海军陆战队",
+              "数据来源": "fas_20251202/m141"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MPIM",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "6210b2ee4c818e01485a997cfee37690",
+            "Name": "MPIM",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属单位": "美国陆军",
+              "数据来源": "fas_20251202/m141"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "TACOMARDEC 公司",
+        "predicate": "合作开发",
+        "object": "Talley Defense Systems (TDS) 公司"
+      },
+      {
+        "subject": "TACOMARDEC 公司",
+        "predicate": "制造",
+        "object": "M141 地堡摧毁弹药"
+      },
+      {
+        "subject": "Talley Defense Systems (TDS) 公司",
+        "predicate": "制造",
+        "object": "M141 地堡摧毁弹药"
+      },
+      {
+        "subject": "M141 地堡摧毁弹药",
+        "predicate": "使用",
+        "object": "美国海军陆战队"
+      },
+      {
+        "subject": "M141 地堡摧毁弹药",
+        "predicate": "使用",
+        "object": "美国陆军"
+      },
+      {
+        "subject": "美国海军陆战队",
+        "predicate": "使用",
+        "object": "SRAW"
+      },
+      {
+        "subject": "美国陆军",
+        "predicate": "使用",
+        "object": "MPIM"
+      }
+    ]
+  }
+}

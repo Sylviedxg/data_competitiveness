@@ -1,0 +1,194 @@
+{
+  "dealStatus": 1,
+  "task_id": "4e1c5aa0-d370-4c64-8e8a-82a54b8d73a2",
+  "text_id": "tamir",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "铁穹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "41c66f5c43a19f79cfca74eff5028230",
+            "Name": "铁穹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "以色列",
+            "manufacturer": "以色列公司拉斐尔",
+            "length": "3米",
+            "weight": "90公斤",
+            "image_url": "",
+            "ExtendInfo": {
+              "飞行速度": "马赫2.2",
+              "最大拦截距离": "70公里",
+              "推进方式": "固体燃料火箭",
+              "有效拦截距离": "470公里",
+              "更新日期": "2024年8月3日",
+              "数据来源": "designation-systems_20251217/tamir"
+            }
+          }
+        ]
+      },
+      {
+        "name": "塔米尔",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "2a9cec8f9cc9a3c21444b1070b7bd3f7",
+            "Name": "塔米尔",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "以色列",
+            "manufacturer": "以色列航空航天工业公司",
+            "length": "3米",
+            "weight": "90公斤",
+            "image_url": "",
+            "ExtendInfo": {
+              "直径": "16厘米",
+              "飞行速度": "马赫2.2",
+              "最大拦截距离": "70公里",
+              "推进方式": "固体燃料火箭",
+              "有效拦截距离": "470公里",
+              "更新日期": "2024年8月3日",
+              "数据来源": "designation-systems_20251217/tamir"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SkyHunter",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "30093db2fc4655101e39cbd3e9a0e4d4",
+            "Name": "SkyHunter",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "雷神公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "更新日期": "2024年8月3日",
+              "数据来源": "designation-systems_20251217/tamir"
+            }
+          }
+        ]
+      },
+      {
+        "name": "拉斐尔",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "75de0732ad1b28b07c20bbf418ee3f02",
+            "Name": "拉斐尔",
+            "Country": "以色列",
+            "FoundedYear": "",
+            "BusinessScope": "研发与制造防御系统",
+            "KeyProducts": "铁穹、塔米尔导弹",
+            "MajorCustomers": "以色列、美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/tamir"
+            }
+          }
+        ]
+      },
+      {
+        "name": "雷神公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "de08aab7646681685586d0a69797d35b",
+            "Name": "雷神公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "导弹系统研发与推广",
+            "KeyProducts": "SkyHunter导弹",
+            "MajorCustomers": "美国、以色列",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/tamir"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "dbb523b57747a7f9ce14831c33cb28ff",
+            "Name": "美国陆军",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/tamir"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军陆战队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "8279eda3a89822ba53928d5c1989a3fd",
+            "Name": "美国海军陆战队",
+            "ServiceBranch": "海军陆战队",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/tamir"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "铁穹",
+        "predicate": "使用",
+        "object": "塔米尔"
+      },
+      {
+        "subject": "塔米尔",
+        "predicate": "被重新命名",
+        "object": "SkyHunter"
+      },
+      {
+        "subject": "拉斐尔",
+        "predicate": "协同",
+        "object": "雷神公司"
+      },
+      {
+        "subject": "美国陆军",
+        "predicate": "采购",
+        "object": "铁穹"
+      },
+      {
+        "subject": "美国陆军",
+        "predicate": "采购",
+        "object": "塔米尔"
+      },
+      {
+        "subject": "美国海军陆战队",
+        "predicate": "计划采购",
+        "object": "铁穹"
+      },
+      {
+        "subject": "美国海军陆战队",
+        "predicate": "计划采购",
+        "object": "塔米尔"
+      }
+    ]
+  }
+}

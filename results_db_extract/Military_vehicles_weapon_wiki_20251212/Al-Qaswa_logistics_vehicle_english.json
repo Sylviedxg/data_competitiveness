@@ -1,0 +1,101 @@
+{
+  "dealStatus": 1,
+  "task_id": "64d14780-9afd-45fa-b254-3cef9aac4a64",
+  "text_id": "Al-Qaswa_logistics_vehicle_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "塔尔哈",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "65bff74f1d93ed94b14c7f432994e9b6",
+            "Name": "塔尔哈",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "巴基斯坦",
+            "manufacturer": "Heavy Industries Taxila",
+            "length": "5.55米",
+            "weight": "12.5吨",
+            "image_url": "",
+            "ExtendInfo": {
+              "宽度": "2.5米",
+              "高度": "2.6米",
+              "乘员": "1名驾驶员 12名乘客",
+              "材料": "5083铝合金",
+              "主要武器": "Baktar Shikan反坦克导弹(Maaz型), RBS70防空导弹(Mouz型)",
+              "辅助武器": "7.62毫米或12.7毫米机枪",
+              "发动机": "Detroit Diesel 6V53T发动机(功率275马力), Kharkiv Morozov Machine Building Design Bureau UTD20发动机(功率330马力)",
+              "传动系统": "Allison TX 1001A变速箱",
+              "悬挂系统": "扭杆式悬挂系统,配备液压减震器",
+              "燃油容量": "360升",
+              "续航里程": "510公里",
+              "最大速度": "68公里/小时",
+              "服役时间": "自2002年起投入使用,目前仍在服役中",
+              "使用者": "伊拉克,巴基斯坦",
+              "参与战争": "利亚里行动(Operation Lyari), 反恐战争(War on Terror), 伊拉克内战(2006-2008年)",
+              "研发背景": "基于M113A2型号,后续经过升级和改进,形成了多个衍生版本",
+              "特点": "车体采用增强型的5083铝合金制成,具有出色的防弹性能;发动机舱可安装不同功率的柴油发动机(275马力或330马力);车身各部位均设有射击口,便于乘员在战斗中还击;为执法部门提供了加厚装甲的版本,能够抵御12.7毫米重机枪的攻击",
+              "市场推广": "巴基斯坦军方是该装甲车的首批用户,计划到2010年部署2000辆塔尔哈装甲车;2004年,伊拉克国防部订购了44辆塔尔哈装甲车及60辆安保车辆",
+              "衍生型号": "塔尔哈I(Talha I), 塔尔哈LEA(Talha LEA), 萨阿德(Saad), 火炮支援车辆(FSV), 装甲指挥控制车辆",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Al-Qaswa_logistics_vehicle_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "伊拉克第3师",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "896ad48469e4e8288c36330ac40476ea",
+            "Name": "伊拉克第3师",
+            "ServiceBranch": "陆军",
+            "Country": "伊拉克",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Al-Qaswa_logistics_vehicle_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "伊拉克第9装甲师",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "812fe252097dbef6678717010d582ce0",
+            "Name": "伊拉克第9装甲师",
+            "ServiceBranch": "陆军",
+            "Country": "伊拉克",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Al-Qaswa_logistics_vehicle_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "塔尔哈",
+        "predicate": "驻扎",
+        "object": "伊拉克第3师"
+      },
+      {
+        "subject": "塔尔哈",
+        "predicate": "驻扎",
+        "object": "伊拉克第9装甲师"
+      },
+      {
+        "subject": "塔尔哈",
+        "predicate": "制造",
+        "object": "Heavy Industries Taxila"
+      }
+    ]
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "dealStatus": 1,
+  "task_id": "79852fd2-fb08-4313-978e-acaeb221f0b9",
+  "text_id": "Fort_De_Lesseps",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "摩根要塞",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "a2a7531bc6e09a9271d0c87eced0bf44",
+            "Name": "摩根要塞",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "美国陆军海岸炮兵部队",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "巴拿马的科尔恩北部",
+              "现状": "从1913年一直使用到1955年",
+              "数据来源": "military_supply_depot_251217/Fort_De_Lesseps"
+            }
+          }
+        ]
+      },
+      {
+        "name": "摩根炮台",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "3f41ba7e979afd367355247322e0aaa1",
+            "Name": "摩根炮台",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "装备时间": "1913年",
+              "现状": "使用到1955年",
+              "数据来源": "military_supply_depot_251217/Fort_De_Lesseps"
+            }
+          }
+        ]
+      },
+      {
+        "name": "华盛顿酒店",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "200c1f95bbde862c6bfc9247000d8374",
+            "Name": "华盛顿酒店",
+            "Location": "摩根要塞附近",
+            "Description": "",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Fort_De_Lesseps"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "摩根要塞",
+        "predicate": "位于",
+        "object": "巴拿马的科尔恩北部"
+      },
+      {
+        "subject": "摩根要塞",
+        "predicate": "隶属",
+        "object": "美国陆军海岸炮兵部队"
+      },
+      {
+        "subject": "摩根炮台",
+        "predicate": "位于",
+        "object": "摩根要塞"
+      },
+      {
+        "subject": "摩根炮台",
+        "predicate": "装备时间",
+        "object": "1913年"
+      },
+      {
+        "subject": "摩根炮台",
+        "predicate": "现状",
+        "object": "使用到1955年"
+      },
+      {
+        "subject": "华盛顿酒店",
+        "predicate": "位于",
+        "object": "摩根要塞附近"
+      }
+    ]
+  }
+}

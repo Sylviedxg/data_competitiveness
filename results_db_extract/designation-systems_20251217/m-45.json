@@ -1,0 +1,93 @@
+{
+  "dealStatus": 1,
+  "task_id": "fcc07aa8-f843-4cd7-a1da-3d7f994e8318",
+  "text_id": "m-45",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AGM45 Shrike",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "c275323eae46569b5e279a07c6ab876c",
+            "Name": "AGM45 Shrike",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "德州仪器公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "AGM45A",
+              "战斗部": "MK 5 MOD 0/MK 86 MOD 0 (67.5公斤), WAU8B (66.6公斤)",
+              "发动机": "Rocketdyne MK 39固体燃料火箭发动机, 部分型号使用Aerojet MK 53 MOD 1发动机",
+              "制导系统": "通过前部的十字形控制翼进行飞行控制",
+              "引信类型": "双模式引信(近距/撞击触发式)",
+              "训练弹型号": "AGM45A训练弹",
+              "训练弹特点": "发动机和制导系统与AGM45A相同, 但弹头为惰性材料",
+              "数据来源": "designation-systems_20251217/m-45"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德州仪器公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "7b2cd0634e26ace42554cafa7cf39944",
+            "Name": "德州仪器公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "导弹制造",
+            "KeyProducts": "AGM45 Shrike导弹",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-45"
+            }
+          }
+        ]
+      },
+      {
+        "name": "S-75地对空导弹系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "eeabba58b787adafe7ca02ec8c344df8",
+            "Name": "S-75地对空导弹系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "北约代号": "SA-2 Guideline",
+              "数据来源": "designation-systems_20251217/m-45"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "德州仪器公司",
+        "predicate": "制造",
+        "object": "AGM45 Shrike"
+      },
+      {
+        "subject": "AGM45 Shrike",
+        "predicate": "用于对抗",
+        "object": "S-75地对空导弹系统"
+      }
+    ]
+  }
+}

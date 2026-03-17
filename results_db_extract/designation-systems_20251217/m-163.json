@@ -1,0 +1,157 @@
+{
+  "dealStatus": 1,
+  "task_id": "c84f645e-7ece-4e49-bfff-4b2464ce73a7",
+  "text_id": "m-163",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "GQM163 Coyote",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "2a164d28ee075185a061f055962e5efc",
+            "Name": "GQM163 Coyote",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "轨道科学公司",
+            "length": "5.60米(不含助推器)/ 9.53米(含助推器)",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "直径": "35厘米",
+              "速度": "2.8马赫",
+              "射程": "110公里",
+              "推进系统": "Hercules MK 70固体燃料火箭; Aerojet MARCR282固体燃料火箭冲压发动机",
+              "数据来源": "designation-systems_20251217/m-163"
+            }
+          }
+        ]
+      },
+      {
+        "name": "轨道科学公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e1da6134583c77f4da4e1d05e6f58557",
+            "Name": "轨道科学公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "靶机研发与生产",
+            "KeyProducts": "GQM163 Coyote",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-163"
+            }
+          }
+        ]
+      },
+      {
+        "name": "RIM67 Standard ER",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "a49985daa76fa244251aef8f2e5d2365",
+            "Name": "RIM67 Standard ER",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "RIM67 Standard ER",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-163"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "457b83d24f36f05bf55ae136213076a8",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-163"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Aerojet MARCR282固体燃料火箭冲压发动机",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "712bf3c67d332b2db429375634b83b5c",
+            "Name": "Aerojet MARCR282固体燃料火箭冲压发动机",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Aerojet",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-163"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Hercules MK 70",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "af72948046c18615e047bf20e8121aef",
+            "Name": "Hercules MK 70",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Hercules",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-163"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "轨道科学公司",
+        "predicate": "制造",
+        "object": "GQM163 Coyote"
+      },
+      {
+        "subject": "美国海军",
+        "predicate": "使用",
+        "object": "GQM163 Coyote"
+      },
+      {
+        "subject": "GQM163 Coyote",
+        "predicate": "使用",
+        "object": "Hercules MK 70"
+      },
+      {
+        "subject": "GQM163 Coyote",
+        "predicate": "使用",
+        "object": "Aerojet MARCR282固体燃料火箭冲压发动机"
+      }
+    ]
+  }
+}

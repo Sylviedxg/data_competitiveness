@@ -1,0 +1,222 @@
+{
+  "dealStatus": 1,
+  "task_id": "94661ace-1a4d-4626-b20d-6a3ea1dc6ab0",
+  "text_id": "Araxos",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "阿拉克索斯机场",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "478b9b85f13ae3952746b16d2c611369",
+            "Name": "阿拉克索斯机场",
+            "acquire_time": "",
+            "icao": "",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "",
+            "apttype_name": "",
+            "country_code": "",
+            "country_name": "",
+            "state": "",
+            "city": "",
+            "full_name": "",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "",
+            "taf_elevation_m": "",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "airport_use": "",
+            "runways_count": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "IATA代码": "GPA",
+              "ICAO代码": "LGRX",
+              "跑道长度": "3352米",
+              "方向代码": "1836",
+              "描述": "该机场是距离帕特拉斯这座大城市最近的机场。",
+              "数据来源": "military_supply_depot_251217/Araxos"
+            }
+          }
+        ]
+      },
+      {
+        "name": "希腊空军116战斗联队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "08b4dddd482d6c8dc138d404177ecb0c",
+            "Name": "希腊空军116战斗联队",
+            "ServiceBranch": "空军",
+            "Country": "希腊",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Araxos"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第335轰炸中队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "e6256ea9e48ce105ca895e4534b2b694",
+            "Name": "第335轰炸中队",
+            "ServiceBranch": "空军",
+            "Country": "希腊",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Araxos"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第336轰炸中队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "258879a738bcebc97c7834a2e166a687",
+            "Name": "第336轰炸中队",
+            "ServiceBranch": "空军",
+            "Country": "希腊",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Araxos"
+            }
+          }
+        ]
+      },
+      {
+        "name": "F16CD Block 52战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "29136bd5124f2a7f7a1f72382efc1362",
+            "Name": "F16CD Block 52战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造国家": "美国",
+              "数据来源": "military_supply_depot_251217/Araxos"
+            }
+          }
+        ]
+      },
+      {
+        "name": "B61核炸弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "88228467dc44e7601b524ee629557a29",
+            "Name": "B61核炸弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Araxos"
+            }
+          }
+        ]
+      },
+      {
+        "name": "WS3武器储存与安全系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "d7fbce223113cc71e290212abe2d5098",
+            "Name": "WS3武器储存与安全系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "美国",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Araxos"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "希腊空军116战斗联队",
+        "predicate": "驻扎",
+        "object": "阿拉克索斯军事基地"
+      },
+      {
+        "subject": "第335轰炸中队",
+        "predicate": "隶属",
+        "object": "希腊空军116战斗联队"
+      },
+      {
+        "subject": "第336轰炸中队",
+        "predicate": "隶属",
+        "object": "希腊空军116战斗联队"
+      },
+      {
+        "subject": "F16CD Block 52战斗机",
+        "predicate": "使用",
+        "object": "第335轰炸中队"
+      },
+      {
+        "subject": "F16CD Block 52战斗机",
+        "predicate": "使用",
+        "object": "第336轰炸中队"
+      },
+      {
+        "subject": "B61核炸弹",
+        "predicate": "储存",
+        "object": "阿拉克索斯军事基地"
+      },
+      {
+        "subject": "WS3武器储存与安全系统",
+        "predicate": "驻扎",
+        "object": "阿拉克索斯军事基地"
+      },
+      {
+        "subject": "阿拉克索斯机场",
+        "predicate": "位于",
+        "object": "阿拉克索斯"
+      },
+      {
+        "subject": "阿拉克索斯机场",
+        "predicate": "共用跑道",
+        "object": "阿拉克索斯军事基地"
+      }
+    ]
+  }
+}

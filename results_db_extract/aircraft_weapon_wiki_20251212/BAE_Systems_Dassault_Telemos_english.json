@@ -1,0 +1,123 @@
+{
+  "dealStatus": 1,
+  "task_id": "46798cc5-32a0-409d-aba4-b5657912d56e",
+  "text_id": "BAE_Systems_Dassault_Telemos_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Telemos",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "0214615a2b22e8166ff0660ef8405108",
+            "Name": "Telemos",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "BAE Systems(英国)与达索(法国)",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "无人驾驶飞行器(UAV)",
+              "国家起源": "英国",
+              "开发状态": "已取消",
+              "数据来源": "aircraft_weapon_wiki_20251212/BAE_Systems_Dassault_Telemos_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "BAE Systems",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "d1b757c46551303a4f9c4343c99b7c02",
+            "Name": "BAE Systems",
+            "Country": "英国",
+            "FoundedYear": "",
+            "BusinessScope": "国防装备制造",
+            "KeyProducts": "Mantis型号无人机",
+            "MajorCustomers": "英国皇家空军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/BAE_Systems_Dassault_Telemos_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "达索",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "4e4705ca4b412ed5887a099656fce604",
+            "Name": "达索",
+            "Country": "法国",
+            "FoundedYear": "",
+            "BusinessScope": "国防装备制造",
+            "KeyProducts": "Telemos无人机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/BAE_Systems_Dassault_Telemos_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Mantis",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "acc376617df06a48d1b76096af39ab95",
+            "Name": "Mantis",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "BAE Systems",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "首次飞行时间": "2009年",
+              "数据来源": "aircraft_weapon_wiki_20251212/BAE_Systems_Dassault_Telemos_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "BAE Systems",
+        "predicate": "制造",
+        "object": "Mantis"
+      },
+      {
+        "subject": "BAE Systems",
+        "predicate": "协同",
+        "object": "达索"
+      },
+      {
+        "subject": "BAE Systems",
+        "predicate": "参与开发",
+        "object": "Telemos"
+      },
+      {
+        "subject": "达索",
+        "predicate": "参与开发",
+        "object": "Telemos"
+      },
+      {
+        "subject": "Telemos",
+        "predicate": "基于",
+        "object": "Mantis"
+      }
+    ]
+  }
+}

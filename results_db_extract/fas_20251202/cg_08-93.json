@@ -1,0 +1,145 @@
+{
+  "dealStatus": 1,
+  "task_id": "06c26435-0acd-472f-b026-7fb68aed63f1",
+  "text_id": "cg_08-93",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "CG-47级舰船",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "c81805199b5a74caba3496aff22c0e3f",
+            "Name": "CG-47级舰船",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "问题描述": "火控系统存在缺陷，馈源加热器存在故障，导致无法正常工作",
+              "数据来源": "fas_20251202/cg_08-93"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Raytheon公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "2109c4425b1c2cc157aeeb6ea1645bbc",
+            "Name": "Raytheon公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "提供舰船相关设备和技术支持",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/cg_08-93"
+            }
+          }
+        ]
+      },
+      {
+        "name": "N. Smithson先生",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "63e17acae4f4c8d20e56d4da6e152477",
+            "Name": "N. Smithson先生",
+            "FullName": "N. Smithson",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "PMS400F511",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "联系方式": "DSN:3325981, 电话:703-6025981",
+              "数据来源": "fas_20251202/cg_08-93"
+            }
+          }
+        ]
+      },
+      {
+        "name": "T. Petito先生",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "c236766e7a51ca04b29ea61a1d080180",
+            "Name": "T. Petito先生",
+            "FullName": "T. Petito",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "NSWCPHD, 代码4C12",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "联系方式": "DSN:5517377, 电话:805-9827377",
+              "数据来源": "fas_20251202/cg_08-93"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "CG-47级舰船",
+        "predicate": "检查",
+        "object": "馈源加热器"
+      },
+      {
+        "subject": "Raytheon公司",
+        "predicate": "检查",
+        "object": "CG-47号舰上的主天线及辅助天线所使用的馈源加热器"
+      },
+      {
+        "subject": "N. Smithson先生",
+        "predicate": "联系",
+        "object": "CG-47级舰船"
+      },
+      {
+        "subject": "T. Petito先生",
+        "predicate": "支援",
+        "object": "CG-47级舰船"
+      }
+    ]
+  }
+}

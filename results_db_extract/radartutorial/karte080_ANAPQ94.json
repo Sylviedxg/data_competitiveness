@@ -1,0 +1,116 @@
+{
+  "dealStatus": 1,
+  "task_id": "de8eed02-71b1-49e0-b543-da320bd8685a",
+  "text_id": "karte080_ANAPQ94",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANAPQ94",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "39df64223d9576894fd0bd641997888e",
+            "Name": "ANAPQ94",
+            "Model": "ANAPQ94",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "是对ANAPQ84的改进版本,采用了更大的抛物面反射器(直径21英寸),因此Crusader战机的机头部分也必须进行相应的改造以适应新的雷达系统",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "160 kW",
+            "AveragePower": "94 W",
+            "RPM": "",
+            "Platform": "Vought F8DE Crusader战机",
+            "Time": "",
+            "Status": "",
+            "image_url": "s.svg",
+            "ExtendInfo": {
+              "频率": "87009600 MHz(X波段)",
+              "脉冲重复频率(PRF)": "1.2 kHz",
+              "脉冲宽度": "0.7 s",
+              "探测距离": "60海里(约111公里)",
+              "波束宽度": "4度",
+              "工作频段": "X波段(IEEE命名方式)或I波段(NATO命名方式)",
+              "数据来源": "radartutorial/karte080_ANAPQ94"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Vought F8DE Crusader",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "3fc2acafd18ae8bc09c46a5b9fca53e0",
+            "Name": "Vought F8DE Crusader",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载平台": "ANAPQ94雷达",
+              "数据来源": "radartutorial/karte080_ANAPQ94"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "8bd6bca09a2455dcdf74fcdf0c279c99",
+            "Name": "Christian Wolff",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Christian Wolff",
+              "备注": "本文遵循以下许可协议发布: - GNU自由文档许可证(GNU Free Documentation License) - 创作共用署名-相同方式共享3.0未本地化许可证(Creative Commons Attribution-Share Alike 3.0 Unported License) 可能还适用其他附加条款",
+              "数据来源": "radartutorial/karte080_ANAPQ94"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANAPQ94",
+        "predicate": "使用",
+        "object": "Vought F8DE Crusader"
+      },
+      {
+        "subject": "Christian Wolff",
+        "predicate": "制造",
+        "object": "ANAPQ94"
+      }
+    ]
+  }
+}

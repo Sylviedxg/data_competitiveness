@@ -1,0 +1,173 @@
+{
+  "dealStatus": 1,
+  "task_id": "fbdff963-26cd-4aec-bc53-d2417aa45f24",
+  "text_id": "VK_45.02_P_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "VK 45.02 (P)",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "c97cef83e26c3499130988543e8224c1",
+            "Name": "VK 45.02 (P)",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "10.71米",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "产地": "纳粹德国",
+              "质量": "57吨",
+              "宽度": "3.32米",
+              "高度": "2.95米",
+              "乘员人数": "5人",
+              "主武器": "1门8.8厘米KwK 43火炮",
+              "副武器": "2挺7.92毫米MG 34机枪",
+              "发动机": "2台保时捷Type 1013汽油发动机(总功率680马力/500千瓦)",
+              "悬挂系统": "扭杆式悬挂",
+              "最高时速": "38公里/小时",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/VK_45.02_P_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "保时捷有限公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "59cdc0ae39653bc917d38e0b9aa0c6bf",
+            "Name": "保时捷有限公司",
+            "Country": "纳粹德国",
+            "FoundedYear": "1931年4月",
+            "BusinessScope": "发动机及汽车制造相关的技术研发与咨询服务",
+            "KeyProducts": "VK 45.02 (P) 坦克设计",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/VK_45.02_P_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "费迪南德保时捷",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "e890f3fd62de783222bd9e587e1f0675",
+            "Name": "费迪南德保时捷",
+            "FullName": "费迪南德保时捷",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "纳粹德国",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/VK_45.02_P_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "亨舍尔",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "57a0202ca9e7474cbdaa9d6c2aeee612",
+            "Name": "亨舍尔",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "虎II坦克",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/VK_45.02_P_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "克虏伯公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "9ba0efd8c83d653766f7826b39848e14",
+            "Name": "克虏伯公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "炮塔",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/VK_45.02_P_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "虎II坦克",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "b20734b914b053c1aef53a6de458fbb2",
+            "Name": "虎II坦克",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "亨舍尔",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/VK_45.02_P_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "VK 45.02 (P)",
+        "predicate": "制造",
+        "object": "保时捷有限公司"
+      },
+      {
+        "subject": "VK 45.02 (P)",
+        "predicate": "竞争",
+        "object": "虎II坦克"
+      },
+      {
+        "subject": "克虏伯公司",
+        "predicate": "制造",
+        "object": "炮塔"
+      },
+      {
+        "subject": "炮塔",
+        "predicate": "使用",
+        "object": "虎II坦克"
+      },
+      {
+        "subject": "保时捷有限公司",
+        "predicate": "设计",
+        "object": "VK 45.02 (P)"
+      }
+    ]
+  }
+}

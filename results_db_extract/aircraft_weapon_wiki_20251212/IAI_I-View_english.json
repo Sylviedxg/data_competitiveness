@@ -1,0 +1,112 @@
+{
+  "dealStatus": 1,
+  "task_id": "bf0f0b2c-3c75-4fef-9145-7c55393af322",
+  "text_id": "IAI_I-View_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "IAI IView",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "b404f76cf983a1e3f36dd31ebc44e655",
+            "Name": "IAI IView",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "以色列航空航天工业公司",
+            "length": "2.90米",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "侦察型无人机",
+              "国籍": "以色列",
+              "载荷能力": "14公斤",
+              "翼展": "3.96米",
+              "总重量": "104公斤",
+              "动力系统": "1台Dale DH290发动机(功率19千瓦)",
+              "最大飞行速度": "185公里/小时",
+              "续航时间": "6小时",
+              "最大飞行高度": "1,500米",
+              "数据来源": "aircraft_weapon_wiki_20251212/IAI_I-View_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "以色列航空航天工业公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "5c09aa7235706e81feadb0acdc8e08ec",
+            "Name": "以色列航空航天工业公司",
+            "Country": "以色列",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "以色列航空航天工业公司",
+              "数据来源": "aircraft_weapon_wiki_20251212/IAI_I-View_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "俄罗斯",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "b8907575a166ef26c9ea44cb6e3abef6",
+            "Name": "俄罗斯",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/IAI_I-View_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "澳大利亚国防部",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "8160757cc7de94e785c6793c20c5e1d6",
+            "Name": "澳大利亚国防部",
+            "ServiceBranch": "国防部",
+            "Country": "澳大利亚",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/IAI_I-View_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "IAI IView",
+        "predicate": "制造",
+        "object": "以色列航空航天工业公司"
+      },
+      {
+        "subject": "俄罗斯",
+        "predicate": "采购",
+        "object": "IAI IView"
+      },
+      {
+        "subject": "澳大利亚国防部",
+        "predicate": "采购",
+        "object": "IAI IView"
+      }
+    ]
+  }
+}

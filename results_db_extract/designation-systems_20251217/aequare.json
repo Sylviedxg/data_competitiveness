@@ -1,0 +1,172 @@
+{
+  "dealStatus": 1,
+  "task_id": "72592591-c318-4e0b-a007-51fc9bb676a1",
+  "text_id": "aequare",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "埃奎尔",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "2ac29c1133a717f6ab7855efa0340c1e",
+            "Name": "埃奎尔",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "无人飞行器",
+            "update_time": "2004年5月5日",
+            "image_url": "",
+            "ExtendInfo": {
+              "长度": "2.26米(7英尺5英寸)",
+              "翼展": "2.29米(7英尺6英寸)",
+              "重量": "63.5千克(140磅)",
+              "速度": "185公里/小时(115英里/小时)",
+              "航程": "320公里(200英里)",
+              "续航时间": "2小时",
+              "动力系统": "McCulloch MC101活塞发动机(功率:9.3千瓦/12.5马力)",
+              "制造国家": "美国",
+              "制造商": "洛克希德导弹与航天公司",
+              "数据来源": "designation-systems_20251217/aequare"
+            }
+          }
+        ]
+      },
+      {
+        "name": "F-4幻影战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "6f9fbc5d6023a5b2490404707526312c",
+            "Name": "F-4幻影战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造国家": "美国",
+              "数据来源": "designation-systems_20251217/aequare"
+            }
+          }
+        ]
+      },
+      {
+        "name": "洛克希德导弹与航天公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "0d7468fc5946d967fc7f21db14fc1c72",
+            "Name": "洛克希德导弹与航天公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "导弹与航天系统",
+            "KeyProducts": "埃奎尔无人机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/aequare"
+            }
+          }
+        ]
+      },
+      {
+        "name": "数据链装置",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "618f7965e9022e3ca10a88798d3950a8",
+            "Name": "数据链装置",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "作用": "用于接收无人机拍摄的图像及传感器数据,以及实现对无人机的远程控制",
+              "数据来源": "designation-systems_20251217/aequare"
+            }
+          }
+        ]
+      },
+      {
+        "name": "地面控制站",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "cdd18b85baa3518f0b78d59903422216",
+            "Name": "地面控制站",
+            "Location": "",
+            "Description": "用于与无人机进行双向实时通信",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/aequare"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "埃奎尔",
+        "predicate": "使用",
+        "object": "激光瞄准装置"
+      },
+      {
+        "subject": "埃奎尔",
+        "predicate": "使用",
+        "object": "数据链装置"
+      },
+      {
+        "subject": "埃奎尔",
+        "predicate": "驻扎",
+        "object": "F-4幻影战斗机"
+      },
+      {
+        "subject": "F-4幻影战斗机",
+        "predicate": "使用",
+        "object": "数据链装置"
+      },
+      {
+        "subject": "洛克希德导弹与航天公司",
+        "predicate": "制造",
+        "object": "埃奎尔"
+      }
+    ]
+  }
+}

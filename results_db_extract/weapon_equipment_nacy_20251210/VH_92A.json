@@ -1,0 +1,127 @@
+{
+  "dealStatus": 1,
+  "task_id": "d68b0e36-123a-4555-bf74-cbebfa5443ab",
+  "text_id": "VH_92A",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "VH92A",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "fb1a679dfdf985dfe9941e79d844dec9",
+            "Name": "VH92A",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "2021年12月",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造国家": "美国",
+              "制造商": "西科斯基公司",
+              "长度": "69英尺(21米)",
+              "高度": "18英尺(5.5米)",
+              "最大起飞重量": "27,700磅",
+              "乘员编制": "两名飞行员一名通信系统操作员一名机组主管以及最多14名乘客",
+              "所属军种": "海军陆战队",
+              "数据来源": "weapon_equipment_nacy_20251210/VH_92A"
+            }
+          }
+        ]
+      },
+      {
+        "name": "西科斯基公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "c2a53c95f62f028656f84a18949d5d37",
+            "Name": "西科斯基公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "直升机研发与制造",
+            "KeyProducts": "VH92A",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_equipment_nacy_20251210/VH_92A"
+            }
+          }
+        ]
+      },
+      {
+        "name": "洛克希德马丁集团",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "d6649f08e22034dc3402555e0daca84e",
+            "Name": "洛克希德马丁集团",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "航空航天与国防系统",
+            "KeyProducts": "西科斯基公司",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_equipment_nacy_20251210/VH_92A"
+            }
+          }
+        ]
+      },
+      {
+        "name": "通用电气",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "ef748d0fcf04abee909e3dbabc6fb2ef",
+            "Name": "通用电气",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "涡轮轴发动机制造",
+            "KeyProducts": "CT78A6涡轮轴发动机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_equipment_nacy_20251210/VH_92A"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "VH92A",
+        "predicate": "制造",
+        "object": "西科斯基公司"
+      },
+      {
+        "subject": "西科斯基公司",
+        "predicate": "隶属",
+        "object": "洛克希德马丁集团"
+      },
+      {
+        "subject": "VH92A",
+        "predicate": "驻扎",
+        "object": "白宫军事办公室"
+      },
+      {
+        "subject": "VH92A",
+        "predicate": "使用",
+        "object": "通用电气"
+      }
+    ]
+  }
+}

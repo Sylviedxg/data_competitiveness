@@ -1,0 +1,160 @@
+{
+  "dealStatus": 1,
+  "task_id": "70d77c58-a769-4c09-afc2-61d05c29433a",
+  "text_id": "karte089_ANAPS96",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANAPS96",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "d17b10034024ee57e2356d306a5a5c08",
+            "Name": "ANAPS96",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "通用电气(General Electric)",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "200370 公里",
+            "Altitude": "30,000英尺/9,150米",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "1 MW",
+            "AveragePower": "3.8 kW",
+            "RPM": "5",
+            "Platform": "诺斯罗普格鲁曼 E2A 飞机",
+            "Time": "1964年",
+            "Status": "",
+            "image_url": "s.svg",
+            "ExtendInfo": {
+              "语言支持": "德语(Deutsch) 英语(English) 西班牙语(Espaol) 法语(Franais) 意大利语(Italiano) 荷兰语 波兰语(Polska) 葡萄牙语(Portugus) 罗马尼亚语(Romn) 土耳其语(Trke)",
+              "频率": "400450 MHz(UHF频段)",
+              "脉冲宽度": "12.8 s",
+              "接收频率": "300 Hz",
+              "探测范围": "200370 公里",
+              "波束宽度": "7.1",
+              "天线旋转速度": "5 转/分钟(5 rpm)",
+              "描述": "ANAPS96是一款工作在UHF频段的机载早期预警雷达,安装在一个直径为24英尺的旋转圆顶结构内。该圆顶结构不仅容纳了主雷达的天线阵列,还配备了用于识别敌我目标的ANAPX7系统。该雷达能够在飞机飞行高度(30,000英尺/9,150米)下,对半径达200海里(370公里)范围内的海面和天空区域进行监测,并具备自动目标跟踪功能。",
+              "敌我识别": "ANAPX7系统",
+              "数据来源": "radartutorial/karte089_ANAPS96"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ANAPX7",
+        "type": "敌我识别系统",
+        "attributes": [
+          {
+            "ID": "efd866102c9a38e668d82b382c4050c4",
+            "Name": "ANAPX7",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Mode": "",
+            "Crypto": "",
+            "ReplyDelay": "",
+            "Sensitivity": "",
+            "PeakPower": "",
+            "Platform": "ANAPS96雷达",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "用于识别敌我目标",
+              "数据来源": "radartutorial/karte089_ANAPS96"
+            }
+          }
+        ]
+      },
+      {
+        "name": "诺斯罗普格鲁曼 E2A",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "9a482b24645fbb4a0a8edc3512902b49",
+            "Name": "诺斯罗普格鲁曼 E2A",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "配备 ANAPS96 雷达",
+              "数据来源": "radartutorial/karte089_ANAPS96"
+            }
+          }
+        ]
+      },
+      {
+        "name": "通用电气",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "d08ddbfb9c5549032852ef39d89189f8",
+            "Name": "通用电气",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "ANAPS96雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "通用电气(General Electric)",
+              "数据来源": "radartutorial/karte089_ANAPS96"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANAPS96",
+        "predicate": "使用",
+        "object": "诺斯罗普格鲁曼 E2A"
+      },
+      {
+        "subject": "ANAPS96",
+        "predicate": "使用",
+        "object": "ANAPX7"
+      },
+      {
+        "subject": "ANAPX7",
+        "predicate": "驻扎",
+        "object": "ANAPS96"
+      },
+      {
+        "subject": "通用电气",
+        "predicate": "制造",
+        "object": "ANAPS96"
+      }
+    ]
+  }
+}

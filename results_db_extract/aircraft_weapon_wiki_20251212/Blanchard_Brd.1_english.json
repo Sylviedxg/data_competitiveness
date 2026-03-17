@@ -1,0 +1,137 @@
+{
+  "dealStatus": 1,
+  "task_id": "bdab48bd-1e25-4064-8d60-f21ba64a9162",
+  "text_id": "Blanchard_Brd.1_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Brd.1",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "1f910d36b43e5cebdacd7775d1b02ddc",
+            "Name": "Brd.1",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "侦察飞艇",
+              "制造商": "Socit des Avions Blanchard",
+              "主要使用者": "法国海军(Aronautique Maritime)",
+              "生产数量": "24架",
+              "首次亮相": "1923年",
+              "首飞": "1922年",
+              "退役时间": "1926年",
+              "机体结构": "双翼飞机(Biplane),两台活塞发动机(Piston engine)安装在机翼之间,每台发动机驱动一个推进式螺旋桨(Pusher propeller)",
+              "最大速度": "175公里/小时(109英里/小时)",
+              "实用升限": "3,500米(11,500英尺)",
+              "升空高度(3,000米)所需时间": "30分钟",
+              "翼载荷": "43公斤/平方米(8.8磅/平方英尺)",
+              "功率重量比": "0.1034(千瓦/千克)",
+              "前部机身": "1挺7.7毫米机枪(可灵活安装)",
+              "后部机身": "1挺7.7毫米机枪(可灵活安装)",
+              "载弹量": "290公斤(640磅)",
+              "使用单位": "法国海军(French Navy),海军航空部队(Aronautique Maritime,具体单位为Escadrille 5R1)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Blanchard_Brd.1_english",
+              "机组人员": "34人",
+              "长度": "13.6米(44英尺7英寸)",
+              "翼展": "19.2米(63英尺0英寸)",
+              "高度": "4.2米(13英尺9英寸)",
+              "翼面积": "85平方米(910平方英尺)",
+              "空重": "2,300千克(5,071磅)",
+              "总重": "3,765千克(8,300磅)",
+              "动力系统": "2台HispanoSuiza 8Fe V8水冷活塞发动机(每台功率190千瓦/260马力)",
+              "螺旋桨": "双叶固定螺距螺旋桨"
+            }
+          }
+        ]
+      },
+      {
+        "name": "法国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "5ee487556dee96b4e1515421fa6c65b8",
+            "Name": "法国海军",
+            "ServiceBranch": "海军",
+            "Country": "法国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Blanchard_Brd.1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "海军航空部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "9603e5fed30027c5dd9503fe277ff888",
+            "Name": "海军航空部队",
+            "ServiceBranch": "海军航空",
+            "Country": "法国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Blanchard_Brd.1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Escadrille 5R1",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "ff59404e6eb8c15b00894131dbfcc125",
+            "Name": "Escadrille 5R1",
+            "ServiceBranch": "海军航空",
+            "Country": "法国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Blanchard_Brd.1_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Brd.1",
+        "predicate": "隶属",
+        "object": "法国海军"
+      },
+      {
+        "subject": "Brd.1",
+        "predicate": "隶属",
+        "object": "海军航空部队"
+      },
+      {
+        "subject": "海军航空部队",
+        "predicate": "隶属",
+        "object": "法国海军"
+      },
+      {
+        "subject": "Escadrille 5R1",
+        "predicate": "隶属",
+        "object": "海军航空部队"
+      }
+    ]
+  }
+}

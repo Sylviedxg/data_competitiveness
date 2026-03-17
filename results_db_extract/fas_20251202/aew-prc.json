@@ -1,0 +1,161 @@
+{
+  "dealStatus": 1,
+  "task_id": "26120d5f-eca7-4246-8218-ba7960bcf66d",
+  "text_id": "aew-prc",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Phalcon空中预警系统",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "2310718962ce73e9b05d909e032a74e0",
+            "Name": "Phalcon空中预警系统",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "以色列航空工业公司(IAI)",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "原产国": "以色列",
+              "用途": "空中预警",
+              "用户国家": "中国",
+              "数据来源": "fas_20251202/aew-prc"
+            }
+          }
+        ]
+      },
+      {
+        "name": "以色列航空工业公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "17634ea13a447cef5e93f528b1ecddaa",
+            "Name": "以色列航空工业公司",
+            "Country": "以色列",
+            "FoundedYear": "",
+            "BusinessScope": "航空工业",
+            "KeyProducts": "Phalcon空中预警系统",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/aew-prc"
+            }
+          }
+        ]
+      },
+      {
+        "name": "中国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "0ca682763d3ceb024446e170e4d481e5",
+            "Name": "中国",
+            "Code": "CHN",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/aew-prc"
+            }
+          }
+        ]
+      },
+      {
+        "name": "俄罗斯",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "6715d523f62cd39ec199698aff4892ec",
+            "Name": "俄罗斯",
+            "Code": "RUS",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/aew-prc"
+            }
+          }
+        ]
+      },
+      {
+        "name": "伊尔-76",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "5a348baa1f3b82ea23dbfa78e144f5ca",
+            "Name": "伊尔-76",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "俄罗斯",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型名称": "运输机",
+              "数据来源": "fas_20251202/aew-prc"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Phalcon空中预警系统",
+        "predicate": "制造",
+        "object": "以色列航空工业公司"
+      },
+      {
+        "subject": "Phalcon空中预警系统",
+        "predicate": "驻扎",
+        "object": "中国"
+      },
+      {
+        "subject": "Phalcon空中预警系统",
+        "predicate": "使用",
+        "object": "伊尔-76"
+      },
+      {
+        "subject": "中国",
+        "predicate": "采购",
+        "object": "Phalcon空中预警系统"
+      },
+      {
+        "subject": "俄罗斯",
+        "predicate": "提供",
+        "object": "伊尔-76"
+      }
+    ]
+  },
+  "error_msg": ""
+}

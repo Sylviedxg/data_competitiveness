@@ -1,0 +1,108 @@
+{
+  "dealStatus": 1,
+  "task_id": "c6554155-f4f5-4fc5-ac3f-3ecd56978651",
+  "text_id": "TAM_VCA_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "TAM VCA155",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "83f261f276ebba5f40130e4d441b5261",
+            "Name": "TAM VCA155",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "TAMSE",
+            "length": "10.33米(33英尺11英寸)",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "产地": "阿根廷",
+              "质量": "40吨",
+              "宽度": "3.31米(10英尺10英寸)",
+              "高度": "3.20米(10英尺6英寸)",
+              "乘员人数": "5人",
+              "主武器": "Oto Melara Palmaria L41型155毫米榴弹炮",
+              "副武器": "1挺7.62毫米机枪",
+              "烟雾发射装置": "8个",
+              "发动机": "MB 833 Ka500(6缸柴油发动机,排量22.4升,功率540千瓦/720马力)",
+              "悬挂系统": "扭杆悬挂",
+              "离地间隙": "0.45米",
+              "作战范围": "470公里(290英里)",
+              "最大速度": "60公里/小时",
+              "装备时间": "20世纪90年代末",
+              "备注": "采用了源自阿根廷重型坦克项目的TAP底盘,并配备了意大利制造的155毫米榴弹炮。它配备了SEM 180/193车载通信设备,支持车内外的语音通信及数字数据传输功能。",
+              "数据来源": "Artillery_weapon_wiki_20251211/TAM_VCA_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "TAMSE",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "68e459b0b93231e4b132fb8bd4e98a44",
+            "Name": "TAMSE",
+            "Country": "阿根廷",
+            "FoundedYear": "",
+            "BusinessScope": "中型坦克制造",
+            "KeyProducts": "TAM VCA155",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Artillery_weapon_wiki_20251211/TAM_VCA_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SEM 180/193",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "16df1278c9eb08d6c7d14de147482e11",
+            "Name": "SEM 180/193",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "车载通信设备,支持车内外的语音通信及数字数据传输功能",
+              "数据来源": "Artillery_weapon_wiki_20251211/TAM_VCA_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "TAM VCA155",
+        "predicate": "制造",
+        "object": "TAMSE"
+      },
+      {
+        "subject": "TAM VCA155",
+        "predicate": "使用",
+        "object": "SEM 180/193"
+      }
+    ]
+  }
+}

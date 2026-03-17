@@ -1,0 +1,113 @@
+{
+  "dealStatus": 1,
+  "task_id": "e76f573c-9406-4857-bbb8-86f855127863",
+  "text_id": "Bartini_T-117_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "巴蒂尼T117",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "21eaf02cb2766430ccfe62f52b486aec",
+            "Name": "巴蒂尼T117",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "运输机",
+              "国籍": "苏联(wikiUSSR)",
+              "制造商": "苏联航空制造局(OOS,即负责实验飞机研发的部门)",
+              "设计师": "罗伯托L巴蒂尼(Roberto L. Bartini)",
+              "生产数量": "1架(未完成)",
+              "载重能力": "标准货运版本可承载8,000公斤货物;乘客版本可容纳80名乘客",
+              "航程": "最大航程为1,600公里(990英里)",
+              "巡航速度": "365公里/小时(197节/227英里/小时)",
+              "飞行高度": "最大升限为12,000米(39,000英尺)",
+              "机组人员": "4人",
+              "载客量": "80人",
+              "翼展": "35米(114英尺10英寸)",
+              "翼面积": "128平方米(1,380平方英尺)",
+              "空重": "11,800公斤(26,015磅)",
+              "最大起飞重量": "25,000公斤(55,116磅)",
+              "动力系统": "两台舒瓦索夫ASh73发动机(每台1,900千瓦/2,600马力)",
+              "备注": "由于机身宽度较大,该飞机可并排停放两辆GAZ67吉普车;同时,它也能通过后部货舱及可拆卸的装卸坡道运送各种物资(包括自行火炮卡车摩托车122毫米口径火炮等)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Bartini_T-117_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "舒瓦索夫ASh73发动机",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "ff5569ec904fd51d56f704c648ff2279",
+            "Name": "舒瓦索夫ASh73发动机",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "苏联",
+            "manufacturer": "舒瓦索夫",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功率": "1,900千瓦/2,600马力",
+              "数据来源": "aircraft_weapon_wiki_20251212/Bartini_T-117_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "GAZ67吉普车",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "1380e22a00f8372e7344dd74d8abd889",
+            "Name": "GAZ67吉普车",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "GAZ",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Bartini_T-117_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "巴蒂尼T117",
+        "predicate": "使用",
+        "object": "舒瓦索夫ASh73发动机"
+      },
+      {
+        "subject": "巴蒂尼T117",
+        "predicate": "运送",
+        "object": "GAZ67吉普车"
+      }
+    ]
+  }
+}

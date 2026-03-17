@@ -1,0 +1,164 @@
+{
+  "dealStatus": 1,
+  "task_id": "1c51f283-1764-44cc-8424-387b62e42e3f",
+  "text_id": "Focke-Wulf_Fw_300_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Fw 300",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "ee9d4a26340b64fb39c9b52ab53f2c16",
+            "Name": "Fw 300",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "民用客机运输机侦察机",
+              "制造商": "福克-沃尔夫(Focke-Wulf)",
+              "设计师": "库尔特坦克(Kurt Tank)",
+              "现状": "仅处于设计阶段(提案中)",
+              "主要使用者": "德国空军(Luftwaffe,原计划使用)",
+              "生产数量": "0架",
+              "长度": "32.2米",
+              "翼展": "46.2米",
+              "高度": "5.6米",
+              "翼面积": "277平方米",
+              "最大起飞重量": "47,500千克",
+              "机组人员": "8人",
+              "武器配置": "配备12门20毫米MG 151/20机炮(安装在六个炮塔上)",
+              "作战用途": "民用用途:长途客运;运输用途:货物运输;侦察用途:执行侦察任务;反舰用途:可携带制导导弹",
+              "开发中止原因": "随着战争需求的转变(尤其是对远程轰炸机的需求减弱),Fw 300项目的研发工作被终止,原型机也从未真正建造出来",
+              "数据来源": "aircraft_weapon_wiki_20251212/Focke-Wulf_Fw_300_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Junkers Jumo 222",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "3138651c99f10f0c29be461505c42f93",
+            "Name": "Junkers Jumo 222",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Junkers",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "Jumo 222",
+              "类型": "24缸直列发动机",
+              "功率": "1,864千瓦/2,500马力",
+              "生产数量": "约300台(多个版本)",
+              "使用情况": "二战期间未投入量产",
+              "数据来源": "aircraft_weapon_wiki_20251212/Focke-Wulf_Fw_300_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Daimler-Benz DB 603",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "ecb69f95eb28ed97f874ce913b511d17",
+            "Name": "Daimler-Benz DB 603",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Daimler-Benz",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "DB 603",
+              "类型": "12缸倒V型发动机",
+              "功率": "1,342千瓦/1,800马力",
+              "使用情况": "二战期间德国制造的最大排量倒V型航空发动机",
+              "数据来源": "aircraft_weapon_wiki_20251212/Focke-Wulf_Fw_300_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "39180f030baa0ed5647c1181ac0712c2",
+            "Name": "德国空军",
+            "ServiceBranch": "空军",
+            "Country": "德国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Focke-Wulf_Fw_300_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "福克-沃尔夫",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "93f556f9f2e49be55832423b5de93869",
+            "Name": "福克-沃尔夫",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "Fw 300",
+            "MajorCustomers": "德国空军(Luftwaffe,原计划使用)",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Focke-Wulf_Fw_300_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Fw 300",
+        "predicate": "制造",
+        "object": "福克-沃尔夫"
+      },
+      {
+        "subject": "Fw 300",
+        "predicate": "驻扎",
+        "object": "德国空军"
+      },
+      {
+        "subject": "Junkers Jumo 222",
+        "predicate": "使用",
+        "object": "Fw 300"
+      },
+      {
+        "subject": "Daimler-Benz DB 603",
+        "predicate": "使用",
+        "object": "Fw 300"
+      }
+    ]
+  }
+}

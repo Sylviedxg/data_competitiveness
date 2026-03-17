@@ -1,0 +1,137 @@
+{
+  "dealStatus": 1,
+  "task_id": "be5222be-b4a5-4ac3-9d92-839daf5e8973",
+  "text_id": "kdt",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Temco KDT Teal靶机",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "64ddcd68016d19a03638ac685fb07835",
+            "Name": "Temco KDT Teal靶机",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "3.60米(11英尺10英寸)",
+            "weight": "160千克(350磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "直径": "25厘米(10英寸)",
+              "翼展": "1.50米(4英尺11英寸)",
+              "飞行速度": "0.95马赫",
+              "最大飞行高度": "16,000米(52,500英尺)",
+              "续航时间": "8分钟",
+              "推进系统": "Astrodyne 4NS150(推力666牛顿,持续时间3.8秒), Astrodyne 480NS50(推力222牛顿,持续时间480秒)",
+              "识别特征": "配备雷达反射器红外光源及闪光装置,便于敌方武器进行跟踪",
+              "回收方式": "一次性使用产品,任务结束后会被销毁",
+              "发射方式": "通过战斗机(通常为F3H2MDemon型)进行空投",
+              "动力系统": "Astrodyne公司研发的两级固体燃料火箭发动机(第一级用于加速,第二级用于维持飞行)",
+              "结构特点": "除腹部设有用于从机翼下方挂载的垂直尾翼外,其飞行控制系统采用传统设计。部分型号可能还配备了背部尾翼",
+              "更新日期": "2003年3月30日",
+              "数据来源": "designation-systems_20251217/kdt"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Astrodyne 4NS150",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "f669271b6be8d54bb252334d24bece22",
+            "Name": "Astrodyne 4NS150",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "推力": "666牛顿",
+              "持续时间": "3.8秒",
+              "数据来源": "designation-systems_20251217/kdt"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Astrodyne 480NS50",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "8b6b520dba4af97cefbfae0a76c565fc",
+            "Name": "Astrodyne 480NS50",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "推力": "222牛顿",
+              "持续时间": "480秒",
+              "数据来源": "designation-systems_20251217/kdt"
+            }
+          }
+        ]
+      },
+      {
+        "name": "F3H2MDemon",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "78f366b8343a303392066f1ce9e3afc9",
+            "Name": "F3H2MDemon",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "战斗机",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/kdt"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Temco KDT Teal靶机",
+        "predicate": "使用",
+        "object": "Astrodyne 4NS150"
+      },
+      {
+        "subject": "Temco KDT Teal靶机",
+        "predicate": "使用",
+        "object": "Astrodyne 480NS50"
+      },
+      {
+        "subject": "Temco KDT Teal靶机",
+        "predicate": "发射方式",
+        "object": "F3H2MDemon"
+      }
+    ]
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "dealStatus": 1,
+  "task_id": "1c2b4ebe-680f-4284-8c05-f67b1da8745b",
+  "text_id": "m-104",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "MIM104爱国者导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "8c20ac8ebe2aaddc6b44477859da2a37",
+            "Name": "MIM104爱国者导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "雷神公司",
+            "length": "5.31米(17英尺5英寸)",
+            "weight": "900千克(2000磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "翼展": "84厘米(33英寸)",
+              "直径": "41厘米(16英寸)",
+              "飞行速度": "高达5马赫",
+              "最大升限": "24,000米(80,000英尺)",
+              "射程": "70公里(43英里)",
+              "推进系统": "使用Thiokol TX4861固体燃料火箭发动机",
+              "弹头类型": "M248型弹头(爆炸破片杀伤型,重量91千克/200磅);MIM104CD型弹头(同样为爆炸破片杀伤型,重量84千克/185磅)",
+              "数据来源": "designation-systems_20251217/m-104"
+            }
+          }
+        ]
+      },
+      {
+        "name": "PAC3",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "1883a2e294f7294f6e8e2f9b0725951b",
+            "Name": "PAC3",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "洛克希德马丁公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "MIM104爱国者导弹的升级版，采用ERINT导弹的改进型",
+              "数据来源": "designation-systems_20251217/m-104"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AN/MPQ-53",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "9b79d101e4c8b5e44edda62151a4cd24",
+            "Name": "AN/MPQ-53",
+            "Model": "AN/MPQ-53",
+            "Alias": "",
+            "Category": "脉冲多普勒相控阵雷达",
+            "Role": "目标跟踪与识别",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-104"
+            }
+          }
+        ]
+      },
+      {
+        "name": "雷神公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "fbea17689eef12d9a4d67145482f3027",
+            "Name": "雷神公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "导弹系统研发与生产",
+            "KeyProducts": "MIM104爱国者导弹",
+            "MajorCustomers": "美国陆军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-104"
+            }
+          }
+        ]
+      },
+      {
+        "name": "洛克希德马丁公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "8525217fd61623f271309d0db3497823",
+            "Name": "洛克希德马丁公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "导弹系统研发与生产",
+            "KeyProducts": "ERINT导弹",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-104"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "MIM104爱国者导弹",
+        "predicate": "制造",
+        "object": "雷神公司"
+      },
+      {
+        "subject": "PAC3",
+        "predicate": "制造",
+        "object": "洛克希德马丁公司"
+      },
+      {
+        "subject": "MIM104爱国者导弹",
+        "predicate": "使用",
+        "object": "AN/MPQ-53"
+      },
+      {
+        "subject": "MIM104爱国者导弹",
+        "predicate": "使用",
+        "object": "AN/MSQ-104"
+      },
+      {
+        "subject": "PAC3",
+        "predicate": "改进型",
+        "object": "MIM104爱国者导弹"
+      }
+    ]
+  }
+}

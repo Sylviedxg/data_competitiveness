@@ -1,0 +1,103 @@
+{
+  "dealStatus": 1,
+  "task_id": "c8903ab9-2c7e-4ca2-b641-cd496cf60cbb",
+  "text_id": "Elvegrdsmoen",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "埃尔韦格德斯莫恩",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "59b6f28c3e673b8f0248e91edbacc719",
+            "Name": "埃尔韦格德斯莫恩",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "挪威政府",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "挪威纳尔维克",
+              "历史背景": "在1940年4月的德国入侵挪威(威瑟堡行动/Operation Weserbung)及随后的挪威战役中,该训练营具有重要战略意义。1940年4月9日,该营地被德军占领;同年5月13日,在纳尔维克战役期间,法国外籍军团的士兵成功将其夺回。",
+              "相关战役": "纳尔维克战役(Battles of Narvik)",
+              "数据来源": "military_supply_depot_251217/Elvegrdsmoen"
+            }
+          }
+        ]
+      },
+      {
+        "name": "纳尔维克战役",
+        "type": "事件",
+        "attributes": [
+          {
+            "ID": "e934b01e9c97ff34e4a9c3c271a25c44",
+            "Name": "纳尔维克战役",
+            "event_name": "纳尔维克战役",
+            "event_type": "战役",
+            "occurrence_time": "1940年5月13日",
+            "location": "纳尔维克",
+            "initiator": "德军",
+            "participant": "法国外籍军团",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Elvegrdsmoen"
+            }
+          }
+        ]
+      },
+      {
+        "name": "威瑟堡行动",
+        "type": "事件",
+        "attributes": [
+          {
+            "ID": "825036abce151337414e587f831013a9",
+            "Name": "威瑟堡行动",
+            "event_name": "威瑟堡行动",
+            "event_type": "军事行动",
+            "occurrence_time": "1940年4月",
+            "location": "挪威",
+            "initiator": "德国",
+            "participant": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Elvegrdsmoen"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "埃尔韦格德斯莫恩",
+        "predicate": "位于",
+        "object": "挪威纳尔维克"
+      },
+      {
+        "subject": "埃尔韦格德斯莫恩",
+        "predicate": "参与",
+        "object": "纳尔维克战役"
+      },
+      {
+        "subject": "纳尔维克战役",
+        "predicate": "隶属",
+        "object": "威瑟堡行动"
+      }
+    ]
+  }
+}

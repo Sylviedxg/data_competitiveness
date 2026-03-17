@@ -1,0 +1,167 @@
+{
+  "dealStatus": 1,
+  "task_id": "0c7fe16d-c32b-42ed-95bb-bb2cc1fc0d4d",
+  "text_id": "Perth_Station",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "欧洲航天局(ESA)跟踪站",
+        "type": "卫通站",
+        "attributes": [
+          {
+            "ID": "712e9f2ebe37a6b29ad5cab204c76fd0",
+            "Name": "欧洲航天局(ESA)跟踪站",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "status": "已停止运行",
+            "antenna_count": "1",
+            "antenna_diameter": "15米",
+            "antenna_manufacturer": "",
+            "uplink": "S波段(Sband)",
+            "downlink": "S波段及X波段(Xband)",
+            "datefiled": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "西澳大利亚州库拉卡巴迪郊区的珀斯国际电信中心(Perth International Ts Centre)",
+              "描述": "该站点配备了一根直径为15米的天线,能够进行S波段(Sband)的信号传输,并接收S波段及X波段(Xband)的信号;2004年曾有计划将该站的传输技术升级至X波段。此外,该站点还配备了GPS跟踪与数据采集系统,并拥有独立的备用电源系统。该设施主要用于与XMM-Newton航天器进行常规通信,同时也被用于多颗卫星的发射及早期轨道运行阶段的通信支持",
+              "停止运行时间": "2015年12月",
+              "数据来源": "satellite_station_20251217/Perth_Station"
+            }
+          }
+        ]
+      },
+      {
+        "name": "诺尔西亚跟踪站",
+        "type": "卫通站",
+        "attributes": [
+          {
+            "ID": "8f8b896b6cd91feba4d1c3b5851ae3c7",
+            "Name": "诺尔西亚跟踪站",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "status": "",
+            "antenna_count": "",
+            "antenna_diameter": "",
+            "antenna_manufacturer": "",
+            "uplink": "",
+            "downlink": "",
+            "datefiled": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "接管了欧洲航天局(ESA)跟踪站的功能",
+              "数据来源": "satellite_station_20251217/Perth_Station"
+            }
+          }
+        ]
+      },
+      {
+        "name": "XMM-Newton航天器",
+        "type": "卫星",
+        "attributes": [
+          {
+            "ID": "85ceab5003c40dc4e94e4db804d5419b",
+            "Name": "XMM-Newton航天器",
+            "acquire_time": "",
+            "satellite_no": "",
+            "intl_code": "",
+            "e_name": "",
+            "satellite_altname": "",
+            "type_code": "",
+            "type_name": "",
+            "usage_code": "",
+            "usage_name": "",
+            "constellation": "",
+            "country_code": "",
+            "country_name": "",
+            "object_type_code": "",
+            "object_type_name": "",
+            "object_status_code": "",
+            "object_status_name": "",
+            "classification": "",
+            "owner_code": "",
+            "owner_name": "",
+            "dry_mass": "",
+            "total_mass": "",
+            "length": "",
+            "diamet": "",
+            "span": "",
+            "shape": "",
+            "rcs_size": "",
+            "launch_date": "",
+            "lauch_site_code": "",
+            "lauch_site_name": "",
+            "decay_date": "",
+            "period": "",
+            "inclination": "",
+            "apogee": "",
+            "perigee": "",
+            "sat_desc": "与欧洲航天局(ESA)跟踪站进行常规通信",
+            "vehicle": "",
+            "application": "",
+            "operator": "",
+            "contractors": "",
+            "equipment": "",
+            "configuration": "",
+            "propulsion": "",
+            "sat_power": "",
+            "lifetime": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "satellite_station_20251217/Perth_Station"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "欧洲航天局(ESA)跟踪站",
+        "predicate": "位于",
+        "object": "西澳大利亚州库拉卡巴迪郊区的珀斯国际电信中心(Perth International Ts Centre)"
+      },
+      {
+        "subject": "欧洲航天局(ESA)跟踪站",
+        "predicate": "隶属",
+        "object": "欧洲航天局的地球站网络(ESTRACK)"
+      },
+      {
+        "subject": "欧洲航天局(ESA)跟踪站",
+        "predicate": "停用",
+        "object": "2015年12月"
+      },
+      {
+        "subject": "诺尔西亚跟踪站",
+        "predicate": "接管",
+        "object": "欧洲航天局(ESA)跟踪站"
+      },
+      {
+        "subject": "欧洲航天局(ESA)跟踪站",
+        "predicate": "用于通信",
+        "object": "XMM-Newton航天器"
+      }
+    ]
+  }
+}

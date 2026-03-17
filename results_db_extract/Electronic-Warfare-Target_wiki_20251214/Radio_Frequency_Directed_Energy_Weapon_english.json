@@ -1,0 +1,122 @@
+{
+  "dealStatus": 1,
+  "task_id": "f2086762-c00a-4aa7-b8ee-6bbf0f8d4cc2",
+  "text_id": "Radio_Frequency_Directed_Energy_Weapon_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "RapidDestroyer",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "0e5d25f7bbcfb53d5cbb2c077b116793",
+            "Name": "RapidDestroyer",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "英国",
+            "manufacturer": "法国泰雷兹公司(Thales UK)",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/Radio_Frequency_Directed_Energy_Weapon_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "法国泰雷兹公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "03c3b11cbf9039176f175f2b4dab96ef",
+            "Name": "法国泰雷兹公司",
+            "Country": "法国",
+            "FoundedYear": "",
+            "BusinessScope": "开发射频定向能武器",
+            "KeyProducts": "RapidDestroyer",
+            "MajorCustomers": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/Radio_Frequency_Directed_Energy_Weapon_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Aster导弹家族",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "3be6a10ecaf4c00a52ed78ff7f014639",
+            "Name": "Aster导弹家族",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/Radio_Frequency_Directed_Energy_Weapon_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "乌克兰",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "3b8e45bec9488ec99422e4c47f44b6cf",
+            "Name": "乌克兰",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/Radio_Frequency_Directed_Energy_Weapon_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "法国泰雷兹公司",
+        "predicate": "制造",
+        "object": "RapidDestroyer"
+      },
+      {
+        "subject": "RapidDestroyer",
+        "predicate": "使用",
+        "object": "射频定向能武器"
+      },
+      {
+        "subject": "RapidDestroyer",
+        "predicate": "驻扎",
+        "object": "舰船"
+      },
+      {
+        "subject": "RapidDestroyer",
+        "predicate": "驻扎",
+        "object": "地面车辆"
+      },
+      {
+        "subject": "RapidDestroyer",
+        "predicate": "驻扎",
+        "object": "基地"
+      },
+      {
+        "subject": "乌克兰",
+        "predicate": "遭受攻击",
+        "object": "无人机"
+      }
+    ]
+  }
+}

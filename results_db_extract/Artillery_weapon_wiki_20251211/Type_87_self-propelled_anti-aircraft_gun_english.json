@@ -1,0 +1,158 @@
+{
+  "dealStatus": 1,
+  "task_id": "cf1075fa-1221-4b1e-85b1-6927a1be0998",
+  "text_id": "Type_87_self-propelled_anti-aircraft_gun_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "三菱87式自行高射炮",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "39b8c52ecfe1f4d8c52b0cdca8e1a717",
+            "Name": "三菱87式自行高射炮",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "38吨",
+            "image_url": "",
+            "ExtendInfo": {
+              "产地": "日本",
+              "服役历史": "自1987年起至今仍在服役",
+              "使用者": "日本陆上自卫队(JGSDF)",
+              "设计单位": "三菱重工业日本钢铁公司",
+              "生产单位": "三菱重工业",
+              "制造数量": "共52辆",
+              "车体长度": "7.99米",
+              "宽度": "3.18米",
+              "高度": "4.10米(含雷达装置)",
+              "乘员人数": "3人",
+              "主武器": "2门奥利康35毫米高射炮(Oerlikon 35 mm KDA)",
+              "辅助武器": "2个烟雾弹发射器",
+              "发动机": "三菱10ZF-22型柴油发动机(风冷式),功率560千瓦",
+              "最大行驶速度": "53公里/小时",
+              "作战范围": "300公里",
+              "昵称": "高射坦克",
+              "备注": "部分原型机在1982年便已开始测试,首辆原型机于1983年制造完成。后续版本改进了底盘结构(从61式坦克底盘改为74式坦克底盘),并取消了烟雾弹发射器功能。",
+              "数据来源": "Artillery_weapon_wiki_20251211/Type_87_self-propelled_anti-aircraft_gun_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "日本陆上自卫队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "dd71a5f4acbb2813381499859702bb44",
+            "Name": "日本陆上自卫队",
+            "ServiceBranch": "陆上自卫队",
+            "Country": "日本",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Artillery_weapon_wiki_20251211/Type_87_self-propelled_anti-aircraft_gun_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "奥利康35毫米高射炮",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "47200bd025746a3ef483a2563aec4c5c",
+            "Name": "奥利康35毫米高射炮",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "日本钢铁公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "奥利康35毫米",
+              "数据来源": "Artillery_weapon_wiki_20251211/Type_87_self-propelled_anti-aircraft_gun_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "三菱重工业",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "044efa445a5b76ed437ebbae6c0ae15b",
+            "Name": "三菱重工业",
+            "Country": "日本",
+            "FoundedYear": "",
+            "BusinessScope": "武器装备制造",
+            "KeyProducts": "87式自行高射炮",
+            "MajorCustomers": "日本陆上自卫队",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Artillery_weapon_wiki_20251211/Type_87_self-propelled_anti-aircraft_gun_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "日本钢铁公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "d2528a239c0af484ea3213e35f10ab3b",
+            "Name": "日本钢铁公司",
+            "Country": "日本",
+            "FoundedYear": "",
+            "BusinessScope": "武器系统制造",
+            "KeyProducts": "奥利康35毫米高射炮",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Artillery_weapon_wiki_20251211/Type_87_self-propelled_anti-aircraft_gun_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "三菱87式自行高射炮",
+        "predicate": "制造",
+        "object": "三菱重工业"
+      },
+      {
+        "subject": "三菱87式自行高射炮",
+        "predicate": "使用",
+        "object": "日本陆上自卫队"
+      },
+      {
+        "subject": "奥利康35毫米高射炮",
+        "predicate": "制造",
+        "object": "日本钢铁公司"
+      },
+      {
+        "subject": "三菱87式自行高射炮",
+        "predicate": "驻扎",
+        "object": "日本陆上自卫队"
+      },
+      {
+        "subject": "三菱重工业",
+        "predicate": "制造",
+        "object": "三菱87式自行高射炮"
+      },
+      {
+        "subject": "日本钢铁公司",
+        "predicate": "制造",
+        "object": "奥利康35毫米高射炮"
+      }
+    ]
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "dealStatus": 1,
+  "task_id": "cb30000b-0bde-4c72-b01d-3bd9ccffaefd",
+  "text_id": "karte018_SPS502",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANSPS55",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "69c07c0359f8404adee6cdd393262719",
+            "Name": "ANSPS55",
+            "Model": "ANSPS55",
+            "Alias": "",
+            "Category": "海上搜索和导航雷达",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "X波段:9.0510 GHz, C波段:5.455.825 GHz",
+            "Range": "190公里至60公里",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "200米至23米",
+            "AzimuthAccuracy": "43米至27米",
+            "PeakPower": "130千瓦(kW)",
+            "AveragePower": "",
+            "RPM": "16转/分钟(16 rpm)",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "logoscardion.png",
+            "ExtendInfo": {
+              "波束宽度": "1.5度",
+              "描述": "ANSPS55是一款用于海上搜索和导航的雷达,工作在X波段(C波段的替代型号称为SPS502)。该雷达专为取代ANSPS10型雷达而设计,采用了低噪声技术及图像处理功能。其系统包含两根背靠背安装的缝隙阵列天线,中频时的绝对增益为31分贝(dB);其中一根天线采用圆极化方式,另一根采用线极化方式。每根天线形成的波束在方位角方向上较窄(1.4度),在仰角方向上较宽(20度)。发射机采用磁控管作为信号源,支持多种脉冲重复频率与脉冲持续时间设置(前提是占空比保持恒定)。目前全球已生产超过200套ANSPS55雷达设备。",
+              "数据来源": "radartutorial/karte018_SPS502"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Samuel B. Roberts号舰",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "0368544976119486c43d705458588e60",
+            "Name": "Samuel B. Roberts号舰",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "安装有SPS55雷达系统",
+              "数据来源": "radartutorial/karte018_SPS502"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANSPS55",
+        "predicate": "使用",
+        "object": "Samuel B. Roberts号舰"
+      }
+    ]
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "dealStatus": 1,
+  "task_id": "39088b72-0eab-4ff1-8e25-28ee330ade0a",
+  "text_id": "PWS-16_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "PWS16",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "8226afbd1e2a7169c5e750ae8b86ae92",
+            "Name": "PWS16",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "双翼教练机",
+              "国籍": "波兰",
+              "制造商": "Podlaska Wytwrnia Samolotw(波兰飞机制造公司)",
+              "主要使用者": "波兰空军",
+              "生产数量": "40架",
+              "首次亮相": "1934年",
+              "首飞": "1933年",
+              "基于型号": "PWS14和PWS12",
+              "双翼设计": "PWS16采用双翼结构,具有较好的稳定性和操控性",
+              "改进之处": "翼舵系统得到优化,提升了飞行性能;引入了新的燃油系统,支持倒飞模式;外形经过重新设计,空气动力学性能得到提升",
+              "服役情况": "1933年至1934年间,该机型开始在波兰空军训练单位中服役。1937年,其武装版本PWS26正式投入服役后,PWS16被降级为辅助训练用途",
+              "衍生型号": "PWS16bis:配备了改进的燃油系统,可进行倒飞操作。PWS26:武装型教练机,共生产20架",
+              "用户国家": "波兰空军;西班牙国家航空公司(通过SEPEWE公司于1937年购买了20架PWS26)",
+              "机组人员": "1人",
+              "载客量": "1名学员",
+              "长度": "7.03米",
+              "翼展": "9.0米",
+              "高度": "2.75米",
+              "翼面积": "24平方米",
+              "动力装置": "1台Wright J5发动机(功率164千瓦/220马力)",
+              "最大速度": "215公里/小时(134英里/小时,116节)",
+              "数据来源": "aircraft_weapon_wiki_20251212/PWS-16_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "PWS26",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "f018743aaa0c90b433d88f019a81fa33",
+            "Name": "PWS26",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "基于型号": "PWS16",
+              "生产数量": "20架",
+              "用户国家": "西班牙国家航空公司(通过SEPEWE公司于1937年购买了20架PWS26)",
+              "服役情况": "1937年正式投入服役",
+              "数据来源": "aircraft_weapon_wiki_20251212/PWS-16_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波兰空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "0ca0968d3c8750e85bf6c3cac85b5d72",
+            "Name": "波兰空军",
+            "ServiceBranch": "空军",
+            "Country": "波兰",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/PWS-16_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Podlaska Wytwrnia Samolotw(波兰飞机制造公司)",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "71e931113e52615978cdfde754357e39",
+            "Name": "Podlaska Wytwrnia Samolotw(波兰飞机制造公司)",
+            "Country": "波兰",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Podlaska Wytwrnia Samolotw(波兰飞机制造公司)",
+              "数据来源": "aircraft_weapon_wiki_20251212/PWS-16_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "PWS16",
+        "predicate": "制造",
+        "object": "Podlaska Wytwrnia Samolotw(波兰飞机制造公司)"
+      },
+      {
+        "subject": "PWS16",
+        "predicate": "驻扎",
+        "object": "波兰空军"
+      },
+      {
+        "subject": "PWS26",
+        "predicate": "制造",
+        "object": "Podlaska Wytwrnia Samolotw(波兰飞机制造公司)"
+      },
+      {
+        "subject": "PWS26",
+        "predicate": "驻扎",
+        "object": "西班牙国家航空公司"
+      },
+      {
+        "subject": "西班牙国家航空公司",
+        "predicate": "采购",
+        "object": "PWS26"
+      },
+      {
+        "subject": "SEPEWE公司",
+        "predicate": "销售",
+        "object": "PWS26"
+      }
+    ]
+  }
+}

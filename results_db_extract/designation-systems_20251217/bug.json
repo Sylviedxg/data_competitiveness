@@ -1,0 +1,138 @@
+{
+  "dealStatus": 1,
+  "task_id": "01f9695e-210e-420f-89d6-1d61dd061385",
+  "text_id": "bug",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "凯特林自由鹰",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "30780d6ef714f21c11e781e6411f66a9",
+            "Name": "凯特林自由鹰",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "代顿赖特公司",
+            "length": "3.8米(12英尺6英寸)",
+            "weight": "240公斤(530磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "翼展": "4.6米(15英尺)",
+              "最大飞行速度": "185公里/小时(115英里/小时)",
+              "最大升限": "3650米(12000英尺)",
+              "航程": "100公里(60英里)",
+              "动力系统": "使用威尔斯-德帕尔玛公司制造的4缸活塞发动机,输出功率为27千瓦(37马力)",
+              "载荷能力": "可携带90公斤的高爆炸药",
+              "别名": "凯特林布格",
+              "数据来源": "designation-systems_20251217/bug"
+            }
+          }
+        ]
+      },
+      {
+        "name": "代顿赖特公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "4f83e67446f13486e2c3c465200b07aa",
+            "Name": "代顿赖特公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "制造无人驾驶飞机",
+            "KeyProducts": "凯特林自由鹰",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/bug"
+            }
+          }
+        ]
+      },
+      {
+        "name": "查尔斯F凯特林",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "cbe29e3f2f6c29f84e98d7836e081761",
+            "Name": "查尔斯F凯特林",
+            "FullName": "查尔斯F凯特林",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "发明家，负责评估空中鱼雷概念可行性",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/bug"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "873e72b872edfe1c5812a21101a991d8",
+            "Name": "美国陆军",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/bug"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "5021a5b93bb3dd17caf6693087814dd6",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/bug"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "凯特林自由鹰",
+        "predicate": "制造",
+        "object": "代顿赖特公司"
+      },
+      {
+        "subject": "查尔斯F凯特林",
+        "predicate": "设计",
+        "object": "凯特林自由鹰"
+      },
+      {
+        "subject": "美国陆军",
+        "predicate": "采购",
+        "object": "凯特林自由鹰"
+      },
+      {
+        "subject": "美国海军",
+        "predicate": "关注",
+        "object": "无人驾驶飞机"
+      }
+    ]
+  }
+}

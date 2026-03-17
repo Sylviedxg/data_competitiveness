@@ -1,0 +1,157 @@
+{
+  "dealStatus": 1,
+  "task_id": "f3ecaaa6-0b95-45a8-b63f-f254b76d7b9f",
+  "text_id": "AN_ALR-73_3",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AN/ALR-73",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "ebdcb4ac971cd26635c027dab68fb585",
+            "Name": "AN/ALR-73",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "AN/ALR-73",
+              "装备对象": "E-2C/T 预警飞机",
+              "生产数量": "187 套",
+              "国家": "美国",
+              "数据来源": "世界航母雷达与电子战系统手册/AN_ALR-73_3"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AN/ALQ-217",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "22d8b22ea34165c7f9abb51649cf9915",
+            "Name": "AN/ALQ-217",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "洛克希德·马丁联邦系统公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "AN/ALQ-217",
+              "装备对象": "Hawkeye 2000 预警机",
+              "数据来源": "世界航母雷达与电子战系统手册/AN_ALR-73_3"
+            }
+          }
+        ]
+      },
+      {
+        "name": "E-2C/T",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "593484350d3995806713a8f4f531cdaa",
+            "Name": "E-2C/T",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "E-2C/T",
+            "category_code": "",
+            "category_name": "预警机",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "装备电子战系统": "AN/ALR-73",
+              "数据来源": "世界航母雷达与电子战系统手册/AN_ALR-73_3"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Hawkeye 2000",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "cf5bd3bb60bcc045d4730f3445db2aeb",
+            "Name": "Hawkeye 2000",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "Hawkeye 2000",
+            "category_code": "",
+            "category_name": "预警机",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "装备电子战系统": "AN/ALQ-217",
+              "数据来源": "世界航母雷达与电子战系统手册/AN_ALR-73_3"
+            }
+          }
+        ]
+      },
+      {
+        "name": "洛克希德·马丁联邦系统公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "41fd03bcf23348739c51adea8ced02a8",
+            "Name": "洛克希德·马丁联邦系统公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "研制电子战系统",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "洛克希德·马丁联邦系统公司",
+              "数据来源": "世界航母雷达与电子战系统手册/AN_ALR-73_3"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AN/ALR-73",
+        "predicate": "使用",
+        "object": "E-2C/T"
+      },
+      {
+        "subject": "AN/ALQ-217",
+        "predicate": "使用",
+        "object": "Hawkeye 2000"
+      },
+      {
+        "subject": "洛克希德·马丁联邦系统公司",
+        "predicate": "制造",
+        "object": "AN/ALQ-217"
+      }
+    ]
+  }
+}

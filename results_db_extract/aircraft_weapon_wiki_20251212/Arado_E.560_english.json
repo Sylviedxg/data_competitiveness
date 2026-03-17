@@ -1,0 +1,93 @@
+{
+  "dealStatus": 1,
+  "task_id": "c4ba8489-a967-4728-9eee-786d570c65bb",
+  "text_id": "Arado_E.560_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Ar E.560",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "3fca8ca3e37bd4ffe2c07920069c2515",
+            "Name": "Ar E.560",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "19.1米",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "战术轰炸机",
+              "设计单位": "阿拉多飞机制造公司(Arado Flugzeugwerke)",
+              "现状": "仅处于设计阶段",
+              "主要使用者": "德国空军",
+              "翼展": "18米",
+              "高度": "5.4米",
+              "翼面积": "48平方米",
+              "最大起飞重量": "17,000千克",
+              "动力系统": "4台BMW 003涡轮喷气发动机",
+              "最大速度": "900公里/小时",
+              "航程": "2,300公里",
+              "武器配置": "前部驾驶舱配备2门30毫米MK 103机枪;尾部配备2门30毫米MK 103机枪",
+              "可携带炸弹重量": "3,000千克",
+              "数据来源": "aircraft_weapon_wiki_20251212/Arado_E.560_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "阿拉多飞机制造公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "03a18c5107256357e8267721b74fbe9a",
+            "Name": "阿拉多飞机制造公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Arado_E.560_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "051fa9557c29d4ae7bb7a413da566103",
+            "Name": "德国空军",
+            "ServiceBranch": "空军",
+            "Country": "德国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Arado_E.560_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Ar E.560",
+        "predicate": "制造",
+        "object": "阿拉多飞机制造公司"
+      },
+      {
+        "subject": "德国空军",
+        "predicate": "使用",
+        "object": "Ar E.560"
+      }
+    ]
+  }
+}

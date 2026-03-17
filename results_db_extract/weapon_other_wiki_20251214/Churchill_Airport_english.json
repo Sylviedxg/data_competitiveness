@@ -1,0 +1,152 @@
+{
+  "dealStatus": 1,
+  "task_id": "b8957b38-822a-4993-82ed-520ff7e83bf0",
+  "text_id": "Churchill_Airport_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "丘吉尔机场",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "fe753ae46a4a8ef1c15c26d217bd08b4",
+            "Name": "丘吉尔机场",
+            "acquire_time": "",
+            "icao": "",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "",
+            "apttype_name": "",
+            "country_code": "",
+            "country_name": "",
+            "state": "",
+            "city": "",
+            "full_name": "",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "",
+            "taf_elevation_m": "",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "airport_use": "",
+            "runways_count": "2",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "ICAO代码": "CYYQ",
+              "IATA代码": "YYQ",
+              "机场类型": "公共机场",
+              "运营方": "Transport Canada",
+              "地理位置": "位于曼尼托巴省的丘吉尔市",
+              "时区": "中部标准时间(CST,UTC06:00);夏季实行夏令时(CDT,UTC05:00)",
+              "海拔高度": "96英尺(29米)",
+              "跑道07/25长度": "4,000英尺(1,219米)",
+              "跑道07/25材质": "碎石",
+              "跑道15/33长度": "9,195英尺(2,803米)",
+              "跑道15/33材质": "沥青",
+              "2010年飞机起降次数": "10,329次",
+              "资料来源": "Canada Flight Supplement, Environment Canada, Statistics Canada",
+              "距离市中心": "约3海里(5.6公里)",
+              "服务对象": "丘吉尔市及周边地区",
+              "历史背景": "第二次世界大战期间由美国陆军航空队建造的丘吉尔堡军事设施的一部分",
+              "支持设施": "丘吉尔火箭试验场",
+              "驻扎部队": "第813战略航空航天师的第3949航空中队",
+              "跑道状态": "良好",
+              "可降落飞机类型": "大型喷气式飞机(如波音747或波音777)",
+              "航空公司": "Calm Air",
+              "主要目的地": "温尼伯(Winnipeg)",
+              "数据来源": "weapon_other_wiki_20251214/Churchill_Airport_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "丘吉尔火箭试验场",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "d9dd4337d96db8374e9186cd2e80e2fb",
+            "Name": "丘吉尔火箭试验场",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "丘吉尔市",
+              "描述": "用于加拿大和美国的联合军事行动",
+              "数据来源": "weapon_other_wiki_20251214/Churchill_Airport_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第813战略航空航天师的第3949航空中队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "8aee380961c4d5602a6c521688ce7a6a",
+            "Name": "第813战略航空航天师的第3949航空中队",
+            "ServiceBranch": "战略空军司令部",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "驻扎地点": "丘吉尔机场",
+              "数据来源": "weapon_other_wiki_20251214/Churchill_Airport_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "丘吉尔机场",
+        "predicate": "位于",
+        "object": "丘吉尔市"
+      },
+      {
+        "subject": "丘吉尔机场",
+        "predicate": "支援",
+        "object": "丘吉尔火箭试验场"
+      },
+      {
+        "subject": "丘吉尔机场",
+        "predicate": "驻扎",
+        "object": "第813战略航空航天师的第3949航空中队"
+      },
+      {
+        "subject": "丘吉尔机场",
+        "predicate": "提供服务",
+        "object": "温尼伯"
+      },
+      {
+        "subject": "Calm Air",
+        "predicate": "运营",
+        "object": "丘吉尔机场"
+      }
+    ]
+  },
+  "error_msg": ""
+}

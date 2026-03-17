@@ -1,0 +1,81 @@
+{
+  "dealStatus": 1,
+  "task_id": "5f7d19a8-d13c-45c2-8b3d-02b44e76ed52",
+  "text_id": "Aviatik_C.VI_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Aviatik C.VI",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "58a884370fd2c2f3e04d21e8a10a7dfb",
+            "Name": "Aviatik C.VI",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "侦察机",
+              "制造商": "Aviatik",
+              "制造数量": "只制造了一架",
+              "动力系统": "1 台 Benz Bz.IV 直列六缸水冷活塞发动机,功率 150 千瓦(200 马力)",
+              "螺旋桨": "2 叶固定螺距螺旋桨",
+              "机组人员": "2 人",
+              "数据来源": "aircraft_weapon_wiki_20251212/Aviatik_C.VI_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Benz Bz.IV",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "928f03cec3c5532c9f65a29a6c9e57fd",
+            "Name": "Benz Bz.IV",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功率": "150 千瓦(200 马力)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Aviatik_C.VI_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Aviatik C.VI",
+        "predicate": "制造",
+        "object": "Aviatik"
+      },
+      {
+        "subject": "Aviatik C.VI",
+        "predicate": "使用",
+        "object": "Benz Bz.IV"
+      }
+    ]
+  }
+}

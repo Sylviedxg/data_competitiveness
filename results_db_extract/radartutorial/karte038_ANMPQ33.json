@@ -1,0 +1,99 @@
+{
+  "dealStatus": 1,
+  "task_id": "cbc9ac1f-d348-4a4e-aec8-52d315031b10",
+  "text_id": "karte038_ANMPQ33",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANMPQ3339",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "50559382bc49b6b7d5c07497625628fb",
+            "Name": "ANMPQ3339",
+            "Model": "ANMPQ3339",
+            "Alias": "",
+            "Category": "连续波照明雷达",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "125 W",
+            "RPM": "",
+            "Platform": "独立的移动拖车",
+            "Time": "",
+            "Status": "",
+            "image_url": "picpic4261.jpg",
+            "ExtendInfo": {
+              "英文名称": "Continuous Wave Illumination Radar",
+              "简称": "CWIR",
+              "频率": "10.25 GHz(X波段)",
+              "用途说明": "主要用于Hawk导弹系统中的目标探测与跟踪",
+              "输出功率": "约125瓦",
+              "外壳结构": "与MPQ33型号相同",
+              "升级版本": "ANMPQ39",
+              "被取代系统": "低功率照明雷达(Low-Power Illuminating Radar)",
+              "后续系统": "高功率照明雷达(High-Power Illuminating Radar, HiPIR)",
+              "数据来源": "radartutorial/karte038_ANMPQ33"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "575d784b4d200ebd8009a6768ed002b2",
+            "Name": "Christian Wolff",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Christian Wolff",
+              "YouTube频道": "Christian Wolff",
+              "数据来源": "radartutorial/karte038_ANMPQ33"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANMPQ3339",
+        "predicate": "使用",
+        "object": "独立的移动拖车"
+      },
+      {
+        "subject": "ANMPQ3339",
+        "predicate": "替代",
+        "object": "低功率照明雷达(Low-Power Illuminating Radar)"
+      },
+      {
+        "subject": "ANMPQ3339",
+        "predicate": "升级版本",
+        "object": "ANMPQ39"
+      },
+      {
+        "subject": "Christian Wolff",
+        "predicate": "制造",
+        "object": "ANMPQ3339"
+      }
+    ]
+  }
+}

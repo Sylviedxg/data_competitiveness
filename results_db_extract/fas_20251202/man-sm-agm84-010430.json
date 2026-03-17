@@ -1,0 +1,124 @@
+{
+  "dealStatus": 1,
+  "task_id": "d48f49b8-4e60-438f-9cd2-66cbe3fb92f2",
+  "text_id": "man-sm-agm84-010430",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "SLAMER导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "79f7cef78e720bde5f514ada0fe73ec8",
+            "Name": "SLAMER导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "波音公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "适用平台": "FA18C战斗机",
+              "攻击距离": "超过150海里",
+              "功能": "自动目标锁定(ATA)",
+              "制导方式": "红外成像",
+              "升级情况": "早期生产的导弹也在逐步进行升级改造",
+              "生产数量": "346枚",
+              "生产时间": "预计持续到2004年之后",
+              "制造地点": "密苏里州圣查尔斯(St. Charles)的波音工厂",
+              "数据来源": "fas_20251202/man-sm-agm84-010430"
+            }
+          }
+        ]
+      },
+      {
+        "name": "FA18C战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "115c0b7388f643098f0ea8dd50f3d929",
+            "Name": "FA18C战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "美国",
+              "使用情况": "携带并发射SLAMER导弹",
+              "数据来源": "fas_20251202/man-sm-agm84-010430"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波音公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "0e6dcb052c197fcbf1f7420c38d71173",
+            "Name": "波音公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "导弹系统制造",
+            "KeyProducts": "SLAMER导弹",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/man-sm-agm84-010430"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "0242cc2a961e89fc8bbc2ccabdd73454",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/man-sm-agm84-010430"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "SLAMER导弹",
+        "predicate": "使用",
+        "object": "FA18C战斗机"
+      },
+      {
+        "subject": "SLAMER导弹",
+        "predicate": "制造",
+        "object": "波音公司"
+      },
+      {
+        "subject": "SLAMER导弹",
+        "predicate": "驻扎",
+        "object": "美国海军"
+      }
+    ]
+  }
+}

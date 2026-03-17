@@ -1,0 +1,120 @@
+{
+  "dealStatus": 1,
+  "task_id": "0b7a5cc1-2464-4268-803b-d400aa123185",
+  "text_id": "AEG_N.I_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AEG N.I",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "3c2619ee253e93774ec142d70f42ec14",
+            "Name": "AEG N.I",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "夜间轰炸机及客机",
+              "国籍": "德国",
+              "制造商": "AEG(Allgemeine Elektricitts-Gesellschaft,德国电气公司)",
+              "主要使用者": "德意志帝国陆军航空队(Imperial German Army Air Service)",
+              "生产数量": "37架",
+              "首次亮相": "1917年",
+              "首飞": "1916年9月",
+              "退役时间": "1918年",
+              "技术特点": "该飞机基于AEG C.IV型号改进而来,属于双翼结构(双翼飞机/夜间轰炸机/轰炸机)。在第一次世界大战期间仅参与了有限的作战行动。战后,部分AEG N.I被改装为客机继续使用。",
+              "数据来源": "weapon_other_wiki_20251214/AEG_N.I_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德意志帝国陆军航空队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "b57fe0d6cdd30b1e0710901dee521448",
+            "Name": "德意志帝国陆军航空队",
+            "ServiceBranch": "陆军",
+            "Country": "德国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/AEG_N.I_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AEG",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "cbed879966edecfbdb32fdb7a13c887a",
+            "Name": "AEG",
+            "Country": "德国",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "AEG N.I",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/AEG_N.I_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "2e18709c34b175d086807dc2aea8668b",
+            "Name": "德国",
+            "Code": "Germany",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "AEG",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/AEG_N.I_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AEG N.I",
+        "predicate": "制造",
+        "object": "AEG"
+      },
+      {
+        "subject": "AEG N.I",
+        "predicate": "使用",
+        "object": "德意志帝国陆军航空队"
+      },
+      {
+        "subject": "AEG",
+        "predicate": "位于",
+        "object": "德国"
+      }
+    ]
+  },
+  "error_msg": ""
+}

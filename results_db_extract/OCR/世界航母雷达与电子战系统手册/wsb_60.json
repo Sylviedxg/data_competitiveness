@@ -1,0 +1,107 @@
+{
+  "dealStatus": 1,
+  "task_id": "31079cc2-f52d-4fb9-83b5-c75822f0aa26",
+  "text_id": "未识别型号_60",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "MM/SPS-702 监视雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "33e1aed7fe674206e92ff0d6eba69f35",
+            "Name": "MM/SPS-702 监视雷达",
+            "Model": "MM/SPS-702",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "I 频段(8~10GHz)",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "对海面目标搜索、低空目标搜索、直升机引导、为武器系统提供目标指示和导航",
+              "特点": "具有较高的目标角度和距离分辨力，能够工作在密集的杂波环境中，可进行数字动目标显示(杂波可见度高)，采用了多种抗干扰措施",
+              "系统配置": "磁控管功率放大器、录取器和边扫描边跟踪装置以及一个纵横摇稳定的轻型双曲抛物反射面天线",
+              "天线垂直方向图": "余割平方",
+              "可安装设备": "敌我识别、导航或辅助舰对舰导弹发射的天线",
+              "数据来源": "世界航母雷达与电子战系统手册/wsb_60"
+            }
+          }
+        ]
+      },
+      {
+        "name": "伽利略航空电子设备公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "b10046b190f8d8a5cde803425c2fc607",
+            "Name": "伽利略航空电子设备公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "伽利略航空电子设备公司",
+              "英文名称": "Galileo Avionica",
+              "隶属": "塞莱克斯传感器与机载系统公司(SELEX Sensors and Airborne Systems)",
+              "数据来源": "世界航母雷达与电子战系统手册/wsb_60"
+            }
+          }
+        ]
+      },
+      {
+        "name": "塞莱克斯传感器与机载系统公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "acef1814d5c1dc3ce6d6afb9d2d4a49b",
+            "Name": "塞莱克斯传感器与机载系统公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "塞莱克斯传感器与机载系统公司",
+              "英文名称": "SELEX Sensors and Airborne Systems",
+              "数据来源": "世界航母雷达与电子战系统手册/wsb_60"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "MM/SPS-702 监视雷达",
+        "predicate": "制造",
+        "object": "伽利略航空电子设备公司"
+      },
+      {
+        "subject": "伽利略航空电子设备公司",
+        "predicate": "隶属",
+        "object": "塞莱克斯传感器与机载系统公司"
+      }
+    ]
+  }
+}

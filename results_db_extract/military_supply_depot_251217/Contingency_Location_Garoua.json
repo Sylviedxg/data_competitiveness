@@ -1,0 +1,135 @@
+{
+  "dealStatus": 1,
+  "task_id": "343702c1-62b5-46ce-9a43-dd478694b90b",
+  "text_id": "Contingency_Location_Garoua",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Contingency Location Garoua",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "06e7773b5709b82e312a487d92471a50",
+            "Name": "Contingency Location Garoua",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "第10山地师(10th Mountain Division)",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "支持针对博科圣地(Boko Haram)的军事行动",
+            "army_type": "美国非洲司令部(U.S. Africa Command)",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "喀麦隆的加鲁阿(Garoua)",
+              "驻扎人员": "约有200名工作人员",
+              "设施": "一级医疗站(Role 1 aid station)",
+              "数据来源": "military_supply_depot_251217/Contingency_Location_Garoua"
+            }
+          }
+        ]
+      },
+      {
+        "name": "喀麦隆空军基地301",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "4610a8c836516bd3d746e859697755d7",
+            "Name": "喀麦隆空军基地301",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "喀麦隆加鲁阿(Garoua)",
+              "数据来源": "military_supply_depot_251217/Contingency_Location_Garoua"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第10山地师",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "fc1581f68e0a1dbed3175bbd933d2f84",
+            "Name": "第10山地师",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Contingency_Location_Garoua"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Contingency Location Garoua",
+        "predicate": "位于",
+        "object": "喀麦隆的加鲁阿(Garoua)"
+      },
+      {
+        "subject": "Contingency Location Garoua",
+        "predicate": "毗邻",
+        "object": "喀麦隆空军基地301"
+      },
+      {
+        "subject": "第10山地师",
+        "predicate": "驻扎",
+        "object": "Contingency Location Garoua"
+      },
+      {
+        "subject": "第10山地师",
+        "predicate": "隶属",
+        "object": "美国非洲司令部"
+      },
+      {
+        "subject": "Contingency Location Garoua",
+        "predicate": "驻扎",
+        "object": "无人机"
+      },
+      {
+        "subject": "无人机",
+        "predicate": "使用",
+        "object": "收集情报进行监视与侦察"
+      },
+      {
+        "subject": "无人机",
+        "predicate": "支援",
+        "object": "喀麦隆军队"
+      }
+    ]
+  }
+}

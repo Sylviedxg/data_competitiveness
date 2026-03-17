@@ -1,0 +1,114 @@
+{
+  "dealStatus": 1,
+  "task_id": "dd3cca6c-b236-491f-ae4f-5604e9564665",
+  "text_id": "v",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "资产II",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "ec5d6bce0a656cfcca8a95eb32a994de",
+            "Name": "资产II",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "ASE培训设备",
+              "描述": "一种桌面式音视频培训设备，用于培训飞行员如何正确使用航空生存装备(Aircraft Survival Equipment, ASE)，在地面或单位内部环境中教授ASE的基本知识、潜在威胁及应对策略，采用ANGSH55(V)5电子信息系统(Electronic Information Delivery System, EIDS)进行教学，包含教程模式、管理模式和游戏模式三种教学方式，适用于所有旋翼机及特种电子任务飞机，根据不同飞机的具体需求，提供个性化的学习进度管理功能",
+              "数据来源": "fas_20251202/v"
+            }
+          }
+        ]
+      },
+      {
+        "name": "资产III",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "1eeb2874b7061d6ae5e5950079275a92",
+            "Name": "资产III",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "一种用于飞行中的训练设备，在飞行过程中实时模拟各种威胁情境，帮助飞行员学习如何在飞行中有效应对这些威胁",
+              "数据来源": "fas_20251202/v"
+            }
+          }
+        ]
+      },
+      {
+        "name": "资产IV",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "4b6618df5fdc223308156855c8ac0e39",
+            "Name": "资产IV",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "ANGSH55(V)5",
+              "描述": "一种能够模拟战术威胁的训练设备，基于边训练边战斗的原则，模拟真实的对抗场景及团队协作训练，通过嵌入式训练软件模拟雷达告警信号及相应的威胁情况，NSN为6920013471083，Z92580，属于ANTPQ45电子战训练系统",
+              "数据来源": "fas_20251202/v"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ANTPQ45电子战训练系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "1aabd57f8d3000b9a4fb4ab50dcea241",
+            "Name": "ANTPQ45电子战训练系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "由资产IV组成，用于电子战训练",
+              "数据来源": "fas_20251202/v"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "资产II",
+        "predicate": "使用",
+        "object": "ANGSH55(V)5电子信息系统"
+      },
+      {
+        "subject": "资产IV",
+        "predicate": "隶属",
+        "object": "ANTPQ45电子战训练系统"
+      }
+    ]
+  }
+}

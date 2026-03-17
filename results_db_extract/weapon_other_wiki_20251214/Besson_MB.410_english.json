@@ -1,0 +1,126 @@
+{
+  "dealStatus": 1,
+  "task_id": "8a6aee1d-d979-40bf-bfc4-5470a7395f0e",
+  "text_id": "Besson_MB.410_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "MB.411",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "cfbaead8faf65fc041df071eaa78b8cb",
+            "Name": "MB.411",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "MB.411",
+              "类型": "观测用浮筒飞机",
+              "国籍": "法国",
+              "制造商": "Besson Aircraft",
+              "设计师": "Marcel Besson",
+              "主要用途": "用于潜艇的侦察与观测任务",
+              "首飞时间": "1935年6月",
+              "开发背景": "基于Besson MB.35机型改进而成",
+              "结构": "低翼单翼飞机,配备一个大型中央浮筒及两个小型稳定浮筒;机身采用木制与金属混合材料制成,表面覆盖帆布。",
+              "动力系统": "配备一台101千瓦(135马力)的Salmson 9Nc活塞发动机。",
+              "航程": "最大400公里(249英里)",
+              "升限": "5,000米",
+              "服役情况": "第一架原型机在测试中发生事故损毁;第二架原型机1937年完成制造,1938年交付潜艇Surcouf使用;后续使用:Surcouf号将其用于大西洋海域的护航任务;另一架MB.411则留在英国,隶属于皇家海军第765海军航空中队(RNAS Sandbanks)。",
+              "结局": "第一架MB.411在法国被纳粹摧毁;第二架MB.411在1941年4月的轰炸中受损,后由英国皇家海军修复并继续服役至退役。",
+              "备注": "Surcouf号(编号:Surcouf N.N.3)是法国历史上最著名的潜艇之一。",
+              "数据来源": "weapon_other_wiki_20251214/Besson_MB.410_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Surcouf",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "fce4e074a30e608a18e52b5c4a26d78f",
+            "Name": "Surcouf",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "编号": "Surcouf N.N.3",
+              "备注": "法国历史上最著名的潜艇之一",
+              "数据来源": "weapon_other_wiki_20251214/Besson_MB.410_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "皇家海军第765海军航空中队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "b05cdb44ac76f1c09a0bde849d96ec23",
+            "Name": "皇家海军第765海军航空中队",
+            "ServiceBranch": "海军",
+            "Country": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Besson_MB.410_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "MB.411",
+        "predicate": "搭载",
+        "object": "Surcouf"
+      },
+      {
+        "subject": "MB.411",
+        "predicate": "隶属于",
+        "object": "皇家海军第765海军航空中队"
+      }
+    ]
+  },
+  "error_msg": ""
+}

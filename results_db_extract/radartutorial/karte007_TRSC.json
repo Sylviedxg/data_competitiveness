@@ -1,0 +1,179 @@
+{
+  "dealStatus": 1,
+  "task_id": "a3b1106e-d2bc-4ff1-a911-96c6cf366318",
+  "text_id": "karte007_TRSC",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "TRML2D",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "1ecce2ef7235710a66a97b8b6b8f775f",
+            "Name": "TRML2D",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "DASA",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "G波段",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "Peak Power",
+            "AveragePower": "Average Power",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "picpic4191.jpg",
+            "ExtendInfo": {
+              "探测范围": "32海里",
+              "精度": "Accuracy",
+              "天线旋转速度": "Antenna Rotation Speed",
+              "平均无故障时间": "MTBF",
+              "平均修复时间": "MTTR",
+              "应用场景": "区域防御基地保护，单个军事单位的指挥与控制任务",
+              "系统特点": "高度机动性，多武器控制能力（最多同时控制40件武器）",
+              "信号处理功能": "针对直升机优化，可靠检测低空飞行缓慢移动或悬停的直升机",
+              "杂波抑制能力": "强大，即使在恶劣环境下也能有效探测小型目标",
+              "数据来源": "radartutorial/karte007_TRSC"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DASA",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "9b21975718129a2b80f105f9f3fcbb6a",
+            "Name": "DASA",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "DASA",
+              "数据来源": "radartutorial/karte007_TRSC"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ROLAND导弹发射系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "fc67fd7fa6f85a5c2be5ba307b448198",
+            "Name": "ROLAND导弹发射系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "应用场景": "被TRML2D雷达管理",
+              "数据来源": "radartutorial/karte007_TRSC"
+            }
+          }
+        ]
+      },
+      {
+        "name": "TRSC",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "a6860ede6c893115d87da6cbbefd39bf",
+            "Name": "TRSC",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "应用场景": "海军版本，适用于小型舰船的二维空中与水面监视任务",
+              "发射源": "磁控管或行波管(Traveling Wave Tube, TWT)",
+              "功能": "配备移动目标指示器或多普勒处理功能",
+              "数据来源": "radartutorial/karte007_TRSC"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "f8a11c548ee5ed99ed2580440e96f4f8",
+            "Name": "Christian Wolff",
+            "FullName": "Christian Wolff",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "职业": "作者",
+              "数据来源": "radartutorial/karte007_TRSC"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "TRML2D",
+        "predicate": "制造",
+        "object": "DASA"
+      },
+      {
+        "subject": "TRML2D",
+        "predicate": "使用",
+        "object": "ROLAND导弹发射系统"
+      },
+      {
+        "subject": "TRML2D",
+        "predicate": "驻扎",
+        "object": "德国空军"
+      }
+    ]
+  }
+}

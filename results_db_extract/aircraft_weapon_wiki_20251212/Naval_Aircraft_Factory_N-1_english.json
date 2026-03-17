@@ -1,0 +1,123 @@
+{
+  "dealStatus": 1,
+  "task_id": "9f4ad854-8c47-46d5-a99a-66431b27fa76",
+  "text_id": "Naval_Aircraft_Factory_N-1_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "N1型戴维斯炮舰载机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "f37950ca8155514d4ed29dd2ab652e01",
+            "Name": "N1型戴维斯炮舰载机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "戴维斯炮舰载机",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "美国",
+            "country_name": "美国",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "是",
+            "friend_foe": "友方",
+            "update_time": "1918年",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "海上巡逻机",
+              "国家起源": "美国",
+              "制造商": "海军飞机制造厂",
+              "设计师": "杰罗姆克拉克亨萨克",
+              "现状": "已取消生产",
+              "主要使用者": "美国海军",
+              "生产数量": "4架",
+              "数据来源": "aircraft_weapon_wiki_20251212/Naval_Aircraft_Factory_N-1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "戴维斯炮",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "db6b41ced3c563fcc30c0ad1c25dc061",
+            "Name": "戴维斯炮",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "海军飞机制造厂",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "武器配置": "1门戴维斯炮",
+              "备注": "戴维斯炮是一种具有革命性的无后坐力武器,其设计彻底改变了当时火炮的发展方向",
+              "数据来源": "aircraft_weapon_wiki_20251212/Naval_Aircraft_Factory_N-1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "3eca9ffe83ddfcc39df65859ea0282e9",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Naval_Aircraft_Factory_N-1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "海军飞机制造厂",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "05c470fd8ce15e18d566feaa64bb3d99",
+            "Name": "海军飞机制造厂",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "N1型戴维斯炮舰载机",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Naval_Aircraft_Factory_N-1_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "N1型戴维斯炮舰载机",
+        "predicate": "制造",
+        "object": "海军飞机制造厂"
+      },
+      {
+        "subject": "N1型戴维斯炮舰载机",
+        "predicate": "使用",
+        "object": "美国海军"
+      },
+      {
+        "subject": "戴维斯炮",
+        "predicate": "使用",
+        "object": "N1型戴维斯炮舰载机"
+      }
+    ]
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "dealStatus": 1,
+  "task_id": "f152e44f-b7e1-43e5-8a99-883c81637d01",
+  "text_id": "Future_Force_Warrior_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "未来战士",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "30b98ece26e59f461674c06d51dcb7c6",
+            "Name": "未来战士",
+            "c_name": "",
+            "e_name": "",
+            "category": "步兵作战装备",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属项目": "未来战斗系统",
+              "制作时间": "2005年",
+              "数据来源": "weapon_other_wiki_20251214/Future_Force_Warrior_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Nett Warrior",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "b42a50c449c668232af10bb6872a0e8b",
+            "Name": "Nett Warrior",
+            "c_name": "",
+            "e_name": "",
+            "category": "步兵作战装备",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "继承项目": "未来战士",
+              "取代装备": "陆地战士",
+              "数据来源": "weapon_other_wiki_20251214/Future_Force_Warrior_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Air Warrior",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "290fd9f808139a89b4913b2c0f5443fc",
+            "Name": "Air Warrior",
+            "c_name": "",
+            "e_name": "",
+            "category": "航空员装备",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属军队": "美国陆军",
+              "功能": "生命支持、弹道防护、核生化防护",
+              "数据来源": "weapon_other_wiki_20251214/Future_Force_Warrior_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Ground Soldier System GSS.10",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "f4540811b05f143f282d37704d2bae28",
+            "Name": "Ground Soldier System GSS.10",
+            "c_name": "",
+            "e_name": "",
+            "category": "步兵作战装备",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "命名机构": "美国陆军纳蒂克士兵中心",
+              "数据来源": "weapon_other_wiki_20251214/Future_Force_Warrior_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Land Warrior",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "c6b68af4594b45271b9e8286e46e3be8",
+            "Name": "Land Warrior",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "被取代装备": "Nett Warrior",
+              "数据来源": "weapon_other_wiki_20251214/Future_Force_Warrior_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "dc410104928fd8d66713a2b1c4972ed9",
+            "Name": "美国陆军",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Future_Force_Warrior_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军纳蒂克士兵中心",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "eeed7db5ed39064d7d43ee225bf20f6c",
+            "Name": "美国陆军纳蒂克士兵中心",
+            "Location": "",
+            "Description": "",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "美国",
+              "主要任务": "管理Future Force Warrior计划",
+              "数据来源": "weapon_other_wiki_20251214/Future_Force_Warrior_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "未来战士",
+        "predicate": "属于",
+        "object": "未来战斗系统"
+      },
+      {
+        "subject": "Nett Warrior",
+        "predicate": "继承",
+        "object": "未来战士"
+      },
+      {
+        "subject": "Nett Warrior",
+        "predicate": "取代",
+        "object": "Land Warrior"
+      },
+      {
+        "subject": "Ground Soldier System GSS.10",
+        "predicate": "命名",
+        "object": "美国陆军纳蒂克士兵中心"
+      },
+      {
+        "subject": "美国陆军",
+        "predicate": "管理",
+        "object": "Future Force Warrior计划"
+      }
+    ]
+  },
+  "error_msg": ""
+}

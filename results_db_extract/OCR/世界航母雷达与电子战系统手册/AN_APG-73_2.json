@@ -1,0 +1,149 @@
+{
+  "dealStatus": 1,
+  "task_id": "febd6544-6a03-404b-9409-7c1116ab85e1",
+  "text_id": "AN_APG-73_2",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AN/APG-73 多功能机载雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "948beb88d38e98e187615c2d6fe11e38",
+            "Name": "AN/APG-73 多功能机载雷达",
+            "Model": "AN/APG-73",
+            "Alias": "AN/APG-73 Multimode Airborne Radar",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "雷声宇航和机载系统公司(Raytheon Space and Airborne Systems)：雷声技术服务有限公司(Raytheon Technical Service Ltd.)",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": ">111km",
+            "Altitude": "",
+            "Diameter": "71cm",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "F/A-18C/D/E/F “大黄蜂”飞机",
+            "Time": "",
+            "Status": "目前该型雷达仍在包括美国、澳大利亚、加拿大、芬兰、马来西亚、瑞士和泰国等在内的国家服役",
+            "image_url": "",
+            "ExtendInfo": {
+              "研制年代": "1990年6月—1993年7月研制，1994年5月开始装备",
+              "扫描方式": "机械扫描",
+              "处理机": "运算速度：6000万次/秒复数运算",
+              "A/D变换": "5MHz(空空)：58MHz(空地)",
+              "存储器": "信号处理机为 1MB：数据处理机为 2MB",
+              "LRU": "5 个(不含天线)：发射机、运动传感分系统、电源、数据处理机、接收机",
+              "MTBF": "100h(期望值)",
+              "体积": "0.126m^{3}(天线除外)",
+              "重量": "154kg(天线除外)：227kg(雷达整机)",
+              "工作频率": "X 波段(8~12.5GHz)",
+              "重复频率": "高、中、低 PRF",
+              "数据来源": "世界航母雷达与电子战系统手册/AN_APG-73_2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "F/A-18 “大黄蜂” 飞机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "3401e9e1106dca6ef58a6d15070919d9",
+            "Name": "F/A-18 “大黄蜂” 飞机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "F/A-18C/D/E/F",
+              "英文名称": "F/A-18 Hornet",
+              "装备": "AN/APG-73 雷达",
+              "数据来源": "世界航母雷达与电子战系统手册/AN_APG-73_2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "雷声宇航和机载系统公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "97c08493a299db5977003cb6bb48810a",
+            "Name": "雷声宇航和机载系统公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "雷达系统研发与制造",
+            "KeyProducts": "AN/APG-73 多功能机载雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "雷声宇航和机载系统公司",
+              "英文名称": "Raytheon Space and Airborne Systems",
+              "数据来源": "世界航母雷达与电子战系统手册/AN_APG-73_2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "雷声技术服务有限公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "976ce37efbf9bce3562008ecfd40246a",
+            "Name": "雷声技术服务有限公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "雷达系统技术支持与服务",
+            "KeyProducts": "AN/APG-73 多功能机载雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "雷声技术服务有限公司",
+              "英文名称": "Raytheon Technical Service Ltd.",
+              "数据来源": "世界航母雷达与电子战系统手册/AN_APG-73_2"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AN/APG-73 多功能机载雷达",
+        "predicate": "使用",
+        "object": "F/A-18 “大黄蜂” 飞机"
+      },
+      {
+        "subject": "雷声宇航和机载系统公司",
+        "predicate": "制造",
+        "object": "AN/APG-73 多功能机载雷达"
+      },
+      {
+        "subject": "雷声技术服务有限公司",
+        "predicate": "制造",
+        "object": "AN/APG-73 多功能机载雷达"
+      }
+    ]
+  }
+}

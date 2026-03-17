@@ -1,0 +1,119 @@
+{
+  "dealStatus": 1,
+  "task_id": "f2a77615-413d-435d-953c-52296c244c9f",
+  "text_id": "M-84AS_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "M84AS",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "604f28be911d80520d280caf3cee0043",
+            "Name": "M84AS",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "塞尔维亚",
+            "manufacturer": "Yugoimport SDPR",
+            "length": "9.53米",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "质量": "45吨",
+              "宽度": "3.73米",
+              "高度": "2.23米",
+              "乘员人数": "3人(指挥官、炮手、驾驶员)",
+              "装甲材料": "高硬度钢、钛合金、铝合金",
+              "防护系统": "模块化的防护系统(如Kontakt5和Shtora)",
+              "主武器": "1门125毫米2A46M滑膛炮以及1枚9M119 Svir反坦克导弹",
+              "辅助武器": "7.62毫米M86机枪、12.7毫米M87防空机枪",
+              "动力系统": "柴油发动机(V46TK型),输出功率为1,200马力",
+              "动力重量比": "26.7马力/吨",
+              "悬挂系统": "扭杆式悬挂结构",
+              "最大行驶距离": "700公里",
+              "最高时速": "75公里/小时",
+              "火控系统": "昼夜通用的瞄准装置",
+              "主炮型号": "升级后的型号,具备更好的射击精度与更换性能",
+              "导弹类型": "9M119M Refleks",
+              "导弹有效打击距离": "5公里",
+              "防护系统型号": "Shtora1与Kontakt5",
+              "Kontakt5": "新型爆炸反应装甲(ERA),能有效抵御现代反坦克导弹的攻击",
+              "Shtora1": "用于防御有线或激光制导的反坦克导弹",
+              "未投入批量生产原因": "成本、生产计划变更等",
+              "后续版本": "M84AS1",
+              "技术来源": "T90S(如更先进的装甲系统与机动性)",
+              "装甲厚度比较": "稍逊于T90S",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/M-84AS_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Yugoimport SDPR",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a2a66511293f00f8b22e114f92792dab",
+            "Name": "Yugoimport SDPR",
+            "Country": "塞尔维亚",
+            "FoundedYear": "",
+            "BusinessScope": "军事装备制造",
+            "KeyProducts": "M84AS主战坦克",
+            "MajorCustomers": "塞尔维亚军队",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Yugoimport SDPR",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/M-84AS_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Military Technical Institute",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "b21afadb7d31c5a766e5f27fe7de07b1",
+            "Name": "Military Technical Institute",
+            "Country": "塞尔维亚",
+            "FoundedYear": "",
+            "BusinessScope": "军事技术设计与研发",
+            "KeyProducts": "M84AS主战坦克",
+            "MajorCustomers": "塞尔维亚军队",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Military Technical Institute",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/M-84AS_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "M84AS",
+        "predicate": "制造",
+        "object": "Yugoimport SDPR"
+      },
+      {
+        "subject": "M84AS",
+        "predicate": "设计",
+        "object": "Military Technical Institute"
+      },
+      {
+        "subject": "M84AS",
+        "predicate": "升级版本",
+        "object": "M84AS1"
+      },
+      {
+        "subject": "M84AS",
+        "predicate": "技术来源",
+        "object": "T90S"
+      }
+    ]
+  }
+}

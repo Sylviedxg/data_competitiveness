@@ -1,0 +1,89 @@
+{
+  "dealStatus": 1,
+  "task_id": "a62d2d1f-a24d-4df6-aba2-6d67014177a0",
+  "text_id": "mite",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "MITE",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "313319fcab667aa15429b262aaaaef2a",
+            "Name": "MITE",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "海军研究实验室(NRL)",
+            "length": "",
+            "weight": "128克, 213克, 128克, 354克",
+            "image_url": "mite2.jpg, mite3.jpg",
+            "ExtendInfo": {
+              "型号": "MITE 2A, MITE 2B, MITE 3, MITE 4",
+              "最大载荷": "128克, 312克, 100克",
+              "最大速度": "163公里/小时",
+              "续航时间": "30分钟",
+              "翼展": "36.8厘米, 30.5厘米, 47厘米, 47厘米",
+              "更新日期": "2006年2月12日",
+              "数据来源": "designation-systems_20251217/mite"
+            }
+          }
+        ]
+      },
+      {
+        "name": "海军研究实验室",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "11bc25bcd80f88f35103ebc37ba33129",
+            "Name": "海军研究实验室",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "无人机研发",
+            "KeyProducts": "MITE系列无人机",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/mite"
+            }
+          }
+        ]
+      },
+      {
+        "name": "海军研究办公室(ONR)",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "2de3c8be987d785697f6e82f184f427a",
+            "Name": "海军研究办公室(ONR)",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "资助海军研究项目",
+            "KeyProducts": "MITE系列无人机研发资助",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/mite"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "海军研究办公室(ONR)",
+        "predicate": "资助",
+        "object": "海军研究实验室"
+      },
+      {
+        "subject": "海军研究实验室",
+        "predicate": "制造",
+        "object": "MITE"
+      }
+    ]
+  }
+}

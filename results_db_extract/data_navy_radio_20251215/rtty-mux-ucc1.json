@@ -1,0 +1,117 @@
+{
+  "dealStatus": 1,
+  "task_id": "34d52004-9a1a-4527-bd53-6a7581ff43d2",
+  "text_id": "rtty-mux-ucc1",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AN/UCC-1 电传打字机多路复用系统",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "a35f2129e8e51c37b12be29dfe9c6c9c",
+            "Name": "AN/UCC-1 电传打字机多路复用系统",
+            "Model": "AN/UCC-1",
+            "Alias": "",
+            "Category": "电传打字机多路复用系统",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "每个频移键控器对应一个发送通道，每个转换器对应一个接收通道",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "工作原理": "发送端将多个电路信号合并为复合信号传输，接收端解复用为独立信号分配给电传打字机",
+              "支持复用模式": "非分集模式、音频频率分集模式、空间分集模式、射频分集模式",
+              "灵活性": "可通过增减模块数量调整通道数量，最多支持16个窄带通道",
+              "组件": "控制衰减器、频移键控器、频移转换器",
+              "应用": "舰船、岸基站点、舰队广播系统",
+              "部署": "通常安装在舰船上",
+              "技术": "频分复用技术",
+              "信号类型": "电传信号FSK与ASK",
+              "通道数量": "最多16个",
+              "数据来源": "data_navy_radio_20251215/rtty-mux-ucc1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AN/UCC-1V 频分复用系统",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "e111fd23134a63343425e26cb3d6700a",
+            "Name": "AN/UCC-1V 频分复用系统",
+            "Model": "AN/UCC-1V",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "技术": "频分复用技术",
+              "适用电路": "单边带(SSB)或双边带(DSB)无线电电路音频频率线路以及微波电路",
+              "数据来源": "data_navy_radio_20251215/rtty-mux-ucc1"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AN/UCC-1 电传打字机多路复用系统",
+        "predicate": "驻扎",
+        "object": "舰船"
+      },
+      {
+        "subject": "AN/UCC-1 电传打字机多路复用系统",
+        "predicate": "使用",
+        "object": "频分复用技术"
+      },
+      {
+        "subject": "AN/UCC-1 电传打字机多路复用系统",
+        "predicate": "支援",
+        "object": "非分集模式"
+      },
+      {
+        "subject": "AN/UCC-1 电传打字机多路复用系统",
+        "predicate": "支援",
+        "object": "音频频率分集模式"
+      },
+      {
+        "subject": "AN/UCC-1 电传打字机多路复用系统",
+        "predicate": "支援",
+        "object": "空间分集模式"
+      },
+      {
+        "subject": "AN/UCC-1 电传打字机多路复用系统",
+        "predicate": "支援",
+        "object": "射频分集模式"
+      },
+      {
+        "subject": "AN/UCC-1 电传打字机多路复用系统",
+        "predicate": "使用",
+        "object": "舰队广播系统"
+      }
+    ]
+  },
+  "error_msg": ""
+}

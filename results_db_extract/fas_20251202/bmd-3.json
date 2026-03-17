@@ -1,0 +1,88 @@
+{
+  "dealStatus": 1,
+  "task_id": "123c68f5-37c8-4537-bff9-49a95a18658c",
+  "text_id": "bmd-3",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "BMD3空降步兵战车",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "40308bff5e72d6afcb45674071df40a1",
+            "Name": "BMD3空降步兵战车",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "俄罗斯",
+            "manufacturer": "",
+            "length": "6.00米",
+            "weight": "12.9吨",
+            "image_url": "",
+            "ExtendInfo": {
+              "动力系统": "2V06水冷柴油发动机",
+              "功率重量比": "34马力/吨",
+              "悬挂系统": "液压可调式",
+              "两栖能力": "完全两栖",
+              "乘员配置": "指挥官、炮手、驾驶员及4名步兵（紧急情况下可额外容纳3名步兵）",
+              "引入日期": "1992年",
+              "扩散情况": "至少已传播至一个国家",
+              "通信设备": "R173型无线电",
+              "防护系统": "炮塔前部装甲（7.62毫米防弹装甲）；可选爆炸反应装甲（SNPE）；被动防护措施（如防弹板）",
+              "武器系统": "30毫米自动炮（2A42型）、30毫米自动榴弹发射器（AG17型）、7.62毫米机枪（PKT型）、5.45毫米轻机枪（RPK74型）、9P135反坦克导弹系统",
+              "火控系统": "双平面稳定系统、激光测距仪、红外探照灯",
+              "驾驶员与操作员装备": "BPK242型夜视仪（昼间/夜间型号）",
+              "其他配置": "烟雾生成装置（每侧炮塔配备3个烟雾弹发射器；车辆发动机排气系统具备烟雾生成功能）",
+              "备注": "部分技术参数和详细信息可能因版本或来源不同而有所差异",
+              "数据来源": "fas_20251202/bmd-3"
+            }
+          }
+        ]
+      },
+      {
+        "name": "IL-76M运输机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "370726fce24ddc6c2465c932cfd28c2a",
+            "Name": "IL-76M运输机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "IL-76M",
+            "category_code": "",
+            "category_name": "运输机",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "是",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/bmd-3"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "BMD3空降步兵战车",
+        "predicate": "使用",
+        "object": "IL-76M运输机"
+      },
+      {
+        "subject": "IL-76M运输机",
+        "predicate": "运输",
+        "object": "BMD3空降步兵战车"
+      }
+    ]
+  }
+}

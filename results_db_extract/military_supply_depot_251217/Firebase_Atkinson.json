@@ -1,0 +1,135 @@
+{
+  "dealStatus": 1,
+  "task_id": "a973f500-2803-447d-b517-9570ce37e2c4",
+  "text_id": "Firebase_Atkinson",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "阿特金森基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "853b74f5bc10c87efbe608894730298d",
+            "Name": "阿特金森基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "陆军军事基地",
+              "位置": "位于越南西南部",
+              "建设时间": "1970年",
+              "投入使用时间": "1970年",
+              "参与过的战役": "越南战争, 柬埔寨入侵行动",
+              "驻军信息": "该基地由美国第7骑兵团(7th Cavalry Regiment)负责驻守",
+              "地理位置": "阿特金森基地位于越南西南部,距离泰宁(Ty Ninh)西北方向约7公里",
+              "历史背景": "该基地最初由美国第7骑兵团于1970年3月建立,坐落于恩索伊(ng Xoi)西北方向7公里处。1970年4月16日,第7骑兵团第2营的B连以及第19炮兵团(19th Field Artillery Regiment, United States)的第2营B炮兵连占领了该基地。午夜时分,越南人民军(PAVN)的第95C团使用迫击炮火箭弹和无后坐力步枪对该基地发动攻击,随后又试图突破基地外围防线。越南人民军的进攻在凌晨2点之前被成功击退。美军方面有7名士兵阵亡,而在基地周边发现了约66名越南人民军士兵的尸体",
+              "现状": "目前该基地已被改造成农田",
+              "数据来源": "military_supply_depot_251217/Firebase_Atkinson"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国第7骑兵团",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "8bf49e688eadad28ce525c953e0d2bea",
+            "Name": "美国第7骑兵团",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Firebase_Atkinson"
+            }
+          }
+        ]
+      },
+      {
+        "name": "越南人民军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "f3643861aece3006611dccfe352f28da",
+            "Name": "越南人民军",
+            "ServiceBranch": "陆军",
+            "Country": "越南",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Firebase_Atkinson"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第19炮兵团",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "30235390bbc916bf6189bff3329c547f",
+            "Name": "第19炮兵团",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Firebase_Atkinson"
+            }
+          }
+        ]
+      },
+      {
+        "name": "越南人民军第95C团",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "46c0543b6fac7433763fd5a6ea064fd7",
+            "Name": "越南人民军第95C团",
+            "ServiceBranch": "陆军",
+            "Country": "越南",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Firebase_Atkinson"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "美国第7骑兵团",
+        "predicate": "驻扎",
+        "object": "阿特金森基地"
+      },
+      {
+        "subject": "第19炮兵团",
+        "predicate": "驻扎",
+        "object": "阿特金森基地"
+      },
+      {
+        "subject": "越南人民军第95C团",
+        "predicate": "打击",
+        "object": "阿特金森基地"
+      }
+    ]
+  }
+}

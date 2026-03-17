@@ -1,0 +1,93 @@
+{
+  "dealStatus": 1,
+  "task_id": "4234b68c-a1f5-424d-bca3-73beefb8c658",
+  "text_id": "karte073_SCR588",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "SCR588",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "b5982d590aad61544478c5ff16350789",
+            "Name": "SCR588",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "125千瓦",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "logosRELlogo.print.png",
+            "ExtendInfo": {
+              "频率": "209 MHz(VHF频段)",
+              "脉冲重复频率(PRF)": "300700 Hz",
+              "脉冲宽度": "2秒或5秒",
+              "探测范围": "40海里或105海里(74公里或195公里)",
+              "精度": "900米(0.5)",
+              "天线旋转速度": "0.6转/分钟",
+              "简介": "SCR588是一款工作在VHF频段的远程监视雷达,具有地面控制截击(GCI)功能,并具备测高能力。其探测距离受限于发射器所使用的脉冲宽度。该雷达是在英国Chain Home Low雷达的基础上进一步开发的产物。为识别友方或敌方目标,需要使用诸如RC188之类的敌我识别(IFF)设备。",
+              "数据来源": "radartutorial/karte073_SCR588"
+            }
+          }
+        ]
+      },
+      {
+        "name": "RC188",
+        "type": "敌我识别系统",
+        "attributes": [
+          {
+            "ID": "7be900a7261256ab3af803b53c5c7db8",
+            "Name": "RC188",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Mode": "",
+            "Crypto": "",
+            "ReplyDelay": "",
+            "Sensitivity": "",
+            "PeakPower": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "简介": "用于识别友方或敌方目标",
+              "数据来源": "radartutorial/karte073_SCR588"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "SCR588",
+        "predicate": "使用",
+        "object": "RC188"
+      }
+    ]
+  }
+}

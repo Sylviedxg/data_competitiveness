@@ -1,0 +1,169 @@
+{
+  "dealStatus": 1,
+  "task_id": "fea4304a-47dc-4a9c-afcd-0d1cd0d518b1",
+  "text_id": "Jane_185",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "TPS-755",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "93b9349a9454e80bb26f18a50e8a6064",
+            "Name": "TPS-755",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "300km(天线架设高度 10m，“大气波导”高度 13m，对高度 6m、散射截面积 30m² 的目标)",
+            "Altitude": "",
+            "Diameter": "1.7m",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "200kW",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "服役",
+            "image_url": "https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl//3fe403c8-df0c-4c2f-ae3b-2294803ea5cd/markdown_4/imgs/img_in_image_box_139_255_595_617.jpg?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2025-11-20T07%3A36%3A30Z%2F-1%2F%2F310a753e2d01895fc1b56ee11f06876d2081c4bcac659a465b63f1c6e6f363cf",
+            "ExtendInfo": {
+              "功能": "远程对空和对海监视",
+              "频段及频率": "I/J",
+              "体制": "超视距、宽带频率捷变",
+              "研制厂商": "Alenia Difesa Avionic Systems, Equipment Divion-Officine Galileo",
+              "波束宽度": "1.3°(笔形波束)",
+              "天线增益": "41dB",
+              "极化形式": "水平极化",
+              "天线罩尺寸": "直径2.85m",
+              "架设高度": "低于30m(距海平面)",
+              "脉冲宽度": "0.3μs，1μs",
+              "PRF": "330Hz，1000Hz，3000Hz",
+              "接收机类型": "大动态对数接收机",
+              "噪声系数": "6dB",
+              "动态范围": "线性 20dB、对数 70dB",
+              "信号/数据处理": "数字动目标显示、CFAR 和方位波束匹配相关积累、波导高度和雷达性能预测",
+              "数据来源": "世界海用雷达手册/Jane_185"
+            }
+          }
+        ]
+      },
+      {
+        "name": "TPS-828",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "01dc16614d7323bc7a3c24e311dbcd0f",
+            "Name": "TPS-828",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "TPS-755 的改进型",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "世界海用雷达手册/Jane_185"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SPS-828",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "dae8f8cbdd5f8a6205a06b1c9b32889d",
+            "Name": "SPS-828",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "TPS-755 的舰载型",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "世界海用雷达手册/Jane_185"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Alenia Difesa Avionic Systems, Equipment Divion-Officine Galileo",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "5c67c0d299cb062653d8aa359fdaccb2",
+            "Name": "Alenia Difesa Avionic Systems, Equipment Divion-Officine Galileo",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "研制厂商",
+              "数据来源": "世界海用雷达手册/Jane_185"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "TPS-755",
+        "predicate": "制造",
+        "object": "Alenia Difesa Avionic Systems, Equipment Divion-Officine Galileo"
+      },
+      {
+        "subject": "TPS-828",
+        "predicate": "改进型",
+        "object": "TPS-755"
+      },
+      {
+        "subject": "SPS-828",
+        "predicate": "舰载型",
+        "object": "TPS-755"
+      }
+    ]
+  }
+}

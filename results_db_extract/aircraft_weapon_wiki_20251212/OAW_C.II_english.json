@@ -1,0 +1,120 @@
+{
+  "dealStatus": 1,
+  "task_id": "56fe5a10-c14c-4e0e-86f3-764b8969f367",
+  "text_id": "OAW_C.II_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "OAW C.II",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "d9f71564ee1cdabb43ac844e48c4b87c",
+            "Name": "OAW C.II",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "侦察机",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Ostdeutsche Albatroswerke",
+              "所属机构": "Albatros Flugzeugwerke",
+              "主要使用者": "德意志帝国空军",
+              "生产数量": "极少",
+              "首飞时间": "1916年",
+              "动力来源": "Mercedes D.IV 八缸直列发动机",
+              "机组人员数量": "两名(飞行员和观察员)",
+              "数据来源": "aircraft_weapon_wiki_20251212/OAW_C.II_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Ostdeutsche Albatroswerke",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "313b96e8473c117556e2b0d74fd24c15",
+            "Name": "Ostdeutsche Albatroswerke",
+            "Country": "德国",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "OAW C.II",
+            "MajorCustomers": "德意志帝国空军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/OAW_C.II_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Albatros Flugzeugwerke",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "8c03319ea93c44323272f1a03d3cfef9",
+            "Name": "Albatros Flugzeugwerke",
+            "Country": "德国",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "子公司": "Ostdeutsche Albatroswerke",
+              "数据来源": "aircraft_weapon_wiki_20251212/OAW_C.II_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德意志帝国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "3f900b703429dd938bbad8e9727df87b",
+            "Name": "德意志帝国空军",
+            "ServiceBranch": "空军",
+            "Country": "德意志帝国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/OAW_C.II_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "OAW C.II",
+        "predicate": "制造",
+        "object": "Ostdeutsche Albatroswerke"
+      },
+      {
+        "subject": "Ostdeutsche Albatroswerke",
+        "predicate": "隶属",
+        "object": "Albatros Flugzeugwerke"
+      },
+      {
+        "subject": "OAW C.II",
+        "predicate": "使用",
+        "object": "德意志帝国空军"
+      }
+    ]
+  }
+}

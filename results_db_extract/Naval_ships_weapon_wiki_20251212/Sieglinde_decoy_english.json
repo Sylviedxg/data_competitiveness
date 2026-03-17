@@ -1,0 +1,74 @@
+{
+  "dealStatus": 1,
+  "task_id": "32687200-4a7a-49c1-a408-b5247de9be08",
+  "text_id": "Sieglinde_decoy_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Sieglinde",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "3dc1203be6d88f40e3e8f3aabc8fe4cd",
+            "Name": "Sieglinde",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类别": "声纳诱饵",
+              "使用时间": "第二次世界大战期间",
+              "使用方": "德国潜艇",
+              "移动速度": "每小时6节(11公里/小时)",
+              "功能": "模拟真实潜艇的声纳回波信号",
+              "配合使用": "Pillenwerfer",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Sieglinde_decoy_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Pillenwerfer",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "3222518a7929e366f023895135c209e3",
+            "Name": "Pillenwerfer",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类别": "诱饵",
+              "配合使用": "Sieglinde",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Sieglinde_decoy_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Sieglinde",
+        "predicate": "协同",
+        "object": "Pillenwerfer"
+      },
+      {
+        "subject": "Pillenwerfer",
+        "predicate": "协同",
+        "object": "Sieglinde"
+      }
+    ]
+  }
+}

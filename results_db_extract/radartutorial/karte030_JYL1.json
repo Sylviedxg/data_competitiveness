@@ -1,0 +1,149 @@
+{
+  "dealStatus": 1,
+  "task_id": "115147e8-879a-41db-bb4e-0e2ac9bc2348",
+  "text_id": "karte030_JYL1",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "JYL1",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "0a1a03652cfd5215687a7a98260d255d",
+            "Name": "JYL1",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "中国电子科技集团公司(China Electronics Technology Group Corporation)",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "29003100 MHz(S波段)",
+            "Range": "450公里",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "picimg0203001s.jpg",
+            "ExtendInfo": {
+              "频率": "29003100 MHz(S波段)",
+              "脉冲重复频率(PRF)": "430 Hz",
+              "探测范围": "450公里",
+              "距离分辨率": "200米",
+              "精度": "100米;相对误差0.3",
+              "波束宽度": "1.5",
+              "平均无故障时间(MTBCF)": "800小时",
+              "平均修复时间(MTTR)": "0.5小时",
+              "语言支持": "德语(Deutsch), 英语(English), 西班牙语(Espaol), 法语(Franais), 意大利语(Italiano), 荷兰语, 波兰语(Polska), 葡萄牙语(Portugus), 罗马尼亚语(Romn), 土耳其语(Trke)",
+              "信息来源": "Christian Wolff",
+              "视频平台": "YouTube",
+              "版权声明": "本文采用GNU自由文档许可证(GNU Free Documentation License)及Creative Commons Attribution-Share Alike 3.0 Unported许可证进行发布;可能适用其他附加条款",
+              "数据来源": "radartutorial/karte030_JYL1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "中国电子科技集团公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e1d147db372897fcc59305ca94f34e07",
+            "Name": "中国电子科技集团公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "雷达设备制造",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "中国电子科技集团公司",
+              "英文名称": "China Electronics Technology Group Corporation",
+              "数据来源": "radartutorial/karte030_JYL1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ANTPS70",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "c3b8a8ded41be297badec9aeae44ce43",
+            "Name": "ANTPS70",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "被委内瑞拉替换",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte030_JYL1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "委内瑞拉",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "b5473b90209f3c13371eb58a8d3bdf1d",
+            "Name": "委内瑞拉",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte030_JYL1"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "JYL1",
+        "predicate": "制造",
+        "object": "中国电子科技集团公司"
+      },
+      {
+        "subject": "委内瑞拉",
+        "predicate": "使用",
+        "object": "JYL1"
+      },
+      {
+        "subject": "委内瑞拉",
+        "predicate": "替代",
+        "object": "ANTPS70"
+      }
+    ]
+  }
+}

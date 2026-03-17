@@ -1,0 +1,93 @@
+{
+  "dealStatus": 1,
+  "task_id": "d1f27372-1be1-4935-ae07-647265ab9439",
+  "text_id": "Gough_Barracks",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "高夫军营",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "1347e0eb2b2748af577205adbae5e146",
+            "Name": "高夫军营",
+            "acquire_time": "始建于1773年，1960年停止使用，1970年重新启用，1976年英国军队撤离",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "阿尔斯特防御团第二营（2nd Battalion, Ulster Defence Regiment）",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "英国军队",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "位于北爱尔兰的阿马郡地区",
+              "描述": "冷战期间修建了一座核掩体，至今仍由北爱尔兰警察局用作警务基地",
+              "数据来源": "military_supply_depot_251217/Gough_Barracks"
+            }
+          }
+        ]
+      },
+      {
+        "name": "阿尔斯特防御团第二营",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "377200b903eddf14eb8f7338f1c364cb",
+            "Name": "阿尔斯特防御团第二营",
+            "ServiceBranch": "",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "隶属": "阿尔斯特防御团",
+              "驻扎地点": "高夫军营",
+              "时间": "1970年至1975年",
+              "数据来源": "military_supply_depot_251217/Gough_Barracks"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "高夫军营",
+        "predicate": "位于",
+        "object": "北爱尔兰的阿马郡地区"
+      },
+      {
+        "subject": "阿尔斯特防御团第二营",
+        "predicate": "驻扎",
+        "object": "高夫军营"
+      },
+      {
+        "subject": "北爱尔兰警察局",
+        "predicate": "使用",
+        "object": "高夫军营的核掩体"
+      },
+      {
+        "subject": "爱尔兰共和军",
+        "predicate": "打击",
+        "object": "高夫军营"
+      },
+      {
+        "subject": "阿尔斯特防御团第二营",
+        "predicate": "迁移",
+        "object": "德拉马德军营"
+      }
+    ]
+  }
+}

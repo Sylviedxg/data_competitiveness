@@ -1,0 +1,135 @@
+{
+  "dealStatus": 1,
+  "task_id": "a784c339-1eaf-4b79-a232-8b74ac371b36",
+  "text_id": "karte011_NWS1",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "NWS1雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "fdc3dfc4251a1726f5083fbeffe558e3",
+            "Name": "NWS1雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "X波段(IEEE命名方式)或I波段(北约命名方式)",
+            "Range": "-",
+            "Altitude": "-",
+            "Diameter": "-",
+            "Azimuth": "-",
+            "Elevation": "-",
+            "RangeAccuracy": "-",
+            "AzimuthAccuracy": "-",
+            "PeakPower": "-",
+            "AveragePower": "-",
+            "RPM": "-",
+            "Platform": "",
+            "Time": "1966年",
+            "Status": "作为博物馆船停泊在哥本哈根",
+            "image_url": "picimg11701101s.jpg",
+            "ExtendInfo": {
+              "频率": "X波段",
+              "探测范围": "25海里(约46公里)",
+              "所属国家": "丹麦",
+              "所属部队": "丹麦皇家海军",
+              "英文名称": "-",
+              "中文名称": "NWS1雷达",
+              "数据来源": "radartutorial/karte011_NWS1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Peder Scram护卫舰",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "8a0ed6e02dba73b22e218df084854661",
+            "Name": "Peder Scram护卫舰",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "作为博物馆船",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "丹麦",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "哥本哈根",
+              "数据来源": "radartutorial/karte011_NWS1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "53009cdba1bd251adf864fd0e721f700",
+            "Name": "Christian Wolff",
+            "FullName": "Christian Wolff",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "YouTube频道",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte011_NWS1"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "NWS1雷达",
+        "predicate": "驻扎",
+        "object": "Peder Scram护卫舰"
+      },
+      {
+        "subject": "Peder Scram护卫舰",
+        "predicate": "位于",
+        "object": "哥本哈根"
+      },
+      {
+        "subject": "Christian Wolff",
+        "predicate": "发布",
+        "object": "NWS1雷达使用教程"
+      }
+    ]
+  }
+}

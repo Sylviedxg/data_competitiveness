@@ -1,0 +1,159 @@
+{
+  "dealStatus": 1,
+  "task_id": "b2adee3f-9a1c-4de0-9bd3-8f2cfca83ce4",
+  "text_id": "Patria_TC-500_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "MOWAG IFV Trojan",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "d588c90e5f9a8c2f1e66ce466793ad12",
+            "Name": "MOWAG IFV Trojan",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "MOWAG",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "步兵战车(Infantry Fighting Vehicle, IFV)",
+              "产地": "瑞士",
+              "生产时间": "1990年",
+              "总产量": "1辆(瑞士境内);芬兰境内另有超过2辆",
+              "衍生型号": "TC200TC500(仅限芬兰市场)",
+              "乘员编制": "9人(驾驶员指挥官炮手等)",
+              "主武器": "Oerlikon GBA COA火炮(配备1门25毫米B02炮及1挺7.62毫米MG3机枪)",
+              "辅助武器": "4具76毫米火箭发射器",
+              "发动机": "MTU 8V183 TE22型柴油发动机(功率14600马力)",
+              "传动系统": "RENK/HSWL 106型液力变速箱(6速前进3速倒车)",
+              "最高时速": "70公里/小时",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Patria_TC-500_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MOWAG",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "ccd7e54f88d36b7fdf6448b9a585c1f5",
+            "Name": "MOWAG",
+            "Country": "瑞士",
+            "FoundedYear": "",
+            "BusinessScope": "装甲车辆制造",
+            "KeyProducts": "MOWAG IFV Trojan",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Patria_TC-500_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Patria",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "67495212b51f534af86f10673b49b073",
+            "Name": "Patria",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "装甲车辆制造",
+            "KeyProducts": "Patria TC200/TC500",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Patria_TC-500_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "CV90",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "b6ef6567f5bf77018a0e2777c1a46c38",
+            "Name": "CV90",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "配备": "30毫米火炮或反坦克导弹发射装置",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Patria_TC-500_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "TC200/TC500",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "0bde88a96a9dde62d8b2642281bcdb2f",
+            "Name": "TC200/TC500",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "可选火炮": "25毫米/30毫米/35毫米火炮",
+              "配备机枪": "7.62毫米或俄罗斯PKM机枪",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Patria_TC-500_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "MOWAG IFV Trojan",
+        "predicate": "制造",
+        "object": "MOWAG"
+      },
+      {
+        "subject": "Patria TC200/TC500",
+        "predicate": "制造",
+        "object": "Patria"
+      },
+      {
+        "subject": "MOWAG IFV Trojan",
+        "predicate": "衍生",
+        "object": "TC200/TC500"
+      },
+      {
+        "subject": "MOWAG IFV Trojan",
+        "predicate": "替代",
+        "object": "M113坦克"
+      },
+      {
+        "subject": "MOWAG IFV Trojan",
+        "predicate": "被陈列",
+        "object": "瑞士军事博物馆"
+      },
+      {
+        "subject": "CV90",
+        "predicate": "胜出",
+        "object": "芬兰新型装甲车辆招标"
+      }
+    ]
+  }
+}

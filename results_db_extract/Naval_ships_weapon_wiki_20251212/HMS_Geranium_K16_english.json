@@ -1,0 +1,170 @@
+{
+  "dealStatus": 1,
+  "task_id": "38bccf94-b2f2-49a3-9af6-3fe444cd09a3",
+  "text_id": "HMS_Geranium_K16_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "天竺葵号",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "5915794233b95a72d0897b02e65a27e5",
+            "Name": "天竺葵号",
+            "vessel_name": "HMS Geranium, K16",
+            "vessel_c_name": "天竺葵号",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "1939年7月25日",
+            "service_status_code": "已拆解",
+            "service_status_name": "拆解报废",
+            "registry_port": "苏格兰伦弗鲁",
+            "country_code": "UK",
+            "country_name": "英国",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "Flowerclass corvette",
+            "vessel_class_name": "护卫舰",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "英国皇家海军",
+            "friend_foe": "友方",
+            "update_time": "1963年",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "英国",
+              "服役时间": "1940年6月24日",
+              "所属军种": "皇家海军",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/HMS_Geranium_K16_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Thetis",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "7c634328f20d2b34e16fbd6b54682b8c",
+            "Name": "Thetis",
+            "vessel_name": "Thetis, F340",
+            "vessel_c_name": "Thetis",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "已拆解",
+            "service_status_name": "拆解报废",
+            "registry_port": "",
+            "country_code": "DK",
+            "country_name": "丹麦",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "Flowerclass corvette",
+            "vessel_class_name": "护卫舰",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "丹麦皇家海军",
+            "friend_foe": "友方",
+            "update_time": "1963年",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "丹麦",
+              "服役时间": "1945年",
+              "所属军种": "皇家海军",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/HMS_Geranium_K16_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国皇家海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "ead519edc6e433cbdeaa75c0a6c29016",
+            "Name": "英国皇家海军",
+            "ServiceBranch": "海军",
+            "Country": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/HMS_Geranium_K16_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "丹麦皇家海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "6dd25bbc87090c75e473859884c43e4a",
+            "Name": "丹麦皇家海军",
+            "ServiceBranch": "海军",
+            "Country": "丹麦",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/HMS_Geranium_K16_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Operation Pedestal",
+        "type": "事件",
+        "attributes": [
+          {
+            "ID": "7bf5fbcf066e683d699b1114c59923ad",
+            "Name": "Operation Pedestal",
+            "event_name": "Operation Pedestal",
+            "event_type": "军事行动",
+            "occurrence_time": "1942年8月",
+            "location": "马耳他",
+            "initiator": "英国皇家海军",
+            "participant": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/HMS_Geranium_K16_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "天竺葵号",
+        "predicate": "隶属",
+        "object": "英国皇家海军"
+      },
+      {
+        "subject": "天竺葵号",
+        "predicate": "参与",
+        "object": "Operation Pedestal"
+      },
+      {
+        "subject": "天竺葵号",
+        "predicate": "更名",
+        "object": "Thetis"
+      },
+      {
+        "subject": "Thetis",
+        "predicate": "隶属",
+        "object": "丹麦皇家海军"
+      }
+    ]
+  },
+  "error_msg": ""
+}

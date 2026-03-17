@@ -1,0 +1,137 @@
+{
+  "dealStatus": 1,
+  "task_id": "09c09df7-b231-4c63-a525-991dab19e31e",
+  "text_id": "Britannia_Barracks",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "不列颠尼亚军营",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "0a2325c32b7b73980d8e85ef68473f91",
+            "Name": "不列颠尼亚军营",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "军营",
+              "所有者": "英国国防部",
+              "运营方": "英国陆军",
+              "位置": "诺福克郡",
+              "名称": "不列颠尼亚军营",
+              "历史背景": "该军营建于1885至1887年间,由建筑师理查德诺曼肖设计,作为皇家诺福克团的部队驻地。其名称源自该团的徽章。在第二次世界大战期间,这里曾担任新兵的基础训练中心。1959年,该团与萨福克团合并,组建了第一东盎格利亚团,此后该军营被改作其他用途。如今,大部分建筑仍作为诺里奇监狱的一部分保存下来",
+              "数据来源": "military_supply_depot_251217/Britannia_Barracks"
+            }
+          }
+        ]
+      },
+      {
+        "name": "皇家诺福克团",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "90a0468baa0be1dd8e26ad14d2691ff7",
+            "Name": "皇家诺福克团",
+            "ServiceBranch": "陆军",
+            "Country": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Britannia_Barracks"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第一东盎格利亚团",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "877d8684f8994bc165ca76435638a28f",
+            "Name": "第一东盎格利亚团",
+            "ServiceBranch": "陆军",
+            "Country": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Britannia_Barracks"
+            }
+          }
+        ]
+      },
+      {
+        "name": "诺里奇监狱",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "d8ce6ab3cc55aaa4101d9a9cbbfcc973",
+            "Name": "诺里奇监狱",
+            "Location": "诺福克郡",
+            "Description": "大部分建筑源自不列颠尼亚军营",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Britannia_Barracks"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "不列颠尼亚军营",
+        "predicate": "驻扎",
+        "object": "皇家诺福克团"
+      },
+      {
+        "subject": "不列颠尼亚军营",
+        "predicate": "位于",
+        "object": "诺福克郡"
+      },
+      {
+        "subject": "不列颠尼亚军营",
+        "predicate": "隶属",
+        "object": "英国国防部"
+      },
+      {
+        "subject": "不列颠尼亚军营",
+        "predicate": "运营者",
+        "object": "英国陆军"
+      },
+      {
+        "subject": "不列颠尼亚军营",
+        "predicate": "现状",
+        "object": "诺里奇监狱"
+      },
+      {
+        "subject": "皇家诺福克团",
+        "predicate": "合并",
+        "object": "萨福克团"
+      },
+      {
+        "subject": "皇家诺福克团",
+        "predicate": "组建",
+        "object": "第一东盎格利亚团"
+      }
+    ]
+  }
+}

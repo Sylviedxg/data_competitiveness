@@ -1,0 +1,130 @@
+{
+  "dealStatus": 1,
+  "task_id": "c67f3e4c-0c51-4936-89ab-7b350deba3e2",
+  "text_id": "Bellanca_28-90_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "2890 Flash",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "efe43ac6f0393a3dd6cfc9addfbe890f",
+            "Name": "2890 Flash",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "军用通用飞机",
+              "制造商": "贝兰卡(Bellanca)",
+              "设计师": "阿尔伯特W穆尼(Albert W. Mooney)",
+              "主要使用者": "中国国民政府空军,墨西哥空军,西班牙共和军空军",
+              "生产数量": "43架",
+              "首飞时间": "1937年",
+              "衍生自": "Bellanca 2870",
+              "最大速度": "280英里/小时(450公里/小时)",
+              "巡航速度": "250英里/小时(400公里/小时)",
+              "航程": "800英里(1,300公里)",
+              "升限": "30,500英尺(9,300米)",
+              "动力系统": "1台普拉特惠特尼R1830发动机,输出功率900马力(670千瓦)",
+              "设计特点": "贝兰卡2890 Flash采用了先进的空气动力学设计,配备了强大的发动机和较大的载重能力",
+              "飞行设备": "Bellanca Mailplane 2890Mollison Ship的商用版本",
+              "数据来源": "aircraft_weapon_wiki_20251212/Bellanca_28-90_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "中国国民政府空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "b7c3322ff9a0bb6f4c7d0a27ad099d08",
+            "Name": "中国国民政府空军",
+            "ServiceBranch": "空军",
+            "Country": "中国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Bellanca_28-90_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "墨西哥空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "5e32e02f7b36056c424745638a886f88",
+            "Name": "墨西哥空军",
+            "ServiceBranch": "空军",
+            "Country": "墨西哥",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Bellanca_28-90_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "西班牙共和军空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "5d16daf619c71766644ea090befb55c0",
+            "Name": "西班牙共和军空军",
+            "ServiceBranch": "空军",
+            "Country": "西班牙",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Bellanca_28-90_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "2890 Flash",
+        "predicate": "使用",
+        "object": "中国国民政府空军"
+      },
+      {
+        "subject": "2890 Flash",
+        "predicate": "使用",
+        "object": "墨西哥空军"
+      },
+      {
+        "subject": "2890 Flash",
+        "predicate": "使用",
+        "object": "西班牙共和军空军"
+      },
+      {
+        "subject": "西班牙共和军空军",
+        "predicate": "采购",
+        "object": "2890 Flash"
+      },
+      {
+        "subject": "法国航空公司",
+        "predicate": "运输",
+        "object": "2890 Flash"
+      }
+    ]
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "dealStatus": 1,
+  "task_id": "d2b96ba4-33bf-4df1-a3ae-984eca2ea950",
+  "text_id": "sakr-80",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Sakr80",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "7a3a32790ffa6b0dc605a355c4613780",
+            "Name": "Sakr80",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "埃及与法国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "最大载荷": "200 公斤",
+              "射程": "约 80 公里",
+              "弹头重量": "200 公斤(支持多种配置)",
+              "数据来源": "fas_20251202/sakr-80"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Laith",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "649530d39bb9d27bb4469e4d479e5c1d",
+            "Name": "Laith",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "埃及与法国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "射程": "90 公里",
+              "数据来源": "fas_20251202/sakr-80"
+            }
+          }
+        ]
+      },
+      {
+        "name": "FROG7",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "201c1a43c531a5586a493c429bca78b4",
+            "Name": "FROG7",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "埃及",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/sakr-80"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Sakr80",
+        "predicate": "替代",
+        "object": "FROG7"
+      },
+      {
+        "subject": "Laith",
+        "predicate": "改进型版本",
+        "object": "FROG7"
+      }
+    ]
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "dealStatus": 1,
+  "task_id": "612bb56d-e6db-4dd6-bfeb-b3476ca1b9e6",
+  "text_id": "2601_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "DT Tammar",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "9a05d71ee018bee663b8a9a7090255a0",
+            "Name": "DT Tammar",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "27米(89英尺)",
+            "width": "8.86米(29.1英尺)",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "识别编号": "船体编号2601",
+              "服役时间": "1984年3月10日至1998年",
+              "退役时间": "1998年",
+              "吃水深度": "3.58米(11.7英尺)",
+              "航速": "11.5节(21.3公里/小时;13.2英里/小时)",
+              "服役情况": "曾是一艘用于沿海拖曳作业的船舶",
+              "运营者": "Defence Maritime Services公司",
+              "建造方": "Australian Ship Building Industries",
+              "隶属": "HMAS Stirling舰队",
+              "所属国家": "澳大利亚",
+              "所属军种": "皇家海军(Royal Australian Navy, RAN)",
+              "下水时间": "1983年4月20日",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/2601_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "HMAS Stirling",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "e72a40f740dce7e9621acf7ad8b941a1",
+            "Name": "HMAS Stirling",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "西澳大利亚州",
+              "所属国家": "澳大利亚",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/2601_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Australian Ship Building Industries",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "2d44cab6d0ed2a740eb75e85082ee281",
+            "Name": "Australian Ship Building Industries",
+            "Country": "澳大利亚",
+            "FoundedYear": "",
+            "BusinessScope": "船舶建造",
+            "KeyProducts": "DT Tammar",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/2601_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Defence Maritime Services",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "5fe72f1eaf8a2da337e61706f832b1f5",
+            "Name": "Defence Maritime Services",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "船舶运营",
+            "KeyProducts": "DT Tammar",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/2601_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Royal Australian Navy",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "f5686bd0609ce78b54a43cccd73e7633",
+            "Name": "Royal Australian Navy",
+            "ServiceBranch": "海军",
+            "Country": "澳大利亚",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/2601_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "DT Tammar",
+        "predicate": "制造",
+        "object": "Australian Ship Building Industries"
+      },
+      {
+        "subject": "DT Tammar",
+        "predicate": "隶属",
+        "object": "HMAS Stirling"
+      },
+      {
+        "subject": "DT Tammar",
+        "predicate": "运营",
+        "object": "Defence Maritime Services"
+      },
+      {
+        "subject": "DT Tammar",
+        "predicate": "驻扎",
+        "object": "Royal Australian Navy"
+      }
+    ]
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "dealStatus": 1,
+  "task_id": "5f1751d6-ace6-4465-a4e0-1204881148ee",
+  "text_id": "C_40A_Clipper_Logistics_Aircraft",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "C40A 快速运输机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "20f064bc52254cbc5b91593e9870ff9d",
+            "Name": "C40A 快速运输机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "美国",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "是",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "波音公司",
+              "服役时间": "2001 年 4 月 21 日",
+              "动力系统": "两台 CFM56-7SLST 发动机",
+              "长度": "110 英尺 4 英寸(33.63 米)",
+              "高度": "41 英尺 2 英寸(12.55 米)",
+              "翼展": "117 英尺 5 英寸(35.8 米)",
+              "最大起飞重量": "171,000 磅(77,564 公斤)",
+              "空载重量": "126,000 磅(57,153 公斤)",
+              "空速": "0.78 至 0.82 马赫(585 至 615 英里/小时,940 至 990 公里/小时)",
+              "实用升限": "41,000 英尺(12,497 米)",
+              "航程": "3,142 海里(3,452 英里)",
+              "主要用途": "舰队后勤支援",
+              "数据来源": "weapon_equipment_nacy_20251210/C_40A_Clipper_Logistics_Aircraft"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波音公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "23b3f31dca963c21eee9facc1258add3",
+            "Name": "波音公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "C40A 快速运输机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_equipment_nacy_20251210/C_40A_Clipper_Logistics_Aircraft"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "75b7d9f2e55e200b2bc757857b831e9c",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_equipment_nacy_20251210/C_40A_Clipper_Logistics_Aircraft"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "C40A 快速运输机",
+        "predicate": "制造",
+        "object": "波音公司"
+      },
+      {
+        "subject": "C40A 快速运输机",
+        "predicate": "驻扎",
+        "object": "美国海军"
+      },
+      {
+        "subject": "C40A 快速运输机",
+        "predicate": "位于",
+        "object": "德克萨斯州沃斯堡"
+      }
+    ]
+  }
+}

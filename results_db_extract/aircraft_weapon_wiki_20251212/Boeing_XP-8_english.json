@@ -1,0 +1,117 @@
+{
+  "dealStatus": 1,
+  "task_id": "74fbf6aa-f34f-4303-b56a-45d46bfca616",
+  "text_id": "Boeing_XP-8_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "XP8",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "75c679951cb790d7bd7c055c2d85e46e",
+            "Name": "XP8",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "战斗机",
+              "制造商": "波音(Boeing)",
+              "主要使用者": "美国陆军航空队(United States Army Air Corps)",
+              "生产数量": "1架",
+              "长度": "23英尺5英寸(7.14米)",
+              "翼展": "30英尺1英寸(9.17米)",
+              "高度": "9英尺0英寸(2.74米)",
+              "翼面积": "260平方英尺(24.15平方米)",
+              "空重": "2,390磅(1,084千克)",
+              "最大起飞重量": "3,421磅(1,552千克)",
+              "动力系统": "1台Packard 2A1500液冷活塞发动机(功率600马力/448千瓦)",
+              "最大速度": "173.2英里/小时(283公里/小时)",
+              "巡航速度": "129英里/小时(238公里/小时)",
+              "航程": "283海里(325英里/523公里)",
+              "升限": "20,950英尺(6,386米)",
+              "爬升率": "每分钟1,750英尺(8.89米/秒)",
+              "武器配置": "配备2挺0.3英寸和1挺0.5英寸口径机枪",
+              "服役情况": "该原型机在美国陆军航空队中服役至1929年6月后退役",
+              "设计特点": "将发动机直接安装在机翼下方(散热器也集成在机翼结构中)",
+              "研发时间": "1926年",
+              "命名": "Boeing Model 66",
+              "参考资料": "维基百科相关条目:Fighter AircraftAerospace ManufacturerBoeing",
+              "图片来源": "波音公司官网及LAronautique杂志(1927年10月刊)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Boeing_XP-8_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波音公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "bc3aceb8ec00bee5453c4c1fdca43b79",
+            "Name": "波音公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "航空航天制造",
+            "KeyProducts": "PW9(Boeing Model 15), XP8(Boeing Model 66)",
+            "MajorCustomers": "美国陆军航空队(United States Army Air Corps)",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "波音(Boeing)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Boeing_XP-8_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军航空队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "060eb5a820102bc05c8df47be68819c4",
+            "Name": "美国陆军航空队",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Boeing_XP-8_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "XP8",
+        "predicate": "制造",
+        "object": "波音公司"
+      },
+      {
+        "subject": "XP8",
+        "predicate": "服役",
+        "object": "美国陆军航空队"
+      },
+      {
+        "subject": "波音公司",
+        "predicate": "制造",
+        "object": "XP8"
+      }
+    ]
+  }
+}

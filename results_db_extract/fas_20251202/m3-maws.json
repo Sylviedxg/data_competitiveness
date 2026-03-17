@@ -1,0 +1,157 @@
+{
+  "dealStatus": 1,
+  "task_id": "98c2760b-543b-44b1-b42e-d12e2ec0fcb9",
+  "text_id": "m3-maws",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "M3多用途反装甲/反人员武器系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "df1eef78410a6dd41f70bc1d2569651d",
+            "Name": "M3多用途反装甲/反人员武器系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "瑞典",
+            "manufacturer": "博福斯公司",
+            "length": "42英寸",
+            "weight": "25磅",
+            "image_url": "",
+            "ExtendInfo": {
+              "有效射程": "200至1300米",
+              "弹药种类": "高爆反坦克弹(HEAT)、普通高爆弹(HE)、高爆双用途弹(HEDP)、烟雾弹、照明弹、训练用子弹",
+              "弹药重量": "7至10磅",
+              "应用情况": "自1990年起被美国陆军特种作战部队使用，目前仍在测试与评估中",
+              "数据来源": "fas_20251202/m3-maws"
+            }
+          }
+        ]
+      },
+      {
+        "name": "PFCD火控装置",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "02b64f747eeb6a3f730f8fe5aa47e74c",
+            "Name": "PFCD火控装置",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "皮卡蒂尼公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "用于安装光学瞄准镜并调节弹道参数",
+              "配套武器": "M3多用途反装甲/反人员武器系统",
+              "数据来源": "fas_20251202/m3-maws"
+            }
+          }
+        ]
+      },
+      {
+        "name": "博福斯公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "435afca9bc5c4b7655df0349bfe85f73",
+            "Name": "博福斯公司",
+            "Country": "瑞典",
+            "FoundedYear": "",
+            "BusinessScope": "武器系统制造",
+            "KeyProducts": "M3多用途反装甲/反人员武器系统",
+            "MajorCustomers": "美国陆军特种作战部队",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/m3-maws"
+            }
+          }
+        ]
+      },
+      {
+        "name": "皮卡蒂尼公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "9383b5fb3e58134e59969c310ec0c23e",
+            "Name": "皮卡蒂尼公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "火控装置开发",
+            "KeyProducts": "PFCD火控装置",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/m3-maws"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军特种作战部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "044eedec371102f2421dd10e8281ee9d",
+            "Name": "美国陆军特种作战部队",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/m3-maws"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军海豹突击队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "fec0f5b99f748216f0fb32e182b70884",
+            "Name": "美国海军海豹突击队",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/m3-maws"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "M3多用途反装甲/反人员武器系统",
+        "predicate": "制造",
+        "object": "博福斯公司"
+      },
+      {
+        "subject": "M3多用途反装甲/反人员武器系统",
+        "predicate": "使用",
+        "object": "PFCD火控装置"
+      },
+      {
+        "subject": "M3多用途反装甲/反人员武器系统",
+        "predicate": "驻扎",
+        "object": "美国陆军特种作战部队"
+      },
+      {
+        "subject": "M3多用途反装甲/反人员武器系统",
+        "predicate": "驻扎",
+        "object": "美国海军海豹突击队"
+      },
+      {
+        "subject": "PFCD火控装置",
+        "predicate": "制造",
+        "object": "皮卡蒂尼公司"
+      }
+    ]
+  }
+}

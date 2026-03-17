@@ -1,0 +1,109 @@
+{
+  "dealStatus": 1,
+  "task_id": "9d789783-fc3e-4d0c-ba44-73195dd3bff0",
+  "text_id": "id32",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "TDE",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "7786d4ee82dc6e151254ff0e2d241874",
+            "Name": "TDE",
+            "Model": "TDE",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "Farnsworth 公司",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "频率覆盖范围": "300 至 1500 kHz(中频)以及 1.5 至 18.1 MHz(高频)",
+              "功率输出参数": "连续波(CW)模式下为 135 瓦特,调频(MCW)模式下为 35 瓦特,调幅(AM)模式下为 30 瓦特",
+              "出厂日期": "1944 年 4 月 29 日",
+              "电源系统": "220/440 伏三相60 赫兹的发电机组",
+              "其他型号电源系统": "115 伏直流电或 110/220 伏单相60 赫兹的电源系统",
+              "数据来源": "data_navy_radio_20251215/id32"
+            }
+          }
+        ]
+      },
+      {
+        "name": "TDE-3",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "e7705c98618fb4145b098ac32bfb4fac",
+            "Name": "TDE-3",
+            "Model": "TDE-3",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "Farnsworth 公司",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "序列号": "CFN-52267-A",
+              "出厂日期": "1944 年 4 月 29 日",
+              "电源系统": "220/440 伏三相60 赫兹的发电机组",
+              "数据来源": "data_navy_radio_20251215/id32"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Farnsworth 公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e51e9c37c6b84685781f12a6903ac0b6",
+            "Name": "Farnsworth 公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "TDE-3",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Farnsworth 公司",
+              "数据来源": "data_navy_radio_20251215/id32"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "TDE-3",
+        "predicate": "制造",
+        "object": "Farnsworth 公司"
+      },
+      {
+        "subject": "TDE",
+        "predicate": "制造",
+        "object": "Farnsworth 公司"
+      }
+    ]
+  },
+  "error_msg": ""
+}

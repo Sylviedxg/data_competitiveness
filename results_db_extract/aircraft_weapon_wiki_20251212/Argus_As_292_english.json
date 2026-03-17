@@ -1,0 +1,165 @@
+{
+  "dealStatus": 1,
+  "task_id": "e14a6613-e3a9-41dd-b0c4-a64ce05e7a8a",
+  "text_id": "Argus_As_292_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "As 292",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "67285c76292f6cfe65acd7f62d34f83d",
+            "Name": "As 292",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Argus Motoren GmbH",
+            "length": "2.4米",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "无人驾驶防空靶机",
+              "用于": "近距离侦察",
+              "主要使用者": "德国空军",
+              "生产数量": "至少100架",
+              "制造时间": "1942年1945年间",
+              "首次飞行": "1937年6月9日(无制导版本), 1939年5月14日(远程控制版本)",
+              "退役时间": "1945年",
+              "设计者": "Fritz Gosslau博士",
+              "研发地点": "柏林Reinickendorf的Argus航空发动机工厂",
+              "合作方": "Deutsche Forschungsanstalt fr Segelflug, C. Lorenz公司",
+              "代号": "Flakzielgert 43",
+              "翼展": "2.4米",
+              "空重": "27千克",
+              "动力系统": "由Argus Motoren GmbH提供的发动机,输出功率为2.2千瓦(或67马力/4.55千瓦)",
+              "最大速度": "100公里/小时(62英里/小时)",
+              "续航时间": "约30分钟",
+              "数据来源": "aircraft_weapon_wiki_20251212/Argus_As_292_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Argus Fernfeuer",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "7105b8d77051cae2853f8a6b076e2784",
+            "Name": "Argus Fernfeuer",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "衍生型号": "As 292",
+              "数据来源": "aircraft_weapon_wiki_20251212/Argus_As_292_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Argus Motoren GmbH",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "b6222b20c2abbf3127e4829487d43a52",
+            "Name": "Argus Motoren GmbH",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "航空发动机制造",
+            "KeyProducts": "As 292无人机的发动机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Argus Motoren GmbH",
+              "数据来源": "aircraft_weapon_wiki_20251212/Argus_As_292_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "4e025ebb35a24defd1e2e4f99a26a700",
+            "Name": "德国空军",
+            "ServiceBranch": "空军",
+            "Country": "德国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Argus_As_292_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "C. Lorenz公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "8659aadb0a7a539a6a6205e4e0a1fb24",
+            "Name": "C. Lorenz公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "合作方": "Argus Motoren GmbH",
+              "负责": "无线电控制系统",
+              "数据来源": "aircraft_weapon_wiki_20251212/Argus_As_292_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "As 292",
+        "predicate": "制造",
+        "object": "Argus Motoren GmbH"
+      },
+      {
+        "subject": "As 292",
+        "predicate": "使用",
+        "object": "德国空军"
+      },
+      {
+        "subject": "As 292",
+        "predicate": "衍生",
+        "object": "Argus Fernfeuer"
+      },
+      {
+        "subject": "Argus Motoren GmbH",
+        "predicate": "协同",
+        "object": "Deutsche Forschungsanstalt fr Segelflug"
+      },
+      {
+        "subject": "Argus Motoren GmbH",
+        "predicate": "协同",
+        "object": "C. Lorenz公司"
+      },
+      {
+        "subject": "Deutsche Forschungsanstalt fr Segelflug",
+        "predicate": "支援",
+        "object": "As 292"
+      },
+      {
+        "subject": "C. Lorenz公司",
+        "predicate": "提供",
+        "object": "无线电控制系统"
+      }
+    ]
+  }
+}

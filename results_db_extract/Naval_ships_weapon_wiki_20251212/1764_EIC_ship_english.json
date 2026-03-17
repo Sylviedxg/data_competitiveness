@@ -1,0 +1,157 @@
+{
+  "dealStatus": 1,
+  "task_id": "556adace-124e-4e39-9297-a81b91983cac",
+  "text_id": "1764_EIC_ship_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Grenville号",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "0047a3904d3571e4e7436b0fe8f2f886",
+            "Name": "Grenville号",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "110英尺10英寸(33.8米)",
+            "width": "34英尺7英寸(10.5米)",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "英国东印度公司(East India Company, EIC)",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "建造者": "韦尔斯造船厂(Wells Shipyard),德普特福德(Deptford)",
+              "下水时间": "1764年12月10日",
+              "最终命运": "1777年5月21日被出售",
+              "载重量": "499吨(或699吨700吨)",
+              "吃水深度": "14英尺21/2英寸(4.3米)",
+              "船员人数": "99人",
+              "武器装备": "26门火炮",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/1764_EIC_ship_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "HMS Tortoise号",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "232de3ba4d44094d0be07aaed1bf66ce",
+            "Name": "HMS Tortoise号",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "购买时间": "1777年5月21日",
+              "最终命运": "1779年11月4日在航行中沉没",
+              "所属国家": "英国",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/1764_EIC_ship_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国东印度公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "7356ea469a1309a7fe45a642ed97723e",
+            "Name": "英国东印度公司",
+            "Country": "英国",
+            "FoundedYear": "",
+            "BusinessScope": "海上贸易、殖民管理",
+            "KeyProducts": "商船、运输船",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/1764_EIC_ship_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国皇家海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "87ccef443791964b8624b5ad917e7076",
+            "Name": "英国皇家海军",
+            "ServiceBranch": "海军",
+            "Country": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/1764_EIC_ship_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Grenville号",
+        "predicate": "最终命运",
+        "object": "HMS Tortoise号"
+      },
+      {
+        "subject": "Grenville号",
+        "predicate": "隶属",
+        "object": "英国东印度公司"
+      },
+      {
+        "subject": "HMS Tortoise号",
+        "predicate": "隶属",
+        "object": "英国皇家海军"
+      },
+      {
+        "subject": "英国东印度公司",
+        "predicate": "制造",
+        "object": "Grenville号"
+      }
+    ]
+  }
+}

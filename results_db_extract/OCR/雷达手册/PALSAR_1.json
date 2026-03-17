@@ -1,0 +1,136 @@
+{
+  "dealStatus": 1,
+  "task_id": "7baa54d0-389e-4223-b74c-bd2a809674b1",
+  "text_id": "PALSAR_1",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "PALSAR",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "e1cdf33d1d109cf226ad66263c52a12f",
+            "Name": "PALSAR",
+            "Model": "PALSAR",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "L波段，1270MHz",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "3.1m×8.9m",
+            "Azimuth": "7.9°~60°",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "2kW",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "https：//pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl//bea1a3d2-2977-41ba-a690-27fdfe3d149f/markdown_27/imgs/img_in_image_box_237_724_792_1148.jpg?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2025-11-20T07%3A00%3A25Z%2F-1%2F%2Fa14d17d0ffc849f62e70b9db7340c85dd386c67b2a1dd146f7fee02bf0381ae9",
+            "ExtendInfo": {
+              "带宽": "28MHz(用于精细波束单极化模式), 14MHz(用于双极化、全极化和ScanSAR模式)",
+              "支持模式": "132种模式，包括标准单极化成像模式、ScanSAR模式、双极化和全极化模式、试验或验证模式（如SpotSAR）",
+              "所属国家": "日本",
+              "类型名称": "星载SAR",
+              "用途说明": "遥感",
+              "数据率": "240Mb/s（大多数模式）, 120Mb/s（ScanSAR模式）",
+              "存储容量": "96GB固态记录设备",
+              "任务管理": "需应对多种模式的数据获取并协调通信链路使用",
+              "运行模式": "6个默认模式，包括4个运行状态、2个半运行状态",
+              "星下点视角": "41.5°（标准）, 21.5°（全极化）",
+              "极化选项": "HH单极化、HH+HV双极化、全极化",
+              "轨道类型": "正午太阳同步轨道",
+              "数据下传方式": "通过日本的数据中继试验卫星",
+              "卫星平台": "ALOS",
+              "脉冲重复频率（PRF）": "1.5~2.5kHz",
+              "灵敏度（噪声等效σ⁰）": "-30dB或更好",
+              "天线组件": "80个固态T/R组件，分布在4块面板上",
+              "入射角范围": "7.9°~60°",
+              "多极化形式": "HH、HV、全极化",
+              "任务周期": "46天重复周期",
+              "运行时间": "优先在上升轨道黑夜期间运行（除ScanSAR和InSAR任务）",
+              "InSAR任务周期": "8个或更多46天重复周期为一批",
+              "数据来源": "雷达手册/PALSAR_1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ALOS",
+        "type": "卫星",
+        "attributes": [
+          {
+            "ID": "92c43122fd5293eae1e9e7b5348ec61b",
+            "Name": "ALOS",
+            "acquire_time": "",
+            "satellite_no": "",
+            "intl_code": "",
+            "e_name": "",
+            "satellite_altname": "",
+            "type_code": "",
+            "type_name": "ALOS",
+            "usage_code": "",
+            "usage_name": "遥感",
+            "constellation": "",
+            "country_code": "",
+            "country_name": "日本",
+            "object_type_code": "",
+            "object_type_name": "",
+            "object_status_code": "",
+            "object_status_name": "",
+            "classification": "",
+            "owner_code": "",
+            "owner_name": "",
+            "dry_mass": "",
+            "total_mass": "",
+            "length": "",
+            "diamet": "",
+            "span": "",
+            "shape": "",
+            "rcs_size": "",
+            "launch_date": "",
+            "lauch_site_code": "",
+            "lauch_site_name": "",
+            "decay_date": "",
+            "period": "",
+            "inclination": "",
+            "apogee": "",
+            "perigee": "",
+            "sat_desc": "搭载PALSAR雷达，具备偏航控制能力，用于遥感任务",
+            "vehicle": "",
+            "application": "遥感",
+            "operator": "",
+            "contractors": "",
+            "equipment": "PALSAR雷达",
+            "configuration": "",
+            "propulsion": "",
+            "sat_power": "",
+            "lifetime": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "雷达手册/PALSAR_1"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "PALSAR",
+        "predicate": "使用",
+        "object": "ALOS"
+      }
+    ]
+  }
+}

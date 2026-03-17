@@ -1,0 +1,177 @@
+{
+  "dealStatus": 1,
+  "task_id": "3f0e4059-eece-479b-900a-af2664ea19ac",
+  "text_id": "karte050_ANAPQ74",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANAPQ74",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "a4ab8abf9601daf48685f2280c87b342",
+            "Name": "ANAPQ74",
+            "Model": "ANAPQ74",
+            "Alias": "ANAPQ74",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "Christian Wolff",
+            "Comments": "需与辅助雷达ANAPX20配合使用,以识别友方或敌方的目标;系统中还集成了用于引导AIM-7 Sparrow导弹的目标照射雷达",
+            "Country": "",
+            "Frequency": "",
+            "Range": "200海里(约370公里)",
+            "Altitude": "",
+            "Diameter": "24英寸, 32英寸",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "200 kW",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "XF8 Vought Crusader III",
+            "Time": "",
+            "Status": "",
+            "image_url": "l.png",
+            "ExtendInfo": {
+              "频率": "X波段",
+              "脉冲重复频率(PRF)": "550 Hz",
+              "脉冲宽度": "1.75 s",
+              "探测距离": "200海里(约370公里)",
+              "工作波段及频率": "X波段(IEEE命名方式)或I波段(北约命名方式)",
+              "数据来源": "radartutorial/karte050_ANAPQ74"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ANAPX20",
+        "type": "敌我识别系统",
+        "attributes": [
+          {
+            "ID": "67ed8173624739b57ebb1aa239d95cef",
+            "Name": "ANAPX20",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "与ANAPQ74雷达配合使用,用于识别友方或敌方的目标",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Mode": "",
+            "Crypto": "",
+            "ReplyDelay": "",
+            "Sensitivity": "",
+            "PeakPower": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte050_ANAPQ74"
+            }
+          }
+        ]
+      },
+      {
+        "name": "XF8 Vought Crusader III",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "26cacfe061f62faeaff45d9e5955d3cc",
+            "Name": "XF8 Vought Crusader III",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载平台": "ANAPQ74雷达",
+              "数据来源": "radartutorial/karte050_ANAPQ74"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AIM-7 Sparrow",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "85803e399ad7a9a89fd6c267aa3d9313",
+            "Name": "AIM-7 Sparrow",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "由ANAPQ74雷达引导的目标照射雷达进行引导",
+              "数据来源": "radartutorial/karte050_ANAPQ74"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "b23354ac61d88a30364991d1ef283bbc",
+            "Name": "Christian Wolff",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "雷达设备出版与教程制作",
+            "KeyProducts": "ANAPQ74雷达教程",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Christian Wolff",
+              "数据来源": "radartutorial/karte050_ANAPQ74"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANAPQ74",
+        "predicate": "使用",
+        "object": "XF8 Vought Crusader III"
+      },
+      {
+        "subject": "ANAPQ74",
+        "predicate": "使用",
+        "object": "ANAPX20"
+      },
+      {
+        "subject": "ANAPQ74",
+        "predicate": "引导",
+        "object": "AIM-7 Sparrow"
+      },
+      {
+        "subject": "Christian Wolff",
+        "predicate": "制造",
+        "object": "ANAPQ74"
+      }
+    ]
+  }
+}

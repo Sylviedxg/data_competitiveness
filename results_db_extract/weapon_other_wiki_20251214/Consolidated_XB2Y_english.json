@@ -1,0 +1,94 @@
+{
+  "dealStatus": 1,
+  "task_id": "0517a9f0-cb4c-4f79-a074-10d10636494e",
+  "text_id": "Consolidated_XB2Y_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "XB2Y",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "8bb1e1e39d06cfae367567ca6d66502d",
+            "Name": "XB2Y",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "潜水轰炸机",
+              "国籍": "美国",
+              "制造商": "康索利德飞机公司(Consolidated Aircraft)",
+              "主要用户": "美国海军(United States Navy)",
+              "生产数量": "1架",
+              "数据来源": "weapon_other_wiki_20251214/Consolidated_XB2Y_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "康索利德飞机公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "d96fe7c93ca33459f79f9dd5825e561d",
+            "Name": "康索利德飞机公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "XB2Y潜水轰炸机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Consolidated_XB2Y_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "0e562bbdf90ea313a81e30e0f4f67bd8",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Consolidated_XB2Y_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "XB2Y",
+        "predicate": "制造",
+        "object": "康索利德飞机公司"
+      },
+      {
+        "subject": "XB2Y",
+        "predicate": "使用",
+        "object": "美国海军"
+      }
+    ]
+  },
+  "error_msg": ""
+}

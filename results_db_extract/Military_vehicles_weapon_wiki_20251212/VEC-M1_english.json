@@ -1,0 +1,160 @@
+{
+  "dealStatus": 1,
+  "task_id": "2fc8ea1c-0205-4fba-8cd5-a5d26033c0c8",
+  "text_id": "VEC-M1_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "VECM1",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "8b26aac2b13c80ca64bf73207e9abbcc",
+            "Name": "VECM1",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "西班牙",
+            "manufacturer": "Pegaso公司(现隶属于Iveco集团)",
+            "length": "6.1米",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "质量": "13.7吨",
+              "宽度": "2.5米",
+              "高度": "2.5米",
+              "乘员人数": "5人(指挥官、炮手、驾驶员及两名侦察兵)",
+              "底盘材质": "铝合金",
+              "动力系统": "六轮驱动系统",
+              "燃油容量": "400升",
+              "最大行驶里程": "800公里",
+              "最高时速": "90公里/小时",
+              "武器配置": "配备25毫米链式炮(M242 Bushmaster)和7.62毫米机枪;车体两侧共装有六个电控烟雾弹发射器(左侧3个,右侧3个)",
+              "性能特点": "具有出色的越野能力(可通过水路行驶,需安装液压推进装置),机械可靠性高,防护性能优异,火力强大",
+              "单位造价": "483,000欧元",
+              "服役历史": "自20世纪90年代起一直在西班牙军队中服役至今",
+              "参与过的战争": "伊拉克战争,南斯拉夫战争,黎巴嫩冲突",
+              "开发背景": "基于Pegaso BMR车型进行改进。该车采用Scania AB公司制造的315马力柴油发动机(安装在车体右后部),配备自动化的25毫米火炮及7.62毫米机枪",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/VEC-M1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "西班牙陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "54293c42010b507e27aff77b3a49af64",
+            "Name": "西班牙陆军",
+            "ServiceBranch": "陆军",
+            "Country": "西班牙",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/VEC-M1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "西班牙",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "2df6fa6b9131f6d7812aac5c934b21a4",
+            "Name": "西班牙",
+            "Code": "ESP",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/VEC-M1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Iveco集团",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "d7f2d76c3047680ee00af67ed815b680",
+            "Name": "Iveco集团",
+            "Country": "西班牙",
+            "FoundedYear": "",
+            "BusinessScope": "国防装备研发与生产",
+            "KeyProducts": "VECM1装甲战斗车辆",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/VEC-M1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Pegaso公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "79e37c21d6b13936d8091be1377ab626",
+            "Name": "Pegaso公司",
+            "Country": "西班牙",
+            "FoundedYear": "",
+            "BusinessScope": "装甲战斗车辆研发与生产",
+            "KeyProducts": "VECM1装甲战斗车辆",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/VEC-M1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Scania AB公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "08cd0b31cf618330949db79d07b3b4f2",
+            "Name": "Scania AB公司",
+            "Country": "瑞典",
+            "FoundedYear": "",
+            "BusinessScope": "柴油发动机制造",
+            "KeyProducts": "315马力柴油发动机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/VEC-M1_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "VECM1",
+        "predicate": "隶属",
+        "object": "西班牙陆军"
+      },
+      {
+        "subject": "VECM1",
+        "predicate": "制造",
+        "object": "Pegaso公司"
+      },
+      {
+        "subject": "Pegaso公司",
+        "predicate": "隶属",
+        "object": "Iveco集团"
+      },
+      {
+        "subject": "VECM1",
+        "predicate": "使用",
+        "object": "Scania AB公司"
+      }
+    ]
+  }
+}

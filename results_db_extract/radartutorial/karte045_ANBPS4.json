@@ -1,0 +1,146 @@
+{
+  "dealStatus": 1,
+  "task_id": "86bdbcb1-5d7b-42f1-831f-e571dcc1ec22",
+  "text_id": "karte045_ANBPS4",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANBPS4雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "70e5d127590f42971956ccf01a11d7e4",
+            "Name": "ANBPS4雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "距离方向上为3英寸,方位角方向上为1英寸",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "20世纪50年代末",
+            "Status": "",
+            "image_url": "l.png",
+            "ExtendInfo": {
+              "语言支持": "德语(Deutsch), 英语(English), 西班牙语(Espaol), 法语(Franais), 意大利语(Italiano), 荷兰语, 波兰语(Polska), 葡萄牙语(Portugus), 罗马尼亚语(Romn), 土耳其语(Trke)",
+              "频率": "34003700 MHz(S波段)",
+              "脉冲重复频率(PRF)": "400 Hz",
+              "脉冲宽度": "1 s",
+              "探测范围": "32海里(约60公里)",
+              "波束宽度": "5.3",
+              "天线旋转速度": "0.6转/分钟(0.6 r.p.m.)",
+              "工作频段": "S波段(IEEE命名方式)或F波段(北约命名方式)",
+              "天线设计": "改良型槽式抛物面反射器,高度为2英尺宽度为4英尺",
+              "极化方式": "水平极化",
+              "辐射模式": "余割平方(cosecant squared pattern)",
+              "信号传输方式": "波导传输",
+              "配套系统": "Mark IFF(Identification, Friend or Foe)识别系统",
+              "资料来源": "军事标准化手册(Military Standardization Handbook),编号TM 11487C1/MILHDBK162A,第1卷,第1022页",
+              "出版者": "Christian Wolff",
+              "版权信息": "本文遵循GNU自由文档许可证(GNU Free Documentation License)及Creative Commons Attribution-Share Alike 3.0 Unported许可证;可能适用其他附加条款",
+              "数据来源": "radartutorial/karte045_ANBPS4"
+            }
+          }
+        ]
+      },
+      {
+        "name": "USS Rasher",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "448e64aa6b0fe841eb48a1c66fe1b09e",
+            "Name": "USS Rasher",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "l.png",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte045_ANBPS4"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Mark IFF",
+        "type": "敌我识别系统",
+        "attributes": [
+          {
+            "ID": "3ddba70a7ccb37380ec7be33c89d6eb3",
+            "Name": "Mark IFF",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Mode": "",
+            "Crypto": "",
+            "ReplyDelay": "",
+            "Sensitivity": "",
+            "PeakPower": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "配套设备": "ANBPS4雷达",
+              "数据来源": "radartutorial/karte045_ANBPS4"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANBPS4雷达",
+        "predicate": "使用",
+        "object": "USS Rasher"
+      },
+      {
+        "subject": "ANBPS4雷达",
+        "predicate": "协同",
+        "object": "Mark IFF"
+      }
+    ]
+  }
+}

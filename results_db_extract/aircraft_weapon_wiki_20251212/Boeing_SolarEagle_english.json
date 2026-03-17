@@ -1,0 +1,83 @@
+{
+  "dealStatus": 1,
+  "task_id": "da63fd67-092d-4bf3-884c-0f77a048fe18",
+  "text_id": "Boeing_SolarEagle_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "SolarEagle",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "bdf85d6cc2354534c25abb7bf5ffa465",
+            "Name": "SolarEagle",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "波音幻影工厂(Boeing Phantom Works)",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "高海拔长航时无人机(High-Altitude, Long-Endurance UAV)",
+              "国家来源": "美国(United States)",
+              "别名": "Vulture II",
+              "项目概况": "SolarEagle(又称Vulture II)是一款由波音幻影工厂研发的高海拔长航时无人机,旨在执行侦察任务。",
+              "推进电机": "20台与纽卡斯尔大学(Newcastle University)设计的Qinetiq Zephyr无人机相同的推进电机",
+              "翼展": "393.7英尺(120.0米)",
+              "飞行能力": "具备连续飞行长达五年的能力(无需中途降落)",
+              "资助方": "美国国防高级研究计划局(DARPA)",
+              "合同金额": "8900万美元",
+              "费用承担方": "波音公司",
+              "原计划首飞时间": "2014年",
+              "项目状态": "该项目于2012年被取消",
+              "后续研究方向": "DARPA的Vulture计划转向了光伏技术与储能技术的研究与发展方向",
+              "数据来源": "aircraft_weapon_wiki_20251212/Boeing_SolarEagle_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波音幻影工厂",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "6674c8080fd51d177bd1a34d72256e50",
+            "Name": "波音幻影工厂",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "研发高海拔长航时无人机",
+            "KeyProducts": "SolarEagle(Vulture II)",
+            "MajorCustomers": "美国国防高级研究计划局(DARPA)",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "波音幻影工厂(Boeing Phantom Works)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Boeing_SolarEagle_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "SolarEagle",
+        "predicate": "制造",
+        "object": "波音幻影工厂"
+      },
+      {
+        "subject": "美国国防高级研究计划局",
+        "predicate": "资助",
+        "object": "SolarEagle"
+      },
+      {
+        "subject": "波音幻影工厂",
+        "predicate": "协同",
+        "object": "纽卡斯尔大学"
+      }
+    ]
+  }
+}

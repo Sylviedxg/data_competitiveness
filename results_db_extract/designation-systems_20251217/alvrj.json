@@ -1,0 +1,95 @@
+{
+  "dealStatus": 1,
+  "task_id": "ee5bf208-b73e-4c8a-8993-ca13ffc07f97",
+  "text_id": "alvrj",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ALVRJ",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "0dd0f817e33ee11fb9c83d5bf6fe4b50",
+            "Name": "ALVRJ",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "Vought公司",
+            "length": "4.57米(15英尺)",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "直径": "38厘米(15英寸)",
+              "最大速度": "2735公里/小时(1700英里/小时)",
+              "射程": "160公里(100英里)",
+              "推进系统": "集成式火箭冲压发动机(Integrated Rocket-Ramjet)",
+              "备注": "该项目由Vought公司(后更名为LTV)于1968年启动,根据美国海军的合同开展。其核心目标是研发一种体积小巧适用于导弹系统的冲压发动机,并对其进行飞行测试。LTV将ALVRJ导弹的推进系统设计为一种集火箭发动机与冲压发动机于一体的复合推进系统:固体燃料火箭发动机首先将导弹加速至冲压发动机能够启动的速度,随后火箭发动机的外壳会充当冲压发动机的燃烧室。首次飞行测试于1974年12月进行,达到了超过2马赫的飞行速度,飞行距离约为75公里。随后在1976年又进行了四次成功的飞行测试,该项目最终圆满结束。项目结束后,LTV针对美国海军的超音速战术导弹(STM)需求提出了另一种改进型设计方案。该新型导弹与ALVRJ基本相同,于1979年4月首次完成飞行测试。不过美国海军并未采纳这一方案,而是选择与空军合作共同开发BGM-109战斧导弹(BGM-109 Tomahawk),将其作为中程空对地导弹使用。",
+              "数据来源": "designation-systems_20251217/alvrj"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Vought公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "5605d6c544a818ffabb71547f87bcd56",
+            "Name": "Vought公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "导弹推进系统研发",
+            "KeyProducts": "ALVRJ冲压发动机",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/alvrj"
+            }
+          }
+        ]
+      },
+      {
+        "name": "BGM-109战斧导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "cc64e6db54bec1253803454810a4904c",
+            "Name": "BGM-109战斧导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "美国海军与空军合作开发",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/alvrj"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Vought公司",
+        "predicate": "制造",
+        "object": "ALVRJ"
+      },
+      {
+        "subject": "ALVRJ",
+        "predicate": "使用",
+        "object": "集成式火箭冲压发动机"
+      },
+      {
+        "subject": "美国海军",
+        "predicate": "选择",
+        "object": "BGM-109战斧导弹"
+      }
+    ]
+  }
+}

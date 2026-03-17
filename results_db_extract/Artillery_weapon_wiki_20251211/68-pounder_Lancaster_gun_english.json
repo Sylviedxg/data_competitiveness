@@ -1,0 +1,105 @@
+{
+  "dealStatus": 1,
+  "task_id": "a0bef8e0-1398-47c3-853b-511a7fef46ba",
+  "text_id": "68-pounder_Lancaster_gun_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "兰开斯特型火炮",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "8c15975bd0fe08aa6482b01ead23f73e",
+            "Name": "兰开斯特型火炮",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "英国",
+            "manufacturer": "查尔斯威廉兰开斯特",
+            "length": "炮管呈椭圆形",
+            "weight": "炮弹重达68磅",
+            "image_url": "",
+            "ExtendInfo": {
+              "射程": "约6,500码(5.9公里)",
+              "现状": "其中一门炮口保存在汉普郡纳尔逊堡的皇家军械库中",
+              "数据来源": "Artillery_weapon_wiki_20251211/68-pounder_Lancaster_gun_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "阿罗级战舰",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "40c00cc89e80d68c24d43dd7dc09fc92",
+            "Name": "阿罗级战舰",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "装备时间": "19世纪50年代",
+              "描述": "通常以成对的形式安装兰开斯特型火炮",
+              "数据来源": "Artillery_weapon_wiki_20251211/68-pounder_Lancaster_gun_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "汉普郡纳尔逊堡",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "433842240217174657e9e1274b95199e",
+            "Name": "汉普郡纳尔逊堡",
+            "Location": "汉普郡",
+            "Description": "皇家军械库保存有兰开斯特火炮的炮口",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Artillery_weapon_wiki_20251211/68-pounder_Lancaster_gun_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "兰开斯特型火炮",
+        "predicate": "驻扎",
+        "object": "阿罗级战舰"
+      },
+      {
+        "subject": "兰开斯特型火炮",
+        "predicate": "保存",
+        "object": "汉普郡纳尔逊堡"
+      }
+    ]
+  }
+}

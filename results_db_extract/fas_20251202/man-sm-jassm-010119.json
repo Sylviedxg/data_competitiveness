@@ -1,0 +1,168 @@
+{
+  "dealStatus": 1,
+  "task_id": "53db9c32-68e6-4ebf-916a-977db3b5ff64",
+  "text_id": "man-sm-jassm-010119",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "JASSM导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "6eef9573c9aa8b688d6c3297e649fd9b",
+            "Name": "JASSM导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "洛克希德马丁公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制导系统": "成像红外制导系统及自动目标识别算法",
+              "导航系统": "GPS导航系统",
+              "弹头重量": "1,000磅",
+              "发射平台": "F-16战斗机、B-52战斗机",
+              "飞行速度": "0.80马赫",
+              "飞行高度": "15,000英尺",
+              "攻击能力": "精确打击能力",
+              "作战环境": "任何天气条件，昼夜均可",
+              "发射距离": "敌方防空范围之外",
+              "数据来源": "fas_20251202/man-sm-jassm-010119"
+            }
+          }
+        ]
+      },
+      {
+        "name": "洛克希德马丁公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "33b54c96e285b0c578f3c5b96562b1f5",
+            "Name": "洛克希德马丁公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "先进技术系统产品与服务的研究开发与集成",
+            "KeyProducts": "JASSM导弹",
+            "MajorCustomers": "美国国防部",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/man-sm-jassm-010119"
+            }
+          }
+        ]
+      },
+      {
+        "name": "F-16战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "83a5001583c5ad7fa26687b1496539af",
+            "Name": "F-16战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "是",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "美国",
+              "数据来源": "fas_20251202/man-sm-jassm-010119"
+            }
+          }
+        ]
+      },
+      {
+        "name": "B-52战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "a1e3f6652b5b3429f9c99890184e56ab",
+            "Name": "B-52战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "是",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "美国",
+              "数据来源": "fas_20251202/man-sm-jassm-010119"
+            }
+          }
+        ]
+      },
+      {
+        "name": "迈克因德里斯",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "083284c2745ce7e3a214dbbc76c22dba",
+            "Name": "迈克因德里斯",
+            "FullName": "迈克因德里斯",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "洛克希德马丁公司JASSM项目负责人",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/man-sm-jassm-010119"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "洛克希德马丁公司",
+        "predicate": "制造",
+        "object": "JASSM导弹"
+      },
+      {
+        "subject": "JASSM导弹",
+        "predicate": "使用",
+        "object": "F-16战斗机"
+      },
+      {
+        "subject": "JASSM导弹",
+        "predicate": "使用",
+        "object": "B-52战斗机"
+      },
+      {
+        "subject": "迈克因德里斯",
+        "predicate": "负责",
+        "object": "JASSM导弹"
+      }
+    ]
+  }
+}

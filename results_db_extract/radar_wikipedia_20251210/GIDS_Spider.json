@@ -1,0 +1,121 @@
+{
+  "dealStatus": 1,
+  "task_id": "010f8c2d-82e9-40eb-87cf-4cf5ffdbfdac",
+  "text_id": "GIDS_Spider",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "SpiderAD",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "22dd55ef36303ac47d2a09c480f3de71",
+            "Name": "SpiderAD",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Global Industrial Defence Solutions",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "产地": "巴基斯坦",
+              "研发历史": "2023年由巴基斯坦国防科技组织(Defence Science and Technology Organisation)设计",
+              "实际射程": "10公里",
+              "功能描述": "通过干扰无人机的通信和导航系统来阻止其执行攻击任务",
+              "操作人员": "巴基斯坦武装部队",
+              "备注": "车载版本基于1.5吨重的Hino Dutro卡车改装而成;便携式版本则由士兵通过三脚架进行操作",
+              "适用对象": "各种类型的无人机(包括低空徘徊型无人机和中高空长航时无人机)",
+              "干扰方式": "通过无线电干扰手段破坏无人机的通信系统(包括GPS无线电信号及卫星导航系统)",
+              "数据来源": "radar_wikipedia_20251210/GIDS_Spider"
+            }
+          }
+        ]
+      },
+      {
+        "name": "巴基斯坦武装部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "40b82a40e30dd1c999262e9b3c72ee08",
+            "Name": "巴基斯坦武装部队",
+            "ServiceBranch": "",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "巴基斯坦",
+              "操作装备": "SpiderAD",
+              "数据来源": "radar_wikipedia_20251210/GIDS_Spider"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Hino Dutro",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "0587c241ba74d2556b4acb562e9a6e96",
+            "Name": "Hino Dutro",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "1.5吨",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "卡车",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radar_wikipedia_20251210/GIDS_Spider"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "SpiderAD",
+        "predicate": "制造",
+        "object": "Global Industrial Defence Solutions"
+      },
+      {
+        "subject": "SpiderAD",
+        "predicate": "制造",
+        "object": "巴基斯坦国防科技组织"
+      },
+      {
+        "subject": "SpiderAD",
+        "predicate": "使用",
+        "object": "巴基斯坦武装部队"
+      },
+      {
+        "subject": "SpiderAD",
+        "predicate": "基于",
+        "object": "Hino Dutro"
+      }
+    ]
+  },
+  "error_msg": ""
+}

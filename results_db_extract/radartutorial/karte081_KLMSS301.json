@@ -1,0 +1,105 @@
+{
+  "dealStatus": 1,
+  "task_id": "657a648b-0f4d-4e87-ae30-920c152dfb12",
+  "text_id": "karte081_KLMSS301",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "SGR 10803",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "0e736d62c307e681d2e2183149f3c5c9",
+            "Name": "SGR 10803",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "Hollandse Signaalapparaten BV (SIGNAAL)",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "X波段 (IEEE命名方式) 或 I波段 (北约命名方式)",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "1米",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "50千瓦",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "20世纪50年代初研制，服役至20世纪60年代中期",
+            "Status": "",
+            "image_url": "picimg11608102s.jpg",
+            "ExtendInfo": {
+              "探测距离": "25公里",
+              "其他名称": "L43KLMSS301",
+              "描述": "用于轻型防空炮的火控雷达",
+              "其他": "配备了直径为0.722米的垂直抛物面天线，用于搜索目标",
+              "数据来源": "radartutorial/karte081_KLMSS301"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Hollandse Signaalapparaten BV (SIGNAAL)",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "d0308ecee842a6a9a2a806d760ab3aea",
+            "Name": "Hollandse Signaalapparaten BV (SIGNAAL)",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Hollandse Signaalapparaten BV (SIGNAAL)",
+              "其他": "该业务后来被外包给该公司",
+              "数据来源": "radartutorial/karte081_KLMSS301"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Philips Telecommunicatie Industrie, N.V.",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "24f732d82ba99f311397b657f9e76cb2",
+            "Name": "Philips Telecommunicatie Industrie, N.V.",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Philips Telecommunicatie Industrie, N.V.",
+              "其他": "于20世纪50年代初研制SGR 10803雷达",
+              "数据来源": "radartutorial/karte081_KLMSS301"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "SGR 10803",
+        "predicate": "制造",
+        "object": "Philips Telecommunicatie Industrie, N.V."
+      },
+      {
+        "subject": "SGR 10803",
+        "predicate": "驻扎",
+        "object": "Hollandse Signaalapparaten BV (SIGNAAL)"
+      }
+    ]
+  }
+}

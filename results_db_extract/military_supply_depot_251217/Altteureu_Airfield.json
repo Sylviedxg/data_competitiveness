@@ -1,0 +1,156 @@
+{
+  "dealStatus": 1,
+  "task_id": "bfd8464d-e264-473f-af38-80cba152e43c",
+  "text_id": "Altteureu_Airfield",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "阿尔特罗飞机场",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "255ec69582ac80140d05446bb30eeeeb",
+            "Name": "阿尔特罗飞机场",
+            "acquire_time": "2013年6月23日检索",
+            "icao": "",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "军事机场",
+            "apttype_name": "军事机场",
+            "country_code": "",
+            "country_name": "韩国",
+            "state": "",
+            "city": "",
+            "full_name": "",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "58英尺",
+            "taf_elevation_m": "18米",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "韩国",
+            "friend_foe": "",
+            "airport_use": "非运营状态",
+            "runways_count": "1",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "该机场建于1926至1930年间,由日本帝国海军航空队建造,后一直由日美两国共同使用。其正式名称为Chejudo No. 2(K40空军基地)。该基地主要用作燃料补给站侦察机及海上巡逻机的驻扎地。在第二次中日战争期间,它还被日本海军航空队用作前线基地,用于轰炸上海南京等中国城市。二战期间,这里还承担了神风特攻队飞行员的训练任务;战争结束时,基地内驻扎有2500名海军航空兵及25架飞机。20世纪60年代初,美国空军将该基地更名为Chejudo No. 2(K40),并部署了通信设施及安保人员。此后该基地由大韩民国空军接管。如今大部分场地被改造成农田,但仍保留着一些战前及战后的基础设施,包括19座二战时期的地下掩体以及一条长1400米的草质跑道(现仍由大韩民国空军使用)。为修建机场,当地居民曾被强迫参与土地平整与隧道挖掘工作。战后,该基地逐渐被废弃,但部分设施仍保存完好。20世纪60年代末,大韩民国空军在该基地建立了战术导航系统。",
+              "数据来源": "military_supply_depot_251217/Altteureu_Airfield"
+            }
+          }
+        ]
+      },
+      {
+        "name": "日本帝国海军航空队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "637b29ed3a20ec53ba3288f08dedf187",
+            "Name": "日本帝国海军航空队",
+            "ServiceBranch": "海军",
+            "Country": "日本",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Altteureu_Airfield"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "4a5a4cac134722b9c4c6f35f389021c0",
+            "Name": "美国空军",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Altteureu_Airfield"
+            }
+          }
+        ]
+      },
+      {
+        "name": "大韩民国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "2b425865f422f4bee4ea1b4e3e1deaa6",
+            "Name": "大韩民国空军",
+            "ServiceBranch": "空军",
+            "Country": "韩国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Altteureu_Airfield"
+            }
+          }
+        ]
+      },
+      {
+        "name": "战术导航系统",
+        "type": "导航系统",
+        "attributes": [
+          {
+            "ID": "e850394477b5be52fbbd05289c094566",
+            "Name": "战术导航系统",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "AidType": "",
+            "Frequency": "",
+            "Channel": "",
+            "Range": "",
+            "Modulation": "",
+            "Azimuth": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "20世纪60年代末,大韩民国空军在该基地建立了战术导航系统。",
+              "数据来源": "military_supply_depot_251217/Altteureu_Airfield"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "阿尔特罗飞机场",
+        "predicate": "驻扎",
+        "object": "日本帝国海军航空队"
+      },
+      {
+        "subject": "阿尔特罗飞机场",
+        "predicate": "驻扎",
+        "object": "美国空军"
+      },
+      {
+        "subject": "阿尔特罗飞机场",
+        "predicate": "驻扎",
+        "object": "大韩民国空军"
+      },
+      {
+        "subject": "大韩民国空军",
+        "predicate": "驻扎",
+        "object": "战术导航系统"
+      }
+    ]
+  }
+}

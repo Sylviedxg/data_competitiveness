@@ -1,0 +1,200 @@
+{
+  "dealStatus": 1,
+  "task_id": "f4da1ee7-0fe6-4e68-8309-82733352429d",
+  "text_id": "freq-equip",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "海军频率时间标准设备",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "fb5838abf1b104e89607068415d8fb48",
+            "Name": "海军频率时间标准设备",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "频率标准:5MHz1MHz0.1MHz",
+              "信号类型": "AM-2123/U",
+              "数据来源": "data_navy_radio_20251215/freq-equip"
+            }
+          }
+        ]
+      },
+      {
+        "name": "频率合成器",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "c1c7ed6fda178733150884eef3a00e6b",
+            "Name": "频率合成器",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "用途": "可作为频率标准源发射机激励源或接收机本振使用(例如:O-406XN-1/URCO-406;适用于TED和URT-7发射机原型)",
+              "数据来源": "data_navy_radio_20251215/freq-equip"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AM-2123A/U",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "17cd30ecadc33e31425252568ddeea00",
+            "Name": "AM-2123A/U",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "相关文件": "am2123a-2003-01.jpg(116150字节), am2123a-2003-04.jpg(162024字节)",
+              "数据来源": "data_navy_radio_20251215/freq-equip"
+            }
+          }
+        ]
+      },
+      {
+        "name": "O-406",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "577b63c3930afee7cc7663ddd08fbf92",
+            "Name": "O-406",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "技术规格": "参见O-406技术规格书(freq/o406-spec-pdf.pdf)",
+              "数据来源": "data_navy_radio_20251215/freq-equip"
+            }
+          }
+        ]
+      },
+      {
+        "name": "NRL",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "44ba7a7835c4352f43044d9c88601640",
+            "Name": "NRL",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "开发新型时钟、相位跟踪技术、VLF通信系统",
+            "KeyProducts": "双频发生器时钟、VLF通信系统",
+            "MajorCustomers": "美国海军、英国、法国、澳大利亚、新西兰",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "data_navy_radio_20251215/freq-equip"
+            }
+          }
+        ]
+      },
+      {
+        "name": "XD",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "e3227c4e1c49d8b230c0519cc17d5d40",
+            "Name": "XD",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "XD",
+              "描述": "高功率高频传输设备",
+              "数据来源": "data_navy_radio_20251215/freq-equip"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DOD-STD-1399",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "9d3566437d52712344bf3eb75700bb8d",
+            "Name": "DOD-STD-1399",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "文件名": "pdreq/time-DOD-STD-1399_441.pdf",
+              "文件大小": "437KB",
+              "格式": "PDF",
+              "数据来源": "data_navy_radio_20251215/freq-equip"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "海军频率时间标准设备",
+        "predicate": "使用",
+        "object": "频率合成器"
+      },
+      {
+        "subject": "NRL",
+        "predicate": "制造",
+        "object": "海军频率时间标准设备"
+      },
+      {
+        "subject": "NRL",
+        "predicate": "制造",
+        "object": "VLF全球精确时间与频率传输系统"
+      },
+      {
+        "subject": "NRL",
+        "predicate": "制造",
+        "object": "O-406"
+      },
+      {
+        "subject": "NRL",
+        "predicate": "制造",
+        "object": "XD"
+      },
+      {
+        "subject": "NRL",
+        "predicate": "制造",
+        "object": "DOD-STD-1399"
+      }
+    ]
+  },
+  "error_msg": ""
+}

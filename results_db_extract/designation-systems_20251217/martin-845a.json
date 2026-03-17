@@ -1,0 +1,130 @@
+{
+  "dealStatus": 1,
+  "task_id": "5bb22190-2d0f-4a02-a8be-16f72341a41d",
+  "text_id": "martin-845a",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Model 845A",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "55ad1dd9a497a0eb989bc3585892935a",
+            "Name": "Model 845A",
+            "acquire_time": "2004年5月15日",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "2004年5月15日",
+            "image_url": "",
+            "ExtendInfo": {
+              "长度": "7.74米(25英尺4.75英寸)",
+              "翼展": "18.01米(59英尺1.25英寸)",
+              "高度": "2.90米(9英尺6英寸)",
+              "重量": "1050千克(2320磅)",
+              "最大飞行速度": "240公里/小时(150英里/小时)",
+              "续航时间": "28小时",
+              "制造商": "马丁玛丽埃塔公司",
+              "数据来源": "designation-systems_20251217/martin-845a"
+            }
+          }
+        ]
+      },
+      {
+        "name": "马丁玛丽埃塔公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "2fa512c65c9b1b2de07b6457ad22bbf0",
+            "Name": "马丁玛丽埃塔公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "Model 845A",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "马丁玛丽埃塔公司",
+              "数据来源": "designation-systems_20251217/martin-845a"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "353ceb7bf09ddcee1093073d8c20eda3",
+            "Name": "美国空军",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/martin-845a"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ANAPW26",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "47a342df66985d5346dba2f9779a167b",
+            "Name": "ANAPW26",
+            "Model": "ANAPW26",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "作用": "远程控制",
+              "数据来源": "designation-systems_20251217/martin-845a"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "马丁玛丽埃塔公司",
+        "predicate": "制造",
+        "object": "Model 845A"
+      },
+      {
+        "subject": "美国空军",
+        "predicate": "使用",
+        "object": "Model 845A"
+      },
+      {
+        "subject": "Model 845A",
+        "predicate": "使用",
+        "object": "ANAPW26"
+      }
+    ]
+  }
+}

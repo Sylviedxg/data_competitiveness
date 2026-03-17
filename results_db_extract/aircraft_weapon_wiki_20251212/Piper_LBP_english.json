@@ -1,0 +1,91 @@
+{
+  "dealStatus": 1,
+  "task_id": "95af0987-a797-481c-8db4-7c3b1a9e1e8c",
+  "text_id": "Piper_LBP_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "LBP1",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "47e1d4251f994a9c359710373d36d2f9",
+            "Name": "LBP1",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "派珀飞机公司(Piper Aircraft)",
+            "length": "28英尺9英寸(8.76米)",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "主要使用者": "美国海军(United States Navy)",
+              "翼展": "33英尺(10米)",
+              "翼面积": "173平方英尺(16.1平方米)",
+              "总重量": "6,900磅(3,130千克)",
+              "最大速度": "俯冲时可达300英里/小时(480公里/小时)",
+              "武器载荷": "可携带4,000磅(1,800千克)的炸弹",
+              "开发背景": "派珀LBP是一种滑翔炸弹,由派珀飞机公司为美国海军在第二次世界大战期间研制。作为Glomb系列武器的一部分,该武器存在诸多设计缺陷;加之当时的技术限制以及原型机测试过程中遇到的困难,最终导致LBP1的生产合同被缩减并最终取消。整个Glomb系列武器从未投入实际作战使用。",
+              "设计过程": "1940年末,美国海军提出了一种名为Glomb的新型武器概念:这种滑翔炸弹可由远程控制的飞机携带至目标区域,并通过安装在炸弹前端的电视摄像机向飞行员发送导航信号,飞行员再利用无线电控制系统引导炸弹精确击中目标。虽然该方案在理论上具有可行性,但经过评估后,美国航空局于1941年正式批准了该项目。初期测试中,研究人员将现有滑翔机改装为可远程控制的型号;测试结果表明该方案具有潜力。随后,三家公司(Pratt-ReadTaylorcraft和Piper Aircraft)获得了开发该武器的合同。",
+              "实际应用情况": "尽管最初合同中规定需生产100架LBP1,但后续测试显示该武器的飞行性能较差,且电视导航系统存在技术问题,因此实际产量仅达到35架。1945年6月,LBP1项目被终止因为在满载状态下该武器存在严重的降落风险。",
+              "总结": "派珀LBP1虽然具备远程操控能力,但仍保留了传统的驾驶舱,以便飞行员进行训练和评估。由于性能不足及技术问题,该武器最终未能投入实际作战使用。",
+              "数据来源": "aircraft_weapon_wiki_20251212/Piper_LBP_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "派珀飞机公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "7c339fca84545aa39ec28a8a710d2c44",
+            "Name": "派珀飞机公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "武器装备制造",
+            "KeyProducts": "LBP1滑翔炸弹",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "派珀飞机公司",
+              "数据来源": "aircraft_weapon_wiki_20251212/Piper_LBP_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "5538ceecb39a79a63726b09e0904bff5",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Piper_LBP_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "LBP1",
+        "predicate": "制造",
+        "object": "派珀飞机公司"
+      },
+      {
+        "subject": "LBP1",
+        "predicate": "使用",
+        "object": "美国海军"
+      }
+    ]
+  }
+}

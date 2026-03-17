@@ -1,0 +1,180 @@
+{
+  "dealStatus": 1,
+  "task_id": "4a627dce-c5bd-4ae6-9f74-a670ac106782",
+  "text_id": "Minenabwurfvorrichtung_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "三号坦克",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "a8df4cf639bf3737f5f54886aadfed29",
+            "Name": "三号坦克",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "德国",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "三号坦克",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "德国",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Minenabwurfvorrichtung_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "虎式I型坦克",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "bd4a7d64a9491a7ebd9a2176c0a8f800",
+            "Name": "虎式I型坦克",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "德国",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "虎式I型坦克",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "德国",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Minenabwurfvorrichtung_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SMine型反步兵地雷",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "daeef28ebadd340c8f05472e34a22f96",
+            "Name": "SMine型反步兵地雷",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "直径": "130毫米",
+              "宽度": "122毫米",
+              "内部含物": "约360颗钢球",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Minenabwurfvorrichtung_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Glhznder 28型引信",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "5023f5d6f04c2f1ef78c40abc00a6214",
+            "Name": "Glhznder 28型引信",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Minenabwurfvorrichtung_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第13装甲师",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "b213699d878355689f99e8c0c5957894",
+            "Name": "第13装甲师",
+            "ServiceBranch": "装甲师",
+            "Country": "德国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Minenabwurfvorrichtung_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "SMine型反步兵地雷",
+        "predicate": "使用",
+        "object": "Glhznder 28型引信"
+      },
+      {
+        "subject": "地雷投掷装置",
+        "predicate": "使用",
+        "object": "SMine型反步兵地雷"
+      },
+      {
+        "subject": "地雷投掷装置",
+        "predicate": "驻扎",
+        "object": "三号坦克"
+      },
+      {
+        "subject": "地雷投掷装置",
+        "predicate": "驻扎",
+        "object": "虎式I型坦克"
+      },
+      {
+        "subject": "第13装甲师",
+        "predicate": "使用",
+        "object": "地雷投掷装置"
+      }
+    ]
+  }
+}

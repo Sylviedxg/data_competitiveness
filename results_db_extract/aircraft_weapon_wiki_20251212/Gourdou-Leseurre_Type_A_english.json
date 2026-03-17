@@ -1,0 +1,139 @@
+{
+  "dealStatus": 1,
+  "task_id": "6ed6cb66-1bd6-42ff-bd7d-e7b609de0227",
+  "text_id": "Gourdou-Leseurre_Type_A_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "GourdouLeseurre Type A",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "9cd5314ccdd36ec0b51cd290ca281c36",
+            "Name": "GourdouLeseurre Type A",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "战斗机",
+              "国籍": "法国",
+              "生产数量": "1架",
+              "首飞时间": "1918年3月",
+              "名称变更": "该机型后来被正式命名为GL.1",
+              "特点": "这是一款采用传统伞翼结构的单翼飞机,配备固定式尾橇起落架;机翼通过横梁相互连接。飞行员位于开放式驾驶舱内。机体由木结构和钢材制成。",
+              "性能表现": "初步试飞结果显示其性能优于当时大多数双翼战斗机,因此原计划订购100架该机型。但后续测试发现机身结构可以进一步减轻重量机翼也需要加强加固,最终导致订单取消。虽然仅制造了一架原型机,但这为后续成功开发的[GourdouLeseurre Type B]奠定了基础。",
+              "服役情况": "该机型曾由法国空军([French Air Force])使用。",
+              "机组人员": "1名飞行员",
+              "长度": "6.60米(21英尺8英寸)",
+              "翼展": "9.00米(29英尺6英寸)",
+              "高度": "2.30米(7英尺7英寸)",
+              "翼面积": "16.6平方米(179平方英尺)",
+              "空重": "594千克(1,309磅)",
+              "总重": "780千克(1,720磅)",
+              "动力系统": "1台[HispanoSuiza 8A发动机](wikiHispanoSuiza8A),输出功率134千瓦(180马力)",
+              "最大速度": "242公里/小时(150英里/小时,130节)",
+              "航程": "300公里(190英里,170海里)",
+              "实用升限": "7,000米(23,000英尺)",
+              "爬升率": "5.8米/秒(1,140英尺/分钟)",
+              "武器配置": "2挺固定式向前射击的.303口径维克斯机枪([Vickers machine gun])",
+              "数据来源": "aircraft_weapon_wiki_20251212/Gourdou-Leseurre_Type_A_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "French Air Force",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "6d446e4dafeb4397839e5bc997d4bd41",
+            "Name": "French Air Force",
+            "ServiceBranch": "空军",
+            "Country": "法国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Gourdou-Leseurre_Type_A_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "HispanoSuiza 8A发动机",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "cb08294c5e47eeb3ed136b23b9424ca1",
+            "Name": "HispanoSuiza 8A发动机",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "西班牙",
+            "manufacturer": "Hispano-Suiza",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "输出功率": "134千瓦(180马力)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Gourdou-Leseurre_Type_A_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Vickers machine gun",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "811d0786cb742f419fc895285a2dc234",
+            "Name": "Vickers machine gun",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Vickers",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "口径": ".303",
+              "数据来源": "aircraft_weapon_wiki_20251212/Gourdou-Leseurre_Type_A_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "GourdouLeseurre Type A",
+        "predicate": "驻扎",
+        "object": "French Air Force"
+      },
+      {
+        "subject": "GourdouLeseurre Type A",
+        "predicate": "使用",
+        "object": "Vickers machine gun"
+      },
+      {
+        "subject": "GourdouLeseurre Type A",
+        "predicate": "使用",
+        "object": "HispanoSuiza 8A发动机"
+      }
+    ]
+  }
+}

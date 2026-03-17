@@ -1,0 +1,129 @@
+{
+  "dealStatus": 1,
+  "task_id": "02a90d0b-c764-4db6-beba-d326d5f2bc08",
+  "text_id": "b03241999_bt123-99",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "波音公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "73d7e1ba1430cf96726b56c861b07620",
+            "Name": "波音公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "航空航天、国防系统",
+            "KeyProducts": "无人作战飞机(UCAV)",
+            "MajorCustomers": "美国国防部、美国空军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/b03241999_bt123-99"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Phantom Works",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "69799f203ab41cdb8bce6c161f24b9a2",
+            "Name": "Phantom Works",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "先进航空技术开发",
+            "KeyProducts": "无人作战飞机(UCAV)原型系统",
+            "MajorCustomers": "波音公司",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/b03241999_bt123-99"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "2f6cf929b91c23d1d25a366fcf3574bb",
+            "Name": "美国空军",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/b03241999_bt123-99"
+            }
+          }
+        ]
+      },
+      {
+        "name": "无人作战飞机(UCAV)",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "d03eb3d457bd426177b42cd266c65682",
+            "Name": "无人作战飞机(UCAV)",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "波音公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "基于实时传感器技术，能够快速识别各类目标，采用无尾隐身设计，可携带多种精确制导武器",
+              "数据来源": "fas_20251202/b03241999_bt123-99"
+            }
+          }
+        ]
+      },
+      {
+        "name": "无人作战飞机(UCAV)先进技术演示项目",
+        "type": "事件",
+        "attributes": [
+          {
+            "ID": "3971c83bdcd8f74f3def92ff1b6b5889",
+            "Name": "无人作战飞机(UCAV)先进技术演示项目",
+            "event_name": "无人作战飞机(UCAV)先进技术演示项目",
+            "event_type": "军事研发项目",
+            "occurrence_time": "1999年3月24日",
+            "location": "",
+            "initiator": "美国国防高级研究计划局(DARPA)与美国空军",
+            "participant": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/b03241999_bt123-99"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "美国国防高级研究计划局(DARPA)",
+        "predicate": "选定",
+        "object": "波音公司"
+      },
+      {
+        "subject": "美国空军",
+        "predicate": "选定",
+        "object": "波音公司"
+      },
+      {
+        "subject": "波音公司",
+        "predicate": "负责",
+        "object": "无人作战飞机(UCAV)原型系统"
+      },
+      {
+        "subject": "无人作战飞机(UCAV)先进技术演示项目",
+        "predicate": "涉及",
+        "object": "无人作战飞机(UCAV)"
+      }
+    ]
+  }
+}

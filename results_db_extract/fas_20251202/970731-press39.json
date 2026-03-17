@@ -1,0 +1,174 @@
+{
+  "dealStatus": 1,
+  "task_id": "c519945d-eb1c-4ed6-9ca9-0c9012ef9709",
+  "text_id": "970731-press39",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Maersk Line Limited",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "6b9f97c512169ec056f949e23426ef7a",
+            "Name": "Maersk Line Limited",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "运营与维护八艘大型中速型滚装/滚卸货轮",
+            "KeyProducts": "大型中速型滚装/滚卸货轮",
+            "MajorCustomers": "美国海军的军事海运司令部 (MSC)",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/970731-press39"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军的军事海运司令部",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "a6fce536c08a8d4a678dbdb8c2b68ac5",
+            "Name": "美国海军的军事海运司令部",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/970731-press39"
+            }
+          }
+        ]
+      },
+      {
+        "name": "USNS Bob Hope",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "e60256f2c2c04ec1f506da5075dcbf0e",
+            "Name": "USNS Bob Hope",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "950英尺",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "1998年",
+            "service_status_code": "投入使用",
+            "service_status_name": "已交付",
+            "registry_port": "弗吉尼亚州诺福克",
+            "country_code": "",
+            "country_name": "美国",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "LMSR",
+            "vessel_class_name": "中速滚装/滚卸货轮",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "美国海军的军事海运司令部 (MSC)",
+            "friend_foe": "友方",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型中文名称": "中速滚装/滚卸货轮",
+              "数据来源": "fas_20251202/970731-press39"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Avondale Industries",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "805ae43a2a8e0a6f5a4e70f9608a5cc1",
+            "Name": "Avondale Industries",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "建造Bob Hope级中速滚装/滚卸货轮",
+            "KeyProducts": "Bob Hope级中速滚装/滚卸货轮",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/970731-press39"
+            }
+          }
+        ]
+      },
+      {
+        "name": "National Steel and Shipbuilding Company",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "b126660c3798d4f60da18cb539b2b3b4",
+            "Name": "National Steel and Shipbuilding Company",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "建造Watson级中速滚装/滚卸货轮",
+            "KeyProducts": "Watson级中速滚装/滚卸货轮",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/970731-press39"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "8b4001e44d4a4fd646046ec972b600e2",
+            "Name": "美国陆军",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/970731-press39"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "美国海军的军事海运司令部",
+        "predicate": "委托",
+        "object": "Maersk Line Limited"
+      },
+      {
+        "subject": "Maersk Line Limited",
+        "predicate": "运营",
+        "object": "USNS Bob Hope"
+      },
+      {
+        "subject": "Avondale Industries",
+        "predicate": "制造",
+        "object": "Bob Hope级中速滚装/滚卸货轮"
+      },
+      {
+        "subject": "National Steel and Shipbuilding Company",
+        "predicate": "制造",
+        "object": "Watson级中速滚装/滚卸货轮"
+      },
+      {
+        "subject": "USNS Bob Hope",
+        "predicate": "驻扎",
+        "object": "全球战略要地"
+      },
+      {
+        "subject": "USNS Bob Hope",
+        "predicate": "运输",
+        "object": "美国陆军的轮式和履带式装备"
+      }
+    ]
+  },
+  "error_msg": ""
+}

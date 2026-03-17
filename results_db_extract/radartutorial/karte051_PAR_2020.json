@@ -1,0 +1,114 @@
+{
+  "dealStatus": 1,
+  "task_id": "2a7f6ba0-6553-4fe3-8e29-ba7cc93fb0eb",
+  "text_id": "karte051_PAR_2020",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "CGA2000",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "5769f2f4bb0171eafa826e057ca1129e",
+            "Name": "CGA2000",
+            "Model": "CGA2000",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "Christian Wolff",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "picimg0305103s.jpg",
+            "ExtendInfo": {
+              "语言支持": "德语 (Deutsch), 英语 (English), 西班牙语 (Espaol), 法语 (Franais), 意大利语 (Italiano), 荷兰语, 波兰语 (Polska), 葡萄牙语 (Portugus), 罗马尼亚语 (Romn), 土耳其语 (Trke)",
+              "适用领域": "民用及军事领域",
+              "技术特性": "采用主动旋转式相控阵(Active Rotating Phased Array)技术, 使用砷化镓材料制成的发射/接收模块, 通过光纤链路实现实时系统控制, 配备高分辨率数字彩色工作站及栅格扫描彩色显示器, 操作员可根据交通需求选择ASR(自动搜索与识别)或PAR(相位阵列)工作模式, 采用商用现成(COTS)处理器和电源组件, 确保低成本与高可靠性",
+              "符合标准": "国际民航组织(ICAO)标准",
+              "功能": "适用于各种天气条件下的监视与精密进近任务, 具备远程控制功能, 可覆盖多条跑道, 并具备高度测量能力",
+              "出版者": "Christian Wolff",
+              "许可协议": "GNU自由文档许可证(GNU Free Documentation License), 知识共享署名-相同方式共享3.0未本地化版本许可协议(Creative Commons Attribution-Share Alike 3.0 Unported License)",
+              "数据来源": "radartutorial/karte051_PAR_2020"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ANMPN25",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "4843cc06b388ffa908060a5b27c3fecf",
+            "Name": "ANMPN25",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "ITT Gilfillan",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "picimg0305101.jpg",
+            "ExtendInfo": {
+              "地理位置": "Van Nuys, 加利福尼亚州",
+              "技术规格": "频率范围: X波段L波段, 峰值功率: -, 平均功率: -, 探测距离: 鼠标悬停时:30海里;鼠标移开时:20海里;鼠标再次悬停时:100海里, 天线旋转速度: 60转/分钟或12.5转/分钟, 平均无故障时间(MTBCF): 2212小时, 平均修复时间(MTTR): 0.25小时",
+              "系统组成": "包含一个可独立旋转的 SSR(Secondary Surveillance Radar)信标",
+              "数据来源": "radartutorial/karte051_PAR_2020"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "CGA2000",
+        "predicate": "包含",
+        "object": "ANMPN25"
+      },
+      {
+        "subject": "ANMPN25",
+        "predicate": "位于",
+        "object": "Van Nuys, 加利福尼亚州"
+      },
+      {
+        "subject": "CGA2000",
+        "predicate": "制造",
+        "object": "Christian Wolff"
+      },
+      {
+        "subject": "ANMPN25",
+        "predicate": "制造",
+        "object": "ITT Gilfillan"
+      }
+    ]
+  }
+}

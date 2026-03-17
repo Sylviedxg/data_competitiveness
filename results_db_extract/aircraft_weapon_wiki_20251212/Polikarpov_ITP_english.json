@@ -1,0 +1,174 @@
+{
+  "dealStatus": 1,
+  "task_id": "f3054e37-6107-4765-b098-cac3c129d4b0",
+  "text_id": "Polikarpov_ITP_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ITP",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "421ca95a01bc142bdd7db403812fc2d9",
+            "Name": "ITP",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "战斗机",
+            "country_code": "",
+            "country_name": "苏联",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "波利卡波夫",
+              "研发状态": "已取消",
+              "生产数量": "2架",
+              "首飞时间": "1942年2月23日",
+              "发动机": "克里莫夫M107P或米库林AM37直列发动机(功率分别为1,230千瓦/1,650马力)",
+              "武器配置": "第一种配置:配备一门37毫米机关炮(通过螺旋桨中心发射子弹),以及机身两侧各安装两门20毫米ShVAK机关炮(每门备弹200发);第二种配置:用另一门20毫米ShVAK机关炮替换了原有的37毫米机关炮,并在机翼下方安装了8枚RS82火箭",
+              "机体结构": "采用木制单壳结构制造;机翼由三部分组成,配备自动前缘襟翼",
+              "起落架": "传统式起落架(包括尾轮),可完全收放",
+              "燃油容量": "机翼中央部分的油箱可容纳624升燃料",
+              "外观特征": "后机身驾驶舱及尾部设计与波利卡波夫I185相似",
+              "数据来源": "aircraft_weapon_wiki_20251212/Polikarpov_ITP_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "克里莫夫M107P",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "92e413bca15ada7721ffce7779c96ae4",
+            "Name": "克里莫夫M107P",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "克里莫夫",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功率": "1,300马力",
+              "数据来源": "aircraft_weapon_wiki_20251212/Polikarpov_ITP_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "米库林AM37",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "1d5e2a158a20db4058f95449904f5b04",
+            "Name": "米库林AM37",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "米库林",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功率": "1,650马力",
+              "数据来源": "aircraft_weapon_wiki_20251212/Polikarpov_ITP_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "米库林AM39",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "18f9f4db0f08fe7dbb432584cd26f412",
+            "Name": "米库林AM39",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "米库林",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功率": "1,345马力",
+              "数据来源": "aircraft_weapon_wiki_20251212/Polikarpov_ITP_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波利卡波夫I185",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "a105c0f4b2c63704ee96a650f859558b",
+            "Name": "波利卡波夫I185",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "外观特征": "与ITP后机身驾驶舱及尾部设计相似",
+              "数据来源": "aircraft_weapon_wiki_20251212/Polikarpov_ITP_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ITP",
+        "predicate": "制造",
+        "object": "波利卡波夫"
+      },
+      {
+        "subject": "ITP",
+        "predicate": "使用",
+        "object": "克里莫夫M107P"
+      },
+      {
+        "subject": "ITP",
+        "predicate": "使用",
+        "object": "米库林AM37"
+      },
+      {
+        "subject": "ITP",
+        "predicate": "使用",
+        "object": "米库林AM39"
+      },
+      {
+        "subject": "ITP",
+        "predicate": "外观相似",
+        "object": "波利卡波夫I185"
+      }
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "dealStatus": 1,
+  "task_id": "6520bde6-5192-4b04-8cce-f2637f11cf2b",
+  "text_id": "2a45",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "2A45",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "943b78a708ff62e96cb4b4b87015c354",
+            "Name": "2A45",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "苏联/俄罗斯",
+            "manufacturer": "",
+            "length": "",
+            "weight": "部署状态下的重量为6300公斤",
+            "image_url": "2a45m.jpg",
+            "ExtendInfo": {
+              "射程": "2100米",
+              "数据来源": "fas_20251202/2a45"
+            }
+          }
+        ]
+      },
+      {
+        "name": "2A45M",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "324ac915f08a7219cada427dd67444c9",
+            "Name": "2A45M",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "苏联/俄罗斯",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "2a45m.jpg",
+            "ExtendInfo": {
+              "射程": "4000米（AT11导弹）",
+              "弹药类型": "分装式结构，可能为专用弹药",
+              "数据来源": "fas_20251202/2a45"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AT11狙击手(Svir)",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "4b77b540351e3317fd06da458508b15a",
+            "Name": "AT11狙击手(Svir)",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "射程": "4000米",
+              "弹药类型": "激光制导",
+              "数据来源": "fas_20251202/2a45"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "2A45M",
+        "predicate": "发射",
+        "object": "AT11狙击手(Svir)"
+      }
+    ]
+  },
+  "error_msg": ""
+}

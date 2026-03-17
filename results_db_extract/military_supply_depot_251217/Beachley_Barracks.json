@@ -1,0 +1,79 @@
+{
+  "dealStatus": 1,
+  "task_id": "23fff0f2-bd76-4909-833c-e037f4d94fc0",
+  "text_id": "Beachley_Barracks",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "比奇利兵营",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "e074426c6a2dc9c3fc768141628ab4ab",
+            "Name": "比奇利兵营",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "英国陆军第1步枪营(1st Battalion, The Rifles)",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "英格兰的格洛斯特郡,靠近英格兰与威尔士的边界(England-Wales border),具体位置在切普斯托(Chepstow)",
+              "建设时间": "1915年",
+              "投入使用时间": "自1915年起至今一直在使用中",
+              "设施类型": "原为英国海军的第二造船厂(National Shipyard No.2),后被改建为陆军军校(Army Apprentices College)",
+              "关闭时间": "2031年",
+              "数据来源": "military_supply_depot_251217/Beachley_Barracks"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国陆军第1步枪营",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "6f9f37721fdace34c4b5a8237fb0a266",
+            "Name": "英国陆军第1步枪营",
+            "ServiceBranch": "陆军",
+            "Country": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "驻扎地": "比奇利兵营",
+              "数据来源": "military_supply_depot_251217/Beachley_Barracks"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "英国陆军第1步枪营",
+        "predicate": "驻扎",
+        "object": "比奇利兵营"
+      },
+      {
+        "subject": "比奇利兵营",
+        "predicate": "位于",
+        "object": "英格兰的格洛斯特郡"
+      }
+    ]
+  }
+}

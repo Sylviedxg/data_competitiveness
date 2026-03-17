@@ -1,0 +1,142 @@
+{
+  "dealStatus": 1,
+  "task_id": "45e7c506-dc11-4d35-9aa2-e17f82b32b8e",
+  "text_id": "DAF_CF_410_FAN_560_6_2_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "DAF",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a4e8b914159e50cd3a410adcaeaa05dd",
+            "Name": "DAF",
+            "Country": "",
+            "FoundedYear": "1992",
+            "BusinessScope": "卡车制造",
+            "KeyProducts": "DAF CF系列",
+            "MajorCustomers": "比利时军方",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "DAF(也称为DAF 657585)",
+              "数据来源": "weapon_other_wiki_20251214/DAF_CF_410_FAN_560_6_2_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DAF CF",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "8de96292f6dc9cfb08b9b2f338aef18b",
+            "Name": "DAF CF",
+            "c_name": "",
+            "e_name": "",
+            "category": "军用卡车",
+            "origin_country": "",
+            "manufacturer": "DAF",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "DAF CF",
+              "生产时间": "19982000年",
+              "组装地点": "荷兰:埃因霍温;英国:莱兰卡车公司",
+              "动力系统": "11.6升242升或268升I6汽油发动机",
+              "变速器": "16速ZF Ecosplit 16S;16速Eaton Twin Splitter 126.12A;18速手动/自动变速器(Eaton Fuller或Alison品牌)",
+              "用途": "军事运输",
+              "装备时间": "1992年",
+              "现状": "2024年停产",
+              "数据来源": "weapon_other_wiki_20251214/DAF_CF_410_FAN_560_6_2_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DAF XD",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "9e6aaa479c94d4cb00c6359d653884b9",
+            "Name": "DAF XD",
+            "c_name": "",
+            "e_name": "",
+            "category": "军用卡车",
+            "origin_country": "",
+            "manufacturer": "DAF",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "用途": "取代DAF CF系列",
+              "数据来源": "weapon_other_wiki_20251214/DAF_CF_410_FAN_560_6_2_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Tatra卡车公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "564ce473dfd2e6d873dcdf3d339bafb0",
+            "Name": "Tatra卡车公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "卡车制造",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "合作项目": "与DAF合作交付比利时军方军用卡车",
+              "数据来源": "weapon_other_wiki_20251214/DAF_CF_410_FAN_560_6_2_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "比利时陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "e7e77ed95124eb9c5b082ed3b1d4308e",
+            "Name": "比利时陆军",
+            "ServiceBranch": "陆军",
+            "Country": "比利时",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/DAF_CF_410_FAN_560_6_2_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "DAF",
+        "predicate": "制造",
+        "object": "DAF CF"
+      },
+      {
+        "subject": "DAF",
+        "predicate": "合作",
+        "object": "Tatra卡车公司"
+      },
+      {
+        "subject": "DAF CF",
+        "predicate": "部署",
+        "object": "比利时陆军"
+      },
+      {
+        "subject": "DAF",
+        "predicate": "制造",
+        "object": "DAF XD"
+      }
+    ]
+  },
+  "error_msg": ""
+}

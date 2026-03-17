@@ -1,0 +1,189 @@
+{
+  "dealStatus": 1,
+  "task_id": "3494f787-9b1c-4ba0-9373-134c0c9f5c9f",
+  "text_id": "未识别型号_114",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "IFF 2750",
+        "type": "敌我识别系统",
+        "attributes": [
+          {
+            "ID": "8755fdec97a995d748688c5f5241afca",
+            "Name": "IFF 2750",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Mode": "",
+            "Crypto": "",
+            "ReplyDelay": "",
+            "Sensitivity": "",
+            "PeakPower": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "服役",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "敌我识别",
+              "频段": "D(1GHz~2GHz)",
+              "研制厂商": "Raytheon Systems Ltd.",
+              "装备情况": "装备英国皇家海军",
+              "装备舰型": "猎雷艇",
+              "技术特点": "质量轻、体积小，非常适合安装在各种舰船上，包括猎雷艇。英国皇家海军给它的编号是 Type 1013。IFF 2720 系统所具有的高可靠性、易于维护、持续在线监控等特点在 IFF 2750 敌我识别系统中均完整地保留了下来。",
+              "模式": "1, 2, 3/A",
+              "接收机频率": "1030MHz",
+              "发射机频率": "(1090±3)MHz",
+              "接收机灵敏度": "-76dBm",
+              "体积": "91mm × 193mm × 381mm",
+              "质量": "4.6kg",
+              "数据来源": "世界海用雷达手册/wsb_114"
+            }
+          }
+        ]
+      },
+      {
+        "name": "IFF 2720",
+        "type": "敌我识别系统",
+        "attributes": [
+          {
+            "ID": "171079fcaf9046ea23feb722eb4d3b81",
+            "Name": "IFF 2720",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Mode": "",
+            "Crypto": "",
+            "ReplyDelay": "",
+            "Sensitivity": "",
+            "PeakPower": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "技术特点": "高可靠性、易于维护、持续在线监控",
+              "数据来源": "世界海用雷达手册/wsb_114"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国皇家海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "663356b29d3627f50dadef2935767e42",
+            "Name": "英国皇家海军",
+            "ServiceBranch": "海军",
+            "Country": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "世界海用雷达手册/wsb_114"
+            }
+          }
+        ]
+      },
+      {
+        "name": "猎雷艇",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "5a99232fe4c1c56d37a176a120614a86",
+            "Name": "猎雷艇",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "装备情况": "装备IFF 2750敌我识别系统",
+              "数据来源": "世界海用雷达手册/wsb_114"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Raytheon Systems Ltd.",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "0f0d175183556b122bde8a2f78fbcfef",
+            "Name": "Raytheon Systems Ltd.",
+            "Country": "英国",
+            "FoundedYear": "",
+            "BusinessScope": "研制敌我识别系统",
+            "KeyProducts": "IFF 2750敌我识别系统",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "世界海用雷达手册/wsb_114"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "IFF 2750",
+        "predicate": "制造",
+        "object": "Raytheon Systems Ltd."
+      },
+      {
+        "subject": "IFF 2750",
+        "predicate": "使用",
+        "object": "英国皇家海军"
+      },
+      {
+        "subject": "IFF 2750",
+        "predicate": "驻扎",
+        "object": "猎雷艇"
+      },
+      {
+        "subject": "IFF 2720",
+        "predicate": "升级",
+        "object": "IFF 2750"
+      },
+      {
+        "subject": "英国皇家海军",
+        "predicate": "使用",
+        "object": "IFF 2750"
+      }
+    ]
+  }
+}

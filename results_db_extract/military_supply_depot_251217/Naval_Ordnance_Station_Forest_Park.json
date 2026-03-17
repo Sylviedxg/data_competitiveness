@@ -1,0 +1,112 @@
+{
+  "dealStatus": 1,
+  "task_id": "6ec679c5-d30a-4f34-a9e3-bc9e9adfcebf",
+  "text_id": "Naval_Ordnance_Station_Forest_Park",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "海军军火制造厂福里斯特帕克基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "4351a01c9f534754d46b99d81134eee8",
+            "Name": "海军军火制造厂福里斯特帕克基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "美国伊利诺伊州的福里斯特帕克市",
+              "运营者": "美国海军",
+              "现状": "已关闭,现被改造成购物中心",
+              "建造年份": "1942年10月28日",
+              "所属国家": "美国",
+              "关闭时间": "1971年",
+              "转型用途": "购物中心",
+              "后续用途": "美国海军预备役训练中心",
+              "最终关闭时间": "2007年4月",
+              "数据来源": "military_supply_depot_251217/Naval_Ordnance_Station_Forest_Park"
+            }
+          }
+        ]
+      },
+      {
+        "name": "阿默托普公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "03e392b696a3fb578920b9990f8d5dae",
+            "Name": "阿默托普公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "鱼雷生产及相关研发",
+            "KeyProducts": "鱼雷",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "阿默托普公司",
+              "数据来源": "military_supply_depot_251217/Naval_Ordnance_Station_Forest_Park"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "6bd2777cdf273797cc92322661dcbad9",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Naval_Ordnance_Station_Forest_Park"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "海军军火制造厂福里斯特帕克基地",
+        "predicate": "隶属",
+        "object": "美国海军"
+      },
+      {
+        "subject": "海军军火制造厂福里斯特帕克基地",
+        "predicate": "制造",
+        "object": "鱼雷"
+      },
+      {
+        "subject": "阿默托普公司",
+        "predicate": "制造",
+        "object": "鱼雷"
+      },
+      {
+        "subject": "阿默托普公司",
+        "predicate": "隶属",
+        "object": "美国海军"
+      }
+    ]
+  }
+}

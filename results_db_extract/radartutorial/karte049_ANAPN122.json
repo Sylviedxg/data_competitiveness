@@ -1,0 +1,92 @@
+{
+  "dealStatus": 1,
+  "task_id": "cdd55cc0-0bcb-48d8-acc7-1e3bcc4c1d71",
+  "text_id": "karte049_ANAPN122",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANAPN122",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "e229a09eff7cbe9747a7f6b7d8fc0e9f",
+            "Name": "ANAPN122",
+            "Model": "",
+            "Alias": "",
+            "Category": "多普勒导航系统",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "该设备属于多普勒导航系统,用于为 ANASN31 惯性导航系统提供位置更新数据。其输出信号包括航向速度地面速度以及漂移角度等参数。",
+            "Country": "",
+            "Frequency": "Ku波段(IEEE命名)或J波段(NATO命名)",
+            "Range": "70,000 英尺(21.3 公里)",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "15 W",
+            "AveragePower": "15 W",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "l.print.png",
+            "ExtendInfo": {
+              "频率": "13.3 GHz(Ku波段)",
+              "探测范围": "70,000 英尺(21.3 公里)",
+              "英文名称": "ANAPN122",
+              "数据来源": "radartutorial/karte049_ANAPN122"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ANASN31",
+        "type": "导航系统",
+        "attributes": [
+          {
+            "ID": "f4d068cc19a8ed775fe543f93378343a",
+            "Name": "ANASN31",
+            "Model": "",
+            "Alias": "",
+            "Category": "惯性导航系统",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "AidType": "",
+            "Frequency": "",
+            "Channel": "",
+            "Range": "",
+            "Modulation": "",
+            "Azimuth": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "英文名称": "ANASN31",
+              "数据来源": "radartutorial/karte049_ANAPN122"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANAPN122",
+        "predicate": "使用",
+        "object": "ANASN31"
+      }
+    ]
+  }
+}

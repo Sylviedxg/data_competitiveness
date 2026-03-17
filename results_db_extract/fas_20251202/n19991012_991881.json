@@ -1,0 +1,185 @@
+{
+  "dealStatus": 1,
+  "task_id": "17f9479d-ca3a-4c0a-8e26-b504ff56a176",
+  "text_id": "n19991012_991881",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "T3AFirefly",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "b0edffb1c27d5cd2068a2fa47eea7abf",
+            "Name": "T3AFirefly",
+            "acquire_time": "1997年7月",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "美国",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "友方",
+            "update_time": "1999年10月13日",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "T3A",
+              "所属国家": "美国",
+              "所属军种": "空军",
+              "描述": "因多次发动机故障于1997年7月被暂停使用，至少需要两年时间才能重新投入使用",
+              "数据来源": "fas_20251202/n19991012_991881"
+            }
+          }
+        ]
+      },
+      {
+        "name": "空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "287cdf85517b9e069e9becceb980b7b0",
+            "Name": "空军",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/n19991012_991881"
+            }
+          }
+        ]
+      },
+      {
+        "name": "威廉韦尔瑟",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "bb77dd2fd3b8fd1ddf0e053e949a1cfa",
+            "Name": "威廉韦尔瑟",
+            "FullName": "威廉韦尔瑟",
+            "Gender": "男",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "德克萨斯州兰多夫空军基地航空教育与训练司令部作战主任",
+            "Organization": "德克萨斯州兰多夫空军基地航空教育与训练司令部",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/n19991012_991881"
+            }
+          }
+        ]
+      },
+      {
+        "name": "兰多夫空军基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "b247b9ed8315be6451259e6b79f8c51b",
+            "Name": "兰多夫空军基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "德克萨斯州",
+              "国家名称": "美国",
+              "国家代码": "US",
+              "数据来源": "fas_20251202/n19991012_991881"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国空军学院",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "74b47d954db456e7cb21d9a08c18bc0b",
+            "Name": "美国空军学院",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "科罗拉多州科罗拉多斯普林斯",
+              "国家名称": "美国",
+              "国家代码": "US",
+              "数据来源": "fas_20251202/n19991012_991881"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "空军",
+        "predicate": "使用",
+        "object": "T3AFirefly"
+      },
+      {
+        "subject": "空军",
+        "predicate": "驻扎",
+        "object": "兰多夫空军基地"
+      },
+      {
+        "subject": "空军",
+        "predicate": "位于",
+        "object": "美国"
+      },
+      {
+        "subject": "威廉韦尔瑟",
+        "predicate": "隶属",
+        "object": "兰多夫空军基地"
+      },
+      {
+        "subject": "美国空军学院",
+        "predicate": "位于",
+        "object": "科罗拉多州科罗拉多斯普林斯"
+      }
+    ]
+  }
+}

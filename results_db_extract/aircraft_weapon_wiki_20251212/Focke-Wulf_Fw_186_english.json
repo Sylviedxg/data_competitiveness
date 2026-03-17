@@ -1,0 +1,94 @@
+{
+  "dealStatus": 1,
+  "task_id": "bea332af-df17-4b60-a7f4-ae28f7a5bb93",
+  "text_id": "Focke-Wulf_Fw_186_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Fw 186",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "6724fb4cd000f21acc01a77169e27ff1",
+            "Name": "Fw 186",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "福克-沃尔夫",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "自转旋翼机(Autogyro)",
+              "国家起源": "德国",
+              "制造数量": "仅制造了一架原型机",
+              "研制年份": "1937 年",
+              "用途": "执行联络和侦察任务",
+              "能力": "短距起降(STOL Short Takeoff and Landing)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Focke-Wulf_Fw_186_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "福克-沃尔夫",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "75793d01f9fec918f226efb9a359640c",
+            "Name": "福克-沃尔夫",
+            "Country": "德国",
+            "FoundedYear": "",
+            "BusinessScope": "研制自转旋翼机",
+            "KeyProducts": "Fw 186",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Focke-Wulf_Fw_186_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Fieseler Fi 156 Storch",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "206c28f590520b54a4313a6eb119ac63",
+            "Name": "Fieseler Fi 156 Storch",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "飞机",
+              "国家起源": "德国",
+              "用途": "替代 Fw 186",
+              "数据来源": "aircraft_weapon_wiki_20251212/Focke-Wulf_Fw_186_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Fw 186",
+        "predicate": "制造",
+        "object": "福克-沃尔夫"
+      },
+      {
+        "subject": "Fw 186",
+        "predicate": "替代",
+        "object": "Fieseler Fi 156 Storch"
+      }
+    ]
+  }
+}

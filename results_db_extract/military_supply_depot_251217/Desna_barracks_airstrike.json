@@ -1,0 +1,128 @@
+{
+  "dealStatus": 1,
+  "task_id": "540ef4c5-2a9b-48a1-9c07-c373b6919d33",
+  "text_id": "Desna_barracks_airstrike",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "杰斯纳村",
+        "type": "港口",
+        "attributes": [
+          {
+            "ID": "b21e991d5cd4c6a6482e1449a6904955",
+            "Name": "杰斯纳村",
+            "e_name": "",
+            "c_name": "",
+            "alt_name": "",
+            "country_code": "",
+            "country_name": "",
+            "continent_e_name": "",
+            "continent_c_name": "",
+            "locode": "",
+            "longitude": "",
+            "latitude": "",
+            "port_type": "",
+            "port_type_name": "",
+            "port_type_c_name": "",
+            "related_anch_id": "",
+            "related_anch_name": "",
+            "related_anch_c_name": "",
+            "area_code_name": "",
+            "area_name": "",
+            "area_c_name": "",
+            "anchorages": "",
+            "ports": "",
+            "terminals_cnt": "",
+            "berths_cnt": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "乌克兰切尔尼戈夫州的杰斯纳村",
+              "数据来源": "military_supply_depot_251217/Desna_barracks_airstrike"
+            }
+          }
+        ]
+      },
+      {
+        "name": "乌克兰地面部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "f1912d0e7882f52efa61b40b663383f1",
+            "Name": "乌克兰地面部队",
+            "ServiceBranch": "地面部队",
+            "Country": "乌克兰",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Desna_barracks_airstrike"
+            }
+          }
+        ]
+      },
+      {
+        "name": "俄罗斯空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "c047f63cf6be3614a27d6ce48ba21ca3",
+            "Name": "俄罗斯空军",
+            "ServiceBranch": "空军",
+            "Country": "俄罗斯",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Desna_barracks_airstrike"
+            }
+          }
+        ]
+      },
+      {
+        "name": "乌克兰总统弗拉基米尔泽连斯基",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "51922f02b34351e88fde4ca103326253",
+            "Name": "乌克兰总统弗拉基米尔泽连斯基",
+            "FullName": "弗拉基米尔泽连斯基",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "乌克兰",
+            "BirthPlace": "",
+            "CurrentPosition": "乌克兰总统",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Desna_barracks_airstrike"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "俄罗斯空军",
+        "predicate": "打击",
+        "object": "乌克兰地面部队"
+      },
+      {
+        "subject": "乌克兰地面部队",
+        "predicate": "位于",
+        "object": "杰斯纳村"
+      },
+      {
+        "subject": "乌克兰总统弗拉基米尔泽连斯基",
+        "predicate": "报告",
+        "object": "乌克兰记忆之书组织"
+      }
+    ]
+  }
+}

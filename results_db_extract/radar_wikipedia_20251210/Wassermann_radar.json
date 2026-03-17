@@ -1,0 +1,150 @@
+{
+  "dealStatus": 1,
+  "task_id": "57ba4be8-6a7f-4b74-8bb4-d24f0b166036",
+  "text_id": "Wassermann_radar",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Wassermann雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "007e108726ad91bcbe0fa72d908086ca",
+            "Name": "Wassermann雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "频率": "120150 MHz",
+              "探测范围": "300 公里(190 英里)",
+              "方位角覆盖范围": "360 度",
+              "精度": "最小可达 1,000 英尺(300 米)",
+              "功率": "100 千瓦",
+              "天线结构": "Wassermann L型: 由四个Freya天线组成,安装在高达40米的旋转式钢制天线塔上。 Wassermann S型: 由八个Freya天线组成,安装在两根各高60米的管状天线塔上。",
+              "抗干扰能力": "由于雷达工作在三个不同的频率范围内(1.925 MHz1.219 MHz2.440 MHz),具有较好的抗干扰性能。",
+              "目标识别能力": "可同时识别友军和敌军目标;可与FuG 25a Erstling侦察设备配合使用,提高目标定位的准确性。",
+              "应用场景": "该雷达主要用于远程目标探测,在第二次世界大战期间被广泛应用于德国沿海地区的防空系统",
+              "数据来源": "radar_wikipedia_20251210/Wassermann_radar"
+            }
+          }
+        ]
+      },
+      {
+        "name": "FuMG 80 Freya雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "26f4b89199957cfa1b77300c2c7b131b",
+            "Name": "FuMG 80 Freya雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "应用场景": "Wassermann雷达基于该雷达的技术进行改进",
+              "数据来源": "radar_wikipedia_20251210/Wassermann_radar"
+            }
+          }
+        ]
+      },
+      {
+        "name": "FuG 25a Erstling",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "05a76c0a2c117743cdc06bd4dd58b3e1",
+            "Name": "FuG 25a Erstling",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "应用场景": "可与Wassermann雷达配合使用,提高目标定位的准确性",
+              "数据来源": "radar_wikipedia_20251210/Wassermann_radar"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "7402d0dd0bc4a8d74f89d4aa58c39e9b",
+            "Name": "",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "应用场景": "该雷达在第二次世界大战期间被广泛应用于德国沿海地区的防空系统",
+              "数据来源": "radar_wikipedia_20251210/Wassermann_radar"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Wassermann雷达",
+        "predicate": "基于",
+        "object": "FuMG 80 Freya雷达"
+      },
+      {
+        "subject": "Wassermann雷达",
+        "predicate": "协同",
+        "object": "FuG 25a Erstling"
+      },
+      {
+        "subject": "Wassermann雷达",
+        "predicate": "驻扎",
+        "object": "德国"
+      }
+    ]
+  },
+  "error_msg": ""
+}

@@ -1,0 +1,119 @@
+{
+  "dealStatus": 1,
+  "task_id": "7a3f7a74-ee26-4a56-af06-c21884a4b0ab",
+  "text_id": "Chilean_destroyer_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Teniente Serrano",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "415f229a78ee1d2fd1b05da7b7557bd9",
+            "Name": "Teniente Serrano",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "64.9米(212英尺11英寸)",
+            "width": "6.55米(21英尺6英寸)",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "1896年",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "建造成本": "55,400英镑",
+              "建造商": "Laird Brothers公司",
+              "建造地点": "英格兰伯肯黑德",
+              "舰级": "奥雷拉级(Capitn Orella class)驱逐舰",
+              "排水量": "311吨",
+              "吃水深度": "1.79米(5英尺10英寸)",
+              "动力系统": "配备6,250马力的蒸汽机(VTE),使用4台诺曼底型锅炉",
+              "航速": "最高30节(56公里/小时;35英里/小时)",
+              "船员编制": "65人",
+              "武器装备": "4门76毫米(3.0英寸)阿姆斯特朗式火炮,5门57毫米(2.2英寸)霍奇基斯式火炮,2具450毫米(18英寸)鱼雷发射管",
+              "所属国家": "智利",
+              "所属部队": "智利海军(Chilean Navy)",
+              "服役时间": "1896年",
+              "舰艇类型": "鱼雷驱逐舰",
+              "设计特点": "钢制船体结构,龟背式船首设计,四根烟囱",
+              "建造背景": "拉丁美洲最先进的同类舰艇,设计理念与当时的英国驱逐舰高度相似",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Chilean_destroyer_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Laird Brothers公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "4368b7ad8cb159ce18bb37f567856d12",
+            "Name": "Laird Brothers公司",
+            "Country": "英格兰",
+            "FoundedYear": "",
+            "BusinessScope": "舰船建造",
+            "KeyProducts": "奥雷拉级驱逐舰",
+            "MajorCustomers": "智利海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Chilean_destroyer_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "智利海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "13bde3ae6e1b80eeffd4269491faf850",
+            "Name": "智利海军",
+            "ServiceBranch": "海军",
+            "Country": "智利",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Chilean_destroyer_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Teniente Serrano",
+        "predicate": "制造",
+        "object": "Laird Brothers公司"
+      },
+      {
+        "subject": "Teniente Serrano",
+        "predicate": "隶属",
+        "object": "智利海军"
+      },
+      {
+        "subject": "Laird Brothers公司",
+        "predicate": "制造",
+        "object": "Teniente Serrano"
+      }
+    ]
+  }
+}

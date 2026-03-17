@@ -1,0 +1,135 @@
+{
+  "dealStatus": 1,
+  "task_id": "117864ce-779b-43fc-95a3-84b1a1e439ad",
+  "text_id": "karte013_Pilot",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "雷达设备",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "0952034eb8672dfe963ae13568b01ecb",
+            "Name": "雷达设备",
+            "Model": "",
+            "Alias": "",
+            "Category": "LPI(低截获概率)雷达",
+            "Role": "",
+            "Manufacturer": "飞利浦研究实验室(Philips Research Laboratory)",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "1瓦(W)",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "s.svg",
+            "ExtendInfo": {
+              "语言支持": "德语(Deutsch), 英语(English), 西班牙语(Espaol), 法语(Franais), 意大利语(Italiano), 荷兰语, 波兰语(Polska), 葡萄牙语(Portugus), 罗马尼亚语(Romn), 土耳其语(Trke)",
+              "频率": "X波段",
+              "探测距离": "24海里(约45公里)",
+              "天线旋转速度": "每分钟2428转",
+              "调制方式": "FMCW(频移键控)",
+              "升级单位": "Hollandse Signaal Apparaten B.V.公司",
+              "被收购公司": "Thomson CSF(现Thales集团)",
+              "开发年份": "1988年",
+              "数据来源": "radartutorial/karte013_Pilot"
+            }
+          }
+        ]
+      },
+      {
+        "name": "飞利浦研究实验室",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "afebc6db2ccff8487d3e3aaafd3098ee",
+            "Name": "飞利浦研究实验室",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "雷达系统研发",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "飞利浦研究实验室",
+              "英文名称": "Philips Research Laboratory",
+              "数据来源": "radartutorial/karte013_Pilot"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Hollandse Signaal Apparaten B.V.",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "306fe8c313163c7bbd3fb6c9084e5d93",
+            "Name": "Hollandse Signaal Apparaten B.V.",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "Hollandse Signaal Apparaten B.V.",
+              "被收购公司": "Thomson CSF(现Thales集团)",
+              "数据来源": "radartutorial/karte013_Pilot"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Thomson CSF",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "131196081f8e9d82f487b5c09ec6a0ac",
+            "Name": "Thomson CSF",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "Thomson CSF",
+              "现名称": "Thales集团",
+              "数据来源": "radartutorial/karte013_Pilot"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "雷达设备",
+        "predicate": "制造",
+        "object": "飞利浦研究实验室"
+      },
+      {
+        "subject": "雷达设备",
+        "predicate": "升级",
+        "object": "Hollandse Signaal Apparaten B.V."
+      },
+      {
+        "subject": "Hollandse Signaal Apparaten B.V.",
+        "predicate": "被收购",
+        "object": "Thomson CSF"
+      }
+    ]
+  }
+}

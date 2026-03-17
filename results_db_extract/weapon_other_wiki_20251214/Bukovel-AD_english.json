@@ -1,0 +1,135 @@
+{
+  "dealStatus": 1,
+  "task_id": "e27c87f3-949a-401d-bbe2-23b48d487ef0",
+  "text_id": "Bukovel-AD_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Bukovel-AD",
+        "type": "电子战系统",
+        "attributes": [
+          {
+            "ID": "84d683744085dd7d27d7e847a4ae1449",
+            "Name": "Bukovel-AD",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Bandwidth": "",
+            "Sensitivity": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "产地": "乌克兰",
+              "服役时间": "2016年至今",
+              "使用国家": "乌克兰,摩洛哥",
+              "应用场景": "俄乌战争等军事冲突",
+              "有效打击范围": "1620公里(干扰信号);70100公里(探测范围)",
+              "最大打击距离": "200公里",
+              "系统功能": "能够在100公里的范围内探测到无人机(UAV),并在20公里的范围内干扰无人机与其操控者之间的数据传输;可阻断GPS,GLONASS,Galileo及北斗等卫星导航系统。该系统可安装在多种车辆上,也可通过三脚架进行固定;部署仅需两分钟。",
+              "实战记录": "乌克兰武装部队在顿巴斯战争中使用了Bukovel-AD,成功击落了俄罗斯制造的Orlan-10无人机。",
+              "目前部署情况": "乌克兰武装部队拥有数十套该系统;摩洛哥皇家陆军也装备了该系统。",
+              "数据来源": "weapon_other_wiki_20251214/Bukovel-AD_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "乌克兰武装部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "43dcc659a00436913e30db6902c823a5",
+            "Name": "乌克兰武装部队",
+            "ServiceBranch": "武装部队",
+            "Country": "乌克兰",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Bukovel-AD_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "摩洛哥皇家陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "904d0de5e7f8348b8155b903d3038b6d",
+            "Name": "摩洛哥皇家陆军",
+            "ServiceBranch": "陆军",
+            "Country": "摩洛哥",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Bukovel-AD_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Orlan-10",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "50be956067f07ce7c78e7465b390d1ad",
+            "Name": "Orlan-10",
+            "c_name": "",
+            "e_name": "",
+            "category": "无人机",
+            "origin_country": "俄罗斯",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Bukovel-AD_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Bukovel-AD",
+        "predicate": "部署",
+        "object": "乌克兰武装部队"
+      },
+      {
+        "subject": "Bukovel-AD",
+        "predicate": "部署",
+        "object": "摩洛哥皇家陆军"
+      },
+      {
+        "subject": "乌克兰武装部队",
+        "predicate": "使用",
+        "object": "Bukovel-AD"
+      },
+      {
+        "subject": "摩洛哥皇家陆军",
+        "predicate": "使用",
+        "object": "Bukovel-AD"
+      },
+      {
+        "subject": "乌克兰武装部队",
+        "predicate": "击落",
+        "object": "Orlan-10"
+      }
+    ]
+  },
+  "error_msg": ""
+}

@@ -1,0 +1,106 @@
+{
+  "dealStatus": 1,
+  "task_id": "32d39450-2dd9-4c35-98d6-1a9a955f4326",
+  "text_id": "FPS7_Radar",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANFPS7雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "436a4b3d5b5ba86c10c2b44a178e7243",
+            "Name": "ANFPS7雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "通用电气(General Electric)",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "1250至1350 MHz的L波段",
+            "Range": "270英里(约434公里)",
+            "Altitude": "10万英尺(约30,480米)",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "原产国": "美国",
+              "类型": "远程搜索雷达",
+              "其他名称": "ANECP91, ANFPS107(V1/V2版本)",
+              "技术特点": "美国空军防空司令部所使用的一种远程搜索雷达。20世纪50年代中期,通用电气(General Electric)研发了这款雷达:其搜索高度可达10万英尺(约30,480米),探测范围为270英里(约434公里)。该雷达的重要之处在于它是美国首款投入生产的堆叠波束(stacked-beam)雷达。其天线由多个垂直排列的馈电喇叭(feed horns)组成,能够产生多束水平波束;通过对比这些波束的回波信号,无需额外的高度测量设备即可确定目标的高度。",
+              "后续改进": "ANECP91版本:对雷达的电子对抗(ECM)能力进行了升级。 ANFPS107版本:同样工作在L波段,由西屋公司制造。",
+              "命名规则": "根据联合电子型号命名系统(Joint Electronics Type Designation System, JETDS),ANFPS7代表陆军/海军开发的第七代固定地面搜索雷达。该系统目前也被用于所有国防部(Department of Defense)的电子设备的命名",
+              "数据来源": "radar_wikipedia_20251210/FPS7_Radar"
+            }
+          }
+        ]
+      },
+      {
+        "name": "通用电气",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "40fd782459b46e095e105a7699caa028",
+            "Name": "通用电气",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "研发雷达设备",
+            "KeyProducts": "ANFPS7雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "通用电气",
+              "数据来源": "radar_wikipedia_20251210/FPS7_Radar"
+            }
+          }
+        ]
+      },
+      {
+        "name": "西屋公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "36e83e029db42eddf2a90c7b87f155b0",
+            "Name": "西屋公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "ANFPS107雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "西屋公司",
+              "数据来源": "radar_wikipedia_20251210/FPS7_Radar"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANFPS7雷达",
+        "predicate": "制造",
+        "object": "通用电气"
+      },
+      {
+        "subject": "ANFPS107雷达",
+        "predicate": "制造",
+        "object": "西屋公司"
+      }
+    ]
+  },
+  "error_msg": ""
+}

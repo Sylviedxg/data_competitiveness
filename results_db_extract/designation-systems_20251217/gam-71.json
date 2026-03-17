@@ -1,0 +1,169 @@
+{
+  "dealStatus": 1,
+  "task_id": "c866f769-200a-4a80-a199-d9a187e70ed8",
+  "text_id": "gam-71",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "GAM71",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "ffff49ba578628d63f1255d7e928bae0",
+            "Name": "GAM71",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "康维尔公司",
+            "length": "4.0米(13英尺)",
+            "weight": "700公斤(1550磅)",
+            "image_url": "[xgam71.jpg](xgam71.jpg) [xgam711.jpg]",
+            "ExtendInfo": {
+              "飞行速度": "0.55马赫",
+              "最大升限": "12200米(40000英尺)",
+              "射程": "370公里(230英里)",
+              "动力系统": "Aerojet XLR85AJ1液体燃料火箭发动机(推力:220400牛顿/5090磅力)",
+              "备注": "目前尚未有关于XGAM71导弹实际飞行测试的记录;Buck Duck项目于1956年1月被正式终止。由于当时B-36轰炸机已接近退役阶段,该项目在整个研发过程中始终处于较低优先级。后来,这一小型诱饵导弹的概念最终通过B-52轰炸机上的GAM72ADM20导弹得以实现。",
+              "更新日期": "2007年7月4日",
+              "数据来源": "designation-systems_20251217/gam-71"
+            }
+          }
+        ]
+      },
+      {
+        "name": "B-36 Peacemaker",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "aeb7f677d197e78608d5c9bdefcc7335",
+            "Name": "B-36 Peacemaker",
+            "acquire_time": "20世纪50年代初",
+            "src_code": "美国空军官方资料",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "B-36",
+            "category_code": "",
+            "category_name": "和平使者",
+            "country_code": "美国",
+            "country_name": "美国",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "是",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/gam-71"
+            }
+          }
+        ]
+      },
+      {
+        "name": "B-52",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "3108898437e7896c672640d36f559f59",
+            "Name": "B-52",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "B-52",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "美国",
+            "country_name": "美国",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "是",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/gam-71"
+            }
+          }
+        ]
+      },
+      {
+        "name": "康维尔公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "26a64057f08373dd725ed20204792d18",
+            "Name": "康维尔公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "导弹研发与制造",
+            "KeyProducts": "GAM71诱饵导弹",
+            "MajorCustomers": "美国空军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/gam-71"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "6d1cf7963f4afe978913aefad36ac10e",
+            "Name": "美国空军",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/gam-71"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "GAM71",
+        "predicate": "制造",
+        "object": "康维尔公司"
+      },
+      {
+        "subject": "GAM71",
+        "predicate": "使用",
+        "object": "B-36 Peacemaker"
+      },
+      {
+        "subject": "GAM71",
+        "predicate": "被批准",
+        "object": "美国空军"
+      },
+      {
+        "subject": "B-36 Peacemaker",
+        "predicate": "使用",
+        "object": "GAM71"
+      },
+      {
+        "subject": "GAM71",
+        "predicate": "被终止",
+        "object": "Buck Duck项目"
+      },
+      {
+        "subject": "GAM71",
+        "predicate": "替代",
+        "object": "GAM72ADM20"
+      },
+      {
+        "subject": "GAM72ADM20",
+        "predicate": "使用",
+        "object": "B-52"
+      }
+    ]
+  }
+}

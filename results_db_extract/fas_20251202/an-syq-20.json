@@ -1,0 +1,177 @@
+{
+  "dealStatus": 1,
+  "task_id": "cb55c9f3-5c29-44ee-9abb-aafb7ee6ce8f",
+  "text_id": "an-syq-20",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANSYQ20先进战斗指挥系统(ACDS)",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "e5d26bb5962450637ca8e80363c3a394",
+            "Name": "ANSYQ20先进战斗指挥系统(ACDS)",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Hughes Aircraft Company",
+            "length": "",
+            "weight": "",
+            "image_url": "ACDSlogo.gif",
+            "ExtendInfo": {
+              "备注": "适用于非宙斯盾系统的作战舰艇，如航空母舰和部分两栖战舰",
+              "数据来源": "fas_20251202/an-syq-20"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DWIGHT D. EISENHOWER号航空母舰(CVN-69)",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "88d243d42fc61638e8ef88dc9f4a3b98",
+            "Name": "DWIGHT D. EISENHOWER号航空母舰(CVN-69)",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "US",
+            "country_name": "美国",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "航空母舰",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/an-syq-20"
+            }
+          }
+        ]
+      },
+      {
+        "name": "康斯特ellation号航空母舰(CV-64)",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "cdccd4314eb57689b70c86afe41facf4",
+            "Name": "康斯特ellation号航空母舰(CV-64)",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "US",
+            "country_name": "美国",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "航空母舰",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/an-syq-20"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Hughes Aircraft Company",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "ea9cf44ba9d15b62eb1be5654ce22ee7",
+            "Name": "Hughes Aircraft Company",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "国防系统研发与制造",
+            "KeyProducts": "ANSYQ20先进战斗指挥系统(ACDS)",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/an-syq-20"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Naval and Maritime Systems公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "cddeae9ffefbdaa8dea8747e9d88a830",
+            "Name": "Naval and Maritime Systems公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "海军和海事系统研发与制造",
+            "KeyProducts": "Hughes Aircraft Company",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/an-syq-20"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANSYQ20先进战斗指挥系统(ACDS)",
+        "predicate": "驻扎",
+        "object": "DWIGHT D. EISENHOWER号航空母舰(CVN-69)"
+      },
+      {
+        "subject": "ANSYQ20先进战斗指挥系统(ACDS)",
+        "predicate": "驻扎",
+        "object": "康斯特ellation号航空母舰(CV-64)"
+      },
+      {
+        "subject": "Hughes Aircraft Company",
+        "predicate": "制造",
+        "object": "ANSYQ20先进战斗指挥系统(ACDS)"
+      },
+      {
+        "subject": "Naval and Maritime Systems公司",
+        "predicate": "拥有",
+        "object": "Hughes Aircraft Company"
+      },
+      {
+        "subject": "ANSYQ20先进战斗指挥系统(ACDS)",
+        "predicate": "位于",
+        "object": "圣地亚哥"
+      }
+    ]
+  }
+}

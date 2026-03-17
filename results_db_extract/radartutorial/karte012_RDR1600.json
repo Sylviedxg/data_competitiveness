@@ -1,0 +1,137 @@
+{
+  "dealStatus": 1,
+  "task_id": "d7b09a3c-5a92-4b7f-bb81-8ce7c1a8efe8",
+  "text_id": "karte012_RDR1600",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "RDR1600",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "2d737feef8a2d6847d40e70d9199347a",
+            "Name": "RDR1600",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "X波段(IEEE命名方式)和I波段(NATO命名方式)",
+            "Range": "240海里(约445公里)",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "10 kW",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "logostelephonics.png",
+            "ExtendInfo": {
+              "频率": "9375 MHz(X波段)",
+              "脉冲重复频率(PRF)": "200 Hz 或 1500 Hz",
+              "脉冲宽度": "2.35 ms 或 0.2 ms",
+              "探测范围": "240海里(约445公里)",
+              "支持模式": "SAR(合成孔径雷达)功能以及避雷功能",
+              "描述": "该系统能够以全彩图像形式显示天气信息;飞行员可手动调节天线倾斜角度及扫描角度;系统还具备自动俯仰/滚转校正功能,并支持多种操作模式,包括天气监测SAR成像目标探测及地面测绘等",
+              "数据来源": "radartutorial/karte012_RDR1600"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AgustaWestland EH101 Merlin",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "6ff7fe8d731b7d250bf9fea76ea3b519",
+            "Name": "AgustaWestland EH101 Merlin",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "该雷达系统被选用于丹麦皇家空军的AgustaWestland EH101 Merlin直升机",
+              "数据来源": "radartutorial/karte012_RDR1600"
+            }
+          }
+        ]
+      },
+      {
+        "name": "丹麦皇家空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "55db0c53e61a7ea43470b82bcfecf8bf",
+            "Name": "丹麦皇家空军",
+            "ServiceBranch": "空军",
+            "Country": "丹麦",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte012_RDR1600"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "5c1feb6bfc6abab26f88922dbf963d11",
+            "Name": "Christian Wolff",
+            "FullName": "Christian Wolff",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "YouTube频道": "Christian Wolff",
+              "数据来源": "radartutorial/karte012_RDR1600"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "RDR1600",
+        "predicate": "使用",
+        "object": "AgustaWestland EH101 Merlin"
+      },
+      {
+        "subject": "AgustaWestland EH101 Merlin",
+        "predicate": "隶属",
+        "object": "丹麦皇家空军"
+      }
+    ]
+  }
+}

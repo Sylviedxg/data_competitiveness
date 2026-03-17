@@ -1,0 +1,84 @@
+{
+  "dealStatus": 1,
+  "task_id": "2e25f0cf-4d60-484b-a493-8bd6215edb6b",
+  "text_id": "未识别型号_139",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "SRT-2",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "64ce2a1c7ef2e3dc991ddd19938af2e3",
+            "Name": "SRT-2",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "370.4 公里",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "0.05~3.2 千瓦",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功用": "二次雷达",
+              "体制": "单脉冲",
+              "研制单位": "西德德律风根公司",
+              "工作波段": "标准波段",
+              "探测高度": "38100 米",
+              "重复频率": "250~450 赫",
+              "天线型式": "单脉冲(对数周期多振子天线)",
+              "天线尺寸": "5.4×9米",
+              "波束宽度": "水平4°或2.5°",
+              "抗干扰措施": "三脉冲旁瓣抑制",
+              "数据来源": "世界地面雷达手册/wsb_139"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Telefunken 公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "5a2272d76d63a87901014bcea20afd62",
+            "Name": "Telefunken 公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Telefunken 公司",
+              "数据来源": "世界地面雷达手册/wsb_139"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "SRT-2",
+        "predicate": "制造",
+        "object": "Telefunken 公司"
+      }
+    ]
+  }
+}

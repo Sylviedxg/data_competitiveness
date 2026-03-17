@@ -1,0 +1,138 @@
+{
+  "dealStatus": 1,
+  "task_id": "eacd44e4-0e07-434d-8f64-0f1a95f990a2",
+  "text_id": "AN_SQQ-89_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AN/SQQ-89V15",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "f30ae27573453d28ac63bd383f1fe1f8",
+            "Name": "AN/SQQ-89V15",
+            "c_name": "",
+            "e_name": "",
+            "category": "舰载反潜作战系统",
+            "origin_country": "",
+            "manufacturer": "洛克希德马丁公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "AN/SQQ-89V15",
+              "国家": "美国",
+              "应用舰艇": "_Ticonderoga_ 级巡洋舰和 _Arleigh Burke_ 级驱逐舰",
+              "数据来源": "weapon_other_wiki_20251214/AN_SQQ-89_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AEGIS 战斗系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "5ef68eaf6c84534897e97be4cf33d309",
+            "Name": "AEGIS 战斗系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "战斗系统",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "AEGIS",
+              "国家": "美国",
+              "数据来源": "weapon_other_wiki_20251214/AN_SQQ-89_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "USS _Momsen_",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "d30bfde22c86833d3f823a7bb8e3663a",
+            "Name": "USS _Momsen_",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "USS _Momsen_",
+              "搭载系统": "AN/SQQ-89V15",
+              "数据来源": "weapon_other_wiki_20251214/AN_SQQ-89_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "洛克希德马丁公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e0acc66529a4bc32fc1142372a476461",
+            "Name": "洛克希德马丁公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "开发舰载反潜作战系统",
+            "KeyProducts": "",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "洛克希德马丁公司",
+              "数据来源": "weapon_other_wiki_20251214/AN_SQQ-89_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "USS _Momsen_",
+        "predicate": "搭载",
+        "object": "AN/SQQ-89V15"
+      },
+      {
+        "subject": "AN/SQQ-89V15",
+        "predicate": "制造",
+        "object": "洛克希德马丁公司"
+      },
+      {
+        "subject": "AN/SQQ-89V15",
+        "predicate": "集成",
+        "object": "AEGIS 战斗系统"
+      }
+    ]
+  },
+  "error_msg": ""
+}

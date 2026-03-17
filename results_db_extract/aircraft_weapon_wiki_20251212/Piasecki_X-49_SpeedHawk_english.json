@@ -1,0 +1,156 @@
+{
+  "dealStatus": 1,
+  "task_id": "01d1e3ec-d59b-4cd4-bb9f-be418db2a709",
+  "text_id": "Piasecki_X-49_SpeedHawk_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "X49A SpeedHawk",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "e7095f433d1381d057a964768e134f5d",
+            "Name": "X49A SpeedHawk",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "实验性高速复合直升机(采用矢量推力技术)",
+              "制造商": "Piasecki Aircraft",
+              "最大速度": "190节(约370公里/小时)",
+              "巡航速度": "130节(约210公里/小时)",
+              "首飞时间": "2007年6月29日",
+              "研发基础": "基于Sikorsky SH60 Seahawk直升机设计",
+              "主要用户": "美国陆军",
+              "生产数量": "仅制造了一架原型机",
+              "外观特征": "配备前掠式机翼扩展型驾驶舱等减阻设计",
+              "系统配置": "引入了电传操纵飞行控制系统",
+              "数据来源": "aircraft_weapon_wiki_20251212/Piasecki_X-49_SpeedHawk_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Piasecki Aircraft",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "dba039dc7850b053cb1562fd5abd61e9",
+            "Name": "Piasecki Aircraft",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "直升机研发与制造",
+            "KeyProducts": "X49A SpeedHawk",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Piasecki Aircraft",
+              "数据来源": "aircraft_weapon_wiki_20251212/Piasecki_X-49_SpeedHawk_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "e1d13cad49b8824f56b58b48355f5b9d",
+            "Name": "美国陆军",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Piasecki_X-49_SpeedHawk_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "1b42ba4a18bf879189f18dfaae9aa5b8",
+            "Name": "美国",
+            "Code": "US",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Piasecki_X-49_SpeedHawk_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Sikorsky SH60 Seahawk",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "053bd14184a38b0b5324ca59aab55e42",
+            "Name": "Sikorsky SH60 Seahawk",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "直升机",
+              "数据来源": "aircraft_weapon_wiki_20251212/Piasecki_X-49_SpeedHawk_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "X49A SpeedHawk",
+        "predicate": "制造",
+        "object": "Piasecki Aircraft"
+      },
+      {
+        "subject": "X49A SpeedHawk",
+        "predicate": "研发基础",
+        "object": "Sikorsky SH60 Seahawk"
+      },
+      {
+        "subject": "X49A SpeedHawk",
+        "predicate": "驻扎",
+        "object": "美国陆军"
+      },
+      {
+        "subject": "美国陆军",
+        "predicate": "隶属",
+        "object": "美国"
+      }
+    ]
+  }
+}

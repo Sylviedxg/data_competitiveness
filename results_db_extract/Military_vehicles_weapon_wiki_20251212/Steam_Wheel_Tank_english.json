@@ -1,0 +1,133 @@
+{
+  "dealStatus": 1,
+  "task_id": "55c15ed1-5bc8-4120-9802-84b4d2a219ac",
+  "text_id": "Steam_Wheel_Tank_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "蒸汽轮式坦克",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "e8d2de92ec68c0c1099f85612b067117",
+            "Name": "蒸汽轮式坦克",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "22英尺3英寸(6.78米)",
+            "weight": "17吨",
+            "image_url": "",
+            "ExtendInfo": {
+              "宽度": "10英尺1英寸(3.07米)",
+              "高度": "9英尺10英寸(3.00米)",
+              "乘员人数": "6人",
+              "装甲厚度": "0.2300.63英寸(5.816.0毫米)",
+              "主要武器": "2门6磅炮(57毫米口径), 2挺机枪",
+              "动力系统": "配备2台蒸汽发动机(由Holt Manufacturing Company制造,该公司后隶属于Caterpillar Inc.)",
+              "开发时间": "1916年末至1917年初",
+              "制造完成时间": "1918年2月",
+              "测试时间": "1918年3月至5月",
+              "测试地点": "阿伯丁试验场",
+              "结构特点": "采用后轮驱动设计,大型驱动轮位于车辆后部,行驶方式类似于传统的农用拖拉机,前部的两个驱动轮直径为8英尺(2.4米),轮胎宽度为3英尺(0.91米);用于转向的辅助轮直径为4英尺(1.2米),后轮由压铸钢板制成,材质与当时Holt公司生产的农用机械相同,辅助轮上安装了一块小钢板,每侧后轮均由一台功率为75马力的双缸蒸汽发动机驱动(输出功率约56千瓦),同时配备燃油锅炉作为能源来源",
+              "装甲配置": "装甲厚度介于6至15毫米之间",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Steam_Wheel_Tank_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Holt Manufacturing Company",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "1205f3a84bb7546fd97eec38c74b07e2",
+            "Name": "Holt Manufacturing Company",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "制造蒸汽发动机及农用机械",
+            "KeyProducts": "蒸汽发动机,农用机械",
+            "MajorCustomers": "美国军方",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Steam_Wheel_Tank_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Caterpillar Inc.",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "daf23efb647d81775e4f4f12b9cafecb",
+            "Name": "Caterpillar Inc.",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "制造工程机械及动力系统",
+            "KeyProducts": "蒸汽发动机,工程机械",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Steam_Wheel_Tank_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "阿伯丁试验场",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "3285f7ed38bcc9dc9588b13c6fd58f9b",
+            "Name": "阿伯丁试验场",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "军事装备测试",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "美国",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Steam_Wheel_Tank_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "蒸汽轮式坦克",
+        "predicate": "制造",
+        "object": "Holt Manufacturing Company"
+      },
+      {
+        "subject": "Holt Manufacturing Company",
+        "predicate": "隶属",
+        "object": "Caterpillar Inc."
+      },
+      {
+        "subject": "蒸汽轮式坦克",
+        "predicate": "测试",
+        "object": "阿伯丁试验场"
+      }
+    ]
+  }
+}

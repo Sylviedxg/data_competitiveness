@@ -1,0 +1,158 @@
+{
+  "dealStatus": 1,
+  "task_id": "93ee6485-9cf5-45b8-87d5-0963d90477b3",
+  "text_id": "Vileyka_VLF_transmitter",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "43号通信中心",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "4ef4ccbb5475f5f6ff7a0047d2b27e5d",
+            "Name": "43号通信中心",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "白俄罗斯维列伊卡",
+              "所属单位": "俄罗斯海军",
+              "功能用途": "在甚低频范围内传输指令给潜艇,并在特定时间发送时间信号",
+              "数据来源": "military_supply_depot_251217/Vileyka_VLF_transmitter"
+            }
+          }
+        ]
+      },
+      {
+        "name": "俄罗斯无线电发射机",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "7266aabb4bc7c74226518f1d5ae5aefd",
+            "Name": "俄罗斯无线电发射机",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "甚低频(VLF)通信发射机",
+              "位置": "白俄罗斯维列伊卡",
+              "建造者": "苏联",
+              "所属单位": "俄罗斯海军",
+              "功能用途": "在甚低频范围内传输指令给潜艇,并在特定时间发送时间信号",
+              "数据来源": "military_supply_depot_251217/Vileyka_VLF_transmitter"
+            }
+          }
+        ]
+      },
+      {
+        "name": "苏联",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "cd11d5b60ea9f4acc257acabbadfe191",
+            "Name": "苏联",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Vileyka_VLF_transmitter"
+            }
+          }
+        ]
+      },
+      {
+        "name": "俄罗斯海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "939260ab2a2a2a1d119583bf75bdba43",
+            "Name": "俄罗斯海军",
+            "ServiceBranch": "海军",
+            "Country": "俄罗斯",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Vileyka_VLF_transmitter"
+            }
+          }
+        ]
+      },
+      {
+        "name": "白俄罗斯",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "c7428b75c30a296f880f4c7571083a12",
+            "Name": "白俄罗斯",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Vileyka_VLF_transmitter"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "俄罗斯无线电发射机",
+        "predicate": "隶属",
+        "object": "43号通信中心"
+      },
+      {
+        "subject": "俄罗斯无线电发射机",
+        "predicate": "位于",
+        "object": "白俄罗斯维列伊卡"
+      },
+      {
+        "subject": "俄罗斯无线电发射机",
+        "predicate": "制造",
+        "object": "苏联"
+      },
+      {
+        "subject": "俄罗斯无线电发射机",
+        "predicate": "隶属",
+        "object": "俄罗斯海军"
+      },
+      {
+        "subject": "43号通信中心",
+        "predicate": "位于",
+        "object": "白俄罗斯维列伊卡"
+      },
+      {
+        "subject": "43号通信中心",
+        "predicate": "隶属",
+        "object": "俄罗斯海军"
+      }
+    ]
+  }
+}

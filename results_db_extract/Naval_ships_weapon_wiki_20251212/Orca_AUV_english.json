@@ -1,0 +1,166 @@
+{
+  "dealStatus": 1,
+  "task_id": "c18d0992-da25-4e8d-9d03-e4c57e9696f2",
+  "text_id": "Orca_AUV_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Orca",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "dbf077de2f4f21cddd9e7dbd6e696313",
+            "Name": "Orca",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "51英尺/16米",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "载重能力": "8吨/8000公斤",
+              "最大航速": "8节(15公里/小时)",
+              "续航里程": "6500英里(10500公里)",
+              "作战能力": "监视、水下侦察、水面巡逻、电子战、扫雷",
+              "动力系统": "混合动力系统(柴油发动机与锂离子电池的组合)",
+              "平均航速": "3节(5.6公里/小时)",
+              "任务持续时间": "最长可达数个月",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Orca_AUV_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波音公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e1b22df7d6c08ffbe4939d38603aa477",
+            "Name": "波音公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "开发自主水下航行器",
+            "KeyProducts": "Orca",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Orca_AUV_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "亨廷顿英格尔斯工业公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "5e59b2157dd04fa551097edcf16943ff",
+            "Name": "亨廷顿英格尔斯工业公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "开发自主水下航行器",
+            "KeyProducts": "Orca",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Orca_AUV_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "6cda0038fb71accd5082e17c0a136922",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Orca_AUV_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "洛克希德马丁公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "5b3df771ef25900fe5ba285c022492d8",
+            "Name": "洛克希德马丁公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "研发无人潜水器",
+            "KeyProducts": "",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Orca_AUV_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AUV Echo Voyager",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "f4dacb8746e6970a61b9355525936304",
+            "Name": "AUV Echo Voyager",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "51英尺/16米",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Orca_AUV_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Orca",
+        "predicate": "制造",
+        "object": "波音公司"
+      },
+      {
+        "subject": "Orca",
+        "predicate": "制造",
+        "object": "亨廷顿英格尔斯工业公司"
+      },
+      {
+        "subject": "Orca",
+        "predicate": "驻扎",
+        "object": "美国海军"
+      },
+      {
+        "subject": "波音公司",
+        "predicate": "制造",
+        "object": "AUV Echo Voyager"
+      },
+      {
+        "subject": "洛克希德马丁公司",
+        "predicate": "制造",
+        "object": "无人潜水器"
+      },
+      {
+        "subject": "美国海军",
+        "predicate": "委托",
+        "object": "波音-亨廷顿英格尔斯联盟"
+      }
+    ]
+  }
+}

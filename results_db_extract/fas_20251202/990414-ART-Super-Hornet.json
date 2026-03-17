@@ -1,0 +1,190 @@
+{
+  "dealStatus": 1,
+  "task_id": "7cd89167-caad-4374-b728-c06aefca1889",
+  "text_id": "990414-ART-Super-Hornet",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "FA18EF超级大黄蜂战机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "84b314cacc183fb1a6f5f7ce3b543c37",
+            "Name": "FA18EF超级大黄蜂战机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "FA18EF超级大黄蜂",
+            "category_code": "",
+            "category_name": "战斗机",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "是",
+            "friend_foe": "友方",
+            "update_time": "1997年",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "美国",
+              "所属军种": "海军",
+              "数据来源": "fas_20251202/990414-ART-Super-Hornet"
+            }
+          }
+        ]
+      },
+      {
+        "name": "A-18C",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "9a8bfbe5aca9b9d92636281218243f2c",
+            "Name": "A-18C",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "A-18C",
+            "category_code": "",
+            "category_name": "战斗机",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "是",
+            "friend_foe": "友方",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "美国",
+              "所属军种": "海军",
+              "数据来源": "fas_20251202/990414-ART-Super-Hornet"
+            }
+          }
+        ]
+      },
+      {
+        "name": "USS Stennis号航母",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "b4ea2ec13935429d3f77eeed6ea61a67",
+            "Name": "USS Stennis号航母",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "现役",
+            "service_status_name": "现役",
+            "registry_port": "美国",
+            "country_code": "",
+            "country_name": "美国",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "航空母舰",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/990414-ART-Super-Hornet"
+            }
+          }
+        ]
+      },
+      {
+        "name": "帕图森特河",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "e0556cddd96032c8c28435374a1ea9af",
+            "Name": "帕图森特河",
+            "acquire_time": "",
+            "icao": "KPTX",
+            "e_name": "",
+            "c_name": "",
+            "iata": "PTX",
+            "apttype": "",
+            "apttype_name": "海军航空武器中心",
+            "country_code": "",
+            "country_name": "美国",
+            "state": "",
+            "city": "帕图森特河",
+            "full_name": "",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "",
+            "taf_elevation_m": "",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "airport_use": "现役",
+            "runways_count": "1",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/990414-ART-Super-Hornet"
+            }
+          }
+        ]
+      },
+      {
+        "name": "China Lake海军航空武器中心",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "6a1f185db35a33abafc9c87230a144eb",
+            "Name": "China Lake海军航空武器中心",
+            "Location": "美国",
+            "Description": "海军航空武器中心",
+            "FacilityType": "武器测试与研发",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/990414-ART-Super-Hornet"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "FA18EF超级大黄蜂战机",
+        "predicate": "使用",
+        "object": "USS Stennis号航母"
+      },
+      {
+        "subject": "FA18EF超级大黄蜂战机",
+        "predicate": "测试",
+        "object": "帕图森特河"
+      },
+      {
+        "subject": "FA18EF超级大黄蜂战机",
+        "predicate": "测试",
+        "object": "China Lake海军航空武器中心"
+      },
+      {
+        "subject": "FA18EF超级大黄蜂战机",
+        "predicate": "继承",
+        "object": "A-18C"
+      }
+    ]
+  }
+}

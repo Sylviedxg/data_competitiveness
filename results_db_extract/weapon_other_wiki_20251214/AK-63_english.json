@@ -1,0 +1,161 @@
+{
+  "dealStatus": 1,
+  "task_id": "367370d8-ae84-47e2-b965-a4bb137e02c4",
+  "text_id": "AK-63_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AK63",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "6a3a4d8f065c07d16d4a3890affaa907",
+            "Name": "AK63",
+            "c_name": "",
+            "e_name": "",
+            "category": "突击步枪",
+            "origin_country": "匈牙利人民共和国",
+            "manufacturer": "Fegyver s Gpgyr公司",
+            "length": "34.6英寸(88厘米)",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "质量": "7.9磅(3.6公斤)",
+              "枪管长度": "16.3英寸(41.5厘米)",
+              "口径": "7.62毫米",
+              "发射方式": "气体操作式(Gas-operated),采用旋转枪栓(Rotating bolt)",
+              "射速": "每分钟600发",
+              "有效射程": "500米",
+              "弹药供弹系统": "10/20/30/40发盒式弹匣或75/100发鼓形弹匣",
+              "变体": "AK63F, AK63D, AK63MA, SA85M, SA85S, SA2000S",
+              "用户": "匈牙利国防部队, 伊朗伊斯兰革命卫队, 尼加拉瓜, 索马里, 赞比亚",
+              "备注": "克罗地亚独立战争期间也有AK63的使用记录",
+              "生产时间": "1977年至2001年",
+              "服役历史": "自1977年起一直在使用中",
+              "使用国家/地区": "伊朗, 伊拉克, 黎巴嫩, 斯里兰卡, 索马里, 海湾战争, 南斯拉夫战争, 伊拉克战争, 叙利亚内战",
+              "数据来源": "weapon_other_wiki_20251214/AK-63_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Fegyver s Gpgyr公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "5a1f55e07b54d37c3f385ab3f86d3df3",
+            "Name": "Fegyver s Gpgyr公司",
+            "Country": "匈牙利人民共和国",
+            "FoundedYear": "",
+            "BusinessScope": "武器制造",
+            "KeyProducts": "AK63",
+            "MajorCustomers": "匈牙利国防部队, 伊朗伊斯兰革命卫队",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/AK-63_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Kassnar公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "dcbdaa744db957738c69eb1556fdc7f9",
+            "Name": "Kassnar公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "武器进口",
+            "KeyProducts": "SA85M",
+            "MajorCustomers": "美国市场",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/AK-63_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "匈牙利人民共和国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "df05bd6b1d0b97d4a994eeb766f300f7",
+            "Name": "匈牙利人民共和国",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "Fegyver s Gpgyr公司",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/AK-63_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "伊朗伊斯兰革命卫队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "c00ab0f21a3b73a95aa801d2317d6d5d",
+            "Name": "伊朗伊斯兰革命卫队",
+            "ServiceBranch": "革命卫队",
+            "Country": "伊朗",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/AK-63_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "匈牙利国防部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "8b1f33e3f1a1352f731edf7ed51da531",
+            "Name": "匈牙利国防部队",
+            "ServiceBranch": "国防部队",
+            "Country": "匈牙利人民共和国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/AK-63_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AK63",
+        "predicate": "制造",
+        "object": "Fegyver s Gpgyr公司"
+      },
+      {
+        "subject": "AK63",
+        "predicate": "使用",
+        "object": "匈牙利国防部队"
+      },
+      {
+        "subject": "AK63",
+        "predicate": "使用",
+        "object": "伊朗伊斯兰革命卫队"
+      },
+      {
+        "subject": "Fegyver s Gpgyr公司",
+        "predicate": "制造",
+        "object": "AK63"
+      },
+      {
+        "subject": "Kassnar公司",
+        "predicate": "进口",
+        "object": "SA85M"
+      }
+    ]
+  },
+  "error_msg": ""
+}

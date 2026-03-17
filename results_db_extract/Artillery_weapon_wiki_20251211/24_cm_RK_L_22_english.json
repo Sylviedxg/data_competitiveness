@@ -1,0 +1,171 @@
+{
+  "dealStatus": 1,
+  "task_id": "b9117b51-d587-457e-a6e5-eb63ace1decf",
+  "text_id": "24_cm_RK_L_22_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "24厘米RK L22",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "9754f2ab9e142fc740abe8222baebb7c",
+            "Name": "24厘米RK L22",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "普鲁士王国",
+            "manufacturer": "克虏伯公司",
+            "length": "5.230米",
+            "weight": "15,500公斤",
+            "image_url": "",
+            "ExtendInfo": {
+              "口径": "235.4毫米",
+              "枪口初速": "458米/秒",
+              "结构特点": "采用滑动楔式闭锁机构(水平滑动楔块),枪管采用分段式结构(built-up design)",
+              "使用背景": "为普鲁士海军新购装甲舰艇配备有效武器",
+              "其他信息": "未实际装备在德国军舰上,但具备舰载使用条件",
+              "名称演变": "最初被称为lange 24厘米环形炮(长型,96磅火药),后改为lange 24厘米环形炮",
+              "炮架": "24厘米Ksten Laffete C69型炮架",
+              "最大射高": "204厘米",
+              "仰角调节范围": "20度至6度",
+              "仰角调节系统": "Zahnbogen式结构",
+              "炮架重量": "9,212公斤",
+              "配套弹药": "24厘米C69型榴弹、24厘米Hartguss榴弹、24厘米Karttsche型弹药",
+              "数据来源": "Artillery_weapon_wiki_20251211/24_cm_RK_L_22_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "克虏伯公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "53349f5566c105cd71b0eba532e9af5d",
+            "Name": "克虏伯公司",
+            "Country": "普鲁士王国",
+            "FoundedYear": "",
+            "BusinessScope": "火炮设计与制造",
+            "KeyProducts": "24厘米K L20、24厘米RK L22",
+            "MajorCustomers": "普鲁士海军、土耳其海岸炮兵、日本海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Artillery_weapon_wiki_20251211/24_cm_RK_L_22_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "土耳其",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "63753331539096486343bd0ddc350cfe",
+            "Name": "土耳其",
+            "Code": "TR",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "Artillery_weapon_wiki_20251211/24_cm_RK_L_22_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "日本",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "d982f6293add15667e0b88f55d2ca245",
+            "Name": "日本",
+            "Code": "JP",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "Artillery_weapon_wiki_20251211/24_cm_RK_L_22_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SMS Knig Wilhelm号",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "15015db36ad83b4aa63c82ea0ee58319",
+            "Name": "SMS Knig Wilhelm号",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "普鲁士王国",
+              "装备武器": "24厘米K L20火炮",
+              "数据来源": "Artillery_weapon_wiki_20251211/24_cm_RK_L_22_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "24厘米RK L22",
+        "predicate": "制造",
+        "object": "克虏伯公司"
+      },
+      {
+        "subject": "克虏伯公司",
+        "predicate": "制造",
+        "object": "24厘米K L20"
+      },
+      {
+        "subject": "克虏伯公司",
+        "predicate": "制造",
+        "object": "24厘米RK L22"
+      },
+      {
+        "subject": "土耳其",
+        "predicate": "采购",
+        "object": "24厘米RK L22"
+      },
+      {
+        "subject": "日本",
+        "predicate": "使用",
+        "object": "24厘米RK L22"
+      },
+      {
+        "subject": "24厘米K L20",
+        "predicate": "驻扎",
+        "object": "SMS Knig Wilhelm号"
+      }
+    ]
+  }
+}

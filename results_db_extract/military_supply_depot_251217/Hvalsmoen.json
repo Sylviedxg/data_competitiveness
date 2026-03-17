@@ -1,0 +1,96 @@
+{
+  "dealStatus": 1,
+  "task_id": "1d97c6a8-a6e8-471f-8947-d6d980d64fba",
+  "text_id": "Hvalsmoen",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Hvalsmoen",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "049e3a1cb49d6d80ec606b67c5392716",
+            "Name": "Hvalsmoen",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "陆军工程兵团(Hrens Ingenirregiment)",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "挪威布斯克鲁德县(Ringerike市境内,Hnefoss河以北)",
+              "关闭时间": "2001年6月13日",
+              "出售价格": "5200万克朗",
+              "购买方": "当地投资公司Rysi Invest",
+              "数据来源": "military_supply_depot_251217/Hvalsmoen"
+            }
+          }
+        ]
+      },
+      {
+        "name": "陆军工程兵团",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "179780af91116c42564644b4fe363eda",
+            "Name": "陆军工程兵团",
+            "ServiceBranch": "陆军",
+            "Country": "挪威",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Hvalsmoen"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Rysi Invest",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e5c7482a0a8c7f91fe3641ea5cbb721c",
+            "Name": "Rysi Invest",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "投资",
+            "KeyProducts": "军事营地收购",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Hvalsmoen"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Hvalsmoen",
+        "predicate": "驻扎",
+        "object": "陆军工程兵团"
+      },
+      {
+        "subject": "Rysi Invest",
+        "predicate": "采购",
+        "object": "Hvalsmoen"
+      }
+    ]
+  }
+}

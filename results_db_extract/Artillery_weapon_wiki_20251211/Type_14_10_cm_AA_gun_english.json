@@ -1,0 +1,98 @@
+{
+  "dealStatus": 1,
+  "task_id": "deb79a87-ac26-44ac-9777-bc692f47cac9",
+  "text_id": "Type_14_10_cm_AA_gun_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "十四年式10厘米高射炮",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "aa6815acb10b757f5ffb642920519ae7",
+            "Name": "十四年式10厘米高射炮",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "高射炮",
+              "产地": "日本帝国",
+              "服役时间": "1925年至1945年",
+              "使用者": "日本帝国陆军",
+              "参与战争": "第二次中日战争,第二次世界大战",
+              "设计年份": "1925年",
+              "生产数量": "仅70门",
+              "质量": "5.194吨",
+              "炮管长度": "4.2米(13英尺9英寸)",
+              "口径": "105毫米",
+              "枪管类型": "单管",
+              "弹药类型": "10556毫米子弹",
+              "后坐力调节方式": "液压式",
+              "射角范围": "0至85",
+              "最大射程": "16,300米",
+              "数据来源": "Artillery_weapon_wiki_20251211/Type_14_10_cm_AA_gun_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "日本帝国陆军第四高射炮师",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "e4c4e836d4e4de291b168a7a1703c4a5",
+            "Name": "日本帝国陆军第四高射炮师",
+            "ServiceBranch": "陆军",
+            "Country": "日本帝国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Artillery_weapon_wiki_20251211/Type_14_10_cm_AA_gun_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "日本钢铁厂",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "7554848c85c8b5cc9cd4cc3129ae4fdb",
+            "Name": "日本钢铁厂",
+            "Location": "北九州市",
+            "Description": "大部分十四年式10厘米高射炮部署在北九州市的日本钢铁厂附近",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Artillery_weapon_wiki_20251211/Type_14_10_cm_AA_gun_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "十四年式10厘米高射炮",
+        "predicate": "驻扎",
+        "object": "日本帝国陆军第四高射炮师"
+      },
+      {
+        "subject": "日本帝国陆军第四高射炮师",
+        "predicate": "驻扎",
+        "object": "九州地区"
+      },
+      {
+        "subject": "日本帝国陆军第四高射炮师",
+        "predicate": "驻扎",
+        "object": "日本钢铁厂"
+      }
+    ]
+  }
+}

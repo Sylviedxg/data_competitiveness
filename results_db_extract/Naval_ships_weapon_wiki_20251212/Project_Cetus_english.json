@@ -1,0 +1,114 @@
+{
+  "dealStatus": 1,
+  "task_id": "927e2f42-5008-436f-8312-129348481cc7",
+  "text_id": "Project_Cetus_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Cetus项目",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "531e633ca1f5ae4dae8ab101b93a0cb5",
+            "Name": "Cetus项目",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "英国",
+            "manufacturer": "MSubs",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "国家": "英国",
+              "装备时间": "2025年2月底",
+              "描述": "由英国研发的一款无人驾驶潜艇，以神话中的海怪Cetus命名，研发资金来自皇家海军下属的反潜作战先锋计划，设计与制造工作由MSubs完成",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Project_Cetus_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "皇家海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "c56c651e0b4901f96a9b3a599ad4dac5",
+            "Name": "皇家海军",
+            "ServiceBranch": "海军",
+            "Country": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Project_Cetus_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MSubs",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "8b047ee4bd44253533d7dabdcff79e4d",
+            "Name": "MSubs",
+            "Country": "英国",
+            "FoundedYear": "",
+            "BusinessScope": "无人驾驶潜艇设计与制造",
+            "KeyProducts": "Cetus项目",
+            "MajorCustomers": "皇家海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Project_Cetus_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "反潜作战先锋计划",
+        "type": "事件",
+        "attributes": [
+          {
+            "ID": "c631720d01f2a33344d1c77afd36a096",
+            "Name": "反潜作战先锋计划",
+            "event_name": "反潜作战先锋计划",
+            "event_type": "研发计划",
+            "occurrence_time": "",
+            "location": "",
+            "initiator": "皇家海军",
+            "participant": "",
+            "ExtendInfo": {
+              "描述": "由皇家海军开发局负责管理，为Cetus项目提供研发资金",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Project_Cetus_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Cetus项目",
+        "predicate": "制造",
+        "object": "MSubs"
+      },
+      {
+        "subject": "Cetus项目",
+        "predicate": "研发资金来自",
+        "object": "反潜作战先锋计划"
+      },
+      {
+        "subject": "皇家海军开发局",
+        "predicate": "位于",
+        "object": "朴茨茅斯"
+      },
+      {
+        "subject": "MSubs",
+        "predicate": "位于",
+        "object": "普利茅斯"
+      }
+    ]
+  },
+  "error_msg": ""
+}

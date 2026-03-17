@@ -1,0 +1,124 @@
+{
+  "dealStatus": 1,
+  "task_id": "65b74368-4759-45b0-ad66-89ad5d0ce40d",
+  "text_id": "rcvr-nrl",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "NRL",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "cdf28916d86bd9698db9252e0b6bc8c5",
+            "Name": "NRL",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "海军无线电电子技术研究",
+            "KeyProducts": "接收器多路复用器",
+            "MajorCustomers": "海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "NRL",
+              "数据来源": "data_navy_radio_20251215/rcvr-nrl"
+            }
+          }
+        ]
+      },
+      {
+        "name": "接收器多路复用器",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "a76e076f2479814b57c24bfa7fc36192",
+            "Name": "接收器多路复用器",
+            "Model": "Receiver Multicoupler",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "NRL",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "研发时间": "1961年",
+              "功能描述": "显著提升了接收器的多路复用性能",
+              "连接设备数量": "多达10个接收设备",
+              "隔离效果": "40分贝",
+              "应用范围": "陆地及舰船上的无线电系统",
+              "频率分离范围": "CU-1573:6 MHz至18 MHz; CU-1574:10 MHz至30 MHz",
+              "数据来源": "data_navy_radio_20251215/rcvr-nrl"
+            }
+          }
+        ]
+      },
+      {
+        "name": "战列舰WYOMING号",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "41b9f3e9c4bf6ae1cdf0ad67a7d65059",
+            "Name": "战列舰WYOMING号",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "军用",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "应用技术": "接收设备布置在前部，发射设备布置在后部",
+              "数据来源": "data_navy_radio_20251215/rcvr-nrl"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "NRL",
+        "predicate": "制造",
+        "object": "接收器多路复用器"
+      },
+      {
+        "subject": "接收器多路复用器",
+        "predicate": "驻扎",
+        "object": "舰船"
+      },
+      {
+        "subject": "战列舰WYOMING号",
+        "predicate": "使用",
+        "object": "接收设备布置在前部，发射设备布置在后部"
+      }
+    ]
+  },
+  "error_msg": ""
+}

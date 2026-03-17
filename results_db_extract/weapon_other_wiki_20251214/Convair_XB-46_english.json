@@ -1,0 +1,96 @@
+{
+  "dealStatus": 1,
+  "task_id": "ba61f566-180d-47a9-8098-c67c494266d1",
+  "text_id": "Convair_XB-46_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "XB-46",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "a8805021185623cf24c96d926878aa89",
+            "Name": "XB-46",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "中型轰炸机",
+              "制造商": "康维尔(Convair)",
+              "状态": "已取消开发",
+              "主要用户": "美国空军(United States Air Force)",
+              "生产数量": "1架",
+              "首飞时间": "1947年4月2日",
+              "退役时间": "1947年",
+              "数据来源": "weapon_other_wiki_20251214/Convair_XB-46_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "康维尔公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "31fa18217aa64c5244eae480078cdffc",
+            "Name": "康维尔公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "XB-46",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Convair_XB-46_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "2f9286856bf36f77066d35c62930892d",
+            "Name": "美国空军",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Convair_XB-46_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "XB-46",
+        "predicate": "制造",
+        "object": "康维尔公司"
+      },
+      {
+        "subject": "XB-46",
+        "predicate": "使用",
+        "object": "美国空军"
+      }
+    ]
+  },
+  "error_msg": ""
+}

@@ -1,0 +1,103 @@
+{
+  "dealStatus": 1,
+  "task_id": "8431c635-fe7b-42ae-8908-c5e8dbcc0bb8",
+  "text_id": "karte006_ART_Midrange",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ART中程高分辨率地面监视雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "1d292a8f6c168f8c8943ed28d475e631",
+            "Name": "ART中程高分辨率地面监视雷达",
+            "Model": "ART中程高分辨率地面监视雷达",
+            "Alias": "",
+            "Category": "地面监视雷达",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "Ku波段",
+            "Range": "最大5000米",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "0.2至1米",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "60转/分钟",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "picimg0500602s.jpg, picimg0500604s.jpg, picimg0500603.png, picimg0500605s.jpg",
+            "ExtendInfo": {
+              "英文名称": "ART Midrange",
+              "描述": "高分辨率的周界监控雷达(Perimeter Surveillance Radar, PSR)系统,专为满足安全与国防领域的需求而设计,主要应用于两个关键领域:无监管边境的监控以及关键基础设施的保护。该雷达具备360度连续监测能力,探测范围可达5000米,是实现全天候大面积监控的理想解决方案。多个传感器可通过网络连接到该雷达系统中,其分布式架构可确保全面覆盖目标区域。",
+              "数据来源": "radartutorial/karte006_ART_Midrange"
+            }
+          }
+        ]
+      },
+      {
+        "name": "slewandcue电子摄像头",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "7c566b1916623a54d17a6b7693635401",
+            "Name": "slewandcue电子摄像头",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "与ART Midrange周界监控雷达组合使用的电子摄像头",
+              "数据来源": "radartutorial/karte006_ART_Midrange"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ART公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "fdcb538898d2651f09d3a80b6c37e367",
+            "Name": "ART公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "提供ART Midrange周界监控雷达及相关图片资料的公司",
+              "数据来源": "radartutorial/karte006_ART_Midrange"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ART中程高分辨率地面监视雷达",
+        "predicate": "使用",
+        "object": "slewandcue电子摄像头"
+      },
+      {
+        "subject": "ART中程高分辨率地面监视雷达",
+        "predicate": "制造",
+        "object": "ART公司"
+      }
+    ]
+  }
+}

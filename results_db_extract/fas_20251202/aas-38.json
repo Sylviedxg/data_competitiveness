@@ -1,0 +1,152 @@
+{
+  "dealStatus": 1,
+  "task_id": "b7c234a3-7ca5-4f57-a311-4cee7383e3ce",
+  "text_id": "aas-38",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AAS38AB Nite Hawk",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "6d161702d36aea7484a6756f3716a314",
+            "Name": "AAS38AB Nite Hawk",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "马丁-玛丽埃塔公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "ASQ173",
+              "描述": "基于美国空军的PAVE PENNY吊舱技术开发，但本身不具备直接用激光标记目标的能力；属于被动式跟踪设备，仅能检测从地面部队其他飞机或Hornet战斗机自身搭载的AAS38目标识别红外系统(FLIR)发射出的激光信号。",
+              "数据来源": "fas_20251202/aas-38"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AAS38目标识别红外系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "29a55f6b11c6d82e79e43bf320fddf24",
+            "Name": "AAS38目标识别红外系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "别名": "FLIR",
+              "描述": "Hornet战斗机自身搭载的系统，用于发射激光信号，供AAS38AB Nite Hawk探测。",
+              "数据来源": "fas_20251202/aas-38"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Hornet攻击战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "467614ed1771d2f0e8fc8e47ae740acc",
+            "Name": "Hornet攻击战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "搭载AAS38目标识别红外系统(FLIR)的战斗机。",
+              "数据来源": "fas_20251202/aas-38"
+            }
+          }
+        ]
+      },
+      {
+        "name": "马丁-玛丽埃塔公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "94530b9f8c05ac7e4d22f90c011644b7",
+            "Name": "马丁-玛丽埃塔公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "制造激光探测与跟踪系统",
+            "KeyProducts": "AAS38AB Nite Hawk (型号: ASQ173)",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "马丁-玛丽埃塔公司",
+              "数据来源": "fas_20251202/aas-38"
+            }
+          }
+        ]
+      },
+      {
+        "name": "PAVE PENNY",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "17509da9a35affc33922a47caaecfa9f",
+            "Name": "PAVE PENNY",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "美国空军的吊舱技术，AAS38AB Nite Hawk基于其开发。",
+              "数据来源": "fas_20251202/aas-38"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AAS38AB Nite Hawk",
+        "predicate": "使用",
+        "object": "AAS38目标识别红外系统"
+      },
+      {
+        "subject": "Hornet攻击战斗机",
+        "predicate": "使用",
+        "object": "AAS38目标识别红外系统"
+      },
+      {
+        "subject": "AAS38AB Nite Hawk",
+        "predicate": "基于",
+        "object": "PAVE PENNY"
+      },
+      {
+        "subject": "马丁-玛丽埃塔公司",
+        "predicate": "制造",
+        "object": "AAS38AB Nite Hawk"
+      }
+    ]
+  }
+}

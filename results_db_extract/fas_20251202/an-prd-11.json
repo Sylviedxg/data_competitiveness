@@ -1,0 +1,121 @@
+{
+  "dealStatus": 1,
+  "task_id": "dc766987-2c39-4ded-b502-c3a246cc2be1",
+  "text_id": "an-prd-11",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "MINIFIX",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "f21273cc4164af8e1743a92c6b651511",
+            "Name": "MINIFIX",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类别": "有限采购类别",
+              "获取时间": "1979年12月",
+              "描述": "便携式方向查找系统，由便携式车载无线电接收器、方向查找处理器、信号监测设备、方向查找天线组成，便于运输与维护，提供高精度目标拦截信息及目标方位数据（Line of Bearing, LOB）",
+              "采购授权文件编号": "231742Z",
+              "采购申请批准时间": "1989年1月",
+              "升级时间": "1989年3月",
+              "升级内容": "新增电池充电器及高频通信功能（使用CV4090上变频器）",
+              "管理权限转移时间": "1989年8月",
+              "管理权限转移至": "CECOM（美国陆军通信司令部）",
+              "部署时间": "1986年8月",
+              "部署地点": "韩国（11月）、巴拿马（12月）",
+              "支持单位": "FORSCOM及其海外部署的所有军事行动",
+              "使用单位": "负责通信电子战与情报工作的部队",
+              "用途": "相关培训工具",
+              "数据来源": "fas_20251202/an-prd-11"
+            }
+          }
+        ]
+      },
+      {
+        "name": "FORSCOM",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "997304fd8febb37ba0b584c458c8d741",
+            "Name": "FORSCOM",
+            "ServiceBranch": "美国陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/an-prd-11"
+            }
+          }
+        ]
+      },
+      {
+        "name": "CECOM",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "c76eb4a20819538d646f4c3b543c5a6e",
+            "Name": "CECOM",
+            "ServiceBranch": "美国陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/an-prd-11"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "MINIFIX",
+        "predicate": "使用",
+        "object": "FORSCOM"
+      },
+      {
+        "subject": "MINIFIX",
+        "predicate": "驻扎",
+        "object": "韩国"
+      },
+      {
+        "subject": "MINIFIX",
+        "predicate": "驻扎",
+        "object": "巴拿马"
+      },
+      {
+        "subject": "MINIFIX",
+        "predicate": "支援",
+        "object": "FORSCOM"
+      },
+      {
+        "subject": "CECOM",
+        "predicate": "制造",
+        "object": "惯性导航系统ILS"
+      },
+      {
+        "subject": "DA",
+        "predicate": "委托",
+        "object": "CECOM"
+      },
+      {
+        "subject": "FORSCOM",
+        "predicate": "采购",
+        "object": "MINIFIX"
+      },
+      {
+        "subject": "MINIFIX",
+        "predicate": "管理权限转移",
+        "object": "CECOM"
+      }
+    ]
+  }
+}

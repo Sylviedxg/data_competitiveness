@@ -1,0 +1,133 @@
+{
+  "dealStatus": 1,
+  "task_id": "34d0e115-5ba8-4f52-b6e3-0f3bb4e89e72",
+  "text_id": "kafv",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "韩国装甲战斗车辆",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "303eea27662d259747ca5a3959b6f936",
+            "Name": "韩国装甲战斗车辆",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "大宇重工业",
+            "length": "",
+            "weight": "13.9吨",
+            "image_url": "kafv.jpg",
+            "ExtendInfo": {
+              "最高行驶速度": "70公里/小时",
+              "数据来源": "fas_20251202/kafv"
+            }
+          }
+        ]
+      },
+      {
+        "name": "大宇重工业",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "1afbf9b2061c70b1d64d5f3bb2c81db3",
+            "Name": "大宇重工业",
+            "Country": "韩国",
+            "FoundedYear": "",
+            "BusinessScope": "装甲战斗车辆研发与制造",
+            "KeyProducts": "韩国装甲战斗车辆(KAFV)",
+            "MajorCustomers": "韩国军队",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/kafv"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国毛瑟",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "c6f3e161141ea4c7a0f2afc60038119f",
+            "Name": "德国毛瑟",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "炮塔系统制造",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/kafv"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国洛克希德马丁",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "24e6b3a8b1bfc5ebe0a37f63f1fc576e",
+            "Name": "美国洛克希德马丁",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "炮塔系统制造",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/kafv"
+            }
+          }
+        ]
+      },
+      {
+        "name": "卡迪拉克盖奇泰克特朗",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "7e22f7b1fe0f6b20ad696b9510c23a97",
+            "Name": "卡迪拉克盖奇泰克特朗",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "炮塔系统制造",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/kafv"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "韩国装甲战斗车辆",
+        "predicate": "制造",
+        "object": "大宇重工业"
+      },
+      {
+        "subject": "大宇重工业",
+        "predicate": "协同",
+        "object": "德国毛瑟"
+      },
+      {
+        "subject": "大宇重工业",
+        "predicate": "协同",
+        "object": "美国洛克希德马丁"
+      },
+      {
+        "subject": "大宇重工业",
+        "predicate": "协同",
+        "object": "卡迪拉克盖奇泰克特朗"
+      }
+    ]
+  },
+  "error_msg": ""
+}

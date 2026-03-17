@@ -1,0 +1,69 @@
+{
+  "dealStatus": 1,
+  "task_id": "eaf1abcf-e8c6-4268-ad00-6bda05e1d934",
+  "text_id": "m-32",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Aerospatiale MGM32 Entac",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "c7b556590569cf1f09dc584755f78bd5",
+            "Name": "Aerospatiale MGM32 Entac",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "法国",
+            "manufacturer": "Aerospatiale (前身为Nord Aviation)",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "射程": "最大2000米(6600英尺)",
+              "推进系统": "两级固体火箭发动机",
+              "弹头": "聚能破甲弹头,可穿透65厘米(25英寸)厚的装甲",
+              "数据来源": "designation-systems_20251217/m-32"
+            }
+          }
+        ]
+      },
+      {
+        "name": "BGM71 TOW",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "d9f828fef96748c8aa415e06320715a0",
+            "Name": "BGM71 TOW",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-32"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Aerospatiale MGM32 Entac",
+        "predicate": "使用",
+        "object": "BGM71 TOW"
+      },
+      {
+        "subject": "Aerospatiale MGM32 Entac",
+        "predicate": "制造",
+        "object": "Aerospatiale"
+      }
+    ]
+  }
+}

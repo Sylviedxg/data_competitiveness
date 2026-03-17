@@ -1,0 +1,93 @@
+{
+  "dealStatus": 1,
+  "task_id": "0515d644-9bf6-4394-a82c-6e159c2f5843",
+  "text_id": "未识别型号_93",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ASX-1901",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "8569c44f9755fda235224acbde34e4b4",
+            "Name": "ASX-1901",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "该天线专门为 Lockheed Martin 公司的舰载交通警戒系统而设计，这种系统已被世界各地的许多国家所购买",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "海上交通和海岸警戒",
+              "频段及频率": "I/低 J(8GHz~10GHz)",
+              "研制厂商": "GEM Elettronica Srl",
+              "技术特点": "裂缝波导阵列天线，专为海上交通和海岸警戒应用而设计，采用水平极化或圆极化。该阵列配有 1100W 驱动马达，若需要可配置成变速设备，这使 ASX-1901 天线能适应任何 I/低 J 波段的雷达收发机和显示系统",
+              "工作频率": "9260MHz~9560MHz",
+              "分辨力方位": "0.4°",
+              "天馈线天线类别": "裂缝波导阵列",
+              "天线尺寸": "5.79m(阵列高度)",
+              "天线转速": "6r/min，12r/min 或 22r/min (0~22r/min 可选)",
+              "极化形式": "水平极化或圆极化",
+              "天线增益": "≥35dB",
+              "波束宽度": "方位：≤0.4°，仰角：≤18°",
+              "副瓣电平": "水平：≤-27dB(±10° 以内)，垂直：≤-30dB(±10° 以外)",
+              "电源及功耗": "100kW",
+              "电压驻波比": "≤1.20",
+              "数据来源": "世界海用雷达手册/wsb_93"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Lockheed Martin",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "9ae4fccbe96d30b7ee142875bbbba03c",
+            "Name": "Lockheed Martin",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "舰载交通警戒系统",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "世界海用雷达手册/wsb_93"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ASX-1901",
+        "predicate": "制造",
+        "object": "GEM Elettronica Srl"
+      },
+      {
+        "subject": "ASX-1901",
+        "predicate": "驻扎",
+        "object": "Lockheed Martin"
+      }
+    ]
+  }
+}

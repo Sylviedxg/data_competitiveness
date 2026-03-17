@@ -1,0 +1,141 @@
+{
+  "dealStatus": 1,
+  "task_id": "bb04890d-d748-445c-bb7d-4dd54d1890da",
+  "text_id": "Rohrbach_Ro_IV_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "罗IV型水上飞机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "0226686c718d4ec453e6f682657db48a",
+            "Name": "罗IV型水上飞机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "水上飞机",
+              "国籍": "德国",
+              "制造商": "William Beardmore and Company",
+              "状态": "原型机",
+              "主要使用者": "英国皇家空军(Royal Air Force)",
+              "制造数量": "2架",
+              "材质": "全金属结构(单翼设计)",
+              "发动机": "配备两台Napier Lion V12发动机,每台输出功率450马力(340千瓦)",
+              "飞行性能": "在空中和水面上的操控性较差,整体性能不佳",
+              "长度": "17.35米",
+              "翼展": "28.65米",
+              "高度": "4.95米",
+              "翼面积": "70.67平方米",
+              "空重": "4,799千克",
+              "最大起飞重量": "5,969千克",
+              "最大速度": "180公里/小时(110英里/小时)",
+              "续航时间": "约4小时30分钟",
+              "实用升限": "2,670米",
+              "爬升率": "2.8米/秒",
+              "数据来源": "aircraft_weapon_wiki_20251212/Rohrbach_Ro_IV_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国皇家空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "895c495ef6eb0dd8a2353c62afa5427f",
+            "Name": "英国皇家空军",
+            "ServiceBranch": "空军",
+            "Country": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Rohrbach_Ro_IV_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Rohrbach M",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "f48a74910f97ee0f8d4ba3e743eaff8f",
+            "Name": "Rohrbach M",
+            "Country": "德国",
+            "FoundedYear": "1922年",
+            "BusinessScope": "设计和制造大型全金属飞机",
+            "KeyProducts": "罗IV型水上飞机",
+            "MajorCustomers": "英国皇家空军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Rohrbach_Ro_IV_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "William Beardmore and Company",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "757a4eb1851980b6f156ab9edd146371",
+            "Name": "William Beardmore and Company",
+            "Country": "苏格兰",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "罗IV型水上飞机",
+            "MajorCustomers": "Rohrbach M",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Rohrbach_Ro_IV_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "罗IV型水上飞机",
+        "predicate": "制造",
+        "object": "William Beardmore and Company"
+      },
+      {
+        "subject": "罗IV型水上飞机",
+        "predicate": "使用",
+        "object": "英国皇家空军"
+      },
+      {
+        "subject": "Rohrbach M",
+        "predicate": "制造",
+        "object": "罗IV型水上飞机"
+      },
+      {
+        "subject": "Rohrbach M",
+        "predicate": "协同",
+        "object": "William Beardmore and Company"
+      },
+      {
+        "subject": "英国皇家空军",
+        "predicate": "使用",
+        "object": "罗IV型水上飞机"
+      }
+    ]
+  }
+}

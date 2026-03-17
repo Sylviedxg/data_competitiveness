@@ -1,0 +1,155 @@
+{
+  "dealStatus": 1,
+  "task_id": "aed37f55-cfa1-4148-ac34-8afbba110780",
+  "text_id": "Fleet_Satellite_Communications_System_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "FLTSATCOM",
+        "type": "卫星",
+        "attributes": [
+          {
+            "ID": "18d1f4314016f5716f385f8b141cbcd8",
+            "Name": "FLTSATCOM",
+            "acquire_time": "",
+            "satellite_no": "FLTSATCOM-1至FLTSATCOM-8",
+            "intl_code": "",
+            "e_name": "",
+            "satellite_altname": "",
+            "type_code": "",
+            "type_name": "",
+            "usage_code": "",
+            "usage_name": "",
+            "constellation": "FLTSATCOM系统",
+            "country_code": "",
+            "country_name": "美国",
+            "object_type_code": "",
+            "object_type_name": "",
+            "object_status_code": "",
+            "object_status_name": "",
+            "classification": "",
+            "owner_code": "",
+            "owner_name": "",
+            "dry_mass": "",
+            "total_mass": "",
+            "length": "",
+            "diamet": "",
+            "span": "",
+            "shape": "",
+            "rcs_size": "",
+            "launch_date": "1978年至1989年",
+            "lauch_site_code": "",
+            "lauch_site_name": "Atlas-Centaur火箭",
+            "decay_date": "",
+            "period": "",
+            "inclination": "",
+            "apogee": "",
+            "perigee": "",
+            "sat_desc": "主要用于海军舰船、潜艇、飞机与地面站之间的UHF频段无线电通信",
+            "vehicle": "",
+            "application": "卫星通信",
+            "operator": "",
+            "contractors": "",
+            "equipment": "",
+            "configuration": "",
+            "propulsion": "",
+            "sat_power": "",
+            "lifetime": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "FLTSATCOM",
+              "波段及频率": "UHF频段(240至400兆赫兹)",
+              "制造商": "TRW公司",
+              "天线直径": "4.9米",
+              "太阳能电池板展开面积": "超过13.2米",
+              "转发器数量": "12个",
+              "搭载平台": "Atlas-SLV3D, Atlas-G",
+              "发射状态": "成功、发射时受损、被雷电摧毁",
+              "故障原因": "火箭整流罩爆炸性分层、雷击导致导航计算机核心内存数据受损",
+              "所属公司全称": "TRW公司",
+              "数据来源": "weapon_other_wiki_20251214/Fleet_Satellite_Communications_System_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "TRW公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "658fe751f167d7e564de7f4e434158f6",
+            "Name": "TRW公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "卫星制造",
+            "KeyProducts": "FLTSATCOM卫星",
+            "MajorCustomers": "美国太空军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Fleet_Satellite_Communications_System_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国太空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "aa16af0bb0389c252add0a78900b0755",
+            "Name": "美国太空军",
+            "ServiceBranch": "太空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Fleet_Satellite_Communications_System_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "FLTSATCOM",
+        "predicate": "制造",
+        "object": "TRW公司"
+      },
+      {
+        "subject": "FLTSATCOM",
+        "predicate": "部署",
+        "object": "美国太空军"
+      },
+      {
+        "subject": "FLTSATCOM",
+        "predicate": "使用",
+        "object": "UHF频段"
+      },
+      {
+        "subject": "FLTSATCOM",
+        "predicate": "发射",
+        "object": "Atlas-SLV3D"
+      },
+      {
+        "subject": "FLTSATCOM",
+        "predicate": "发射",
+        "object": "Atlas-G"
+      },
+      {
+        "subject": "林肯实验室",
+        "predicate": "开发",
+        "object": "FLTSATCOM-7"
+      },
+      {
+        "subject": "林肯实验室",
+        "predicate": "开发",
+        "object": "FLTSATCOM-8"
+      }
+    ]
+  },
+  "error_msg": ""
+}

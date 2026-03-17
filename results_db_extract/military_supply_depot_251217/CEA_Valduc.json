@@ -1,0 +1,81 @@
+{
+  "dealStatus": 1,
+  "task_id": "7728dfc6-a39b-49ef-9c00-1ec22c4f27d8",
+  "text_id": "CEA_Valduc",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "CEA Valduc",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "8bb88cc874c1aeae068a583265a83dcc",
+            "Name": "CEA Valduc",
+            "Location": "法国",
+            "Description": "",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "CEA Valduc",
+              "别名": "Valduc核研究中心",
+              "所属机构": "法国原子能委员会",
+              "隶属": "法国原子能委员会下属的军事应用部门(Direction des Applications Militaires, DAM)",
+              "占地面积": "6.7平方公里(目前为7.5平方公里)",
+              "实际用于核武器相关活动的区域": "1.8平方公里",
+              "总建筑面积": "25,000平方米",
+              "员工数量": "约1,000名法国原子能委员会的员工以及约300名承包商的职员",
+              "主要活动": "核武器的研究、制造、维护及拆解",
+              "现状": "法国唯一负责处理军事核材料的机构",
+              "历史": "1957年被法国原子能委员会收购并建成",
+              "相关限制": "周围设有禁拍区与禁测绘区",
+              "税收争议": "部分活动被裁定为应税行为，但法国原子能委员会提出异议",
+              "数据来源": "military_supply_depot_251217/CEA_Valduc"
+            }
+          }
+        ]
+      },
+      {
+        "name": "法国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "0a2c2e6f0f7a07df2b9925a9357911b1",
+            "Name": "法国空军",
+            "ServiceBranch": "空军",
+            "Country": "法国",
+            "image_url": "",
+            "ExtendInfo": {
+              "历史活动": "1980年至1993年间在Valduc基地占用0.4平方公里土地用于组装核弹头",
+              "数据来源": "military_supply_depot_251217/CEA_Valduc"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "CEA Valduc",
+        "predicate": "隶属",
+        "object": "法国原子能委员会下属的军事应用部门(Direction des Applications Militaires, DAM)"
+      },
+      {
+        "subject": "法国原子能委员会",
+        "predicate": "隶属",
+        "object": "Direction des Applications Militaires, DAM"
+      },
+      {
+        "subject": "法国空军",
+        "predicate": "位于",
+        "object": "CEA Valduc"
+      },
+      {
+        "subject": "法国原子能委员会",
+        "predicate": "制造",
+        "object": "CEA Valduc"
+      }
+    ]
+  }
+}

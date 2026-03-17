@@ -1,0 +1,87 @@
+{
+  "dealStatus": 1,
+  "task_id": "6fa2bd72-285c-4fcb-8228-e61140e830ba",
+  "text_id": "r-16",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "MQR16 Gunrunner",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "11fa3da68eb0df2ad11dcb029246cf20",
+            "Name": "MQR16 Gunrunner",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Atlantic Research",
+            "length": "4.88米(16英尺)",
+            "weight": "131千克(290磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "直径": "0.51米(20英寸)",
+              "飞行速度": "930公里/小时(500节)",
+              "射程": "4900米(16000英尺)",
+              "飞行时间": "1033秒",
+              "推进系统": "助推段: HVAR(0.86ES5800)固体燃料火箭,推力为26千牛顿(5800磅力),持续时间为0.86秒; 主推进段: 10KS300固体燃料火箭,推力为1.3千牛顿(300磅力),持续时间为10秒",
+              "使用时间": "1969年正式投入使用",
+              "淘汰时间": "20世纪80年代末被逐步淘汰",
+              "设计特点": "结构简单重量轻",
+              "头部特征": "装有红外发射源",
+              "发射方式": "通过一种可调节仰角和方位角的三联火箭发射器进行发射",
+              "用途": "防空武器训练",
+              "配合武器": "[FIM43 Redeye]便携式地对空导弹",
+              "参考资料": "James J. Haggerty(编):1970年美国的飞机导弹与航天器,美国国家航空航天教育委员会(National Aerospace Education Council),1970年; 美国国防部导弹命名记录(Department of Defense Missile Nomenclature Records)",
+              "最后更新时间": "2002年10月22日",
+              "数据来源": "designation-systems_20251217/r-16"
+            }
+          }
+        ]
+      },
+      {
+        "name": "FIM43 Redeye",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "f5eeab1f03cb2dbc7df2e2c48e3eb687",
+            "Name": "FIM43 Redeye",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "配合武器": "MQR16 Gunrunner",
+              "用途": "便携式地对空导弹",
+              "数据来源": "designation-systems_20251217/r-16"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "MQR16 Gunrunner",
+        "predicate": "协同",
+        "object": "FIM43 Redeye"
+      },
+      {
+        "subject": "MQR16 Gunrunner",
+        "predicate": "使用",
+        "object": "HVAR(0.86ES5800)固体燃料火箭"
+      },
+      {
+        "subject": "MQR16 Gunrunner",
+        "predicate": "使用",
+        "object": "10KS300固体燃料火箭"
+      }
+    ]
+  }
+}

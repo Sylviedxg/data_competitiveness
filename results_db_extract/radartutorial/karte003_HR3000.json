@@ -1,0 +1,123 @@
+{
+  "dealStatus": 1,
+  "task_id": "1a65d728-4390-403c-b298-4cb09c4f35a2",
+  "text_id": "karte003_HR3000",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "HADR雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "0471a0cfad7ba7ed1f46d4bd59e03e97",
+            "Name": "HADR雷达",
+            "Model": "HR3000",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "休斯公司",
+            "Comments": "该雷达是在AN/SPS-52雷达的基础上改进而来的。采用了双相控阵天线,并将馈电系统设计成蛇形结构。在原有的功率放大器(行波管)后加装了另一台功率放大器(称为振幅管)。在近距离或高海拔环境下,系统会自动关闭振幅管,仅依靠行波管工作。软件特性中引入了名为数据英里(data mile)的辅助参数,其计算方式与传统的雷达英里类似,但参考值被设定为6000英尺(而非1852米)。截至2006年底,该雷达使用的辅助设备为西门子生产的MSSR 1990(版本D14);自2007年起,所有HADR雷达均升级至MSSR 2000 I型。德国境内共部署了4台HADR雷达,这些雷达未来将被休斯公司的新一代防空雷达系统(HADRNF)所取代。",
+            "Country": "",
+            "Frequency": "F波段",
+            "Range": "最大240海里",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "450英尺",
+            "AzimuthAccuracy": "",
+            "PeakPower": "大于1.5兆瓦",
+            "AveragePower": "小于32千瓦",
+            "RPM": "5转/分钟",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "s.svg",
+            "ExtendInfo": {
+              "波束宽度": "1.11.7度",
+              "探测距离": "最大240海里",
+              "数据来源": "radartutorial/karte003_HR3000"
+            }
+          }
+        ]
+      },
+      {
+        "name": "休斯公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "358ac7a32b6569e7d264c2ec3b6cce02",
+            "Name": "休斯公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "雷达系统研制",
+            "KeyProducts": "HADR雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "休斯公司",
+              "数据来源": "radartutorial/karte003_HR3000"
+            }
+          }
+        ]
+      },
+      {
+        "name": "西门子",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "29c8f76f9a335eddcfc6feb29d661e40",
+            "Name": "西门子",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "生产辅助设备",
+            "KeyProducts": "MSSR 1990(版本D14), MSSR 2000 I型",
+            "MajorCustomers": "HADR雷达系统",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "西门子",
+              "数据来源": "radartutorial/karte003_HR3000"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "33943c332ee4fb40b6d1f08cd4e2437f",
+            "Name": "德国",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte003_HR3000"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "HADR雷达",
+        "predicate": "制造",
+        "object": "休斯公司"
+      },
+      {
+        "subject": "HADR雷达",
+        "predicate": "使用",
+        "object": "西门子"
+      },
+      {
+        "subject": "HADR雷达",
+        "predicate": "驻扎",
+        "object": "德国"
+      }
+    ]
+  }
+}

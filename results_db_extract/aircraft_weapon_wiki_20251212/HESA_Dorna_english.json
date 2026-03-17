@@ -1,0 +1,94 @@
+{
+  "dealStatus": 1,
+  "task_id": "44a77a1b-2a7f-45c9-96f0-8cfea0dd3945",
+  "text_id": "HESA_Dorna_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Dorna",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "17f2bbdc2f932102d7068160252bc1f4",
+            "Name": "Dorna",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "轻型教练机",
+              "制造商": "伊朗飞机制造工业公司",
+              "主要用户": "伊朗伊斯兰共和国空军",
+              "生产数量": "3架",
+              "首次公开": "2006年",
+              "名称来源": "Dorna在波斯语中意为鹤",
+              "数据来源": "aircraft_weapon_wiki_20251212/HESA_Dorna_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "伊朗飞机制造工业公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "253cd6a475be2bc8ef2b7a14c88a21a7",
+            "Name": "伊朗飞机制造工业公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "Dorna教练机",
+            "MajorCustomers": "伊朗伊斯兰共和国空军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/HESA_Dorna_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "伊朗伊斯兰共和国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "d6af5a2dde60380eea7da7701c4e0b55",
+            "Name": "伊朗伊斯兰共和国空军",
+            "ServiceBranch": "空军",
+            "Country": "伊朗",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/HESA_Dorna_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Dorna",
+        "predicate": "制造",
+        "object": "伊朗飞机制造工业公司"
+      },
+      {
+        "subject": "伊朗飞机制造工业公司",
+        "predicate": "驻扎",
+        "object": "伊朗伊斯兰共和国空军"
+      }
+    ]
+  }
+}

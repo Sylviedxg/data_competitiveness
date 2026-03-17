@@ -1,0 +1,96 @@
+{
+  "dealStatus": 1,
+  "task_id": "d9992c53-5d4c-4581-baf7-ad9cffa6c297",
+  "text_id": "Jane_257",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Sentinel",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "2146529d1784a9979bd6d5593fdf4098",
+            "Name": "Sentinel",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "30km",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "90kW",
+            "AveragePower": "25kW",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "海岸监视",
+              "频段及频率": "I(8GHz~10GHz)",
+              "研制厂商": "GEC-Marconi Radar and Defence Systems Ltd.",
+              "研制时间": "1995 年已研制成功",
+              "天线尺寸": "2.44m×0.84m",
+              "脉冲宽度": "0.08μs，0.3μs，0.8μs可选",
+              "敌我识别": "主天线具有综合敌我识别性能",
+              "数据来源": "世界海用雷达手册/Jane_257"
+            }
+          }
+        ]
+      },
+      {
+        "name": "S1810",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "8a79f609847a0ab954258ebfce41092d",
+            "Name": "S1810",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "3cm",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "世界海用雷达手册/Jane_257"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Sentinel",
+        "predicate": "包含",
+        "object": "S1810"
+      }
+    ]
+  }
+}

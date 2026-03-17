@@ -1,0 +1,125 @@
+{
+  "dealStatus": 1,
+  "task_id": "06e10b7c-5d22-459f-9ddd-90576ac1e740",
+  "text_id": "fabmds",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "FABMDS",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "f626398407a70106903df078230f212f",
+            "Name": "FABMDS",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "通用电气",
+            "length": "6.1米(20英尺)",
+            "weight": "体积庞大重量较重",
+            "image_url": "图片说明: 美国陆军开发的FABMDS导弹(通用电气设计)",
+            "ExtendInfo": {
+              "弹头类型": "核弹头",
+              "推进方式": "固体燃料火箭",
+              "最大升限": "36,600米(120,000英尺)",
+              "射程范围": "90至1500公里",
+              "制导技术": "半主动雷达或无线电指令制导技术",
+              "数据来源": "designation-systems_20251217/fabmds"
+            }
+          }
+        ]
+      },
+      {
+        "name": "通用电气",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "947ee22174fe1b03285116df0a0a7067",
+            "Name": "通用电气",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "导弹系统设计与开发",
+            "KeyProducts": "FABMDS导弹系统",
+            "MajorCustomers": "美国陆军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/fabmds"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MIM104爱国者导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "e94c8d3cb7c464a7e7e1d075da5c1d75",
+            "Name": "MIM104爱国者导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "雷神公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "前身项目": "SAMD",
+              "数据来源": "designation-systems_20251217/fabmds"
+            }
+          }
+        ]
+      },
+      {
+        "name": "雷神公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "616dc04c18c34a25a99c5cf518d913d9",
+            "Name": "雷神公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "导弹系统设计与开发",
+            "KeyProducts": "MIM104爱国者导弹",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/fabmds"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "FABMDS",
+        "predicate": "制造",
+        "object": "通用电气"
+      },
+      {
+        "subject": "FABMDS",
+        "predicate": "发展为",
+        "object": "AADS70"
+      },
+      {
+        "subject": "AADS70",
+        "predicate": "发展为",
+        "object": "SAMD"
+      },
+      {
+        "subject": "SAMD",
+        "predicate": "发展为",
+        "object": "MIM104爱国者导弹"
+      },
+      {
+        "subject": "MIM104爱国者导弹",
+        "predicate": "制造",
+        "object": "雷神公司"
+      }
+    ]
+  }
+}

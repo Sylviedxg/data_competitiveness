@@ -1,0 +1,141 @@
+{
+  "dealStatus": 1,
+  "task_id": "fb96c1a7-997f-4029-954e-899077b77801",
+  "text_id": "AN_APS-120_2",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AN/APS-120/125/138/139",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "1423fbdbde931dba9ef015469f544288",
+            "Name": "AN/APS-120/125/138/139",
+            "Model": "AN/APS-120/125/138/139",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl//e3e13a78-a721-4fc1-a1cb-d1cd77e6a077/markdown_30/imgs/img_in_image_box_32_4_1163_405.jpg?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2025-11-20T07%3A49%3A03Z%2F-1%2F%2F0e993b6a9da389fecef53e6b8b199bc4642e14d0b257eec9ea3a69416c088e32",
+            "ExtendInfo": {
+              "中文名称": "机载预警雷达",
+              "生产厂商": "洛克希德·马丁公司海用系统和传感器分部",
+              "研制年代": "1968—1971 年(AN/APS-120)：1977—1984 年(AN/APS-125)：1983 年(AN/APS-138)：1987 年(AN/APS-139)",
+              "工作波段及频率": "UHF 波段",
+              "重量": "27.4kg",
+              "体积": "0.075m^{3}",
+              "电源功率要求": "425VA",
+              "数据来源": "世界航母雷达与电子战系统手册/AN_APS-120_2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "E-2C",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "1bebb9179e34456054ce797b0b73e16e",
+            "Name": "E-2C",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "E-2C",
+            "category_code": "",
+            "category_name": "鹰眼",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "美国",
+              "所属军种": "海军",
+              "搭载平台": "AN/APS-138 雷达",
+              "数据来源": "世界航母雷达与电子战系统手册/AN_APS-120_2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "洛克希德·马丁公司海用系统和传感器分部",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "196b7f8b9bcd13f62de6c27caf0874bd",
+            "Name": "洛克希德·马丁公司海用系统和传感器分部",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "雷达系统和传感器研发与制造",
+            "KeyProducts": "AN/APS-120/125/138/139 雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "世界航母雷达与电子战系统手册/AN_APS-120_2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "诺斯罗普·格鲁曼公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "d32c9f5228d8e644c4aa4575782f60e2",
+            "Name": "诺斯罗普·格鲁曼公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "生产预警飞机",
+            "KeyProducts": "E-2C 预警机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "世界航母雷达与电子战系统手册/AN_APS-120_2"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AN/APS-120/125/138/139",
+        "predicate": "使用",
+        "object": "E-2C"
+      },
+      {
+        "subject": "洛克希德·马丁公司海用系统和传感器分部",
+        "predicate": "制造",
+        "object": "AN/APS-120/125/138/139"
+      },
+      {
+        "subject": "诺斯罗普·格鲁曼公司",
+        "predicate": "制造",
+        "object": "E-2C"
+      }
+    ]
+  }
+}

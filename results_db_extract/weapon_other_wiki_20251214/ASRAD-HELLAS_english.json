@@ -1,0 +1,86 @@
+{
+  "dealStatus": 1,
+  "task_id": "7060eff1-a37c-471f-9634-feafeb8faff8",
+  "text_id": "ASRAD-HELLAS_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ASRAD Hellas",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "59de0bd0944222e3166ce4f924a4dc10",
+            "Name": "ASRAD Hellas",
+            "c_name": "",
+            "e_name": "",
+            "category": "先进的短程防空系统",
+            "origin_country": "德国",
+            "manufacturer": "莱茵金属公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "操作人员": "2人",
+              "主要武器": "STINGER导弹",
+              "部署方式": "固定防御,移动防御",
+              "应用场景": "区域防护,车队特遣部队,用户国家间的协同物流支持",
+              "系统优势": "部署迅速,反应速度快,多目标打击能力,运行可靠性高,系统自动运行,操作简便易于培训与维护,内置自动测试功能",
+              "兼容设备": "红外搜索与跟踪装置,二维/三维雷达",
+              "控制方式": "固定模式下可通过电缆与车辆分离以实现远程操控(最大操控距离为100米)",
+              "国家使用": "希腊,德国,芬兰",
+              "数据来源": "weapon_other_wiki_20251214/ASRAD-HELLAS_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "STINGER导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "662921ada857f21b40e4da6245ae960f",
+            "Name": "STINGER导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "使用限制": "移动过程中的俯仰/滚转加速度存在一定限制",
+              "数据来源": "weapon_other_wiki_20251214/ASRAD-HELLAS_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ASRAD Hellas",
+        "predicate": "使用",
+        "object": "STINGER导弹"
+      },
+      {
+        "subject": "希腊军队",
+        "predicate": "采购",
+        "object": "ASRAD Hellas"
+      },
+      {
+        "subject": "德国",
+        "predicate": "使用",
+        "object": "ASRAD Hellas"
+      },
+      {
+        "subject": "芬兰",
+        "predicate": "使用",
+        "object": "ASRAD Hellas"
+      }
+    ]
+  },
+  "error_msg": ""
+}

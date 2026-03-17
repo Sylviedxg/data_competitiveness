@@ -1,0 +1,155 @@
+{
+  "dealStatus": 1,
+  "task_id": "64aee484-93d3-4e63-bd5a-346bf5d43ec1",
+  "text_id": "karte044_OAR_M61",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "OAR M61",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "938f18207846cc27d2e718b4bd922c47",
+            "Name": "OAR M61",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "Rudi Ajavec A.C., Banja Luka, BIH",
+            "Comments": "该雷达被广泛应用于海岸防御与防空系统,例如作为SA-2地对空导弹的制导雷达。",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "1兆瓦(MW)",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "FAP13 Njuka卡车",
+            "Time": "",
+            "Status": "",
+            "image_url": "picimg1114401s.jpg",
+            "ExtendInfo": {
+              "工作频率": "S波段",
+              "脉冲重复频率(PRF)": "20,00090,000 Hz",
+              "脉冲宽度": "1秒",
+              "探测距离": "180公里",
+              "距离分辨率": "300米",
+              "精度": "100米",
+              "波束宽度": "1.3度",
+              "仰角范围": "50度",
+              "辐射模式": "余弦平方型辐射模式(cosecant squared radiation pattern)",
+              "数据来源": "radartutorial/karte044_OAR_M61"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Rudi Ajavec A.C.",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "5763038d969ce2f4f999c5f27bc56738",
+            "Name": "Rudi Ajavec A.C.",
+            "Country": "波斯尼亚和黑塞哥维那",
+            "FoundedYear": "",
+            "BusinessScope": "雷达设备制造",
+            "KeyProducts": "OAR M61雷达",
+            "MajorCustomers": "前南斯拉夫地区",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte044_OAR_M61"
+            }
+          }
+        ]
+      },
+      {
+        "name": "FAP13 Njuka",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "10e226c77b0a4243514e83526d8f930d",
+            "Name": "FAP13 Njuka",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "重量": "约44.13吨",
+              "制造商": "塞尔维亚",
+              "数据来源": "radartutorial/karte044_OAR_M61"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SA-2地对空导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "d2ee354d1cdda07f81215d6876bebbad",
+            "Name": "SA-2地对空导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "使用OAR M61雷达作为制导雷达",
+              "数据来源": "radartutorial/karte044_OAR_M61"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "OAR M61",
+        "predicate": "制造",
+        "object": "Rudi Ajavec A.C."
+      },
+      {
+        "subject": "OAR M61",
+        "predicate": "使用",
+        "object": "FAP13 Njuka"
+      },
+      {
+        "subject": "OAR M61",
+        "predicate": "使用",
+        "object": "SA-2地对空导弹"
+      }
+    ]
+  }
+}

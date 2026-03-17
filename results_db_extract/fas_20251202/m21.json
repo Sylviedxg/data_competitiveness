@@ -1,0 +1,141 @@
+{
+  "dealStatus": 1,
+  "task_id": "66be5102-ba95-4477-a123-274daa7c9942",
+  "text_id": "m21",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "M21远程感应化学武器报警器",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "56fa896236a88046bea604ec653cf68a",
+            "Name": "M21远程感应化学武器报警器",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "m21s.jpg",
+            "ExtendInfo": {
+              "检测范围": "最远5公里",
+              "工作原理": "被动红外技术",
+              "工作频率": "812微米波段",
+              "核心部件": "迈克尔逊干涉仪",
+              "检测能力": "检测神经性或糜烂性化学武器蒸气云",
+              "使用方式": "安装在三脚架上或与FOX侦察车配合使用",
+              "检测方式": "接收并分析红外信号并与已知化学武器的光谱数据进行比对",
+              "警报方式": "发出警报音并有指示灯提示操作员具体在哪个视场范围内发现了目标",
+              "视场范围": "七个不同的视场范围自动扫描60度的弧形区域",
+              "部署单位": "核生化侦察小组",
+              "生产厂商": "Intellitec公司(前身为Brunswick Defense)",
+              "生产时间": "1995年5月签订生产合同",
+              "投入使用时间": "1996年底",
+              "测试结果": "检测精度远超设计要求",
+              "技术背景": "基于20世纪50年代末的红外技术研究",
+              "改进功能": "集成式支架结构自动升起M21报警器以扫描周围区域",
+              "用户指南": "开发了专门的用户指南以帮助士兵更好地使用该设备",
+              "数据来源": "fas_20251202/m21"
+            }
+          }
+        ]
+      },
+      {
+        "name": "FOX侦察车",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "9039d6d7287e62bc0d82b7cfd656c187",
+            "Name": "FOX侦察车",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "核生化侦察",
+              "配备设备": "集成式支架结构用于自动升起M21报警器",
+              "使用方式": "与M21报警器配合使用执行监视或侦察任务",
+              "数据来源": "fas_20251202/m21"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Intellitec公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "8e08484bad6847fbc6546e2673b9d4db",
+            "Name": "Intellitec公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "前称": "Brunswick Defense",
+              "生产产品": "M21报警器",
+              "生产数量": "156台",
+              "生产时间": "1995年5月签订生产合同",
+              "数据来源": "fas_20251202/m21"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军核生化防御司令部",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "aabf8b8715cf16b72351ec6c365853fe",
+            "Name": "美国陆军核生化防御司令部",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "重组": "开始重组为自主运作的团队结构",
+              "数据来源": "fas_20251202/m21"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "M21远程感应化学武器报警器",
+        "predicate": "驻扎",
+        "object": "核生化侦察小组"
+      },
+      {
+        "subject": "M21远程感应化学武器报警器",
+        "predicate": "协同",
+        "object": "FOX侦察车"
+      },
+      {
+        "subject": "Intellitec公司",
+        "predicate": "制造",
+        "object": "M21远程感应化学武器报警器"
+      },
+      {
+        "subject": "美国陆军核生化防御司令部",
+        "predicate": "重组",
+        "object": "自主运作的团队结构"
+      },
+      {
+        "subject": "Edgewood研究开发与工程中心",
+        "predicate": "提供",
+        "object": "团队成员"
+      }
+    ]
+  }
+}

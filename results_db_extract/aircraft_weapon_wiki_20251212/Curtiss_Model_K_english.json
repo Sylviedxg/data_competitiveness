@@ -1,0 +1,101 @@
+{
+  "dealStatus": 1,
+  "task_id": "47edf23e-ee19-4b79-a1c4-52628117937f",
+  "text_id": "Curtiss_Model_K_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "柯蒂斯K型飞艇",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "d96dd8462052b5334b500ad1d8d55035",
+            "Name": "柯蒂斯K型飞艇",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "美国",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类别中文名称": "飞艇",
+              "制造商": "柯蒂斯飞机公司",
+              "主要客户": "俄罗斯帝国海军",
+              "长度": "31英尺5英寸(9.58米)",
+              "翼展": "55英尺10英寸(17.01米)",
+              "翼面积": "592平方英尺(55.0平方米)",
+              "空重": "2,700磅(1,225千克)",
+              "总重": "3,900磅(1,769千克)",
+              "动力系统": "1台柯蒂斯VX发动机(Curtiss VX),功率150马力(110千瓦)",
+              "最大速度": "70英里/小时(110公里/小时)",
+              "航程": "364英里(586公里)",
+              "爬升率": "150英尺/分钟(0.76米/秒)",
+              "机组人员": "3人",
+              "数据来源": "aircraft_weapon_wiki_20251212/Curtiss_Model_K_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "柯蒂斯飞机公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "9745e4b8793042a6f4c2511e34bf0313",
+            "Name": "柯蒂斯飞机公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "柯蒂斯K型飞艇",
+            "MajorCustomers": "俄罗斯帝国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Curtiss_Model_K_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "俄罗斯帝国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "4b98686701a6f58f1b05a9d99848958c",
+            "Name": "俄罗斯帝国海军",
+            "ServiceBranch": "海军",
+            "Country": "俄罗斯帝国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Curtiss_Model_K_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "柯蒂斯K型飞艇",
+        "predicate": "制造",
+        "object": "柯蒂斯飞机公司"
+      },
+      {
+        "subject": "柯蒂斯K型飞艇",
+        "predicate": "驻扎",
+        "object": "俄罗斯帝国海军"
+      }
+    ]
+  }
+}

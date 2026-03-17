@@ -1,0 +1,99 @@
+{
+  "dealStatus": 1,
+  "task_id": "ee60eb14-3121-41f4-80a0-d9db8b08c8ba",
+  "text_id": "Fox_Harbour_Air_Station",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "福克斯港雷达站",
+        "type": "雷达站",
+        "attributes": [
+          {
+            "ID": "867bf6be1c47da4a13bd8878bb31a861",
+            "Name": "福克斯港雷达站",
+            "Location": "纽芬兰与拉布拉多省",
+            "Operator": "",
+            "Description": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "控制机构": "航空航天防御司令部",
+              "代码": "N27C",
+              "类型": "雷达站",
+              "备注": "曾隶属于美国空军的通用监视雷达网络，主要负责圣路易斯地区的空中监视任务",
+              "数据来源": "radar_wikipedia_20251210/Fox_Harbour_Air_Station"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第922战斗机管制与预警中队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "672d036b67be5d7d12d01812b275cb94",
+            "Name": "第922战斗机管制与预警中队",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radar_wikipedia_20251210/Fox_Harbour_Air_Station"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "2a232bf8f1238cad4949229eabac7659",
+            "Name": "美国空军",
+            "ServiceBranch": "",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radar_wikipedia_20251210/Fox_Harbour_Air_Station"
+            }
+          }
+        ]
+      },
+      {
+        "name": "航空航天防御司令部",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "708becd8436efb2924bc792e97d4c9f3",
+            "Name": "航空航天防御司令部",
+            "ServiceBranch": "",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radar_wikipedia_20251210/Fox_Harbour_Air_Station"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "福克斯港雷达站",
+        "predicate": "隶属",
+        "object": "航空航天防御司令部"
+      },
+      {
+        "subject": "福克斯港雷达站",
+        "predicate": "驻扎",
+        "object": "第922战斗机管制与预警中队"
+      },
+      {
+        "subject": "第922战斗机管制与预警中队",
+        "predicate": "隶属",
+        "object": "美国空军"
+      }
+    ]
+  },
+  "error_msg": ""
+}

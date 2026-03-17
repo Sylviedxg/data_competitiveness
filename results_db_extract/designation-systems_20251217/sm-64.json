@@ -1,0 +1,146 @@
+{
+  "dealStatus": 1,
+  "task_id": "17209a63-d781-40f7-8514-23ccb41d7fd6",
+  "text_id": "sm-64",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "SM64/Navaho系列导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "6ae1b1362ae358802bad9a305415851f",
+            "Name": "SM64/Navaho系列导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "北美公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "射程": "5,600千米(3,500英里);10,000千米(6,300英里)",
+              "飞行速度": "马赫2.75;马赫3.25",
+              "最大飞行高度": "24,000米(80,000英尺)",
+              "弹头类型": "无独立弹头;配备W39热核弹头(当量4兆吨)",
+              "推进系统": "2台Wright XRJ47W5冲压发动机(推力各36千牛顿/8,000磅);North American XLR71NA1液体燃料火箭(推力1070千牛顿/240,000磅);North American XLR83NA1液体燃料火箭(推力1800千牛顿/405,000磅)",
+              "助推器直径": "1.78米(5英尺10英寸);2.4米(7英尺10英寸)",
+              "导弹重量": "27,200千克(60,000磅)",
+              "助推器重量": "34,000千克(75,000磅);54,600千克(120,500磅);81,500千克(180,000磅)",
+              "资料来源": "James N. Gibson: The Navaho Missile Project, Schiffer Publishing Ltd, 1996年; Bill Gunston: The Illustrated Encyclopedia of Rockets and Missiles, Salamander Books Ltd, 1979年; Jay Miller: The XPlanes, X1 to X45, Midland Publishing, 2001年; Tim Johnson: Space Launch Report网站(原链接已失效,失效日期:2005年6月10日)",
+              "最后更新时间": "2002年12月1日",
+              "数据来源": "designation-systems_20251217/sm-64"
+            }
+          }
+        ]
+      },
+      {
+        "name": "北美公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "6995743fc2b3c9f7cf362b5a5a6371b7",
+            "Name": "北美公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "航空航天研发",
+            "KeyProducts": "SM64/Navaho系列导弹",
+            "MajorCustomers": "美国陆军航空队",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/sm-64"
+            }
+          }
+        ]
+      },
+      {
+        "name": "N6惯性导航系统",
+        "type": "导航系统",
+        "attributes": [
+          {
+            "ID": "8cbb83952538d399a2f3844d31475883",
+            "Name": "N6惯性导航系统",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "北美公司",
+            "Comments": "",
+            "Country": "",
+            "AidType": "",
+            "Frequency": "",
+            "Channel": "",
+            "Range": "",
+            "Modulation": "",
+            "Azimuth": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/sm-64"
+            }
+          }
+        ]
+      },
+      {
+        "name": "无线电指令传输与数据链路系统",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "916d539f1cfee4f3b924ad4f993b3920",
+            "Name": "无线电指令传输与数据链路系统",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "北美公司",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/sm-64"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "SM64/Navaho系列导弹",
+        "predicate": "制造",
+        "object": "北美公司"
+      },
+      {
+        "subject": "SM64/Navaho系列导弹",
+        "predicate": "使用",
+        "object": "N6惯性导航系统"
+      },
+      {
+        "subject": "SM64/Navaho系列导弹",
+        "predicate": "使用",
+        "object": "无线电指令传输与数据链路系统"
+      },
+      {
+        "subject": "北美公司",
+        "predicate": "制造",
+        "object": "SM64/Navaho系列导弹"
+      }
+    ]
+  }
+}

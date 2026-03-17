@@ -1,0 +1,137 @@
+{
+  "dealStatus": 1,
+  "task_id": "86b9ee1d-e0ec-49d6-90b6-07157df38d98",
+  "text_id": "q-73",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "XRQ73A",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "57a08e5694819a97bcd746852f279d96",
+            "Name": "XRQ73A",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "重量": "570 公斤(1250 磅)",
+              "首次飞行预计时间": "2024 年底",
+              "推进系统": "混合电动推进技术",
+              "体型": "略大于 XRQ72A",
+              "备注": "编号 73 在诺斯罗普格鲁曼的无人机系列中属于不连续的编号，但显然它是为了延续 XRQ72A 的研发路线而选择的",
+              "数据来源": "designation-systems_20251217/q-73"
+            }
+          }
+        ]
+      },
+      {
+        "name": "XRQ72A Great Horned Owl",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "b3b0f22d6019efeeb50f120d5e42a08e",
+            "Name": "XRQ72A Great Horned Owl",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "XRQ73A 的直接继任者",
+              "数据来源": "designation-systems_20251217/q-73"
+            }
+          }
+        ]
+      },
+      {
+        "name": "诺斯罗普格鲁曼",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "ca85d9366e4f9a571ae1c2a7aa186f2d",
+            "Name": "诺斯罗普格鲁曼",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "无人机研发与制造",
+            "KeyProducts": "XRQ72A Great Horned Owl, XRQ73A",
+            "MajorCustomers": "DARPA",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/q-73"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Scaled Composites",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "7033f7720be86bad9942bb8047bc9ec5",
+            "Name": "Scaled Composites",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "诺斯罗普格鲁曼子公司，负责 XRQ73A 主要研发工作",
+              "数据来源": "designation-systems_20251217/q-73"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "XRQ73A",
+        "predicate": "继任",
+        "object": "XRQ72A Great Horned Owl"
+      },
+      {
+        "subject": "诺斯罗普格鲁曼",
+        "predicate": "制造",
+        "object": "XRQ73A"
+      },
+      {
+        "subject": "Scaled Composites",
+        "predicate": "制造",
+        "object": "XRQ73A"
+      },
+      {
+        "subject": "DARPA",
+        "predicate": "制造",
+        "object": "XRQ73A"
+      }
+    ]
+  }
+}

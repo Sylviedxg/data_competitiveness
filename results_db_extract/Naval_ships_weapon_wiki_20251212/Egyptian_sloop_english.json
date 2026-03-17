@@ -1,0 +1,129 @@
+{
+  "dealStatus": 1,
+  "task_id": "991adeff-7fa3-45d5-b265-efbc5f84b7ef",
+  "text_id": "Egyptian_sloop_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "埃米尔法鲁克号",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "0971b9c14103fee36874a17a54f11d36",
+            "Name": "埃米尔法鲁克号",
+            "vessel_name": "Emir Farouk",
+            "vessel_c_name": "埃米尔法鲁克号",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "75.3米",
+            "width": "10.4米",
+            "height": "",
+            "gross_tonnage": "1,441吨",
+            "deadweight": "",
+            "build_year": "1926年",
+            "service_status_code": "已沉没",
+            "service_status_name": "沉没",
+            "registry_port": "泰恩赛德",
+            "country_code": "",
+            "country_name": "埃及",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "军用",
+            "update_time": "1948年10月22日",
+            "image_url": "",
+            "ExtendInfo": {
+              "武器装备": "1门5740毫米霍奇基斯Mk I型火炮, 4门7.787毫米口径火炮",
+              "所属国家": "埃及",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Egyptian_sloop_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "霍桑莱斯利",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "0a6fcddc6ce95289f2c9eaaaa75cc350",
+            "Name": "霍桑莱斯利",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "舰船建造",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "霍桑莱斯利",
+              "英文名称": "Hawthorn Leslie",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Egyptian_sloop_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "约阿夫行动",
+        "type": "事件",
+        "attributes": [
+          {
+            "ID": "f69c907a62f6fc8a3e01f0bdf2cd2e65",
+            "Name": "约阿夫行动",
+            "event_name": "约阿夫行动",
+            "event_type": "军事行动",
+            "occurrence_time": "1948年10月22日",
+            "location": "加沙地带附近的地中海海域",
+            "initiator": "以色列海军",
+            "participant": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Egyptian_sloop_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "阿拉伯-以色列战争",
+        "type": "事件",
+        "attributes": [
+          {
+            "ID": "9f1703ed5c46304114215fcafd951c0b",
+            "Name": "阿拉伯-以色列战争",
+            "event_name": "阿拉伯-以色列战争",
+            "event_type": "战争",
+            "occurrence_time": "1948年",
+            "location": "",
+            "initiator": "",
+            "participant": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Egyptian_sloop_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "埃米尔法鲁克号",
+        "predicate": "制造",
+        "object": "霍桑莱斯利"
+      },
+      {
+        "subject": "埃米尔法鲁克号",
+        "predicate": "参与",
+        "object": "约阿夫行动"
+      },
+      {
+        "subject": "约阿夫行动",
+        "predicate": "隶属",
+        "object": "阿拉伯-以色列战争"
+      }
+    ]
+  }
+}

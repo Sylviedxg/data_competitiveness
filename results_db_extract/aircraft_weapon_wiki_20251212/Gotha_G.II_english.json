@@ -1,0 +1,113 @@
+{
+  "dealStatus": 1,
+  "task_id": "c27c830b-a48a-459a-b9a8-ad08a7f86523",
+  "text_id": "Gotha_G.II_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "G.II",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "b8d6b7df08b1fcb5aaecd0b0ef7b887e",
+            "Name": "G.II",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "轰炸机",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Gothaer Waggonfabrik AG",
+              "设计师": "Hans Burkhard",
+              "主要使用者": "德国帝国空军(Luftstreitkrfte)",
+              "生产数量": "11架",
+              "首飞时间": "1916年3月",
+              "机身材料": "前部为胶合板,其余部分为织物",
+              "动力系统": "2台梅赛德斯D.IV直列八缸发动机(每台输出功率160千瓦),驱动推进式螺旋桨",
+              "起落架": "四轮式结构(每个发动机舱前后各装有一对轮子),旨在防止飞机在着陆时前倾",
+              "机组人员": "3人",
+              "武器装备": "2挺7.92毫米机枪",
+              "最大速度": "135公里/小时",
+              "续航时间": "4小时",
+              "爬升率": "1.8米/秒",
+              "升空高度": "3,000米需28分钟,4,000米需41分钟",
+              "服役情况": "G.II于1916年8月正式投入作战,首批生产的10架中有8架被部署到巴尔干前线。另外2架中,1架留在了Gothaer工厂,另一架在测试中严重受损。目前尚无关于该机型在战斗中的具体表现记录;在服役期间,同一时间仅有最多4架飞机处于可用状态;到1917年2月,仅剩1架飞机仍在使用。",
+              "发动机问题": "梅赛德斯D.IV存在严重的曲轴振动问题,导致频繁故障",
+              "总结": "G.II是一款重型轰炸机,具有较高的机动性和一定的生存能力,但在实际作战中存在性能局限(如载弹量不足起落架设计缺陷等)。尽管经历了多次改进,但其最终仍未能成为德国军队的主力轰炸机。",
+              "数据来源": "aircraft_weapon_wiki_20251212/Gotha_G.II_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国帝国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "faf5bcce5988c9a50f4c85a0ac758332",
+            "Name": "德国帝国空军",
+            "ServiceBranch": "空军",
+            "Country": "德国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Gotha_G.II_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "梅赛德斯D.IV",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "ab1dc18aba421b939538ea58661b994a",
+            "Name": "梅赛德斯D.IV",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "梅赛德斯",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "问题": "存在严重的曲轴振动问题,导致频繁故障",
+              "数据来源": "aircraft_weapon_wiki_20251212/Gotha_G.II_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "G.II",
+        "predicate": "制造",
+        "object": "Gothaer Waggonfabrik AG"
+      },
+      {
+        "subject": "G.II",
+        "predicate": "使用",
+        "object": "德国帝国空军"
+      },
+      {
+        "subject": "G.II",
+        "predicate": "使用",
+        "object": "梅赛德斯D.IV"
+      }
+    ]
+  }
+}

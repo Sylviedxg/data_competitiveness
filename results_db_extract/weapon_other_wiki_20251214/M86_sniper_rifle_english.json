@@ -1,0 +1,110 @@
+{
+  "dealStatus": 1,
+  "task_id": "d31f82ed-dc1c-493c-ad10-bf66f4a683a1",
+  "text_id": "M86_sniper_rifle_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "M86狙击步枪",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "71ab166792dcae47eff64ea9c7d1fd1f",
+            "Name": "M86狙击步枪",
+            "c_name": "",
+            "e_name": "",
+            "category": "狙击步枪",
+            "origin_country": "美国",
+            "manufacturer": "哈里斯枪械公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "弹药类型": "7.6251毫米北约弹膛",
+              "弹匣容量": "5发弹药的弹匣",
+              "支持其他口径": ".300温彻斯特马格南或.338拉普阿马格南",
+              "数据来源": "weapon_other_wiki_20251214/M86_sniper_rifle_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "哈里斯枪械公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "6f366b82425043b4d59270a0958f8e30",
+            "Name": "哈里斯枪械公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "制造狙击步枪",
+            "KeyProducts": "M86狙击步枪, M89狙击步枪",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/M86_sniper_rifle_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "M89狙击步枪",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "b7953e9a137f3daa296e5943cdd1d9d7",
+            "Name": "M89狙击步枪",
+            "c_name": "",
+            "e_name": "",
+            "category": "狙击步枪",
+            "origin_country": "",
+            "manufacturer": "哈里斯枪械公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "结构特点": "与M86基本相同,但采用了具有改进握把设计的枪托",
+              "数据来源": "weapon_other_wiki_20251214/M86_sniper_rifle_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国武装部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "4f861d07487b19efb9a7e2eb4079dc9d",
+            "Name": "美国武装部队",
+            "ServiceBranch": "海军海豹突击队, 三角洲特种部队",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/M86_sniper_rifle_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "M86狙击步枪",
+        "predicate": "制造",
+        "object": "哈里斯枪械公司"
+      },
+      {
+        "subject": "M89狙击步枪",
+        "predicate": "制造",
+        "object": "哈里斯枪械公司"
+      },
+      {
+        "subject": "美国武装部队",
+        "predicate": "使用",
+        "object": "M86狙击步枪"
+      }
+    ]
+  }
+}

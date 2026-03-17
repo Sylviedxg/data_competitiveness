@@ -1,0 +1,112 @@
+{
+  "dealStatus": 1,
+  "task_id": "fa19929c-8a56-4d41-b734-c9482e1bc300",
+  "text_id": "Fokker_S.III_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Fokker S.III",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "21a26b90ba734d38bb86478fec2b0cd9",
+            "Name": "Fokker S.III",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类别中文名称": "教练机",
+              "制造商": "福克公司",
+              "所属国家": "荷兰",
+              "数据来源": "aircraft_weapon_wiki_20251212/Fokker_S.III_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "福克公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "9135c755c84cd15c80eb7ade4341ac78",
+            "Name": "福克公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "Fokker S.III",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Fokker_S.III_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "丹麦皇家空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "8868266f31a6ad1d9a777b727ff2a3bc",
+            "Name": "丹麦皇家空军",
+            "ServiceBranch": "空军",
+            "Country": "丹麦",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Fokker_S.III_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "荷兰皇家海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "966fc753d27cfcd7c509e62e1a66542e",
+            "Name": "荷兰皇家海军",
+            "ServiceBranch": "海军",
+            "Country": "荷兰",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Fokker_S.III_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Fokker S.III",
+        "predicate": "隶属",
+        "object": "丹麦皇家空军"
+      },
+      {
+        "subject": "Fokker S.III",
+        "predicate": "隶属",
+        "object": "荷兰皇家海军"
+      },
+      {
+        "subject": "福克公司",
+        "predicate": "制造",
+        "object": "Fokker S.III"
+      }
+    ]
+  }
+}

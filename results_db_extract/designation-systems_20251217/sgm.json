@@ -1,0 +1,188 @@
+{
+  "dealStatus": 1,
+  "task_id": "993a8c2f-51ed-4800-a2fe-23753e4b5521",
+  "text_id": "sgm",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "GBU69B",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "6ff525dacb9162d21fc9f385eb4ae338",
+            "Name": "GBU69B",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "Dynetics",
+            "length": "1.07米(3.5英尺)",
+            "weight": "27公斤(60磅)",
+            "image_url": "图片说明: GBU69B是一种通过管状发射装置投射的精确制导滑翔炸弹,配备了GPS导航系统以及半主动激光制导装置,可用于攻击移动目标。其空气动力学设计包括:一块可在发射后旋转至飞行状态的整块式机翼,以及三个格栅结构的尾翼。该武器还具备双向数据链功能,用于在飞行过程中更新目标信息。",
+            "ExtendInfo": {
+              "直径": "11.4厘米(4.5英寸)",
+              "翼展": "71厘米(28英寸)",
+              "射程": "37公里(20海里)",
+              "弹头类型": "爆炸碎片弹头(重量:16公斤/36磅)",
+              "备注": "部分数据来源可能存在细微差异,因此以下参数仅供参考。",
+              "更新日期": "2024年2月4日",
+              "数据来源": "designation-systems_20251217/sgm"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Dynetics",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "8c4654256108b6a618c2b1f12983d791",
+            "Name": "Dynetics",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "研发精确制导武器",
+            "KeyProducts": "GBU69B",
+            "MajorCustomers": "美国特种作战司令部(SOCOM)",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/sgm"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国特种作战司令部",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "fbda2dabd9228a02046ac571081139dd",
+            "Name": "美国特种作战司令部",
+            "ServiceBranch": "特种作战",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/sgm"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AC130J",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "50db2378f33b762c01691e75c512aa96",
+            "Name": "AC130J",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "AC130J",
+            "category_code": "",
+            "category_name": "空中炮艇机",
+            "country_code": "",
+            "country_name": "美国",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "是",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/sgm"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MQ1C灰鹰",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "fbb6bf40da8191c2e95c64088d6d7a35",
+            "Name": "MQ1C灰鹰",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "MQ1C",
+            "category_code": "",
+            "category_name": "灰鹰无人机",
+            "country_code": "",
+            "country_name": "美国",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "是",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/sgm"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MQ9A死神",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "701ff84be1c2327b4d2c73d8306aa8cd",
+            "Name": "MQ9A死神",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "MQ9A",
+            "category_code": "",
+            "category_name": "死神无人机",
+            "country_code": "",
+            "country_name": "美国",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "是",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/sgm"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Dynetics",
+        "predicate": "制造",
+        "object": "GBU69B"
+      },
+      {
+        "subject": "美国特种作战司令部",
+        "predicate": "使用",
+        "object": "GBU69B"
+      },
+      {
+        "subject": "GBU69B",
+        "predicate": "使用",
+        "object": "AC130J"
+      },
+      {
+        "subject": "GBU69B",
+        "predicate": "使用",
+        "object": "MQ1C灰鹰"
+      },
+      {
+        "subject": "GBU69B",
+        "predicate": "使用",
+        "object": "MQ9A死神"
+      }
+    ]
+  }
+}

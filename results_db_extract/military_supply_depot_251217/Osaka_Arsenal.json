@@ -1,0 +1,127 @@
+{
+  "dealStatus": 1,
+  "task_id": "718d5a64-82b8-4cdb-ae65-a161daf020ac",
+  "text_id": "Osaka_Arsenal",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "大阪兵工厂",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "d52ba3d9963f0930a7e71a015aba9ee7",
+            "Name": "大阪兵工厂",
+            "Country": "",
+            "FoundedYear": "1870年",
+            "BusinessScope": "武器制造",
+            "KeyProducts": "枪支、弹药、手榴弹",
+            "MajorCustomers": "日本帝国陆军",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "大阪城堡周边的道路和铁路线交汇处",
+              "所属国家": "日本",
+              "建造年份": "1870年",
+              "服务状态": "关闭",
+              "服务状态名称": "关闭",
+              "更新日期": "1945年",
+              "数据来源": "military_supply_depot_251217/Osaka_Arsenal"
+            }
+          }
+        ]
+      },
+      {
+        "name": "日本帝国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "74462504bb211a853da848cdc46b47a8",
+            "Name": "日本帝国陆军",
+            "ServiceBranch": "陆军",
+            "Country": "日本",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Osaka_Arsenal"
+            }
+          }
+        ]
+      },
+      {
+        "name": "村正次",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "26d43a3780e15c570db759b6aeedfe97",
+            "Name": "村正次",
+            "FullName": "村正次",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "日本",
+            "BirthPlace": "日本",
+            "CurrentPosition": "军事将领",
+            "Organization": "日本帝国陆军",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Osaka_Arsenal"
+            }
+          }
+        ]
+      },
+      {
+        "name": "大阪城堡公园",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "43654e6babc8c0ebd89f24e6592c0e72",
+            "Name": "大阪城堡公园",
+            "Location": "大阪城堡周边",
+            "Description": "战后部分土地被改造成公园",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Osaka_Arsenal"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "大阪兵工厂",
+        "predicate": "制造",
+        "object": "枪支"
+      },
+      {
+        "subject": "大阪兵工厂",
+        "predicate": "制造",
+        "object": "弹药"
+      },
+      {
+        "subject": "大阪兵工厂",
+        "predicate": "制造",
+        "object": "手榴弹"
+      },
+      {
+        "subject": "大阪兵工厂",
+        "predicate": "隶属",
+        "object": "日本帝国陆军"
+      },
+      {
+        "subject": "村正次",
+        "predicate": "提议",
+        "object": "大阪兵工厂"
+      },
+      {
+        "subject": "大阪兵工厂",
+        "predicate": "位于",
+        "object": "大阪城堡周边"
+      }
+    ]
+  }
+}

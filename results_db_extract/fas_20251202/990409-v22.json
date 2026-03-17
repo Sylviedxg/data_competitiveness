@@ -1,0 +1,156 @@
+{
+  "dealStatus": 1,
+  "task_id": "7b428663-f4b3-4158-a000-26981cdd2b53",
+  "text_id": "990409-v22",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "MV22鱼鹰直升机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "148afbf1657575eb4ae0653eebc7e73c",
+            "Name": "MV22鱼鹰直升机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/990409-v22"
+            }
+          }
+        ]
+      },
+      {
+        "name": "EFW公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "d6ac8af11d2d9938483f5b4f2e6d52fe",
+            "Name": "EFW公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "生产平板显示器",
+            "KeyProducts": "AMLCD显示器",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/990409-v22"
+            }
+          }
+        ]
+      },
+      {
+        "name": "主动矩阵液晶显示器",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "77d9e4d8cab4de970628bcaf65cdb690",
+            "Name": "主动矩阵液晶显示器",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "EFW公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "AMLCD",
+              "别名": "平板显示器",
+              "数据来源": "fas_20251202/990409-v22"
+            }
+          }
+        ]
+      },
+      {
+        "name": "阴极射线管",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "cbc37c5b11e6efd4f616329b18345ba3",
+            "Name": "阴极射线管",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "别名": "CRT显示器",
+              "数据来源": "fas_20251202/990409-v22"
+            }
+          }
+        ]
+      },
+      {
+        "name": "马里兰州帕图森特河海军航空站",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "a6a3663f4b6c05a5162f3a30d2587287",
+            "Name": "马里兰州帕图森特河海军航空站",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "马里兰州帕图森特河",
+              "数据来源": "fas_20251202/990409-v22"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "EFW公司",
+        "predicate": "制造",
+        "object": "主动矩阵液晶显示器"
+      },
+      {
+        "subject": "MV22鱼鹰直升机",
+        "predicate": "使用",
+        "object": "主动矩阵液晶显示器"
+      },
+      {
+        "subject": "MV22鱼鹰直升机",
+        "predicate": "位于",
+        "object": "马里兰州帕图森特河海军航空站"
+      }
+    ]
+  }
+}

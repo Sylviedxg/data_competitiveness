@@ -1,0 +1,87 @@
+{
+  "dealStatus": 1,
+  "task_id": "d952a81e-a21d-4ebb-8ce9-3e1e1583178c",
+  "text_id": "an-alq-155",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANALQ155",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "21de8839af3058f8c14f73704c4a57b1",
+            "Name": "ANALQ155",
+            "c_name": "",
+            "e_name": "Power Management System",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类别": "电子对抗系统",
+              "型号": "ANALQ155",
+              "开发时间": "20世纪70年代",
+              "使用平台": "B-52轰炸机",
+              "故障间隔时间": "较短",
+              "内部使用技术": "反向波振荡器",
+              "技术缺陷": "较低的MTBF",
+              "替代技术": "行波管",
+              "替代技术优点": "更可靠且易于维护",
+              "采购时间": "20世纪90年代中期",
+              "预计使用期限": "至2010年",
+              "解决方案实施时间": "1998财年",
+              "数据来源": "fas_20251202/an-alq-155"
+            }
+          }
+        ]
+      },
+      {
+        "name": "B-52轰炸机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "356749c1426e42fe255f10a4e55e4445",
+            "Name": "B-52轰炸机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载设备": "ANALQ155",
+              "数据来源": "fas_20251202/an-alq-155"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANALQ155",
+        "predicate": "使用",
+        "object": "B-52轰炸机"
+      },
+      {
+        "subject": "B-52轰炸机",
+        "predicate": "使用",
+        "object": "ANALQ155"
+      }
+    ]
+  }
+}

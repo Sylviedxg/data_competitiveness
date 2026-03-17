@@ -1,0 +1,173 @@
+{
+  "dealStatus": 1,
+  "task_id": "8809241d-7407-48b0-94f7-82a531e610d5",
+  "text_id": "Lima_Army_Tank_Plant",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "联合系统制造中心",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "d329db3083e3c9b5b0d86462df53da02",
+            "Name": "联合系统制造中心",
+            "Location": "俄亥俄州利马市(Lima, Ohio)",
+            "Description": "该工厂隶属于美国国防部(Department of Defense),由通用动力公司(General Dynamics)负责运营。",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "坦克制造与维修设施",
+              "控制方": "美国国防部",
+              "运营方": "通用动力公司(General Dynamics Land Systems)",
+              "员工代表组织": "UAW Local 2075工会",
+              "现状": "仍为美国所有军种提供装备支持,由国防部直接管理",
+              "数据来源": "military_supply_depot_251217/Lima_Army_Tank_Plant"
+            }
+          }
+        ]
+      },
+      {
+        "name": "通用动力公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "781c7f871e0bb0e87f4a32674587a161",
+            "Name": "通用动力公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "坦克制造与维修",
+            "KeyProducts": "M1 Abrams坦克",
+            "MajorCustomers": "美国国防部",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Lima_Army_Tank_Plant"
+            }
+          }
+        ]
+      },
+      {
+        "name": "M1 Abrams坦克",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "d9fe4501d09baf392f79a158483bc658",
+            "Name": "M1 Abrams坦克",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "通用动力公司",
+            "length": "",
+            "weight": "",
+            "image_url": "从 [ ] 中获取",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Lima_Army_Tank_Plant"
+            }
+          }
+        ]
+      },
+      {
+        "name": "M1A1 Abrams坦克",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "26c52bb36651a70ee3d8142470b1b9c0",
+            "Name": "M1A1 Abrams坦克",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "通用动力公司",
+            "length": "",
+            "weight": "",
+            "image_url": "从 [ ] 中获取",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Lima_Army_Tank_Plant"
+            }
+          }
+        ]
+      },
+      {
+        "name": "唐纳德特朗普",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "eca32a3c74b021305002d94aac5bef61",
+            "Name": "唐纳德特朗普",
+            "FullName": "唐纳德特朗普",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "美国",
+            "BirthPlace": "",
+            "CurrentPosition": "总统",
+            "Organization": "美国政府",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Lima_Army_Tank_Plant"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "c50aca487c883f8401b218a7dbf8e9c4",
+            "Name": "美国陆军",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Lima_Army_Tank_Plant"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "联合系统制造中心",
+        "predicate": "隶属",
+        "object": "美国国防部"
+      },
+      {
+        "subject": "联合系统制造中心",
+        "predicate": "运营方",
+        "object": "通用动力公司"
+      },
+      {
+        "subject": "通用动力公司",
+        "predicate": "制造",
+        "object": "M1 Abrams坦克"
+      },
+      {
+        "subject": "通用动力公司",
+        "predicate": "制造",
+        "object": "M1A1 Abrams坦克"
+      },
+      {
+        "subject": "唐纳德特朗普",
+        "predicate": "访问",
+        "object": "联合系统制造中心"
+      },
+      {
+        "subject": "美国陆军",
+        "predicate": "采购",
+        "object": "M1 Abrams坦克"
+      },
+      {
+        "subject": "美国陆军",
+        "predicate": "采购",
+        "object": "M1A1 Abrams坦克"
+      }
+    ]
+  }
+}

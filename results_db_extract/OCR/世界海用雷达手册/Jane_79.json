@@ -1,0 +1,83 @@
+{
+  "dealStatus": 1,
+  "task_id": "76498208-500a-4683-b975-f6afe7945394",
+  "text_id": "Jane_79",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "CMR-91",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "2eb03f88acb4408f8171d6b4336ca13b",
+            "Name": "CMR-91",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "对空和对海监视",
+              "频段及频率": "I(8GHz~10GHz)",
+              "研制厂商": "Canadian Marconi Company",
+              "技术特点": "固态调制器、常规和交替脉冲(长、短脉冲交替)模式、低噪声、对数中频接收机、通过 RS-232 接口实现的远程控制和可变的扇区消隐",
+              "发射机峰值功率": "25kW",
+              "脉冲宽度": "0.1μs ~ 1.2μs，步长 0.05μs",
+              "重复频率": "可由工厂编程以满足用户需求，有最大占空比0.1%。常见值为 1000Hz, 3000Hz(常规模式) 900Hz(交替模式)",
+              "数据来源": "世界海用雷达手册/Jane_79"
+            }
+          }
+        ]
+      },
+      {
+        "name": "加拿大",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "e33d86f10b44c0d35388573343148b3f",
+            "Name": "加拿大",
+            "Code": "CANADA",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "世界海用雷达手册/Jane_79"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "CMR-91",
+        "predicate": "制造",
+        "object": "Canadian Marconi Company"
+      },
+      {
+        "subject": "CMR-91",
+        "predicate": "位于",
+        "object": "加拿大"
+      }
+    ]
+  }
+}

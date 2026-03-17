@@ -1,0 +1,123 @@
+{
+  "dealStatus": 1,
+  "task_id": "5492ef79-6e24-453e-8243-48b5299797c3",
+  "text_id": "gdt",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "XM996",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "329f0b7c7eb6fe6767de3670c85168e6",
+            "Name": "XM996",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "口径": "5.56毫米",
+              "型号": "XM996",
+              "产品生命周期阶段": "正在研发中",
+              "采购状态": "研发合同(编号:DAAA0991Z0009)授予莱克城陆军弹药厂,订购数量为80,000发(用于DTII测试)",
+              "数据来源": "fas_20251202/gdt"
+            }
+          }
+        ]
+      },
+      {
+        "name": "M276",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "e56f5a5464bae0ab462fce1a38ffd29e",
+            "Name": "M276",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "口径": "7.62毫米",
+              "型号": "M276",
+              "产品生命周期阶段": "已投入生产",
+              "采购状态": "生产合同(编号:DAAA0991Z0009)授予莱克城陆军弹药厂,订购数量为7,066,500发",
+              "数据来源": "fas_20251202/gdt"
+            }
+          }
+        ]
+      },
+      {
+        "name": "莱克城陆军弹药厂",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "9e1f556211c5a0e3754bbc3f075607bc",
+            "Name": "莱克城陆军弹药厂",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "XM996, M276",
+            "MajorCustomers": "美国陆军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/gdt"
+            }
+          }
+        ]
+      },
+      {
+        "name": "D. Mancinelli",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "286bab1a3e9260a1e68697e9fb154144",
+            "Name": "D. Mancinelli",
+            "FullName": "D. Mancinelli",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "研发团队负责人",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/gdt"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "XM996",
+        "predicate": "制造",
+        "object": "莱克城陆军弹药厂"
+      },
+      {
+        "subject": "M276",
+        "predicate": "制造",
+        "object": "莱克城陆军弹药厂"
+      },
+      {
+        "subject": "D. Mancinelli",
+        "predicate": "领导",
+        "object": "XM996"
+      }
+    ]
+  }
+}

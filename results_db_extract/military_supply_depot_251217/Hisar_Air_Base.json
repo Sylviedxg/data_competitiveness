@@ -1,0 +1,190 @@
+{
+  "dealStatus": 1,
+  "task_id": "16f62e06-5815-4957-9bfa-34e732da15b4",
+  "text_id": "Hisar_Air_Base",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Gissar空军基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "ea3ff0cd4c435da87355c6d0ffca01a8",
+            "Name": "Gissar空军基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "塔吉克空军",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "位于塔吉克斯坦境内,距离首都杜尚别以西约10公里(6.2英里)",
+              "运营者": "塔吉克空军",
+              "名称": "Gissar空军基地",
+              "备注": "该基地也被称为Gissar空军基地,其名称在不同资料中有所差异",
+              "数据来源": "military_supply_depot_251217/Hisar_Air_Base"
+            }
+          }
+        ]
+      },
+      {
+        "name": "塔吉克空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "b45e41b44d66ed901e7e2afd942faedc",
+            "Name": "塔吉克空军",
+            "ServiceBranch": "空军",
+            "Country": "塔吉克斯坦",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Hisar_Air_Base"
+            }
+          }
+        ]
+      },
+      {
+        "name": "印度空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "8aaf33a93603b3efeaade4502d8cbb5d",
+            "Name": "印度空军",
+            "ServiceBranch": "空军",
+            "Country": "印度",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Hisar_Air_Base"
+            }
+          }
+        ]
+      },
+      {
+        "name": "苏-30MKI战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "ab5857144de2a0b0f8945d0d3471b94c",
+            "Name": "苏-30MKI战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Sukhoi_Su-30MKI.jpg",
+            "ExtendInfo": {
+              "制造国家": "印度",
+              "制造商": "印度航空工业公司",
+              "数据来源": "military_supply_depot_251217/Hisar_Air_Base"
+            }
+          }
+        ]
+      },
+      {
+        "name": "塔吉克斯坦",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "635a721be4d83cbf253b54a68f25f7a7",
+            "Name": "塔吉克斯坦",
+            "Code": "TJ",
+            "Area": "",
+            "Capital": "杜尚别",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Hisar_Air_Base"
+            }
+          }
+        ]
+      },
+      {
+        "name": "印度",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "7454b3f56ed79381108bb072eb614509",
+            "Name": "印度",
+            "Code": "IN",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Hisar_Air_Base"
+            }
+          }
+        ]
+      },
+      {
+        "name": "俄罗斯",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "b0631cffe0d108018c0dc560f7d636b9",
+            "Name": "俄罗斯",
+            "Code": "RU",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Hisar_Air_Base"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Gissar空军基地",
+        "predicate": "驻扎",
+        "object": "塔吉克空军"
+      },
+      {
+        "subject": "印度空军",
+        "predicate": "驻扎",
+        "object": "Gissar空军基地"
+      },
+      {
+        "subject": "印度空军",
+        "predicate": "使用",
+        "object": "Gissar空军基地"
+      },
+      {
+        "subject": "苏-30MKI战斗机",
+        "predicate": "驻扎",
+        "object": "Gissar空军基地"
+      },
+      {
+        "subject": "印度",
+        "predicate": "参与",
+        "object": "上海合作组织"
+      }
+    ]
+  }
+}

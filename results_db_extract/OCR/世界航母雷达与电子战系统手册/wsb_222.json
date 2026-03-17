@@ -1,0 +1,182 @@
+{
+  "dealStatus": 1,
+  "task_id": "01785e30-50fb-4afa-bc6c-c40d019f9059",
+  "text_id": "未识别型号_222",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "海王",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "a8522566f833065b9d92d488fa098fd7",
+            "Name": "海王",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "海王",
+              "数据来源": "世界航母雷达与电子战系统手册/wsb_222"
+            }
+          }
+        ]
+      },
+      {
+        "name": "默林",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "2780f3a6bb0c85fd3638a01f0beec8c2",
+            "Name": "默林",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "默林",
+              "数据来源": "世界航母雷达与电子战系统手册/wsb_222"
+            }
+          }
+        ]
+      },
+      {
+        "name": "搜水2000",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "81d5baac1110988fe9644302140034ba",
+            "Name": "搜水2000",
+            "Model": "搜水2000",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "100n mile",
+            "Altitude": "",
+            "Diameter": "1.83m",
+            "Azimuth": "360°",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "世界航母雷达与电子战系统手册/wsb_222"
+            }
+          }
+        ]
+      },
+      {
+        "name": "看门狗",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "45da4ef6871ef95be671f2bf020fe1b7",
+            "Name": "看门狗",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "https：//pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl//1bf5f414-69d6-45d2-8dda-7a4c99a1835b/markdown_82/imgs/img_in_image_box_58_16_1138_614.jpg?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2025-11-20T07%3A50%3A32Z%2F-1%2F%2F7c625396f679866a5d4efcd6e12052c734fe16f8af069663fd27a0731045d324",
+            "ExtendInfo": {
+              "型号": "看门狗",
+              "数据来源": "世界航母雷达与电子战系统手册/wsb_222"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MK2A预警直升机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "6fc1992742096b24a032ffe7b171340b",
+            "Name": "MK2A预警直升机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "MK2A预警直升机",
+              "装备时间": "1985年",
+              "数据来源": "世界航母雷达与电子战系统手册/wsb_222"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "搜水2000",
+        "predicate": "使用",
+        "object": "海王"
+      },
+      {
+        "subject": "看门狗",
+        "predicate": "使用",
+        "object": "海王"
+      },
+      {
+        "subject": "搜水2000",
+        "predicate": "使用",
+        "object": "默林"
+      },
+      {
+        "subject": "MK2A预警直升机",
+        "predicate": "基于",
+        "object": "海王"
+      }
+    ]
+  }
+}

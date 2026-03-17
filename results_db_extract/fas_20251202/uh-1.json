@@ -1,0 +1,100 @@
+{
+  "dealStatus": 1,
+  "task_id": "12ca6ac4-b813-4d74-8807-ca584d4dfa27",
+  "text_id": "uh-1",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "UH1休伊直升机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "1646545eb6c8d8a0547a569013e5cf76",
+            "Name": "UH1休伊直升机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "贝尔直升机公司(Bell Helicopter Textron)",
+              "动力系统": "普拉特惠特尼T400CP400发动机",
+              "最大起飞重量": "10,500磅(4,767千克)",
+              "最大航程": "172海里(约197.8公里)",
+              "长度": "57.3英尺(17.46米)",
+              "高度": "14.9英尺(4.54米)",
+              "盘旋翼直径": "48英尺(14.62米)",
+              "最大飞行速度": "海平面处121节(约139.15英里/小时)",
+              "最大升限": "14,200英尺(4,331米)",
+              "武器装备": "M240 7.62毫米机枪, GAU16 0.50英寸机枪, GAU17 7.62毫米自动炮, GAU2BA机枪, 2个7发或19发的2.75英寸火箭发射器",
+              "服役时间": "1971年正式投入服役",
+              "单位购置成本": "约470万美元",
+              "数据来源": "fas_20251202/uh-1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "贝尔公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a222277a6f6bb7863efb4c207e5bc748",
+            "Name": "贝尔公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "直升机制造",
+            "KeyProducts": "UH1休伊直升机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/uh-1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军陆战队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "8fca0e3f028aa038ce0c05131d366b25",
+            "Name": "美国海军陆战队",
+            "ServiceBranch": "海军陆战队",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/uh-1"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "UH1休伊直升机",
+        "predicate": "制造",
+        "object": "贝尔公司"
+      },
+      {
+        "subject": "美国海军陆战队",
+        "predicate": "使用",
+        "object": "UH1休伊直升机"
+      }
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "dealStatus": 1,
+  "task_id": "719a13af-4237-493a-b443-e4a49b500fd7",
+  "text_id": "Albatros_Dr.II_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Albatros Dr.II",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "629aa7d837b9a3af90a2dec6aefa9e45",
+            "Name": "Albatros Dr.II",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "战斗机",
+              "制造商": "Albatros Flugzeugwerke",
+              "主要使用者": "德国空军(Luftstreitkrfte)",
+              "长度": "6.18米",
+              "翼展": "10米",
+              "高度": "3.34米",
+              "翼面积": "26.6平方米",
+              "空重": "676千克",
+              "总重": "915千克",
+              "动力系统": "1台 Benz Bz.IIIb V8水冷活塞发动机(功率145千瓦/195马力)",
+              "螺旋桨": "2叶固定螺距螺旋桨",
+              "机组人员": "1人",
+              "翼载荷": "25.4千克/平方米",
+              "动力重量比": "0.16千瓦/千克",
+              "数据来源": "weapon_other_wiki_20251214/Albatros_Dr.II_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "677d280f7f5eb904302583533d866cce",
+            "Name": "德国空军",
+            "ServiceBranch": "空军",
+            "Country": "德国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Albatros_Dr.II_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Benz Bz.IIIb",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "1f82f7ce4157ecd37bad3c98d90b39b9",
+            "Name": "Benz Bz.IIIb",
+            "c_name": "",
+            "e_name": "",
+            "category": "活塞发动机",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功率": "145千瓦/195马力",
+              "数据来源": "weapon_other_wiki_20251214/Albatros_Dr.II_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "ae7cfd19b78c478f97890a41338544a3",
+            "Name": "德国",
+            "Code": "Germany",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Albatros_Dr.II_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Albatros Dr.II",
+        "predicate": "使用",
+        "object": "Benz Bz.IIIb"
+      },
+      {
+        "subject": "Albatros Dr.II",
+        "predicate": "隶属",
+        "object": "德国空军"
+      },
+      {
+        "subject": "德国空军",
+        "predicate": "隶属",
+        "object": "德国"
+      }
+    ]
+  },
+  "error_msg": ""
+}

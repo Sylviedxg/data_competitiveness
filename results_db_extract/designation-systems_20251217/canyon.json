@@ -1,0 +1,135 @@
+{
+  "dealStatus": 1,
+  "task_id": "8e8d5b46-62f3-486f-9cd7-1bb11dfd9e80",
+  "text_id": "canyon",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "CANYON",
+        "type": "卫星",
+        "attributes": [
+          {
+            "ID": "d196e511a9d349cc50fe252821afb609",
+            "Name": "CANYON",
+            "acquire_time": "2025年6月27日",
+            "satellite_no": "",
+            "intl_code": "",
+            "e_name": "",
+            "satellite_altname": "",
+            "type_code": "",
+            "type_name": "通信情报(COMINT)",
+            "usage_code": "",
+            "usage_name": "",
+            "constellation": "",
+            "country_code": "",
+            "country_name": "美国",
+            "object_type_code": "",
+            "object_type_name": "",
+            "object_status_code": "",
+            "object_status_name": "",
+            "classification": "",
+            "owner_code": "",
+            "owner_name": "",
+            "dry_mass": "",
+            "total_mass": "",
+            "length": "",
+            "diamet": "",
+            "span": "",
+            "shape": "",
+            "rcs_size": "",
+            "launch_date": "",
+            "lauch_site_code": "",
+            "lauch_site_name": "",
+            "decay_date": "",
+            "period": "",
+            "inclination": "",
+            "apogee": "",
+            "perigee": "",
+            "sat_desc": "",
+            "vehicle": "Agena D",
+            "application": "",
+            "operator": "美国空军",
+            "contractors": "",
+            "equipment": "",
+            "configuration": "",
+            "propulsion": "",
+            "sat_power": "",
+            "lifetime": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属公司全称": "美国国家侦察局(NRO)",
+              "非机密编号": "项目827(Program 827)",
+              "主要任务": "监听苏联的微波通信信号及甚高频(VHF)通信内容",
+              "轨道类型": "近地同步轨道",
+              "轨道周期": "约24小时",
+              "天线直径": "约10米",
+              "发射日期": "1968年8月6日",
+              "发射失败": "首颗卫星因地面控制中心的错误指令而失效",
+              "后续问题": "第二颗和第三颗卫星运行稳定性较差，经常出现与接收站之间的通信中断或完全无法传输数据的情况",
+              "替代系统": "CHALETVORTEX系列卫星",
+              "发射列表": "序号 卫星名称 发射编号 发射日期 运载火箭 轨道类型 1 OPS 2222 7501 1968-08-06 SLV3A(Atlas-Agena D) 近地同步轨道 2 OPS 3148 7502 1969-03-13 SLV3A(Atlas-Agena D) 近地同步轨道 3 OPS 7329 7503 1970-09-01 SLV3A(Atlas-Agena D) 近地同步轨道 4 (发射失败) 7504 1971-12-04 SLV3A(Atlas-Agena D) 近地同步轨道 5 OPS 9390 7505 1972-12-20 SLV3A(Atlas-Agena D) 近地同步轨道 6 OPS 4966 7506 1975-05-18 SLV3A(Atlas-Agena D) 近地同步轨道 7 OPS 9751 7507 1977-05-23 SLV3A(Atlas-Agena D) 近地同步轨道",
+              "数据来源": "designation-systems_20251217/canyon"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国国家侦察局",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "d432696ff86834bcd8972d8b10f6af2c",
+            "Name": "美国国家侦察局",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "管理通信情报卫星",
+            "KeyProducts": "CANYON卫星",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/canyon"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "dbe90230452ec2ea90a662c52fc08692",
+            "Name": "美国空军",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/canyon"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "CANYON",
+        "predicate": "隶属",
+        "object": "美国国家侦察局"
+      },
+      {
+        "subject": "CANYON",
+        "predicate": "使用",
+        "object": "美国空军"
+      },
+      {
+        "subject": "美国国家侦察局",
+        "predicate": "制造",
+        "object": "CANYON"
+      }
+    ]
+  }
+}

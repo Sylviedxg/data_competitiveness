@@ -1,0 +1,111 @@
+{
+  "dealStatus": 1,
+  "task_id": "6e5f2ec4-dedd-4a08-afd1-da6ded05f8dc",
+  "text_id": "Havelsan_BAHA_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "HAVELSAN",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "0ef674dd3573c0ad60d9486389944003",
+            "Name": "HAVELSAN",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "航空航天制造",
+            "KeyProducts": "BAHA无人作战飞行器",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "国家": "土耳其",
+              "数据来源": "aircraft_weapon_wiki_20251212/Havelsan_BAHA_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "BAHA",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "93468b9b5a72967702d53a9ab3f4404e",
+            "Name": "BAHA",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "土耳其",
+            "manufacturer": "HAVELSAN",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "最大起飞重量": "30公斤",
+              "有效载荷": "6公斤",
+              "续航时间": "电动版本为2小时,燃油版本为2.5小时",
+              "操作方式": "通过地面车辆进行控制",
+              "扩展能力": "支持多架无人机协同作战(最多2030架),每架无人机均可由同一地面车辆操控",
+              "应用领域": "监视与侦察,电子战,边境安全,自然灾害应对,其他用途",
+              "现役状态": "已投入服役",
+              "主要用户": "土耳其武装部队",
+              "出口情况": "2023年12月底,已出口至尼日利亚军队及中亚地区,并正式交付给土耳其武装部队使用",
+              "数据来源": "aircraft_weapon_wiki_20251212/Havelsan_BAHA_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "土耳其武装部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "03d5e5932630e47914a59c05763def46",
+            "Name": "土耳其武装部队",
+            "ServiceBranch": "武装部队",
+            "Country": "土耳其",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Havelsan_BAHA_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "尼日利亚军队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "e53d56dc194d1ce5b34c012b98a9e40d",
+            "Name": "尼日利亚军队",
+            "ServiceBranch": "军队",
+            "Country": "尼日利亚",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Havelsan_BAHA_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "HAVELSAN",
+        "predicate": "制造",
+        "object": "BAHA"
+      },
+      {
+        "subject": "BAHA",
+        "predicate": "驻扎",
+        "object": "土耳其武装部队"
+      },
+      {
+        "subject": "BAHA",
+        "predicate": "驻扎",
+        "object": "尼日利亚军队"
+      }
+    ]
+  }
+}

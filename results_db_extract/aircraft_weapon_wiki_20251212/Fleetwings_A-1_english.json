@@ -1,0 +1,153 @@
+{
+  "dealStatus": 1,
+  "task_id": "f9725781-edfa-4d44-b133-86dba95a2cc8",
+  "text_id": "Fleetwings_A-1_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "A1靶机",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "6eceb88f0b299a24cfdcc26099ced93e",
+            "Name": "A1靶机",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "靶机",
+              "国籍": "美国",
+              "主要使用者": "美国陆军航空队(USAAC)",
+              "制造数量": "1架",
+              "设计目的": "用于空中射击训练的小型无人靶机,主要用于模拟敌方飞机",
+              "飞行方式": "采用无线电指令进行远程控制(地面操作员通过无线电设备操控飞机)",
+              "机体结构": "单翼飞机,配备固定式三轮起落架",
+              "控制系统": "使用[Radio Frequency Laboratories]开发的控制系统,工作频率为73 MHz;操作员可通过传统的飞行控制器进行操控,也可佩戴安装在胸前的控制装置进行操作",
+              "服役情况": "测试过程: 制造商在[Boonton Township Airfield]进行了飞行测试,随后将飞机交付至[Aberdeen Proving Ground]进行军方试验。项目结局: 第一次军方试飞中飞机发生坠毁,该项目因此被终止",
+              "技术参数": "机组人员: 无;翼展: 20英尺0英寸(6.0米);动力系统: 未知(功率约为80马力/60千瓦);性能指标: 最大速度:180英里/小时(290公里/小时);续航时间:1小时0分钟;升限: 10,000英尺(3,000米)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Fleetwings_A-1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Boonton Township Airfield",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "c7193956e77dbcae9dd0b8971895f333",
+            "Name": "Boonton Township Airfield",
+            "acquire_time": "",
+            "icao": "",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "",
+            "apttype_name": "",
+            "country_code": "",
+            "country_name": "",
+            "state": "",
+            "city": "",
+            "full_name": "",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "",
+            "taf_elevation_m": "",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "airport_use": "",
+            "runways_count": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "Boonton Township Airfield",
+              "数据来源": "aircraft_weapon_wiki_20251212/Fleetwings_A-1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Aberdeen Proving Ground",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "5f37c505e0cffdd7b78a005c2099b40a",
+            "Name": "Aberdeen Proving Ground",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "Aberdeen Proving Ground",
+              "数据来源": "aircraft_weapon_wiki_20251212/Fleetwings_A-1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Radio Frequency Laboratories",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "60b1493130e32038a1f17d237bbb692c",
+            "Name": "Radio Frequency Laboratories",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "Radio Frequency Laboratories",
+              "数据来源": "aircraft_weapon_wiki_20251212/Fleetwings_A-1_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "A1靶机",
+        "predicate": "测试过程",
+        "object": "Boonton Township Airfield"
+      },
+      {
+        "subject": "A1靶机",
+        "predicate": "交付",
+        "object": "Aberdeen Proving Ground"
+      },
+      {
+        "subject": "A1靶机",
+        "predicate": "使用",
+        "object": "Radio Frequency Laboratories"
+      }
+    ]
+  }
+}

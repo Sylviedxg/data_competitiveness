@@ -1,0 +1,152 @@
+{
+  "dealStatus": 1,
+  "task_id": "7fad18c8-17d5-4577-bce2-062c56b1616b",
+  "text_id": "RCV-9_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "RCV9",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "5d30d52435cc6a14a03e5afc3f1f9824",
+            "Name": "RCV9",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "南非",
+            "manufacturer": "Land Systems OMC公司",
+            "length": "5.38米",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "宽度": "2.1米",
+              "高度": "2.08米",
+              "质量": "6.9吨",
+              "乘员人数": "18人",
+              "发动机": "涡轮增压柴油发动机",
+              "功率": "120马力(88千瓦)",
+              "底盘形式": "42轮底盘",
+              "行驶里程": "675公里",
+              "最高时速": "100公里/小时",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/RCV-9_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Land Systems OMC公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a42247153dd321f7ba0d3bcbfba2d122",
+            "Name": "Land Systems OMC公司",
+            "Country": "南非",
+            "FoundedYear": "",
+            "BusinessScope": "制造装甲人员运输车",
+            "KeyProducts": "RCV9",
+            "MajorCustomers": "哥伦比亚、南非警察部队",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/RCV-9_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "BAE Systems集团",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "d0dbeb96d8873ec2aef4206b06e9f26f",
+            "Name": "BAE Systems集团",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "集团业务涵盖多个国防领域",
+            "KeyProducts": "Land Systems OMC公司",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/RCV-9_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "哥伦比亚",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "a8a4473138390e9d65c37250962dd0a6",
+            "Name": "哥伦比亚",
+            "Code": "CO",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/RCV-9_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "南非",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "6225507079992f36124eeb6bade33a6a",
+            "Name": "南非",
+            "Code": "ZA",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/RCV-9_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "南非警察部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "308337ecf63a170215730ece4d750869",
+            "Name": "南非警察部队",
+            "ServiceBranch": "警察",
+            "Country": "南非",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/RCV-9_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "RCV9",
+        "predicate": "制造",
+        "object": "Land Systems OMC公司"
+      },
+      {
+        "subject": "Land Systems OMC公司",
+        "predicate": "隶属",
+        "object": "BAE Systems集团"
+      },
+      {
+        "subject": "RCV9",
+        "predicate": "使用",
+        "object": "哥伦比亚"
+      },
+      {
+        "subject": "RCV9",
+        "predicate": "使用",
+        "object": "南非警察部队"
+      }
+    ]
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "dealStatus": 1,
+  "task_id": "8cc85240-039b-405f-b9d9-03d3765c2930",
+  "text_id": "Albert_Moore_marine_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "阿尔伯特摩尔",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "db83e71ffca415c57c335051fb938897",
+            "Name": "阿尔伯特摩尔",
+            "FullName": "阿尔伯特摩尔",
+            "Gender": "",
+            "BirthDate": "1862年12月26日",
+            "Nationality": "",
+            "BirthPlace": "美国加利福尼亚州梅塞德市",
+            "CurrentPosition": "士兵",
+            "Organization": "美国海军陆战队",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "在中国北京发生的战斗中(1900年7月21日至8月17日),尽管面临敌人的猛烈攻击,摩尔仍积极参与设置路障等防御工作,为保护战友的安全作出了突出贡献",
+            "ExtendInfo": {
+              "逝世日期": "1916年9月14日",
+              "逝世地": "美国加利福尼亚州波特梅森市",
+              "服役年限": "1898年至1903年",
+              "军衔": "一级军士(First Sergeant)",
+              "参与战役": "义和团运动(Boxer Rebellion),外国使馆被围攻事件(Siege of the International Legations)",
+              "所获荣誉": "荣誉勋章(Medal of Honor)",
+              "数据来源": "weapon_other_wiki_20251214/Albert_Moore_marine_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "荣誉勋章",
+        "type": "事件",
+        "attributes": [
+          {
+            "ID": "370960810ed8f09e3579b19e11243b65",
+            "Name": "荣誉勋章",
+            "event_name": "荣誉勋章",
+            "event_type": "荣誉勋章(Medal of Honor)",
+            "occurrence_time": "1901年7月19日",
+            "location": "",
+            "initiator": "",
+            "participant": "",
+            "ExtendInfo": {
+              "颁发理由": "在中国北京发生的战斗中(1900年7月21日至8月17日),尽管面临敌人的猛烈攻击,摩尔仍积极参与设置路障等防御工作,为保护战友的安全作出了突出贡献",
+              "数据来源": "weapon_other_wiki_20251214/Albert_Moore_marine_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "义和团运动",
+        "type": "事件",
+        "attributes": [
+          {
+            "ID": "15266fa05956ea950b9b550b285418d7",
+            "Name": "义和团运动",
+            "event_name": "义和团运动",
+            "event_type": "义和团运动(Boxer Rebellion)",
+            "occurrence_time": "1900年7月21日至8月17日",
+            "location": "中国北京",
+            "initiator": "",
+            "participant": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Albert_Moore_marine_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "外国使馆被围攻事件",
+        "type": "事件",
+        "attributes": [
+          {
+            "ID": "a9db4d91f8f8c6472d422939aba481e1",
+            "Name": "外国使馆被围攻事件",
+            "event_name": "外国使馆被围攻事件",
+            "event_type": "Siege of the International Legations",
+            "occurrence_time": "1900年7月21日至8月17日",
+            "location": "中国北京",
+            "initiator": "",
+            "participant": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Albert_Moore_marine_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "阿尔伯特摩尔",
+        "predicate": "参与",
+        "object": "义和团运动"
+      },
+      {
+        "subject": "阿尔伯特摩尔",
+        "predicate": "参与",
+        "object": "外国使馆被围攻事件"
+      },
+      {
+        "subject": "阿尔伯特摩尔",
+        "predicate": "获得",
+        "object": "荣誉勋章"
+      },
+      {
+        "subject": "荣誉勋章",
+        "predicate": "颁发",
+        "object": "阿尔伯特摩尔"
+      }
+    ]
+  },
+  "error_msg": ""
+}

@@ -1,0 +1,114 @@
+{
+  "dealStatus": 1,
+  "task_id": "996b1bcc-9f14-4ca0-8512-6eff9499afb5",
+  "text_id": "karte001_Cossor_Condor_2",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Cossor Condor 2 Monopulse SSR",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "284f9ecedb027ff7e0ab3abdf363169a",
+            "Name": "Cossor Condor 2 Monopulse SSR",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "s.svg",
+            "ExtendInfo": {
+              "雷达类型": "单脉冲固态雷达(Monopulse Solid-State Radar, SSR)",
+              "天线类型": "大口径垂直孔径天线(Large Vertical Aperture Antenna)",
+              "增益": "27 dB",
+              "水平波束宽度": "2.45 0.25(3 dB)",
+              "旁瓣抑制能力": "峰值以下26 dB",
+              "抗风能力": "最大风速200 km/h(含径向冰层厚度40 mm)",
+              "发射机类型": "固态插件模块(Solid-State Plug-in Module)",
+              "工作频率": "1,030 MHz 0.01 MHz",
+              "输出功率": "33 dBW",
+              "占空比": "平均4.2;峰值可达6",
+              "操作模式": "123ABC4(可选模式);支持增强型监视功能(含锁定协议)",
+              "数据链路": "支持数据传输",
+              "接收器": "具有高灵敏度(90 dBm,切向灵敏度)",
+              "来源": "Janes Information Group;Cossor Electronics Ltd(隶属于Raytheon公司)",
+              "数据来源": "radartutorial/karte001_Cossor_Condor_2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Cossor Electronics Ltd",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "b38bb5413ab048d563c5d354f12b9396",
+            "Name": "Cossor Electronics Ltd",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Raytheon公司",
+              "来源": "Janes Information Group;Cossor Electronics Ltd(隶属于Raytheon公司)",
+              "数据来源": "radartutorial/karte001_Cossor_Condor_2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Raytheon公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e3e94c7f0ddae9c6ebcfa4f13f566590",
+            "Name": "Raytheon公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "Cossor Electronics Ltd隶属于Raytheon公司",
+              "数据来源": "radartutorial/karte001_Cossor_Condor_2"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Cossor Condor 2 Monopulse SSR",
+        "predicate": "制造",
+        "object": "Cossor Electronics Ltd"
+      },
+      {
+        "subject": "Cossor Electronics Ltd",
+        "predicate": "隶属",
+        "object": "Raytheon公司"
+      }
+    ]
+  }
+}

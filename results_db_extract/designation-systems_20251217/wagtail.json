@@ -1,0 +1,99 @@
+{
+  "dealStatus": 1,
+  "task_id": "a727a62d-d532-43af-b461-688af1cff14d",
+  "text_id": "wagtail",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Wagtail导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "7898147e3e5a4185793e0bf33be54209",
+            "Name": "Wagtail导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "4.39米(14英尺5英寸)",
+            "weight": "970千克(2130磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "直径": "40.6厘米(16英寸)",
+              "推进系统": "双推力固体燃料火箭",
+              "助推阶段": "推力44千牛顿(10000磅力),持续7.4秒",
+              "终端阶段": "推力11千牛顿(2500磅力),持续2.5秒",
+              "弹头类型": "核弹头",
+              "更新日期": "2024年10月23日",
+              "数据来源": "designation-systems_20251217/wagtail"
+            }
+          }
+        ]
+      },
+      {
+        "name": "B-58 Hustler轰炸机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "912501f58ad28963eaa57f4d17a29b58",
+            "Name": "B-58 Hustler轰炸机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/wagtail"
+            }
+          }
+        ]
+      },
+      {
+        "name": "明尼阿波利斯霍尼韦尔公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "46ec810a69371a2a7b6860a887b4efe2",
+            "Name": "明尼阿波利斯霍尼韦尔公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "导弹研发",
+            "KeyProducts": "Wagtail导弹",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/wagtail"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "明尼阿波利斯霍尼韦尔公司",
+        "predicate": "制造",
+        "object": "Wagtail导弹"
+      },
+      {
+        "subject": "B-58 Hustler轰炸机",
+        "predicate": "使用",
+        "object": "Wagtail导弹"
+      }
+    ]
+  }
+}

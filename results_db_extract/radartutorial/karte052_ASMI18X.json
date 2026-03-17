@@ -1,0 +1,131 @@
+{
+  "dealStatus": 1,
+  "task_id": "5d89dd58-e659-43c7-83b2-59928fb04d34",
+  "text_id": "karte052_ASMI18X",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ASMI18X",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "f453647bea95226619567bc529511033",
+            "Name": "ASMI18X",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "RACALL Avionics公司",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "X波段",
+            "Range": "8 km",
+            "Altitude": "未提供具体数值",
+            "Diameter": "5.5米",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "20 kW",
+            "AveragePower": "200 W",
+            "RPM": "60",
+            "Platform": "",
+            "Time": "1980年",
+            "Status": "",
+            "image_url": "logosracallogo.png",
+            "ExtendInfo": {
+              "频率": "9410 MHz(X波段)",
+              "脉冲重复时间(PRT)": "250 ms",
+              "脉冲重复频率(PRF)": "4 kHz",
+              "脉冲宽度": "40 ns",
+              "接收时间": "54 ms",
+              "静默时间(dead time)": "196 ms",
+              "探测距离": "8 km",
+              "距离分辨率": "6 m",
+              "波束宽度": "0.43",
+              "天线旋转速度": "60 rpm",
+              "地理位置": "英国西萨塞克斯郡盖特威克机场",
+              "描述": "该雷达工作在X波段,采用水平极化的设计。其天线为宽18英尺(5.5米)的缝隙波导辐射器,具有36 dB的增益,波束垂直开角为15。该雷达的灵敏度足以检测到在跑道上移动的人(即使以较慢的速度),同时其分辨率能够清晰地显示大型飞机的轮廓。",
+              "数据来源": "radartutorial/karte052_ASMI18X"
+            }
+          }
+        ]
+      },
+      {
+        "name": "盖特威克机场",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "73153264e64161503ca141172dd395e4",
+            "Name": "盖特威克机场",
+            "acquire_time": "",
+            "icao": "",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "",
+            "apttype_name": "",
+            "country_code": "",
+            "country_name": "",
+            "state": "",
+            "city": "",
+            "full_name": "",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "",
+            "taf_elevation_m": "",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "airport_use": "",
+            "runways_count": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "英国西萨塞克斯郡",
+              "描述": "位于英国西萨塞克斯郡的机场，空中交通管制塔上安装有ASMI18X雷达系统",
+              "数据来源": "radartutorial/karte052_ASMI18X"
+            }
+          }
+        ]
+      },
+      {
+        "name": "RACALL Avionics公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "1314e69a7caf8aba4523f6a72cfe7393",
+            "Name": "RACALL Avionics公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "ASMI18X雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "RACALL Avionics公司",
+              "数据来源": "radartutorial/karte052_ASMI18X"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ASMI18X",
+        "predicate": "位于",
+        "object": "盖特威克机场"
+      },
+      {
+        "subject": "ASMI18X",
+        "predicate": "制造",
+        "object": "RACALL Avionics公司"
+      }
+    ]
+  }
+}

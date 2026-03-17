@@ -1,0 +1,129 @@
+{
+  "dealStatus": 1,
+  "task_id": "22fcd7a3-5a7a-4811-9d84-e4961e3bc517",
+  "text_id": "sh-2",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "SH2 Seasprite",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "5d2a6e8ae27fe10b4f5c10c95ba5a200",
+            "Name": "SH2 Seasprite",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "[相关图片链接(ph2.jpghelosh2fs.jpg等)]",
+            "ExtendInfo": {
+              "类型": "舰载反潜/反舰直升机",
+              "所属系列": "H2系列(LAMPS MARK I型号)",
+              "服役时间": "自1967年起开始在美国海军及国际海军部队中服役",
+              "制造商": "Kaman Aerospace(位于美国康涅狄格州布鲁姆菲尔德市)",
+              "机组人员": "3人(2名飞行员 1名机务人员)",
+              "乘客容量": "最多可搭载8名全副武装的士兵",
+              "武器系统": "机身侧部的挂架可携带: 2枚Mk.46反潜鱼雷, 2枚Mk.50反舰鱼雷, 2枚Mk.11深水炸弹, 2枚Penguin反舰导弹, 2枚Maverick反舰导弹, 2枚Sea Skua反舰导弹, Hellfire导弹",
+              "其他自卫装备": "干扰器导弹预警系统等",
+              "动力系统": "2台通用电气T700GE401涡轮轴发动机(总功率:2 1285千瓦;最大持续输出功率:2 1437千瓦)",
+              "燃油消耗": "中等功率下的燃油消耗量为0.21千克/小时",
+              "最大起飞重量": "13,500磅",
+              "最大巡航速度": "海平面处为222公里/小时",
+              "最大爬升率": "带有两个辅助燃料箱时为2,070英尺/分钟;带有一个发动机时为1,305英尺/分钟",
+              "最大航程": "带有两个辅助燃料箱时为450海里(约724公里);在5,000英尺高度时为1,000公里",
+              "续航时间": "在5,000英尺高度时为4.5小时;另一种数据:在5,000英尺高度时为5.3小时",
+              "其他特点": "轻量化的机体设计使其适合在小型舰船上使用;配备了基于激光技术的探雷系统(Magic Lantern)",
+              "数据来源": "fas_20251202/sh-2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Kaman Aerospace",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "95a9cc9a365306909e5f597606d50456",
+            "Name": "Kaman Aerospace",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "直升机制造",
+            "KeyProducts": "SH2 Seasprite",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/sh-2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "通用电气",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "7a85fc470b6b39649dd4a5622979b4b1",
+            "Name": "通用电气",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "发动机制造",
+            "KeyProducts": "T700GE401涡轮轴发动机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/sh-2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "埃及阿拉伯共和国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "d5167b395cc8592cbe5fca162db65c59",
+            "Name": "埃及阿拉伯共和国",
+            "Code": "EG",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/sh-2"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "SH2 Seasprite",
+        "predicate": "制造",
+        "object": "Kaman Aerospace"
+      },
+      {
+        "subject": "SH2 Seasprite",
+        "predicate": "使用",
+        "object": "通用电气T700GE401涡轮轴发动机"
+      },
+      {
+        "subject": "埃及阿拉伯共和国",
+        "predicate": "采购",
+        "object": "SH2 Seasprite"
+      }
+    ]
+  }
+}

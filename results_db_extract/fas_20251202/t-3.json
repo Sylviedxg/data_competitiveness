@@ -1,0 +1,173 @@
+{
+  "dealStatus": 1,
+  "task_id": "9a9e75b4-8b3d-4f53-8a9b-12ba1b3fa393",
+  "text_id": "t-3",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "T3A Firefly",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "b1404c63a7d56cc4912c8926b95c0388",
+            "Name": "T3A Firefly",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Slingsby Aviation Ltd. 与 Northrop Worldwide Aircraft Services Inc.",
+              "动力系统": "一台Textron Lycoming Ltd. AEIO540D4A5发动机",
+              "推力": "260马力",
+              "长度": "24英尺9英寸(7.5米)",
+              "高度": "7英尺9英寸(2.3米)",
+              "翼展": "34英尺9英寸(10.6米)",
+              "最大起飞重量": "2,550磅(1,159千克)",
+              "飞行速度": "最大时速155英里(约0.21马赫)",
+              "升限": "19,000英尺(5,790米)",
+              "航程": "352英里(305.89海里)",
+              "乘员人数": "两名(学员飞行员与教练飞行员)",
+              "单位成本": "295,000美元",
+              "服役时间": "1994年2月正式投入使用",
+              "武器装备": "无",
+              "数据来源": "fas_20251202/t-3"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国空军航空教育与训练司令部",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "1e1fb9e4db49ac477e4ead0ba5b2de9c",
+            "Name": "美国空军航空教育与训练司令部",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/t-3"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Slingsby Aviation Ltd.",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "7f2cae7ac24f74d2d574fb84b27a92cb",
+            "Name": "Slingsby Aviation Ltd.",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "生产军用训练飞机",
+            "KeyProducts": "T67 Firefly系列军用训练飞机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/t-3"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Northrop Grumman",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "74ebf72abd7d7f4907b6368395a12769",
+            "Name": "Northrop Grumman",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机最终组装",
+            "KeyProducts": "T3A Firefly",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/t-3"
+            }
+          }
+        ]
+      },
+      {
+        "name": "空军学院第557飞行训练中队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "e3319906cf34ce23fbdee5dad949ce69",
+            "Name": "空军学院第557飞行训练中队",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/t-3"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第3飞行训练中队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "a2031f42c8a6559828ce93e2d970b1e5",
+            "Name": "第3飞行训练中队",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/t-3"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "T3A Firefly",
+        "predicate": "隶属",
+        "object": "美国空军航空教育与训练司令部"
+      },
+      {
+        "subject": "T3A Firefly",
+        "predicate": "制造",
+        "object": "Slingsby Aviation Ltd."
+      },
+      {
+        "subject": "T3A Firefly",
+        "predicate": "制造",
+        "object": "Northrop Worldwide Aircraft Services Inc."
+      },
+      {
+        "subject": "T3A Firefly",
+        "predicate": "驻扎",
+        "object": "空军学院第557飞行训练中队"
+      },
+      {
+        "subject": "T3A Firefly",
+        "predicate": "驻扎",
+        "object": "第3飞行训练中队"
+      },
+      {
+        "subject": "T3A Firefly",
+        "predicate": "最终组装",
+        "object": "Northrop Grumman"
+      }
+    ]
+  }
+}

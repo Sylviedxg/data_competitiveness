@@ -1,0 +1,182 @@
+{
+  "dealStatus": 1,
+  "task_id": "14b03d51-5c96-49f9-add3-5670c6a8a805",
+  "text_id": "pinaka",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Pinaka多管火箭发射系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "47482ed3d36c8ea26722a39129aeaf34",
+            "Name": "Pinaka多管火箭发射系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "印度",
+            "manufacturer": "武器研究与发展机构(Armed Research and Development Establishment, ARDE)",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "射程": "7公里至40公里",
+              "火箭直径": "214毫米",
+              "弹头类型": "高爆弹头、燃烧弹头、反坦克/反人员地雷、反坦克炸弹",
+              "发射频率": "通常为每40秒发射一次(也有不同数据)",
+              "成本": "2300万卢比",
+              "备注": "与美国的M270 MLRS、俄罗斯的9P140 URAGAN、巴西的ASTROSII相比成本较低",
+              "数据来源": "fas_20251202/pinaka"
+            }
+          }
+        ]
+      },
+      {
+        "name": "武器研究与发展机构",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "257793d1e9198d56547bb9dd32b44b3b",
+            "Name": "武器研究与发展机构",
+            "Country": "印度",
+            "FoundedYear": "",
+            "BusinessScope": "武器研发",
+            "KeyProducts": "Pinaka多管火箭发射系统",
+            "MajorCustomers": "印度军队",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/pinaka"
+            }
+          }
+        ]
+      },
+      {
+        "name": "印度",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "de6ec54ff2f825a5e7b42134f6608781",
+            "Name": "印度",
+            "Code": "IND",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "武器研究与发展机构",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/pinaka"
+            }
+          }
+        ]
+      },
+      {
+        "name": "M270 MLRS",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "5a26f867549e83f3bff2d2ac70f2e3ad",
+            "Name": "M270 MLRS",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "成本": "1.95亿卢比",
+              "数据来源": "fas_20251202/pinaka"
+            }
+          }
+        ]
+      },
+      {
+        "name": "9P140 URAGAN",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "5052dd2ce8f532876e7005fc9c2b19ea",
+            "Name": "9P140 URAGAN",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "俄罗斯",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "成本": "3800万卢比",
+              "数据来源": "fas_20251202/pinaka"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ASTROSII",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "bcd68874c93d75c730da52d06b526fd6",
+            "Name": "ASTROSII",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "巴西",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "成本": "3800万卢比",
+              "数据来源": "fas_20251202/pinaka"
+            }
+          }
+        ]
+      },
+      {
+        "name": "国防研究与发展组织",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "de04aa1c17b948f1c282cfef32bdab5d",
+            "Name": "国防研究与发展组织",
+            "Country": "印度",
+            "FoundedYear": "",
+            "BusinessScope": "国防研发",
+            "KeyProducts": "Pinaka多管火箭发射系统",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/pinaka"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Pinaka多管火箭发射系统",
+        "predicate": "制造",
+        "object": "武器研究与发展机构"
+      },
+      {
+        "subject": "武器研究与发展机构",
+        "predicate": "隶属",
+        "object": "印度"
+      },
+      {
+        "subject": "Pinaka多管火箭发射系统",
+        "predicate": "使用",
+        "object": "印度军队"
+      },
+      {
+        "subject": "国防研究与发展组织",
+        "predicate": "制造",
+        "object": "Pinaka多管火箭发射系统"
+      }
+    ]
+  }
+}

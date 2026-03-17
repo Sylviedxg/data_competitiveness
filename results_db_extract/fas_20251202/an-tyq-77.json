@@ -1,0 +1,139 @@
+{
+  "dealStatus": 1,
+  "task_id": "c20b3494-802d-409b-9745-55db4aed3f44",
+  "text_id": "an-tyq-77",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANTYQ77航空任务规划系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "07749f83519be73e704bf944be6053d4",
+            "Name": "ANTYQ77航空任务规划系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "军方通用硬件/软件(CHS)合同开发",
+            "length": "",
+            "weight": "",
+            "image_url": "[![](antyq77ampss.jpg)](antyq77amps.jpg)",
+            "ExtendInfo": {
+              "功能": "自动化处理各类航空相关任务，具备战术指挥与控制(C2)功能，包括任务规划、任务管理及任务演练",
+              "部署时间": "1996年9月",
+              "应用": "逐步取代纸质或传统电子文档方式，实现更高效的任务管理飞行操作以及各项集体/个人任务的执行",
+              "核心功能": "战术任务规划、任务管理、任务演练",
+              "隶属": "机动控制系统(MCS)",
+              "数据传输": "通过数据传输系统将任务数据实时传输至相关飞机",
+              "生成数据格式": "适用于纸质或电子格式的任务数据",
+              "数据来源": "fas_20251202/an-tyq-77"
+            }
+          }
+        ]
+      },
+      {
+        "name": "轻量级计算机单元(LCU)",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "60c63daf4ebd96d0c3a6c68288004e21",
+            "Name": "轻量级计算机单元(LCU)",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "军方通用硬件/软件(CHS)合同开发",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "应用": "执行各种任务规划与开发工作",
+              "配备情况": "航空旅和营的指挥部门每处配备两台，航空连的指挥部门每处配备一台，独立运作的航空连根据具体任务需求额外配置",
+              "数据来源": "fas_20251202/an-tyq-77"
+            }
+          }
+        ]
+      },
+      {
+        "name": "磁光驱动器(MO Drive)",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "7e97022ca8b6da6d8942e31b024ab3db",
+            "Name": "磁光驱动器(MO Drive)",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "数据传输接口，用于插入数据传输卡带",
+              "数据来源": "fas_20251202/an-tyq-77"
+            }
+          }
+        ]
+      },
+      {
+        "name": "CD-ROM驱动器",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "1fd2b5e5e89e6f9e941a12545dc80cc6",
+            "Name": "CD-ROM驱动器",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "数据传输接口",
+              "数据来源": "fas_20251202/an-tyq-77"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANTYQ77航空任务规划系统",
+        "predicate": "使用",
+        "object": "轻量级计算机单元(LCU)"
+      },
+      {
+        "subject": "ANTYQ77航空任务规划系统",
+        "predicate": "驻扎",
+        "object": "指定部队"
+      },
+      {
+        "subject": "ANTYQ77航空任务规划系统",
+        "predicate": "生成",
+        "object": "任务数据"
+      },
+      {
+        "subject": "ANTYQ77航空任务规划系统",
+        "predicate": "传输",
+        "object": "相关飞机"
+      },
+      {
+        "subject": "轻量级计算机单元(LCU)",
+        "predicate": "使用",
+        "object": "航空旅和营的指挥部门"
+      },
+      {
+        "subject": "轻量级计算机单元(LCU)",
+        "predicate": "使用",
+        "object": "航空连的指挥部门"
+      }
+    ]
+  }
+}

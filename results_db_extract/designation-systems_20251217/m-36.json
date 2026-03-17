@@ -1,0 +1,93 @@
+{
+  "dealStatus": 1,
+  "task_id": "1953f76e-db3f-4ef3-9f26-f83ab858003c",
+  "text_id": "m-36",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "MQM36 Shelduck",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "3cfa11f0aca1aa086e1fd7251284323a",
+            "Name": "MQM36 Shelduck",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "诺斯罗普公司(原 Radioplane 公司)",
+            "length": "3.85 米(12 英尺 7.5 英寸)",
+            "weight": "180 千克(400 磅)",
+            "image_url": "Skytamer Images",
+            "ExtendInfo": {
+              "速度": "360 公里/小时(224 英里/小时)",
+              "最大飞行高度": "8,230 米(27,000 英尺)",
+              "续航时间": "60 分钟",
+              "航程": "340 公里(210 英里)",
+              "动力系统": "McCulloch O1002 活塞发动机,输出功率 67 千瓦(90 马力)",
+              "装备时间": "20 世纪 50 年代中期",
+              "现状": "已不再在美国海军中服役",
+              "型号": "KD2R5, MQM36A, BTT",
+              "数据来源": "designation-systems_20251217/m-36"
+            }
+          }
+        ]
+      },
+      {
+        "name": "诺斯罗普公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "9abeb5755045e584f8643915a9e3c043",
+            "Name": "诺斯罗普公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "生产靶机",
+            "KeyProducts": "MQM36 Shelduck, BTT系列靶机",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-36"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AN/ARW-79",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "55a05dd6c4a9b3c76c77e83308ff6ccd",
+            "Name": "AN/ARW-79",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-36"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "诺斯罗普公司",
+        "predicate": "制造",
+        "object": "MQM36 Shelduck"
+      },
+      {
+        "subject": "MQM36 Shelduck",
+        "predicate": "使用",
+        "object": "AN/ARW-79"
+      }
+    ]
+  }
+}

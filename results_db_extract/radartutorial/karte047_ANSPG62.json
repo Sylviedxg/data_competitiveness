@@ -1,0 +1,152 @@
+{
+  "dealStatus": 1,
+  "task_id": "369ea4bd-09b2-455f-ac91-5b85d4d6f2b7",
+  "text_id": "karte047_ANSPG62",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANSPG62",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "f6f1ee67d72f04e1f6eb31c2129bb311",
+            "Name": "ANSPG62",
+            "Model": "ANSPG62",
+            "Alias": "",
+            "Category": "连续波火控雷达",
+            "Role": "",
+            "Manufacturer": "Raytheon",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "X波段",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "7英尺6英寸(2.29米)",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "10千瓦",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "logosRaytheon.logo.png",
+            "ExtendInfo": {
+              "最大连续工作时间(MTBCF)": "9000小时",
+              "所属系统": "美国海军MK 99火控系统",
+              "作用": "为RIM156 Standard SM2导弹提供目标定位与引导功能",
+              "制导方式": "半主动雷达制导",
+              "数据来源": "radartutorial/karte047_ANSPG62"
+            }
+          }
+        ]
+      },
+      {
+        "name": "RIM156 Standard SM2",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "72923c2919edb075ec5a9d280a3eb50f",
+            "Name": "RIM156 Standard SM2",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "使用雷达": "ANSPG62",
+              "数据来源": "radartutorial/karte047_ANSPG62"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ANSPY1",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "7d8d802272bf2a512765a2182828939d",
+            "Name": "ANSPY1",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "作用": "统一管理ANSPG62雷达设备",
+              "数据来源": "radartutorial/karte047_ANSPG62"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "56860da785f75deaffae4ec28bfb0a9a",
+            "Name": "Christian Wolff",
+            "FullName": "Christian Wolff",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "职业": "作者",
+              "数据来源": "radartutorial/karte047_ANSPG62"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANSPG62",
+        "predicate": "使用",
+        "object": "RIM156 Standard SM2"
+      },
+      {
+        "subject": "ANSPY1",
+        "predicate": "管理",
+        "object": "ANSPG62"
+      },
+      {
+        "subject": "Christian Wolff",
+        "predicate": "撰写",
+        "object": "ANSPG62 雷达教程"
+      }
+    ]
+  }
+}

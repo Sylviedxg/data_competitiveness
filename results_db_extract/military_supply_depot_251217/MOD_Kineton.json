@@ -1,0 +1,69 @@
+{
+  "dealStatus": 1,
+  "task_id": "18e8c96a-7f4c-4e08-ae2b-8be7c4929ea8",
+  "text_id": "MOD_Kineton",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "MOD Kineton",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "34ccd74a3186bf0c6b70d502e2c7b444",
+            "Name": "MOD Kineton",
+            "Location": "英格兰的沃里克郡",
+            "Description": "",
+            "FacilityType": "弹药储存库",
+            "image_url": "",
+            "ExtendInfo": {
+              "所有者": "英国国防部(Ministry of Defence)",
+              "历史沿革": "该设施建于1941年,自建成以来一直处于使用状态",
+              "占地面积": "2200英亩",
+              "周边环境": "周围拥有完善的铁路网络;其中一处平交道口位于 Radway 地区。该基地通过一条支线与 Network Rail 的主干线系统相连(该支线原本属于 StratforduponAvon and Midland Junction Railway 的旧线路)。M40 高速公路的建设曾暂时中断了铁路的通行,但在新建桥梁后,铁路线路得以完全修复(包括使用深色道砟和全焊接接头)",
+              "驻扎单位": "国防爆炸物处理弹药管理与搜救训练团(Defence Explosive Ordnance Disposal, Munitions and Search Training Regiment)",
+              "其他信息": "该设施也被称为Kineton Station或Marlborough Barracks",
+              "数据来源": "military_supply_depot_251217/MOD_Kineton"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Kineton HIVE",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "2ac188242c4da5fdbae5cb12cbd6c777",
+            "Name": "Kineton HIVE",
+            "Location": "Temple Herdewyke 地区",
+            "Description": "军人家属住宅区及相关信息中心",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/MOD_Kineton"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "MOD Kineton",
+        "predicate": "位于",
+        "object": "英格兰的沃里克郡"
+      },
+      {
+        "subject": "MOD Kineton",
+        "predicate": "驻扎",
+        "object": "国防爆炸物处理弹药管理与搜救训练团(Defence Explosive Ordnance Disposal, Munitions and Search Training Regiment)"
+      },
+      {
+        "subject": "MOD Kineton",
+        "predicate": "包含",
+        "object": "Kineton HIVE"
+      }
+    ]
+  }
+}

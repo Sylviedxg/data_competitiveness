@@ -1,0 +1,150 @@
+{
+  "dealStatus": 1,
+  "task_id": "54367c56-91af-4f60-a602-d8f18ff2a86e",
+  "text_id": "j-8",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "J8",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "0843e08cc5bf7bafffe3bd0a088e1573",
+            "Name": "J8",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "J8",
+              "用途": "截击机",
+              "制造商": "沈阳飞机制造厂",
+              "翼展": "9.3米",
+              "长度": "21.6米",
+              "高度": "5.4米",
+              "空重": "9,820公斤",
+              "最大起飞重量": "17,800公斤",
+              "发动机": "两台Wopen-13AII涡轮喷气发动机(推力:14,815磅)",
+              "最大速度": "2,340公里/小时(马赫2.2)",
+              "巡航速度": "1,300公里/小时",
+              "升限": "182,000米",
+              "航程": "约1,300公里",
+              "内部燃油容量": "3,994公斤",
+              "外挂油箱": "480升油箱(携带383公斤燃料,航程约34海里), 800升油箱(携带639公斤燃料,航程约56海里)",
+              "空中加油能力": "无",
+              "机组人员": "1人",
+              "传感器": "Izmur雷达雷达告警系统(RWR)弹道轰炸瞄准具(未来将升级为APG-66雷达)",
+              "武器配置": "2门23毫米机炮(仅J8型号配备), 6个外挂点(用于悬挂燃油炸弹火箭或导弹)",
+              "国家": "中华人民共和国",
+              "数据来源": "fas_20251202/j-8"
+            }
+          }
+        ]
+      },
+      {
+        "name": "J8II",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "a64cd35614a764e99a0d02bb7671502c",
+            "Name": "J8II",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "J8II",
+              "用途": "截击机",
+              "制造商": "中国与俄罗斯联合开发",
+              "发动机": "新型WP13B发动机",
+              "武器系统": "俄罗斯或中国的先进武器系统(如头盔瞄准具PL-9/PL-73导弹等)",
+              "国家": "中华人民共和国",
+              "数据来源": "fas_20251202/j-8"
+            }
+          }
+        ]
+      },
+      {
+        "name": "沈阳飞机制造厂",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "7ae04b62ae23a914bd214b9e0b6be3ab",
+            "Name": "沈阳飞机制造厂",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "战斗机制造",
+            "KeyProducts": "J8战斗机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "沈阳飞机制造厂",
+              "数据来源": "fas_20251202/j-8"
+            }
+          }
+        ]
+      },
+      {
+        "name": "中华人民共和国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "e20fe8ed4abe8937e749fa72dda8c1c7",
+            "Name": "中华人民共和国",
+            "Code": "CHN",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "沈阳飞机制造厂",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/j-8"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "J8",
+        "predicate": "制造",
+        "object": "沈阳飞机制造厂"
+      },
+      {
+        "subject": "J8II",
+        "predicate": "制造",
+        "object": "中国与俄罗斯联合开发"
+      },
+      {
+        "subject": "沈阳飞机制造厂",
+        "predicate": "隶属",
+        "object": "中华人民共和国"
+      }
+    ]
+  }
+}

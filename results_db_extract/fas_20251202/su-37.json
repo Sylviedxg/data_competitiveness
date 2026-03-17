@@ -1,0 +1,188 @@
+{
+  "dealStatus": 1,
+  "task_id": "3b5394b8-da8e-47ea-a305-7ab58118380f",
+  "text_id": "su-37",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "苏-37",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "d9ed8a9f0e27bca5a6f1763689802ff9",
+            "Name": "苏-37",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "俄罗斯",
+              "制造商": "苏霍伊",
+              "用途": "多用途战斗机",
+              "翼展": "15.16米(49英尺9英寸)",
+              "长度": "21.94米(72英尺)",
+              "高度": "6.84米(22英尺5英寸)",
+              "空重": "40,565磅",
+              "最大起飞重量": "74,956磅",
+              "发动机": "两台Lyulka AL-37FU型矢量推力加力涡扇发动机(单台推力为30,855磅)",
+              "最大速度": "2,440公里/小时(1,516英里/小时)",
+              "航程": "3,500公里(2,175英里)",
+              "升限": "59,000英尺",
+              "武器装备": "一门GSh-301 30毫米机炮;外加最多18,075磅的弹药(包括R-73/R-77空对空导弹反舰导弹炸弹火箭弹等,这些武器可挂在机身的14个外部挂载点上)",
+              "机组人员": "1人",
+              "数据来源": "fas_20251202/su-37"
+            }
+          }
+        ]
+      },
+      {
+        "name": "雷达系统",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "b17b5270540c43393126d0f04f2f927e",
+            "Name": "雷达系统",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "苏-37",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/su-37"
+            }
+          }
+        ]
+      },
+      {
+        "name": "激光惯性卫星导航系统",
+        "type": "导航系统",
+        "attributes": [
+          {
+            "ID": "908db768beab54ec346c04e4d064a432",
+            "Name": "激光惯性卫星导航系统",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "AidType": "激光惯性卫星导航系统",
+            "Frequency": "",
+            "Channel": "",
+            "Range": "",
+            "Modulation": "",
+            "Azimuth": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/su-37"
+            }
+          }
+        ]
+      },
+      {
+        "name": "电子对抗(ECM)设备",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "09f1a0b734e4142e0d94d0631c208a25",
+            "Name": "电子对抗(ECM)设备",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载平台": "苏-37",
+              "数据来源": "fas_20251202/su-37"
+            }
+          }
+        ]
+      },
+      {
+        "name": "苏霍伊",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "3546dcaff31e8e0ba6e8a5b5b49437bb",
+            "Name": "苏霍伊",
+            "Country": "俄罗斯",
+            "FoundedYear": "",
+            "BusinessScope": "战斗机研发与制造",
+            "KeyProducts": "苏-27、苏-37",
+            "MajorCustomers": "俄罗斯空军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/su-37"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "苏-37",
+        "predicate": "使用",
+        "object": "雷达系统"
+      },
+      {
+        "subject": "苏-37",
+        "predicate": "使用",
+        "object": "激光惯性卫星导航系统"
+      },
+      {
+        "subject": "苏-37",
+        "predicate": "使用",
+        "object": "电子对抗(ECM)设备"
+      },
+      {
+        "subject": "苏霍伊",
+        "predicate": "制造",
+        "object": "苏-37"
+      }
+    ]
+  },
+  "error_msg": ""
+}

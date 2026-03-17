@@ -1,0 +1,168 @@
+{
+  "dealStatus": 1,
+  "task_id": "379cce91-5e14-42d8-a103-081cde75f01b",
+  "text_id": "Boeing_Bird_of_Prey_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "猛禽",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "c480f73b32af951f307a15bbf23fe156",
+            "Name": "猛禽",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "非军用",
+            "update_time": "2003年7月16日",
+            "image_url": "",
+            "ExtendInfo": {
+              "类别中文名称": "实验性隐形技术验证机",
+              "制造商": "麦道公司(McDonnell Douglas)及波音公司(Boeing)",
+              "现状": "现陈列于美国空军国家博物馆(National Museum of the United States Air Force)",
+              "制造数量": "1架",
+              "首飞时间": "1996年9月11日",
+              "退役时间": "1999年4月",
+              "长度": "14.22米",
+              "翼展": "6.91米",
+              "高度": "2.82米",
+              "翼面积": "约20.4平方米",
+              "最大起飞重量": "3,356公斤",
+              "动力系统": "1台普拉特惠特尼加拿大公司(Pratt Whitney Canada)生产的JT15D5C发动机,推力为3,190磅力(14.2千牛)",
+              "最大速度": "299英里/小时(482公里/小时)",
+              "升限": "6,100米",
+              "所属国家": "美国",
+              "数据来源": "aircraft_weapon_wiki_20251212/Boeing_Bird_of_Prey_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "麦道公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "add74804e25e123951f42bddcce883b7",
+            "Name": "麦道公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "航空航天制造",
+            "KeyProducts": "猛禽",
+            "MajorCustomers": "美国空军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Boeing_Bird_of_Prey_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波音公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "daf1adcaca18554ae02ec9505b0ab4d2",
+            "Name": "波音公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "航空航天制造",
+            "KeyProducts": "猛禽",
+            "MajorCustomers": "美国空军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Boeing_Bird_of_Prey_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国空军国家博物馆",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "9ef1b020d9007bebbfae06fb32c54a6d",
+            "Name": "美国空军国家博物馆",
+            "Location": "美国俄亥俄州代顿市附近的赖特帕特森空军基地",
+            "Description": "猛禽陈列于该博物馆的现代飞行展区，与F22猛禽战斗机一同展出",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Boeing_Bird_of_Prey_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "赖特帕特森空军基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "adde2850de661251a29e9fd30a19a5e1",
+            "Name": "赖特帕特森空军基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "美国俄亥俄州代顿市附近",
+              "描述": "美国空军国家博物馆所在地",
+              "数据来源": "aircraft_weapon_wiki_20251212/Boeing_Bird_of_Prey_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "猛禽",
+        "predicate": "位于",
+        "object": "美国空军国家博物馆"
+      },
+      {
+        "subject": "猛禽",
+        "predicate": "制造",
+        "object": "麦道公司"
+      },
+      {
+        "subject": "猛禽",
+        "predicate": "制造",
+        "object": "波音公司"
+      },
+      {
+        "subject": "美国空军国家博物馆",
+        "predicate": "位于",
+        "object": "赖特帕特森空军基地"
+      }
+    ]
+  }
+}

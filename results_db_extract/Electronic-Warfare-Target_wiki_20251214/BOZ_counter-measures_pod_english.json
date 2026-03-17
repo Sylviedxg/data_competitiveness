@@ -1,0 +1,149 @@
+{
+  "dealStatus": 1,
+  "task_id": "0f393271-3b98-4b79-a1fa-3368c94c3e1e",
+  "text_id": "BOZ_counter-measures_pod_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "BOZ107",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "224510731f6715cafc9070c889fde450",
+            "Name": "BOZ107",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "瑞典Saab AB公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "安装方式": "翼下安装型",
+              "制导原理": "半主动雷达制导与红外制导",
+              "功能": "拦截来袭导弹，干扰弹投射电子对抗，威胁分析",
+              "应用平台": "Panavia Tornado战斗机",
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/BOZ_counter-measures_pod_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "55毫米No.4 Mk.2 Type1型干扰弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "c55d02822abe7e1ad9af6e8c8829b62f",
+            "Name": "55毫米No.4 Mk.2 Type1型干扰弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "英国Chemring公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "用途": "干扰红外制导导弹",
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/BOZ_counter-measures_pod_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Panavia Tornado战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "7e0d238e8991a8eaa20cfcf5510ed3c0",
+            "Name": "Panavia Tornado战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "应用装备": "BOZ107导弹防御系统",
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/BOZ_counter-measures_pod_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Saab AB公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "be73057934b25f63e52cd388dfe46186",
+            "Name": "Saab AB公司",
+            "Country": "瑞典",
+            "FoundedYear": "",
+            "BusinessScope": "制造导弹防御系统",
+            "KeyProducts": "BOZ107导弹防御系统",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/BOZ_counter-measures_pod_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Chemring公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "9f53fe361bc0e833afb0b4d14283cf96",
+            "Name": "Chemring公司",
+            "Country": "英国",
+            "FoundedYear": "",
+            "BusinessScope": "生产干扰弹",
+            "KeyProducts": "55毫米No.4 Mk.2 Type1型干扰弹",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/BOZ_counter-measures_pod_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "BOZ107",
+        "predicate": "制造",
+        "object": "Saab AB公司"
+      },
+      {
+        "subject": "BOZ107",
+        "predicate": "使用",
+        "object": "Panavia Tornado战斗机"
+      },
+      {
+        "subject": "55毫米No.4 Mk.2 Type1型干扰弹",
+        "predicate": "制造",
+        "object": "Chemring公司"
+      },
+      {
+        "subject": "55毫米No.4 Mk.2 Type1型干扰弹",
+        "predicate": "使用",
+        "object": "BOZ107"
+      }
+    ]
+  }
+}

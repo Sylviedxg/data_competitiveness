@@ -1,0 +1,126 @@
+{
+  "dealStatus": 1,
+  "task_id": "24632227-cfac-413f-bd81-05994fb936fc",
+  "text_id": "-class_repair_dry_dock_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "华船1号",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "a9a9927a81976b8c44bdc6b249c62f0f",
+            "Name": "华船1号",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "name": "华船1号",
+              "type": "修船坞",
+              "服役时间": "2016年",
+              "现役状态": "仍在使用中",
+              "排水量": "13,000吨",
+              "建造单位": "第4801造船厂",
+              "地理位置": "广州市黄埔区",
+              "所属部队": "南海舰队",
+              "数据来源": "weapon_other_wiki_20251214/-class_repair_dry_dock_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第4801造船厂",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "9db35f83ab1dfe8f3b3a5e1a2549eb70",
+            "Name": "第4801造船厂",
+            "Location": "广州市黄埔区",
+            "Description": "负责建造华船1号修船坞",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/-class_repair_dry_dock_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "中国人民解放军海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "c2ab9dfc3079ec62df7c82ad699fd18d",
+            "Name": "中国人民解放军海军",
+            "ServiceBranch": "海军",
+            "Country": "中国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/-class_repair_dry_dock_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "南海舰队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "25ebac2d07bb80cb3db941a6f799134d",
+            "Name": "南海舰队",
+            "ServiceBranch": "海军",
+            "Country": "中国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/-class_repair_dry_dock_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "华船1号",
+        "predicate": "建造",
+        "object": "第4801造船厂"
+      },
+      {
+        "subject": "华船1号",
+        "predicate": "隶属",
+        "object": "中国人民解放军海军"
+      },
+      {
+        "subject": "华船1号",
+        "predicate": "部署",
+        "object": "南海舰队"
+      }
+    ]
+  },
+  "error_msg": ""
+}

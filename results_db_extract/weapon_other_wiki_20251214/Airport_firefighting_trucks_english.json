@@ -1,0 +1,145 @@
+{
+  "dealStatus": 1,
+  "task_id": "4a7ee41b-0502-4032-922a-316c072ee355",
+  "text_id": "Airport_firefighting_trucks_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "OV10 Bronco",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "3fd2b930cdcc13e8c23d3dd5004cfd7f",
+            "Name": "OV10 Bronco",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "OV10 Bronco",
+              "数据来源": "weapon_other_wiki_20251214/Airport_firefighting_trucks_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "帕德博恩-利普施塔特机场",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "9c7cbeb1599c143957a2f8df549ffb07",
+            "Name": "帕德博恩-利普施塔特机场",
+            "acquire_time": "",
+            "icao": "",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "",
+            "apttype_name": "",
+            "country_code": "",
+            "country_name": "",
+            "state": "",
+            "city": "",
+            "full_name": "",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "",
+            "taf_elevation_m": "",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "airport_use": "",
+            "runways_count": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "帕德博恩-利普施塔特机场",
+              "数据来源": "weapon_other_wiki_20251214/Airport_firefighting_trucks_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "t521",
+        "type": "事件",
+        "attributes": [
+          {
+            "ID": "56de460673c30e363401d49fe5c06ee9",
+            "Name": "t521",
+            "event_name": "t521",
+            "event_type": "",
+            "occurrence_time": "",
+            "location": "",
+            "initiator": "",
+            "participant": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Airport_firefighting_trucks_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "阿联酋",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "4a716cae3960ceea3cee9326785c7ebf",
+            "Name": "阿联酋",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Airport_firefighting_trucks_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "OV10 Bronco",
+        "predicate": "发生事故",
+        "object": "t521"
+      },
+      {
+        "subject": "帕德博恩-利普施塔特机场",
+        "predicate": "使用",
+        "object": "专用消防设备"
+      },
+      {
+        "subject": "美国联邦航空管理局",
+        "predicate": "监管",
+        "object": "机场"
+      },
+      {
+        "subject": "国家运输安全委员会",
+        "predicate": "调查",
+        "object": "重大伤亡事故"
+      },
+      {
+        "subject": "阿联酋",
+        "predicate": "涉及",
+        "object": "t521"
+      }
+    ]
+  },
+  "error_msg": ""
+}

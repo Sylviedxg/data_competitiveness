@@ -1,0 +1,111 @@
+{
+  "dealStatus": 1,
+  "task_id": "3ebd6d09-d780-4316-9f78-f84bbce669f3",
+  "text_id": "ssm-n-4",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "SSMN4金牛座导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "69366d11a15399a1b3cba372edc14fbf",
+            "Name": "SSMN4金牛座导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "19.22米(63英尺0.7英寸)",
+            "weight": "22,700公斤(50,000磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "翼展": "21.76米(71英尺4.6英寸)",
+              "高度": "6.25米(20英尺6.2英寸)",
+              "速度": "725公里/小时(450英里/小时)",
+              "升限": "12,200米(40,000英尺)",
+              "航程": "2700公里(1700英里)",
+              "推进系统": "2台普拉特惠特尼R280044W活塞发动机(每台功率1700千瓦/2300马力), 1台艾利森J33A10涡轮喷气发动机(推力20.4千牛顿/4600磅力)",
+              "备注": "实际上,北美AJ1 Savage从未实现无人驾驶化,因此SSMN4 Taurus项目也在1948年被取消。没有任何Savage轰炸机的机体被改装成无人驾驶原型机。关于SSMN4导弹的具体技术参数,目前缺乏详细资料。以下数据仅供参考(基于已知的AJ1 Savage型号信息)",
+              "数据来源": "designation-systems_20251217/ssm-n-4"
+            }
+          }
+        ]
+      },
+      {
+        "name": "北美AJ1 Savage",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "be35d2781ab816136680604bb4cc81fb",
+            "Name": "北美AJ1 Savage",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "从未实现无人驾驶化",
+              "数据来源": "designation-systems_20251217/ssm-n-4"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "99270319528ee69eaafa0465538bd5a7",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/ssm-n-4"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军航空队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "491600254e1f6054d8af1ac022da5709",
+            "Name": "美国陆军航空队",
+            "ServiceBranch": "陆军航空队",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/ssm-n-4"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "SSMN4金牛座导弹",
+        "predicate": "基于",
+        "object": "北美AJ1 Savage"
+      },
+      {
+        "subject": "美国海军",
+        "predicate": "制造",
+        "object": "SSMN4金牛座导弹"
+      },
+      {
+        "subject": "美国海军",
+        "predicate": "竞争",
+        "object": "美国陆军航空队"
+      }
+    ]
+  }
+}

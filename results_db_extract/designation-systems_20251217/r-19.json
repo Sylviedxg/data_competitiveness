@@ -1,0 +1,179 @@
+{
+  "dealStatus": 1,
+  "task_id": "9a660da1-5ff2-44e9-beab-39ee98faefab",
+  "text_id": "r-19",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "APKWS II",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "e146c833bbb235820c32854d422136bd",
+            "Name": "APKWS II",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "BAE Systems",
+            "length": "47厘米",
+            "weight": "4.4千克",
+            "image_url": "",
+            "ExtendInfo": {
+              "翼展": "24.3厘米",
+              "制导系统": "分布式孔径半主动激光制导系统(DASALS)",
+              "应用平台": "直升机、喷气式战机、固定翼飞机",
+              "发射器": "LAU68FA/LAU131AA",
+              "后续改进": "AGR20F、双模制导版本(APKWS II Dual Mode)",
+              "用途": "对抗小型无人机、精确打击非加固目标",
+              "数据来源": "designation-systems_20251217/r-19"
+            }
+          }
+        ]
+      },
+      {
+        "name": "BAE Systems",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "ef06b7340261a1862cab8f6e03aa00fb",
+            "Name": "BAE Systems",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "武器系统研发与制造",
+            "KeyProducts": "APKWS II",
+            "MajorCustomers": "美国军方",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/r-19"
+            }
+          }
+        ]
+      },
+      {
+        "name": "M151",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "4cb9cad62b1832d3dd4987c8a681ec98",
+            "Name": "M151",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制导系统": "半主动激光制导系统",
+              "命中精度": "1米以内",
+              "数据来源": "designation-systems_20251217/r-19"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AGR20F",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "fac4d97644bdeb603727e08e0037fd63",
+            "Name": "AGR20F",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "美国空军",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "用途": "对抗小型无人机",
+              "改进": "新型近炸引信、升级后的制导系统",
+              "数据来源": "designation-systems_20251217/r-19"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军陆战队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "1bc859318659f2462beae59fd0bbd541",
+            "Name": "美国海军陆战队",
+            "ServiceBranch": "海军陆战队",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/r-19"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "cb23019b1e00803f8d6fe95d97480a5f",
+            "Name": "美国空军",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/r-19"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "d18a5cae20d655ba424b265a36a2220b",
+            "Name": "美国陆军",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/r-19"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "BAE Systems",
+        "predicate": "制造",
+        "object": "APKWS II"
+      },
+      {
+        "subject": "BAE Systems",
+        "predicate": "制造",
+        "object": "M151"
+      },
+      {
+        "subject": "美国海军陆战队",
+        "predicate": "使用",
+        "object": "APKWS II"
+      },
+      {
+        "subject": "美国空军",
+        "predicate": "制造",
+        "object": "AGR20F"
+      },
+      {
+        "subject": "美国陆军",
+        "predicate": "提出需求",
+        "object": "APKWS II"
+      }
+    ]
+  }
+}

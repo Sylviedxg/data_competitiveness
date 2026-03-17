@@ -1,0 +1,148 @@
+{
+  "dealStatus": 1,
+  "task_id": "bfcd6bb5-73c5-4bd3-adf9-92e3dc125de8",
+  "text_id": "Surface_Electronic_Warfare_Improvement_Program_SEWIP",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "SEWIP",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "173374de3af23283ce8634364830cddd",
+            "Name": "SEWIP",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "SEWIP",
+              "部署数量": "234套",
+              "部署时间": "截至2016年",
+              "安装舰艇": "美国海军舰艇(包括航空母舰、驱逐舰、护卫舰、轻型巡洋舰、两栖攻击舰等),美国海岸警卫队舰艇",
+              "交付国家": "12个国家",
+              "升级项目": "针对AN/SLQ-32(V)电子战系统的升级项目",
+              "版本": "第1版、第2版、第3版、第4版",
+              "开发状态": "第4版在规划中",
+              "前身项目": "先进集成电子战系统(AIEWS)",
+              "采购类别": "ACAT II类采购项目",
+              "启动时间": "2002年",
+              "数据来源": "weapon_equipment_nacy_20251210/Surface_Electronic_Warfare_Improvement_Program_SEWIP"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AN/SLQ-32(V)",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "a0b10aec9af3cbfc2c122fca79f04732",
+            "Name": "AN/SLQ-32(V)",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "系统名称": "AN/SLQ-32(V)",
+              "升级项目": "SEWIP",
+              "功能": "电子支援与电子攻击",
+              "升级目标": "提升作战能力、反舰导弹防御目标识别、反监视能力、威胁检测与应对能力、电子攻击能力",
+              "数据来源": "weapon_equipment_nacy_20251210/Surface_Electronic_Warfare_Improvement_Program_SEWIP"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "426502c94f73d28451f9f8dcd7246d87",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_equipment_nacy_20251210/Surface_Electronic_Warfare_Improvement_Program_SEWIP"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海岸警卫队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "c7164573e21c2bfc228b996346aec63b",
+            "Name": "美国海岸警卫队",
+            "ServiceBranch": "海岸警卫队",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_equipment_nacy_20251210/Surface_Electronic_Warfare_Improvement_Program_SEWIP"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "SEWIP",
+        "predicate": "升级",
+        "object": "AN/SLQ-32(V)"
+      },
+      {
+        "subject": "SEWIP第1版",
+        "predicate": "增强",
+        "object": "电子战能力"
+      },
+      {
+        "subject": "SEWIP第2版",
+        "predicate": "增强",
+        "object": "电子支援能力"
+      },
+      {
+        "subject": "SEWIP第3版",
+        "predicate": "增强",
+        "object": "电子攻击能力"
+      },
+      {
+        "subject": "SEWIP第4版",
+        "predicate": "使用",
+        "object": "电光与红外探测技术"
+      },
+      {
+        "subject": "SEWIP",
+        "predicate": "驻扎",
+        "object": "美国海军舰艇"
+      },
+      {
+        "subject": "SEWIP",
+        "predicate": "驻扎",
+        "object": "美国海岸警卫队舰艇"
+      },
+      {
+        "subject": "SEWIP",
+        "predicate": "交付",
+        "object": "12个国家"
+      },
+      {
+        "subject": "SEWIP第3版",
+        "predicate": "基于",
+        "object": "海军研究办公室(ONR)"
+      }
+    ]
+  }
+}

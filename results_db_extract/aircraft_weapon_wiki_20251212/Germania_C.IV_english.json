@@ -1,0 +1,99 @@
+{
+  "dealStatus": 1,
+  "task_id": "0c0a2d5b-875c-4086-b5f9-caa3d192eca8",
+  "text_id": "Germania_C.IV_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Germania C.IV",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "6d6f9bf88b1c01d83925d4664a92837a",
+            "Name": "Germania C.IV",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "侦察机",
+              "制造商": "Germania Flugzeugwerke(德国飞机制造公司)",
+              "现状": "仅作为原型机存在",
+              "主要使用者": "德国空军(Luftstreitkrfte)",
+              "生产数量": "1架",
+              "机组人员": "2人",
+              "长度": "7.10米(23英尺4英寸)",
+              "翼展": "11.40米(37英尺5英寸)",
+              "动力装置": "1台Argus As.III发动机(功率89千瓦/120马力)",
+              "最大速度": "140公里/小时(87英里/小时,76节)",
+              "巡航速度": "120公里/小时(75英里/小时,65节)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Germania_C.IV_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "1cc223301468b717a442cdc868f1ad6c",
+            "Name": "德国空军",
+            "ServiceBranch": "空军",
+            "Country": "德国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Germania_C.IV_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Germania Flugzeugwerke",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "22899c2b14b9e0f7073c1e13b1a66a26",
+            "Name": "Germania Flugzeugwerke",
+            "Country": "德国",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "Germania C.IV",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Germania_C.IV_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Germania C.IV",
+        "predicate": "制造",
+        "object": "Germania Flugzeugwerke"
+      },
+      {
+        "subject": "Germania C.IV",
+        "predicate": "隶属",
+        "object": "德国空军"
+      }
+    ]
+  }
+}

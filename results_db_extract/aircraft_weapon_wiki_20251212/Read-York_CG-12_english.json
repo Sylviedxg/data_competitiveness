@@ -1,0 +1,78 @@
+{
+  "dealStatus": 1,
+  "task_id": "2ab67333-753d-48da-bb85-061157ffe64a",
+  "text_id": "Read-York_CG-12_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "CG12",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "b4ff6cb31f95d7b2cd992d3368dc9a53",
+            "Name": "CG12",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "运输滑翔机",
+            "category_name": "运输滑翔机",
+            "country_code": "美国",
+            "country_name": "美国",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属军种": "陆军",
+              "制造数量": "1架",
+              "现状": "仅处于原型阶段",
+              "长度": "70英尺0英寸(21.34米)",
+              "翼展": "112英尺0英寸(34.14米)",
+              "空重": "9,349磅(4,241公斤)",
+              "总重": "17,631磅(7,997公斤)",
+              "最大飞行速度": "150英里/小时(240公里/小时,130节)",
+              "载客量": "28名士兵",
+              "有效载荷": "8,282磅(3,757公斤)",
+              "机组人员": "2人",
+              "数据来源": "aircraft_weapon_wiki_20251212/Read-York_CG-12_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ReadYork",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "baeb3b2286bca3486e61e09ef207913b",
+            "Name": "ReadYork",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "航空航天制造",
+            "KeyProducts": "CG12运输滑翔机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Read-York_CG-12_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "CG12",
+        "predicate": "制造",
+        "object": "ReadYork"
+      }
+    ]
+  }
+}

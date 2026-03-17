@@ -1,0 +1,107 @@
+{
+  "dealStatus": 1,
+  "task_id": "d87b754a-5917-4ec9-b1c0-d8f8db6b5d76",
+  "text_id": "Altec_MART_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "MART",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "80b832adb724975b8d653bf7de7c035a",
+            "Name": "MART",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Altec Industries",
+            "length": "3.20米(10英尺7英寸)",
+            "weight": "110千克(240磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "侦察无人机",
+              "国家来源": "法国",
+              "型号": "Altec MART",
+              "全称": "MiniAvion de Reconnaissance Tlguid",
+              "开发时间": "20世纪80年代",
+              "结构特点": "采用传统的遥控模型设计,通过弹射装置起飞;配备成像系统,降落时通过降落伞回收",
+              "改进型": "SMART",
+              "翼展": "3.40米(11英尺2英寸)",
+              "动力装置": "1台WAE 342发动机(19千瓦/25马力)",
+              "最大速度": "195公里/小时(120英里/小时)",
+              "续航时间": "4小时",
+              "实用升限": "3,100米(10,000英尺)",
+              "备注": "该无人机采用简单的遥控控制方式,操作相对便捷",
+              "数据来源": "aircraft_weapon_wiki_20251212/Altec_MART_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SMART",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "e4a4dd03caaf0ad94353365944d1aba7",
+            "Name": "SMART",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "略有增加",
+            "image_url": "",
+            "ExtendInfo": {
+              "改进自": "MART II",
+              "续航时间": "7小时",
+              "可携带设备": "电子情报(ELINT)收集设备及干扰装置",
+              "数据来源": "aircraft_weapon_wiki_20251212/Altec_MART_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Altec Industries",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "056fbc357eec35440bc0fed65bc81326",
+            "Name": "Altec Industries",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "无人机研发与制造",
+            "KeyProducts": "MART, SMART",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Altec Industries",
+              "数据来源": "aircraft_weapon_wiki_20251212/Altec_MART_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "MART",
+        "predicate": "制造",
+        "object": "Altec Industries"
+      },
+      {
+        "subject": "SMART",
+        "predicate": "制造",
+        "object": "Altec Industries"
+      },
+      {
+        "subject": "SMART",
+        "predicate": "改进自",
+        "object": "MART II"
+      }
+    ]
+  }
+}

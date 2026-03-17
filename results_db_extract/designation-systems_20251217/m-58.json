@@ -1,0 +1,174 @@
+{
+  "dealStatus": 1,
+  "task_id": "1a377a12-51d6-4c89-ba79-119e337307d3",
+  "text_id": "m-58",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Aerojet General MQM58 Overseer",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "c2cf59b4df8f0ae184857ecaeba5b997",
+            "Name": "Aerojet General MQM58 Overseer",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "4.09米(13英尺5英寸)",
+            "weight": "500公斤(1100磅)",
+            "image_url": "OrdwayWakeford",
+            "ExtendInfo": {
+              "翼展": "3.50米(11英尺6英寸)",
+              "高度": "0.79米(2英尺7英寸)",
+              "速度": "560公里/小时(350英里/小时)",
+              "动力系统": "Lycoming活塞发动机,输出功率165千瓦(225马力)",
+              "数据来源": "designation-systems_20251217/m-58"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Rheem Manufacturing Company",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "7a6b4f34e1a39f09886a4f826c593744",
+            "Name": "Rheem Manufacturing Company",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "无人机监视系统开发",
+            "KeyProducts": "AN/USD-2无人机监视系统",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-58"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Aerojet General Company",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "f9c840614fa5f192ec733fcaf052a580",
+            "Name": "Aerojet General Company",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "无人机改进与制造",
+            "KeyProducts": "Overseer无人机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-58"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AN/USD-2",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "c20ef0cb4560c14404aa6ac12dfeebf0",
+            "Name": "AN/USD-2",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Rheem Manufacturing Company",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "别名": "SD2",
+              "所属国家": "美国",
+              "搭载平台": "V260USD卡车",
+              "发射方式": "零长度发射装置,固体燃料火箭助推器",
+              "回收方式": "降落伞系统",
+              "传感器": "AAAD2红外传感器",
+              "数据传输系统": "实时数据传输系统",
+              "数据来源": "designation-systems_20251217/m-58"
+            }
+          }
+        ]
+      },
+      {
+        "name": "V260USD卡车",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "a4da620a0a358b08e99f7c45c165bd31",
+            "Name": "V260USD卡车",
+            "Location": "",
+            "Description": "搭载AN/USD-2无人机的发射平台",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-58"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AAAD2",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "31012b1875cf1282e24f477258b77ea3",
+            "Name": "AAAD2",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "红外传感器",
+              "数据来源": "designation-systems_20251217/m-58"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Rheem Manufacturing Company",
+        "predicate": "制造",
+        "object": "AN/USD-2"
+      },
+      {
+        "subject": "Aerojet General Company",
+        "predicate": "升级",
+        "object": "Overseer"
+      },
+      {
+        "subject": "Overseer",
+        "predicate": "使用",
+        "object": "AAAD2"
+      },
+      {
+        "subject": "Overseer",
+        "predicate": "使用",
+        "object": "V260USD卡车"
+      },
+      {
+        "subject": "AN/USD-2",
+        "predicate": "使用",
+        "object": "AAAD2"
+      },
+      {
+        "subject": "AN/USD-2",
+        "predicate": "测试",
+        "object": "ANDPD2侧视雷达系统"
+      }
+    ]
+  }
+}

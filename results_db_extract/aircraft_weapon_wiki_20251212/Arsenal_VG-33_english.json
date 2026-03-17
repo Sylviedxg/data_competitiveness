@@ -1,0 +1,149 @@
+{
+  "dealStatus": 1,
+  "task_id": "c066e00b-16b0-4909-8416-1fe2bbac4859",
+  "text_id": "Arsenal_VG-33_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "VG33",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "b8496dafe9745e99ca297a5a389f6f5b",
+            "Name": "VG33",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "战斗机",
+              "制造商": "Arsenal de lAronautique",
+              "设计师": "Jean Galtier",
+              "主要使用者": "法国空军(Arme de lAir)及德国空军",
+              "生产数量": "50架",
+              "首次亮相": "1940年",
+              "首飞": "1939年4月25日",
+              "制造国家": "法国",
+              "长度": "8.55米(28英尺1英寸)",
+              "翼展": "10.8米(35英尺5英寸)",
+              "高度": "3.31米(10英尺10英寸)",
+              "翼面积": "14平方米(150平方英尺)",
+              "空重": "1,719千克(3,790磅)",
+              "总重": "2,448千克(5,397磅)",
+              "动力系统": "1台HispanoSuiza 12Y31 V12液冷活塞发动机,功率641千瓦(860马力)",
+              "最大时速": "554公里/小时(344英里/小时)",
+              "航程": "1,200公里(750英里/650海里)",
+              "实用升限": "11,000米(36,000英尺)",
+              "翼载荷": "175千克/平方米",
+              "武器配置": "1门20毫米HispanoSuiza HS.404火炮,4挺7.5毫米MAC 1934机枪",
+              "数据来源": "aircraft_weapon_wiki_20251212/Arsenal_VG-33_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "法国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "66650abe823fe9af78f157317ac1c589",
+            "Name": "法国空军",
+            "ServiceBranch": "空军",
+            "Country": "法国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Arsenal_VG-33_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "09a346572d90e11f05b37912c825b1c1",
+            "Name": "德国空军",
+            "ServiceBranch": "空军",
+            "Country": "德国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Arsenal_VG-33_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "雷克林机场",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "7e4b8f6760e423059f3e50a154014439",
+            "Name": "雷克林机场",
+            "acquire_time": "",
+            "icao": "Rechlin Lrz Airfield",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "",
+            "apttype_name": "",
+            "country_code": "",
+            "country_name": "",
+            "state": "",
+            "city": "",
+            "full_name": "",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "",
+            "taf_elevation_m": "",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "airport_use": "",
+            "runways_count": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "雷克林机场",
+              "数据来源": "aircraft_weapon_wiki_20251212/Arsenal_VG-33_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "VG33",
+        "predicate": "隶属",
+        "object": "法国空军"
+      },
+      {
+        "subject": "VG33",
+        "predicate": "隶属",
+        "object": "德国空军"
+      },
+      {
+        "subject": "德国空军",
+        "predicate": "停靠",
+        "object": "雷克林机场"
+      }
+    ]
+  }
+}

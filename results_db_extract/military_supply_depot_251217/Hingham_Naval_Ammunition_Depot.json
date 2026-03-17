@@ -1,0 +1,131 @@
+{
+  "dealStatus": 1,
+  "task_id": "871d8ad6-5554-4975-a3a3-f85b220025f0",
+  "text_id": "Hingham_Naval_Ammunition_Depot",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "欣厄姆海军弹药库",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "07fac7323a2ef6915fe8679997165af8",
+            "Name": "欣厄姆海军弹药库",
+            "Location": "马萨诸塞州欣厄姆",
+            "Description": "",
+            "FacilityType": "弹药库",
+            "image_url": "",
+            "ExtendInfo": {
+              "管理方": "美国海军",
+              "开放情况": "向公众开放",
+              "投入使用时间": "1903年",
+              "停止运营时间": "1961年",
+              "占地面积": "990英亩(约4.0平方公里)",
+              "附属设施": "欣厄姆海军弹药库附属设施",
+              "附属设施用途": "主要用于弹药储存",
+              "二战期间设备": "自动化的弹药堆垛设备(Automatic 16 Inch Powder Stacking Machine)",
+              "现状": "大部分区域已被改建为巴尔科夫公园(Bare Cove Park)",
+              "安全调查时间": "2016年起",
+              "安全调查机构": "美国陆军工程兵团",
+              "安全调查结果": "确认了六个需要重点关注的区域,并搜寻了可能存在的未爆炸弹药残骸,但至今尚未发现任何危险物品",
+              "数据来源": "military_supply_depot_251217/Hingham_Naval_Ammunition_Depot"
+            }
+          }
+        ]
+      },
+      {
+        "name": "欣厄姆海军弹药库附属设施",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "80e500f275caa374d2428c5497ff0b78",
+            "Name": "欣厄姆海军弹药库附属设施",
+            "Location": "马萨诸塞州欣厄姆",
+            "Description": "",
+            "FacilityType": "弹药储存设施",
+            "image_url": "",
+            "ExtendInfo": {
+              "隶属": "欣厄姆海军弹药库",
+              "数据来源": "military_supply_depot_251217/Hingham_Naval_Ammunition_Depot"
+            }
+          }
+        ]
+      },
+      {
+        "name": "巴尔科夫公园",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "43680442715f0e5074f8ed62d5d580b8",
+            "Name": "巴尔科夫公园",
+            "Location": "马萨诸塞州欣厄姆",
+            "Description": "",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "原址": "欣厄姆海军弹药库",
+              "数据来源": "military_supply_depot_251217/Hingham_Naval_Ammunition_Depot"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "a6bc6dfe15c556c88c810a84227c72f7",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Hingham_Naval_Ammunition_Depot"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军工程兵团",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "e0816c9edb9bae22340883c76d4c299f",
+            "Name": "美国陆军工程兵团",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Hingham_Naval_Ammunition_Depot"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "欣厄姆海军弹药库",
+        "predicate": "隶属",
+        "object": "美国海军"
+      },
+      {
+        "subject": "欣厄姆海军弹药库附属设施",
+        "predicate": "隶属",
+        "object": "欣厄姆海军弹药库"
+      },
+      {
+        "subject": "巴尔科夫公园",
+        "predicate": "位于",
+        "object": "欣厄姆海军弹药库"
+      },
+      {
+        "subject": "美国陆军工程兵团",
+        "predicate": "调查",
+        "object": "欣厄姆海军弹药库"
+      }
+    ]
+  }
+}

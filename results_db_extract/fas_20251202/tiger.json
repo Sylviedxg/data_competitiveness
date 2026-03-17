@@ -1,0 +1,124 @@
+{
+  "dealStatus": 1,
+  "task_id": "f0ed0d81-2751-4f97-a7d4-371400b8c081",
+  "text_id": "tiger",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "PAH2 Tiger",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "d3795a6d9dfe7ce4c24d47bf256f03a6",
+            "Name": "PAH2 Tiger",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "德国、法国",
+            "manufacturer": "Eurocopter 集团",
+            "length": "",
+            "weight": "6 吨级",
+            "image_url": "",
+            "ExtendInfo": {
+              "发动机": "MTR390 涡轴发动机",
+              "最大速度": "179 英里/小时",
+              "续航时间": "3 小时 25 分钟",
+              "最大航程": "800 公里",
+              "武器配置": "30 毫米机炮、68 毫米火箭弹、Mistral 空对空导弹、Trigat 或 Hot 反坦克导弹、Stinger 空对空导弹、12.7 毫米机炮",
+              "用途": "侦察、护航、反坦克、火力支援",
+              "数据来源": "fas_20251202/tiger"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Eurocopter 集团",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "db6d94d99f2ee4846c867776b2ad4981",
+            "Name": "Eurocopter 集团",
+            "Country": "法国、德国",
+            "FoundedYear": "",
+            "BusinessScope": "设计与制造民用及军用直升机",
+            "KeyProducts": "PAH2 Tiger、2 至 10 吨级别的民用及军用直升机",
+            "MajorCustomers": "德国、法国军队",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/tiger"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "c567b7aebaebcce25b535b9944125427",
+            "Name": "德国",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "Eurocopter 集团",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/tiger"
+            }
+          }
+        ]
+      },
+      {
+        "name": "法国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "df838df42bf7c372aaca96e98068b33d",
+            "Name": "法国",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "Eurocopter 集团",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/tiger"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "PAH2 Tiger",
+        "predicate": "制造",
+        "object": "Eurocopter 集团"
+      },
+      {
+        "subject": "Eurocopter 集团",
+        "predicate": "隶属",
+        "object": "法国 AEROSPATIALE"
+      },
+      {
+        "subject": "Eurocopter 集团",
+        "predicate": "隶属",
+        "object": "德国 Daimler Aerospace"
+      },
+      {
+        "subject": "PAH2 Tiger",
+        "predicate": "使用",
+        "object": "MTR390 涡轴发动机"
+      },
+      {
+        "subject": "PAH2 Tiger",
+        "predicate": "驻扎",
+        "object": "德国陆军"
+      },
+      {
+        "subject": "PAH2 Tiger",
+        "predicate": "驻扎",
+        "object": "法国陆军"
+      }
+    ]
+  }
+}

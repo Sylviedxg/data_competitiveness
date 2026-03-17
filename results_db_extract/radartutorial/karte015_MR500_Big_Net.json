@@ -1,0 +1,85 @@
+{
+  "dealStatus": 1,
+  "task_id": "e2da69d2-0340-4933-88eb-4aa2d86f32d3",
+  "text_id": "karte015_MR500_Big_Net",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "MR500",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "bb64d68558dcba5be528c550d93b9894",
+            "Name": "MR500",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "目标识别系统",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "最大300公里",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "2兆瓦(MW)",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "P500Basalt反舰导弹系统",
+            "Time": "1965年左右",
+            "Status": "",
+            "image_url": "logoswniirt2.png",
+            "ExtendInfo": {
+              "频率": "UHF频段",
+              "探测距离": "最大300公里",
+              "英文名称": "Cleaver",
+              "北约代号": "Big Net",
+              "所属国家": "俄罗斯",
+              "所属系统": "P500Basalt反舰导弹系统",
+              "最大探测距离(空中目标)": "270至300公里",
+              "最大探测距离(地面目标)": "约35至40公里",
+              "数据来源": "radartutorial/karte015_MR500_Big_Net"
+            }
+          }
+        ]
+      },
+      {
+        "name": "P500Basalt反舰导弹系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "babdb26ea5c0775bb48e5dd8f6fd7fe4",
+            "Name": "P500Basalt反舰导弹系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "北约代号": "SSN-12 Sandbox",
+              "组成部分": "MR500雷达",
+              "数据来源": "radartutorial/karte015_MR500_Big_Net"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "MR500",
+        "predicate": "使用",
+        "object": "P500Basalt反舰导弹系统"
+      }
+    ]
+  }
+}

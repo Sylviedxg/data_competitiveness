@@ -1,0 +1,145 @@
+{
+  "dealStatus": 1,
+  "task_id": "6bae3caa-93f9-48cb-a91e-3e27dfa36241",
+  "text_id": "man-la-mav-001117",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "美国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "6d65907b7749029a74b11e3c82386511",
+            "Name": "美国陆军",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/man-la-mav-001117"
+            }
+          }
+        ]
+      },
+      {
+        "name": "通用汽车",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "c89fd824e7877b6f4b199d840d0ea20e",
+            "Name": "通用汽车",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "汽车制造",
+            "KeyProducts": "轻型装甲车",
+            "MajorCustomers": "美国陆军,加拿大,丹麦,瑞典,爱尔兰",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/man-la-mav-001117"
+            }
+          }
+        ]
+      },
+      {
+        "name": "通用动力公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "71f22d7e6de25882bed005414e153f15",
+            "Name": "通用动力公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "国防装备制造",
+            "KeyProducts": "轻型装甲车",
+            "MajorCustomers": "美国陆军,加拿大,丹麦,瑞典,爱尔兰",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/man-la-mav-001117"
+            }
+          }
+        ]
+      },
+      {
+        "name": "轻型装甲车",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "4b86a1bfafbf822d177af145336d8ed2",
+            "Name": "轻型装甲车",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "通用汽车,通用动力公司",
+            "length": "",
+            "weight": "现役运兵车的约一半",
+            "image_url": "",
+            "ExtendInfo": {
+              "最高时速": "接近100公里",
+              "最大续航里程": "约500公里",
+              "适用场景": "沙特阿拉伯,索马里,巴尔干地区",
+              "运输能力": "可通过C-130运输机运输",
+              "型号多样性": "基础型号有多种衍生版本",
+              "预计使用寿命": "约30年",
+              "数据来源": "fas_20251202/man-la-mav-001117"
+            }
+          }
+        ]
+      },
+      {
+        "name": "C-130运输机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "625f6b769ca857187023f8801a2f0cf6",
+            "Name": "C-130运输机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "美国",
+              "数据来源": "fas_20251202/man-la-mav-001117"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "美国陆军",
+        "predicate": "采购",
+        "object": "轻型装甲车"
+      },
+      {
+        "subject": "通用汽车",
+        "predicate": "制造",
+        "object": "轻型装甲车"
+      },
+      {
+        "subject": "通用动力公司",
+        "predicate": "制造",
+        "object": "轻型装甲车"
+      },
+      {
+        "subject": "轻型装甲车",
+        "predicate": "运输",
+        "object": "C-130运输机"
+      }
+    ]
+  }
+}

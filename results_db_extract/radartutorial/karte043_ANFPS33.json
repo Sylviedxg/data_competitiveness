@@ -1,0 +1,84 @@
+{
+  "dealStatus": 1,
+  "task_id": "53b15d17-45e2-4556-b690-e9d13613c509",
+  "text_id": "karte043_ANFPS33",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANFPS33",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "239c9e8cc58ffd10841da30d356b0f9a",
+            "Name": "ANFPS33",
+            "Model": "",
+            "Alias": "HiPAR",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "通用电气(General Electric)",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "L波段",
+            "Range": "数百公里(具体数值未提供)",
+            "Altitude": "",
+            "Diameter": "20.643.0英尺(约6.313.11米)",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "10.4 MW",
+            "AveragePower": "26 kW",
+            "RPM": "",
+            "Platform": "Nike Hercules防空导弹系统",
+            "Time": "",
+            "Status": "",
+            "image_url": "logosGE.png",
+            "ExtendInfo": {
+              "频率": "13501450 MHz(L波段)",
+              "脉冲宽度": "6秒",
+              "探测距离": "数百公里(具体数值未提供)",
+              "天线旋转速度": "6.6分钟或10分钟",
+              "描述": "ANFPS33 是一款工作在L波段的强功率雷达,用于Nike Hercules防空导弹系统。最初,该雷达为固定式设备,采用余弦平方型天线;其反射器的尺寸为20.643.0英尺(约6.313.11米),通常安装在塔架上,并配备有固定的雷达罩。后续版本升级为可移动式雷达,安装于五轮拖车上(型号为ANMPQ44),采用了可伸缩的折叠式天线结构(由General Electric公司设计)。该雷达的发射机采用速调管作为功率放大器。",
+              "数据来源": "radartutorial/karte043_ANFPS33"
+            }
+          }
+        ]
+      },
+      {
+        "name": "通用电气",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "79d3f24041b54ead8ff2a6a57b46aa70",
+            "Name": "通用电气",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "ANFPS33雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "通用电气(General Electric)",
+              "数据来源": "radartutorial/karte043_ANFPS33"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANFPS33",
+        "predicate": "制造",
+        "object": "通用电气"
+      },
+      {
+        "subject": "ANFPS33",
+        "predicate": "使用",
+        "object": "Nike Hercules防空导弹系统"
+      }
+    ]
+  }
+}

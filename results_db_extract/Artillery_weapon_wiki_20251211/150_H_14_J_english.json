@@ -1,0 +1,146 @@
+{
+  "dealStatus": 1,
+  "task_id": "ab9542a4-3802-4524-85bb-65d4d02b5171",
+  "text_id": "150_H_14_J_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "三八式十五厘米榴弹炮",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "13acbe68e0f1bc4c75e4e27fa6126646",
+            "Name": "三八式十五厘米榴弹炮",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "日本",
+            "manufacturer": "日本大阪兵工厂",
+            "length": "",
+            "weight": "2,250公斤",
+            "image_url": "[![1922年演习中的Type 38型15厘米榴弹炮]( \"1922年演习中的Type 38型15厘米榴弹炮\")][![1922年演习中的Type 38型15厘米榴弹炮;其后坐力超过了后坐力系统的承受能力]( \"1922年演习中的Type 38型15厘米榴弹炮;其后坐力超过了后坐力系统的承受能力\")]",
+            "ExtendInfo": {
+              "设计年代": "约1905年",
+              "生产数量": "224门",
+              "炮管长度": "1.64米",
+              "口径": "149.1毫米",
+              "射程": "最大7,200米",
+              "射击仰角范围": "0至42.30度",
+              "初速": "290米/秒",
+              "数据来源": "Artillery_weapon_wiki_20251211/150_H_14_J_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "大阪兵工厂",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a8d2cf67e9b6bb44baed356c5d703ea8",
+            "Name": "大阪兵工厂",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "武器制造",
+            "KeyProducts": "三八式十五厘米榴弹炮",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "大阪兵工厂",
+              "数据来源": "Artillery_weapon_wiki_20251211/150_H_14_J_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "克虏伯公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "f390df5f1920158a94182358ca359c9b",
+            "Name": "克虏伯公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "武器制造",
+            "KeyProducts": "L12型榴弹炮",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "克虏伯公司",
+              "数据来源": "Artillery_weapon_wiki_20251211/150_H_14_J_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "四式十五厘米自行火炮",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "1a7e21cfb4d0103b13d6f65d2f7d5c7b",
+            "Name": "四式十五厘米自行火炮",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "日本",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "改装来源": "三八式十五厘米榴弹炮",
+              "数据来源": "Artillery_weapon_wiki_20251211/150_H_14_J_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "九七式中型坦克",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "550f3718ae4135fe83e1e50b84eec7d0",
+            "Name": "九七式中型坦克",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "日本",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "改装用途": "搭载四式十五厘米自行火炮",
+              "数据来源": "Artillery_weapon_wiki_20251211/150_H_14_J_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "三八式十五厘米榴弹炮",
+        "predicate": "制造",
+        "object": "大阪兵工厂"
+      },
+      {
+        "subject": "三八式十五厘米榴弹炮",
+        "predicate": "基于设计",
+        "object": "克虏伯公司"
+      },
+      {
+        "subject": "四式十五厘米自行火炮",
+        "predicate": "改装来源",
+        "object": "三八式十五厘米榴弹炮"
+      },
+      {
+        "subject": "四式十五厘米自行火炮",
+        "predicate": "使用",
+        "object": "九七式中型坦克"
+      }
+    ]
+  }
+}

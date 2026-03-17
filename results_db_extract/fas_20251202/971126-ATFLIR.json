@@ -1,0 +1,198 @@
+{
+  "dealStatus": 1,
+  "task_id": "d1e2cada-2bdd-4348-b466-d07bef3e1ff8",
+  "text_id": "971126-ATFLIR",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "高级目标识别系统",
+        "type": "敌我识别系统",
+        "attributes": [
+          {
+            "ID": "270962afd38a34fdc15e45530534a902",
+            "Name": "高级目标识别系统",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "休斯飞机公司",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Mode": "",
+            "Crypto": "",
+            "ReplyDelay": "",
+            "Sensitivity": "",
+            "PeakPower": "",
+            "Platform": "FA18EF战斗机",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "英文名称": "ATFLIR",
+              "生产厂商": "波音公司",
+              "数量": "574套",
+              "测试模型数量": "10套",
+              "测试模型交付时间": "1999年中期",
+              "数据来源": "fas_20251202/971126-ATFLIR"
+            }
+          }
+        ]
+      },
+      {
+        "name": "休斯飞机公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "574aee308c2175dd0a2fbd07c0ac77ef",
+            "Name": "休斯飞机公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "航空电子系统设计与制造",
+            "KeyProducts": "ATFLIR系统",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "休斯飞机公司",
+              "数据来源": "fas_20251202/971126-ATFLIR"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波音公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "5659ca34935ba8d5ebab3cc6bbdf55fe",
+            "Name": "波音公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "航空系统研发与制造",
+            "KeyProducts": "ATFLIR系统",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "波音公司",
+              "数据来源": "fas_20251202/971126-ATFLIR"
+            }
+          }
+        ]
+      },
+      {
+        "name": "FA18EF战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "1ba752d4add0316a91007b3d4d050008",
+            "Name": "FA18EF战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "FA18EF战斗机",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载设备": "高级目标识别系统(ATFLIR)",
+              "数据来源": "fas_20251202/971126-ATFLIR"
+            }
+          }
+        ]
+      },
+      {
+        "name": "马克康弗斯",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "40203c2b97d4053d5bdb61620500a0a9",
+            "Name": "马克康弗斯",
+            "FullName": "马克康弗斯",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "职务": "美国海军海军中校",
+              "数据来源": "fas_20251202/971126-ATFLIR"
+            }
+          }
+        ]
+      },
+      {
+        "name": "约翰W道格拉斯",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "8fc020cf827c78759aee6e746b2182a2",
+            "Name": "约翰W道格拉斯",
+            "FullName": "约翰W道格拉斯",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "职务": "美国海军负责研究开发与采购事务的助理部长",
+              "数据来源": "fas_20251202/971126-ATFLIR"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "高级目标识别系统",
+        "predicate": "使用",
+        "object": "FA18EF战斗机"
+      },
+      {
+        "subject": "休斯飞机公司",
+        "predicate": "制造",
+        "object": "高级目标识别系统"
+      },
+      {
+        "subject": "波音公司",
+        "predicate": "制造",
+        "object": "高级目标识别系统"
+      },
+      {
+        "subject": "波音公司",
+        "predicate": "选择",
+        "object": "休斯飞机公司"
+      },
+      {
+        "subject": "约翰W道格拉斯",
+        "predicate": "批准",
+        "object": "高级目标识别系统"
+      }
+    ]
+  },
+  "error_msg": ""
+}

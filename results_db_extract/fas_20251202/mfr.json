@@ -1,0 +1,140 @@
+{
+  "dealStatus": 1,
+  "task_id": "1782ae9b-1d88-4184-9223-b54e1f7e279d",
+  "text_id": "mfr",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "MFR",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "da83a397c95f7166eb58fe137d848738",
+            "Name": "MFR",
+            "Model": "",
+            "Alias": "",
+            "Category": "多功能雷达",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "X波段",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "属于X波段主动相控阵雷达,专为满足21世纪舰队的所有搜索与火控需求而设计。它能够有效探测最先进的难以被发现的反舰巡航导弹(ASCM),并为Evolved Sea Sparrow导弹Standard Missile以及未来用于拦截这类导弹的系统提供必要的火控支持。此外,该雷达还符合新型舰船的设计要求即降低雷达反射面积减少所需操作人员数量,并进一步降低整体运营成本。目前该雷达正处于概念开发阶段,相关风险评估工作正在进行中;最终的开发制造商将于1999财年末选定。后续的研发测试及生产工作将确保设备能够按时交付给CVN-77和DD-21。预计这些军舰的首次作战能力将在2008年随着DD-21的服役而实现。",
+              "数据来源": "fas_20251202/mfr"
+            }
+          }
+        ]
+      },
+      {
+        "name": "CVN-77",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "2846f85171f71a176bd75a1f2eb4e0a7",
+            "Name": "CVN-77",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "尼米兹级航空母舰",
+              "数据来源": "fas_20251202/mfr"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DD-21",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "385db2be1d9ea0d1e95b8dc74e665aeb",
+            "Name": "DD-21",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "阿利伯克级驱逐舰",
+              "数据来源": "fas_20251202/mfr"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "MFR",
+        "predicate": "驻扎",
+        "object": "CVN-77"
+      },
+      {
+        "subject": "MFR",
+        "predicate": "驻扎",
+        "object": "DD-21"
+      }
+    ]
+  }
+}

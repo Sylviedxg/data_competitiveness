@@ -1,0 +1,93 @@
+{
+  "dealStatus": 1,
+  "task_id": "e05ba267-79e4-4425-97eb-1323af958269",
+  "text_id": "Fokker_D.III_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "福克D.III",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "211ed2499dad2a9a088bcb072bac35ab",
+            "Name": "福克D.III",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "战斗机",
+              "制造商": "福克飞机制造公司(Fokker-Flugzeugwerke)",
+              "主要使用者": "德国空军(_Luftstreitkrfte_)",
+              "生产数量": "210架",
+              "数据来源": "weapon_other_wiki_20251214/Fokker_D.III_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "25e53fc01db94f710697856e762ec452",
+            "Name": "德国空军",
+            "ServiceBranch": "空军",
+            "Country": "德国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Fokker_D.III_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "福克飞机制造公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "f1461c6cc45e8dd11f18bd8ac8b5818c",
+            "Name": "福克飞机制造公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "福克D.III战斗机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Fokker_D.III_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "福克D.III",
+        "predicate": "制造",
+        "object": "福克飞机制造公司"
+      },
+      {
+        "subject": "福克D.III",
+        "predicate": "使用",
+        "object": "德国空军"
+      }
+    ]
+  },
+  "error_msg": ""
+}

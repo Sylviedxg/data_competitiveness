@@ -1,0 +1,123 @@
+{
+  "dealStatus": 1,
+  "task_id": "e418a771-ca3b-468b-a5d2-b826987c2a65",
+  "text_id": "ssm-a-23",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "XSSMA23",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "22ee6a9732f523c5143d574ffd6008b5",
+            "Name": "XSSMA23",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "Aerophysics Development Corp.(隶属于Curtiss-Wright公司)",
+            "length": "1.52米(5英尺)",
+            "weight": "45公斤(100磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "翼展": "1.02米(3英尺4英寸)",
+              "直径": "20.3厘米(8英寸)",
+              "速度": "965公里/小时(600英里/小时)",
+              "射程": "3000米(10000英尺)",
+              "推进系统": "Grand Central型双推力固体火箭发动机",
+              "制导方式": "有线制导(通过尾部发出的钠光信号进行目标跟踪)",
+              "稳定与控制装置": "具有大型十字形翼面及舵面,利用翼尖扰流板实现方向控制",
+              "备注": "研发过程复杂且成本高,最终于1958年被取消",
+              "数据来源": "designation-systems_20251217/ssm-a-23"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SS.10",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "9f540b4e8566fbefc9cfb28a771e86e1",
+            "Name": "SS.10",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "法国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "结构更简单,可靠性更高,体积更小,便于携带和野外使用",
+              "数据来源": "designation-systems_20251217/ssm-a-23"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Aerophysics Development Corp.",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e04ae2d8847f1fe040cf95c91be8037c",
+            "Name": "Aerophysics Development Corp.",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "导弹研发",
+            "KeyProducts": "XSSMA23反坦克导弹",
+            "MajorCustomers": "美国陆军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/ssm-a-23"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Curtiss-Wright公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "f56f518d25655ae492b3d2660b9e73cd",
+            "Name": "Curtiss-Wright公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "航空航天与国防技术",
+            "KeyProducts": "Aerophysics Development Corp.",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/ssm-a-23"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "XSSMA23",
+        "predicate": "制造",
+        "object": "Aerophysics Development Corp."
+      },
+      {
+        "subject": "Aerophysics Development Corp.",
+        "predicate": "隶属",
+        "object": "Curtiss-Wright公司"
+      },
+      {
+        "subject": "XSSMA23",
+        "predicate": "使用",
+        "object": "Grand Central型双推力固体火箭发动机"
+      },
+      {
+        "subject": "XSSMA23",
+        "predicate": "替代",
+        "object": "SS.10"
+      }
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "dealStatus": 1,
+  "task_id": "c72d5542-cb87-4973-93de-6886d0116e3e",
+  "text_id": "BAD-2_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "BAD2",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "b01d3daf6d2c450562984778585ed993",
+            "Name": "BAD2",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "苏联(Soviet Union)",
+            "manufacturer": "",
+            "length": "",
+            "weight": "4600 千克",
+            "image_url": "",
+            "ExtendInfo": {
+              "乘员人数": "4 人",
+              "主武器": "1门 37 毫米反坦克炮(M1930 型)",
+              "副武器": "2挺 7.62 毫米 DT 机枪",
+              "发动机": "GAZAA 型发动机,功率 40 马力(30 千瓦)",
+              "最高行驶速度": "公路:50 公里/小时,水上:5 公里/小时",
+              "特性": "BAD2 是一款苏联制造的实验性两栖装甲车,也可改装为铁路行驶模式(需更换专用轨道轮)",
+              "结构特点": "驾驶舱与战斗舱: 发动机舱后方设有较高的乘员舱;驾驶员位于左侧前方位置。武器配置: 前方左侧装有由机枪手操作的 7.62 毫米 DT 机枪;后方中央设有可旋转的 37 毫米反坦克炮塔(可携带 60 发子弹)。轮子转换: 可通过更换轮子实现公路/铁路模式切换(整个过程耗时约 30 分钟)",
+              "备注": "由于 BAD2 的结构限制,其火炮的射界主要覆盖车辆后部区域",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/BAD-2_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Izhorskiye Zavody",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "d0f3653694a5bf8b499b4c1ff0394baa",
+            "Name": "Izhorskiye Zavody",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "制造装甲车",
+            "KeyProducts": "BAD2",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/BAD-2_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "BAD2",
+        "predicate": "制造",
+        "object": "Izhorskiye Zavody"
+      }
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "dealStatus": 1,
+  "task_id": "5e7e0ecc-ca6b-464d-acac-c5d3fef64a73",
+  "text_id": "Canada_Dry_One",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "加拿大军队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "51f6d26875d4cc31e605b8dc6b2863d3",
+            "Name": "加拿大军队",
+            "ServiceBranch": "军队",
+            "Country": "加拿大",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Canada_Dry_One"
+            }
+          }
+        ]
+      },
+      {
+        "name": "卡塔尔",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "6d4a2ec549816bc44ab76adfe6c8517a",
+            "Name": "卡塔尔",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Canada_Dry_One"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "加拿大军队",
+        "predicate": "驻扎",
+        "object": "卡塔尔"
+      }
+    ]
+  }
+}

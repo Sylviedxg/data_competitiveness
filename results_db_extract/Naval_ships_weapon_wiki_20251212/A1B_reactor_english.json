@@ -1,0 +1,159 @@
+{
+  "dealStatus": 1,
+  "task_id": "38990cda-edc0-44a9-b95b-a8166abc2dc0",
+  "text_id": "A1B_reactor_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "杰拉尔德R福特号航空母舰",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "21d5f25a0c85a21240af59379b7bfb6f",
+            "Name": "杰拉尔德R福特号航空母舰",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "美国",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "CVN-78",
+            "vessel_class_name": "航空母舰",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "美国",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/A1B_reactor_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "A1B型核反应堆",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "8007ed07b87eb82dab615e760dff5acf",
+            "Name": "A1B型核反应堆",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "贝克特尔公司",
+            "length": "",
+            "weight": "更轻",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "A1B",
+              "热功率输出": "700兆瓦时(MWth)",
+              "体积": "更小",
+              "效率": "更高",
+              "适应性": "更强",
+              "操作界面": "显著改进",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/A1B_reactor_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "贝克特尔公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "4d3182017dd4c91e59e42fafdabe6fab",
+            "Name": "贝克特尔公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "工程设计或建造",
+            "KeyProducts": "A1B型核反应堆",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/A1B_reactor_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "A4W型反应堆",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "204ee294e922f3e1ca90b37400d8a21a",
+            "Name": "A4W型反应堆",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "美国海军",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "A4W",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/A1B_reactor_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "电磁弹射系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "d83d75f43d70e60f496d2f249004fb97",
+            "Name": "电磁弹射系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "EMALS",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/A1B_reactor_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "杰拉尔德R福特号航空母舰",
+        "predicate": "使用",
+        "object": "A1B型核反应堆"
+      },
+      {
+        "subject": "A1B型核反应堆",
+        "predicate": "制造",
+        "object": "贝克特尔公司"
+      },
+      {
+        "subject": "杰拉尔德R福特号航空母舰",
+        "predicate": "使用",
+        "object": "电磁弹射系统"
+      }
+    ]
+  }
+}

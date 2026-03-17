@@ -1,0 +1,153 @@
+{
+  "dealStatus": 1,
+  "task_id": "4d0ddad8-55c5-49a0-ae44-0021899b8069",
+  "text_id": "mav",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "斯特赖克临时装甲车(IAV)",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "1660ebe0f93412a2f630be24de737d42",
+            "Name": "斯特赖克临时装甲车(IAV)",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "通用动力公司",
+            "length": "275英寸",
+            "weight": "19吨(Stryker ICV)/ 20.69吨(Stryker MGS)",
+            "image_url": "",
+            "ExtendInfo": {
+              "宽度": "107英寸",
+              "高度": "104英寸(Stryker ICV)/ 106英寸(Stryker MGS)",
+              "垂直通过能力": "78英寸",
+              "爬坡能力": "23英寸",
+              "动力输出": "350马力",
+              "最高时速": "60英里/小时",
+              "续航里程": "330英里",
+              "数据来源": "fas_20251202/mav"
+            }
+          }
+        ]
+      },
+      {
+        "name": "通用动力公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "d9673262de5a4be20fcbd92c52132027",
+            "Name": "通用动力公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "武器装备制造",
+            "KeyProducts": "斯特赖克临时装甲车(IAV)",
+            "MajorCustomers": "美国陆军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/mav"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "8f4519d72462683d1c3cc6ebe791213e",
+            "Name": "美国陆军",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/mav"
+            }
+          }
+        ]
+      },
+      {
+        "name": "LAVIII型装甲车",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "befdf1e40171f250d57e26c46faf9b32",
+            "Name": "LAVIII型装甲车",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "国家": "加拿大",
+              "数据来源": "fas_20251202/mav"
+            }
+          }
+        ]
+      },
+      {
+        "name": "福特诺克斯基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "db7d4a732e32373c91f80470030668f3",
+            "Name": "福特诺克斯基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "国家名称": "美国",
+              "数据来源": "fas_20251202/mav"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "斯特赖克临时装甲车(IAV)",
+        "predicate": "制造",
+        "object": "通用动力公司"
+      },
+      {
+        "subject": "美国陆军",
+        "predicate": "使用",
+        "object": "斯特赖克临时装甲车(IAV)"
+      },
+      {
+        "subject": "美国陆军",
+        "predicate": "替代",
+        "object": "LAVIII型装甲车"
+      },
+      {
+        "subject": "斯特赖克临时装甲车(IAV)",
+        "predicate": "驻扎",
+        "object": "福特诺克斯基地"
+      }
+    ]
+  }
+}

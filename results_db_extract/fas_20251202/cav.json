@@ -1,0 +1,82 @@
+{
+  "dealStatus": 1,
+  "task_id": "f72f98d0-8193-4edf-b1e0-b64c1b989781",
+  "text_id": "cav",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "复合装甲车辆",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "b01a5d44987c7269aa65e5a79ea9665e",
+            "Name": "复合装甲车辆",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "至少减少33%（与传统钢材或铝材相比）",
+            "image_url": "",
+            "ExtendInfo": {
+              "雷达反射特性": "较低",
+              "机动性": "提升",
+              "部署效率": "提升",
+              "相关军事演示计划": "Crusader EMDFSCSFCS",
+              "来源与资源": "index2.html, DOD 101, siteindx.html, join.html",
+              "维护者": "Robert Sherman",
+              "原始创建者": "John Pike",
+              "更新时间": "1998年9月12日",
+              "数据来源": "fas_20251202/cav"
+            }
+          }
+        ]
+      },
+      {
+        "name": "C130型",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "2d3242072c285a1ec97d8804a3092732",
+            "Name": "C130型",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "C130",
+            "category_code": "",
+            "category_name": "运输机",
+            "country_code": "",
+            "country_name": "美国",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "是",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/cav"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "复合装甲车辆",
+        "predicate": "使用",
+        "object": "C130型"
+      },
+      {
+        "subject": "复合装甲车辆",
+        "predicate": "支援",
+        "object": "Crusader EMDFSCSFCS"
+      }
+    ]
+  }
+}

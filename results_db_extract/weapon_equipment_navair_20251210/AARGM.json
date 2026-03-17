@@ -1,0 +1,92 @@
+{
+  "dealStatus": 1,
+  "task_id": "fe9ab336-c80c-424c-becb-17e3732494e5",
+  "text_id": "AARGM",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AARGM导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "d8fff26fb14f663328633b5b19e0f4a7",
+            "Name": "AARGM导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国与意大利",
+            "manufacturer": "Orbital ATK",
+            "length": "417厘米(13英尺8英寸)",
+            "weight": "361千克(795磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "直径": "25.4厘米(10英寸)",
+              "翼展": "112厘米(44英寸)",
+              "飞行速度": "马赫2",
+              "制导系统": "GPS/惯性导航系统(GPSINS)、反辐射制导、毫米波制导(MMW)、多光谱制导技术",
+              "弹头类型": "WAU7B",
+              "适用平台": "FA18CD、FA18EF、EA18G、Tornado IDS/ECR、F35、F16",
+              "主要用途": "摧毁敌方防空系统",
+              "初始作战能力": "2012年",
+              "推进系统": "Thiokol公司生产的双推力固体燃料发动机",
+              "数据来源": "weapon_equipment_navair_20251210/AARGM"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Orbital ATK",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "d4188b7feb37bbb26353c8534736e57d",
+            "Name": "Orbital ATK",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "导弹制造",
+            "KeyProducts": "AARGM导弹",
+            "MajorCustomers": "美国与意大利空军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_equipment_navair_20251210/AARGM"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Thiokol公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "12512033f6b00e3a1afb074c0bc8822a",
+            "Name": "Thiokol公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "推进系统制造",
+            "KeyProducts": "双推力固体燃料发动机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_equipment_navair_20251210/AARGM"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AARGM导弹",
+        "predicate": "制造",
+        "object": "Orbital ATK"
+      },
+      {
+        "subject": "AARGM导弹",
+        "predicate": "使用",
+        "object": "Thiokol公司生产的双推力固体燃料发动机"
+      }
+    ]
+  }
+}

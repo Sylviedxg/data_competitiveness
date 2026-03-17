@@ -1,0 +1,196 @@
+{
+  "dealStatus": 1,
+  "task_id": "2d7b0c97-9ab2-4f7e-bdee-6578bb12960a",
+  "text_id": "bnG015AA",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "XM21设备",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "b54a3ea38ab781dd42d2be1a60383145",
+            "Name": "XM21设备",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "50磅",
+            "image_url": "",
+            "ExtendInfo": {
+              "体积": "2.4立方英尺",
+              "扫描范围": "水平方向60度",
+              "检测范围": "最远5公里的视线范围内",
+              "配备组件": "A33120型报警单元",
+              "数据来源": "fas_20251202/bnG015AA"
+            }
+          }
+        ]
+      },
+      {
+        "name": "NBC侦察系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "279bce9dc58a62f0d2476e96aa9b1653",
+            "Name": "NBC侦察系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "XM93E1/Fox",
+              "数据来源": "fas_20251202/bnG015AA"
+            }
+          }
+        ]
+      },
+      {
+        "name": "NBC侦察队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "649c5c8ae642ea14dab4776df476de66",
+            "Name": "NBC侦察队",
+            "ServiceBranch": "",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "隶属": "重型师山地师特种作战司令部或重型特种作战司令部",
+              "数据来源": "fas_20251202/bnG015AA"
+            }
+          }
+        ]
+      },
+      {
+        "name": "军事职业人员",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "adf50ef9fa391d15f0c83db5b264fae8",
+            "Name": "军事职业人员",
+            "FullName": "",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "MOS": "54B",
+              "数据来源": "fas_20251202/bnG015AA"
+            }
+          }
+        ]
+      },
+      {
+        "name": "信息数据系统维护人员",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "a2e915720a24f9bbe9b53614735d4138",
+            "Name": "信息数据系统维护人员",
+            "FullName": "",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "MOS": "39E",
+              "数据来源": "fas_20251202/bnG015AA"
+            }
+          }
+        ]
+      },
+      {
+        "name": "图像生成系统维护人员",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "e00fe36bda0c83ac0ce46971fa99f0d5",
+            "Name": "图像生成系统维护人员",
+            "FullName": "",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "MOS": "IGS",
+              "数据来源": "fas_20251202/bnG015AA"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "XM21设备",
+        "predicate": "使用",
+        "object": "A33120型报警单元"
+      },
+      {
+        "subject": "XM21设备",
+        "predicate": "集成",
+        "object": "NBC侦察系统"
+      },
+      {
+        "subject": "NBC侦察队",
+        "predicate": "使用",
+        "object": "XM21设备"
+      },
+      {
+        "subject": "NBC侦察队",
+        "predicate": "隶属",
+        "object": "重型师山地师特种作战司令部"
+      },
+      {
+        "subject": "NBC侦察队",
+        "predicate": "隶属",
+        "object": "重型特种作战司令部"
+      },
+      {
+        "subject": "XM21设备",
+        "predicate": "需要",
+        "object": "军事职业人员"
+      },
+      {
+        "subject": "XM21设备",
+        "predicate": "需要",
+        "object": "信息数据系统维护人员"
+      },
+      {
+        "subject": "XM21设备",
+        "predicate": "需要",
+        "object": "图像生成系统维护人员"
+      }
+    ]
+  }
+}

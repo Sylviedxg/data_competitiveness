@@ -1,0 +1,149 @@
+{
+  "dealStatus": 1,
+  "task_id": "e2e1fe01-c569-422f-aed3-da2585f94e67",
+  "text_id": "bnE004AA",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "M198型榴弹炮",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "bed76480fe5b5a8a90d51a548782d311",
+            "Name": "M198型榴弹炮",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "15,600磅",
+            "image_url": "",
+            "ExtendInfo": {
+              "射程": "30公里",
+              "最大射速": "每分钟2发",
+              "牵引车辆型号": "M813或M923型五吨卡车",
+              "运输方式": "CH-47C直升机、C-130或更大型号飞机",
+              "空投方式": "低空伞降系统从C-130飞机上空投",
+              "人员维护要求": "操作员:MOS 13B10; 机组人员构成:榴弹炮操作组:E6级(1名,MOS 13B30); 弹药处理组:E5级(1名,MOS 13B20); 炮手:E5级(1名,MOS 13B20); 炮手助理:E4级(1名,MOS 13B10); 其他关键岗位:E4级(共2名,MOS 13B10); 主动力装置驾驶员:E4级(1名,MOS 13B10); 其他辅助岗位:E3级(3名,MOS 13B10)",
+              "培训地点": "陆军训练中心(AIT)或单位内部",
+              "维护人员资格": "基础维护人员:MOS 13B级别; 高级维护人员:MOS 45L45K45Z或421A级别",
+              "用途": "为前线部队提供直接火力支援一般性火力支援,以及强化其他野战炮兵单位的作战能力",
+              "更换计划": "逐步取代现有的M114型155毫米牵引榴弹炮",
+              "动力需求": "无需额外的动力系统支持",
+              "数据来源": "fas_20251202/bnE004AA"
+            }
+          }
+        ]
+      },
+      {
+        "name": "M114型155毫米牵引榴弹炮",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "e1f9ea396af1c6c51ab4ff4d8a6a158b",
+            "Name": "M114型155毫米牵引榴弹炮",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "被取代": "M198型榴弹炮将逐步取代",
+              "数据来源": "fas_20251202/bnE004AA"
+            }
+          }
+        ]
+      },
+      {
+        "name": "CH-47C直升机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "37f5d47245e61d746f303f52ca885818",
+            "Name": "CH-47C直升机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "用途": "运输M198型榴弹炮(存在运输限制)",
+              "数据来源": "fas_20251202/bnE004AA"
+            }
+          }
+        ]
+      },
+      {
+        "name": "C-130",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "90052bd10860315b30fef68bdeaa9bfe",
+            "Name": "C-130",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "用途": "运输M198型榴弹炮及空投M198型榴弹炮",
+              "数据来源": "fas_20251202/bnE004AA"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "M198型榴弹炮",
+        "predicate": "替代",
+        "object": "M114型155毫米牵引榴弹炮"
+      },
+      {
+        "subject": "M198型榴弹炮",
+        "predicate": "运输",
+        "object": "CH-47C直升机"
+      },
+      {
+        "subject": "M198型榴弹炮",
+        "predicate": "运输",
+        "object": "C-130"
+      },
+      {
+        "subject": "M198型榴弹炮",
+        "predicate": "空投",
+        "object": "C-130"
+      }
+    ]
+  },
+  "error_msg": ""
+}

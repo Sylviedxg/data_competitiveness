@@ -1,0 +1,164 @@
+{
+  "dealStatus": 1,
+  "task_id": "7ee04a56-7568-4419-a168-f5a2813d21e8",
+  "text_id": "IAR_95_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "IAR 95",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "f45d8185b9fda63fcae293cdf0597700",
+            "Name": "IAR 95",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "战斗机/对地攻击机",
+              "国籍": "罗马尼亚",
+              "制造商": "Avioane Craiova",
+              "设计单位": "INCAS Romania",
+              "项目状态": "该项目于1988年被正式取消(尽管在此之前已完成了全尺寸模型制作,但最终未能制造出原型机)",
+              "长度": "16米(52英尺6英寸)",
+              "翼展": "9.3米(30英尺6英寸)",
+              "高度": "5.45米(17英尺11英寸)",
+              "翼面积": "27.9平方米(300平方英尺)",
+              "空重": "7,880千克(17,372磅)",
+              "最大起飞重量": "15,200千克(33,510磅)",
+              "动力系统": "1台Tumansky R29-300涡轮喷气发动机;干推力为81.4千牛(18,300磅力),加力推力为122千牛(27,000磅力)",
+              "最大速度": "1,500公里/小时(930英里/小时,810节)",
+              "最大飞行马赫数": "2",
+              "武器装备": "可携带3,200千克的各种导弹和炸弹",
+              "数据来源": "aircraft_weapon_wiki_20251212/IAR_95_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Tumansky R29-300",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "0b2d065ff81cf977a0e91a47d92ec7cb",
+            "Name": "Tumansky R29-300",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "动力系统": "Tumansky R29-300涡轮喷气发动机",
+              "干推力": "81.4千牛(18,300磅力)",
+              "加力推力": "122千牛(27,000磅力)",
+              "数据来源": "aircraft_weapon_wiki_20251212/IAR_95_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Avioane Craiova",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e81ffe67212a4ed0a7a1e5130246e989",
+            "Name": "Avioane Craiova",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Avioane Craiova",
+              "数据来源": "aircraft_weapon_wiki_20251212/IAR_95_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "INCAS Romania",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "4456f97d5b6fc61df763dbc747f87f49",
+            "Name": "INCAS Romania",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机设计",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "设计单位": "INCAS Romania",
+              "数据来源": "aircraft_weapon_wiki_20251212/IAR_95_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Novi Avion",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "83bddc93a73f88dbaee52a408fd08bb5",
+            "Name": "Novi Avion",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "南斯拉夫正在研发的超音速战斗机",
+              "数据来源": "aircraft_weapon_wiki_20251212/IAR_95_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "IAR 95",
+        "predicate": "制造",
+        "object": "Avioane Craiova"
+      },
+      {
+        "subject": "IAR 95",
+        "predicate": "设计",
+        "object": "INCAS Romania"
+      },
+      {
+        "subject": "IAR 95",
+        "predicate": "使用",
+        "object": "Tumansky R29-300"
+      },
+      {
+        "subject": "罗马尼亚",
+        "predicate": "合作计划放弃",
+        "object": "Novi Avion"
+      }
+    ]
+  }
+}

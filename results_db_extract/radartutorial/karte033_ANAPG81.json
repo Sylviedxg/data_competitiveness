@@ -1,0 +1,113 @@
+{
+  "dealStatus": 1,
+  "task_id": "eeea3f84-7b08-42b9-9766-c9cad030c3c7",
+  "text_id": "karte033_ANAPG81",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANAPG81",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "2687a09cfb06ddaf495f551f08af0f82",
+            "Name": "ANAPG81",
+            "Model": "",
+            "Alias": "",
+            "Category": "火控雷达",
+            "Role": "",
+            "Manufacturer": "诺斯罗普格鲁曼公司",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "X波段",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "F35闪电II隐形多用途战斗机",
+            "Time": "2007年",
+            "Status": "",
+            "image_url": "l.png",
+            "ExtendInfo": {
+              "探测距离": "150公里",
+              "天线类型": "主动式相控阵天线",
+              "收发模块数量": "约1676个",
+              "继承自": "ANAPG77雷达",
+              "开发时间": "2005年完成飞行测试",
+              "数据来源": "radartutorial/karte033_ANAPG81"
+            }
+          }
+        ]
+      },
+      {
+        "name": "F35闪电II隐形多用途战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "c7fad2e1fb6b2d9a4eb93a35dbcf5d35",
+            "Name": "F35闪电II隐形多用途战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载设备": "ANAPG81雷达",
+              "数据来源": "radartutorial/karte033_ANAPG81"
+            }
+          }
+        ]
+      },
+      {
+        "name": "诺斯罗普格鲁曼公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "c821996d2ae82c85ad5c0197c617eefa",
+            "Name": "诺斯罗普格鲁曼公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "雷达系统开发",
+            "KeyProducts": "ANAPG81雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte033_ANAPG81"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANAPG81",
+        "predicate": "使用",
+        "object": "F35闪电II隐形多用途战斗机"
+      },
+      {
+        "subject": "诺斯罗普格鲁曼公司",
+        "predicate": "制造",
+        "object": "ANAPG81"
+      }
+    ]
+  }
+}

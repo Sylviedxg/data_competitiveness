@@ -1,0 +1,128 @@
+{
+  "dealStatus": 1,
+  "task_id": "f75a6563-0fab-4598-b228-ce297bb580e9",
+  "text_id": "t827-diff",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "T-827",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "f538551ccb09c6acde36c35de0d39d23",
+            "Name": "T-827",
+            "Model": "T-827",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "General Dynamics公司",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "应用场景": "该设备被用于AN/WRC-1型收发器中",
+              "数据来源": "data_navy_radio_20251215/t827-diff"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AN/WRC-1",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "707c472ec3522c5434e23ae873badb4b",
+            "Name": "AN/WRC-1",
+            "Model": "AN/WRC-1",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "部件": "T-827",
+              "数据来源": "data_navy_radio_20251215/t827-diff"
+            }
+          }
+        ]
+      },
+      {
+        "name": "General Dynamics公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "12d84ffeb58c6f0ceb5d913e707fcc37",
+            "Name": "General Dynamics公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "生产海军无线电设备",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "General Dynamics公司",
+              "数据来源": "data_navy_radio_20251215/t827-diff"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Stromberg-Carlson",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "c1570631c149fcd153d8d873a4845c81",
+            "Name": "Stromberg-Carlson",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "设计海军无线电设备",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Stromberg-Carlson",
+              "数据来源": "data_navy_radio_20251215/t827-diff"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "T-827",
+        "predicate": "使用",
+        "object": "AN/WRC-1"
+      },
+      {
+        "subject": "General Dynamics公司",
+        "predicate": "制造",
+        "object": "T-827"
+      },
+      {
+        "subject": "Stromberg-Carlson",
+        "predicate": "设计",
+        "object": "T-827"
+      }
+    ]
+  },
+  "error_msg": ""
+}

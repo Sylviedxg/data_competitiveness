@@ -1,0 +1,93 @@
+{
+  "dealStatus": 1,
+  "task_id": "7d7d0d8f-89b4-405f-893e-69a66a23b2b5",
+  "text_id": "Naha_Port_Facility",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "那霸港设施",
+        "type": "港口",
+        "attributes": [
+          {
+            "ID": "b1e7b2868c3b41fb59fc079b0f227d43",
+            "Name": "那霸港设施",
+            "e_name": "",
+            "c_name": "",
+            "alt_name": "",
+            "country_code": "",
+            "country_name": "日本",
+            "continent_e_name": "",
+            "continent_c_name": "",
+            "locode": "",
+            "longitude": "",
+            "latitude": "",
+            "port_type": "",
+            "port_type_name": "",
+            "port_type_c_name": "",
+            "related_anch_id": "",
+            "related_anch_name": "",
+            "related_anch_c_name": "",
+            "area_code_name": "",
+            "area_name": "",
+            "area_c_name": "",
+            "anchorages": "",
+            "ports": "",
+            "terminals_cnt": "",
+            "berths_cnt": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "位于日本冲绳县那霸市，国场川入海口处",
+              "描述": "原名为那霸军港，属于美国驻日部队的军事基地，为美军在1945年登陆冲绳岛后建造，曾作为美军后勤补给中心使用",
+              "数据来源": "military_supply_depot_251217/Naha_Port_Facility"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国驻日部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "92e31d9a7815b6484595ff0e5c86d3bd",
+            "Name": "美国驻日部队",
+            "ServiceBranch": "陆军、海军、空军等",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Naha_Port_Facility"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "那霸港设施",
+        "predicate": "位于",
+        "object": "日本冲绳县那霸市"
+      },
+      {
+        "subject": "那霸港设施",
+        "predicate": "隶属",
+        "object": "美国驻日部队"
+      },
+      {
+        "subject": "美国驻日部队",
+        "predicate": "驻扎",
+        "object": "那霸港设施"
+      },
+      {
+        "subject": "美国驻日部队",
+        "predicate": "位于",
+        "object": "日本"
+      }
+    ]
+  }
+}

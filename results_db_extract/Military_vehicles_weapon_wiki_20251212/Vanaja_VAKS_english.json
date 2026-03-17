@@ -1,0 +1,94 @@
+{
+  "dealStatus": 1,
+  "task_id": "b7426a88-ad24-4d45-a46d-a49899131d5d",
+  "text_id": "Vanaja_VAKS_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Vanaja VAKS (AS33)",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "f392b85ab367f4bee256351a8547814d",
+            "Name": "Vanaja VAKS (AS33)",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Vanajan Autotehdas (VAT)",
+            "length": "6,500毫米(标准轴距为3,600毫米时)",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造时间": "1960至1963年间",
+              "发动机类型": "柴油发动机(如福特Trader 510E 6缸柴油发动机或贝德福德J4/D4汽油发动机)",
+              "变速箱": "Fuller Manufacturing 公司制造的5B330变速箱",
+              "后桥": "Timken 公司生产的TJ140后桥",
+              "轴距": "3,600毫米、4,000毫米或4,600毫米",
+              "高度": "2,500毫米",
+              "主要客户": "芬兰国防部队",
+              "订购数量": "155辆",
+              "部署情况": "大部分被部署在运输单位中",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Vanaja_VAKS_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "芬兰国防部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "4c2b9a422b36a94b523349fa94f0f6ca",
+            "Name": "芬兰国防部队",
+            "ServiceBranch": "国防部队",
+            "Country": "芬兰",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Vanaja_VAKS_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Vanajan Autotehdas (VAT)",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "751c51ef8d703408f574d176fe288073",
+            "Name": "Vanajan Autotehdas (VAT)",
+            "Country": "芬兰",
+            "FoundedYear": "",
+            "BusinessScope": "重型车辆制造",
+            "KeyProducts": "Vanaja VAKS (AS33)军用卡车",
+            "MajorCustomers": "芬兰国防部队",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Vanaja_VAKS_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Vanaja VAKS (AS33)",
+        "predicate": "制造",
+        "object": "Vanajan Autotehdas (VAT)"
+      },
+      {
+        "subject": "Vanaja VAKS (AS33)",
+        "predicate": "驻扎",
+        "object": "芬兰国防部队"
+      },
+      {
+        "subject": "芬兰国防部队",
+        "predicate": "采购",
+        "object": "Vanaja VAKS (AS33)"
+      }
+    ]
+  }
+}

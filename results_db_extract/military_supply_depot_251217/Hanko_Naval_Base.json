@@ -1,0 +1,117 @@
+{
+  "dealStatus": 1,
+  "task_id": "9bc2e5e9-c94d-462a-ae43-d0143faf9086",
+  "text_id": "Hanko_Naval_Base",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "汉科海军基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "b61c4258f79c6c5963771df57a42b674",
+            "Name": "汉科海军基地",
+            "acquire_time": "1940年3月22日",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "芬兰",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "步兵空降部队和装甲部队",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "监控芬兰湾的海上交通",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "汉科半岛上的汉科镇",
+              "租期": "30年",
+              "所属国家": "苏联",
+              "描述": "苏联在芬兰南部海岸设立的临时军事设施,仅存在了不到两年时间(1940年代初至1941年初)",
+              "数据来源": "military_supply_depot_251217/Hanko_Naval_Base"
+            }
+          }
+        ]
+      },
+      {
+        "name": "芬兰",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "5c9e4eacf43134e95888a1416687b2c9",
+            "Name": "芬兰",
+            "Code": "",
+            "Area": "",
+            "Capital": "赫尔辛基",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Hanko_Naval_Base"
+            }
+          }
+        ]
+      },
+      {
+        "name": "莫斯科和平条约",
+        "type": "事件",
+        "attributes": [
+          {
+            "ID": "3fe6cae4fe23d014720af9e95def1c4e",
+            "Name": "莫斯科和平条约",
+            "event_name": "莫斯科和平条约",
+            "event_type": "",
+            "occurrence_time": "1940年3月12日",
+            "location": "",
+            "initiator": "",
+            "participant": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Hanko_Naval_Base"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "汉科海军基地",
+        "predicate": "位于",
+        "object": "汉科镇"
+      },
+      {
+        "subject": "汉科海军基地",
+        "predicate": "隶属",
+        "object": "苏联"
+      },
+      {
+        "subject": "汉科海军基地",
+        "predicate": "驻扎",
+        "object": "步兵空降部队"
+      },
+      {
+        "subject": "汉科海军基地",
+        "predicate": "驻扎",
+        "object": "装甲部队"
+      },
+      {
+        "subject": "汉科海军基地",
+        "predicate": "位于",
+        "object": "芬兰"
+      },
+      {
+        "subject": "汉科海军基地",
+        "predicate": "签订",
+        "object": "莫斯科和平条约"
+      }
+    ]
+  }
+}

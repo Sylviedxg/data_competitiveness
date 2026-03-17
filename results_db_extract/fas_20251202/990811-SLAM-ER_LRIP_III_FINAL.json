@@ -1,0 +1,100 @@
+{
+  "dealStatus": 1,
+  "task_id": "7759489d-0b36-40fb-8363-e4377a320557",
+  "text_id": "990811-SLAM-ER_LRIP_III_FINAL",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "SLAMER导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "0f7ff9bb15ff1c7b94468842d27a5f2c",
+            "Name": "SLAMER导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "波音公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "射程": "显著提升",
+              "目标穿透能力": "显著提升",
+              "操控精度": "显著提升",
+              "部署地区": "波斯湾、地中海",
+              "使用时间": "1999年联合作战行动",
+              "改进措施": "性能优化、生存能力、任务规划、飞行员操作界面",
+              "生产阶段": "小规模初始生产阶段",
+              "采购数量": "30枚",
+              "采购单位": "海军",
+              "数据来源": "fas_20251202/990811-SLAM-ER_LRIP_III_FINAL"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波音公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "34bb6d6a8fe18f1e36504c06e4e7ae97",
+            "Name": "波音公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "导弹生产与研发",
+            "KeyProducts": "SLAMER导弹",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/990811-SLAM-ER_LRIP_III_FINAL"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "53e3c70b04adcc032b6262055c6180a2",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/990811-SLAM-ER_LRIP_III_FINAL"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "美国海军",
+        "predicate": "采购",
+        "object": "SLAMER导弹"
+      },
+      {
+        "subject": "波音公司",
+        "predicate": "制造",
+        "object": "SLAMER导弹"
+      },
+      {
+        "subject": "SLAMER导弹",
+        "predicate": "驻扎",
+        "object": "波斯湾"
+      },
+      {
+        "subject": "SLAMER导弹",
+        "predicate": "驻扎",
+        "object": "地中海"
+      }
+    ]
+  },
+  "error_msg": ""
+}

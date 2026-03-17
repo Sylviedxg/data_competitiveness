@@ -1,0 +1,120 @@
+{
+  "dealStatus": 1,
+  "task_id": "03d57513-7517-4d51-a6ec-b374e067a30b",
+  "text_id": "SD_Faithful_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "SD Faithful",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "b89c68b8fac72ff00a0c93ad614c3e62",
+            "Name": "SD Faithful",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "38.8米",
+            "width": "9.42米",
+            "height": "",
+            "gross_tonnage": "384吨",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "SD Faithful",
+              "服役时间": "1985年2008年",
+              "母港": "HMNB Devonport",
+              "海事呼号": "GAAH",
+              "吃水深度": "4米",
+              "推进系统": "两台柴油发动机,双轴驱动,总功率为2,640马力",
+              "航速": "12节(22公里/小时;14英里/小时)",
+              "用途": "双驱动拖船(Twin Tractor Unit Tug),主要用于支持英国海军的海上作业",
+              "现状态": "已移交至 Serco Marine Services",
+              "所属机构": "英国皇家海事辅助服务队(Royal Maritime Auxiliary Service)",
+              "建造者": "Richard Dunston",
+              "下水时间": "1985年",
+              "运营者": "Serco Marine Services",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/SD_Faithful_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Serco Marine Services",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "2ed90e49edba244b24f3e5581ba5823d",
+            "Name": "Serco Marine Services",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "运营拖船，支持英国海军海上作业",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "Serco Marine Services",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/SD_Faithful_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国皇家海事辅助服务队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "461e6ed1e5015058bf53113faa823b81",
+            "Name": "英国皇家海事辅助服务队",
+            "ServiceBranch": "海军",
+            "Country": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "英国皇家海事辅助服务队",
+              "解散时间": "2008年3月",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/SD_Faithful_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "SD Faithful",
+        "predicate": "隶属",
+        "object": "英国皇家海事辅助服务队"
+      },
+      {
+        "subject": "SD Faithful",
+        "predicate": "交付",
+        "object": "Serco Marine Services"
+      },
+      {
+        "subject": "英国皇家海事辅助服务队",
+        "predicate": "解散",
+        "object": "SD Faithful"
+      }
+    ]
+  },
+  "error_msg": ""
+}

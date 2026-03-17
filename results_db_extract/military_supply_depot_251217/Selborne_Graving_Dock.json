@@ -1,0 +1,125 @@
+{
+  "dealStatus": 1,
+  "task_id": "48b8571d-3830-4e1e-b369-9107e02d99ea",
+  "text_id": "Selborne_Graving_Dock",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "西蒙斯镇海军基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "6e59c42071079373b457a8f7677f21d6",
+            "Name": "西蒙斯镇海军基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "南非政府",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "西蒙斯镇(Simons Town),西开普省(Western Cape),南非(South Africa)",
+              "数据来源": "military_supply_depot_251217/Selborne_Graving_Dock"
+            }
+          }
+        ]
+      },
+      {
+        "name": "干船坞",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "d064ae6f53be40f80f774115d29d6e39",
+            "Name": "干船坞",
+            "Location": "西蒙斯镇海军基地(Naval Base Simons Town),西蒙斯镇(Simons Town),西开普省(Western Cape),南非(South Africa)",
+            "Description": "干船坞的结构设计允许两艘舰船同时进入其中",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "建造时间": "1906年11月15日",
+              "启用时间": "1910年11月3日",
+              "建设单位": "约翰杰克逊有限公司(Sir John Jackson Ltd)",
+              "数据来源": "military_supply_depot_251217/Selborne_Graving_Dock"
+            }
+          }
+        ]
+      },
+      {
+        "name": "约翰杰克逊有限公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "50e97f39527122cad4414b17c7260e86",
+            "Name": "约翰杰克逊有限公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "建造干船坞",
+            "KeyProducts": "西蒙斯镇海军基地干船坞",
+            "MajorCustomers": "南非政府",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "约翰杰克逊有限公司(Sir John Jackson Ltd)",
+              "数据来源": "military_supply_depot_251217/Selborne_Graving_Dock"
+            }
+          }
+        ]
+      },
+      {
+        "name": "南非",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "5f26a3af480d0de439913a7706e85e9b",
+            "Name": "南非",
+            "Code": "South Africa",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Selborne_Graving_Dock"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "干船坞",
+        "predicate": "位于",
+        "object": "西蒙斯镇海军基地"
+      },
+      {
+        "subject": "西蒙斯镇海军基地",
+        "predicate": "位于",
+        "object": "南非"
+      },
+      {
+        "subject": "干船坞",
+        "predicate": "制造",
+        "object": "约翰杰克逊有限公司"
+      },
+      {
+        "subject": "西蒙斯镇海军基地",
+        "predicate": "隶属",
+        "object": "南非政府"
+      }
+    ]
+  }
+}

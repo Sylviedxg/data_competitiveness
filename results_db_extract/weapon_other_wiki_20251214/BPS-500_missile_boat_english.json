@@ -1,0 +1,127 @@
+{
+  "dealStatus": 1,
+  "task_id": "7e05a5d8-0082-4295-ab8a-f364da68d063",
+  "text_id": "BPS-500_missile_boat_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "BPS-500",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "d137f454e1a1d9ffbe16569f226d92c3",
+            "Name": "BPS-500",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "62米",
+            "width": "11米(36.1英尺)",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "建造商": "Ba Son造船厂",
+              "下水时间": "1999年",
+              "服役时间": "1999年至今",
+              "母港": "坎荣海军基地(Khanh Hoa省)",
+              "状态": "现役",
+              "船级": "BPS-500",
+              "标准排水量": "517吨",
+              "满载排水量": "600吨",
+              "吃水深度": "2.2米(7.2英尺)",
+              "动力系统": "2台柴油发动机,总功率19,600马力",
+              "最大航速": "30节(56公里/小时)",
+              "巡航速度": "16节(30公里/小时)",
+              "续航里程": "在14节航速下可航行2,200海里(约3,860公里),足以支持30天的任务执行",
+              "武器装备": "1门76毫米AK-176火炮,1套Igla防空导弹系统,2套30毫米AK-630M近防武器系统,8挺12.7毫米机枪,2枚Kh-35 Uran-E反舰导弹",
+              "所属类别": "导弹艇",
+              "制造国家": "越南",
+              "制造商": "Ba Son造船厂",
+              "重量": "600吨",
+              "数据来源": "weapon_other_wiki_20251214/BPS-500_missile_boat_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "俄罗斯北方设计局",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "df34959f3ce3b087d820c953781ee61f",
+            "Name": "俄罗斯北方设计局",
+            "Country": "俄罗斯",
+            "FoundedYear": "",
+            "BusinessScope": "舰艇设计与技术支持",
+            "KeyProducts": "BPS-500级舰艇设计",
+            "MajorCustomers": "越南人民海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/BPS-500_missile_boat_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "越南人民海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "22d790e159a2be20f3ec4d9b81fab08e",
+            "Name": "越南人民海军",
+            "ServiceBranch": "海军",
+            "Country": "越南",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/BPS-500_missile_boat_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "BPS-500",
+        "predicate": "制造",
+        "object": "Ba Son造船厂"
+      },
+      {
+        "subject": "BPS-500",
+        "predicate": "驻扎",
+        "object": "坎荣海军基地(Khanh Hoa省)"
+      },
+      {
+        "subject": "BPS-500",
+        "predicate": "使用",
+        "object": "俄罗斯北方设计局"
+      },
+      {
+        "subject": "俄罗斯北方设计局",
+        "predicate": "支援",
+        "object": "越南人民海军"
+      }
+    ]
+  },
+  "error_msg": ""
+}

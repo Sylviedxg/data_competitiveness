@@ -1,0 +1,172 @@
+{
+  "dealStatus": 1,
+  "task_id": "71542119-4f13-42a2-a1a9-551c268135b2",
+  "text_id": "Bernard_H.52_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "H.52",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "45f27c1d027014c738e795334212be26",
+            "Name": "H.52",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "浮筒式战斗机",
+            "country_code": "",
+            "country_name": "法国",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "是",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Socit des Avions Bernard",
+              "生产数量": "2架",
+              "首飞时间": "1933年6月16日",
+              "长度": "9.30米",
+              "翼展": "11.50米",
+              "高度": "4.27米",
+              "翼面积": "18.2平方米",
+              "空重": "1,480千克",
+              "总重": "1,888千克",
+              "动力系统": "1台Gnome-Rhne 9Kdrs型9缸风冷径向发动机(功率370千瓦/500马力)",
+              "最大速度": "328公里/小时(204英里/小时,177节)",
+              "失速速度": "61公里/小时(38英里/小时,33节)",
+              "航程": "600公里",
+              "升限": "8,500米",
+              "爬升时间": "9分钟(升至4,000米高度)",
+              "武器配置": "机翼下装有2挺7.5毫米口径的Darne机枪",
+              "数据来源": "aircraft_weapon_wiki_20251212/Bernard_H.52_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Socit des Avions Bernard",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "954c6e7d05e50e3cdbdaf661f4c3512e",
+            "Name": "Socit des Avions Bernard",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "H.52, H.110",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Bernard_H.52_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "H.110",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "4f11d14b44180980f605294d07f4c86f",
+            "Name": "H.110",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "是",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Bernard_H.52_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Loire 210",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "677048806a616f2bbfd3d2956286115e",
+            "Name": "Loire 210",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "是",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Bernard_H.52_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "法国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "2e842ac52072f4245cff222261e97be8",
+            "Name": "法国海军",
+            "ServiceBranch": "海军",
+            "Country": "法国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Bernard_H.52_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "H.52",
+        "predicate": "制造",
+        "object": "Socit des Avions Bernard"
+      },
+      {
+        "subject": "Socit des Avions Bernard",
+        "predicate": "制造",
+        "object": "H.52"
+      },
+      {
+        "subject": "Socit des Avions Bernard",
+        "predicate": "制造",
+        "object": "H.110"
+      },
+      {
+        "subject": "法国海军",
+        "predicate": "选择",
+        "object": "Loire 210"
+      }
+    ]
+  }
+}

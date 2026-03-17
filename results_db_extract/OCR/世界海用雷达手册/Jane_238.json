@@ -1,0 +1,95 @@
+{
+  "dealStatus": 1,
+  "task_id": "b685bcdf-f3d5-4354-b5a2-f3f34612c754",
+  "text_id": "Jane_238",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "PTR 461",
+        "type": "敌我识别系统",
+        "attributes": [
+          {
+            "ID": "0b5b58dbb9acff79b08be10567a506c3",
+            "Name": "PTR 461",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "BAE Systems",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Mode": "模式 1，2，3/A",
+            "Crypto": "",
+            "ReplyDelay": "",
+            "Sensitivity": "",
+            "PeakPower": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "舰载、机动敌我识别/二次监视雷达应答机",
+              "体制": "固态",
+              "研制厂商": "BAE Systems",
+              "装备情况": "装备意大利皇家海军",
+              "技术特点": "应答机为舰载、机动敌我识别/二次监视雷达应答机。它可以工作在模式 1，2，3/A 下，响应地面、舰载、机载二次雷达的询问，提供识别手段。PTR 461 应答机的设计符合军用 MK 10A(在北约标准协议 5017 中有定义)的要求：采用固态发射机，与 PV 462 控制单元(距离应答机可远程安装)联合工作。模式 1 和 3/A 的代码控制位于控制单元上，模式 2 的代码控制则位于应答机上。PTR 461 应答机源自 PTR 446 轻型应答机，二者使用了相同的模块，逻辑上兼容。此外，PTR 461 应答机拥有自己的监控设备，允许将故障隔离到模块级。",
+              "数据来源": "世界海用雷达手册/Jane_238"
+            }
+          }
+        ]
+      },
+      {
+        "name": "BAE Systems",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a2573fda51e2aff941d5c519acbe0bc3",
+            "Name": "BAE Systems",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "研制敌我识别系统",
+            "KeyProducts": "PTR 461 应答机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "世界海用雷达手册/Jane_238"
+            }
+          }
+        ]
+      },
+      {
+        "name": "意大利皇家海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "9a738aef3dd52e94d088c49e1c7a5221",
+            "Name": "意大利皇家海军",
+            "ServiceBranch": "海军",
+            "Country": "意大利",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "世界海用雷达手册/Jane_238"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "PTR 461",
+        "predicate": "制造",
+        "object": "BAE Systems"
+      },
+      {
+        "subject": "PTR 461",
+        "predicate": "使用",
+        "object": "意大利皇家海军"
+      }
+    ]
+  }
+}

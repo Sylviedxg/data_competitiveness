@@ -1,0 +1,116 @@
+{
+  "dealStatus": 1,
+  "task_id": "c2bad2af-02ec-4837-826b-72ca5eb2cd1c",
+  "text_id": "SU-122_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "SU122",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "39b0b2013d1f1fe3680c451051ce97ff",
+            "Name": "SU122",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "苏联",
+            "manufacturer": "乌拉尔机械制造厂(Uralmash)",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "生产时间": "1942年12月至1943年夏季",
+              "生产数量": "638辆",
+              "服役历史": "使用者苏联，应用战役第二次世界大战(东线战场)",
+              "设计者": "FF彼得罗夫",
+              "设计时间": "1942年4月15日至12月",
+              "现存情况": "目前世界上仅存一辆SU122坦克,陈列在库宾卡坦克博物馆中",
+              "衍生型号": "详见库宾卡坦克博物馆(Kubinka Tank Museum)中的SU122坦克",
+              "其他改进尝试": "SU122M, SU122III",
+              "数据来源": "Artillery_weapon_wiki_20251211/SU-122_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "库宾卡坦克博物馆",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "9c549ff3f3c170af6cf2c7e876fdd6b8",
+            "Name": "库宾卡坦克博物馆",
+            "Location": "库宾卡",
+            "Description": "陈列有SU122坦克",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Artillery_weapon_wiki_20251211/SU-122_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "乌拉尔机械制造厂",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "22784f070dd94f3973934c57771695ce",
+            "Name": "乌拉尔机械制造厂",
+            "Country": "苏联",
+            "FoundedYear": "",
+            "BusinessScope": "制造武器装备",
+            "KeyProducts": "SU122自行榴弹炮",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Artillery_weapon_wiki_20251211/SU-122_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "苏联",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "65a09e98a049a940c9f44d91e97bba4c",
+            "Name": "苏联",
+            "Code": "SU",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "乌拉尔机械制造厂",
+            "ExtendInfo": {
+              "数据来源": "Artillery_weapon_wiki_20251211/SU-122_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "SU122",
+        "predicate": "位于",
+        "object": "库宾卡坦克博物馆"
+      },
+      {
+        "subject": "SU122",
+        "predicate": "制造",
+        "object": "乌拉尔机械制造厂"
+      },
+      {
+        "subject": "乌拉尔机械制造厂",
+        "predicate": "位于",
+        "object": "苏联"
+      },
+      {
+        "subject": "SU122",
+        "predicate": "隶属",
+        "object": "苏联"
+      }
+    ]
+  }
+}

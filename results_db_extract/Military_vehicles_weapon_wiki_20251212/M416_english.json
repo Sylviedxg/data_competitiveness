@@ -1,0 +1,108 @@
+{
+  "dealStatus": 1,
+  "task_id": "7d23347f-bcf6-4830-a1bd-96b899ba25c7",
+  "text_id": "M416_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "M416型拖车",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "fa81c8980ffae7555bf330f9fc9ad473",
+            "Name": "M416型拖车",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "108.5英寸(2.76米)",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "质量": "670磅(300公斤)",
+              "宽度": "60.5英寸(1.54米)",
+              "高度": "42英寸(1.1米)",
+              "载荷容量": "500磅(230公斤)",
+              "悬挂系统": "多片弹簧悬挂系统",
+              "最高行驶速度": "公路行驶:55英里/小时(48公里/小时); 行驶条件较好的道路:50英里/小时(43公里/小时); 越野行驶:30英里/小时(26公里/小时)",
+              "产地": "美国",
+              "使用历史": "由美国军方长期使用",
+              "外观特征": "具有方形设计的挡泥板",
+              "升级版本": "M416A1和M416B1",
+              "生产数量": "大约制造了2000辆M416B1型拖车",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/M416_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "M416B1型拖车",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "d19ce79b2d81cf7e7bdafb1cf8a6393a",
+            "Name": "M416B1型拖车",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "轮胎尺寸": "6.0016英寸",
+              "轮毂型号": "M422",
+              "设计用途": "专为美国海军陆战队的M422Mighty Mite装甲车设计",
+              "升级特征": "配备了用于空运操作的吊装装置,以及两侧用于固定油桶的支架",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/M416_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "M422Mighty Mite装甲车",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "6e36f07ce23f823ea076aecf702ceca5",
+            "Name": "M422Mighty Mite装甲车",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "设计用途": "被M416B1型拖车专为设计",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/M416_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "M416型拖车",
+        "predicate": "制造",
+        "object": "美国"
+      },
+      {
+        "subject": "M416B1型拖车",
+        "predicate": "设计用途",
+        "object": "M422Mighty Mite装甲车"
+      },
+      {
+        "subject": "M416B1型拖车",
+        "predicate": "升级版本",
+        "object": "M416型拖车"
+      }
+    ]
+  }
+}

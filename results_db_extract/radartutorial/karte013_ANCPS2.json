@@ -1,0 +1,133 @@
+{
+  "dealStatus": 1,
+  "task_id": "4f311a0a-8d99-4fe2-ada6-b4706172e4df",
+  "text_id": "karte013_ANCPS2",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANCPS2",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "0c251faaf62b8a1a0b34eefba048f4d5",
+            "Name": "ANCPS2",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "logosFDRLogo.png",
+            "ExtendInfo": {
+              "频率": "510725 MHz(UHF频段)",
+              "探测范围": "70英里(112公里)",
+              "工作频段": "UHF",
+              "设计开始时间": "19441945年",
+              "投入使用时间": "1947年",
+              "作者": "Christian Wolff",
+              "版权信息": "本文采用GNU自由文档许可证(GNU Free Documentation License)及Creative Commons Attribution-Share Alike 3.0 Unported许可证进行发布;可能还适用其他附加条款",
+              "数据来源": "radartutorial/karte013_ANCPS2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "IFF(Identify Friend or Foe)",
+        "type": "敌我识别系统",
+        "attributes": [
+          {
+            "ID": "bba53e8ebc2c660637e74bcb5e894c21",
+            "Name": "IFF(Identify Friend or Foe)",
+            "Model": "RC184",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Mode": "",
+            "Crypto": "",
+            "ReplyDelay": "",
+            "Sensitivity": "",
+            "PeakPower": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte013_ANCPS2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ANTPS10",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "4a07b3c16932f9bf7f8f6be82ddcd1f2",
+            "Name": "ANTPS10",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "作用": "高度测量",
+              "数据来源": "radartutorial/karte013_ANCPS2"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANCPS2",
+        "predicate": "使用",
+        "object": "IFF(Identify Friend or Foe)"
+      },
+      {
+        "subject": "ANCPS2",
+        "predicate": "协同",
+        "object": "ANTPS10"
+      }
+    ]
+  }
+}

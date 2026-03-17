@@ -1,0 +1,91 @@
+{
+  "dealStatus": 1,
+  "task_id": "ab3490ce-cd07-43b5-ac4e-e48aa16208c6",
+  "text_id": "q-10",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Radioplane Q10",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "df11019aac2d96d0eda10291f0941021",
+            "Name": "Radioplane Q10",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "Radioplane公司",
+            "length": "3.45米(11英尺4英寸)",
+            "weight": "175千克(385磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "翼展": "3.51米(11英尺6英寸)",
+              "直径": "41厘米(16英寸)",
+              "高度": "1.04米(3英尺5英寸)",
+              "最大飞行速度": "359公里/小时(223英里/小时)",
+              "推进系统": "McCulloch O1001活塞发动机,功率为54千瓦(72马力)",
+              "备注": "使用非战略性材料制造，如塑料和玻璃纤维；可地面发射或空中投放，可借助降落伞回收；空气动力学性能优于OQ19D",
+              "数据来源": "designation-systems_20251217/q-10"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Radioplane公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "50f83bd218d8a301d4a4db4dd276c8dd",
+            "Name": "Radioplane公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "制造无人机",
+            "KeyProducts": "Radioplane Q10, RP62型号",
+            "MajorCustomers": "美国空军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/q-10"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "8e750adb3a3181c2e7998becff893ee6",
+            "Name": "美国空军",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/q-10"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Radioplane公司",
+        "predicate": "制造",
+        "object": "Radioplane Q10"
+      },
+      {
+        "subject": "Radioplane公司",
+        "predicate": "制造",
+        "object": "RP62型号"
+      },
+      {
+        "subject": "美国空军",
+        "predicate": "使用",
+        "object": "Radioplane Q10"
+      }
+    ]
+  }
+}

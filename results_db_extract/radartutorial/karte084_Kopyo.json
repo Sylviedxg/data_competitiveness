@@ -1,0 +1,158 @@
+{
+  "dealStatus": 1,
+  "task_id": "22c2a8ac-89e4-4ef1-9e57-8a8bfb06338b",
+  "text_id": "karte084_Kopyo",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Kopyo",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "b87c39bd56db4fcd0e3c3141533c99d0",
+            "Name": "Kopyo",
+            "Model": "Kopyo",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "X波段",
+            "Range": "30海里(约57公里)",
+            "Altitude": "",
+            "Diameter": "平面相控阵天线(包含多个缝隙状辐射器)",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "5千瓦",
+            "AveragePower": "1千瓦",
+            "RPM": "",
+            "Platform": "米高扬MiG-21战斗机",
+            "Time": "",
+            "Status": "",
+            "image_url": "s.svg",
+            "ExtendInfo": {
+              "探测距离": "30海里(约57公里)",
+              "最大连续工作时间(MTBCF)": "120小时",
+              "中文名称": "长矛",
+              "英文名称": "Kopyo",
+              "描述": "专为米高扬MiG-21战斗机设计的X波段多功能监视与跟踪雷达。该雷达支持多种空对空及空对地作战模式,具备数字信号处理能力,并可与多种空对空导弹配合使用。它能够同时检测多达8个目标,并对其中2个目标进行攻击。Kopyo雷达属于相干脉冲多普勒雷达类型",
+              "数据来源": "radartutorial/karte084_Kopyo"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Super Kopyo",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "3be6d4d6f68d3d51923eca5a91db4c62",
+            "Name": "Super Kopyo",
+            "Model": "Super Kopyo",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "重量": "100公斤",
+              "探测距离": "40海里(约75公里)",
+              "描述": "Kopyo雷达的现代化升级版本,配备了新型的高吞吐量信号与数据处理系统",
+              "数据来源": "radartutorial/karte084_Kopyo"
+            }
+          }
+        ]
+      },
+      {
+        "name": "米高扬MiG-21战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "167274d6a6dfc5ccf6577fb781c632f6",
+            "Name": "米高扬MiG-21战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载平台": "Kopyo雷达",
+              "数据来源": "radartutorial/karte084_Kopyo"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "04c9d74acaae467412abeb3fe9bec6ee",
+            "Name": "Christian Wolff",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Christian Wolff",
+              "备注": "出版者",
+              "数据来源": "radartutorial/karte084_Kopyo"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Kopyo",
+        "predicate": "使用",
+        "object": "米高扬MiG-21战斗机"
+      },
+      {
+        "subject": "Super Kopyo",
+        "predicate": "升级版本",
+        "object": "Kopyo"
+      },
+      {
+        "subject": "Christian Wolff",
+        "predicate": "制造",
+        "object": "Kopyo"
+      }
+    ]
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "dealStatus": 1,
+  "task_id": "88066304-fadc-4496-80d1-226e23841ebb",
+  "text_id": "Camp_McTureous",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "麦克图里厄斯营",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "acc281a54d76ac9c33a8dbae4e22431c",
+            "Name": "麦克图里厄斯营",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "美国海军陆战队巴特勒基地",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "宇流麻市阿根纳区的西部",
+              "描述": "配备了家庭住宅设施、体育设施以及一所小学",
+              "数据来源": "military_supply_depot_251217/Camp_McTureous"
+            }
+          }
+        ]
+      },
+      {
+        "name": "巴特勒基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "fe88ef2165ffb650d0364e8fc5a1c344",
+            "Name": "巴特勒基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "美国海军陆战队",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "日本冲绳县宇流麻市的川崎区和西原区",
+              "描述": "位于日本冲绳县宇流麻市的川崎区和西原区",
+              "数据来源": "military_supply_depot_251217/Camp_McTureous"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军陆战队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "9920c6d495aca5ce52e984e59f19c4f1",
+            "Name": "美国海军陆战队",
+            "ServiceBranch": "海军陆战队",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Camp_McTureous"
+            }
+          }
+        ]
+      },
+      {
+        "name": "罗伯特M麦克图里厄斯二世",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "44718b7e5cbd91e1c7e2d0e600993de7",
+            "Name": "罗伯特M麦克图里厄斯二世",
+            "FullName": "罗伯特M麦克图里厄斯二世",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "美国",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "在冲绳战役中因英勇表现而荣获荣誉勋章",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Camp_McTureous"
+            }
+          }
+        ]
+      },
+      {
+        "name": "威廉C贝克特尔小学",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "238b10a3b8d6ddad84d17f5f0362c24d",
+            "Name": "威廉C贝克特尔小学",
+            "Location": "麦克图里厄斯营内",
+            "Description": "隶属于美国国防部教育机构",
+            "FacilityType": "小学",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Camp_McTureous"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "麦克图里厄斯营",
+        "predicate": "隶属",
+        "object": "巴特勒基地"
+      },
+      {
+        "subject": "巴特勒基地",
+        "predicate": "隶属",
+        "object": "美国海军陆战队"
+      },
+      {
+        "subject": "威廉C贝克特尔小学",
+        "predicate": "位于",
+        "object": "麦克图里厄斯营"
+      },
+      {
+        "subject": "威廉C贝克特尔小学",
+        "predicate": "隶属",
+        "object": "美国国防部教育机构"
+      }
+    ]
+  }
+}

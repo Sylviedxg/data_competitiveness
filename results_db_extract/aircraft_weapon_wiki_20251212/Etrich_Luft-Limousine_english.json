@@ -1,0 +1,110 @@
+{
+  "dealStatus": 1,
+  "task_id": "36b6e711-cb33-403e-b92c-c31056a695e4",
+  "text_id": "Etrich_Luft-Limousine_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "LuftLimousine",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "2b483403eac8c4155607a04400416087",
+            "Name": "LuftLimousine",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "侦察机",
+              "国籍": "奥匈帝国",
+              "制造商": "Etrich公司",
+              "设计师": "Igo Etrich",
+              "主要使用者": "奥匈帝国皇家航空部队",
+              "制造数量": "2架",
+              "首飞时间": "1912年",
+              "名称由来": "该飞机被命名为LuftLimousine(意为空中豪华轿车),因其拥有封闭式的驾驶舱和乘客座舱(采用金属网及赛璐珞材料制成窗户)",
+              "机组人员": "2人(飞行员和观察员)",
+              "长度": "8米",
+              "翼展": "9.5米",
+              "翼面积": "26平方米",
+              "动力系统": "1台奥地利戴姆勒发动机,输出功率为45千瓦(60马力)",
+              "首次飞行": "1912年5月7日,在特鲁特诺夫(Trutnov)以南的约几公里处(位于约瑟福夫要塞Josefov Fortress)",
+              "用途": "在第一次世界大战期间,该飞机被奥匈帝国军队用作侦察工具",
+              "运营商": "奥匈帝国皇家航空部队",
+              "备注": "这是首款配备封闭式驾驶舱的军用单翼飞机",
+              "数据来源": "aircraft_weapon_wiki_20251212/Etrich_Luft-Limousine_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Etrich公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "630a1655989b32251bf981ab937ce178",
+            "Name": "Etrich公司",
+            "Country": "奥匈帝国",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "LuftLimousine",
+            "MajorCustomers": "奥匈帝国皇家航空部队",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Etrich_Luft-Limousine_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "奥匈帝国皇家航空部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "34b8fa5019c8ff7be958b7f27b389056",
+            "Name": "奥匈帝国皇家航空部队",
+            "ServiceBranch": "空军",
+            "Country": "奥匈帝国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Etrich_Luft-Limousine_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "LuftLimousine",
+        "predicate": "制造",
+        "object": "Etrich公司"
+      },
+      {
+        "subject": "LuftLimousine",
+        "predicate": "隶属",
+        "object": "奥匈帝国皇家航空部队"
+      },
+      {
+        "subject": "Etrich公司",
+        "predicate": "位于",
+        "object": "西里西亚地区"
+      }
+    ]
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "dealStatus": 1,
+  "task_id": "42c9cbf4-2ee8-4f43-8923-61131c02ed6e",
+  "text_id": "Uran-9_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Uran9",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "da817a424dacdaee2055525850006152",
+            "Name": "Uran9",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "JSC 766 UPTK(隶属于卡拉什尼科夫集团)",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "9",
+              "类型": "无人作战地面车辆(Unmanned Combat Ground Vehicle, UCGV)",
+              "产地": "俄罗斯",
+              "服役时间": "自2019年起至今",
+              "主要作战任务": "参与叙利亚内战等军事行动",
+              "生产数量": "截至2022年12月中旬,共生产342辆",
+              "乘员人数": "1人(操作员)",
+              "主武器": "30毫米2A72自动炮(改进型M30M3)",
+              "辅助武器": "1挺7.62毫米PKTPK机枪;4枚9M120阿塔卡反坦克导弹;6具(现升级为12具)RPOA什梅尔热压火箭发射器",
+              "发动机": "YaMZ 5347或9M82型柴油发动机,输出功率420马力",
+              "燃油容量": "600升",
+              "最大行驶距离": "1,200公里(时速35英里)",
+              "最高速度": "70公里/小时",
+              "导航系统": "采用先进的军事人工智能技术进行自主导航与目标识别",
+              "备注": "部分信息来源可能不可靠(标记为[unreliable source?)",
+              "作战能力": "在发动机关闭状态下仍能依靠车载电池继续移动;能够沿预定路线行进,并自动识别并避开障碍物;可接收来自移动控制中心(PPU)或遥控器的控制指令,并将这些指令转发给其他Uran9战斗机器人;支持通过无线电频道进行远程操控;具备自动追踪目标的能力;控制系统的有效范围至少为3公里,具体取决于地形和气候条件;各Uran9战斗机器人之间能够互相传输信号和信息,传输距离至少为1公里;每个控制面板均配备了激光辐射预警系统,操作员可通过该系统确定周围30度范围内的激光辐射源;作为额外的防护措施,Uran9战斗机器人还配备了烟雾生成装置,可在受到激光攻击的区域自动释放烟雾以干扰敌方视线",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Uran-9_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "JSC 766 UPTK",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "17776ed8218278ab6342580274461d0e",
+            "Name": "JSC 766 UPTK",
+            "Country": "俄罗斯",
+            "FoundedYear": "",
+            "BusinessScope": "设计并制造无人作战地面车辆",
+            "KeyProducts": "Uran9",
+            "MajorCustomers": "俄罗斯国防出口公司",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "JSC 766 UPTK",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Uran-9_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "卡拉什尼科夫集团",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "eb13717801cec2d4d2d5173e416d8d1d",
+            "Name": "卡拉什尼科夫集团",
+            "Country": "俄罗斯",
+            "FoundedYear": "",
+            "BusinessScope": "负责后续研发与生产无人作战地面车辆",
+            "KeyProducts": "Uran9",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Uran-9_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "俄罗斯国防出口公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "c02d1798af1f97fe94ce9254028047cb",
+            "Name": "俄罗斯国防出口公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "将Uran9推向国际市场",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Uran-9_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Uran9",
+        "predicate": "制造",
+        "object": "JSC 766 UPTK"
+      },
+      {
+        "subject": "Uran9",
+        "predicate": "制造",
+        "object": "卡拉什尼科夫集团"
+      },
+      {
+        "subject": "JSC 766 UPTK",
+        "predicate": "隶属",
+        "object": "卡拉什尼科夫集团"
+      },
+      {
+        "subject": "卡拉什尼科夫集团",
+        "predicate": "制造",
+        "object": "Uran9"
+      },
+      {
+        "subject": "Uran9",
+        "predicate": "驻扎",
+        "object": "叙利亚内战"
+      },
+      {
+        "subject": "Uran9",
+        "predicate": "参与",
+        "object": "Vostok 2018军事演习"
+      },
+      {
+        "subject": "Uran9",
+        "predicate": "驻扎",
+        "object": "俄罗斯五一胜利游行"
+      },
+      {
+        "subject": "Uran9",
+        "predicate": "销售",
+        "object": "俄罗斯国防出口公司"
+      }
+    ]
+  }
+}

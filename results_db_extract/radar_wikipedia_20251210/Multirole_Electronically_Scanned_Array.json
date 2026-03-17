@@ -1,0 +1,137 @@
+{
+  "dealStatus": 1,
+  "task_id": "fae6514a-0733-4f87-ad52-21ea60b16807",
+  "text_id": "Multirole_Electronically_Scanned_Array",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "MESA",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "6b7baf005fc9cda2e929d796644dd471",
+            "Name": "MESA",
+            "Model": "MESA",
+            "Alias": "",
+            "Category": "多用途电子扫描阵列",
+            "Role": "",
+            "Manufacturer": "诺斯罗普格鲁曼公司",
+            "Comments": "",
+            "Country": "美国",
+            "Frequency": "L波段(1至2 GHz)",
+            "Range": "对空作战模式下最大搜索距离超过600公里;对海作战模式下,针对护卫舰级目标的最大搜索距离超过240公里",
+            "Altitude": "",
+            "Diameter": "长10.8米高3.4米",
+            "Azimuth": "360度全方位覆盖",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "波音E7 Wedgetail型机载早期预警与控制飞机",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "目标跟踪能力": "可同时跟踪180个目标,并执行最多24次拦截行动",
+              "信号处理能力": "支持多种搜索模式(如俯视模式区域搜索模式等)",
+              "安装位置": "雷达安装在机身顶部的背鳍上",
+              "用途": "用于执行空中和海上目标搜索战斗机引导以及区域监视任务",
+              "数据来源": "radar_wikipedia_20251210/Multirole_Electronically_Scanned_Array"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波音E7 Wedgetail",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "0bcb0167b2a1c6fd910776ab19d8fe0e",
+            "Name": "波音E7 Wedgetail",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "波音E7 Wedgetail",
+            "category_code": "",
+            "category_name": "机载早期预警与控制飞机",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "澳大利亚",
+              "装备时间": "20世纪90年代",
+              "数量": "澳大利亚空军目前共拥有10架",
+              "数据来源": "radar_wikipedia_20251210/Multirole_Electronically_Scanned_Array"
+            }
+          }
+        ]
+      },
+      {
+        "name": "诺斯罗普格鲁曼公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e1a7ac23c8463f1145d258939723b3d4",
+            "Name": "诺斯罗普格鲁曼公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "雷达研发与生产",
+            "KeyProducts": "MESA雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radar_wikipedia_20251210/Multirole_Electronically_Scanned_Array"
+            }
+          }
+        ]
+      },
+      {
+        "name": "澳大利亚",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "4fc1b6991a3bb87077f35d616ca3fa64",
+            "Name": "澳大利亚",
+            "Code": "AU",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "诺斯罗普格鲁曼公司",
+            "ExtendInfo": {
+              "数据来源": "radar_wikipedia_20251210/Multirole_Electronically_Scanned_Array"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "MESA",
+        "predicate": "使用",
+        "object": "波音E7 Wedgetail"
+      },
+      {
+        "subject": "诺斯罗普格鲁曼公司",
+        "predicate": "制造",
+        "object": "MESA"
+      },
+      {
+        "subject": "澳大利亚",
+        "predicate": "使用",
+        "object": "波音E7 Wedgetail"
+      }
+    ]
+  },
+  "error_msg": ""
+}

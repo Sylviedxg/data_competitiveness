@@ -1,0 +1,125 @@
+{
+  "dealStatus": 1,
+  "task_id": "f2ecd6b6-b2dd-4a89-8374-c09cdba5ccc4",
+  "text_id": "karte001_KORAL",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "KORAL",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "ba6296d5421b9512a6bf2af9104b3278",
+            "Name": "KORAL",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Aselsan公司",
+            "length": "",
+            "weight": "",
+            "image_url": "picpicE011.jpg",
+            "ExtendInfo": {
+              "频率范围": "S波段至K波段",
+              "最大探测距离": "150公里",
+              "有效探测范围": "超过90英里(约150公里)",
+              "工作温度范围": "30C至50C",
+              "湿度上限": "95",
+              "系统功能": "干扰和欺骗各类敌对雷达,并在宽频范围内分析多个目标信号",
+              "技术特点": "模块化设计,集成式数字接收机,技术生成器,数字射频存储器架构",
+              "部署情况": "部署在靠近叙利亚边境的地区",
+              "使用单位": "土耳其空军",
+              "交付时间": "2016年2月",
+              "系统组成": "雷达电子支援系统(ES System),雷达电子攻击系统(EA System)",
+              "部署方式": "两辆88吨的军用卡车,每辆搭载一个子系统",
+              "部署间隔": "500米",
+              "操作人员": "两名操作员及一名监督员",
+              "兼容标准": "北约标准",
+              "防护能力": "核生物化学(NBC)防护能力",
+              "其他功能": "任务规划与分析工具,支持多平台协同作业,高精度的方向定位与位置测定能力",
+              "数据来源": "radartutorial/karte001_KORAL"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Aselsan公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "9f128b6b06a1ed25f7cb0bb01c3906d7",
+            "Name": "Aselsan公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "研发并制造电子战系统",
+            "KeyProducts": "KORAL雷达电子战系统",
+            "MajorCustomers": "土耳其空军",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Aselsan公司",
+              "数据来源": "radartutorial/karte001_KORAL"
+            }
+          }
+        ]
+      },
+      {
+        "name": "土耳其",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "cdad86de98761b747d31a830edbb3875",
+            "Name": "土耳其",
+            "Code": "TR",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "Aselsan公司",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte001_KORAL"
+            }
+          }
+        ]
+      },
+      {
+        "name": "土耳其空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "d5dacfdd6d20f4c07047579456e54e62",
+            "Name": "土耳其空军",
+            "ServiceBranch": "空军",
+            "Country": "土耳其",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte001_KORAL"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "KORAL",
+        "predicate": "制造",
+        "object": "Aselsan公司"
+      },
+      {
+        "subject": "KORAL",
+        "predicate": "驻扎",
+        "object": "土耳其空军"
+      },
+      {
+        "subject": "Aselsan公司",
+        "predicate": "制造",
+        "object": "KORAL"
+      },
+      {
+        "subject": "KORAL",
+        "predicate": "位于",
+        "object": "靠近叙利亚边境的地区"
+      }
+    ]
+  }
+}

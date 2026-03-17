@@ -1,0 +1,103 @@
+{
+  "dealStatus": 1,
+  "task_id": "0c837e48-4a75-4eb2-8840-b58383ece072",
+  "text_id": "Haakonsvern_Naval_Base",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "哈康斯维尔纳海军基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "b11beab97c6093f814d473f325aa57cd",
+            "Name": "哈康斯维尔纳海军基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "挪威西海岸的韦斯特兰地区(Vestland)",
+              "所有者": "挪威王国(The Kingdom of Norway)",
+              "运营者": "挪威皇家海军(The Royal Norwegian Navy)",
+              "基地历史": "该基地自1963年6月7日起正式投入使用,至今仍是挪威皇家海军的主要基地,同时也是北欧地区规模最大的海军基地。其核心设施位于挪威卑尔根市(Bergen)境内,距离市中心约15公里。基地共有约5,400名工作人员,包括士兵军官及文职人员。",
+              "基地建立原因": "基地的建立源于当时海军主要作战任务从奥斯陆峡湾附近的霍尔滕(Horten)迁至卑尔根的决策。",
+              "设施": "基地内设有挪威皇家海军训练机构(KNM Tordenskjold),以及各类维修与保养设施,其中包括一座可容纳护卫舰的地下船坞",
+              "驻扎单位": "挪威皇家海军大部分舰艇的驻扎地",
+              "访问单位": "北约(NATO)成员国舰艇经常访问的重要场所",
+              "数据来源": "military_supply_depot_251217/Haakonsvern_Naval_Base"
+            }
+          }
+        ]
+      },
+      {
+        "name": "挪威皇家海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "f2952f553b6019c97084b7945ea263a6",
+            "Name": "挪威皇家海军",
+            "ServiceBranch": "海军",
+            "Country": "挪威",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Haakonsvern_Naval_Base"
+            }
+          }
+        ]
+      },
+      {
+        "name": "挪威王国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "97635652b5bf075e349eb53e1fab16ce",
+            "Name": "挪威王国",
+            "Code": "NO",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Haakonsvern_Naval_Base"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "哈康斯维尔纳海军基地",
+        "predicate": "隶属",
+        "object": "挪威王国"
+      },
+      {
+        "subject": "哈康斯维尔纳海军基地",
+        "predicate": "运营",
+        "object": "挪威皇家海军"
+      },
+      {
+        "subject": "挪威皇家海军",
+        "predicate": "隶属",
+        "object": "挪威王国"
+      }
+    ]
+  }
+}

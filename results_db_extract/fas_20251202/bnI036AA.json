@@ -1,0 +1,75 @@
+{
+  "dealStatus": 1,
+  "task_id": "731156cd-d8b1-4a6f-874e-a7dc55cb6701",
+  "text_id": "bnI036AA",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "MELIOS",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "93e4eed14582931da94255d0169cf0ee",
+            "Name": "MELIOS",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "3.5磅",
+            "image_url": "",
+            "ExtendInfo": {
+              "类别": "激光观测设备",
+              "测量距离精度": "5米",
+              "工作波长": "1.54微米",
+              "供电方式": "一次性锂离子电池",
+              "放大倍数": "7倍",
+              "视场范围": "7度",
+              "内置指南针精度": "10密位",
+              "使用方式": "手持或通过三脚架固定",
+              "发射元件": "Nd:YAG或铒玻璃激光器",
+              "应用场景": "精确测量静止或移动目标的距离与方位信息;支持地面与空中火力支援的协调工作;可用于陆地导航;在能见度较低的环境中可与ANUAS11夜视系统配合使用",
+              "使用单位": "步兵部队(排级及班级单位)",
+              "适用任务": "前方观察任务、反装甲武器系统的操作、需要距离数据的作战场景",
+              "数据来源": "fas_20251202/bnI036AA"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ANUAS11",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "630dd1f773af22c9e254022a4e5cda30",
+            "Name": "ANUAS11",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类别": "夜视系统",
+              "应用场景": "与MELIOS配合使用,在能见度较低的环境中使用",
+              "数据来源": "fas_20251202/bnI036AA"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "MELIOS",
+        "predicate": "协同",
+        "object": "ANUAS11"
+      }
+    ]
+  }
+}

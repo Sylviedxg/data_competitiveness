@@ -1,0 +1,168 @@
+{
+  "dealStatus": 1,
+  "task_id": "eab324a9-67fb-4b59-b392-025c56ad6299",
+  "text_id": "moab",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "GBU43B",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "393a2f3c030d6dca2e6530ab6e6b563f",
+            "Name": "GBU43B",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "美国空军研究实验室(AFRL)",
+            "length": "9.1米(30英尺)",
+            "weight": "9840公斤(21700磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "直径": "1.03米(40.5英寸)",
+              "弹头重量": "8480公斤(18700磅)",
+              "研发时间": "2002年中期",
+              "命名": "MOAB(Massive Ordnance Air Blast)",
+              "别名": "史上最强大的炸弹",
+              "制导系统": "基于GPS技术的惯性制导系统",
+              "搭载平台": "C-130大力神运输机",
+              "投放方式": "通过专用支架固定在货舱内,投放时通过拖曳绳索释放",
+              "控制装置": "KMU593B制导组件(包含GPS惯性导航系统及控制鳍片)",
+              "炸弹主体": "BLU120B炸弹(内含8480公斤炸药)",
+              "首次试飞时间": "2003年3月7日",
+              "首次实弹投掷时间": "2003年3月11日",
+              "实战应用": "伊拉克自由行动(未被使用)",
+              "使用场景": "清除直升机着陆场、攻击洞穴和地下藏身处",
+              "数据来源": "designation-systems_20251217/moab"
+            }
+          }
+        ]
+      },
+      {
+        "name": "BLU82B",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "9144872ae1d834a13f785d4560150f20",
+            "Name": "BLU82B",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "6800公斤(15000磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "使用场景": "清除直升机着陆场、攻击洞穴和地下藏身处",
+              "数据来源": "designation-systems_20251217/moab"
+            }
+          }
+        ]
+      },
+      {
+        "name": "BLU120B",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "9f3ca6c75a165b26131d64cb85d46fc1",
+            "Name": "BLU120B",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "8480公斤(18700磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "结构特征": "低展弦比的机翼",
+              "数据来源": "designation-systems_20251217/moab"
+            }
+          }
+        ]
+      },
+      {
+        "name": "C-130大力神运输机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "aa1ced80d7239b985074f99dd15bd933",
+            "Name": "C-130大力神运输机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载武器": "GBU43B炸弹",
+              "投放方式": "通过专用支架固定在货舱内,投放时通过拖曳绳索释放",
+              "数据来源": "designation-systems_20251217/moab"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国空军研究实验室(AFRL)",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "65a3a8b017e07fccad08eb95d751767a",
+            "Name": "美国空军研究实验室(AFRL)",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "弹药研发",
+            "KeyProducts": "GBU43B制导炸弹",
+            "MajorCustomers": "美国空军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/moab"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "GBU43B",
+        "predicate": "使用",
+        "object": "C-130大力神运输机"
+      },
+      {
+        "subject": "GBU43B",
+        "predicate": "制造",
+        "object": "美国空军研究实验室(AFRL)"
+      },
+      {
+        "subject": "GBU43B",
+        "predicate": "使用",
+        "object": "伊拉克"
+      },
+      {
+        "subject": "BLU82B",
+        "predicate": "使用",
+        "object": "阿富汗"
+      },
+      {
+        "subject": "C-130大力神运输机",
+        "predicate": "使用",
+        "object": "GBU43B"
+      }
+    ]
+  }
+}

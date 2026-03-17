@@ -1,0 +1,109 @@
+{
+  "dealStatus": 1,
+  "task_id": "66b2a371-f1b4-4cdb-88b5-307eb8dea095",
+  "text_id": "Ford_Mk_V_armoured_car_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "福特Mk V装甲车",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "9b8b1ad384366c026db6ead0680d64c9",
+            "Name": "福特Mk V装甲车",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Thompson Son",
+            "length": "14英尺8英寸(约4.47米)",
+            "weight": "约5吨",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "装甲车(军事用途)",
+              "产地": "爱尔兰共和国",
+              "设计时间": "1940年",
+              "生产数量": "14辆",
+              "衍生型号": "福特Mk VI",
+              "宽度": "6英尺7英寸(约2.01米)",
+              "高度": "8英尺3英寸(约2.53米)",
+              "乘员人数": "3人",
+              "主武器": "霍奇基斯.M1909型机枪(口径.303英寸)",
+              "发动机": "福特V8汽油发动机,排量3,621立方厘米,输出功率85马力",
+              "最高时速": "45公里(28英里/小时)",
+              "续航里程": "150公里(93英里)",
+              "生产年份": "1940年",
+              "售出时间": "1954年前",
+              "炮塔类型": "Peerless式炮塔",
+              "设计灵感来源": "罗尔斯罗伊斯(Rolls-Royce)和莱兰(Leyland)公司的装甲车设计",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Ford_Mk_V_armoured_car_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "福特Mk VI装甲车",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "284584266125c7da8bfd8a22d73db877",
+            "Name": "福特Mk VI装甲车",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "衍生型号": "福特Mk VI",
+              "生产数量": "28辆",
+              "炮塔类型": "Thompson公司自行设计的新型结构",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Ford_Mk_V_armoured_car_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Thompson Son",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "69f9defdb8d29fbb6d94f42be1f65263",
+            "Name": "Thompson Son",
+            "Country": "爱尔兰共和国",
+            "FoundedYear": "",
+            "BusinessScope": "装甲车制造",
+            "KeyProducts": "福特Mk V装甲车、福特Mk VI装甲车",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Ford_Mk_V_armoured_car_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "福特Mk V装甲车",
+        "predicate": "制造",
+        "object": "Thompson Son"
+      },
+      {
+        "subject": "福特Mk VI装甲车",
+        "predicate": "制造",
+        "object": "Thompson Son"
+      },
+      {
+        "subject": "福特Mk V装甲车",
+        "predicate": "衍生",
+        "object": "福特Mk VI装甲车"
+      }
+    ]
+  }
+}

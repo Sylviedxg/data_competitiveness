@@ -1,0 +1,120 @@
+{
+  "dealStatus": 1,
+  "task_id": "1a325cec-4760-4d95-a11f-d4a02e5acf99",
+  "text_id": "karte098_AWS1",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AWS1",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "fb4cc0603a598d5446cd192c5b21898e",
+            "Name": "AWS1",
+            "Model": "AWS1",
+            "Alias": "",
+            "Category": "雷达",
+            "Role": "",
+            "Manufacturer": "Christian Wolff",
+            "Comments": "本文遵循 GNU 自由文档许可证(GNU Free Documentation License)以及知识共享署名-相同方式共享 3.0 未本地化版本许可协议(Creative Commons Attribution-Share Alike 3.0 Unported License)进行发布;某些情况下也可能适用其他附加条款",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "650 kW",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "logosplesseylogo.png",
+            "ExtendInfo": {
+              "频率": "27003100 MHz(S波段)",
+              "脉冲重复频率(PRF)": "700 Hz",
+              "脉冲宽度": "1 s",
+              "探测距离": "75海里(约139公里)",
+              "天线旋转速度": "15分钟/圈",
+              "描述": "AWS1是一种用于水面舰艇的雷达系统,主要用于预警空中及水面目标。该雷达于19561957年间研制完成,主要适用于驱逐舰护卫舰和轻型护卫舰等舰艇的装备。其天线采用双曲抛物面反射结构,宽度约为16英尺;发射机使用固定频率工作的磁控管,接收机则配备有速调管(klystron)作为本振源,并具备自动频率控制功能。",
+              "数据来源": "radartutorial/karte098_AWS1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AWS2",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "ca1850abba8aff7cc0955d5b65df92b5",
+            "Name": "AWS2",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "Christian Wolff",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "logosplesseylogo.png",
+            "ExtendInfo": {
+              "描述": "AWS2是AWS1的升级版本,继承了其天线设计,但增加了线性或圆极化的切换功能,并采用了液压稳定装置来防止天线在俯仰和横摇方向上的晃动。发射机采用可在两个频段(2.72.9 GHz2.93.1 GHz)内工作的可调磁控管;接收机则配备了带宽为15 MHz的参量放大器以及具有双重干扰消除功能的数字式移动目标显示系统。",
+              "数据来源": "radartutorial/karte098_AWS1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "ede6d863facc7041fdd4d49d6f20734a",
+            "Name": "Christian Wolff",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "AWS1, AWS2",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte098_AWS1"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AWS1",
+        "predicate": "制造",
+        "object": "Christian Wolff"
+      },
+      {
+        "subject": "AWS2",
+        "predicate": "制造",
+        "object": "Christian Wolff"
+      }
+    ]
+  }
+}

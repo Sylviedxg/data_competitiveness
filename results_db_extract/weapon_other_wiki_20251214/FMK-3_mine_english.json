@@ -1,0 +1,75 @@
+{
+  "dealStatus": 1,
+  "task_id": "897f71fd-6b90-42f8-b520-6276bc6bde35",
+  "text_id": "FMK-3_mine_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "FMK-3",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "c1ba67e356bc4e90cd7500c899eddfea",
+            "Name": "FMK-3",
+            "c_name": "",
+            "e_name": "",
+            "category": "反坦克爆炸地雷",
+            "origin_country": "阿根廷",
+            "manufacturer": "阿根廷军事制造总局(Direccin General de Fabricaciones Militares)",
+            "length": "250毫米",
+            "weight": "7.1公斤",
+            "image_url": "",
+            "ExtendInfo": {
+              "炸药含量": "6.1公斤(RDX/TNT混合物)",
+              "高度": "90毫米",
+              "宽度": "250毫米",
+              "引爆所需压力": "150至250公斤;2003年后调整为300公斤",
+              "金属含量": "非常低",
+              "探测装置": "地雷识别环",
+              "数据来源": "weapon_other_wiki_20251214/FMK-3_mine_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "FMK-1",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "1f0cf83a1937bcb718e4ed4dc7ad971f",
+            "Name": "FMK-1",
+            "c_name": "",
+            "e_name": "",
+            "category": "反人员地雷",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "引爆所需压力": "150至250公斤",
+              "改装措施": "加装压力帽",
+              "数据来源": "weapon_other_wiki_20251214/FMK-3_mine_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "FMK-3",
+        "predicate": "使用",
+        "object": "FMK-1"
+      },
+      {
+        "subject": "FMK-3",
+        "predicate": "位于",
+        "object": "福克兰群岛"
+      }
+    ]
+  },
+  "error_msg": ""
+}

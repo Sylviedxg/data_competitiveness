@@ -1,0 +1,165 @@
+{
+  "dealStatus": 1,
+  "task_id": "dbe24926-4f6c-4d8b-a672-fb681402bce3",
+  "text_id": "MZKT-7930_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "MZKT7930",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "f2e4c0a0688178b3a2fd3b776495eaea",
+            "Name": "MZKT7930",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "产地": "俄罗斯白俄罗斯",
+              "服役历史": "自 2000 年起在俄罗斯军队中正式服役;同时也被白俄罗斯越南亚美尼亚阿尔及利亚和叙利亚等国使用。",
+              "生产历史": "该车型设计于 20 世纪 90 年代,由白俄罗斯的 MZKT 公司制造。",
+              "技术参数": "质量:20.5 吨(空车状态);长度:12.7 米;宽度:3 米;高度:3.29 米;发动机:YaMZ846 柴油发动机,功率 500 马力或更高;载荷能力:24 吨;最高时速:70 公里/小时",
+              "备注": "MZKT7930 是一款由白俄罗斯 MZKT 公司研发专为俄罗斯军队设计的重型军用卡车。它最初开发于 20 世纪 90 年代初,首台原型车于 1994 年制造完成,但直到 2000 年才正式投入俄罗斯军队服役。该车型具有出色的运输与作战能力,尤其适用于携带大型武器系统(如 9K720 伊斯坎德尔 导弹)",
+              "用途": "用于运输组装及发射导弹(如 9K720 伊斯坎德尔 导弹)",
+              "衍生型号": "- MZKT79306 - MZKT7930300 - MZKT7415 - MZKT79292",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/MZKT-7930_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "9K720 伊斯坎德尔 导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "14e346ff356eb7308f0ee6546b37a402",
+            "Name": "9K720 伊斯坎德尔 导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "用途": "被 MZKT7930 运输组装及发射",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/MZKT-7930_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MZKT 公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "2a0d63f657c0f990358791f12aa4a8f5",
+            "Name": "MZKT 公司",
+            "Country": "白俄罗斯",
+            "FoundedYear": "",
+            "BusinessScope": "制造军用卡车",
+            "KeyProducts": "MZKT7930",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/MZKT-7930_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "白俄罗斯",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "fe24b8c08074fd38e329d2797f21a3a1",
+            "Name": "白俄罗斯",
+            "Code": "BY",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "MZKT 公司",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/MZKT-7930_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "俄罗斯",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "4296eda94c64081d1250c860c5bbace3",
+            "Name": "俄罗斯",
+            "Code": "RU",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/MZKT-7930_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "YaMZ846 柴油发动机",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "e29b167525e13c070f4b286635199a84",
+            "Name": "YaMZ846 柴油发动机",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "用途": "用于 MZKT7930 的动力系统",
+              "功率": "500 马力或更高",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/MZKT-7930_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "MZKT7930",
+        "predicate": "使用",
+        "object": "9K720 伊斯坎德尔 导弹"
+      },
+      {
+        "subject": "MZKT7930",
+        "predicate": "制造",
+        "object": "YaMZ846 柴油发动机"
+      },
+      {
+        "subject": "MZKT 公司",
+        "predicate": "制造",
+        "object": "MZKT7930"
+      },
+      {
+        "subject": "俄罗斯",
+        "predicate": "使用",
+        "object": "MZKT7930"
+      },
+      {
+        "subject": "白俄罗斯",
+        "predicate": "制造",
+        "object": "MZKT7930"
+      }
+    ]
+  }
+}

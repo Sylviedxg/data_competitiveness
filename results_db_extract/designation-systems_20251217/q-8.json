@@ -1,0 +1,189 @@
+{
+  "dealStatus": 1,
+  "task_id": "e27265ce-8d57-45fe-9327-e97191c9427f",
+  "text_id": "q-8",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "QF80A",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "d8652a6277b63d4aa92b42c967a3d3c8",
+            "Name": "QF80A",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "是",
+            "friend_foe": "中立",
+            "update_time": "2006年11月25日",
+            "image_url": "",
+            "ExtendInfo": {
+              "长度": "10.49米(34英尺5英寸)",
+              "翼展": "11.81米(38英尺9英寸)",
+              "高度": "3.43米(11英尺3英寸)",
+              "空重": "3800千克(8400磅)",
+              "最大飞行速度": "956公里/小时(594英里/小时)(海平面高度)",
+              "最大升限": "14300米(46800英尺)",
+              "推进系统": "艾利森J33A35涡轮喷气发动机(推力:24千牛顿/5400磅力)",
+              "制造国家": "美国",
+              "制造商": "洛克希德",
+              "数据来源": "designation-systems_20251217/q-8"
+            }
+          }
+        ]
+      },
+      {
+        "name": "QF80C",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "07e884bf445d9b28ecf5e65f9f8a461b",
+            "Name": "QF80C",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "是",
+            "friend_foe": "中立",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造国家": "美国",
+              "制造商": "洛克希德",
+              "数据来源": "designation-systems_20251217/q-8"
+            }
+          }
+        ]
+      },
+      {
+        "name": "QF80F",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "f222ddd6961f67597addab1058557402",
+            "Name": "QF80F",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "是",
+            "friend_foe": "中立",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造国家": "美国",
+              "制造商": "洛克希德",
+              "数据来源": "designation-systems_20251217/q-8"
+            }
+          }
+        ]
+      },
+      {
+        "name": "洛克希德",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "96e02a230010967b61205a58a0eca7d7",
+            "Name": "洛克希德",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "QF80系列无人机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/q-8"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "3e990528f367607c4d9b8ada00d12f17",
+            "Name": "美国空军",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/q-8"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "QF80A",
+        "predicate": "制造",
+        "object": "洛克希德"
+      },
+      {
+        "subject": "QF80C",
+        "predicate": "制造",
+        "object": "洛克希德"
+      },
+      {
+        "subject": "QF80F",
+        "predicate": "制造",
+        "object": "洛克希德"
+      },
+      {
+        "subject": "美国空军",
+        "predicate": "使用",
+        "object": "QF80A"
+      },
+      {
+        "subject": "美国空军",
+        "predicate": "使用",
+        "object": "QF80C"
+      },
+      {
+        "subject": "美国空军",
+        "predicate": "使用",
+        "object": "QF80F"
+      },
+      {
+        "subject": "赖特航空开发中心",
+        "predicate": "提议",
+        "object": "Q8A"
+      },
+      {
+        "subject": "空军研究与发展司令部",
+        "predicate": "驳回",
+        "object": "Q8A"
+      }
+    ]
+  }
+}

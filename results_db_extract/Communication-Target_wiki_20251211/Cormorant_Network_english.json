@@ -1,0 +1,130 @@
+{
+  "dealStatus": 1,
+  "task_id": "7438a986-e1c4-46eb-8e7d-d6a028ac1916",
+  "text_id": "Cormorant_Network_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Cormorant Communications Network",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "e06374026c37cc238743c542a272c06a",
+            "Name": "Cormorant Communications Network",
+            "Model": "",
+            "Alias": "",
+            "Category": "军事广域通信网络",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "异步传输模式(Asynchronous Transfer Mode, ATM)",
+            "Power": "",
+            "Platform": "",
+            "Time": "2000年左右",
+            "Status": "在阿富汗地区停止使用",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造": "英国陆军",
+              "支持": "基于IPv4和IPv6协议的通信请求",
+              "数据来源": "Communication-Target_wiki_20251211/Cormorant_Network_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "0ef9397f748e3dd5579001dfb753cd3c",
+            "Name": "英国陆军",
+            "ServiceBranch": "陆军",
+            "Country": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Communication-Target_wiki_20251211/Cormorant_Network_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "皇家空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "1652ad108156f0d9817c828a1e160bcd",
+            "Name": "皇家空军",
+            "ServiceBranch": "空军",
+            "Country": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Communication-Target_wiki_20251211/Cormorant_Network_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Radwin",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "4cb7f39c686caf7ee95c03c08ff66ea4",
+            "Name": "Radwin",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "以色列",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "使用": "取代Cormorant Communications Network",
+              "数据来源": "Communication-Target_wiki_20251211/Cormorant_Network_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Cormorant Communications Network",
+        "predicate": "制造",
+        "object": "英国陆军"
+      },
+      {
+        "subject": "Cormorant Communications Network",
+        "predicate": "使用",
+        "object": "英国陆军"
+      },
+      {
+        "subject": "Cormorant Communications Network",
+        "predicate": "使用",
+        "object": "皇家空军"
+      },
+      {
+        "subject": "英国国防部",
+        "predicate": "宣布",
+        "object": "Cormorant Communications Network"
+      },
+      {
+        "subject": "Radwin",
+        "predicate": "替代",
+        "object": "Cormorant Communications Network"
+      }
+    ]
+  }
+}

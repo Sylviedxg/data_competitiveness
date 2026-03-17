@@ -1,0 +1,170 @@
+{
+  "dealStatus": 1,
+  "task_id": "3cd8799a-f655-4fd8-b440-be6b668d8d72",
+  "text_id": "raptor",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Raptor智能战斗前哨系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "40cb7c5965fa1942066cfd7d5c271688",
+            "Name": "Raptor智能战斗前哨系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "一套集成了弹药传感器通信系统及软件的综合性装备,旨在帮助指挥官有效保护其作战区域",
+              "数据来源": "fas_20251202/raptor"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Product Improved Hornet PIP",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "7e246780d736692c38553cbe056eac6b",
+            "Name": "Product Improved Hornet PIP",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "未来该弹药的设计将更加灵活,能够根据战场实际情况及指挥官的作战意图自动调整其攻击方式(既可以是致命性的,也可以是非致命性的)",
+              "数据来源": "fas_20251202/raptor"
+            }
+          }
+        ]
+      },
+      {
+        "name": "人工智能处理平台",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "69592b7a35e482a149b0cac699fdac94",
+            "Name": "人工智能处理平台",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "系统的核心控制单元",
+              "数据来源": "fas_20251202/raptor"
+            }
+          }
+        ]
+      },
+      {
+        "name": "地面控制站",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "12816be137f63c72b28f10295e4b101f",
+            "Name": "地面控制站",
+            "Location": "",
+            "Description": "地面控制站",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/raptor"
+            }
+          }
+        ]
+      },
+      {
+        "name": "声学传感器",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "135f153f80811e63ab671b81c57af5ec",
+            "Name": "声学传感器",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "可通过空中投送的方式部署的声学传感器",
+              "数据来源": "fas_20251202/raptor"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Raptor智能战斗前哨系统",
+        "predicate": "使用",
+        "object": "Product Improved Hornet PIP"
+      },
+      {
+        "subject": "Raptor智能战斗前哨系统",
+        "predicate": "包含",
+        "object": "人工智能处理平台"
+      },
+      {
+        "subject": "Raptor智能战斗前哨系统",
+        "predicate": "包含",
+        "object": "地面控制站"
+      },
+      {
+        "subject": "Raptor智能战斗前哨系统",
+        "predicate": "包含",
+        "object": "声学传感器"
+      },
+      {
+        "subject": "Product Improved Hornet PIP",
+        "predicate": "驻扎",
+        "object": "空中投送"
+      },
+      {
+        "subject": "Product Improved Hornet PIP",
+        "predicate": "关联",
+        "object": "人工智能处理平台"
+      }
+    ]
+  }
+}

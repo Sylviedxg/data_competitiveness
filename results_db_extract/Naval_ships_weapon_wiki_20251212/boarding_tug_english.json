@@ -1,0 +1,114 @@
+{
+  "dealStatus": 1,
+  "task_id": "461b9292-d1e9-4692-9711-7c52bd171c54",
+  "text_id": "boarding_tug_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "T.B.麦克林蒂克号",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "7d85bf827af5dedd35cffe67d5dc384e",
+            "Name": "T.B.麦克林蒂克号",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "60英尺10英寸(18.54米)",
+            "width": "16.5英尺(5.0米)",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "已退役",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "US",
+            "country_name": "美国",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "拖船",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "非军事",
+            "update_time": "1994年",
+            "image_url": "",
+            "ExtendInfo": {
+              "建造时间": "1932年",
+              "制造商": "巴斯钢铁厂",
+              "地理位置": "新不伦瑞克省圣安德鲁斯市",
+              "吃水深度": "9.2英尺(2.8米)",
+              "所属国家": "美国",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/boarding_tug_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "巴斯钢铁厂",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "4eda98fe97299123cc5676bb8215c094",
+            "Name": "巴斯钢铁厂",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "船舶制造",
+            "KeyProducts": "T.B.麦克林蒂克号",
+            "MajorCustomers": "美国公共卫生服务局",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/boarding_tug_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "巴尔的摩检疫站",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "0486caa2e0bea4e745f0f52c39876fae",
+            "Name": "巴尔的摩检疫站",
+            "Location": "马里兰州巴尔的摩",
+            "Description": "",
+            "FacilityType": "检疫站",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/boarding_tug_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "T.B.麦克林蒂克号",
+        "predicate": "制造",
+        "object": "巴斯钢铁厂"
+      },
+      {
+        "subject": "T.B.麦克林蒂克号",
+        "predicate": "驻扎",
+        "object": "巴尔的摩检疫站"
+      },
+      {
+        "subject": "T.B.麦克林蒂克号",
+        "predicate": "隶属",
+        "object": "美国公共卫生服务局"
+      },
+      {
+        "subject": "T.B.麦克林蒂克号",
+        "predicate": "隶属",
+        "object": "美国国家历史遗迹名录"
+      }
+    ]
+  }
+}

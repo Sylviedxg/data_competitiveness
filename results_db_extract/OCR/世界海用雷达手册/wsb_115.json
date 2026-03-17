@@ -1,0 +1,102 @@
+{
+  "dealStatus": 1,
+  "task_id": "3a7a6b2e-bbd7-46af-916e-68e5d8c7c9a6",
+  "text_id": "未识别型号_115",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "PA6817",
+        "type": "敌我识别系统",
+        "attributes": [
+          {
+            "ID": "542009e78aabc8087169740a77aa1328",
+            "Name": "PA6817",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Mode": "",
+            "Crypto": "",
+            "ReplyDelay": "",
+            "Sensitivity": "",
+            "PeakPower": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "舰载敌我识别/二次监视雷达应答机及控制单元",
+              "体制": "固态",
+              "研制厂商": "BAE Systems",
+              "装备情况": "装备意大利皇家海军",
+              "技术特点": "模块化 IFF/SSR 应答机系统，与北约标准协议 4193 IFF MK XII 兼容，联合 PA6807 控制单元一同工作。这两个设备安装在通用控制台上，该控制台具有应答机自检设备(含自询问模式和模块级的故障查找)。应答机装有模式 2 代码，功率、发射/待机/远程安全发射的控制单元。PA6817 单元采用固态功率放大器，并使用113000 数字式门电路(集成)进行必需的 IFF 信号处理。微处理器通过运行可编程只读存储器上的软件实现一般应答。",
+              "输出功率": "27dBW(标称值) 25dBW(最小)",
+              "应答率": "1200 次/s",
+              "应答": "每次应答最多 15 个脉冲",
+              "触发灵敏度": "-72dBmW~-80dBmW(最小)",
+              "工作温度(应答机)": "15℃~45℃",
+              "工作温度(控制单元)": "15℃~40℃",
+              "相对湿度(应答机)": "30%~85%",
+              "相对湿度(控制单元)": "30%~70%",
+              "体积(控制单元)": "152mm × 152mm × 200mm",
+              "质量(控制单元)": "1.8kg",
+              "数据来源": "世界海用雷达手册/wsb_115"
+            }
+          }
+        ]
+      },
+      {
+        "name": "PA6807",
+        "type": "敌我识别系统",
+        "attributes": [
+          {
+            "ID": "01fe9bd165f2be63b1a306f67fbf17f3",
+            "Name": "PA6807",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Mode": "",
+            "Crypto": "",
+            "ReplyDelay": "",
+            "Sensitivity": "",
+            "PeakPower": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "控制单元",
+              "数据来源": "世界海用雷达手册/wsb_115"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "PA6817",
+        "predicate": "协同",
+        "object": "PA6807"
+      },
+      {
+        "subject": "PA6817",
+        "predicate": "使用",
+        "object": "意大利皇家海军"
+      }
+    ]
+  }
+}

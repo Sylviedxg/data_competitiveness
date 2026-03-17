@@ -1,0 +1,90 @@
+{
+  "dealStatus": 1,
+  "task_id": "c7b5a032-e2e2-4264-a572-9dc63af1e493",
+  "text_id": "未识别型号_35",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "远程长航时飞机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "ed865ba79ce8ca9d5a95b57d6fc80f96",
+            "Name": "远程长航时飞机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "巡航模式": "建立起了宽阔的扇形巡航区域，覆盖了敌机可能实施攻击的地域",
+              "数据来源": "军用航空电子系统/wsb_35"
+            }
+          }
+        ]
+      },
+      {
+        "name": "雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "245068d06581ddbc20d693f958afb872",
+            "Name": "雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "360°",
+            "Elevation": "具有俯视与仰视能力",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "敌我识别": "通常集成有询问器，以确保对友军飞机的主动辨识",
+              "数据来源": "军用航空电子系统/wsb_35"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "远程长航时飞机",
+        "predicate": "使用",
+        "object": "雷达"
+      },
+      {
+        "subject": "远程长航时飞机",
+        "predicate": "作用",
+        "object": "作为空中指挥所，控制战术区域内的所有空中机动、情报编辑，并为当地部队与远程指挥部提供准实时战术态势显示"
+      }
+    ]
+  }
+}

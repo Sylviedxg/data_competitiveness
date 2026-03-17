@@ -1,0 +1,178 @@
+{
+  "dealStatus": 1,
+  "task_id": "59ed5858-71d2-4ac9-94b1-fd853a5fc7a1",
+  "text_id": "GLOBUS",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "GLOBUS雷达系统",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "49c95d0015f144878980304aa136c7c4",
+            "Name": "GLOBUS雷达系统",
+            "Model": "AN/FPS-129",
+            "Alias": "HAVE STARE",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "美国雷神公司(Raytheon Company)",
+            "Comments": "该雷达系统的具体成本属于机密信息,但据估计超过1亿美元;2016年开始建造新的Globus III雷达系统以替代旧系统,预计耗资约1.21亿美元",
+            "Country": "挪威",
+            "Frequency": "X波段(9.5-10.5 GHz)",
+            "Range": "40,000公里(25,000英里)",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "200千瓦",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "1988年",
+            "Status": "仍在运行",
+            "image_url": "",
+            "ExtendInfo": {
+              "部署地点": "挪威芬马克郡的Vard市镇",
+              "所属国家": "挪威",
+              "所属组织": "挪威情报局(Norwegian Intelligence Service, NIS)",
+              "用途": "太空观测、北极空域监控、导弹防御系统",
+              "数据来源": "military_supply_depot_251217/GLOBUS"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国雷神公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "0dc65fd56a8e5af59f2e1842c55848f5",
+            "Name": "美国雷神公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "雷达系统制造",
+            "KeyProducts": "GLOBUS雷达系统",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "国家": "美国",
+              "数据来源": "military_supply_depot_251217/GLOBUS"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Bal导弹防御系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "eda7cc1ef026c33bc09dc32623ca6544",
+            "Name": "Bal导弹防御系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "俄罗斯",
+              "部署地点": "中部半岛(Sredny Peninsula)",
+              "距离GLOBUS雷达系统": "70公里",
+              "数据来源": "military_supply_depot_251217/GLOBUS"
+            }
+          }
+        ]
+      },
+      {
+        "name": "西奥多波斯托尔",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "e482326e3d9a5a019e49f745cfbe7d48",
+            "Name": "西奥多波斯托尔",
+            "FullName": "西奥多波斯托尔",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "美国",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "麻省理工学院",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "导弹防御",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/GLOBUS"
+            }
+          }
+        ]
+      },
+      {
+        "name": "玛丽亚扎哈罗娃",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "b209ac3c8cb3bf0398ac8bcae2533049",
+            "Name": "玛丽亚扎哈罗娃",
+            "FullName": "玛丽亚扎哈罗娃",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "俄罗斯",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "俄罗斯国防部",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "职务": "发言人",
+              "数据来源": "military_supply_depot_251217/GLOBUS"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "GLOBUS雷达系统",
+        "predicate": "位于",
+        "object": "Vard市镇"
+      },
+      {
+        "subject": "GLOBUS雷达系统",
+        "predicate": "制造",
+        "object": "美国雷神公司"
+      },
+      {
+        "subject": "GLOBUS雷达系统",
+        "predicate": "隶属",
+        "object": "挪威情报局"
+      },
+      {
+        "subject": "GLOBUS雷达系统",
+        "predicate": "驻扎",
+        "object": "挪威"
+      },
+      {
+        "subject": "俄罗斯国防部",
+        "predicate": "声明",
+        "object": "GLOBUS雷达系统的部署违反了反导条约"
+      },
+      {
+        "subject": "Bal导弹防御系统",
+        "predicate": "驻扎",
+        "object": "中部半岛(Sredny Peninsula)"
+      }
+    ]
+  }
+}

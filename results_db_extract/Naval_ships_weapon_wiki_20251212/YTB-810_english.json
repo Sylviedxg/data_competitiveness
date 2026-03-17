@@ -1,0 +1,128 @@
+{
+  "dealStatus": 1,
+  "task_id": "5043244d-0a8d-40e3-8919-a96f31312950",
+  "text_id": "YTB-810_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "阿诺卡号",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "7b2f256c74c43ebf4d867c7a2c001979",
+            "Name": "阿诺卡号",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "合同签订日期": "1970年6月22日",
+              "建造商": "彼得森建筑公司",
+              "下水日期": "1970年10月5日",
+              "舷试日期": "1971年4月15日",
+              "入役日期": "1971年8月31日",
+              "退役/报废日期": "2001年3月13日",
+              "海事呼号": "WDI8420",
+              "船级": "纳蒂克级大型港湾拖船",
+              "空载时排水量": "282长吨(287吨)",
+              "满载时排水量": "344长吨(350吨)",
+              "船长": "109英尺(33米)",
+              "船宽": "31英尺(9.4米)",
+              "吃水深度": "14英尺(4.3米)",
+              "航速": "12节(14英里/小时;22公里/小时)",
+              "船员编制": "12人",
+              "所属国家": "美国",
+              "所属部队": "美国海军",
+              "服役区域": "切萨皮克湾及其支流区域",
+              "退役后处理": "2001年11月20日被出售给麦克艾利斯特拖船公司，更名为Missy McAllister",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/YTB-810_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "彼得森建筑公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "26465043401b84c735ea811a95eb9797",
+            "Name": "彼得森建筑公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "彼得森建筑公司",
+              "所在地": "威斯康星州斯特金贝",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/YTB-810_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "麦克艾利斯特拖船公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "3913f9146f57165e42ec0fa287785426",
+            "Name": "麦克艾利斯特拖船公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "麦克艾利斯特拖船公司",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/YTB-810_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "阿诺卡号",
+        "predicate": "制造",
+        "object": "彼得森建筑公司"
+      },
+      {
+        "subject": "阿诺卡号",
+        "predicate": "隶属",
+        "object": "美国海军"
+      },
+      {
+        "subject": "阿诺卡号",
+        "predicate": "退役后处理",
+        "object": "麦克艾利斯特拖船公司"
+      }
+    ]
+  }
+}

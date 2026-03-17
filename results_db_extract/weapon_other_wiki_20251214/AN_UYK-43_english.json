@@ -1,0 +1,117 @@
+{
+  "dealStatus": 1,
+  "task_id": "3bde2b26-123d-4889-bf56-b5572a5b0398",
+  "text_id": "AN_UYK-43_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AN/UYK-43",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "3e4c327d3ffe72ec3301f97ed5aedf49",
+            "Name": "AN/UYK-43",
+            "c_name": "",
+            "e_name": "",
+            "category": "计算机",
+            "origin_country": "美国",
+            "manufacturer": "UNISYS公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "AN/UYK-43",
+              "交付时间": "1984年10月",
+              "交付数量": "约1,250台",
+              "体积": "与冰箱相当",
+              "替代设备": "AN/UYK-7",
+              "升级版本": "开放系统模块(Open Systems Module, OSM)",
+              "支持硬件": "VMEbus Type 6U类型的商用现成(COTS)硬件卡",
+              "最大支持硬件数量": "6块",
+              "命名系统": "联合电子型号命名系统(Joint Electronics Type Designation System, JETDS)",
+              "命名含义": "美国陆军与海军联合开发的第43代通用数据处理电子设备",
+              "替代系统": "更先进的商用现成系统",
+              "退役处理": "拆解以获取可用的维修部件",
+              "使用对象": "美军及非美军装备",
+              "架构特点": "主动冗余设计",
+              "包含组件": "多个处理器内存模块、输入/输出设备、多个硬盘驱动器接口",
+              "开机自检功能": "Power-On Self-Test固件具备重新配置软件加载流程的功能",
+              "故障处理": "在处理器内存或硬盘驱动器发生故障的情况下继续运行(即进入降级模式)",
+              "远程状态监测": "远程状态监测板负责故障报告功能",
+              "维护策略": "基于设备状态的维护策略",
+              "编程语言": "CMS-2",
+              "编程语言开发者": "兰德公司(Rand Corporation)",
+              "数据来源": "weapon_other_wiki_20251214/AN_UYK-43_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "UNISYS公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "b6f7fcd3a8e78197b711eba06a13062b",
+            "Name": "UNISYS公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "计算机制造",
+            "KeyProducts": "AN/UYK-43、AN/UYK-7",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "UNISYS公司",
+              "数据来源": "weapon_other_wiki_20251214/AN_UYK-43_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "兰德公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "67fbd67ecb513e43cd9bcb339b63435e",
+            "Name": "兰德公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "编程语言开发",
+            "KeyProducts": "CMS-2",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "兰德公司",
+              "数据来源": "weapon_other_wiki_20251214/AN_UYK-43_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AN/UYK-43",
+        "predicate": "制造",
+        "object": "UNISYS公司"
+      },
+      {
+        "subject": "AN/UYK-43",
+        "predicate": "替代",
+        "object": "AN/UYK-7"
+      },
+      {
+        "subject": "AN/UYK-43",
+        "predicate": "使用",
+        "object": "CMS-2"
+      },
+      {
+        "subject": "CMS-2",
+        "predicate": "制造",
+        "object": "兰德公司"
+      }
+    ]
+  },
+  "error_msg": ""
+}

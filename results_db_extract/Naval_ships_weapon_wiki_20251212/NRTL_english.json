@@ -1,0 +1,134 @@
+{
+  "dealStatus": 1,
+  "task_id": "35a4cc75-cd16-4724-9232-b1bf495b09f7",
+  "text_id": "NRTL_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Kamenassa号巡逻艇",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "4a127c5b5444640cb37dd5a167c231b8",
+            "Name": "Kamenassa号巡逻艇",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "33.10米",
+            "width": "6.92米",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "2015年",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类别": "查姆苏里级巡逻艇",
+              "排水量": "轻载时112吨;满载时147吨",
+              "吃水深度": "1.75米",
+              "推进系统": "2台MTU MD538/TU90柴油发动机",
+              "航速": "最大38节(70公里/小时)",
+              "续航里程": "在20节航速下可达1,000海里(约1,900公里)",
+              "船员编制": "31人",
+              "武器装备": "1门博福斯(Bofors)40毫米火炮; 2具Sea Vulcan型反水雷装置",
+              "退役与沉没": "2023年7月15日,Kamenassa号被有意沉入海底,作为潜水观光的遗址",
+              "备注": "Kamenassa号由韩国造船公司建造,最初属于韩国海军。2011年退役后移交东帝汶国防部队,与其他两艘巡逻艇(NRTL DiliNRTL Hera)共同执行海上巡逻任务,主要职责是打击非法捕鱼活动并保护东帝汶的领海安全。由于长期缺乏维护,该舰已严重损坏;东帝汶海军潜水员随后将其沉入海底,作为潜水景点使用",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/NRTL_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "东帝汶国防部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "d1ad6fdc6347342d4ab106291e214448",
+            "Name": "东帝汶国防部队",
+            "ServiceBranch": "海军",
+            "Country": "东帝汶",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/NRTL_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "韩国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "beefc09f7c614c8de96825a92b61f24b",
+            "Name": "韩国海军",
+            "ServiceBranch": "海军",
+            "Country": "韩国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/NRTL_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "韩国造船公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "b03fb57258ecec034138839ca2b40292",
+            "Name": "韩国造船公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "造船",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/NRTL_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Kamenassa号巡逻艇",
+        "predicate": "制造",
+        "object": "韩国造船公司"
+      },
+      {
+        "subject": "Kamenassa号巡逻艇",
+        "predicate": "隶属",
+        "object": "韩国海军"
+      },
+      {
+        "subject": "Kamenassa号巡逻艇",
+        "predicate": "交付",
+        "object": "东帝汶国防部队"
+      },
+      {
+        "subject": "Kamenassa号巡逻艇",
+        "predicate": "驻扎",
+        "object": "东帝汶国防部队"
+      }
+    ]
+  }
+}

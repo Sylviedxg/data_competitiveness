@@ -1,0 +1,132 @@
+{
+  "dealStatus": 1,
+  "task_id": "874c2d27-399f-45ce-9370-ec0f52e8e9a4",
+  "text_id": "Willow_Run_Air_Force_Station",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "威洛伦空军基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "3d3554fa5711881cd10ecf80f6d7e80d",
+            "Name": "威洛伦空军基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "美国空军第30航空师总部",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "美国空军",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "威洛伦空军基地",
+              "地理位置": "密歇根州威洛伦机场以东",
+              "建设开始时间": "1951年",
+              "正式投入运营时间": "1952年4月7日",
+              "基地编号": "P23",
+              "现状": "已出售给密歇根大学，部分旧建筑仍被使用",
+              "其他驻扎单位": "美国防空司令部手动防空控制中心(ADCC)",
+              "运行结束时间": "1959年",
+              "数据来源": "military_supply_depot_251217/Willow_Run_Air_Force_Station"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国空军第30航空师",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "e1325c39b319523e6a96b973ae1d2bf0",
+            "Name": "美国空军第30航空师",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "驻扎地": "威洛伦空军基地",
+              "数据来源": "military_supply_depot_251217/Willow_Run_Air_Force_Station"
+            }
+          }
+        ]
+      },
+      {
+        "name": "特鲁克斯空军国民警卫队基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "f978721668b15f2729dcfa0d6d09307b",
+            "Name": "特鲁克斯空军国民警卫队基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "威斯康星州",
+              "名称": "Truax Field Air National Guard Base",
+              "数据来源": "military_supply_depot_251217/Willow_Run_Air_Force_Station"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "威洛伦空军基地",
+        "predicate": "驻扎",
+        "object": "美国空军第30航空师"
+      },
+      {
+        "subject": "威洛伦空军基地",
+        "predicate": "驻扎",
+        "object": "美国防空司令部手动防空控制中心(ADCC)"
+      },
+      {
+        "subject": "美国空军第30航空师",
+        "predicate": "转移",
+        "object": "特鲁克斯空军国民警卫队基地"
+      },
+      {
+        "subject": "威洛伦空军基地",
+        "predicate": "位于",
+        "object": "密歇根州威洛伦机场以东"
+      },
+      {
+        "subject": "密歇根大学",
+        "predicate": "获得",
+        "object": "威洛伦空军基地"
+      }
+    ]
+  }
+}

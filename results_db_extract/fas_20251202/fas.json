@@ -1,0 +1,79 @@
+{
+  "dealStatus": 1,
+  "task_id": "7b1b3b21-e67a-4998-9eca-bf31950b65bb",
+  "text_id": "fas",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "弗吉尼亚级",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "d72da867ec53bac5837be7da12793985",
+            "Name": "弗吉尼亚级",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "攻击型潜艇",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/fas"
+            }
+          }
+        ]
+      },
+      {
+        "name": "电动推进系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "46954bcf1a57bc7bb5d797ffe7e34fbb",
+            "Name": "电动推进系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/fas"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "弗吉尼亚级",
+        "predicate": "使用",
+        "object": "电动推进系统"
+      }
+    ]
+  }
+}

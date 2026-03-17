@@ -1,0 +1,89 @@
+{
+  "dealStatus": 1,
+  "task_id": "7c179b02-f554-474a-a234-65430fd08969",
+  "text_id": "lr-bsds",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "远程生物威慑检测系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "72d113bad6ecd9d118ff62ce884697c8",
+            "Name": "远程生物威慑检测系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "LRBSDS",
+              "作用距离": "30公里",
+              "最大探测距离": "50公里",
+              "探测对象": "气溶胶颗粒",
+              "探测颗粒直径": "大于1微米",
+              "信息": "提供气溶胶云的形状、大小、相对强度、位置数据（如距离、宽度、高度等）",
+              "特殊功能": "区分人工生成的气溶胶云与自然形成的气溶胶云",
+              "供电平台": "UH60直升机平台",
+              "安装时间": "30分钟内完成安装或拆卸",
+              "操作人员": "CP型系统需1名操作员，NDI型系统需2名操作员",
+              "技术": "激光雷达(LIDAR)",
+              "来源": "[相关文档链接:DOD 101SystemsLand Warfare等]( index2.html, index.html, siteindx.html, search.html, join.html)",
+              "维护者": "Robert Sherman",
+              "原始创建者": "John Pike",
+              "更新时间": "2000年3月9日,星期四,上午6:18",
+              "数据来源": "fas_20251202/lr-bsds"
+            }
+          }
+        ]
+      },
+      {
+        "name": "UH60黑鹰直升机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "68c44911fe2ba3f5d2812bde54459911",
+            "Name": "UH60黑鹰直升机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "UH60黑鹰直升机",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "非敌方",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/lr-bsds"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "远程生物威慑检测系统",
+        "predicate": "使用",
+        "object": "UH60黑鹰直升机"
+      },
+      {
+        "subject": "远程生物威慑检测系统",
+        "predicate": "使用",
+        "object": "激光雷达"
+      }
+    ]
+  }
+}

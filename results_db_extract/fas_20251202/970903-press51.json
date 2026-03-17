@@ -1,0 +1,95 @@
+{
+  "dealStatus": 1,
+  "task_id": "66447f5c-4435-4c6a-8048-8ef83ccdcc32",
+  "text_id": "970903-press51",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "USNS Kiska",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "beb6bf2a05e62ac7289cd67670b685d4",
+            "Name": "USNS Kiska",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "总长度": "564英尺",
+              "最大宽度": "81英尺",
+              "满载排水量": "20,126长吨",
+              "满载吃水深度": "26英尺6英寸",
+              "航速": "20节",
+              "续航里程": "在20节航速下可航行10,000海里",
+              "搭载平台": "两架UH46E Sea Knight直升机",
+              "数据来源": "fas_20251202/970903-press51"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Southwest Marine",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "c106637c65ec37eb162aacef3cf724fd",
+            "Name": "Southwest Marine",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "船舶维修与改造",
+            "KeyProducts": "弹药运输舰维修与升级服务",
+            "MajorCustomers": "美国海军军事海运司令部",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/970903-press51"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "美国海军军事海运司令部",
+        "predicate": "授予",
+        "object": "Southwest Marine"
+      },
+      {
+        "subject": "美国海军军事海运司令部",
+        "predicate": "管理",
+        "object": "USNS Kiska"
+      },
+      {
+        "subject": "USNS Kiska",
+        "predicate": "使用",
+        "object": "UH46E Sea Knight直升机"
+      }
+    ]
+  },
+  "error_msg": ""
+}

@@ -1,0 +1,94 @@
+{
+  "dealStatus": 1,
+  "task_id": "a16f93b1-7fae-4651-a32b-df82366007f7",
+  "text_id": "Seasat",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Seasat SAR",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "1f24d0641fabb8a30ae7b3d139ab4516",
+            "Name": "Seasat SAR",
+            "Model": "Seasat SAR",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "L波段",
+            "Range": "",
+            "Altitude": "2.1m",
+            "Diameter": "10.74m",
+            "Azimuth": "约22度",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "55W",
+            "AveragePower": "55W",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "星载合成孔径雷达的先驱，地球观察星载SAR的设计典范，使用线性调频脉冲波形(压缩比634:1)，天线由8个平面微带面板组成，辐射和接收HH极化，无记录设备，数据需下传",
+              "数据来源": "雷达手册/Seasat"
+            }
+          }
+        ]
+      },
+      {
+        "name": "地面站",
+        "type": "卫通站",
+        "attributes": [
+          {
+            "ID": "dc73dcca68a24bb6b0d1a73e3e20e9cd",
+            "Name": "地面站",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "status": "",
+            "antenna_count": "",
+            "antenna_diameter": "",
+            "antenna_manufacturer": "",
+            "uplink": "",
+            "downlink": "",
+            "datefiled": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "美国、加拿大和英国境内",
+              "描述": "配置了接收数据的设备，用于接收Seasat SAR数据",
+              "数据来源": "雷达手册/Seasat"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Seasat SAR",
+        "predicate": "位于",
+        "object": "卫星"
+      },
+      {
+        "subject": "Seasat SAR",
+        "predicate": "驻扎",
+        "object": "地面站"
+      }
+    ]
+  }
+}

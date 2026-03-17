@@ -1,0 +1,112 @@
+{
+  "dealStatus": 1,
+  "task_id": "562e874b-cb84-448d-9906-ce06156d8bbc",
+  "text_id": "karte036_ANAPQ7",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANAPQ7",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "65ff72acaabdcb6af61ef5fab190b55f",
+            "Name": "ANAPQ7",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "麻省理工学院辐射实验室(MIT Radiation Laboratory)",
+            "Comments": "首次投入实战是在1945年5月，与B-29超级堡垒轰炸机一起在太平洋战区使用",
+            "Country": "",
+            "Frequency": "9316 MHz(X波段)",
+            "Range": "数百万米(NM)",
+            "Altitude": "可达25,000英尺",
+            "Diameter": "",
+            "Azimuth": "以前方为中心的60度扇形区域",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "1945年5月",
+            "Status": "",
+            "image_url": "logosMITlogo.png",
+            "ExtendInfo": {
+              "英文名称": "ANAPQ7 Eagle",
+              "描述": "主要用于高空作战的雷达系统，采用线性阵列设计，由16个偶极子组成，安装在类似机翼的支架内，是首款采用机电扫描方式的机载相控阵雷达",
+              "数据来源": "radartutorial/karte036_ANAPQ7"
+            }
+          }
+        ]
+      },
+      {
+        "name": "B-29 超级堡垒轰炸机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "f76bdef522a27b5e291c7d33386178a5",
+            "Name": "B-29 超级堡垒轰炸机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "logosMITlogo.png",
+            "ExtendInfo": {
+              "搭载平台": "ANAPQ7 雷达系统",
+              "描述": "配备ANAPQ7雷达系统的轰炸机",
+              "数据来源": "radartutorial/karte036_ANAPQ7"
+            }
+          }
+        ]
+      },
+      {
+        "name": "麻省理工学院辐射实验室",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "ba2b7ac4305e902be24c0891cabadd72",
+            "Name": "麻省理工学院辐射实验室",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "雷达系统研发",
+            "KeyProducts": "ANAPQ7 雷达系统",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "麻省理工学院辐射实验室(MIT Radiation Laboratory)",
+              "数据来源": "radartutorial/karte036_ANAPQ7"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANAPQ7",
+        "predicate": "使用",
+        "object": "B-29 超级堡垒轰炸机"
+      },
+      {
+        "subject": "ANAPQ7",
+        "predicate": "制造",
+        "object": "麻省理工学院辐射实验室"
+      }
+    ]
+  }
+}

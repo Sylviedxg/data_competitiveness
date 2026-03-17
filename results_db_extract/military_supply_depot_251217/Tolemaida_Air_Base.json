@@ -1,0 +1,130 @@
+{
+  "dealStatus": 1,
+  "task_id": "d6381a2b-6c88-4b18-b1c8-8ed5255afe70",
+  "text_id": "Tolemaida_Air_Base",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "托莱马伊达军用机场",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "11ff3562f645e11afa78866bb9264793",
+            "Name": "托莱马伊达军用机场",
+            "acquire_time": "",
+            "icao": "",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "军用机场",
+            "apttype_name": "军用机场",
+            "country_code": "哥伦比亚",
+            "country_name": "哥伦比亚",
+            "state": "昆迪纳马卡省",
+            "city": "尼洛市",
+            "full_name": "尼洛市, 哥伦比亚",
+            "fltcat": "军用",
+            "fltcat_name": "军用",
+            "elevation": "1,617",
+            "taf_elevation_m": "493",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "哥伦比亚",
+            "position_country_name": "哥伦比亚",
+            "friend_foe": "",
+            "airport_use": "",
+            "runways_count": "2",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Tolemaida_Air_Base"
+            }
+          }
+        ]
+      },
+      {
+        "name": "洛克希德C-130运输机",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "efae68c01b0059d41ce4171116020764",
+            "Name": "洛克希德C-130运输机",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "洛克希德",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Tolemaida_Air_Base"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军第82空降师",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "0227ac791e5014e108c8ff3cac187d49",
+            "Name": "美国陆军第82空降师",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Tolemaida_Air_Base"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军南方司令部",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "ed6fc46add3ec4e6b79c5dbd0f4da6c5",
+            "Name": "美国陆军南方司令部",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Tolemaida_Air_Base"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "托莱马伊达军用机场",
+        "predicate": "位于",
+        "object": "尼洛市"
+      },
+      {
+        "subject": "托莱马伊达军用机场",
+        "predicate": "隶属",
+        "object": "哥伦比亚军队"
+      },
+      {
+        "subject": "洛克希德C-130运输机",
+        "predicate": "驻扎",
+        "object": "托莱马伊达军用机场"
+      },
+      {
+        "subject": "美国陆军第82空降师",
+        "predicate": "参与",
+        "object": "空降演习"
+      },
+      {
+        "subject": "美国陆军南方司令部",
+        "predicate": "参与",
+        "object": "空降演习"
+      }
+    ]
+  }
+}

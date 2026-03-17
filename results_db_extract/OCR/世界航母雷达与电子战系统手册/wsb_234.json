@@ -1,0 +1,114 @@
+{
+  "dealStatus": 1,
+  "task_id": "4f489f73-2a60-4081-b356-2386db1d975b",
+  "text_id": "未识别型号_234",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "龙舌兰雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "65495cfe11cd337942f875764300d08d",
+            "Name": "龙舌兰雷达",
+            "Model": "Agave Airborne Radar",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "空空：18~28km(对飞机)。空海：40~55km(对巡逻艇)",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "70kW",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "生产厂商": "汤姆森无线电公司(Thomson-CSF Inc.)",
+              "研制年代": "1978年开始服役",
+              "扫描范围": "±70°(方位)：±30°(仰角)",
+              "脉冲宽度": "0.2μs，1μs",
+              "天线型式": "倒置卡塞格伦",
+              "天线尺寸": "直径45cm",
+              "波束宽度": "6°，12°",
+              "发射管": "磁控管",
+              "显示器": "平视显示器，下视显示器，活动图像显示器",
+              "ECCM": "频率捷变、脉宽和波束宽度可变",
+              "体积": "0.6m(长)×0.47m(直径)",
+              "重量": "65kg",
+              "数据来源": "世界航母雷达与电子战系统手册/wsb_234"
+            }
+          }
+        ]
+      },
+      {
+        "name": "达索公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "1c6cac53b5e491cd659c1298462c9275",
+            "Name": "达索公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "雷达调制器、发射机和接收机的生产",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "世界航母雷达与电子战系统手册/wsb_234"
+            }
+          }
+        ]
+      },
+      {
+        "name": "汤姆森公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "30f65d9eb1df6b48dce4fd04a67cec32",
+            "Name": "汤姆森公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "天线和显示器的研制",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "世界航母雷达与电子战系统手册/wsb_234"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "龙舌兰雷达",
+        "predicate": "制造",
+        "object": "汤姆森无线电公司(Thomson-CSF Inc.)"
+      },
+      {
+        "subject": "龙舌兰雷达",
+        "predicate": "制造",
+        "object": "达索公司"
+      },
+      {
+        "subject": "龙舌兰雷达",
+        "predicate": "制造",
+        "object": "汤姆森公司"
+      }
+    ]
+  }
+}

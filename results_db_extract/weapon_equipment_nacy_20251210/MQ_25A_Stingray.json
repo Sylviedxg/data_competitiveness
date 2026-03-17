@@ -1,0 +1,193 @@
+{
+  "dealStatus": 1,
+  "task_id": "b562d39c-bb99-4dfb-a70e-76c63665ab81",
+  "text_id": "MQ_25A_Stingray",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "MQ25A Stingray",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "8a8b82e62f6c9b3c3f5e33f0a16768b4",
+            "Name": "MQ25A Stingray",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "主要功能": "空中加油",
+              "制造商": "波音公司",
+              "动力系统": "罗尔斯罗伊斯AE3700N发动机",
+              "长度": "51.0英尺",
+              "翼展(展开状态)": "75.0英尺",
+              "翼展(折叠状态)": "31.3英尺",
+              "高度(展开状态)": "9.8英尺",
+              "高度(折叠状态)": "15.7英尺",
+              "数据来源": "weapon_equipment_nacy_20251210/MQ_25A_Stingray"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波音公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "8b3a8f592328487524d36b36d647c4f8",
+            "Name": "波音公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "航空器设计制造",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "波音公司",
+              "数据来源": "weapon_equipment_nacy_20251210/MQ_25A_Stingray"
+            }
+          }
+        ]
+      },
+      {
+        "name": "PMA268",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a4cccf95c521d8d37b7f1505f25d78f1",
+            "Name": "PMA268",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "系统集成",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "PMA268",
+              "数据来源": "weapon_equipment_nacy_20251210/MQ_25A_Stingray"
+            }
+          }
+        ]
+      },
+      {
+        "name": "USS George H.W. Bush",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "729d3c8d045586ed6efb4f8dcbb8394c",
+            "Name": "USS George H.W. Bush",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "US",
+            "country_name": "美国",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "航母",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_equipment_nacy_20251210/MQ_25A_Stingray"
+            }
+          }
+        ]
+      },
+      {
+        "name": "帕图森特河海军航空站",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "bdb5182f0925604046abba5bd8d0c1ea",
+            "Name": "帕图森特河海军航空站",
+            "acquire_time": "",
+            "icao": "",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "",
+            "apttype_name": "",
+            "country_code": "US",
+            "country_name": "美国",
+            "state": "",
+            "city": "",
+            "full_name": "",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "",
+            "taf_elevation_m": "",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "US",
+            "position_country_name": "美国",
+            "friend_foe": "",
+            "airport_use": "",
+            "runways_count": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_equipment_nacy_20251210/MQ_25A_Stingray"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "MQ25A Stingray",
+        "predicate": "制造",
+        "object": "波音公司"
+      },
+      {
+        "subject": "PMA268",
+        "predicate": "制造",
+        "object": "MQ25A Stingray"
+      },
+      {
+        "subject": "MQ25A Stingray",
+        "predicate": "驻扎",
+        "object": "USS George H.W. Bush"
+      },
+      {
+        "subject": "MQ25A Stingray",
+        "predicate": "测试",
+        "object": "帕图森特河海军航空站"
+      },
+      {
+        "subject": "海军航空系统司令部无人航空与打击武器项目办公室",
+        "predicate": "位于",
+        "object": "帕图森特河海军航空站"
+      }
+    ]
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "dealStatus": 1,
+  "task_id": "c0557b57-bcd8-42f8-ae82-489823eca0ac",
+  "text_id": "m-162",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "RIM162 ESSM",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "33ae84c25f7b253fb6f397b7e5978b89",
+            "Name": "RIM162 ESSM",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "雷神公司",
+            "length": "3.66米(144英寸)",
+            "weight": "280千克(620磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "直径": "25.4厘米(10英寸)",
+              "最大速度": "马赫4",
+              "射程": "约50公里(27海里)",
+              "推进系统": "MK134 MOD 0型固体燃料火箭发动机",
+              "弹头": "MK139型破片弹头(重39千克/66磅)",
+              "更新日期": "2024年12月23日",
+              "数据来源": "designation-systems_20251217/m-162"
+            }
+          }
+        ]
+      },
+      {
+        "name": "雷神公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "69299b060dd5a4fae140bc5de86829a1",
+            "Name": "雷神公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "导弹研发与制造",
+            "KeyProducts": "RIM162 ESSM导弹",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-162"
+            }
+          }
+        ]
+      },
+      {
+        "name": "休斯公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a6bb832d42cc6ba0510408047e9a3faf",
+            "Name": "休斯公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "导弹研发",
+            "KeyProducts": "RIM7 Sea Sparrow导弹",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-162"
+            }
+          }
+        ]
+      },
+      {
+        "name": "RIM7 Sea Sparrow",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "7565e063938bf1ac0b4a3dee3ad16e0f",
+            "Name": "RIM7 Sea Sparrow",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "休斯公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-162"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "RIM162 ESSM",
+        "predicate": "制造",
+        "object": "雷神公司"
+      },
+      {
+        "subject": "雷神公司",
+        "predicate": "收购",
+        "object": "休斯公司"
+      },
+      {
+        "subject": "RIM162 ESSM",
+        "predicate": "升级",
+        "object": "RIM7 Sea Sparrow"
+      }
+    ]
+  }
+}

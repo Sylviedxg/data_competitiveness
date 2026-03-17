@@ -1,0 +1,161 @@
+{
+  "dealStatus": 1,
+  "task_id": "bc0303bb-d400-4aa4-8926-8fda81549010",
+  "text_id": "ARDM-5_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "USS Asheville (SSN758)",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "9f3f9e3bde7019e990db1e07f8daf74d",
+            "Name": "USS Asheville (SSN758)",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "美国",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属军种": "海军",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/ARDM-5_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Arco",
+        "type": "港口",
+        "attributes": [
+          {
+            "ID": "6a6dada2a5e0e1992cdc9ad8c096b4a2",
+            "Name": "Arco",
+            "e_name": "",
+            "c_name": "",
+            "alt_name": "",
+            "country_code": "US",
+            "country_name": "美国",
+            "continent_e_name": "",
+            "continent_c_name": "",
+            "locode": "",
+            "longitude": "",
+            "latitude": "",
+            "port_type": "",
+            "port_type_name": "浮动干船坞",
+            "port_type_c_name": "辅助浮动干船坞",
+            "related_anch_id": "",
+            "related_anch_name": "",
+            "related_anch_c_name": "",
+            "area_code_name": "",
+            "area_name": "",
+            "area_c_name": "",
+            "anchorages": "",
+            "ports": "",
+            "terminals_cnt": "",
+            "berths_cnt": "",
+            "position_country_code2": "",
+            "position_country_name": "美国",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "华盛顿州西雅图",
+              "建造商": "Todd Pacific Shipyards",
+              "建造时间": "1983年5月9日",
+              "下水时间": "1984年12月14日",
+              "投入使用时间": "1986年6月23日",
+              "排水量": "5,400吨",
+              "长度": "492英尺(150米)",
+              "宽度": "96英尺(29米)",
+              "高度": "61英尺(19米)",
+              "船员编制": "5名军官125名士兵",
+              "用途": "为太平洋舰队的第十一潜艇中队以及其它小型舰艇提供维修服务",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/ARDM-5_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Todd Pacific Shipyards",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "32c7c7454d5ae6d99f406213e43f0d52",
+            "Name": "Todd Pacific Shipyards",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "造船",
+            "KeyProducts": "ARDM5级浮动干船坞",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/ARDM-5_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Submarine Squadron Eleven",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "f75bd3f5151f41d37ef0f14141700228",
+            "Name": "Submarine Squadron Eleven",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/ARDM-5_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "USS Asheville (SSN758)",
+        "predicate": "位于",
+        "object": "Arco"
+      },
+      {
+        "subject": "Arco",
+        "predicate": "隶属",
+        "object": "美国海军"
+      },
+      {
+        "subject": "Arco",
+        "predicate": "制造",
+        "object": "Todd Pacific Shipyards"
+      },
+      {
+        "subject": "Arco",
+        "predicate": "驻扎",
+        "object": "Submarine Squadron Eleven"
+      }
+    ]
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "dealStatus": 1,
+  "task_id": "00a94480-0993-4820-9fe1-85914d1a602f",
+  "text_id": "ENVISAT-1",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ENVISAT-1",
+        "type": "卫星",
+        "attributes": [
+          {
+            "ID": "51d570f71890beb65b2893489a20aac7",
+            "Name": "ENVISAT-1",
+            "acquire_time": "",
+            "satellite_no": "",
+            "intl_code": "",
+            "e_name": "",
+            "satellite_altname": "",
+            "type_code": "",
+            "type_name": "",
+            "usage_code": "",
+            "usage_name": "",
+            "constellation": "",
+            "country_code": "",
+            "country_name": "",
+            "object_type_code": "",
+            "object_type_name": "",
+            "object_status_code": "",
+            "object_status_name": "",
+            "classification": "",
+            "owner_code": "",
+            "owner_name": "",
+            "dry_mass": "",
+            "total_mass": "",
+            "length": "",
+            "diamet": "",
+            "span": "",
+            "shape": "",
+            "rcs_size": "",
+            "launch_date": "",
+            "lauch_site_code": "",
+            "lauch_site_name": "",
+            "decay_date": "",
+            "period": "",
+            "inclination": "",
+            "apogee": "",
+            "perigee": "",
+            "sat_desc": "",
+            "vehicle": "",
+            "application": "",
+            "operator": "",
+            "contractors": "",
+            "equipment": "",
+            "configuration": "",
+            "propulsion": "",
+            "sat_power": "",
+            "lifetime": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载平台": "ESA 的 Envisat",
+              "数据来源": "雷达手册/ENVISAT-1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ASAR",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "e8b6b5337f187752c696d1ee14a96642",
+            "Name": "ASAR",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "天线尺寸": "10m × 1.3m",
+              "T/R 组件数量": "320",
+              "极化方式": "发射和接收都有 H 和 V 两种极化",
+              "极化选择": "HH、VV 或者 HV 极化",
+              "双极化模式": "交替极化，即在信号的发射之间或者接收之间切换极化状态，而脉冲重复频率没有增加",
+              "采样方式": "时分复用，采样速率低于奈奎斯特速率",
+              "相位差": "得不到每个像素点的复采样对之间的相位差",
+              "数据来源": "雷达手册/ENVISAT-1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "RADARSAT-1",
+        "type": "卫星",
+        "attributes": [
+          {
+            "ID": "43275758225dcb6345d762a9f266c390",
+            "Name": "RADARSAT-1",
+            "acquire_time": "",
+            "satellite_no": "",
+            "intl_code": "",
+            "e_name": "",
+            "satellite_altname": "",
+            "type_code": "",
+            "type_name": "",
+            "usage_code": "",
+            "usage_name": "",
+            "constellation": "",
+            "country_code": "",
+            "country_name": "",
+            "object_type_code": "",
+            "object_type_name": "",
+            "object_status_code": "",
+            "object_status_name": "",
+            "classification": "",
+            "owner_code": "",
+            "owner_name": "",
+            "dry_mass": "",
+            "total_mass": "",
+            "length": "",
+            "diamet": "",
+            "span": "",
+            "shape": "",
+            "rcs_size": "",
+            "launch_date": "",
+            "lauch_site_code": "",
+            "lauch_site_name": "",
+            "decay_date": "",
+            "period": "",
+            "inclination": "",
+            "apogee": "",
+            "perigee": "",
+            "sat_desc": "",
+            "vehicle": "",
+            "application": "",
+            "operator": "",
+            "contractors": "",
+            "equipment": "",
+            "configuration": "",
+            "propulsion": "",
+            "sat_power": "",
+            "lifetime": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "极化方式": "发射和接收都有 H 和 V 两种极化",
+              "数据来源": "雷达手册/ENVISAT-1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ESA",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "50b6f8705ddc6c7022cdc0cdf7d15c31",
+            "Name": "ESA",
+            "Country": "欧洲",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "雷达手册/ENVISAT-1"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ENVISAT-1",
+        "predicate": "使用",
+        "object": "ESA 的 Envisat"
+      },
+      {
+        "subject": "ASAR",
+        "predicate": "隶属",
+        "object": "ENVISAT-1"
+      }
+    ]
+  }
+}

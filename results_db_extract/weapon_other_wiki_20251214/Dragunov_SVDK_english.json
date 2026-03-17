@@ -1,0 +1,112 @@
+{
+  "dealStatus": 1,
+  "task_id": "a0ee64bd-47ae-416e-b021-3aa240f1315f",
+  "text_id": "Dragunov_SVDK_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "SVDK",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "d13f9d3353f8d28ff13f55a2c355e1d9",
+            "Name": "SVDK",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "俄罗斯",
+            "manufacturer": "伊热夫斯克机械制造厂",
+            "length": "1,250毫米",
+            "weight": "6.5公斤",
+            "image_url": "",
+            "ExtendInfo": {
+              "有效射程": "约1000米",
+              "弹药类型": "9.364毫米7N33弹药",
+              "供弹系统": "10发可拆卸盒式弹匣",
+              "枪管长度": "620毫米",
+              "枪管膛线": "六条右旋膛线(缠距365毫米)",
+              "瞄准系统": "3-10倍放大率的1P70Giperion光学瞄准镜及机械瞄具",
+              "其他特点": "配备可折叠枪托、橡胶制后坐力缓冲垫、塑料制护木、可折叠两脚架",
+              "数据来源": "weapon_other_wiki_20251214/Dragunov_SVDK_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "俄罗斯军队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "a83200dbaff939ebe3779586e1ef2feb",
+            "Name": "俄罗斯军队",
+            "ServiceBranch": "陆军",
+            "Country": "俄罗斯",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Dragunov_SVDK_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "TSNIITOCHMASH",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "90a5e654d6ee245b4d7f578c3cb0a1e9",
+            "Name": "TSNIITOCHMASH",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "武器设计",
+            "KeyProducts": "SVDK",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Dragunov_SVDK_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "伊热夫斯克机械制造厂",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "5c2f0324675d7fe3482148dae8b36e1b",
+            "Name": "伊热夫斯克机械制造厂",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "武器生产",
+            "KeyProducts": "SVDK",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Dragunov_SVDK_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "SVDK",
+        "predicate": "制造",
+        "object": "伊热夫斯克机械制造厂"
+      },
+      {
+        "subject": "SVDK",
+        "predicate": "使用",
+        "object": "俄罗斯军队"
+      },
+      {
+        "subject": "TSNIITOCHMASH",
+        "predicate": "设计",
+        "object": "SVDK"
+      }
+    ]
+  },
+  "error_msg": ""
+}

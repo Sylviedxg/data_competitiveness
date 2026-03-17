@@ -1,0 +1,137 @@
+{
+  "dealStatus": 1,
+  "task_id": "3bf21ae6-32b8-420c-93e4-a9e312754382",
+  "text_id": "Friedrichshafen_FF.35_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "FF.35",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "c9346adda901b216cef069e8368e3577",
+            "Name": "FF.35",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "水上飞机鱼雷轰炸机",
+              "制造商": "弗里德里希港飞机制造公司(Flugzeugbau Friedrichshafen)",
+              "主要使用者": "德国帝国海军(Kaiserliche Marine)",
+              "生产数量": "1架",
+              "首飞时间": "1916年",
+              "后续发展型号": "FF.41",
+              "机组人员": "3人",
+              "长度": "13.5米(44英尺3英寸)",
+              "翼展(上翼)": "23.74米(77英尺11英寸)",
+              "翼展(下翼)": "21.02米(69英尺0英寸)",
+              "高度": "4.5米(14英尺9英寸)",
+              "翼面积": "100平方米(1,100平方英尺)",
+              "空重": "2,292千克(5,053磅)",
+              "总重": "3,543千克(7,811磅)",
+              "动力装置": "2台梅赛德斯D.III水冷直列六缸发动机,每台输出功率120千瓦(160马力)",
+              "螺旋桨": "双叶片推进式螺旋桨",
+              "最大速度": "114公里/小时(71英里/小时,62节)",
+              "航程": "770公里(480英里,420海里)",
+              "武器装备": "1至2挺7.92毫米(0.312英寸)Parabellum MG14机枪,1枚726公斤(1,601磅)的炸弹",
+              "发动机型号": "梅赛德斯D.III水冷直列六缸发动机",
+              "螺旋桨数量": "2个",
+              "数据来源": "weapon_other_wiki_20251214/Friedrichshafen_FF.35_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "梅赛德斯D.III",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "17090958fa776bcf6f0af4a7be252e3f",
+            "Name": "梅赛德斯D.III",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "梅赛德斯",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功率": "120千瓦(160马力)",
+              "数据来源": "weapon_other_wiki_20251214/Friedrichshafen_FF.35_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国帝国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "56947db52538d353ae5705e7f9496a3b",
+            "Name": "德国帝国海军",
+            "ServiceBranch": "海军",
+            "Country": "德国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Friedrichshafen_FF.35_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "弗里德里希港飞机制造公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "93a47af2866d2d7c9805cfbfc2afa315",
+            "Name": "弗里德里希港飞机制造公司",
+            "Country": "德国",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "FF.35",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Friedrichshafen_FF.35_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "FF.35",
+        "predicate": "制造",
+        "object": "弗里德里希港飞机制造公司"
+      },
+      {
+        "subject": "FF.35",
+        "predicate": "使用",
+        "object": "德国帝国海军"
+      },
+      {
+        "subject": "梅赛德斯D.III",
+        "predicate": "使用",
+        "object": "FF.35"
+      }
+    ]
+  },
+  "error_msg": ""
+}

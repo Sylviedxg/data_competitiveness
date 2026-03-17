@@ -1,0 +1,123 @@
+{
+  "dealStatus": 1,
+  "task_id": "6f709de5-041a-4cf9-9c75-ac263c9591d7",
+  "text_id": "karte018_SD",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "SD雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "0e6c67bdfc7cf90397cb552d221e7099",
+            "Name": "SD雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "早期预警系统",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "VHF频段",
+            "Range": "20海里(约37公里)",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "100 kW",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "picimg11401801.jpg",
+            "ExtendInfo": {
+              "图标链接": "logosRCAlogo.png",
+              "频率": "113114 MHz(VHF频段)",
+              "脉冲重复频率(PRF)": "60 Hz",
+              "脉冲宽度": "8.5 s",
+              "探测距离": "20海里(约37公里)",
+              "精度": "450米",
+              "天线结构": "水平极化的偶极子结构",
+              "天线安装高度": "12米的伸缩式桅杆",
+              "定位精度": "10度",
+              "敌我识别": "与敌我识别(IFF, Identification Friend or Foe)系统相连",
+              "数据来源": "radartutorial/karte018_SD"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Ascope显示器",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "2466da86f6197590c0905d429c55436d",
+            "Name": "Ascope显示器",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "用于显示SD雷达及相关数据",
+              "数据来源": "radartutorial/karte018_SD"
+            }
+          }
+        ]
+      },
+      {
+        "name": "敌我识别(IFF, Identification Friend or Foe)系统",
+        "type": "敌我识别系统",
+        "attributes": [
+          {
+            "ID": "8d09d33d7277dc585dbffabd44461851",
+            "Name": "敌我识别(IFF, Identification Friend or Foe)系统",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Mode": "",
+            "Crypto": "",
+            "ReplyDelay": "",
+            "Sensitivity": "",
+            "PeakPower": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "与SD雷达系统相连",
+              "数据来源": "radartutorial/karte018_SD"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "SD雷达",
+        "predicate": "连接",
+        "object": "敌我识别(IFF, Identification Friend or Foe)系统"
+      },
+      {
+        "subject": "SD雷达",
+        "predicate": "使用",
+        "object": "Ascope显示器"
+      }
+    ]
+  }
+}

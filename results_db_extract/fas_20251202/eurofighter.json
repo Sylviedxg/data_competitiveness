@@ -1,0 +1,140 @@
+{
+  "dealStatus": 1,
+  "task_id": "28d56993-5b12-4bbf-9258-adb52a709100",
+  "text_id": "eurofighter",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "台风战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "1da8288d446eb6ff45c1b394e1e13a56",
+            "Name": "台风战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "台风战斗机",
+            "category_code": "",
+            "category_name": "战斗机",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "是",
+            "friend_foe": "友方",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "台风战斗机",
+              "英文名称": "Eurofighter Typhoon",
+              "所属国家": "英国",
+              "长度": "14.96米",
+              "宽度": "10.95米",
+              "高度": "5.28米",
+              "总载重吨": "21000千克",
+              "最大速度": "2125公里/小时",
+              "升到10,670米高度所需时间": "2.5分钟",
+              "跑道长度要求": "700米",
+              "起飞距离": "300米",
+              "最大起飞重量": "21000千克",
+              "内部燃油载量": "约4000千克",
+              "外部挂载载荷": "约6500千克",
+              "空重": "约9750千克",
+              "翼面积": "50平方米",
+              "前翼面积": "2.4平方米",
+              "动力系统": "2台EJ200涡轮风扇发动机",
+              "发动机推力": "每台发动机在加力燃烧室状态下可产生20,000磅力/平方英寸的推力;未使用加力燃烧室时为13,500磅力/平方英寸",
+              "武器配置": "内置1挺27毫米毛瑟机枪;共计13个外部武器挂载点;可挂载多种远程空对空导弹(BVRAAM)和短程空对空导弹(SRAAM);4枚远程空对空导弹安装在机身下方的半隐形挂载架上;还可携带激光制导炸弹及其他先进反装甲武器",
+              "作战能力": "对地攻击:传统对地攻击模式:601公里;复杂地形下的对地攻击模式:1389公里;防空能力:在持续3小时的防空任务中:185公里;在执行10分钟巡逻任务时:1389公里",
+              "其他特点": "在携带内部燃油及2枚AIM-120导弹的情况下,最大过载限制为9.3g",
+              "数据来源": "fas_20251202/eurofighter"
+            }
+          }
+        ]
+      },
+      {
+        "name": "EJ200涡轮风扇发动机",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "a9dfa8f4f5ce99df91dc3d013dd327a5",
+            "Name": "EJ200涡轮风扇发动机",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "英国",
+            "manufacturer": "罗尔斯罗伊斯公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "推力": "每台发动机在加力燃烧室状态下可产生20,000磅力/平方英寸的推力;未使用加力燃烧室时为13,500磅力/平方英寸",
+              "数据来源": "fas_20251202/eurofighter"
+            }
+          }
+        ]
+      },
+      {
+        "name": "罗尔斯罗伊斯公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e8176f13868b742a5fc56b7a2eb9af25",
+            "Name": "罗尔斯罗伊斯公司",
+            "Country": "英国",
+            "FoundedYear": "",
+            "BusinessScope": "航空发动机制造",
+            "KeyProducts": "EJ200涡轮风扇发动机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/eurofighter"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国航空航天公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "c09843f75ea88946fae878c72499da7e",
+            "Name": "英国航空航天公司",
+            "Country": "英国",
+            "FoundedYear": "",
+            "BusinessScope": "飞机组装",
+            "KeyProducts": "台风战斗机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/eurofighter"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "台风战斗机",
+        "predicate": "使用",
+        "object": "EJ200涡轮风扇发动机"
+      },
+      {
+        "subject": "EJ200涡轮风扇发动机",
+        "predicate": "制造",
+        "object": "罗尔斯罗伊斯公司"
+      },
+      {
+        "subject": "台风战斗机",
+        "predicate": "制造",
+        "object": "英国航空航天公司"
+      }
+    ]
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "dealStatus": 1,
+  "task_id": "34b96bc4-ebb3-44d6-9a5f-dbda7305b2ce",
+  "text_id": "ESR32B",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ESR32B",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "314ca3555ab76796a49a977b278cd6d3",
+            "Name": "ESR32B",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "Benha电子工业公司",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "L波段",
+            "Range": "250公里",
+            "Altitude": "最高可达12公里",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "2018年",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "英文名称": "ESR32B",
+              "中文名称": "ESR32B",
+              "技术改进点": "天线被集成在一个三轴拖车上，采用平面阵列天线技术，结合软件定义无线电技术进行波形生成，数字接收器和数字信号处理技术提升了信号处理能力",
+              "信号处理能力": "出色的多目标跟踪性能",
+              "抗干扰能力": "具备先进的电子对抗技术",
+              "安装便捷性": "易于安装和维护",
+              "系统可靠性": "具有较高的系统可用性",
+              "发射特性": "支持双频脉冲传输",
+              "硬件配置": "采用低噪声固态射频放大器",
+              "天线设计": "采用低旁瓣设计",
+              "数据来源": "radar_wikipedia_20251210/ESR32B"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Benha电子工业公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "72c980f940c44ca726fd0d4e302c35ff",
+            "Name": "Benha电子工业公司",
+            "Country": "埃及",
+            "FoundedYear": "",
+            "BusinessScope": "雷达系统开发",
+            "KeyProducts": "ESR32B雷达",
+            "MajorCustomers": "埃及空军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radar_wikipedia_20251210/ESR32B"
+            }
+          }
+        ]
+      },
+      {
+        "name": "埃及空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "17f4d139e070d811e0fd81d1e57e9e90",
+            "Name": "埃及空军",
+            "ServiceBranch": "空军",
+            "Country": "埃及",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radar_wikipedia_20251210/ESR32B"
+            }
+          }
+        ]
+      },
+      {
+        "name": "埃及",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "3da69fd4c88ca9e79c45cfadf0dd05aa",
+            "Name": "埃及",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "Benha电子工业公司",
+            "ExtendInfo": {
+              "数据来源": "radar_wikipedia_20251210/ESR32B"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ESR32B",
+        "predicate": "制造",
+        "object": "Benha电子工业公司"
+      },
+      {
+        "subject": "埃及空军",
+        "predicate": "使用",
+        "object": "ESR32B"
+      },
+      {
+        "subject": "Benha电子工业公司",
+        "predicate": "位于",
+        "object": "埃及"
+      }
+    ]
+  },
+  "error_msg": ""
+}

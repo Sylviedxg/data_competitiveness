@@ -1,0 +1,158 @@
+{
+  "dealStatus": 1,
+  "task_id": "8f3db150-3438-4f38-a581-8641042aae54",
+  "text_id": "bb55",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "USS North Carolina",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "8b03e79a240542d5cfff475849fb1f93",
+            "Name": "USS North Carolina",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "无线电中央控制室": "位于第一层平台",
+              "无线电2": "位于第三层甲板",
+              "无线电3": "位于第二层甲板",
+              "无线电4": "驾驶室通信系统",
+              "无线电5": "原为信号指挥系统,1944年后改为战斗信息中心CIC",
+              "无线电6789": "用途不明",
+              "战斗信息中心(CIC)": "bb55-cic.htm",
+              "天线系统": "bb55-ant.htm",
+              "天线及相关部件": "包含部分设计图纸",
+              "ECM编码机": "Electric Cipher Machine Mark II",
+              "ECM编码机别名": "SIGABA",
+              "ECM编码机使用时间": "1930年代至1959年",
+              "ECM编码机用途": "加密通信",
+              "ECM编码机操作人员": "指定的军官",
+              "ECM编码机维护人员": "经过专门培训的无线电操作员",
+              "ECM编码机停止服役时间": "1959年",
+              "ECM编码机图片链接": "http://www.battleshipnc.com/history/bb55/napics/images/RG181NCB_132.jpg",
+              "ECM编码机图片链接2": "!DSCF0059.JPG",
+              "ECM编码机图片链接3": "!DSCF0061.JPG",
+              "ECM编码机图片链接4": "!insul-076.JPG",
+              "ECM编码机图片链接5": "!cic-man-01.JPG",
+              "数据来源": "data_navy_radio_20251215/bb55"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Electric Cipher Machine Mark II",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "a174e58daa944bf87c4ee31b3dd15bc1",
+            "Name": "Electric Cipher Machine Mark II",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "http://www.battleshipnc.com/history/bb55/napics/images/RG181NCB_132.jpg",
+            "ExtendInfo": {
+              "名称": "Electric Cipher Machine Mark II",
+              "别名": "SIGABA",
+              "使用时间": "1930年代至1959年",
+              "用途": "加密通信",
+              "操作人员": "指定的军官",
+              "维护人员": "经过专门培训的无线电操作员",
+              "停止服役时间": "1959年",
+              "图片链接2": "!DSCF0059.JPG",
+              "图片链接3": "!DSCF0061.JPG",
+              "图片链接4": "!insul-076.JPG",
+              "图片链接5": "!cic-man-01.JPG",
+              "数据来源": "data_navy_radio_20251215/bb55"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Azalea Coast业余无线电俱乐部",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "f7bcd53055cc1a48c08557738159c42d",
+            "Name": "Azalea Coast业余无线电俱乐部",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "提供无线电系统修复工作与相关照片",
+            "KeyProducts": "",
+            "MajorCustomers": "USS North Carolina纪念博物馆",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "data_navy_radio_20251215/bb55"
+            }
+          }
+        ]
+      },
+      {
+        "name": "USS North Carolina纪念博物馆",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "8778e36d12fa1441f1360f59aafc5d51",
+            "Name": "USS North Carolina纪念博物馆",
+            "Location": "",
+            "Description": "提供USS North Carolina无线电系统相关信息及照片",
+            "FacilityType": "博物馆",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "data_navy_radio_20251215/bb55"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "USS North Carolina",
+        "predicate": "使用",
+        "object": "Electric Cipher Machine Mark II"
+      },
+      {
+        "subject": "Azalea Coast业余无线电俱乐部",
+        "predicate": "提供",
+        "object": "USS North Carolina无线电系统修复工作与相关照片"
+      },
+      {
+        "subject": "USS North Carolina纪念博物馆",
+        "predicate": "提供",
+        "object": "USS North Carolina无线电系统详细信息"
+      }
+    ]
+  },
+  "error_msg": ""
+}

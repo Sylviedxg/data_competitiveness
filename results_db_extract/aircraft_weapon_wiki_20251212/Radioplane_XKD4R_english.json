@@ -1,0 +1,160 @@
+{
+  "dealStatus": 1,
+  "task_id": "be10e863-0561-43f2-91bd-e5618ad59f0f",
+  "text_id": "Radioplane_XKD4R_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "XKD4R",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "ec2503d143c1e8cb81e88a2a4c89b589",
+            "Name": "XKD4R",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "2.90米",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "靶机",
+              "国籍": "美国",
+              "主要使用者": "美国海军",
+              "首次飞行": "1958年1月",
+              "研制单位": "诺斯罗普公司(Radioplane Division)",
+              "代号": "RP70",
+              "推进系统": "单台Aerojet 530NS35固体燃料火箭发动机",
+              "推力": "37磅力(0.16千牛)",
+              "燃烧时间": "530秒",
+              "机体材料": "模制塑料",
+              "控制系统": "机身前方设有三片控制鳍(其中一片位于机身顶部,另外两片分别位于两侧),尾部装有固定式水平控制翼",
+              "自动控制系统": "发射后由自动驾驶仪控制飞行轨迹;飞行约9分钟后会展开降落伞以实现回收",
+              "测试情况": "1958年1月首次试飞后,该靶机接受了美国海军的广泛测试,通常由麦道F3H Demon战斗机进行投放",
+              "后续发展": "其技术被应用于改进型RP76,后者于1959年问世,并同时供应给美国空军和海军,最终定名为AQM38",
+              "翼展": "1.5米",
+              "总重量": "138千克",
+              "动力装置": "Aerojet 530NS35固体燃料火箭发动机",
+              "推力(动力装置)": "37磅力(0.16千牛)",
+              "最大速度": "0.95马赫",
+              "续航时间": "9分钟",
+              "升限": "18,000米",
+              "数据来源": "aircraft_weapon_wiki_20251212/Radioplane_XKD4R_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AQM38",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "6864e310ef190866ee73ca5902f67cba",
+            "Name": "AQM38",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "前身型号": "RP76",
+              "研制时间": "1959年",
+              "使用单位": "美国空军和海军",
+              "数据来源": "aircraft_weapon_wiki_20251212/Radioplane_XKD4R_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "诺斯罗普公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "41c864cd0e6dff899cd81228a12101c5",
+            "Name": "诺斯罗普公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "研制靶机",
+            "KeyProducts": "RP70",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Radioplane_XKD4R_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "麦道F3H Demon",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "45f78213011b8eef8120a75b870a25a6",
+            "Name": "麦道F3H Demon",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "用途": "投放靶机",
+              "主要使用者": "美国海军",
+              "数据来源": "aircraft_weapon_wiki_20251212/Radioplane_XKD4R_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "XKD4R",
+        "predicate": "制造",
+        "object": "诺斯罗普公司"
+      },
+      {
+        "subject": "XKD4R",
+        "predicate": "使用",
+        "object": "美国海军"
+      },
+      {
+        "subject": "XKD4R",
+        "predicate": "被投放",
+        "object": "麦道F3H Demon"
+      },
+      {
+        "subject": "AQM38",
+        "predicate": "继承技术",
+        "object": "XKD4R"
+      },
+      {
+        "subject": "AQM38",
+        "predicate": "使用",
+        "object": "美国空军"
+      },
+      {
+        "subject": "AQM38",
+        "predicate": "使用",
+        "object": "美国海军"
+      }
+    ]
+  }
+}

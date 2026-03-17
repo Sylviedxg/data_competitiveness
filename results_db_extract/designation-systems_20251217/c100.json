@@ -1,0 +1,105 @@
+{
+  "dealStatus": 1,
+  "task_id": "ab5f8294-4a87-42d8-8566-8bc08137b93b",
+  "text_id": "c100",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "PDW C100",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "19f837aa6d61d3dc6dae981402508b53",
+            "Name": "PDW C100",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "9.7公斤(21.4磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "尺寸": "伸展状态:长1.63米 宽1.65米 高28厘米; 折叠状态:长61厘米 宽38厘米 高20厘米",
+              "速度": "65公里/小时(40英里/小时)",
+              "最大飞行高度": "3660米(12000英尺)",
+              "航程": "10公里(6.2英里)",
+              "续航时间": "约5075分钟(具体取决于所搭载的载荷)",
+              "动力系统": "电动机",
+              "搭载载荷": "最大重达4.5公斤(10磅)",
+              "应用场景": "军事领域的情报收集(ISR)监视与侦察任务;货物运输;小型武器的投掷",
+              "技术特点": "可折叠的四旋翼结构;AI增强型飞行控制系统;GPS导航;自主避障功能;噪音水平低于其他同类尺寸和性能的无人机",
+              "更新日期": "2024年9月14日",
+              "数据来源": "designation-systems_20251217/c100"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Anduril公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "8e0aa77f85c467fdbe9e664d60532aaa",
+            "Name": "Anduril公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "GhostX无人机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/c100"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "7dc299cc1e59448a10aee41cd7dc07d1",
+            "Name": "美国陆军",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/c100"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "PDW C100",
+        "predicate": "被选为",
+        "object": "美国陆军"
+      },
+      {
+        "subject": "Anduril公司",
+        "predicate": "被选为",
+        "object": "美国陆军"
+      },
+      {
+        "subject": "PDW C100",
+        "predicate": "使用",
+        "object": "EOIR(光电红外)摄像系统"
+      },
+      {
+        "subject": "PDW C100",
+        "predicate": "使用",
+        "object": "货物运输"
+      },
+      {
+        "subject": "PDW C100",
+        "predicate": "使用",
+        "object": "小型武器的投掷"
+      }
+    ]
+  }
+}

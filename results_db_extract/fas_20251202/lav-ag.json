@@ -1,0 +1,75 @@
+{
+  "dealStatus": 1,
+  "task_id": "ef5f99b1-53b3-43fe-b06e-382c5b7d433c",
+  "text_id": "lav-ag",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "轻型装甲车突击炮(LAVAG)",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "76c802fa150806ebda4fa76fc1bd55d0",
+            "Name": "轻型装甲车突击炮(LAVAG)",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "外国",
+            "manufacturer": "外国公司",
+            "length": "275英寸",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "高度": "110英寸",
+              "宽度": "102英寸",
+              "战斗重量": "32,000磅",
+              "乘员编制": "3人(驾驶员炮手指挥官)",
+              "主武器": "MK89型90毫米火炮",
+              "自卫武器": "M240型7.62毫米同轴机枪",
+              "辅助武器": "M250型机枪",
+              "烟雾弹发射器": "2个(型号为M257)",
+              "备弹情况": "90毫米炮弹:20发, M240机枪子弹:200发, .50口径子弹:100发, L8A1型烟雾弹:8枚",
+              "储存弹药数量": "90毫米炮弹:20发, M240机枪子弹:400发, .50口径子弹:500发, L8A1型烟雾弹:8枚",
+              "数据来源": "fas_20251202/lav-ag"
+            }
+          }
+        ]
+      },
+      {
+        "name": "中国兵器工业集团(CCAC)",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "be5c8a292807bfd9bb6a636d4c529811",
+            "Name": "中国兵器工业集团(CCAC)",
+            "Country": "中国",
+            "FoundedYear": "",
+            "BusinessScope": "武器装备审查与研发",
+            "KeyProducts": "90毫米炮弹性能审查",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/lav-ag"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "轻型装甲车突击炮(LAVAG)",
+        "predicate": "制造",
+        "object": "外国公司"
+      },
+      {
+        "subject": "中国兵器工业集团(CCAC)",
+        "predicate": "审查",
+        "object": "轻型装甲车突击炮(LAVAG)"
+      }
+    ]
+  },
+  "error_msg": ""
+}

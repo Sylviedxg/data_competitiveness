@@ -1,0 +1,150 @@
+{
+  "dealStatus": 1,
+  "task_id": "ecb96500-050b-4650-a776-8866a61b6d4d",
+  "text_id": "Grumman_XTB2F_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "TB2F",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "4fbf9c0900e8969ab845e62f6e4c9c6b",
+            "Name": "TB2F",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "鱼雷轰炸机",
+              "制造商": "格鲁曼(Grumman)",
+              "开发状态": "项目在模型阶段就被取消",
+              "长度": "15.85米(52英尺0英寸)",
+              "翼展": "22.56米(74英尺0英寸)(折叠后翼展:10.97米)",
+              "高度": "5.18米(17英尺0英寸)",
+              "最大起飞重量": "19,929公斤(43,937磅)",
+              "燃油容量": "内置燃油1,960加仑",
+              "动力系统": "2台Pratt Whitney R2800径向发动机(每台输出功率2,100马力/1,600千瓦)",
+              "最大飞行速度": "312英里/小时(502公里/小时)",
+              "失速速度": "71.1英里/小时(114.4公里/小时)",
+              "航程": "2,707英里(4,356公里)",
+              "实用升限": "9,600米(31,600英尺)",
+              "武器配置": "前部:1门75毫米火炮及6挺0.50英寸机枪; 机背及尾部炮塔:各装2挺0.50英寸机枪",
+              "载弹量": "可携带1枚Mark 13鱼雷或最多3,500磅(1,600公斤)炸弹/水雷",
+              "机组人员": "3人",
+              "数据来源": "aircraft_weapon_wiki_20251212/Grumman_XTB2F_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "TBF复仇者",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "11c6c25013a2ac0c6d698567ce1cd099",
+            "Name": "TBF复仇者",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "鱼雷轰炸机",
+              "制造商": "格鲁曼(Grumman)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Grumman_XTB2F_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "中途岛级航空母舰",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "6ed17a5039d32c65474eaa8f6c646579",
+            "Name": "中途岛级航空母舰",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "建造时间": "第二次世界大战期间(1944年)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Grumman_XTB2F_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "TB2F",
+        "predicate": "后续机型",
+        "object": "TBF复仇者"
+      },
+      {
+        "subject": "格鲁曼公司",
+        "predicate": "制造",
+        "object": "TB2F"
+      },
+      {
+        "subject": "格鲁曼公司",
+        "predicate": "制造",
+        "object": "TBF复仇者"
+      },
+      {
+        "subject": "TB2F",
+        "predicate": "驻扎",
+        "object": "中途岛级航空母舰"
+      }
+    ]
+  }
+}

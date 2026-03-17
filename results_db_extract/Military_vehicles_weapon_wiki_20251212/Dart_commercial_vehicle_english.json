@@ -1,0 +1,77 @@
+{
+  "dealStatus": 1,
+  "task_id": "944a50ba-118b-4c76-a20f-80ef1f7a4f75",
+  "text_id": "Dart_commercial_vehicle_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Dart制造公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "149fae25ec8b62fde45da7b61a22fb6a",
+            "Name": "Dart制造公司",
+            "Country": "美国",
+            "FoundedYear": "1903年",
+            "BusinessScope": "汽车工业",
+            "KeyProducts": "商用卡车、货车",
+            "MajorCustomers": "Camp Beauregard军事基地",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Dart_commercial_vehicle_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Camp Beauregard军事基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "29ddf5e20846d6de0e6cfdf8447e68f5",
+            "Name": "Camp Beauregard军事基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "Dart Type CC4型卡车专为该基地设计",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Dart_commercial_vehicle_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Dart制造公司",
+        "predicate": "制造",
+        "object": "Dart Type CC4型卡车"
+      },
+      {
+        "subject": "Dart Type CC4型卡车",
+        "predicate": "驻扎",
+        "object": "Camp Beauregard军事基地"
+      }
+    ]
+  }
+}

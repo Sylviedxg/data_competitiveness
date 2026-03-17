@@ -1,0 +1,128 @@
+{
+  "dealStatus": 1,
+  "task_id": "3ea4d673-6a27-4b27-baff-515777452394",
+  "text_id": "Caproni_Ca.335_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Ca.335 Maestrale",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "38da3b27fff6c387e3f9a2209d86a5d8",
+            "Name": "Ca.335 Maestrale",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "战斗轰炸机/侦察机",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "S.47",
+              "国籍": "意大利比利时",
+              "制造商": "卡普罗尼(Caproni)SABCA",
+              "设计师": "切萨雷帕拉维奇诺(Cesare Pallavicino)",
+              "生产数量": "1架",
+              "首飞时间": "1939年2月16日",
+              "衍生型号": "卡普罗尼Ca.355",
+              "机身结构": "单翼飞机,采用混合材料制造(金属机身木质/织物机翼)",
+              "动力系统": "配备一台HispanoSuiza 12Ycrs V12发动机",
+              "起落架": "液压驱动的可收放尾轮;主起落架可向后收入机翼内",
+              "武器配置": "飞行员与观察员拥有独立驾驶舱;观察员配备机枪,飞行员可使用HispanoSuiza HS.404机炮及机翼上的机枪进行射击",
+              "载弹量": "机舱内可携带2枚50公斤炸弹,机翼下可挂载10枚同型炸弹",
+              "长度": "10.60米",
+              "翼展": "13.20米",
+              "高度": "3.20米",
+              "翼面积": "23.80平方米",
+              "空重": "2,250公斤",
+              "总重": "3,240公斤(侦察任务时)",
+              "最大起飞重量": "3,350公斤",
+              "最大飞行速度": "在海拔 4,200 米(13,780 英尺)处可达 501 公里/小时(311 英里/小时,270 海里/小时)",
+              "航程": "在海拔 4,000 米(13,120 英尺)执行侦察任务时,航程为 1,576 公里(979 英里,851 海里)",
+              "续航时间": "4 小时 30 秒",
+              "升限": "9,500 米(31,170 英尺)",
+              "爬升性能": "2,000 米(6,650 英尺)需 3 分 30 秒;6,000 米(19,685 英尺)需 15 分 20 秒",
+              "火炮": "1 枚 20 毫米 HispanoSuiza HS.404 火炮(通过螺旋桨轴进行射击);2 枚 7.62 毫米 FN Browning 机枪(安装在机翼上);1 枚 FN Browning 机枪(安装在后座舱)",
+              "炸弹载荷": "机翼和机身下可挂载 200 公斤(440 磅)炸弹",
+              "备注": "上述数据基于该飞机的官方技术规格。具体性能可能因实际使用条件或型号改进而有所差异",
+              "数据来源": "aircraft_weapon_wiki_20251212/Caproni_Ca.335_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SABCA",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "94f41e1e62564c1799b9cbb56fd53085",
+            "Name": "SABCA",
+            "Country": "比利时",
+            "FoundedYear": "",
+            "BusinessScope": "航空制造",
+            "KeyProducts": "S.47",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Caproni_Ca.335_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "卡普罗尼",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "fd26a7d9adaa9ae48406a23279e9df12",
+            "Name": "卡普罗尼",
+            "Country": "意大利",
+            "FoundedYear": "",
+            "BusinessScope": "航空制造",
+            "KeyProducts": "Ca.335 Maestrale",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Caproni_Ca.335_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Ca.335 Maestrale",
+        "predicate": "制造",
+        "object": "卡普罗尼"
+      },
+      {
+        "subject": "Ca.335 Maestrale",
+        "predicate": "制造",
+        "object": "SABCA"
+      },
+      {
+        "subject": "SABCA",
+        "predicate": "制造",
+        "object": "S.47"
+      },
+      {
+        "subject": "卡普罗尼",
+        "predicate": "制造",
+        "object": "Ca.335 Maestrale"
+      }
+    ]
+  }
+}

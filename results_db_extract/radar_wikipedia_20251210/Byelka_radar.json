@@ -1,0 +1,153 @@
+{
+  "dealStatus": 1,
+  "task_id": "b3d96ff0-8d8a-4a52-82e9-24de517089b4",
+  "text_id": "Byelka_radar",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "N036 Belka",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "e18027a9e783d576d36d6e5a5e1e03ce",
+            "Name": "N036 Belka",
+            "Model": "N036 Belka",
+            "Alias": "",
+            "Category": "主动电子扫描阵列雷达",
+            "Role": "",
+            "Manufacturer": "Tikhomirov科学仪器设计研究所(NIIP)",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "X波段和L波段",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "苏霍伊Su-57战斗机",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "应用状态": "已投入实际使用(自2020年起)",
+              "主要用户": "俄罗斯空军",
+              "敌我识别": "L波段雷达兼具敌我识别功能",
+              "系统组成": "一个安装在机头部的X波段AESA雷达(N036101),配备1,514个收发模块;两个安装在机身侧面的小型X波段AESA雷达(N036B101),每个雷达配备404个收发模块(总计808个收发模块);两个安装在机翼前缘的L波段AESA雷达(N036L101)",
+              "目标跟踪能力": "可同时跟踪60个空中目标,并对其中16个目标实施攻击",
+              "地面目标打击能力": "可同时对最多4个地面目标进行打击",
+              "信号处理能力": "通过计算机处理X波段和L波段的雷达信号,显著提升信息处理效率",
+              "配套设备": "L402电子对抗系统(Electronic Countermeasure System)",
+              "测试情况": "2012年,N036雷达在第三架(T503)和第五架(T505)Su-57原型机上进行了地面测试。Tikhomirov科学仪器设计研究所已向俄罗斯空军交付了六套N036雷达系统",
+              "展示记录": "N036L101 L波段雷达单元以及N036B101B AESA雷达曾在2013年的MAKS航展上展出",
+              "数据来源": "radar_wikipedia_20251210/Byelka_radar"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Tikhomirov科学仪器设计研究所",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "4ce452e210ffff109f0edf69061c4d0e",
+            "Name": "Tikhomirov科学仪器设计研究所",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "雷达系统设计与开发",
+            "KeyProducts": "N036 Belka雷达系统",
+            "MajorCustomers": "俄罗斯空军",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Tikhomirov科学仪器设计研究所",
+              "数据来源": "radar_wikipedia_20251210/Byelka_radar"
+            }
+          }
+        ]
+      },
+      {
+        "name": "苏霍伊Su-57战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "82a84c6873e038fde78d7439c14f6d09",
+            "Name": "苏霍伊Su-57战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "苏霍伊Su-57战斗机",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "俄罗斯",
+              "搭载设备": "N036 Belka雷达系统",
+              "数据来源": "radar_wikipedia_20251210/Byelka_radar"
+            }
+          }
+        ]
+      },
+      {
+        "name": "L402电子对抗系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "3533e129e0f303c061ea6b6796292c83",
+            "Name": "L402电子对抗系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "KNIRTI研究所",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "配套设备": "N036雷达系统",
+              "数据来源": "radar_wikipedia_20251210/Byelka_radar"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "N036 Belka",
+        "predicate": "使用",
+        "object": "苏霍伊Su-57战斗机"
+      },
+      {
+        "subject": "Tikhomirov科学仪器设计研究所",
+        "predicate": "制造",
+        "object": "N036 Belka"
+      },
+      {
+        "subject": "L402电子对抗系统",
+        "predicate": "配套",
+        "object": "N036 Belka"
+      },
+      {
+        "subject": "N036 Belka",
+        "predicate": "隶属",
+        "object": "多功能无线电电子系统(Sh121, MIRES)"
+      }
+    ]
+  },
+  "error_msg": ""
+}

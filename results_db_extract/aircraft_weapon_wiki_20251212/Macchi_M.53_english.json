@@ -1,0 +1,157 @@
+{
+  "dealStatus": 1,
+  "task_id": "3a5b1a46-53ce-47d9-b7a0-8210eed02839",
+  "text_id": "Macchi_M.53_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Macchi M.53",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "50233956db9ccff3004bfc50c3890bdb",
+            "Name": "Macchi M.53",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "侦察浮筒飞机",
+              "国籍": "意大利",
+              "制造商": "Aermacchi",
+              "主要使用者": "意大利皇家海军(Regia Marina)",
+              "设计背景": "由 Aermacchi 公司在 20 世纪 20 年代末为意大利皇家海军设计的侦察飞机。该飞机的设计初衷是为了满足海军对小型侦察机的需求这种飞机需要能够从潜艇Ettore Fieramosca上起飞或降落。为了确保飞行安全,飞机被设计成可拆卸的结构,以便能够被存放在潜艇内部的水密舱室中。同时,飞机还需具备快速组装和拆卸的能力。",
+              "机身结构": "单翼浮筒飞机,机身下方装有双浮筒。",
+              "动力系统": "配备一台 ADC Cirrus II 气冷活塞发动机,输出功率为 60 千瓦(80 马力),驱动双叶螺旋桨。",
+              "飞行性能": "最高时速 144 公里(89.5 英里)",
+              "机组人员": "1 名",
+              "长度": "5.675 米(18 英尺 7 英寸)",
+              "翼展": "10.76 米(35 英尺 4 英寸)",
+              "高度": "2.75 米(9 英尺 0 英寸)",
+              "翼面积": "16 平方米",
+              "空重": "484 千克(1,067 磅)",
+              "总重": "684 千克(1,508 磅)",
+              "功率重量比": "0.0875 千瓦/千克",
+              "操作单位": "意大利王国(Kingdom of Italy)的意大利皇家海军(Regia Marina)",
+              "参考资料": "Janes All the Worlds Aircraft 1928",
+              "数据来源": "aircraft_weapon_wiki_20251212/Macchi_M.53_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Ettore Fieramosca",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "9d727c1a4d846a5d8a5da636c2019f51",
+            "Name": "Ettore Fieramosca",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "意大利",
+              "服役时间": "1930 年",
+              "搭载机库": "专用机库",
+              "机库拆除时间": "1930 年",
+              "数据来源": "aircraft_weapon_wiki_20251212/Macchi_M.53_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "意大利皇家海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "047bc6a33c26dbc5aee44e00bfe02e4a",
+            "Name": "意大利皇家海军",
+            "ServiceBranch": "海军",
+            "Country": "意大利",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Macchi_M.53_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "意大利王国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "ea437e8df0d1edeff35859db31dc8e46",
+            "Name": "意大利王国",
+            "Code": "意大利",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Macchi_M.53_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Macchi M.53",
+        "predicate": "设计用于",
+        "object": "Ettore Fieramosca"
+      },
+      {
+        "subject": "Macchi M.53",
+        "predicate": "使用",
+        "object": "意大利皇家海军"
+      },
+      {
+        "subject": "Ettore Fieramosca",
+        "predicate": "隶属",
+        "object": "意大利王国"
+      },
+      {
+        "subject": "意大利皇家海军",
+        "predicate": "隶属",
+        "object": "意大利王国"
+      }
+    ]
+  }
+}

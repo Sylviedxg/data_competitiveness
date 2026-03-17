@@ -1,0 +1,152 @@
+{
+  "dealStatus": 1,
+  "task_id": "236a014e-77eb-432c-af47-9af764fb93e0",
+  "text_id": "Beane_Air_Force_Base",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "比恩空军基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "4fa18197e48768f5682b263e6750c21a",
+            "Name": "比恩空军基地",
+            "acquire_time": "2017 年 9 月 25 日",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "圣卢西亚",
+            "country_name": "圣卢西亚",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "保卫巴拿马运河的安全,军事运输,气象观测",
+            "army_type": "美国陆军航空队",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "位于圣卢西亚的维尤福尔(Vieux Fort)附近,地处加勒比海地区",
+              "建造年份": "1941年",
+              "服务状态": "已拆除",
+              "服务状态名称": "改建为希瓦诺拉国际机场",
+              "描述": "基地内仍保留着一条废弃的跑道(位于东西向主跑道的东北侧),但已处于严重损坏状态",
+              "数据来源": "military_supply_depot_251217/Beane_Air_Force_Base"
+            }
+          }
+        ]
+      },
+      {
+        "name": "希瓦诺拉国际机场",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "dec732dac1adc9f3ad76a4438fccc8fc",
+            "Name": "希瓦诺拉国际机场",
+            "acquire_time": "2017 年 9 月 25 日",
+            "icao": "",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "",
+            "apttype_name": "国际机场",
+            "country_code": "圣卢西亚",
+            "country_name": "圣卢西亚",
+            "state": "",
+            "city": "维尤福尔",
+            "full_name": "圣卢西亚维尤福尔",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "",
+            "taf_elevation_m": "",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "圣卢西亚",
+            "position_country_name": "圣卢西亚",
+            "friend_foe": "",
+            "airport_use": "运营中",
+            "runways_count": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Beane_Air_Force_Base"
+            }
+          }
+        ]
+      },
+      {
+        "name": "圣裘德医院",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "4cfb457209650317120d72c60a52de17",
+            "Name": "圣裘德医院",
+            "Location": "位于比恩空军基地的废弃医疗设施中",
+            "Description": "为当地居民提供了医疗服务,直至2009年被大火烧毁",
+            "FacilityType": "医院",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Beane_Air_Force_Base"
+            }
+          }
+        ]
+      },
+      {
+        "name": "玛丽艾玛希尔格",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "cc5dec62085ea27e87b57cc99340563c",
+            "Name": "玛丽艾玛希尔格",
+            "FullName": "玛丽艾玛希尔格",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "堪萨斯州",
+            "BirthPlace": "",
+            "CurrentPosition": "修女",
+            "Organization": "圣裘德医院",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "创立了圣裘德医院",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Beane_Air_Force_Base"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "比恩空军基地",
+        "predicate": "位于",
+        "object": "圣卢西亚"
+      },
+      {
+        "subject": "比恩空军基地",
+        "predicate": "改建为",
+        "object": "希瓦诺拉国际机场"
+      },
+      {
+        "subject": "玛丽艾玛希尔格",
+        "predicate": "创立",
+        "object": "圣裘德医院"
+      },
+      {
+        "subject": "圣裘德医院",
+        "predicate": "位于",
+        "object": "比恩空军基地"
+      }
+    ]
+  }
+}

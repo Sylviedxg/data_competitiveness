@@ -1,0 +1,125 @@
+{
+  "dealStatus": 1,
+  "task_id": "593322ec-5d51-48e6-8cab-9f8d824c113a",
+  "text_id": "karte063_ZW07",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ZW07",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "4e5090b1ba59f550cb2ecc0db8ecacd1",
+            "Name": "ZW07",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "Hollandse Signaalapparaten BV(SIGNAAL)",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "X 波段",
+            "Range": "22 公里(km)",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "60 千瓦(kW)",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "logossignaal.png",
+            "ExtendInfo": {
+              "频率": "93,259,475 MHz(属于 X 波段)",
+              "脉冲重复频率(PRF)": "4 kHz 或 2 kHz",
+              "脉冲宽度": "0.06 秒或 0.6 秒",
+              "探测范围": "22 公里(km)",
+              "描述": "ZW07(源自荷兰的海上预警系统Zee Waarschuwing)是一款工作在 X 波段的雷达,主要用于对荷兰Walrus级攻击潜艇进行水面搜索及有限的空中威胁预警。该雷达基于 ZW06 系列设计,采用了固态电子技术;其峰值功率较低,但脉冲长度较长。",
+              "数据来源": "radartutorial/karte063_ZW07"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Hollandse Signaalapparaten BV(SIGNAAL)",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "36c677c53b4a9f3b728d2d3fcc188c25",
+            "Name": "Hollandse Signaalapparaten BV(SIGNAAL)",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Hollandse Signaalapparaten BV(SIGNAAL)",
+              "描述": "ZW07 雷达的制造商",
+              "数据来源": "radartutorial/karte063_ZW07"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Walrus级攻击潜艇",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "c63b2f1b7c8172b28488a269b2e97d64",
+            "Name": "Walrus级攻击潜艇",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "ZW07 雷达主要用于对荷兰 Walrus 级攻击潜艇进行水面搜索及有限的空中威胁预警",
+              "数据来源": "radartutorial/karte063_ZW07"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ZW07",
+        "predicate": "制造",
+        "object": "Hollandse Signaalapparaten BV(SIGNAAL)"
+      },
+      {
+        "subject": "ZW07",
+        "predicate": "驻扎",
+        "object": "Walrus级攻击潜艇"
+      }
+    ]
+  }
+}

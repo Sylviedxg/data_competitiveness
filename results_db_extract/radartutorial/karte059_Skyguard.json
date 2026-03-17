@@ -1,0 +1,138 @@
+{
+  "dealStatus": 1,
+  "task_id": "08fca58b-4046-44db-bc95-00d9636c6bb2",
+  "text_id": "karte059_Skyguard",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "UAR 1021",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "f5b38b4927ecdafeced8257e1c4e651e",
+            "Name": "UAR 1021",
+            "Model": "UAR 1021",
+            "Alias": "",
+            "Category": "短程防空雷达系统",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "X波段(IEEE命名)或I波段(NATO命名)",
+            "Range": "14海里(约25公里)",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "26千瓦",
+            "AveragePower": "",
+            "RPM": "60",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "picimg11605902s.jpg",
+            "ExtendInfo": {
+              "频率": "86009500 MHz(X波段)",
+              "脉冲重复频率(PRF)": "4.888.1 kHz",
+              "脉冲宽度": "1.5秒或0.5秒",
+              "探测距离": "14海里(约25公里)",
+              "天线旋转速度": "60转/分钟",
+              "应用": "Skyguard防空系统",
+              "描述": "UAR 1021是一款工作在X波段(IEEE命名)或I波段(NATO命名)的短程防空雷达系统,属于全相干型搜索与跟踪雷达。该雷达采用单行波管作为发射源,并通过功率分配器将信号传输至独立的搜索与跟踪天线。",
+              "数据来源": "radartutorial/karte059_Skyguard"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Skyguard",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "db146e8200ab9e9633a57f91019fdc6b",
+            "Name": "Skyguard",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "Skyguard防空系统",
+              "数据来源": "radartutorial/karte059_Skyguard"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Oerlikon Contraves",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "8b7375daa76da7323bab31836d89b3df",
+            "Name": "Oerlikon Contraves",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "Oerlikon Contraves公司的Skyguard防空系统",
+              "数据来源": "radartutorial/karte059_Skyguard"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "4a5d53bce1f63df2cd00a01d82f19831",
+            "Name": "Christian Wolff",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "出版商",
+              "数据来源": "radartutorial/karte059_Skyguard"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "UAR 1021",
+        "predicate": "使用",
+        "object": "Skyguard"
+      },
+      {
+        "subject": "Skyguard",
+        "predicate": "驻扎",
+        "object": "UAR 1021"
+      },
+      {
+        "subject": "Oerlikon Contraves",
+        "predicate": "制造",
+        "object": "Skyguard"
+      },
+      {
+        "subject": "Christian Wolff",
+        "predicate": "出版",
+        "object": "UAR 1021"
+      }
+    ]
+  }
+}

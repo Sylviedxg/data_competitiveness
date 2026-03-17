@@ -1,0 +1,100 @@
+{
+  "dealStatus": 1,
+  "task_id": "363a7142-d51d-481d-8313-0c3b6a9f3f43",
+  "text_id": "AD_Navyplane_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AD海军飞机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "84ff4214f144d8a7063678cd3ef4c5cc",
+            "Name": "AD海军飞机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "双翼飞机",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "侦察机",
+              "制造商": "超马林公司",
+              "设计师": "哈罗德博拉斯",
+              "状态": "已取消生产",
+              "主要使用者": "英国皇家海军航空队",
+              "制造数量": "1架",
+              "制造时间": "1916年1月",
+              "首飞时间": "1916年8月",
+              "退役时间": "1917年9月",
+              "动力系统": "配备史密斯斯塔蒂克公司制造的径向发动机",
+              "乘员配置": "飞行员与观察员位于机翼前方,乘坐安装在上下机翼之间的流线型驾驶舱中",
+              "武器装备": "观察员可操作一把0.770毫米刘易斯机枪,并预留了携带炸弹的空间",
+              "数据来源": "aircraft_weapon_wiki_20251212/AD_Navyplane_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "超马林公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "b79d66a5c75af7281d6b80a600cd96a6",
+            "Name": "超马林公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "AD海军飞机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/AD_Navyplane_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国皇家海军航空队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "90b510a3ce76a0488494a5b06a17288b",
+            "Name": "英国皇家海军航空队",
+            "ServiceBranch": "海军",
+            "Country": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/AD_Navyplane_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AD海军飞机",
+        "predicate": "制造",
+        "object": "超马林公司"
+      },
+      {
+        "subject": "AD海军飞机",
+        "predicate": "使用",
+        "object": "英国皇家海军航空队"
+      }
+    ]
+  }
+}

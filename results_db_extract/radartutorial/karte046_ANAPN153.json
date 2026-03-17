@@ -1,0 +1,120 @@
+{
+  "dealStatus": 1,
+  "task_id": "bd4c34b2-1331-4b36-9565-56da6197a62a",
+  "text_id": "karte046_ANAPN153",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANAPN153",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "918e9e65ac8afaa9f4f042550aa60616",
+            "Name": "ANAPN153",
+            "Model": "ANAPN153",
+            "Alias": "",
+            "Category": "多普勒导航雷达",
+            "Role": "",
+            "Manufacturer": "Christian Wolff",
+            "Comments": "曾被安装在印度尼西亚的麦克唐纳道格拉斯A4天鹰战斗机上,取代了早期的ANAPN122雷达",
+            "Country": "",
+            "Frequency": "J波段",
+            "Range": "-",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "-",
+            "AzimuthAccuracy": "",
+            "PeakPower": "-",
+            "AveragePower": "-",
+            "RPM": "",
+            "Platform": "印度尼西亚麦道 A4 Skyhawk 飞机",
+            "Time": "",
+            "Status": "",
+            "image_url": "l.png",
+            "ExtendInfo": {
+              "探测范围": "-",
+              "波束宽度": "-",
+              "天线旋转速度": "-",
+              "特点": "采用滚转稳定式天线系统,可向不同方向发射四道雷达波束;该雷达能够测量飞机的地面速度及移动方向,并计算出飞机沿航向及横向的移动速度",
+              "技术规格": "频率: Ku波段;脉冲重复时间(PRT): -;脉冲重复频率(PRF): -;脉冲宽度: -;接收时间: -;静默时间(dead time): -;探测范围: (单位:纳米/公里);距离分辨率: -;精度: -;波束宽度: -;每次扫描的检测次数: -;天线旋转速度: -;平均无故障时间(MTBCF): -;平均修复时间(MTTR): -",
+              "特点说明": "由于采用了脉冲式磁控管技术,该雷达无需复杂的双工器结构,从而减少了所需的天线数量;然而,这种设计也导致了盲速(即雷达无法准确测量静止物体的速度)问题;这一问题后来通过可调脉冲重复频率技术得到了解决",
+              "数据来源": "radartutorial/karte046_ANAPN153"
+            }
+          }
+        ]
+      },
+      {
+        "name": "印度尼西亚麦道 A4 Skyhawk 飞机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "adc856809b8b4eb4aebdec5aaf590b69",
+            "Name": "印度尼西亚麦道 A4 Skyhawk 飞机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载平台": "ANAPN153 雷达系统",
+              "数据来源": "radartutorial/karte046_ANAPN153"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "4b6307418361783537c19e9b98c0346e",
+            "Name": "Christian Wolff",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "雷达设备出版",
+            "KeyProducts": "ANAPN153 雷达教程",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Christian Wolff",
+              "数据来源": "radartutorial/karte046_ANAPN153"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANAPN153",
+        "predicate": "使用",
+        "object": "印度尼西亚麦道 A4 Skyhawk 飞机"
+      },
+      {
+        "subject": "印度尼西亚麦道 A4 Skyhawk 飞机",
+        "predicate": "使用",
+        "object": "ANAPN153"
+      },
+      {
+        "subject": "Christian Wolff",
+        "predicate": "制造",
+        "object": "ANAPN153"
+      }
+    ]
+  }
+}

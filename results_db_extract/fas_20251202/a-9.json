@@ -1,0 +1,114 @@
+{
+  "dealStatus": 1,
+  "task_id": "c5b235be-3591-4c76-bec4-c0f202371301",
+  "text_id": "a-9",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "A9A诺斯罗普A9A",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "3481786ac3cc7ff9bb20ae3406b96312",
+            "Name": "A9A诺斯罗普A9A",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "诺斯罗普(Northrop)",
+              "类型": "轻型攻击轰炸机",
+              "长度": "53英尺6英寸(16.3米)",
+              "高度": "17英尺10英寸(5.4米)",
+              "翼展": "57英尺(17.4米)",
+              "发动机数量": "2台",
+              "发动机型号": "AvcoLycoming ALF502",
+              "单台发动机推力": "6000磅",
+              "最大飞行速度": "837公里/小时",
+              "武器配置": "1门30毫米机炮;可携带最多8,350公斤的各类武器",
+              "数据来源": "fas_20251202/a-9"
+            }
+          }
+        ]
+      },
+      {
+        "name": "马奇空军基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "174b1ff5ea0f3a2f69866982610271e0",
+            "Name": "马奇空军基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "马奇菲尔德博物馆",
+              "数据来源": "fas_20251202/a-9"
+            }
+          }
+        ]
+      },
+      {
+        "name": "卡斯尔航空博物馆",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "e44ee5db15d9670159f970534d1f8e8e",
+            "Name": "卡斯尔航空博物馆",
+            "Location": "加利福尼亚州",
+            "Description": "",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/a-9"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "A9A诺斯罗普A9A",
+        "predicate": "位于",
+        "object": "马奇空军基地"
+      },
+      {
+        "subject": "A9A诺斯罗普A9A",
+        "predicate": "展示",
+        "object": "卡斯尔航空博物馆"
+      }
+    ]
+  }
+}

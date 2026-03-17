@@ -1,0 +1,173 @@
+{
+  "dealStatus": 1,
+  "task_id": "f1e8a2a7-4cab-417b-99ef-07d6129c62b1",
+  "text_id": "Levasseur_PL.5_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "PL.5",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "451188635f258a7a8c1bf6f0e4091047",
+            "Name": "PL.5",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "舰载战斗机",
+            "country_code": "",
+            "country_name": "法国",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Levasseur",
+              "所属部队": "法国海军航空队",
+              "生产数量": "24架",
+              "长度": "8.615米",
+              "翼展": "12.366米",
+              "高度": "3.22米",
+              "翼面积": "37平方米",
+              "空重": "1,430千克",
+              "总重": "2,030千克",
+              "动力系统": "一台Renault 12Kd水冷活塞发动机(功率360千瓦/480马力)",
+              "最大速度": "200公里/小时(120英里/小时)",
+              "在4,000米高度时的速度": "185公里/小时(115英里/小时)",
+              "航程": "800公里",
+              "实用升限": "6,000米",
+              "武器配置": "前部机身安装2挺7.7毫米Vickers机枪;后部驾驶舱安装2挺7.7毫米Lewis机枪",
+              "数据来源": "aircraft_weapon_wiki_20251212/Levasseur_PL.5_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "PL.9",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "aedc415cc11b5e01ea51d4b33e3d188b",
+            "Name": "PL.9",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "教练机",
+            "country_code": "",
+            "country_name": "法国",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Levasseur",
+              "所属部队": "法国海军航空队",
+              "生产数量": "6架",
+              "动力系统": "HispanoSuiza 8Se发动机(功率250千瓦/330马力)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Levasseur_PL.5_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Levasseur",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "20c5b382bf49aeb7ff76e716c58bdbe3",
+            "Name": "Levasseur",
+            "Country": "法国",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "PL.5、PL.9",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Levasseur_PL.5_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "法国海军航空队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "1d9077c781c747b05f5ad07229af99f2",
+            "Name": "法国海军航空队",
+            "ServiceBranch": "海军",
+            "Country": "法国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Levasseur_PL.5_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "法国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "f472772e1daf2554c6de245d29780f29",
+            "Name": "法国",
+            "Code": "FR",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Levasseur_PL.5_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "PL.5",
+        "predicate": "制造",
+        "object": "Levasseur"
+      },
+      {
+        "subject": "PL.9",
+        "predicate": "制造",
+        "object": "Levasseur"
+      },
+      {
+        "subject": "PL.5",
+        "predicate": "隶属",
+        "object": "法国海军航空队"
+      },
+      {
+        "subject": "PL.9",
+        "predicate": "隶属",
+        "object": "法国海军航空队"
+      },
+      {
+        "subject": "Levasseur",
+        "predicate": "位于",
+        "object": "法国"
+      },
+      {
+        "subject": "法国海军航空队",
+        "predicate": "隶属",
+        "object": "法国"
+      }
+    ]
+  }
+}

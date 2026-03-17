@@ -1,0 +1,163 @@
+{
+  "dealStatus": 1,
+  "task_id": "2cd83e3a-f352-4350-a383-7293e18ae7cb",
+  "text_id": "Globecom_Tower",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Globecom塔",
+        "type": "卫通站",
+        "attributes": [
+          {
+            "ID": "1bb349dd951830356d39ee728d6f0fc1",
+            "Name": "Globecom塔",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "status": "已拆除",
+            "antenna_count": "",
+            "antenna_diameter": "",
+            "antenna_manufacturer": "",
+            "uplink": "",
+            "downlink": "",
+            "datefiled": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "带有隔热层的天线辐射塔",
+              "位置": "皮图菲克太空基地(Pituffik Space Base),格陵兰岛",
+              "海拔高度": "180.45米(592.03英尺)",
+              "建成时间": "1954年",
+              "拆除时间": "1992年",
+              "总高度": "360米(1,181.10英尺)",
+              "设计与建造": "由美国空军(United States Air Force)负责建造",
+              "用途": "军事通信(长波频率传输)",
+              "具体用途": "向加拿大的CFB Goose Bay基地发送电报信息",
+              "使用频率": "68.9 kHz",
+              "功率": "50千瓦",
+              "呼号": "XPH",
+              "塔体设计": "三角形截面设计(边长4.75米)",
+              "固定方式": "通过三层基础进行固定",
+              "内部设施": "设有电梯,可直达360米的高度",
+              "建成时高度排名": "美国以外最高的建筑物,全球排名第三",
+              "建造难点": "塔址所在地区的地面处于永久性冻结状态",
+              "数据来源": "military_supply_depot_251217/Globecom_Tower"
+            }
+          }
+        ]
+      },
+      {
+        "name": "皮图菲克太空基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "7ae031d20172351b8032819fad09db97",
+            "Name": "皮图菲克太空基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "位置": "格陵兰岛",
+              "描述": "位于格陵兰岛的军事基地，Globecom塔位于此",
+              "数据来源": "military_supply_depot_251217/Globecom_Tower"
+            }
+          }
+        ]
+      },
+      {
+        "name": "CFB Goose Bay基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "7b164003d054e8c47d6f5756f84ce5ec",
+            "Name": "CFB Goose Bay基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "接收来自Globecom塔发送的电报信息",
+              "数据来源": "military_supply_depot_251217/Globecom_Tower"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "c30f675c261787264534df25a35c573c",
+            "Name": "美国空军",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Globecom_Tower"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Globecom塔",
+        "predicate": "位于",
+        "object": "皮图菲克太空基地"
+      },
+      {
+        "subject": "Globecom塔",
+        "predicate": "驻扎",
+        "object": "CFB Goose Bay基地"
+      },
+      {
+        "subject": "Globecom塔",
+        "predicate": "制造",
+        "object": "美国空军"
+      }
+    ]
+  }
+}

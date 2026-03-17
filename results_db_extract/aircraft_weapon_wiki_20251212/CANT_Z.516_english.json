@@ -1,0 +1,165 @@
+{
+  "dealStatus": 1,
+  "task_id": "6823ac36-0e3e-424c-aee7-c9af907391ce",
+  "text_id": "CANT_Z.516_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Z.516",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "8400f3bf831819f63eeeebd251a69f17",
+            "Name": "Z.516",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "水上轰炸机",
+              "国籍": "意大利",
+              "制造商": "Cantieri Aeronautici e Navali, Triestini",
+              "设计师": "Filippo Zappata",
+              "生产数量": "1架",
+              "首飞时间": "1940年8月3日",
+              "发展起源": "该机型基于CANT Z.506设计,属于单翼/水上飞机,开发于第二次世界大战初期",
+              "项目背景": "1939年,意大利军方提出了对CANT Z.506侦察轰炸机进行改进的需求(CANT Z.506本身也是一款三引擎飞机)。该项目由Filippo Zappata负责设计",
+              "机体结构": "采用了经过充分测试的CANT Z.1007 Alcione轰炸机的机身和发动机(CANT Z.1007 Alcione配备3台Piaggio P.XI R.C.40液冷V12发动机,每台发动机功率为750千瓦)",
+              "飞行性能": "最大速度415公里/小时(258英里/小时),巡航速度365公里/小时,航程1,500公里,升限8,200米",
+              "武器配置": "背部旋转炮塔配备2挺12.7毫米机枪;另外还装有2挺7.7毫米机枪;可携带800公斤炸弹",
+              "机组人员": "24人",
+              "长度": "18.38米",
+              "翼展": "24.8米",
+              "高度": "9.6米",
+              "翼面积": "75平方米",
+              "空重": "9,800千克",
+              "最大起飞重量": "13,600千克",
+              "动力系统": "3台Piaggio P.XI R.C.40发动机(每台功率750千瓦)",
+              "最大速度": "415公里/小时",
+              "巡航速度": "365公里/小时",
+              "航程": "1,500公里",
+              "升限": "8,200米",
+              "数据来源": "aircraft_weapon_wiki_20251212/CANT_Z.516_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "CANT Z.506",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "f8dd5264d402bbbc8c6a937e1fc68499",
+            "Name": "CANT Z.506",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "侦察轰炸机",
+              "生产数量": "三引擎飞机",
+              "数据来源": "aircraft_weapon_wiki_20251212/CANT_Z.516_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "CANT Z.1007 Alcione",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "a8adc5edd41890948850814d424c6640",
+            "Name": "CANT Z.1007 Alcione",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "动力系统": "3台Piaggio P.XI R.C.40液冷V12发动机,每台发动机功率为750千瓦",
+              "数据来源": "aircraft_weapon_wiki_20251212/CANT_Z.516_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Piaggio P.XI R.C.40",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "43582f08096f6c6a7c2e768e9b113843",
+            "Name": "Piaggio P.XI R.C.40",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "液冷V12发动机",
+              "功率": "750千瓦",
+              "数据来源": "aircraft_weapon_wiki_20251212/CANT_Z.516_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Z.516",
+        "predicate": "基于",
+        "object": "CANT Z.506"
+      },
+      {
+        "subject": "Z.516",
+        "predicate": "使用",
+        "object": "CANT Z.1007 Alcione"
+      },
+      {
+        "subject": "CANT Z.1007 Alcione",
+        "predicate": "使用",
+        "object": "Piaggio P.XI R.C.40"
+      }
+    ]
+  }
+}

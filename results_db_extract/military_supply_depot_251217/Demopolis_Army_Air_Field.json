@@ -1,0 +1,123 @@
+{
+  "dealStatus": 1,
+  "task_id": "c0679d33-46cc-43e2-9fb7-39baad487d74",
+  "text_id": "Demopolis_Army_Air_Field",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "德莫波利斯军用机场",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "f6fb91e8168a74d1308a53776f0bd05f",
+            "Name": "德莫波利斯军用机场",
+            "acquire_time": "2006年8月18日",
+            "icao": "KDYA",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "军用机场",
+            "apttype_name": "",
+            "country_code": "美国",
+            "country_name": "美国",
+            "state": "阿拉巴马州",
+            "city": "德莫波利斯",
+            "full_name": "阿拉巴马州马伦戈县",
+            "fltcat": "军用",
+            "fltcat_name": "军用",
+            "elevation": "112英尺",
+            "taf_elevation_m": "34米",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "airport_use": "",
+            "runways_count": "1",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "跑道长度": "422英尺(5,002米)",
+              "跑道材质": "沥青(Asphalt)",
+              "描述": "该机场主要为阿拉巴马州德莫波利斯市提供服务。位于阿拉巴马州马伦戈县。由美国陆军航空队建于第二次世界大战期间,并于1943年10月正式投入使用,最初隶属于美国陆军第三空军。主要作为辅助训练场,用于飞行员培训,同时承担替代性训练任务。战争结束后(1945年9月),该机场的运营规模逐渐缩减,并于1946年交由民用部门管理;目前该机场被称为德莫波利斯市政机场。",
+              "数据来源": "military_supply_depot_251217/Demopolis_Army_Air_Field"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "30e49380015084dabb965781942761a4",
+            "Name": "美国陆军",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Demopolis_Army_Air_Field"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军航空队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "408a77003ef0b27a9d2c4024258af4c3",
+            "Name": "美国陆军航空队",
+            "ServiceBranch": "陆军航空队",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Demopolis_Army_Air_Field"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军第三空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "94e119745ba15da7041fe451be45c667",
+            "Name": "美国陆军第三空军",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Demopolis_Army_Air_Field"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "德莫波利斯军用机场",
+        "predicate": "隶属",
+        "object": "美国陆军"
+      },
+      {
+        "subject": "德莫波利斯军用机场",
+        "predicate": "位于",
+        "object": "阿拉巴马州马伦戈县"
+      },
+      {
+        "subject": "德莫波利斯军用机场",
+        "predicate": "制造",
+        "object": "美国陆军航空队"
+      },
+      {
+        "subject": "德莫波利斯军用机场",
+        "predicate": "隶属",
+        "object": "美国陆军第三空军"
+      }
+    ]
+  }
+}

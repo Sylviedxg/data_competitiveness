@@ -1,0 +1,109 @@
+{
+  "dealStatus": 1,
+  "task_id": "c0f21b29-6ae4-4b2b-815a-f09118891441",
+  "text_id": "karte075_Score",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "雷达设备",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "e6e8f08d456ad72d48674482e6633f64",
+            "Name": "雷达设备",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "picimg0707501s.jpg",
+            "ExtendInfo": {
+              "频率": "X波段",
+              "探测范围": "130公里",
+              "距离分辨率": "3米",
+              "波束宽度": "0.55",
+              "天线旋转速度": "11分钟/圈",
+              "数据来源": "radartutorial/karte075_Score"
+            }
+          }
+        ]
+      },
+      {
+        "name": "泰雷兹",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "825ce9fb9b8bf534439fa38dbd860b48",
+            "Name": "泰雷兹",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "logosThales.print.png",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte075_Score"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "9a081721f454fa1f101a518713e3d74c",
+            "Name": "Christian Wolff",
+            "FullName": "",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "作者信息": "Christian Wolff",
+              "数据来源": "radartutorial/karte075_Score"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "雷达设备",
+        "predicate": "制造",
+        "object": "泰雷兹"
+      },
+      {
+        "subject": "雷达设备",
+        "predicate": "使用",
+        "object": "X波段"
+      }
+    ]
+  }
+}

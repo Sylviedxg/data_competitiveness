@@ -1,0 +1,106 @@
+{
+  "dealStatus": 1,
+  "task_id": "8ed29381-770e-4a4a-8855-39196466ef86",
+  "text_id": "m795",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "M795型155毫米高爆弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "f3c543f950504cb1855a949aeb8e1224",
+            "Name": "M795型155毫米高爆弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "Chamberlain Manufacturing Corp.",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/m795"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Chamberlain Manufacturing Corp.",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a620221709c34a97ee43895da6f48773",
+            "Name": "Chamberlain Manufacturing Corp.",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "弹药制造",
+            "KeyProducts": "M795型155毫米高爆弹",
+            "MajorCustomers": "美国陆军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/m795"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军坦克与汽车武器司令部",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "0694caba565a5f7281d9934603f43899",
+            "Name": "美国陆军坦克与汽车武器司令部",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/m795"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "af0f9d9d346181670b86a211ccb18c8f",
+            "Name": "美国陆军",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/m795"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "M795型155毫米高爆弹",
+        "predicate": "制造",
+        "object": "Chamberlain Manufacturing Corp."
+      },
+      {
+        "subject": "Chamberlain Manufacturing Corp.",
+        "predicate": "提供",
+        "object": "M795型155毫米高爆弹"
+      },
+      {
+        "subject": "美国陆军坦克与汽车武器司令部",
+        "predicate": "签订",
+        "object": "M795型155毫米高爆弹"
+      },
+      {
+        "subject": "美国陆军",
+        "predicate": "使用",
+        "object": "M795型155毫米高爆弹"
+      }
+    ]
+  }
+}

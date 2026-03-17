@@ -1,0 +1,144 @@
+{
+  "dealStatus": 1,
+  "task_id": "39a4e8f4-84d5-4bf7-ab80-7b32bbc1fbe0",
+  "text_id": "man-sm-jassm-010426",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "JASSM导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "a1991ab661efb3f5a981dd67342a49fb",
+            "Name": "JASSM导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "洛克希德马丁公司",
+            "length": "",
+            "weight": "1000磅",
+            "image_url": "无",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/man-sm-jassm-010426"
+            }
+          }
+        ]
+      },
+      {
+        "name": "洛克希德马丁公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "ac515f7ead54bea1ce32f911e52ed38a",
+            "Name": "洛克希德马丁公司",
+            "Country": "美国",
+            "FoundedYear": "无",
+            "BusinessScope": "电光技术、智能弹药、先进战斗系统、导弹及航天领域",
+            "KeyProducts": "JASSM导弹",
+            "MajorCustomers": "美国空军、美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/man-sm-jassm-010426"
+            }
+          }
+        ]
+      },
+      {
+        "name": "F-16战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "14fe1631b416bfe01a9ea8ec13319faf",
+            "Name": "F-16战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "是",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "美国",
+              "数据来源": "fas_20251202/man-sm-jassm-010426"
+            }
+          }
+        ]
+      },
+      {
+        "name": "B-52轰炸机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "6475342ea3e1b7efc34207d1dcbcaf5f",
+            "Name": "B-52轰炸机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "是",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "美国",
+              "数据来源": "fas_20251202/man-sm-jassm-010426"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "JASSM导弹",
+        "predicate": "使用",
+        "object": "F-16战斗机"
+      },
+      {
+        "subject": "JASSM导弹",
+        "predicate": "使用",
+        "object": "抗干扰全球定位系统"
+      },
+      {
+        "subject": "JASSM导弹",
+        "predicate": "使用",
+        "object": "红外寻的器"
+      },
+      {
+        "subject": "JASSM导弹",
+        "predicate": "制造",
+        "object": "洛克希德马丁公司"
+      },
+      {
+        "subject": "洛克希德马丁公司",
+        "predicate": "制造",
+        "object": "JASSM导弹"
+      },
+      {
+        "subject": "JASSM导弹",
+        "predicate": "分离测试",
+        "object": "B-52轰炸机"
+      }
+    ]
+  }
+}

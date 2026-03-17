@@ -1,0 +1,98 @@
+{
+  "dealStatus": 1,
+  "task_id": "9babdd0c-b1fa-4ab9-96b7-e351ddff688b",
+  "text_id": "Fletcher_FL-23_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Fletcher FL23",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "31ef1223686e24ac170aa5599b80e18d",
+            "Name": "Fletcher FL23",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "双座联络/观测飞机",
+              "制造商": "Fletcher Aviation Corporation",
+              "生产数量": "1架",
+              "首飞时间": "1950年",
+              "设计背景": "Fletcher FL23是由总部位于加利福尼亚的Fletcher Aviation Corporation设计和制造的美国双座联络/观测飞机。该机型曾参与一项竞标,但最终不敌Cessna 305A,未能被美国陆军选为正式装备。",
+              "机体结构": "高翼单翼飞机,尾翼采用全动式设计(可上下移动)",
+              "起落架": "三轮式起落架",
+              "动力系统": "配备一台225马力(168千瓦)的Continental O470活塞发动机",
+              "乘员配置": "飞行员与观察员并排乘坐;观察员的座位周围装有特殊的亚克力塑料结构,以确保全方位视野",
+              "竞标结果": "Fletcher FL23在竞标中失利,Cessna 305A最终被美国陆军采用(该机型后来更名为L19 Bird Dog)",
+              "最大速度": "133英里/小时(214公里/小时)",
+              "巡航速度": "118英里/小时(190公里/小时)",
+              "航程": "485英里(781公里)",
+              "升限": "19,500英尺(5,900米)",
+              "爬升率": "1,180英尺/分钟",
+              "数据来源": "aircraft_weapon_wiki_20251212/Fletcher_FL-23_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Cessna 305A",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "7280134804bed819c77a69a5fbe2f4ff",
+            "Name": "Cessna 305A",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "竞标结果": "Cessna 305A最终被美国陆军采用(该机型后来更名为L19 Bird Dog)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Fletcher_FL-23_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Fletcher FL23",
+        "predicate": "竞标",
+        "object": "Cessna 305A"
+      },
+      {
+        "subject": "Cessna 305A",
+        "predicate": "使用",
+        "object": "美国陆军"
+      }
+    ]
+  }
+}

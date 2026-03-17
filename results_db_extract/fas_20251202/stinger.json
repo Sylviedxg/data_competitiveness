@@ -1,0 +1,134 @@
+{
+  "dealStatus": 1,
+  "task_id": "6ebbeecb-f8ba-485b-973d-24c8ce986c6b",
+  "text_id": "stinger",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "FIM92A Stinger导弹系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "e60c89695d3c67a11fd0b5c773ca9c15",
+            "Name": "FIM92A Stinger导弹系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "Prime Hughes Missile System Company",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "导弹制造商": "General Dynamics Raytheon Corporation",
+              "推进方式": "双推力固体燃料火箭发动机",
+              "主要用途": "为前方作战区域重要设施提供近程防空武器,以抵御低空空袭",
+              "数据来源": "fas_20251202/stinger"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Redeye防空系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "9e36343033dde372ec8455fe4c652e4b",
+            "Name": "Redeye防空系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/stinger"
+            }
+          }
+        ]
+      },
+      {
+        "name": "HAWK防空系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "7a6b0ac128d7ab915ca743380b2025b6",
+            "Name": "HAWK防空系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/stinger"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Kiowa Warrior武装直升机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "266b24a1b19c21d9b5caba22d8566020",
+            "Name": "Kiowa Warrior武装直升机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "武装直升机",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/stinger"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "FIM92A Stinger导弹系统",
+        "predicate": "替代",
+        "object": "Redeye防空系统"
+      },
+      {
+        "subject": "FIM92A Stinger导弹系统",
+        "predicate": "驻扎",
+        "object": "美军部队"
+      },
+      {
+        "subject": "FIM92A Stinger导弹系统",
+        "predicate": "使用",
+        "object": "Kiowa Warrior武装直升机"
+      },
+      {
+        "subject": "FIM92A Stinger导弹系统",
+        "predicate": "制造",
+        "object": "Prime Hughes Missile System Company"
+      },
+      {
+        "subject": "FIM92A Stinger导弹系统",
+        "predicate": "制造",
+        "object": "General Dynamics Raytheon Corporation"
+      }
+    ]
+  }
+}

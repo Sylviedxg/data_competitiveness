@@ -1,0 +1,148 @@
+{
+  "dealStatus": 1,
+  "task_id": "2fb8b7f2-5a91-4b16-80db-c277ad6f3bca",
+  "text_id": "AN_MPS-5_1",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AN/MPS-5",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "ffdffc8a4cc3c59a29c279f882fef318",
+            "Name": "AN/MPS-5",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "350公里(h=13500米、B-50轰炸机)",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "700千瓦",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功用": "对空警戒",
+              "体制": "脉冲",
+              "研制单位": "美国",
+              "装备情况": "1947 年装备，与 AN/CPS-4 测高雷达配合使用，引导歼击机",
+              "工作频率": "2700~2900兆赫",
+              "角覆盖范围": "方位 360^{⁰}, 仰角 约 30^{⁰}",
+              "精度": "距离 ±1.6公里, 方位 ±1°",
+              "分辨力": "距离 200~400 米, 角度 1° 以下",
+              "重复频率": "350~400赫率",
+              "脉冲宽度": "1微秒",
+              "波京宽度": "水平 0.8^{⁰}, 垂直 3^{⁰} (远程天线) 2.25^{⁰} (近程天线)",
+              "极化形式": "垂直(远程天线), 水平(近程天线)",
+              "扫描方式": "机扫",
+              "天线转速": "1.2、4 转/分",
+              "终端显示": "PPI5 个、A 型 1 个、B 型 5 个",
+              "机动性能": "移动式，展开时间48小时",
+              "操作人员": "10~50人",
+              "数据来源": "世界地面雷达手册/AN_MPS-5_1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AN/CPS-4",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "c5ae9125fe7c576c0ade7f3a0ace4579",
+            "Name": "AN/CPS-4",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功用": "测高",
+              "数据来源": "世界地面雷达手册/AN_MPS-5_1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AN/CPS-1",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "e1553877071569f61f6b7a299cce2394",
+            "Name": "AN/CPS-1",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功用": "对空警戒",
+              "数据来源": "世界地面雷达手册/AN_MPS-5_1"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AN/MPS-5",
+        "predicate": "协同",
+        "object": "AN/CPS-4"
+      },
+      {
+        "subject": "AN/MPS-5",
+        "predicate": "改装而成",
+        "object": "AN/CPS-1"
+      }
+    ]
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "dealStatus": 1,
+  "task_id": "57b8ca28-79c7-45c9-a47e-0d460caeaa76",
+  "text_id": "AN-22_bomb_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AN-22",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "0a61bf9236afb17f5b950ae5dfe4c823",
+            "Name": "AN-22",
+            "c_name": "",
+            "e_name": "",
+            "category": "核炸弹",
+            "origin_country": "法国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "质量": "700公斤",
+              "爆炸当量": "70千吨",
+              "服役时间": "1967年正式投入使用,1988年退役",
+              "生产数量": "共生产了40枚该型核炸弹",
+              "数据来源": "weapon_other_wiki_20251214/AN-22_bomb_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Mirage IV A",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "6308185c9930bf052d8f39ed4f156b96",
+            "Name": "Mirage IV A",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "法国",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属类别": "战斗机",
+              "服役时间": "1967年正式投入使用,1988年退役",
+              "数据来源": "weapon_other_wiki_20251214/AN-22_bomb_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AN-11",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "854a0441bcc0f0e3b9b989f94c59e5e2",
+            "Name": "AN-11",
+            "c_name": "",
+            "e_name": "",
+            "category": "核炸弹",
+            "origin_country": "法国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "爆炸当量": "60至70千吨",
+              "数据来源": "weapon_other_wiki_20251214/AN-22_bomb_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ASMP",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "411fb7c2da9a1b3aa1837f3a927632e0",
+            "Name": "ASMP",
+            "c_name": "",
+            "e_name": "",
+            "category": "远程导弹",
+            "origin_country": "法国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/AN-22_bomb_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Mirage IV A",
+        "predicate": "使用",
+        "object": "AN-22"
+      },
+      {
+        "subject": "AN-22",
+        "predicate": "替代",
+        "object": "AN-11"
+      },
+      {
+        "subject": "ASMP",
+        "predicate": "接管",
+        "object": "AN-22"
+      }
+    ]
+  },
+  "error_msg": ""
+}

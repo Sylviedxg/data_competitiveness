@@ -1,0 +1,180 @@
+{
+  "dealStatus": 1,
+  "task_id": "cb62e0b5-9dad-4dec-8474-ef84e848e3b4",
+  "text_id": "quill",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "QUILL",
+        "type": "卫星",
+        "attributes": [
+          {
+            "ID": "97de27b6dc95f77ec3f58181fd3195fa",
+            "Name": "QUILL",
+            "acquire_time": "2025年7月17日",
+            "satellite_no": "3762",
+            "intl_code": "",
+            "e_name": "",
+            "satellite_altname": "",
+            "type_code": "",
+            "type_name": "SAR成像卫星",
+            "usage_code": "",
+            "usage_name": "灾后炸弹破坏评估",
+            "constellation": "",
+            "country_code": "US",
+            "country_name": "美国",
+            "object_type_code": "",
+            "object_type_name": "",
+            "object_status_code": "",
+            "object_status_name": "",
+            "classification": "",
+            "owner_code": "",
+            "owner_name": "",
+            "dry_mass": "",
+            "total_mass": "",
+            "length": "",
+            "diamet": "",
+            "span": "",
+            "shape": "",
+            "rcs_size": "",
+            "launch_date": "",
+            "lauch_site_code": "",
+            "lauch_site_name": "",
+            "decay_date": "",
+            "period": "",
+            "inclination": "",
+            "apogee": "",
+            "perigee": "",
+            "sat_desc": "",
+            "vehicle": "",
+            "application": "",
+            "operator": "",
+            "contractors": "",
+            "equipment": "",
+            "configuration": "",
+            "propulsion": "",
+            "sat_power": "",
+            "lifetime": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "发射日期": "1964年12月21日",
+              "发射载具": "TATAgena D",
+              "制造单位": "洛克希德公司",
+              "雷达系统制造商": "固特异公司",
+              "雷达型号": "KPII脉冲多普勒雷达",
+              "雷达基础型号": "ANUPQ102",
+              "数据存储方式": "磁带和胶片",
+              "数据传输方式": "宽带UHF链路",
+              "任务性质": "实验性质",
+              "任务持续时间": "4天",
+              "扫描区域": "美国境内部分区域",
+              "后续发展": "1979年启动首个实际侦察任务的SAR成像卫星项目",
+              "数据来源": "designation-systems_20251217/quill"
+            }
+          }
+        ]
+      },
+      {
+        "name": "洛克希德公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "db20ad4e7781c4b3b713eef5a7046a4d",
+            "Name": "洛克希德公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "卫星制造与系统集成",
+            "KeyProducts": "QUILL卫星",
+            "MajorCustomers": "美国国家侦察局",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/quill"
+            }
+          }
+        ]
+      },
+      {
+        "name": "固特异公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a373cdf9dd0dcb352c5b54b4587a260e",
+            "Name": "固特异公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "雷达系统研发",
+            "KeyProducts": "KPII脉冲多普勒雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/quill"
+            }
+          }
+        ]
+      },
+      {
+        "name": "KPII脉冲多普勒雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "cbb4c022bc2663486e95f79ed3c53474",
+            "Name": "KPII脉冲多普勒雷达",
+            "Model": "KPII",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "固特异公司",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "基础型号": "ANUPQ102",
+              "数据来源": "designation-systems_20251217/quill"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "QUILL",
+        "predicate": "制造",
+        "object": "洛克希德公司"
+      },
+      {
+        "subject": "QUILL",
+        "predicate": "使用",
+        "object": "KPII脉冲多普勒雷达"
+      },
+      {
+        "subject": "KPII脉冲多普勒雷达",
+        "predicate": "制造",
+        "object": "固特异公司"
+      },
+      {
+        "subject": "美国国家侦察局",
+        "predicate": "批准",
+        "object": "QUILL"
+      }
+    ]
+  }
+}

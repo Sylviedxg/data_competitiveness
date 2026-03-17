@@ -1,0 +1,175 @@
+{
+  "dealStatus": 1,
+  "task_id": "9c4ff566-6198-49c3-99a4-4a250bcc6221",
+  "text_id": "Aerorozvidka_R18_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "R18无人机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "f0fb328be4bc7b50c950f816fbab9061",
+            "Name": "R18无人机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造国家": "乌克兰",
+              "制造商": "Aerorozvidka",
+              "重量": "总重17公斤(不含电池),电池重5.55公斤,热成像系统重490克",
+              "装备": "配备热成像仪;可携带3枚弹药",
+              "飞行性能": "最大飞行距离20公里,飞行时长45分钟,垂直速度2.5米/秒,抗风能力较强",
+              "环境适应范围": "工作温度范围为15至35摄氏度",
+              "其他特点": "无需额外维护即可执行多达40次飞行任务;可携带最多3枚弹药;从300米高度投弹的精确度可达1平方米",
+              "用途": "可用于监视与搜索货物运输,或对敌方目标实施打击。其最重要的功能在于摧毁敌方装备小型防御工事及仓库",
+              "主要使用者": "乌克兰安全部队",
+              "所属军种": "安全部队",
+              "国家": "乌克兰",
+              "数据来源": "aircraft_weapon_wiki_20251212/Aerorozvidka_R18_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Aerorozvidka",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "9af5b579070512240a3567cd991ea514",
+            "Name": "Aerorozvidka",
+            "Country": "乌克兰",
+            "FoundedYear": "",
+            "BusinessScope": "研发无人机",
+            "KeyProducts": "R18无人机",
+            "MajorCustomers": "乌克兰安全部队",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Aerorozvidka_R18_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "乌克兰安全部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "a86bf73929f03649330ceab79ba801bd",
+            "Name": "乌克兰安全部队",
+            "ServiceBranch": "安全部队",
+            "Country": "乌克兰",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Aerorozvidka_R18_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "乌克兰",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "05fa3ccb7065167ce219749fb3fe24bb",
+            "Name": "乌克兰",
+            "Code": "UK",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "Aerorozvidka",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Aerorozvidka_R18_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "俄罗斯",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "f5407e50e91935227a7afb4c1bd15514",
+            "Name": "俄罗斯",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Aerorozvidka_R18_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Vladimir型坦克",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "88061bce72142e32b0edf3d360882235",
+            "Name": "Vladimir型坦克",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "国家": "俄罗斯",
+              "数据来源": "aircraft_weapon_wiki_20251212/Aerorozvidka_R18_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "R18无人机",
+        "predicate": "制造",
+        "object": "Aerorozvidka"
+      },
+      {
+        "subject": "R18无人机",
+        "predicate": "使用",
+        "object": "乌克兰安全部队"
+      },
+      {
+        "subject": "Aerorozvidka",
+        "predicate": "隶属",
+        "object": "乌克兰"
+      },
+      {
+        "subject": "乌克兰安全部队",
+        "predicate": "隶属",
+        "object": "乌克兰"
+      },
+      {
+        "subject": "R18无人机",
+        "predicate": "打击",
+        "object": "Vladimir型坦克"
+      },
+      {
+        "subject": "R18无人机",
+        "predicate": "参与",
+        "object": "俄乌战争"
+      }
+    ]
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "dealStatus": 1,
+  "task_id": "f8a9af6b-12d5-4165-ac2a-557ed2a7a201",
+  "text_id": "Lockheed_CL-760_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "洛克希德CL760",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "41005aa2512b797936abc1ad1dac44c1",
+            "Name": "洛克希德CL760",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "轻型攻击/观察机",
+              "国籍": "美国",
+              "设计单位": "洛克希德公司",
+              "服役状态": "从未正式投入服役",
+              "研制背景": "洛克希德CL760是一款由洛克希德公司在20世纪60年代为美国军方设计的轻型攻击/观察机,旨在满足其轻型武装侦察飞机的需求。该机型采用涡轮螺旋桨发动机,具备较高的飞行速度和出色的对地攻击能力。然而,由于载货量不足,该项目最终被取消,合同被授予了北美罗克韦尔公司(North American Rockwell),其开发的OV10 Bronco机型最终取代了CL760。",
+              "翼展": "30英尺(9.1米)",
+              "长度": "40.3英尺(12.28米)",
+              "空重": "5,106磅(2,316千克)",
+              "满载重量": "9,270磅(4,200千克)",
+              "最大时速": "325英里/小时(523公里/小时)",
+              "动力系统": "两台Garrett T76涡轮螺旋桨发动机(每台功率600轴马力/450千瓦)",
+              "武器配置": "机身内部可搭载8名士兵;两侧设有用于固定起落架的舱门;配备四挺7.62毫米机枪;机身或机翼下可挂载额外武器",
+              "座椅布局": "驾驶舱内设有两名飞行员座位",
+              "竞争情况": "与其他竞品相比,CL760的设计更为紧凑飞行速度更快(得益于标准化的机体结构)。虽然海军对其从直升机航母上起飞的能力及轻型攻击性能给予高度评价,但对其载货量表示不满。洛克希德公司过于注重战斗性能而忽视了乘客舒适性,这一因素成为项目失败的主要原因。最终合同被授予了北美罗克韦尔公司,其OV10 Bronco机型成功投入服役",
+              "数据来源": "aircraft_weapon_wiki_20251212/Lockheed_CL-760_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "北美罗克韦尔公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "553adff69301daf007dc608a294e0da0",
+            "Name": "北美罗克韦尔公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "OV10 Bronco",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "北美罗克韦尔公司",
+              "数据来源": "aircraft_weapon_wiki_20251212/Lockheed_CL-760_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "OV10 Bronco",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "674e5729328fdc04a0b1d6023246c28c",
+            "Name": "OV10 Bronco",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "美国",
+              "数据来源": "aircraft_weapon_wiki_20251212/Lockheed_CL-760_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "洛克希德公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a074dbac392df8409af15627c40338ec",
+            "Name": "洛克希德公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "飞机设计与制造",
+            "KeyProducts": "洛克希德CL760",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Lockheed_CL-760_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "洛克希德CL760",
+        "predicate": "制造",
+        "object": "洛克希德公司"
+      },
+      {
+        "subject": "北美罗克韦尔公司",
+        "predicate": "制造",
+        "object": "OV10 Bronco"
+      },
+      {
+        "subject": "洛克希德CL760",
+        "predicate": "替代",
+        "object": "OV10 Bronco"
+      }
+    ]
+  }
+}

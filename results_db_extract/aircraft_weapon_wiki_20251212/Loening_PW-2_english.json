@@ -1,0 +1,104 @@
+{
+  "dealStatus": 1,
+  "task_id": "90aade0f-d961-43aa-8f45-72a03b2ec29e",
+  "text_id": "Loening_PW-2_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "PW2",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "b5a0cb55b1c007f954760cb9daad337b",
+            "Name": "PW2",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "单翼飞机(战斗机)",
+              "国籍": "美国",
+              "制造商": "Loening航空工程公司(Loening Aeronautical Engineering)",
+              "设计师": "格罗弗洛宁(Grover Loening)",
+              "主要使用者": "美国陆军航空队(United States Army Air Corps)",
+              "生产数量": "7架",
+              "型号细分": "PW2:原型机(共制造3架,其中1架配备双方向舵,仅用于静态测试); PW2A:量产型,尾部结构经过改进(共制造4架,另有6架计划被取消); PW2B:在PW2A的基础上进一步优化了尾部设计,并配备了功率为350马力的Packard 1A1237发动机(实际输出约260千瓦)",
+              "使用国家": "美国陆军航空队(United States Army Air Corps)",
+              "长度": "26英尺1英寸(7.95米)",
+              "翼展": "39英尺9英寸(12.12米)",
+              "翼面积": "299平方英尺(27.8平方米)",
+              "总重量": "2,799磅(1,270千克)",
+              "动力系统": "Wright-Hispano H发动机,输出功率320马力(239千瓦)",
+              "最大速度": "136英里/小时(219公里/小时)",
+              "武器配置": "2挺.30英寸口径机枪",
+              "备注": "第一架PW2于1920年完成首飞; 由于生产过程中出现严重事故(其中一架飞机因机翼脱落而坠毁),相关合同被取消; 部分PW2A型号后来进行了改装,采用了更短的翼展及Packard 1A1237发动机(功率350马力/260千瓦)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Loening_PW-2_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军航空队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "9df37d8b4511ccf870baaaad7367cd66",
+            "Name": "美国陆军航空队",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Loening_PW-2_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Loening航空工程公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "8e62d2fcc525e3467ac8f598b721f33b",
+            "Name": "Loening航空工程公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "PW2战斗机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Loening_PW-2_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "PW2",
+        "predicate": "制造",
+        "object": "Loening航空工程公司"
+      },
+      {
+        "subject": "PW2",
+        "predicate": "使用",
+        "object": "美国陆军航空队"
+      }
+    ]
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "dealStatus": 1,
+  "task_id": "4f86f18d-fe70-4c84-a1b6-a55ca69eaf45",
+  "text_id": "vantage",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "NRL Vantage",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "2a56411560d8ee67872e864daa404b36",
+            "Name": "NRL Vantage",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "美国",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "2006年2月7日",
+            "image_url": "",
+            "ExtendInfo": {
+              "长度": "2.13米(84英寸)",
+              "旋翼直径": "2.44米(96英寸)",
+              "重量": "160公斤(350磅)",
+              "最大飞行速度": "185公里/小时(115英里/小时)",
+              "最大飞行高度": "5500米(18000英尺)",
+              "续航时间": "35小时",
+              "备注": "提供的数据可能存在细微差异(来自不同来源的信息可能存在不一致之处)",
+              "数据来源": "designation-systems_20251217/vantage"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Dragon Warrior",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "58261cad597370765eb294c65f54545b",
+            "Name": "Dragon Warrior",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "该无人机最初也被命名为Dragon Warrior,后来可能更改了名称以避免与其他具有相同用途的无人机(如Sikorsky Cypher II)混淆",
+              "数据来源": "designation-systems_20251217/vantage"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Sikorsky Cypher II",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "2c5dc9f9a979601f38dd0877aa446aa8",
+            "Name": "Sikorsky Cypher II",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "该无人机最初也被命名为Dragon Warrior,后来可能更改了名称以避免与其他具有相同用途的无人机(如Sikorsky Cypher II)混淆",
+              "数据来源": "designation-systems_20251217/vantage"
+            }
+          }
+        ]
+      },
+      {
+        "name": "海军研究实验室",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "2930cb7ec9ffe2b17333ffb3172d7236",
+            "Name": "海军研究实验室",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "NRL Vantage(海军研究实验室开发的无人机) 该无人机由海军研究实验室(NRL)与海军陆战队作战实验室(MCWL)联合开发",
+              "数据来源": "designation-systems_20251217/vantage"
+            }
+          }
+        ]
+      },
+      {
+        "name": "海军陆战队作战实验室",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a563201b9c77c4aa38ee768e9f422640",
+            "Name": "海军陆战队作战实验室",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "NRL Vantage(海军研究实验室开发的无人机) 该无人机由海军研究实验室(NRL)与海军陆战队作战实验室(MCWL)联合开发",
+              "数据来源": "designation-systems_20251217/vantage"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "NRL Vantage",
+        "predicate": "制造",
+        "object": "海军研究实验室"
+      },
+      {
+        "subject": "NRL Vantage",
+        "predicate": "制造",
+        "object": "海军陆战队作战实验室"
+      },
+      {
+        "subject": "Dragon Warrior",
+        "predicate": "更名",
+        "object": "NRL Vantage"
+      }
+    ]
+  }
+}

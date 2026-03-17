@@ -1,0 +1,124 @@
+{
+  "dealStatus": 1,
+  "task_id": "20c417d9-651d-4894-bcea-4d062f385423",
+  "text_id": "karte027_ANTPS40",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANTPS40",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "06715c274889ae9d48902bc52eb235a7",
+            "Name": "ANTPS40",
+            "Model": "ANTPS40",
+            "Alias": "",
+            "Category": "远程高功率移动式高度测量雷达",
+            "Role": "",
+            "Manufacturer": "Avco",
+            "Comments": "相关文档遵循GNU自由文档许可证(GNU Free Documentation License)及知识共享署名-相同方式共享3.0未本地化版本(Creative Commons Attribution-Share Alike 3.0 Unported License);可能适用其他附加条款",
+            "Country": "",
+            "Frequency": "C波段",
+            "Range": "100海里(约185公里)",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "1 MW",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "logosAvco.png",
+            "ExtendInfo": {
+              "地址": "750 Third Avenue, New York, NY 17",
+              "频率": "5280 30 MHz(C波段)",
+              "探测范围": "100海里(约185公里)",
+              "最大高度测量范围": "100,000英尺",
+              "描述": "ANTPS40是一款工作在C波段的远程高功率移动式高度测量雷达,最大探测距离为100海里,最大高度测量范围可达100,000英尺。该雷达基于ANTMPS16型号进行改进,具备多种电子对抗(ECCM)功能,可在电子干扰环境中正常运行。其方位角控制可通过最多四位操作员轮流使用PPI(Planar Position Indicator)显示器来实现,也可通过RHI(Radar Height Indicator)设备进行控制;RHI设备还可以通过语音方式将高度信息传递给PPI操作员。虽然ANTPS40通常安装在M35型卡车平台上,但其轻质铝制结构使其能够通过旋翼机或固定翼飞机进行空运。",
+              "数据来源": "radartutorial/karte027_ANTPS40"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Avco",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "8c12cc26715dcab1508050bf72e73b0d",
+            "Name": "Avco",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "ANTPS40",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Avco",
+              "数据来源": "radartutorial/karte027_ANTPS40"
+            }
+          }
+        ]
+      },
+      {
+        "name": "M35型卡车",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "9a863e476fb536ac1f93e9f2c132eea0",
+            "Name": "M35型卡车",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "卡车",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "ANTPS40通常安装在M35型卡车平台上",
+              "数据来源": "radartutorial/karte027_ANTPS40"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANTPS40",
+        "predicate": "制造",
+        "object": "Avco"
+      },
+      {
+        "subject": "ANTPS40",
+        "predicate": "使用",
+        "object": "M35型卡车"
+      }
+    ]
+  }
+}

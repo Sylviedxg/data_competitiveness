@@ -1,0 +1,118 @@
+{
+  "dealStatus": 1,
+  "task_id": "098798ea-6804-4c60-8e21-c821ff3df8eb",
+  "text_id": "rcvr-wideband",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "R-1511/GR",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "35dd1b1986a4812b25f54c16e7554409",
+            "Name": "R-1511/GR",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "R-1511/GR",
+              "工作原理": "与R-1230类似",
+              "频段及频率": "1.3554 MHz, 0.541.35 MHz",
+              "输出带宽": "200 kHz",
+              "功能": "截获或测向(DF)任务",
+              "射频前端模块": "Hammarlund SP-600",
+              "中频处理部分": "固态电路板",
+              "技术手册": "NSA发布的TEM-0541-01-0A",
+              "序列号": "128, 129",
+              "翻新处理单位": "美国陆军信号局",
+              "翻新处理地点": "Vint Hill Farms Station",
+              "数据来源": "data_navy_radio_20251215/rcvr-wideband"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军信号局",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "29a7c6bc32198e4018734f5aada5e741",
+            "Name": "美国陆军信号局",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "data_navy_radio_20251215/rcvr-wideband"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Vint Hill Farms Station",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "42304562cbeeffa76fe5d4143108c5df",
+            "Name": "Vint Hill Farms Station",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "美国",
+              "描述": "美国陆军信号局进行设备翻新处理的地点",
+              "数据来源": "data_navy_radio_20251215/rcvr-wideband"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "R-1511/GR",
+        "predicate": "使用",
+        "object": "美国陆军信号局"
+      },
+      {
+        "subject": "R-1511/GR",
+        "predicate": "翻新处理",
+        "object": "美国陆军信号局"
+      },
+      {
+        "subject": "美国陆军信号局",
+        "predicate": "位于",
+        "object": "Vint Hill Farms Station"
+      },
+      {
+        "subject": "国家安全局",
+        "predicate": "隶属",
+        "object": "美国国防部"
+      }
+    ]
+  },
+  "error_msg": ""
+}

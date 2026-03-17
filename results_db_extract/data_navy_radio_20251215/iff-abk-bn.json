@@ -1,0 +1,150 @@
+{
+  "dealStatus": 1,
+  "task_id": "dd94f038-204a-42be-b700-944a2680f24e",
+  "text_id": "iff-abk-bn",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ABK公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "ad4e72bfb138e32c7da2f482fb82cd56",
+            "Name": "ABK公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "IFF系统相关手册、Tetryl炸药安全使用说明、照片提供",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "data_navy_radio_20251215/iff-abk-bn"
+            }
+          }
+        ]
+      },
+      {
+        "name": "BN公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "c88aea67ea2523aa475d302b70b5b657",
+            "Name": "BN公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "IFF系统安装手册、维护手册、电路图、照片提供",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "data_navy_radio_20251215/iff-abk-bn"
+            }
+          }
+        ]
+      },
+      {
+        "name": "PT-658号舰",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "72d2fff596542cee0aeada617ec00c58",
+            "Name": "PT-658号舰",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "博物馆级展示",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "安装情况": "ABK与BN公司的IFF系统已安装",
+              "数据来源": "data_navy_radio_20251215/iff-abk-bn"
+            }
+          }
+        ]
+      },
+      {
+        "name": "IFF系统",
+        "type": "敌我识别系统",
+        "attributes": [
+          {
+            "ID": "b82cd342e29efce5b7d4df9769c22d94",
+            "Name": "IFF系统",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "ABK公司、BN公司",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Mode": "",
+            "Crypto": "",
+            "ReplyDelay": "",
+            "Sensitivity": "",
+            "PeakPower": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "安装平台": "PT-658号舰",
+              "数据来源": "data_navy_radio_20251215/iff-abk-bn"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ABK公司",
+        "predicate": "使用",
+        "object": "IFF系统"
+      },
+      {
+        "subject": "BN公司",
+        "predicate": "使用",
+        "object": "IFF系统"
+      },
+      {
+        "subject": "IFF系统",
+        "predicate": "驻扎",
+        "object": "PT-658号舰"
+      },
+      {
+        "subject": "ABK公司",
+        "predicate": "提供",
+        "object": "IFF系统相关手册"
+      },
+      {
+        "subject": "BN公司",
+        "predicate": "提供",
+        "object": "IFF系统安装手册"
+      }
+    ]
+  },
+  "error_msg": ""
+}

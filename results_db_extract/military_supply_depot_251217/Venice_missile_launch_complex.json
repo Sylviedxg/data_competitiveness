@@ -1,0 +1,175 @@
+{
+  "dealStatus": 1,
+  "task_id": "9fe88d2b-f1b5-4404-8f0b-0deac80141df",
+  "text_id": "Venice_missile_launch_complex",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "威尼斯导弹发射基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "977a361436dc1efefa47df3340639085",
+            "Name": "威尼斯导弹发射基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "美国佛罗里达州威尼斯市海滩",
+              "所属国家": "美国",
+              "描述": "冷战时期的导弹发射设施，主要用于测试美国海军研制的Regulus导弹",
+              "数据来源": "military_supply_depot_251217/Venice_missile_launch_complex"
+            }
+          }
+        ]
+      },
+      {
+        "name": "埃格林空军基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "e2c4a0a1c53b47cf7e28a5706ca9123c",
+            "Name": "埃格林空军基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "美国",
+              "描述": "包含多个导弹测试设施，威尼斯导弹发射基地是其下属设施之一",
+              "数据来源": "military_supply_depot_251217/Venice_missile_launch_complex"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Regulus导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "1b8dfb9a356bb6dddc8aa216e7a1f11f",
+            "Name": "Regulus导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "由美国海军研制，曾搭载于KD2U1型无人机进行测试",
+              "数据来源": "military_supply_depot_251217/Venice_missile_launch_complex"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Bomarc IM99A导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "129bd9bf95ac5abf89a7cf0d6f13a01d",
+            "Name": "Bomarc IM99A导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "1959年9月3日成功拦截Regulus 2导弹，拦截高度为35,000英尺，以超音速飞行",
+              "数据来源": "military_supply_depot_251217/Venice_missile_launch_complex"
+            }
+          }
+        ]
+      },
+      {
+        "name": "KD2U1型无人机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "837b2b63477716c61d72a25518b2ebc9",
+            "Name": "KD2U1型无人机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造国家": "美国",
+              "描述": "搭载Regulus导弹，从威尼斯导弹发射基地发射升空",
+              "数据来源": "military_supply_depot_251217/Venice_missile_launch_complex"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "威尼斯导弹发射基地",
+        "predicate": "位于",
+        "object": "埃格林空军基地"
+      },
+      {
+        "subject": "KD2U1型无人机",
+        "predicate": "使用",
+        "object": "Regulus导弹"
+      },
+      {
+        "subject": "Bomarc IM99A导弹",
+        "predicate": "拦截",
+        "object": "Regulus 2导弹"
+      }
+    ]
+  }
+}

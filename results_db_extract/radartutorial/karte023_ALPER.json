@@ -1,0 +1,80 @@
+{
+  "dealStatus": 1,
+  "task_id": "124face3-9864-41aa-bcb0-acc576611303",
+  "text_id": "karte023_ALPER",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ALPER海军LPI雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "7d2e462517841a5654ba6145acdbaa71",
+            "Name": "ALPER海军LPI雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "Aselsan",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "1 W",
+            "AveragePower": "0.1 W10 mW1 mW(可选择性设置)",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "logosaselsan.png",
+            "ExtendInfo": {
+              "频率": "X波段",
+              "探测范围": "36海里",
+              "天线旋转速度": "20转/分钟",
+              "平均无故障工作时间(MTBCF)": "10,000小时",
+              "技术特点": "LPI(Low-Power Indirect Detection)技术; 频率跳变机制; 天线旁瓣电平较低; 具有区域屏蔽功能(即能够抑制特定区域的干扰信号)",
+              "信号形式": "FMCW(频率调制连续波)",
+              "适用场景": "各种天气条件下的水面目标探测",
+              "数据来源": "radartutorial/karte023_ALPER"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Aselsan",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "8c8398042e5b96dccbd5744c720073eb",
+            "Name": "Aselsan",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "ALPER海军LPI雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte023_ALPER"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ALPER海军LPI雷达",
+        "predicate": "制造",
+        "object": "Aselsan"
+      }
+    ]
+  }
+}

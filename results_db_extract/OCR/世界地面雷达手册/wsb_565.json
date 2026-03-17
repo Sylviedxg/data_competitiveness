@@ -1,0 +1,133 @@
+{
+  "dealStatus": 1,
+  "task_id": "16476ece-e8d9-49b9-a85f-2b34b316d506",
+  "text_id": "未识别型号_565",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "监视雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "1404097cd938570f8d216c964b1567b0",
+            "Name": "监视雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "74公里 (与信标配合时370公里)",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "200千瓦",
+            "AveragePower": "225瓦",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "工作频率": "9000~9160 兆赫",
+              "天线增益": "40分贝",
+              "波束宽度": "方位天线 水平 0.8° 垂直 3°~15° 垂直 0.8°",
+              "数据来源": "世界地面雷达手册/wsb_565"
+            }
+          }
+        ]
+      },
+      {
+        "name": "着陆雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "44e09464c424442329be714393c6b6d7",
+            "Name": "着陆雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "64公里",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "世界地面雷达手册/wsb_565"
+            }
+          }
+        ]
+      },
+      {
+        "name": "识别信标",
+        "type": "敌我识别系统",
+        "attributes": [
+          {
+            "ID": "423fcf0081132ec375524c796cb4f065",
+            "Name": "识别信标",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "9000~9160 兆赫",
+            "Range": "",
+            "Mode": "",
+            "Crypto": "",
+            "ReplyDelay": "",
+            "Sensitivity": "",
+            "PeakPower": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "世界地面雷达手册/wsb_565"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "监视雷达",
+        "predicate": "位于",
+        "object": "方舱"
+      },
+      {
+        "subject": "着陆雷达",
+        "predicate": "位于",
+        "object": "方舱"
+      },
+      {
+        "subject": "识别信标",
+        "predicate": "位于",
+        "object": "方舱"
+      }
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "dealStatus": 1,
+  "task_id": "38840376-3915-4e84-9f98-55c9a3d9b5ad",
+  "text_id": "AGA_Aviation_CG-9_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "CG9",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "c2f3b782066e89bc1d2e220c117d5282",
+            "Name": "CG9",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "运输滑翔机",
+              "国家起源": "美国",
+              "制造商": "AGA航空公司",
+              "项目状态": "已取消",
+              "设计特点": "采用双翼梁结构,可搭载32名士兵",
+              "载载量": "32名士兵",
+              "长度": "63英尺11英寸(19.48米)",
+              "翼展": "108英尺6英寸(33.07米)",
+              "最大飞行速度": "150英里/小时(240公里/小时,130节)",
+              "项目进展": "该项目于1942年6月27日正式立项,计划制造两架原型机(序列号分别为42566975和4256698).虽然模型已经完成并经过检验,但两架原型机均未真正建成.截至1942年12月2日项目取消时:静态测试用的机体已完成55的制造工作;第一架原型机仅完成了部分部件的制造;第二架原型机则完全未完工",
+              "制造情况": "该运输滑翔机从未实际投入生产.AGA航空公司的CG9项目原本是为美国陆军航空队(USAAF)设计的,但最终整个计划被终止",
+              "数据来源": "aircraft_weapon_wiki_20251212/AGA_Aviation_CG-9_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AGA航空公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "3f9cf676e1885a79e124fdf09f6973ce",
+            "Name": "AGA航空公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "航空器制造",
+            "KeyProducts": "CG9运输滑翔机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/AGA_Aviation_CG-9_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军航空队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "fafcf63e4a11cfc13f54b8b3ead2e427",
+            "Name": "美国陆军航空队",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/AGA_Aviation_CG-9_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "CG9",
+        "predicate": "制造",
+        "object": "AGA航空公司"
+      },
+      {
+        "subject": "CG9",
+        "predicate": "设计",
+        "object": "美国陆军航空队"
+      }
+    ]
+  }
+}

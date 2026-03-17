@@ -1,0 +1,141 @@
+{
+  "dealStatus": 1,
+  "task_id": "e801520a-89e1-4e5c-b581-34a5d5017692",
+  "text_id": "karte069_ANFPS74",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANFPS74",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "b613a67336bcc9f54d6a216060d35bf7",
+            "Name": "ANFPS74",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "Budd Electronics公司",
+            "Comments": "原型机运行表现尚可",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "1 MW",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "1963年1月1日",
+            "Status": "被用于相关研究项目",
+            "image_url": "logosbuddlogo.png",
+            "ExtendInfo": {
+              "工作频率": "S波段",
+              "脉冲重复频率(PRF)": "974 Hz",
+              "脉冲宽度": "1秒",
+              "波束宽度": "0.6",
+              "类型": "频率多样性",
+              "部署数量": "182台",
+              "部署地点": "美国(137台), 加拿大(45台)",
+              "数据来源": "radartutorial/karte069_ANFPS74"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Budd Electronics公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "6f5aa5b139e1d1603ac52e79f850d534",
+            "Name": "Budd Electronics公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "ANFPS74雷达",
+            "MajorCustomers": "美国空军",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Budd Electronics公司",
+              "数据来源": "radartutorial/karte069_ANFPS74"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "92c71330037b87fe7a2f78598da0e5a7",
+            "Name": "美国空军",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte069_ANFPS74"
+            }
+          }
+        ]
+      },
+      {
+        "name": "加拿大",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "7a21f1d3c641ca42547d56d2545a6d99",
+            "Name": "加拿大",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte069_ANFPS74"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "9b214fbc52c32e5e32c3359754c77471",
+            "Name": "美国",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte069_ANFPS74"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "美国空军",
+        "predicate": "驻扎",
+        "object": "ANFPS74"
+      },
+      {
+        "subject": "Budd Electronics公司",
+        "predicate": "制造",
+        "object": "ANFPS74"
+      },
+      {
+        "subject": "美国空军",
+        "predicate": "使用",
+        "object": "ANFPS74"
+      }
+    ]
+  }
+}

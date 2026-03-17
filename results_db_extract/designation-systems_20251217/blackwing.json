@@ -1,0 +1,122 @@
+{
+  "dealStatus": 1,
+  "task_id": "ffa004c5-ddfe-498d-8eeb-4911edb20905",
+  "text_id": "blackwing",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AeroVironment",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a931a09e8abd0d6a9d2714f204d7f67e",
+            "Name": "AeroVironment",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "开发无人机",
+            "KeyProducts": "Switchblade 300、Blackwing",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "AeroVironment公司",
+              "数据来源": "designation-systems_20251217/blackwing"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Blackwing",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "6a55e76856722b057358f416ec1e6a2f",
+            "Name": "Blackwing",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "AeroVironment公司",
+            "length": "49.5厘米(19.5英寸)",
+            "weight": "1.8千克(4磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "翼展": "68.6厘米(27英寸)",
+              "直径": "7.6厘米(3英寸)",
+              "推进系统": "电动机",
+              "数据来源": "AeroVironment官方网站、USNI News、European Defense Review、The War Zone、AeroVironment官方新闻稿",
+              "发射方式": "采用直径为3英寸的专用发射装置进行发射，该装置可安装在潜艇的反制武器发射管中",
+              "导航系统": "GPS/INS导航系统",
+              "传感器系统": "EOIR(光电红外)传感器系统",
+              "数据传输功能": "安全的双向宽带数据传输功能",
+              "备注": "由于不同来源提供的数据可能存在细微差异，以下参数仅供参考",
+              "最新更新时间": "2024年9月10日"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Switchblade 300",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "3016a6350afbafa7f263909f6c8c9753",
+            "Name": "Switchblade 300",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "AeroVironment公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "发射装置": "MPL多联装发射器",
+              "数据来源": "designation-systems_20251217/blackwing"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "d9ebe123efefb3b682c838b8dfaa4bbb",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/blackwing"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AeroVironment",
+        "predicate": "制造",
+        "object": "Blackwing"
+      },
+      {
+        "subject": "AeroVironment",
+        "predicate": "制造",
+        "object": "Switchblade 300"
+      },
+      {
+        "subject": "美国海军",
+        "predicate": "使用",
+        "object": "Blackwing"
+      },
+      {
+        "subject": "美国海军",
+        "predicate": "采购",
+        "object": "Blackwing"
+      }
+    ]
+  }
+}

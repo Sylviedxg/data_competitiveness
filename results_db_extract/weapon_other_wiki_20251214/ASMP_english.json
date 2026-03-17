@@ -1,0 +1,216 @@
+{
+  "dealStatus": 1,
+  "task_id": "3faf269a-5676-4e28-a65f-fc63711c5941",
+  "text_id": "ASMP_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ASMP",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "aec2aa5cb58426e51045669892801376",
+            "Name": "ASMP",
+            "c_name": "",
+            "e_name": "",
+            "category": "中程空对地导弹",
+            "origin_country": "法国",
+            "manufacturer": "MBDA公司",
+            "length": "5.38米",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "直径": "380毫米",
+              "质量": "860公斤",
+              "弹头": "TN-81型核弹头",
+              "当量范围": "100至300千吨TNT",
+              "发动机": "液体燃料冲压发动机",
+              "作战范围": "约300公里",
+              "最大飞行速度": "高达3.4马赫",
+              "数据来源": "weapon_other_wiki_20251214/ASMP_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ASMP-A",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "f3524e14a99bddec40c9b61b9c9cca9f",
+            "Name": "ASMP-A",
+            "c_name": "",
+            "e_name": "",
+            "category": "中程空对地导弹",
+            "origin_country": "法国",
+            "manufacturer": "MBDA公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "弹头": "TNA-300kt热核弹头",
+              "当量": "300千吨",
+              "作战范围": "500公里",
+              "最大飞行速度": "3马赫",
+              "数据来源": "weapon_other_wiki_20251214/ASMP_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ASMP-A-R",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "5eee5d5fc15a6ed0a98c9aaa6433e604",
+            "Name": "ASMP-A-R",
+            "c_name": "",
+            "e_name": "",
+            "category": "中程空对地导弹",
+            "origin_country": "法国",
+            "manufacturer": "MBDA公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "弹头": "300千吨当量热核弹头",
+              "作战范围": "500公里或600公里",
+              "尾部尾翼布局": "略有调整",
+              "数据来源": "weapon_other_wiki_20251214/ASMP_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ASN4G",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "1952a53ae63a27c22bfeb40d4a433ebb",
+            "Name": "ASN4G",
+            "c_name": "",
+            "e_name": "",
+            "category": "高超音速巡航导弹",
+            "origin_country": "法国",
+            "manufacturer": "MBDA France公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "推进系统": "超燃冲压发动机",
+              "设计目标射程": "超过1000公里",
+              "数据来源": "weapon_other_wiki_20251214/ASMP_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MBDA公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "8521c70d57949b214d296f56583e0015",
+            "Name": "MBDA公司",
+            "Country": "法国",
+            "FoundedYear": "",
+            "BusinessScope": "导弹系统研发与制造",
+            "KeyProducts": "ASMP、ASMP-A、ASMP-A-R、ASN4G",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/ASMP_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "法国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "ce010a16d8a4ec2dd20bfaa442749c42",
+            "Name": "法国空军",
+            "ServiceBranch": "空军",
+            "Country": "法国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/ASMP_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "法国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "32b981d09d924de3de06fd98427267e2",
+            "Name": "法国海军",
+            "ServiceBranch": "海军",
+            "Country": "法国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/ASMP_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ASMP",
+        "predicate": "制造",
+        "object": "MBDA公司"
+      },
+      {
+        "subject": "ASMP-A",
+        "predicate": "制造",
+        "object": "MBDA公司"
+      },
+      {
+        "subject": "ASMP-A-R",
+        "predicate": "制造",
+        "object": "MBDA公司"
+      },
+      {
+        "subject": "ASN4G",
+        "predicate": "制造",
+        "object": "MBDA France公司"
+      },
+      {
+        "subject": "ASMP",
+        "predicate": "使用",
+        "object": "Dassault Rafale"
+      },
+      {
+        "subject": "ASMP",
+        "predicate": "使用",
+        "object": "Dassault Mirage IV"
+      },
+      {
+        "subject": "ASMP",
+        "predicate": "使用",
+        "object": "Dassault Mirage 2000N"
+      },
+      {
+        "subject": "ASMP",
+        "predicate": "使用",
+        "object": "Dassault Super Tendard"
+      },
+      {
+        "subject": "ASMP-A-R",
+        "predicate": "使用",
+        "object": "法国空军"
+      },
+      {
+        "subject": "ASMP-A-R",
+        "predicate": "使用",
+        "object": "法国海军"
+      }
+    ]
+  },
+  "error_msg": ""
+}

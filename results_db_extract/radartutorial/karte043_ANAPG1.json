@@ -1,0 +1,114 @@
+{
+  "dealStatus": 1,
+  "task_id": "580663f6-e8fb-4f5c-bbb8-d8f5c19b01e5",
+  "text_id": "karte043_ANAPG1",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANAPG1",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "dea26c8c870cc326b937d3261a17dfb8",
+            "Name": "ANAPG1",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "该雷达采用圆锥形扫描模式进行目标跟踪;在搜索模式下,圆锥形扫描与方位角旋转相结合(即所谓的Palmer扫描方式)",
+            "Country": "",
+            "Frequency": "",
+            "Range": "数百英里(NM)",
+            "Altitude": "",
+            "Diameter": "27英寸",
+            "Azimuth": "圆锥形扫描模式",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "125 kW",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "P61黑寡妇夜间战斗机",
+            "Time": "19421943年间",
+            "Status": "",
+            "image_url": "logosBelllogo.prn.png",
+            "ExtendInfo": {
+              "频率": "3000 MHz(S波段)",
+              "脉冲重复频率(PRF)": "1600 Hz",
+              "脉冲宽度": "0.75 s",
+              "探测范围": "数百英里(NM)",
+              "波束宽度": "10",
+              "数据来源": "radartutorial/karte043_ANAPG1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "P61黑寡妇夜间战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "974a4778211f367dfa27d7c236ebf9c3",
+            "Name": "P61黑寡妇夜间战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载": "ANAPG1雷达",
+              "数据来源": "radartutorial/karte043_ANAPG1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "cf444570ec07c1a0995911901c5f9f03",
+            "Name": "Christian Wolff",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "ANAPG1雷达系统教程",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Christian Wolff",
+              "数据来源": "radartutorial/karte043_ANAPG1"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANAPG1",
+        "predicate": "使用",
+        "object": "P61黑寡妇夜间战斗机"
+      },
+      {
+        "subject": "Christian Wolff",
+        "predicate": "制造",
+        "object": "ANAPG1"
+      }
+    ]
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "dealStatus": 1,
+  "task_id": "3a605f7f-0eb0-4431-b363-a030e64e8b29",
+  "text_id": "cg_14-93",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANUPX34(V)雷达系统",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "b3463ff3a5b1326cc88bba734290cee0",
+            "Name": "ANUPX34(V)雷达系统",
+            "Model": "",
+            "Alias": "",
+            "Category": "敌方飞行器识别",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "工作频率": "非合作目标识别(NCTR)模式下的照明技术",
+              "描述": "该系统能够识别敌方飞行器的位置与类型，其工作原理依赖于非合作目标识别(NCTR)模式下的照明技术。当系统接收到相关指令后，会启动对目标区域的照明，并通过处理反射回来的光线来生成潜在敌机的列表。",
+              "数据来源": "fas_20251202/cg_14-93"
+            }
+          }
+        ]
+      },
+      {
+        "name": "CG-47级舰船",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "f1ed37b2d94878f28e2f408fdcd1f4ef",
+            "Name": "CG-47级舰船",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "CG-47级",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "CG-47级舰船操作指南第1493号:在非合作目标识别(NCTR)模式下,自动发射装置可能被激活并加载导弹",
+              "数据来源": "fas_20251202/cg_14-93"
+            }
+          }
+        ]
+      },
+      {
+        "name": "N. Smithson先生",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "9738156bf45bf4e506379202ced6de70",
+            "Name": "N. Smithson先生",
+            "FullName": "N. Smithson",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "PMS400F511",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "职务": "起草人",
+              "通讯号码": "DSN 3325981/703-6025981",
+              "数据来源": "fas_20251202/cg_14-93"
+            }
+          }
+        ]
+      },
+      {
+        "name": "J. Wilson上校",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "09443be8dfe89a44ef122bc9e74a624f",
+            "Name": "J. Wilson上校",
+            "FullName": "J. Wilson",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "PMS400B30A",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "职务": "技术负责人",
+              "通讯号码": "DSN 3327090/703-6027090",
+              "数据来源": "fas_20251202/cg_14-93"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANUPX34(V)雷达系统",
+        "predicate": "使用",
+        "object": "CG-47级舰船"
+      },
+      {
+        "subject": "CG-47级舰船",
+        "predicate": "使用",
+        "object": "ANUPX34(V)雷达系统"
+      },
+      {
+        "subject": "CG-47级舰船",
+        "predicate": "驻扎",
+        "object": "N. Smithson先生"
+      },
+      {
+        "subject": "CG-47级舰船",
+        "predicate": "驻扎",
+        "object": "J. Wilson上校"
+      }
+    ]
+  },
+  "error_msg": ""
+}

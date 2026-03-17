@@ -1,0 +1,190 @@
+{
+  "dealStatus": 1,
+  "task_id": "d5ecb80d-d543-4776-a14f-34e60d9c0aee",
+  "text_id": "981002-takr311",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "NASSCO",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "725e1481513d4f41e0116e59546d2ab6",
+            "Name": "NASSCO",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "造船",
+            "KeyProducts": "战略运输舰",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/981002-takr311"
+            }
+          }
+        ]
+      },
+      {
+        "name": "USNS SISLER",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "6fb9409dc0ee7cf3be1bcbe3cae7bd1d",
+            "Name": "USNS SISLER",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "950英尺",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "1998年",
+            "service_status_code": "已交付",
+            "service_status_name": "已交付使用",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "美国",
+            "ais_type_code": "",
+            "ais_type_name": "战略运输舰",
+            "vessel_class_code": "",
+            "vessel_class_name": "战略运输舰",
+            "vessel_type_code": "",
+            "vessel_type_name": "滚装/滚卸(RORO)型船舶",
+            "owner": "美国海军",
+            "friend_foe": "友方",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "货物载货空间": "39万平方英尺",
+              "数据来源": "fas_20251202/981002-takr311"
+            }
+          }
+        ]
+      },
+      {
+        "name": "USNS WATSON",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "266c3f197220e6ea7a8386d034136e27",
+            "Name": "USNS WATSON",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "1998年7月",
+            "service_status_code": "已交付",
+            "service_status_name": "已交付使用",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "战略运输舰",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/981002-takr311"
+            }
+          }
+        ]
+      },
+      {
+        "name": "USNS DAHL",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "ab25b8f33ff7e096ace2da53a46fe0fe",
+            "Name": "USNS DAHL",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "1998年10月",
+            "service_status_code": "建造中",
+            "service_status_name": "下水",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "战略运输舰",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/981002-takr311"
+            }
+          }
+        ]
+      },
+      {
+        "name": "通用动力公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "decf480794923a8fb31a9bd7adc81dad",
+            "Name": "通用动力公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "海洋集团",
+            "KeyProducts": "NASSCO",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/981002-takr311"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "NASSCO",
+        "predicate": "制造",
+        "object": "USNS SISLER"
+      },
+      {
+        "subject": "NASSCO",
+        "predicate": "制造",
+        "object": "USNS WATSON"
+      },
+      {
+        "subject": "NASSCO",
+        "predicate": "制造",
+        "object": "USNS DAHL"
+      },
+      {
+        "subject": "NASSCO",
+        "predicate": "隶属",
+        "object": "通用动力公司"
+      }
+    ]
+  }
+}

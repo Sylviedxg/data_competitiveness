@@ -1,0 +1,92 @@
+{
+  "dealStatus": 1,
+  "task_id": "39ecc571-4181-47c0-904e-a73d745da7eb",
+  "text_id": "ESK_Mungo_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Mungo ESK",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "b6c1bf1cabf8091fdd504ffb63695b31",
+            "Name": "Mungo ESK",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "德国",
+            "manufacturer": "Krauss-Maffei Wegmann",
+            "length": "4.22米",
+            "weight": "5.3吨",
+            "image_url": "",
+            "ExtendInfo": {
+              "宽度": "1.85米",
+              "高度": "2.25米",
+              "乘员人数": "28人",
+              "主武器": "有时会在车辆顶部安装Heckler Koch GMG机枪",
+              "发动机": "TDI型柴油发动机(排量2.8升,5缸,功率78千瓦/105马力)",
+              "载荷能力": "2,000公斤",
+              "续航里程": "500公里",
+              "最高时速": "110公里/小时",
+              "服役时间": "2005年",
+              "使用单位": "德国陆军",
+              "生产年份": "2005年",
+              "数据来源": "weapon_other_wiki_20251214/ESK_Mungo_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Krauss-Maffei Wegmann",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "444ec8924ccff7a32581a35a3846e83a",
+            "Name": "Krauss-Maffei Wegmann",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "制造装甲车辆",
+            "KeyProducts": "Mungo ESK",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/ESK_Mungo_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "094afe6f332e1851fc7bf57644c97633",
+            "Name": "德国陆军",
+            "ServiceBranch": "陆军",
+            "Country": "德国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/ESK_Mungo_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Mungo ESK",
+        "predicate": "制造",
+        "object": "Krauss-Maffei Wegmann"
+      },
+      {
+        "subject": "Mungo ESK",
+        "predicate": "使用",
+        "object": "德国陆军"
+      }
+    ]
+  },
+  "error_msg": ""
+}

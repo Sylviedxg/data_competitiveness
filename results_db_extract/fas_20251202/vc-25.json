@@ -1,0 +1,178 @@
+{
+  "dealStatus": 1,
+  "task_id": "63dd0ed7-caea-4c39-bae9-8608828ee166",
+  "text_id": "vc-25",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "VC25A",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "834b181c6ca0fe3e5eb09a9b33b9dc95",
+            "Name": "VC25A",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "[vc25dvic282s.jpg](vc25dvic282.jpg), [vc25dvic283s.jpg], [vc25dvic284s.jpg], [vc25dfst9701049s.jpg]",
+            "ExtendInfo": {
+              "制造商": "波音飞机公司",
+              "长度": "231英尺10英寸(70.7米)",
+              "高度": "63英尺5英寸(19.3米)",
+              "翼展": "195英尺8英寸(59.6米)",
+              "速度": "每小时630英里(马赫0.92)",
+              "最大升限": "45,100英尺(13,746米)",
+              "最大起飞重量": "833,000磅(374,850千克)",
+              "航程": "7,800英里(6,800海里,约12,550公里)",
+              "机组人员": "26人(可搭载102名乘客)",
+              "服役时间": "1990年12月8日(机身编号28000), 1990年12月23日(机身编号29000)",
+              "部署情况": "1990年9月6日(第一架飞机), 1991年3月26日(第二架飞机)",
+              "库存信息": "现役数量:2架, 正规部队:2架, 国家警卫队(ANG):0架, 预备队:0架",
+              "数据来源": "fas_20251202/vc-25"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波音飞机公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "fd7645e4b61ab5cebee4c0067dae9b7b",
+            "Name": "波音飞机公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "VC25A",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/vc-25"
+            }
+          }
+        ]
+      },
+      {
+        "name": "总统维护部门",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "33c35d953310d3df4e07f17ad23b16ea",
+            "Name": "总统维护部门",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/vc-25"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国空军机动司令部",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "e7c96da447a6b9429be88f628c2416e3",
+            "Name": "美国空军机动司令部",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/vc-25"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第89空运联队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "ba78909fcafd9f85ed3199b4aa2b6646",
+            "Name": "第89空运联队",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/vc-25"
+            }
+          }
+        ]
+      },
+      {
+        "name": "安德鲁斯空军基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "8d467c0e6f66e36edf27436af4ed3916",
+            "Name": "安德鲁斯空军基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "马里兰州",
+              "国家": "美国",
+              "数据来源": "fas_20251202/vc-25"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "VC25A",
+        "predicate": "制造",
+        "object": "波音飞机公司"
+      },
+      {
+        "subject": "VC25A",
+        "predicate": "驻扎",
+        "object": "安德鲁斯空军基地"
+      },
+      {
+        "subject": "总统维护部门",
+        "predicate": "隶属",
+        "object": "美国空军机动司令部"
+      },
+      {
+        "subject": "第89空运联队",
+        "predicate": "隶属",
+        "object": "美国空军机动司令部"
+      }
+    ]
+  },
+  "error_msg": ""
+}

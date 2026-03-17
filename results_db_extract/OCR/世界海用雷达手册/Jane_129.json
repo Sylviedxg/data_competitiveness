@@ -1,0 +1,120 @@
+{
+  "dealStatus": 1,
+  "task_id": "5cf3f74f-ffcf-4f89-a914-fc091968e101",
+  "text_id": "Jane_129",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "WARF OTHR",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "295b28b269d04f024b1676a376dbb661",
+            "Name": "WARF OTHR",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "750km~3000km",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "1MW",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "工作频段": "6MHz~27MHz",
+              "天线尺寸": "发射天线 孔径 194m，阵列前有延伸 200m 的铜地网",
+              "天线增益": "在 15MHz 时发射天线标称定向增益为 20dB，接收天线为 30dB",
+              "信号形式": "调频连续波",
+              "波束宽度": "-3dB 点，发射波束宽 6^{°} ，接收波束宽 0.5^{°} ，发射波束能以 4^{°} 增量进行步进控制，接收波束能以 0.25^{°} 增量进行步进控制",
+              "研制单位": "美国海军研究所和斯坦福研究所",
+              "装备情况": "1970 年建成，发射机设在加利福尼亚州洛斯特希尔斯市附近，接收站设在加利福尼亚州洛斯巴诺斯市附近，两站相距 185km",
+              "技术特点": "WARF(Wide Aperture Research Facility，宽孔径研究设备)是一部后向散射超视距雷达，由美国海军研究所和斯坦福研究所联合研制。该雷达是双基地的，发射机和接收机相距185km。",
+              "发射天线": "第一个阵列覆盖雷达东侧以 270^{°} N 为中心的 64^{°} 扇区(即由太平洋的东北洋面)：第二个阵列覆盖西侧以 90^{°} N 为中心的 64^{°} 扇区。接收天线阵列的波束可通过开关转换，既可覆盖东侧，又可覆盖西侧，发射天线的第一个阵列由 18 个垂直极化对数周期天线单元组成：第二个阵列由 18 个“折叠三角形单极子”单元组成。接收天线的阵列由 256 对间隔 10m 的 5.5m 垂直鞭状天线组成：每对鞭状天线产生带零值的心脏形波瓣，可抑制后瓣。",
+              "可用度": "作用距离为900km~2000km时，可用度至少为95%：为750km~900km和2000km~3000km时，可用度至少为50%",
+              "后向散射信号接收方式": "后向散射信号由方位上相隔0.25°或0.5°的5个连续波束同时接收，接收机的输出被采样、处理和复制，供操作员分析",
+              "数据来源": "世界海用雷达手册/Jane_129"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军研究所",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "772d5bc28aecd436d08a70d6c9d54d0b",
+            "Name": "美国海军研究所",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "研制单位": "WARF OTHR",
+              "数据来源": "世界海用雷达手册/Jane_129"
+            }
+          }
+        ]
+      },
+      {
+        "name": "斯坦福研究所",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "7ba4438897a55d2a6470decdfdfdd3a2",
+            "Name": "斯坦福研究所",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "研制单位": "WARF OTHR",
+              "数据来源": "世界海用雷达手册/Jane_129"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "美国海军研究所",
+        "predicate": "制造",
+        "object": "WARF OTHR"
+      },
+      {
+        "subject": "斯坦福研究所",
+        "predicate": "制造",
+        "object": "WARF OTHR"
+      },
+      {
+        "subject": "WARF OTHR",
+        "predicate": "位于",
+        "object": "加利福尼亚州洛斯特希尔斯市"
+      },
+      {
+        "subject": "WARF OTHR",
+        "predicate": "位于",
+        "object": "加利福尼亚州洛斯巴诺斯市"
+      }
+    ]
+  }
+}

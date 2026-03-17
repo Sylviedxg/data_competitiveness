@@ -1,0 +1,96 @@
+{
+  "dealStatus": 1,
+  "task_id": "5f6d8c29-f2b1-4444-aaad-ae3ce805416a",
+  "text_id": "AN_ALE-55_fiber-optic_towed_decoy_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ALE55",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "5787431beee97b80ec3d372855d2ebaa",
+            "Name": "ALE55",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "BAE Systems Electronic Systems",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "用途": "保护战斗机免受雷达制导的空对空导弹和地对空导弹的攻击",
+              "平台": "B1B枪骑兵轰炸机、FA18E超级大黄蜂战斗机",
+              "开发背景": "由BAE Systems Electronic Systems公司开发，于2004年正式投入使用，至今已生产超过3,800套",
+              "工作频率范围": "135赫兹（对应波长29.9800.86厘米）",
+              "防御机制": "干扰层、偏转机制、欺骗机制",
+              "成本": "2007年的单价为38,500美元（相当于2024年的约58,383美元）",
+              "集成方式": "与飞机的内部电子战系统（如ANALQ214）集成，共同执行雷达干扰与欺骗任务",
+              "命名规则": "根据联合电子类型命名系统（JETDS），ANALE55代表美国陆军/海军第55款机载电子对抗设备",
+              "特点": "采用光纤传输技术；具备多重干扰频率，可同时应对多个雷达威胁；支持多种防御策略（干扰、偏转、欺骗）",
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/AN_ALE-55_fiber-optic_towed_decoy_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ANALQ214",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "561199847e15d8ed00dc24e8772d8f8f",
+            "Name": "ANALQ214",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "与ALE55集成，共同执行雷达干扰与欺骗任务",
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/AN_ALE-55_fiber-optic_towed_decoy_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "BAE Systems Electronic Systems",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "dbe03dd63a8b90dab112970fc5925b42",
+            "Name": "BAE Systems Electronic Systems",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "电子战系统开发",
+            "KeyProducts": "ALE55",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "BAE Systems Electronic Systems",
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/AN_ALE-55_fiber-optic_towed_decoy_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ALE55",
+        "predicate": "集成",
+        "object": "ANALQ214"
+      },
+      {
+        "subject": "BAE Systems Electronic Systems",
+        "predicate": "制造",
+        "object": "ALE55"
+      }
+    ]
+  }
+}

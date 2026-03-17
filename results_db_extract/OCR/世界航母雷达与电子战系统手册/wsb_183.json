@@ -1,0 +1,80 @@
+{
+  "dealStatus": 1,
+  "task_id": "7aa74c34-8672-4b11-922b-6cd63a368a0d",
+  "text_id": "未识别型号_183",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "海豚",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "721a283333df63c4ef40ca4d8c9e70b4",
+            "Name": "海豚",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "反潜/搜救直升机",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "旋翼直径": "11.93m",
+              "机长": "13.68m",
+              "机高": "4.01m",
+              "空重": "2180kg",
+              "最大有效载荷": "1600kg",
+              "最大起飞重量": "4100kg",
+              "最大航速": "296km/h",
+              "最大巡航速度": "278km/h",
+              "最大爬升率": "9.0m/s",
+              "实用升限": "4575m",
+              "最大航程": "865km",
+              "续航时间": "4.6h",
+              "机组人员": "2人",
+              "数据来源": "世界航母雷达与电子战系统手册/wsb_183"
+            }
+          }
+        ]
+      },
+      {
+        "name": "法国宇航公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "65e03ac29955227c4239327404cee165",
+            "Name": "法国宇航公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "直升机制造",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "世界航母雷达与电子战系统手册/wsb_183"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "海豚",
+        "predicate": "制造",
+        "object": "法国宇航公司"
+      }
+    ]
+  }
+}

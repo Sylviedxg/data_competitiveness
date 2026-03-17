@@ -1,0 +1,177 @@
+{
+  "dealStatus": 1,
+  "task_id": "9dc0bc1a-054e-45b9-a387-e06a613334b5",
+  "text_id": "Royal_Aircraft_Factory_F.E.9_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "F.E.9",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "eed01e2e3f8efb451a6abd5a90565c1e",
+            "Name": "F.E.9",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "双座战斗机",
+            "category_name": "",
+            "country_code": "英国",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "皇家飞机工厂(Royal Aircraft Factory)",
+              "制造数量": "仅制造了3架",
+              "长度": "8.61米",
+              "上翼展": "11.519米",
+              "下翼展": "8.973米",
+              "高度": "2.97米",
+              "翼面积": "33.9平方米",
+              "总重量": "1,125公斤",
+              "动力系统": "一台Hispano-Suiza 8 V8发动机(200马力)",
+              "最大速度": "海平面处105英里/小时(169公里/小时)",
+              "升限": "4,700米",
+              "爬升时间": "5,000米:8分25秒; 10,000米:19分50秒",
+              "武器配置": "观察员座舱内配备了一挺.303口径刘易斯机枪(Lewis Gun); 驾驶员座舱旁还安装了一挺刘易斯机枪",
+              "服役单位": "英国皇家飞行队(Royal Flying Corps),具体包括第78中队(No. 78 Squadron RAF)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Royal_Aircraft_Factory_F.E.9_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "皇家飞机工厂",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "19aead8cf7a73c59f3288f58a825922b",
+            "Name": "皇家飞机工厂",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "F.E.9",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Royal_Aircraft_Factory_F.E.9_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Hispano-Suiza 8 V8发动机",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "d826190723219158a329e117d5c98352",
+            "Name": "Hispano-Suiza 8 V8发动机",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "英国",
+            "manufacturer": "Hispano-Suiza",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功率": "200马力",
+              "数据来源": "aircraft_weapon_wiki_20251212/Royal_Aircraft_Factory_F.E.9_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "刘易斯机枪",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "8f8dc4a0f97ce0ca37379247735a0db5",
+            "Name": "刘易斯机枪",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "口径": ".303",
+              "数据来源": "aircraft_weapon_wiki_20251212/Royal_Aircraft_Factory_F.E.9_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "皇家飞行队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "29d69f5f3cddb6f22ef5a5d48f57cb35",
+            "Name": "皇家飞行队",
+            "ServiceBranch": "空军",
+            "Country": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Royal_Aircraft_Factory_F.E.9_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第78中队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "b107c5b33a1a9ef136c2fac1a0b4d76e",
+            "Name": "第78中队",
+            "ServiceBranch": "空军",
+            "Country": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Royal_Aircraft_Factory_F.E.9_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "F.E.9",
+        "predicate": "制造",
+        "object": "皇家飞机工厂"
+      },
+      {
+        "subject": "F.E.9",
+        "predicate": "使用",
+        "object": "Hispano-Suiza 8 V8发动机"
+      },
+      {
+        "subject": "F.E.9",
+        "predicate": "使用",
+        "object": "刘易斯机枪"
+      },
+      {
+        "subject": "F.E.9",
+        "predicate": "服役",
+        "object": "皇家飞行队"
+      },
+      {
+        "subject": "皇家飞行队",
+        "predicate": "包含",
+        "object": "第78中队"
+      }
+    ]
+  }
+}

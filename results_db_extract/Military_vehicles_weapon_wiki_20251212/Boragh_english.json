@@ -1,0 +1,121 @@
+{
+  "dealStatus": 1,
+  "task_id": "32422cd0-df62-4514-bc15-259ddf9acae3",
+  "text_id": "Boragh_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Boragh",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "f3d5ea96df3b2727847277299768acb4",
+            "Name": "Boragh",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "伊朗(Iran)",
+            "manufacturer": "伊朗国防工业组织(Defense Industries Organization, DIO)",
+            "length": "6.72米",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "质量": "13吨",
+              "宽度": "3.10米",
+              "高度": "1.66米",
+              "乘员": "3人(可搭载8名士兵)",
+              "装甲材料": "焊接成型钢",
+              "主要武器": "12.7毫米DShK重机枪(1000发弹药), 30毫米火炮, 120毫米迫击炮或Toophan反坦克导弹发射器",
+              "发动机": "V8柴油发动机,功率330马力(246千瓦)",
+              "续航里程": "公路行驶时550公里,越野行驶时约45公里",
+              "其他特点": "具备两栖能力;配备NBC防护系统及红外夜视设备",
+              "设计背景": "Boragh据信是基于中国BMP-1装甲人员运输车通过逆向工程进行改进和升级后的产物。其改进措施包括减轻车辆重量提升公路行驶速度以及增强装甲防护性能。该车型具备全面的防护能力,并配备了NBC防护系统与红外夜视装置。",
+              "衍生型号": "迫击炮运输车: 配备120毫米迫击炮;火力增强型: 主武器为DShK重机枪,部分车型加装了全包围式装甲防护罩;步兵战车(IFV): 武器系统升级为2A42 30毫米自动炮;反坦克导弹型: 配备反坦克导弹发射系统;防空型: 配备23毫米高射炮,用于火力支援",
+              "部署情况": "截至2000年,伊朗共有约40辆Boragh装甲人员运输车在役;截至2005年2008年及2023年,这一数字上升至140辆。此外,苏丹还从伊朗订购了10辆Boragh装甲车(型号称为Khatim)",
+              "备注": "Boragh的名称源自伊斯兰神话中的神马Buraq",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Boragh_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "伊朗国防工业组织",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "30331e6d07acae7cd0e4d9f95c263541",
+            "Name": "伊朗国防工业组织",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "军事装备生产",
+            "KeyProducts": "Boragh装甲人员运输车",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Boragh_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "苏丹",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "59bb1be267f21b98d18e65edc119cd2a",
+            "Name": "苏丹",
+            "Code": "SDN",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Boragh_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Khatim",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "e667ea14a62b37ca39fdb654a555b34d",
+            "Name": "Khatim",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "伊朗",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "苏丹订购的Boragh装甲车型号",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Boragh_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Boragh",
+        "predicate": "制造",
+        "object": "伊朗国防工业组织"
+      },
+      {
+        "subject": "苏丹",
+        "predicate": "采购",
+        "object": "Khatim"
+      },
+      {
+        "subject": "Khatim",
+        "predicate": "隶属",
+        "object": "Boragh"
+      }
+    ]
+  }
+}

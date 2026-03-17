@@ -1,0 +1,86 @@
+{
+  "dealStatus": 1,
+  "task_id": "84af79b9-578e-4b94-9a37-7c82c30a7dd2",
+  "text_id": "Kian_UAV_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Kian",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "057ca3ef53a98424ea4c2993d6f8f2c0",
+            "Name": "Kian",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "伊朗(Iran)",
+            "manufacturer": "伊朗空军(Islamic Republic of Iran Air Force)的无人机研发团队",
+            "length": "4.5米(15英尺)",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "飞行距离": "能够持续飞行超过1,000公里",
+              "升限": "可升至海拔5,000米",
+              "翼展": "约3.5至4米",
+              "燃料携带量": "由于其坚固的机翼结构(专为亚音速飞行设计),Kian2能够携带更多燃料",
+              "动力系统": "内置小型燃气涡轮喷气发动机(可能属于涡轮喷气式)",
+              "进气口设计": "采用先进的设计方案,与机身及侧面表面齐平",
+              "飞行性能": "三角翼布局提升了机动性,从而在高速飞行时实现更高的目标摧毁精度",
+              "启动方式": "类似Kian1,Kian2同样使用固体燃料作为启动能源,以帮助喷气发动机达到工作状态",
+              "作战与防御用途": "该无人机具备高速拦截侦察及长时间续航能力,适用于执行精确打击任务",
+              "数据来源": "aircraft_weapon_wiki_20251212/Kian_UAV_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "伊朗伊斯兰共和国军队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "89a0769fac4ab1cfcf02f75cb4a06f71",
+            "Name": "伊朗伊斯兰共和国军队",
+            "ServiceBranch": "军队",
+            "Country": "伊朗(Iran)",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Kian_UAV_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "伊朗空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "fae0a51f33292f0d83826bbc2e009bec",
+            "Name": "伊朗空军",
+            "ServiceBranch": "空军",
+            "Country": "伊朗(Iran)",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Kian_UAV_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Kian",
+        "predicate": "制造",
+        "object": "伊朗空军(Islamic Republic of Iran Air Force)的无人机研发团队"
+      },
+      {
+        "subject": "Kian",
+        "predicate": "使用",
+        "object": "伊朗伊斯兰共和国军队(Islamic Republic of Iran Army)"
+      }
+    ]
+  }
+}

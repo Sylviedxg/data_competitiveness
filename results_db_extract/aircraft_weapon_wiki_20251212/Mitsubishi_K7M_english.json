@@ -1,0 +1,89 @@
+{
+  "dealStatus": 1,
+  "task_id": "1b136ad0-4acd-4cb8-aa97-9c7b0f7e4573",
+  "text_id": "Mitsubishi_K7M_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "三菱K7M",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "f3fec90fa8667d2f0c3c443bad61c141",
+            "Name": "三菱K7M",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "教练机(实验性飞机)",
+              "制造商": "三菱",
+              "生产国家": "日本",
+              "主要使用者": "日本帝国海军(Imperial Japanese Navy Air Service)",
+              "制造数量": "2架",
+              "机组人员": "2人",
+              "载客量": "5名学员 2名教官",
+              "长度": "13.23米",
+              "翼展": "19.96米",
+              "高度": "3.45米",
+              "空重": "2,558千克",
+              "总重": "3,810千克",
+              "动力系统": "2台Gasuden Tempu径向活塞发动机(每台功率250千瓦/340马力)",
+              "最大速度": "260公里/小时(160英里/小时)",
+              "巡航速度": "180公里/小时(110英里/小时)",
+              "航程": "950公里",
+              "实用升限": "5,800米",
+              "武器装备": "2挺7.7毫米机枪 可携带炸弹重量:最大90千克",
+              "数据来源": "aircraft_weapon_wiki_20251212/Mitsubishi_K7M_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Gasuden Tempu",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "82c2a1bf36aa51ac25d753f00241236a",
+            "Name": "Gasuden Tempu",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "径向活塞发动机",
+              "功率": "250千瓦/340马力",
+              "数据来源": "aircraft_weapon_wiki_20251212/Mitsubishi_K7M_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "三菱K7M",
+        "predicate": "使用",
+        "object": "Gasuden Tempu"
+      }
+    ]
+  }
+}

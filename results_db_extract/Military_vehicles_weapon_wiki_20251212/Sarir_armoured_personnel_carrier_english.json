@@ -1,0 +1,94 @@
+{
+  "dealStatus": 1,
+  "task_id": "e0d33b37-3c61-45c0-a159-b51c833aecdd",
+  "text_id": "Sarir_armoured_personnel_carrier_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Sarir",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "552992f309484a3c0101157566e3ed3e",
+            "Name": "Sarir",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "伊朗(Iran)",
+            "manufacturer": "伊朗国防工业组织(Defense Industries Organization, DIO)",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "乘员": "2人;可搭载8名乘客",
+              "装甲材料": "焊接钢",
+              "主武器": "14.5毫米KPV重机枪",
+              "辅助武器": "轻武器",
+              "发动机": "柴油发动机",
+              "底盘类型": "4x4",
+              "简介": "Sarir是一款由伊朗国防工业组织开发的4x4越野装甲人员运输车,专为伊朗伊斯兰革命卫队设计。该车辆于2012年初在伊朗伊斯兰革命卫队的Shohadaye Vahdat军事演习中首次公开亮相。其主武器为14.5毫米KPV重机枪,炮塔设计类似于俄罗斯的BTR系列装甲车。与Rakhsh APC类似,Sarir的发动机位于车辆前方,从而为车内士兵提供了更多空间。该车配备了多种国产通信系统以保障与指挥中心的联络;车尾装有两根大型天线。士兵通过后部的两扇门进入车厢。其装甲采用焊接钢材质,能够有效抵御12.7毫米口径机枪的攻击;士兵可通过车身的侧部射击口进行射击。",
+              "备注": "根据2020年发布的伊朗军用车辆清单,Sarir/Talaiye仅处于原型阶段,尚未投入批量生产。",
+              "操作单位": "伊朗伊斯兰革命卫队(IRGC)",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Sarir_armoured_personnel_carrier_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "伊朗伊斯兰革命卫队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "8c7f2503d46999518f25f1ce5d00fa6e",
+            "Name": "伊朗伊斯兰革命卫队",
+            "ServiceBranch": "革命卫队",
+            "Country": "伊朗(Iran)",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Sarir_armoured_personnel_carrier_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "伊朗国防工业组织",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "f05ca9b47b9e33ae4cdec592257518b7",
+            "Name": "伊朗国防工业组织",
+            "Country": "伊朗(Iran)",
+            "FoundedYear": "",
+            "BusinessScope": "军用车辆制造",
+            "KeyProducts": "Sarir装甲人员运输车",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Sarir_armoured_personnel_carrier_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Sarir",
+        "predicate": "制造",
+        "object": "伊朗国防工业组织"
+      },
+      {
+        "subject": "Sarir",
+        "predicate": "操作",
+        "object": "伊朗伊斯兰革命卫队"
+      },
+      {
+        "subject": "伊朗伊斯兰革命卫队",
+        "predicate": "使用",
+        "object": "Sarir"
+      }
+    ]
+  }
+}

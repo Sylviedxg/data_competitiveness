@@ -1,0 +1,123 @@
+{
+  "dealStatus": 1,
+  "task_id": "c24f01bf-af48-4f86-980a-3da1a5c7cc50",
+  "text_id": "Leighton_Auxiliary_Field",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "莱顿辅助机场",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "32b5af1f68cc3dda29c857d2a31d1d01",
+            "Name": "莱顿辅助机场",
+            "acquire_time": "1941年之后",
+            "icao": "",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "",
+            "apttype_name": "辅助机场",
+            "country_code": "",
+            "country_name": "美国",
+            "state": "",
+            "city": "",
+            "full_name": "阿拉巴马州的莱顿市",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "",
+            "taf_elevation_m": "",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "airport_use": "被重新改造为农田",
+            "runways_count": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "莱顿辅助机场",
+              "数据来源": "military_supply_depot_251217/Leighton_Auxiliary_Field"
+            }
+          }
+        ]
+      },
+      {
+        "name": "考特兰陆军机场",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "f2273fb300ee8390ec12d2054db052a5",
+            "Name": "考特兰陆军机场",
+            "acquire_time": "",
+            "icao": "",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "",
+            "apttype_name": "陆军机场",
+            "country_code": "",
+            "country_name": "美国",
+            "state": "",
+            "city": "",
+            "full_name": "",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "",
+            "taf_elevation_m": "",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "airport_use": "",
+            "runways_count": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "考特兰陆军机场",
+              "数据来源": "military_supply_depot_251217/Leighton_Auxiliary_Field"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军航空队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "217665853f604855747c7d0520774b72",
+            "Name": "美国陆军航空队",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Leighton_Auxiliary_Field"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "莱顿辅助机场",
+        "predicate": "隶属",
+        "object": "美国陆军航空队"
+      },
+      {
+        "subject": "莱顿辅助机场",
+        "predicate": "位于",
+        "object": "阿拉巴马州的莱顿市"
+      },
+      {
+        "subject": "莱顿辅助机场",
+        "predicate": "作为配套设施使用",
+        "object": "考特兰陆军机场"
+      }
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "dealStatus": 1,
+  "task_id": "fb771e5c-5adf-43af-872e-a9925b4e40b9",
+  "text_id": "karte007_ANSPS57",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANSPS57",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "7141c032a591e98b85c9f3ab12311577",
+            "Name": "ANSPS57",
+            "Model": "",
+            "Alias": "",
+            "Category": "X波段(IEEE命名方式)或I波段(北约命名方式)",
+            "Role": "",
+            "Manufacturer": "RIDGE ELECTRONICS",
+            "Comments": "该雷达于20世纪50年代末投入使用,取代了原有的Bendix MR4雷达",
+            "Country": "",
+            "Frequency": "9375 50 MHz(X波段)",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "3 kW",
+            "AveragePower": "",
+            "RPM": "25",
+            "Platform": "",
+            "Time": "20世纪50年代末",
+            "Status": "",
+            "image_url": "picimg11800701s.jpg",
+            "ExtendInfo": {
+              "脉冲重复频率(PRF)": "2 kHz 或 1 kHz",
+              "脉冲宽度": "0.1 秒 或 0.2 秒",
+              "探测范围": "16 海里(约 30 公里)",
+              "描述": "专为美国海岸警卫队设计,用于小型船舶的搜索与导航任务",
+              "数据来源": "radartutorial/karte007_ANSPS57"
+            }
+          }
+        ]
+      },
+      {
+        "name": "RIDGE ELECTRONICS",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "f4a859831d2ddce7d7bd2bab07a5e32d",
+            "Name": "RIDGE ELECTRONICS",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "ANSPS57雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "RIDGE ELECTRONICS",
+              "数据来源": "radartutorial/karte007_ANSPS57"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海岸警卫队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "2df594f4471249bce8949cded38b8ab1",
+            "Name": "美国海岸警卫队",
+            "ServiceBranch": "海岸警卫队",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte007_ANSPS57"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANSPS57",
+        "predicate": "制造",
+        "object": "RIDGE ELECTRONICS"
+      },
+      {
+        "subject": "ANSPS57",
+        "predicate": "使用",
+        "object": "美国海岸警卫队"
+      }
+    ]
+  }
+}

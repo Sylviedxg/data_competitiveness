@@ -1,0 +1,122 @@
+{
+  "dealStatus": 1,
+  "task_id": "e4c7d601-a568-4718-8c49-0d6756283c0d",
+  "text_id": "karte048_ECaptor",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ECaptor",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "6acc95468d71b6b1715716a719d3f56f",
+            "Name": "ECaptor",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "超过9千瓦",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "l.png",
+            "ExtendInfo": {
+              "频率范围": "I波段",
+              "探测距离": "NM(具体单位未提供,可能为公里)",
+              "天线类型": "主动式相控阵天线",
+              "模块化发射/接收单元数量": "1626个",
+              "模块化发射/接收单元名称": "Standardized Modular Transmit/Receive Modules (SMTRM)",
+              "冷却技术": "蒸发冷却技术",
+              "所属平台": "Eurofighter Typhoon战斗机",
+              "数据来源": "radartutorial/karte048_ECaptor"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Eurofighter Typhoon",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "9745f793d37ffa656108b63852a0c8df",
+            "Name": "Eurofighter Typhoon",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属雷达": "ECaptor",
+              "数据来源": "radartutorial/karte048_ECaptor"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "c35d70257a9a5e5fadfc10d20952d3b4",
+            "Name": "Christian Wolff",
+            "FullName": "",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "作者信息": "Christian Wolff",
+              "数据来源": "radartutorial/karte048_ECaptor"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ECaptor",
+        "predicate": "使用",
+        "object": "Eurofighter Typhoon"
+      },
+      {
+        "subject": "Eurofighter Typhoon",
+        "predicate": "使用",
+        "object": "ECaptor"
+      }
+    ]
+  }
+}

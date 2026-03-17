@@ -1,0 +1,153 @@
+{
+  "dealStatus": 1,
+  "task_id": "e9473610-904b-4023-8166-513aafb2f380",
+  "text_id": "Hmawbi_Air_Base",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Hmawbi空军基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "8806d0573a7f539a5aaa05fe1f5fb922",
+            "Name": "Hmawbi空军基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "第56中队",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "缅甸(Burma)的仰光地区(Yangon Region),具体隶属于Hmawbi镇(Hmawbi Township)",
+              "所有者": "缅甸武装部队(Myanmar Armed Forces)",
+              "运营方": "缅甸空军(Myanmar Air Force)",
+              "管理单位": "东部作战司令部(Eastern SOC)",
+              "海拔高度": "22米(72英尺)",
+              "跑道编号": "0927",
+              "长度": "2,440米(8,005英尺)",
+              "材质": "沥青",
+              "建造时间": "1945年",
+              "历史使用单位": "英国皇家空军(Royal Air Force)",
+              "操作装备": "米-17(Mil Mi-17)直升机",
+              "数据来源": "military_supply_depot_251217/Hmawbi_Air_Base"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第56中队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "805a1ec28cb96b0d39b48ee1fcbd6444",
+            "Name": "第56中队",
+            "ServiceBranch": "空军",
+            "Country": "缅甸",
+            "image_url": "",
+            "ExtendInfo": {
+              "驻扎地点": "Hmawbi空军基地",
+              "操作装备": "米-17(Mil Mi-17)直升机",
+              "数据来源": "military_supply_depot_251217/Hmawbi_Air_Base"
+            }
+          }
+        ]
+      },
+      {
+        "name": "米-17直升机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "96eb85b651eca9ccdb56b7d098eb7705",
+            "Name": "米-17直升机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造国家": "苏联/俄罗斯",
+              "制造商": "米高扬设计局(MiG Design Bureau)",
+              "操作单位": "第56中队",
+              "数据来源": "military_supply_depot_251217/Hmawbi_Air_Base"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Hmawbi空军基地",
+        "predicate": "驻扎",
+        "object": "第56中队"
+      },
+      {
+        "subject": "第56中队",
+        "predicate": "操作",
+        "object": "米-17直升机"
+      },
+      {
+        "subject": "Hmawbi空军基地",
+        "predicate": "位于",
+        "object": "缅甸(Burma)的仰光地区(Yangon Region)"
+      },
+      {
+        "subject": "Hmawbi空军基地",
+        "predicate": "隶属",
+        "object": "Hmawbi镇"
+      },
+      {
+        "subject": "Hmawbi空军基地",
+        "predicate": "运营方",
+        "object": "缅甸空军"
+      },
+      {
+        "subject": "Hmawbi空军基地",
+        "predicate": "所有者",
+        "object": "缅甸武装部队"
+      },
+      {
+        "subject": "Hmawbi空军基地",
+        "predicate": "管理单位",
+        "object": "东部作战司令部"
+      },
+      {
+        "subject": "Hmawbi空军基地",
+        "predicate": "使用",
+        "object": "英国皇家空军"
+      },
+      {
+        "subject": "Hmawbi空军基地",
+        "predicate": "建造时间",
+        "object": "1945年"
+      }
+    ]
+  }
+}

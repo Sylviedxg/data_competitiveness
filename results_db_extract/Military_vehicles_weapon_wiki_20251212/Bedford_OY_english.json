@@ -1,0 +1,115 @@
+{
+  "dealStatus": 1,
+  "task_id": "8ca6b2d1-0e8a-4192-a2da-9b536a73600b",
+  "text_id": "Bedford_OY_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Bedford OY",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "712e42800a13954924e848d0a27faffa",
+            "Name": "Bedford OY",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Bedford Vehicles",
+            "length": "6.22米(20英尺5英寸)",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "生产时间": "1939-1953年",
+              "总产量": "72,385辆(其中1940-1945年间生产了约25,000辆)",
+              "组装地点": "卢顿(Luton)",
+              "车辆类型": "军用卡车",
+              "车身结构": "平板卡车(flatbed truck)或油罐车(tank truck)",
+              "动力系统": "前置发动机(front-engine, rear-wheel-drive layout),后轮驱动(rear-wheel drive),4x4驱动模式",
+              "排量": "3.5升",
+              "马力": "72马力",
+              "类型": "直列六缸汽油发动机(straight-six petrol engine)",
+              "传动系统": "手动四速变速箱(manual four-speed transmission)",
+              "宽度": "2.18米(7英尺2英寸)",
+              "高度": "3.09米(10英尺2英寸)",
+              "整备质量": "6,568千克(6.46长吨)",
+              "发动机": "6缸直列发动机,排量为3,519立方厘米(214立方英寸),液冷系统",
+              "马力输出": "在3,000转/分钟时输出72马力",
+              "制动系统": "液压制动系统,配备真空助力装置",
+              "轮胎规格": "10.5016英寸",
+              "燃油类型": "汽油",
+              "燃油容量": "145升",
+              "续航里程": "约450公里(280英里)",
+              "最高时速": "约65公里/小时",
+              "变体车型": "OYD:通用型军用卡车;OYC:油罐车版本(用于运输水或燃料);OWD:短轴距版本(载重3吨);OWC:长轴距版本;OWL:5吨载重巴士;OX:短轴距车型(载重30英担/1.5吨);OXD:进一步改进的军用卡车版本(用于国内防御)",
+              "历史背景": "Bedford OY由Bedford Vehicles公司为英国武装部队制造,于1939年正式投入使用。该车型基于Bedford公司的O系列商用卡车设计,前端经过改装,后轮采用单轮胎配置。OYD主要用于一般军事用途;OYC则专门用于运输水或燃料。这两种卡车在第二次世界大战期间及战后被广泛使用,后来逐渐被Bedford RL取代。",
+              "图片说明": "1941年10月2日,Bumper演习中,士兵们正在操作一辆Bedford OYD卡车。2011年英国War Peace展览上的Bedford OXD车型展示。",
+              "备注": "在当时的分类体系中,载重量低于1吨的卡车被称为load carrier,载重量超过3吨的卡车被称为lorry;任何能够牵引或拖拽物体的车辆均被归类为tractor",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Bedford_OY_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Bedford Vehicles",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "616c067785cc098bbbe5c3ad8788e1b1",
+            "Name": "Bedford Vehicles",
+            "Country": "英国",
+            "FoundedYear": "",
+            "BusinessScope": "制造军用卡车",
+            "KeyProducts": "Bedford OY",
+            "MajorCustomers": "英国武装部队",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Bedford Vehicles",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Bedford_OY_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "通用汽车公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "aec407b3feb2260a1bb1d33817ffb5d9",
+            "Name": "通用汽车公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "汽车制造",
+            "KeyProducts": "Bedford Vehicles",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "通用汽车公司",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Bedford_OY_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Bedford OY",
+        "predicate": "制造",
+        "object": "Bedford Vehicles"
+      },
+      {
+        "subject": "Bedford Vehicles",
+        "predicate": "隶属",
+        "object": "通用汽车公司"
+      },
+      {
+        "subject": "Bedford OY",
+        "predicate": "驻扎",
+        "object": "英国武装部队"
+      }
+    ]
+  }
+}

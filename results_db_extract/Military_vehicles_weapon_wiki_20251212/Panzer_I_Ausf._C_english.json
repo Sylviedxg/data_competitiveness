@@ -1,0 +1,122 @@
+{
+  "dealStatus": 1,
+  "task_id": "0006db85-4bd5-4257-8fc0-5bf60cdc781d",
+  "text_id": "Panzer_I_Ausf._C_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Panzerkampfwagen I Ausf. C",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "000c1059ee54f6a404d109bc4f07eb8b",
+            "Name": "Panzerkampfwagen I Ausf. C",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "纳粹德国",
+            "manufacturer": "KraussMaffei和DaimlerBenz",
+            "length": "4.19米(13英尺9英寸)",
+            "weight": "8吨",
+            "image_url": "",
+            "ExtendInfo": {
+              "宽度": "1.92米(6英尺4英寸)",
+              "高度": "1.94米(6英尺4英寸)",
+              "乘员": "2人(指挥官和驾驶员)",
+              "装甲厚度": "最大1030毫米(0.391.18英寸)",
+              "主武器": "1挺7.92毫米反坦克步枪(Einbauwaffe 141)",
+              "发动机": "液冷式Maybach HL 45P六缸直列发动机",
+              "功率": "150马力(110千瓦)",
+              "续航里程": "公路行驶300公里,越野行驶110公里",
+              "最高速度": "79公里/小时",
+              "服役历史": "19431945年",
+              "使用者": "纳粹德国",
+              "作战用途": "第二次世界大战",
+              "生产情况": "设计于19391942年,由KraussMaffei和DaimlerBenz联合制造,共生产40辆(序列号1501150140)",
+              "特点": "采用了式交错排列的履带结构",
+              "开发过程": "研发工作始于1939年秋季,由KraussMaffei和DaimlerBenz根据德国国防军的指令共同完成,旨在打造一款适用于空降部队的轻型坦克",
+              "装甲与武器系统": "使用Mauser E.W. 141半自动火炮,发射7.92毫米弹药",
+              "发动机性能": "功率较高(150马力),但单位重量下的动力输出较低(18.8马力/吨)",
+              "作战表现": "在巴巴罗萨行动(Operation Barbarossa)中仍能有效清除轻武器火力并阻止敌方防御部队",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Panzer_I_Ausf._C_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "KraussMaffei",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "d423070f9031395add41ae68518ca356",
+            "Name": "KraussMaffei",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "制造坦克",
+            "KeyProducts": "Panzerkampfwagen I Ausf. C",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Panzer_I_Ausf._C_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DaimlerBenz",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "5d1f8fa77b9521247f4ac05bf95fb89d",
+            "Name": "DaimlerBenz",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "制造坦克",
+            "KeyProducts": "Panzerkampfwagen I Ausf. C",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Panzer_I_Ausf._C_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国第1装甲师",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "6bfd2c7f74d6e3255b0bd4a086077521",
+            "Name": "德国第1装甲师",
+            "ServiceBranch": "装甲部队",
+            "Country": "纳粹德国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Panzer_I_Ausf._C_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Panzerkampfwagen I Ausf. C",
+        "predicate": "制造",
+        "object": "KraussMaffei"
+      },
+      {
+        "subject": "Panzerkampfwagen I Ausf. C",
+        "predicate": "制造",
+        "object": "DaimlerBenz"
+      },
+      {
+        "subject": "Panzerkampfwagen I Ausf. C",
+        "predicate": "驻扎",
+        "object": "德国第1装甲师"
+      }
+    ]
+  }
+}

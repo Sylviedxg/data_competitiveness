@@ -1,0 +1,108 @@
+{
+  "dealStatus": 1,
+  "task_id": "5766de84-5333-489b-abc0-55286e07c2f2",
+  "text_id": "Type_91_heavy_tank_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "91式重型坦克",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "c42bd39343f5f055d41c9e058a5bf038",
+            "Name": "91式重型坦克",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "日本帝国",
+            "manufacturer": "日本",
+            "length": "6.30米(20.7英尺)",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "宽度": "2.47米(8.1英尺)",
+              "高度": "2.57米(8.4英尺)",
+              "乘员人数": "5人",
+              "主武器": "1门90式57毫米火炮",
+              "辅助武器": "3挺6.5毫米机枪",
+              "发动机": "宝马公司制造的6缸直列汽油发动机,输出功率224马力",
+              "悬挂系统": "叶片弹簧悬挂",
+              "行驶里程": "160公里",
+              "最高时速": "25公里/小时",
+              "最大装甲厚度": "17毫米",
+              "后续发展": "95式重型坦克",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Type_91_heavy_tank_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "95式重型坦克",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "94f35b94d127b5a10ef8e5cc45e552d9",
+            "Name": "95式重型坦克",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "日本",
+            "manufacturer": "",
+            "length": "",
+            "weight": "26吨",
+            "image_url": "",
+            "ExtendInfo": {
+              "主武器": "94式70毫米火炮",
+              "辅助武器": "37毫米火炮",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Type_91_heavy_tank_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Bellona 出版社",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "0a09882901bef0e5fcb2b912db399aef",
+            "Name": "Bellona 出版社",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "出版",
+            "KeyProducts": "书籍",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Type_91_heavy_tank_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "91式重型坦克",
+        "predicate": "后续发展",
+        "object": "95式重型坦克"
+      },
+      {
+        "subject": "95式重型坦克",
+        "predicate": "制造",
+        "object": "日本"
+      },
+      {
+        "subject": "91式重型坦克",
+        "predicate": "制造",
+        "object": "日本帝国"
+      },
+      {
+        "subject": "Bellona 出版社",
+        "predicate": "出版",
+        "object": "91式重型坦克"
+      }
+    ]
+  }
+}

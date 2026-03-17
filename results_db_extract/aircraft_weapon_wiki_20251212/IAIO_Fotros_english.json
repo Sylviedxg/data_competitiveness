@@ -1,0 +1,101 @@
+{
+  "dealStatus": 1,
+  "task_id": "55fe4e07-ec00-4e3b-95c9-7da834070052",
+  "text_id": "IAIO_Fotros_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "HESA Fotos",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "0169512d3cd277507be7ff1d7cb9b9e8",
+            "Name": "HESA Fotos",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类别中文名称": "无人作战飞行器",
+              "制造商": "伊朗飞机制造工业公司",
+              "服役状态": "已正式投入服役",
+              "主要使用者": "伊朗",
+              "生产数量": "不详(至少已生产3架)",
+              "首次亮相时间": "2013年11月",
+              "首飞时间": "2013年11月",
+              "航程": "1,700至2,000公里",
+              "续航时间": "16至30小时(具体取决于搭载的武器系统)",
+              "最大飞行高度": "7,600米(25,000英尺)",
+              "武器系统": "可携带最多6枚导弹或炸弹",
+              "名称来源": "Fotos这一名称源自什叶派神话中一位堕落天使的故事;该天使后来被伊玛目侯赛因本阿里(Imam Hussein ibn Ali)拯救。",
+              "所属国家": "伊朗",
+              "数据来源": "aircraft_weapon_wiki_20251212/IAIO_Fotros_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "伊朗飞机制造工业公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "1a474ccdfc0fb255dcb11b6481880ca4",
+            "Name": "伊朗飞机制造工业公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "HESA Fotos无人机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/IAIO_Fotros_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "伊朗空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "acb7be7abe7b98f1cfd502f4e02aa3b3",
+            "Name": "伊朗空军",
+            "ServiceBranch": "空军",
+            "Country": "伊朗",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/IAIO_Fotros_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "HESA Fotos",
+        "predicate": "制造",
+        "object": "伊朗飞机制造工业公司"
+      },
+      {
+        "subject": "HESA Fotos",
+        "predicate": "隶属",
+        "object": "伊朗空军"
+      }
+    ]
+  }
+}

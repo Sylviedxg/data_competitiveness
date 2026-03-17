@@ -1,0 +1,137 @@
+{
+  "dealStatus": 1,
+  "task_id": "9f470e44-28ad-49a8-8a30-6757c3457ea9",
+  "text_id": "33DD_destroyer_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "33DD驱逐舰",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "7283cd603a6fcc723baa7f9329f9f550",
+            "Name": "33DD驱逐舰",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "川崎重工业(Kawasaki Heavy Industries)",
+              "运营商": "日本海上自卫队(Japan Maritime Self-Defense Force)",
+              "类型": "导弹驱逐舰(Guided Missile Destroyer)",
+              "排水量": "约5400吨",
+              "设计风格": "与朝日级驱逐舰非常相似",
+              "材料": "碳纤维增强塑料(CFRP)",
+              "结构韧性": "提高抵御鱼雷和水雷攻击的能力",
+              "防护性能": "高强度不锈钢材质在抵御空中及水下爆炸时具有更强的防护性能",
+              "隐身性能": "第二代概念模型具备更出色的隐身性能",
+              "通信雷达及电子战能力": "FCS3作战系统及集成式无线电波系统进一步提升",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/33DD_destroyer_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "FCS3",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "6fe4e81dd59523596c26ce5abd09b0bc",
+            "Name": "FCS3",
+            "c_name": "Fighting Command System 3",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "作用": "提升舰艇的通信雷达及电子战能力",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/33DD_destroyer_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "川崎重工业",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "9918c49637e70fe4dfe6c42edddb816b",
+            "Name": "川崎重工业",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "舰艇制造",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "川崎重工业(Kawasaki Heavy Industries)",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/33DD_destroyer_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "日本海上自卫队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "b3f5ac484f9d18fe4519a4ad5332b492",
+            "Name": "日本海上自卫队",
+            "ServiceBranch": "海军",
+            "Country": "日本",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/33DD_destroyer_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "33DD驱逐舰",
+        "predicate": "制造",
+        "object": "川崎重工业"
+      },
+      {
+        "subject": "33DD驱逐舰",
+        "predicate": "驻扎",
+        "object": "日本海上自卫队"
+      },
+      {
+        "subject": "33DD驱逐舰",
+        "predicate": "使用",
+        "object": "FCS3"
+      }
+    ]
+  },
+  "error_msg": ""
+}

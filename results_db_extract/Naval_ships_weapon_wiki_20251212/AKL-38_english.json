@@ -1,0 +1,171 @@
+{
+  "dealStatus": 1,
+  "task_id": "e84b9f69-0816-4368-907e-c42acc91ecfd",
+  "text_id": "AKL-38_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Alhena",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "7e578920c3e952108d4a9ad3efc821c1",
+            "Name": "Alhena",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "177英尺(约54米)",
+            "width": "33英尺(10米)",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "550吨",
+            "build_year": "1944年",
+            "service_status_code": "退出现役",
+            "service_status_name": "退出现役",
+            "registry_port": "美国",
+            "country_code": "",
+            "country_name": "美国",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "军用",
+            "update_time": "1960年6月",
+            "image_url": "",
+            "ExtendInfo": {
+              "建造商": "Wheeler Shipbuilding公司",
+              "所属国家": "美国",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/AKL-38_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Wheeler Shipbuilding公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "c1b41183d32cd32cdde1eea1ac3dd89e",
+            "Name": "Wheeler Shipbuilding公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "舰船建造",
+            "KeyProducts": "381型设计系列补给舰",
+            "MajorCustomers": "美国陆军、美国海岸警卫队、美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/AKL-38_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海岸警卫队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "9500b9bc7da9f6cc428dd54f447e45fa",
+            "Name": "美国海岸警卫队",
+            "ServiceBranch": "海岸警卫队",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/AKL-38_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "4ecacb76f29947927a523db81a5ede03",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/AKL-38_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "韩国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "01b887a62f7af823f6ede16b4265ad27",
+            "Name": "韩国海军",
+            "ServiceBranch": "海军",
+            "Country": "韩国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/AKL-38_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Rolling Mills有限公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "bd1566a5d13c49a5e3a94a244116369f",
+            "Name": "Rolling Mills有限公司",
+            "Country": "香港",
+            "FoundedYear": "",
+            "BusinessScope": "船舶拆解",
+            "KeyProducts": "",
+            "MajorCustomers": "Alhena",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/AKL-38_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Alhena",
+        "predicate": "制造",
+        "object": "Wheeler Shipbuilding公司"
+      },
+      {
+        "subject": "Alhena",
+        "predicate": "服役",
+        "object": "美国海岸警卫队"
+      },
+      {
+        "subject": "Alhena",
+        "predicate": "驻扎",
+        "object": "西南太平洋战区"
+      },
+      {
+        "subject": "Alhena",
+        "predicate": "交付",
+        "object": "美国海军"
+      },
+      {
+        "subject": "Alhena",
+        "predicate": "租借",
+        "object": "韩国海军"
+      },
+      {
+        "subject": "Alhena",
+        "predicate": "出售",
+        "object": "Rolling Mills有限公司"
+      }
+    ]
+  }
+}

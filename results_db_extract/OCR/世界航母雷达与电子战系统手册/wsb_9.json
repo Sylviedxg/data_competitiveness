@@ -1,0 +1,141 @@
+{
+  "dealStatus": 1,
+  "task_id": "0a4f3c53-886a-4b98-89ef-f2740cbbd3f7",
+  "text_id": "未识别型号_9",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "维克兰特",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "b761d5721b821c8b9e6b658366f515dc",
+            "Name": "维克兰特",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "图1-7",
+            "ExtendInfo": {
+              "舰名": "维克兰特",
+              "舷号": "待定",
+              "造船者": "科奇造船股份有限公司(Kochi Shipyard Ltd)",
+              "开工建造/下水/服役日期": "2009年2月28日/2013年/2015年",
+              "排水量": "37 500t(标准)",
+              "外形尺寸": "252.0m×58.0m×8.4m",
+              "动力装置": "燃气轮机和燃气轮机联合动力装置：4 台 LM 2500 燃气轮机：89.5MW(120 000 马力)：两轴",
+              "航速": "28kn",
+              "续航力": "7500n mile/18kn",
+              "定员": "1400 人(160 名军官)",
+              "舰载飞机": "固定翼飞机：(12架)“米格”-29K 直升机：(10 架)“卡”-31 “蜗牛”和“先进轻型直升机”",
+              "数据来源": "世界航母雷达与电子战系统手册/wsb_9"
+            }
+          }
+        ]
+      },
+      {
+        "name": "科奇造船股份有限公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "cf7c5101df5f164666621f62b437b83b",
+            "Name": "科奇造船股份有限公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "造船",
+            "KeyProducts": "“本土”级航空母舰",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "科奇造船股份有限公司(Kochi Shipyard Ltd)",
+              "数据来源": "世界航母雷达与电子战系统手册/wsb_9"
+            }
+          }
+        ]
+      },
+      {
+        "name": "泛安科纳造船公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "112fbc49327c99e944740e8e2d44a4b5",
+            "Name": "泛安科纳造船公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "船舶设计与建造",
+            "KeyProducts": "ADS级航母设计、辅助推进系统、主动力装置",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "泛安科纳造船公司",
+              "数据来源": "世界航母雷达与电子战系统手册/wsb_9"
+            }
+          }
+        ]
+      },
+      {
+        "name": "印度",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "0d227d6d7f1e7ccf075ae0ba384d817b",
+            "Name": "印度",
+            "Code": "IND",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "世界航母雷达与电子战系统手册/wsb_9"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "维克兰特",
+        "predicate": "制造",
+        "object": "科奇造船股份有限公司"
+      },
+      {
+        "subject": "科奇造船股份有限公司",
+        "predicate": "协同",
+        "object": "泛安科纳造船公司"
+      },
+      {
+        "subject": "泛安科纳造船公司",
+        "predicate": "参与设计",
+        "object": "ADS级航母"
+      },
+      {
+        "subject": "印度",
+        "predicate": "制造",
+        "object": "维克兰特"
+      }
+    ]
+  }
+}

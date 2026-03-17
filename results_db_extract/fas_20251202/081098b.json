@@ -1,0 +1,128 @@
+{
+  "dealStatus": 1,
+  "task_id": "7fb6a661-4c47-43cb-acd9-ae7a81d1ac90",
+  "text_id": "081098b",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "GenCorp Aerojet公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "4237aeaba9cf1e27c6accc8eacead11b",
+            "Name": "GenCorp Aerojet公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "推进系统电子设备及武器系统",
+            "KeyProducts": "高超音速导弹发动机",
+            "MajorCustomers": "波音公司",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "GenCorp Aerojet公司",
+              "数据来源": "fas_20251202/081098b"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波音公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "4fe8c73a09ae38b89300c44a0203c887",
+            "Name": "波音公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "ARRMD导弹",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "波音公司",
+              "数据来源": "fas_20251202/081098b"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ARRMD导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "02143d4106db2c6ac90814a4dadf3e41",
+            "Name": "ARRMD导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "波音公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "有效载荷": "250磅",
+              "射程": "超过400英里",
+              "飞行速度": "超过6倍音速(马赫6)",
+              "误差范围": "不超过30英尺",
+              "发射平台": "飞机、水面舰艇、潜艇",
+              "部署时间": "2010年前",
+              "数据来源": "fas_20251202/081098b"
+            }
+          }
+        ]
+      },
+      {
+        "name": "普拉特惠特尼公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "b40477906aeaa049dc3d369d807f51b1",
+            "Name": "普拉特惠特尼公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "超燃冲压发动机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "普拉特惠特尼公司",
+              "研发项目": "美国空军HyTech计划",
+              "数据来源": "fas_20251202/081098b"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "GenCorp Aerojet公司",
+        "predicate": "制造",
+        "object": "ARRMD导弹"
+      },
+      {
+        "subject": "波音公司",
+        "predicate": "制造",
+        "object": "ARRMD导弹"
+      },
+      {
+        "subject": "美国国防高级研究计划局",
+        "predicate": "资助",
+        "object": "ARRMD导弹"
+      },
+      {
+        "subject": "普拉特惠特尼公司",
+        "predicate": "制造",
+        "object": "超燃冲压发动机"
+      },
+      {
+        "subject": "约翰霍普金斯大学应用物理实验室",
+        "predicate": "制造",
+        "object": "冲压发动机技术"
+      }
+    ]
+  },
+  "error_msg": ""
+}

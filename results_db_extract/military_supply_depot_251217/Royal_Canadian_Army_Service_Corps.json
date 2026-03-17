@@ -1,0 +1,88 @@
+{
+  "dealStatus": 1,
+  "task_id": "f0e23275-9183-40e4-b752-12ac9f815c1b",
+  "text_id": "Royal_Canadian_Army_Service_Corps",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "皇家加拿大陆军服务团",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "630857f66b1e9734d0052341d827d847",
+            "Name": "皇家加拿大陆军服务团",
+            "ServiceBranch": "加拿大陆军",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "加拿大",
+              "类型": "行政性军事部队",
+              "主要职责": "军事后勤保障、军事供应链管理及军事行政管理",
+              "座右铭": "Nil sine labore",
+              "代表歌曲": "Wait for the Wagon",
+              "服役时间": "1901年11月1日至1968年2月",
+              "组建目的": "为加拿大陆军提供全面的运输与补给服务",
+              "荣誉与认可": "1919年因在战争中的杰出表现被授予皇家称号(Royal)",
+              "结束与整合": "1968年合并后被裁撤并重组为新的军事人事系统",
+              "数据来源": "military_supply_depot_251217/Royal_Canadian_Army_Service_Corps"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DV柯里上校军械库",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "a192b833dccf6242876b2067c52ab03a",
+            "Name": "DV柯里上校军械库",
+            "Location": "萨斯喀彻温省穆斯乔(Moose Jaw, Saskatchewan)主街1215号北",
+            "Description": "这座大型砖结构建筑位于穆斯乔北部,属于政府指定的文化遗产保护对象,现为萨斯喀彻温龙骑兵部队(Saskatchewan Dragoons)的驻地。该建筑曾先后容纳过多个军事单位,包括第95第60第77炮兵团皇家加拿大炮兵部队第19医疗队以及皇家加拿大陆军医疗队等",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Royal_Canadian_Army_Service_Corps"
+            }
+          }
+        ]
+      },
+      {
+        "name": "萨斯喀彻温龙骑兵部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "10fd4931cf369c2d26a99fb931b425b1",
+            "Name": "萨斯喀彻温龙骑兵部队",
+            "ServiceBranch": "",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "驻地": "DV柯里上校军械库",
+              "数据来源": "military_supply_depot_251217/Royal_Canadian_Army_Service_Corps"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "DV柯里上校军械库",
+        "predicate": "位于",
+        "object": "萨斯喀彻温省穆斯乔"
+      },
+      {
+        "subject": "DV柯里上校军械库",
+        "predicate": "驻扎",
+        "object": "萨斯喀彻温龙骑兵部队"
+      },
+      {
+        "subject": "皇家加拿大陆军服务团",
+        "predicate": "隶属",
+        "object": "皇家加拿大陆军服务团"
+      }
+    ]
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "dealStatus": 1,
+  "task_id": "637aab31-a367-4eac-af37-8a74538acf01",
+  "text_id": "RQ_21A_Blackjack",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "RQ21A Blackjack无人机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "95bf8ad72b3ee7d365a807768680888c",
+            "Name": "RQ21A Blackjack无人机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "机身长度": "8英尺(约2.4米)",
+              "翼展": "16英尺(约4.8米)",
+              "续航时间": "16小时",
+              "作战范围": "50公里",
+              "飞行速度": "60节(约112公里/小时)",
+              "最大飞行高度": "20,000英尺(约6,096米)",
+              "重量": "135磅(约57公斤)",
+              "制造商": "Insitu, Inc.",
+              "备注": "Blackjack无人机属于海军及海军陆战队的核心装备,广泛应用于侦察监视通信中继等多种军事任务",
+              "数据来源": "weapon_equipment_nacy_20251210/RQ_21A_Blackjack"
+            }
+          }
+        ]
+      },
+      {
+        "name": "海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "1a3cb05dee1cdf13ec55d90d6caf7a4e",
+            "Name": "海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_equipment_nacy_20251210/RQ_21A_Blackjack"
+            }
+          }
+        ]
+      },
+      {
+        "name": "海军陆战队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "e6cc84e0eccb18a9c70e29cde526024c",
+            "Name": "海军陆战队",
+            "ServiceBranch": "海军陆战队",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_equipment_nacy_20251210/RQ_21A_Blackjack"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Insitu, Inc.",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "38a5f0e78618019c526db277b0a88598",
+            "Name": "Insitu, Inc.",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "无人机系统制造",
+            "KeyProducts": "RQ21A Blackjack无人机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_equipment_nacy_20251210/RQ_21A_Blackjack"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "RQ21A Blackjack无人机",
+        "predicate": "制造",
+        "object": "Insitu, Inc."
+      },
+      {
+        "subject": "RQ21A Blackjack无人机",
+        "predicate": "驻扎",
+        "object": "海军"
+      },
+      {
+        "subject": "RQ21A Blackjack无人机",
+        "predicate": "驻扎",
+        "object": "海军陆战队"
+      }
+    ]
+  }
+}

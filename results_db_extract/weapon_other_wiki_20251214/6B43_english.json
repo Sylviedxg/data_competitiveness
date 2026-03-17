@@ -1,0 +1,135 @@
+{
+  "dealStatus": 1,
+  "task_id": "16aee8c8-5336-4766-a460-6b1880188a0f",
+  "text_id": "6B43_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "6B45",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "9c65b227b628445f726a924f6a420fcc",
+            "Name": "6B45",
+            "c_name": "",
+            "e_name": "",
+            "category": "防弹背心",
+            "origin_country": "俄罗斯联邦",
+            "manufacturer": "Techinkom公司",
+            "length": "",
+            "weight": "8公斤",
+            "image_url": "",
+            "ExtendInfo": {
+              "防护等级": "GOST 5A级别",
+              "应用战场": "叙利亚内战, 俄乌战争",
+              "使用者": "俄罗斯武装部队, 叙利亚武装部队",
+              "服役历史": "自2014年起投入使用至今",
+              "改进之处": "采用凯夫拉尔纤维作为主要防护材料, 扣件从魔术贴替换为传统的搭扣结构, 并增加了便于携带的手柄设计",
+              "版本": "轻型版, 中型版, 重型版",
+              "数据来源": "weapon_other_wiki_20251214/6B43_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Techinkom公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "5b763deabc1aa1f478f3525faaf801e3",
+            "Name": "Techinkom公司",
+            "Country": "俄罗斯联邦",
+            "FoundedYear": "",
+            "BusinessScope": "防弹背心设计与制造",
+            "KeyProducts": "6B45防弹背心",
+            "MajorCustomers": "俄罗斯武装部队, 叙利亚武装部队",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/6B43_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "俄罗斯武装部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "e0b82da689d8cad82a6e0d6cf66268e9",
+            "Name": "俄罗斯武装部队",
+            "ServiceBranch": "陆军",
+            "Country": "俄罗斯联邦",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/6B43_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "叙利亚武装部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "992b07f8e0af964c8002e2b16d9c6027",
+            "Name": "叙利亚武装部队",
+            "ServiceBranch": "陆军",
+            "Country": "叙利亚",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/6B43_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Granit弹道防护板",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "c16377a9876a5013dc94d450a5a50718",
+            "Name": "Granit弹道防护板",
+            "c_name": "",
+            "e_name": "",
+            "category": "弹道防护板",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "应用": "6B45防弹背心",
+              "数据来源": "weapon_other_wiki_20251214/6B43_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "6B45",
+        "predicate": "制造",
+        "object": "Techinkom公司"
+      },
+      {
+        "subject": "6B45",
+        "predicate": "使用",
+        "object": "俄罗斯武装部队"
+      },
+      {
+        "subject": "6B45",
+        "predicate": "使用",
+        "object": "叙利亚武装部队"
+      },
+      {
+        "subject": "6B45",
+        "predicate": "使用",
+        "object": "Granit弹道防护板"
+      }
+    ]
+  },
+  "error_msg": ""
+}

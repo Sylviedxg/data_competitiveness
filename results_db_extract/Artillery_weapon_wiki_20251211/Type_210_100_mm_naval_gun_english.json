@@ -1,0 +1,77 @@
+{
+  "dealStatus": 1,
+  "task_id": "02e9221c-33bc-4f98-987c-aa76eafd9945",
+  "text_id": "Type_210_100_mm_naval_gun_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "210型自动舰炮",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "65d28b086877f9caf259290b35fc60dc",
+            "Name": "210型自动舰炮",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "中国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "改造来源": "法国100毫米舰炮",
+              "射速": "每分钟90发（无制导弹药）",
+              "改进内容": "兼容苏联及中国电子系统，增加发射激光制导或红外制导弹药性能",
+              "数据来源": "Artillery_weapon_wiki_20251211/Type_210_100_mm_naval_gun_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "HPJ87型100毫米舰炮",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "15526304a1b443fa2318704f3a5603a9",
+            "Name": "HPJ87型100毫米舰炮",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "中国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "改进版本": "210型",
+              "设计特点": "隐身炮塔设计，降低雷达反射面积",
+              "装备舰艇": "052系列驱逐舰、054B型护卫舰",
+              "数据来源": "Artillery_weapon_wiki_20251211/Type_210_100_mm_naval_gun_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "210型自动舰炮",
+        "predicate": "升级",
+        "object": "HPJ87型100毫米舰炮"
+      },
+      {
+        "subject": "210型自动舰炮",
+        "predicate": "使用",
+        "object": "052系列驱逐舰"
+      },
+      {
+        "subject": "210型自动舰炮",
+        "predicate": "使用",
+        "object": "054B型护卫舰"
+      }
+    ]
+  }
+}

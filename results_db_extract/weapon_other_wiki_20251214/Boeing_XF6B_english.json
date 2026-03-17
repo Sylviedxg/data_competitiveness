@@ -1,0 +1,119 @@
+{
+  "dealStatus": 1,
+  "task_id": "94bf0596-7ec3-4d79-ac16-83b5009cad58",
+  "text_id": "Boeing_XF6B_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "XF6B-1",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "a50dd5852b1e9ccac56dcb5e4edc9b97",
+            "Name": "XF6B-1",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "波音(Boeing)",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "XF6B-1",
+              "研制时间": "20世纪30年代初",
+              "用途": "舰载战斗轰炸机",
+              "国籍": "美国",
+              "最终命运": "项目被取消",
+              "生产数量": "1架",
+              "设计特点": "基于波音F4B设计,几乎全部采用金属结构(仅机翼仍覆盖有织物材料),配备了一台功率为625马力的普拉特惠特尼R-1535-44发动机",
+              "历史背景": "该机型是波音公司为美国海军设计的最后一款双翼战斗机。虽然仅制造了一架原型机(型号为236),但它于1933年初完成首飞后,在1936年撞上了机场的防撞设施,导致该项目被迫终止",
+              "服役情况": "由于性能不佳,美国海军最终选择了柯蒂斯F11CGoshawk战斗机作为主力装备",
+              "数据来源": "weapon_other_wiki_20251214/Boeing_XF6B_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波音公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "99fcf82caea9446314f03959f01eb7cc",
+            "Name": "波音公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "波音公司",
+              "数据来源": "weapon_other_wiki_20251214/Boeing_XF6B_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "fefd8432689b7ec1afe96c4beac442e4",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Boeing_XF6B_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "柯蒂斯F11CGoshawk",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "b2fe136405bb4951988433802992ca28",
+            "Name": "柯蒂斯F11CGoshawk",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "用途": "主力装备",
+              "国家": "美国",
+              "数据来源": "weapon_other_wiki_20251214/Boeing_XF6B_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "XF6B-1",
+        "predicate": "制造",
+        "object": "波音公司"
+      },
+      {
+        "subject": "XF6B-1",
+        "predicate": "设计",
+        "object": "美国海军"
+      },
+      {
+        "subject": "美国海军",
+        "predicate": "使用",
+        "object": "柯蒂斯F11CGoshawk"
+      }
+    ]
+  },
+  "error_msg": ""
+}

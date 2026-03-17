@@ -1,0 +1,145 @@
+{
+  "dealStatus": 1,
+  "task_id": "394b19ee-a7ef-468c-912c-cf7c0f000b2c",
+  "text_id": "kd4r",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "RP70火箭推进靶机",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "3029dc6e0f08394c40b46123e7becc25",
+            "Name": "RP70火箭推进靶机",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "2.90米(9英尺6英寸)",
+            "weight": "138千克(305磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "翼展": "1.52米(5英尺)",
+              "直径": "30厘米(12英寸)",
+              "最大飞行速度": "马赫0.95",
+              "最大飞行高度": "18,300米(60,000英尺)",
+              "续航时间": "约9分钟",
+              "推进系统": "Aerojet 530NS35固体燃料火箭(推力:160牛顿,持续时间为530秒)",
+              "飞行控制系统": "包含3个前向控制舵以及一个位于垂直尾翼下方的固定水平尾翼",
+              "自动驾驶系统": "保持靶机的稳定飞行姿态(航向与高度)",
+              "降落伞系统": "配备降落伞系统以便回收",
+              "发光装置": "尾部装有发光装置以便目视跟踪",
+              "后续发展": "1959年,RP70经过小幅改进,衍生出RP76型号(供美国陆军使用),以及超音速版本的RP78型号(供美国海军使用;这两种型号的正式编号均为(..m38.html))",
+              "RP76型号特点": "机头设计更为简洁,雷达反射器得到优化;前向垂直舵被重新布置到机身腹部位置;机翼整流罩形状也发生了变化(从可乐瓶状改为直线形),且尾部不再配备跟踪用发光装置",
+              "RP78型号特点": "从未被正式命名为KD4R1或KD4R2",
+              "数据来源": "designation-systems_20251217/kd4r"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Aerojet 530NS35固体燃料火箭",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "40db6d8e9ccb5d817ac4108b50974d62",
+            "Name": "Aerojet 530NS35固体燃料火箭",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "推力": "160牛顿",
+              "持续时间": "530秒",
+              "数据来源": "designation-systems_20251217/kd4r"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Radioplane公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "aa3497f260d539ba910f2fc8a1f2e57d",
+            "Name": "Radioplane公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "RP70火箭推进靶机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Radioplane公司",
+              "数据来源": "designation-systems_20251217/kd4r"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "382a6027bfa1ee3c69017d09518ac952",
+            "Name": "美国海军",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/kd4r"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "98b7cb39872fb00f69d62c8eae925472",
+            "Name": "美国陆军",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/kd4r"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "RP70火箭推进靶机",
+        "predicate": "制造",
+        "object": "Radioplane公司"
+      },
+      {
+        "subject": "RP70火箭推进靶机",
+        "predicate": "使用",
+        "object": "Aerojet 530NS35固体燃料火箭"
+      },
+      {
+        "subject": "RP70火箭推进靶机",
+        "predicate": "驻扎",
+        "object": "美国海军"
+      },
+      {
+        "subject": "RP70火箭推进靶机",
+        "predicate": "驻扎",
+        "object": "美国陆军"
+      }
+    ]
+  }
+}

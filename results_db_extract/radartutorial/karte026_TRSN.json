@@ -1,0 +1,136 @@
+{
+  "dealStatus": 1,
+  "task_id": "8ff0b5ad-48ec-4a2b-8955-b051b9c81a09",
+  "text_id": "karte026_TRSN",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "TRSN雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "2c068a020323510507b7b04de689003e",
+            "Name": "TRSN雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "TELEFUNKEN公司",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "20世纪50至60年代",
+            "Status": "90年代初随着相关舰艇的退役而被逐步淘汰",
+            "image_url": "picimg11302602s.jpg",
+            "ExtendInfo": {
+              "频率": "5.5 GHz 或 9.3 GHz(G/I 波段)",
+              "探测范围": "数百米至数公里(NM)",
+              "距离分辨率": "高",
+              "精度": "较高",
+              "波束宽度": "适中",
+              "每次扫描可检测到的目标数量": "多个",
+              "天线旋转速度": "快速",
+              "平均故障间隔时间": "长",
+              "平均修复时间": "短",
+              "工作波段": "G波段和I波段",
+              "天线结构": "单块弯曲的抛物面反射器结构",
+              "信号传输方式": "喇叭形辐射器",
+              "生产数量": "69套",
+              "应用场景": "海军小型舰艇(如扫雷舰)",
+              "语言支持": "德语(Deutsch), 英语(English), 西班牙语(Espaol), 法语(Franais), 意大利语(Italiano), 荷兰语, 波兰语(Polska), 葡萄牙语(Portugus), 罗马尼亚语(Romn), 土耳其语(Trke)",
+              "数据来源": "radartutorial/karte026_TRSN"
+            }
+          }
+        ]
+      },
+      {
+        "name": "M1057型扫雷舰",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "d5afae0dbb1735f82735ced0dbc5ed60",
+            "Name": "M1057型扫雷舰",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "picimg11302602s.jpg",
+            "ExtendInfo": {
+              "描述": "德国联邦海军的M1057型扫雷舰",
+              "作者/发布者": "Christian Wolff",
+              "视频来源": "YouTube频道",
+              "版权信息": "本文内容遵循GNU自由文档许可证(GNU Free Documentation License)及Creative Commons Attribution-Share Alike 3.0 Unported许可证;可能适用其他附加条款",
+              "数据来源": "radartutorial/karte026_TRSN"
+            }
+          }
+        ]
+      },
+      {
+        "name": "TELEFUNKEN公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "6cb2710cee3cf48d5480ba2562ef6192",
+            "Name": "TELEFUNKEN公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "TRSN雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte026_TRSN"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "TRSN雷达",
+        "predicate": "制造",
+        "object": "TELEFUNKEN公司"
+      },
+      {
+        "subject": "TRSN雷达",
+        "predicate": "驻扎",
+        "object": "M1057型扫雷舰"
+      }
+    ]
+  }
+}

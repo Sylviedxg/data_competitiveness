@@ -1,0 +1,84 @@
+{
+  "dealStatus": 1,
+  "task_id": "2fe7c191-b9a2-4d24-a67f-fcb0d9e6f0b2",
+  "text_id": "Craster_radar_station",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "克拉斯特雷达站",
+        "type": "雷达站",
+        "attributes": [
+          {
+            "ID": "af08fc1287eb26d37291b72b4654fad5",
+            "Name": "克拉斯特雷达站",
+            "Location": "英格兰诺森伯兰郡的克拉斯特地区，坐标为 NU254203，海拔高度为 50 米(160 英尺)",
+            "Operator": "",
+            "Description": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "代码": "M28K28",
+              "管理单位": "英国皇家空军(RAF)",
+              "开放程度": "向公众开放",
+              "建造时间": "1942 年",
+              "历史背景": "在第二次世界大战期间,它属于英国的沿海防御系统(Chain Home Low/Chain Home Extra Low 雷达网络)的重要组成部分,负责监视北海沿岸的敌对活动。最初由英国陆军负责运营,后转交给皇家空军第 60 雷电作战群(No. 60 Group RAF)下属的第 73 飞行中队(No. 73 Wing RAF)管理。1944 年停止使用后,该站点曾被用作战俘营。",
+              "建筑现状": "遗址上仍保留有两座建筑:原有的发射接收装置(TxRx)机房以及备用电源设备房。这两座建筑由英国国家信托机构(National Trust)负责维护,其编号为 10355 MNA124708。",
+              "文化保护等级": "英格兰二级历史保护建筑(Grade II)",
+              "技术规格": "最初配备了一台直径 1.5 米的雷达设备;后来升级为更先进的雷达系统",
+              "数据来源": "radarstation_wikipedia_20251126/Craster_radar_station"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国皇家空军(RAF)",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "6f7885ac49240fd15fa8bc6a5d293632",
+            "Name": "英国皇家空军(RAF)",
+            "ServiceBranch": "空军",
+            "Country": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radarstation_wikipedia_20251126/Craster_radar_station"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国国家信托机构(National Trust)",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "cf5443442a1d705e5708bb2a345fde2d",
+            "Name": "英国国家信托机构(National Trust)",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "维护历史建筑和文化遗产",
+            "KeyProducts": "历史建筑维护服务",
+            "MajorCustomers": "克拉斯特雷达站",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radarstation_wikipedia_20251126/Craster_radar_station"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "克拉斯特雷达站",
+        "predicate": "隶属",
+        "object": "英国皇家空军(RAF)"
+      },
+      {
+        "subject": "英国国家信托机构(National Trust)",
+        "predicate": "保障",
+        "object": "克拉斯特雷达站"
+      }
+    ]
+  }
+}

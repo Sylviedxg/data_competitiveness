@@ -1,0 +1,115 @@
+{
+  "dealStatus": 1,
+  "task_id": "bc4c74ae-7e6b-4f56-95f8-77c94cb610ca",
+  "text_id": "German_transport_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Salzburg",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "428ada3a2c89f31298297ca787f8fd6a",
+            "Name": "Salzburg",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "85.1米",
+            "width": "9.8米",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "注册港口": "弗伦斯堡(Flensburg,德国)",
+              "建造商": "De Groot V. Vliet",
+              "船厂编号": "78",
+              "竣工时间": "1922年2月",
+              "服役时间": "1922年",
+              "退役时间": "1942年10月1日",
+              "识别信息": "DKBF",
+              "类型": "运输船",
+              "吨位": "1,742吨(总注册吨位)",
+              "吃水深度": "5.4米",
+              "动力系统": "1台三缸复式膨胀发动机,驱动单螺旋桨",
+              "备注": "Salzburg号是一艘德国运输船,由位于荷兰鹿特丹的De Groot V. Vliet船厂建造,于1922年竣工。该船全长85.1米宽9.8米吃水深度5.4米,配备一台功率为241马力的三缸复式膨胀发动机。1942年10月1日,当它正从布尔加兹(Burghaz)运送2,200名俄罗斯战俘前往敖德萨(Odessa)时,被苏联潜艇M118击沉。约2,000名战俘及全体船员随船遇难;同日,M118号潜艇本身也被两艘罗马尼亚扫雷舰攻击并沉没。目前该沉船的具体位置尚不清楚",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/German_transport_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "M118",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "33a6ce4bce9ef8f15839cf469bcc4be8",
+            "Name": "M118",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "结局": "该船于1942年10月1日被两艘罗马尼亚扫雷舰攻击并沉没",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/German_transport_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Salzburg",
+        "predicate": "打击",
+        "object": "M118"
+      },
+      {
+        "subject": "M118",
+        "predicate": "打击",
+        "object": "Salzburg"
+      }
+    ]
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "dealStatus": 1,
+  "task_id": "0d3bed6d-ede8-4592-9386-ba911cb58b85",
+  "text_id": "Misawa_Security_Operations_Center",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "三泽安全行动中心",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "73eccfecfe1d9763fa0f4df3187d91f7",
+            "Name": "三泽安全行动中心",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "美国军方及国家安全局",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "日本青森县三泽市的三泽空军基地",
+              "建立时间": "1953年",
+              "工作人员数量": "截至2009年3月约2000人，截至2003年约900人",
+              "功能": "信号情报收集机构",
+              "监控能力": "监控来自16颗目标卫星的超过8000条信号信息",
+              "数据来源": "satellite_station_20251217/Misawa_Security_Operations_Center"
+            }
+          }
+        ]
+      },
+      {
+        "name": "三泽空军基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "856155a05a3e3f29f876b53a1b92ea3e",
+            "Name": "三泽空军基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "日本青森县三泽市",
+              "数据来源": "satellite_station_20251217/Misawa_Security_Operations_Center"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国空军第1移动无线电中队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "883ab81abefc29c67711df98c679c5e1",
+            "Name": "美国空军第1移动无线电中队",
+            "ServiceBranch": "",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "隶属": "美国空军",
+              "建立时间": "1953年",
+              "数据来源": "satellite_station_20251217/Misawa_Security_Operations_Center"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "三泽安全行动中心",
+        "predicate": "位于",
+        "object": "三泽空军基地"
+      },
+      {
+        "subject": "三泽安全行动中心",
+        "predicate": "隶属",
+        "object": "美国军方"
+      },
+      {
+        "subject": "三泽安全行动中心",
+        "predicate": "隶属",
+        "object": "国家安全局"
+      },
+      {
+        "subject": "美国空军第1移动无线电中队",
+        "predicate": "驻扎",
+        "object": "三泽安全行动中心"
+      }
+    ]
+  }
+}

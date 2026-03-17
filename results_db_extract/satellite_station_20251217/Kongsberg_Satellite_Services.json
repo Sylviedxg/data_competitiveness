@@ -1,0 +1,97 @@
+{
+  "dealStatus": 1,
+  "task_id": "64cc1700-953e-4443-ae25-582f4e95a929",
+  "text_id": "Kongsberg_Satellite_Services",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Kongsberg Satellite Services AS",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "103414817230633922961e23b0d6ee99",
+            "Name": "Kongsberg Satellite Services AS",
+            "Country": "挪威",
+            "FoundedYear": "2001年12月21日",
+            "BusinessScope": "地面站服务及相关解决方案",
+            "KeyProducts": "地面站服务, 海上监测服务",
+            "MajorCustomers": "航天, 国防, 海运, 石油天然气, 可再生能源, 公共事业",
+            "image_url": "",
+            "ExtendInfo": {
+              "母公司": "Kongsberg Gruppen",
+              "数据来源": "satellite_station_20251217/Kongsberg_Satellite_Services"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Kongsberg Gruppen",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e7878d11c4e190e80565ad73cb1fad3d",
+            "Name": "Kongsberg Gruppen",
+            "Country": "挪威",
+            "FoundedYear": "",
+            "BusinessScope": "多个行业",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "satellite_station_20251217/Kongsberg_Satellite_Services"
+            }
+          }
+        ]
+      },
+      {
+        "name": "斯瓦尔巴群岛",
+        "type": "卫通站",
+        "attributes": [
+          {
+            "ID": "67d269c655ae5e2e82cac0e342151e1b",
+            "Name": "斯瓦尔巴群岛",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "status": "",
+            "antenna_count": "",
+            "antenna_diameter": "",
+            "antenna_manufacturer": "",
+            "uplink": "",
+            "downlink": "",
+            "datefiled": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "斯瓦尔巴群岛(Svalbard)",
+              "描述": "用于支持极地轨道卫星的运行",
+              "数据来源": "satellite_station_20251217/Kongsberg_Satellite_Services"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Kongsberg Satellite Services AS",
+        "predicate": "隶属",
+        "object": "Kongsberg Gruppen"
+      },
+      {
+        "subject": "斯瓦尔巴群岛",
+        "predicate": "位于",
+        "object": "斯瓦尔巴群岛(Svalbard)"
+      }
+    ]
+  }
+}

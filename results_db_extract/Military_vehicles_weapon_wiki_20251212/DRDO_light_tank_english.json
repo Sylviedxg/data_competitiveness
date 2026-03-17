@@ -1,0 +1,133 @@
+{
+  "dealStatus": 1,
+  "task_id": "6f0c248f-d0d2-4c68-9c71-b5718d27fb1f",
+  "text_id": "DRDO_light_tank_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "DRDO轻型坦克BMP1",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "5233607f8dca527acde36534e3ffce5e",
+            "Name": "DRDO轻型坦克BMP1",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "印度",
+            "manufacturer": "印度国防研究与发展组织(DRDO), Medak军火工厂",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/DRDO_light_tank_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "印度国防研究与发展组织",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "dbfdf4aec4f3c3c7340f4f72ad7d4993",
+            "Name": "印度国防研究与发展组织",
+            "Country": "印度",
+            "FoundedYear": "",
+            "BusinessScope": "国防研究与发展",
+            "KeyProducts": "DRDO轻型坦克BMP1",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/DRDO_light_tank_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Medak军火工厂",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "eb0571f3eb2dd24d7a87197521c38220",
+            "Name": "Medak军火工厂",
+            "Country": "印度",
+            "FoundedYear": "",
+            "BusinessScope": "军火制造",
+            "KeyProducts": "DRDO轻型坦克BMP1底盘",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/DRDO_light_tank_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "法国GIAT公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "5f0bff5fc056ba080f5c79ceac8deccd",
+            "Name": "法国GIAT公司",
+            "Country": "法国",
+            "FoundedYear": "",
+            "BusinessScope": "武器系统制造",
+            "KeyProducts": "TS90炮塔",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/DRDO_light_tank_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "印度陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "b8e2f2a334fe28dd3591c63efd2c720b",
+            "Name": "印度陆军",
+            "ServiceBranch": "陆军",
+            "Country": "印度",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/DRDO_light_tank_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "DRDO轻型坦克BMP1",
+        "predicate": "制造",
+        "object": "印度国防研究与发展组织"
+      },
+      {
+        "subject": "DRDO轻型坦克BMP1",
+        "predicate": "制造",
+        "object": "Medak军火工厂"
+      },
+      {
+        "subject": "DRDO轻型坦克BMP1",
+        "predicate": "使用",
+        "object": "TS90炮塔"
+      },
+      {
+        "subject": "TS90炮塔",
+        "predicate": "制造",
+        "object": "法国GIAT公司"
+      },
+      {
+        "subject": "DRDO轻型坦克BMP1",
+        "predicate": "提出",
+        "object": "印度陆军"
+      }
+    ]
+  }
+}

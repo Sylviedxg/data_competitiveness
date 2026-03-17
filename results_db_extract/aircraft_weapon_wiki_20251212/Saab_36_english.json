@@ -1,0 +1,126 @@
+{
+  "dealStatus": 1,
+  "task_id": "421343f8-59e0-45b6-bf29-f1dc1ebe662c",
+  "text_id": "Saab_36_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "萨博36",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "23869b6af8dae421e00079ab4e769f15",
+            "Name": "萨博36",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "萨博公司(Saab AB)",
+            "length": "17米(55英尺9英寸)",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "轰炸机",
+              "状态": "已取消的项目",
+              "机组人员": "1名飞行员",
+              "翼展": "9.6米(31英尺6英寸)",
+              "翼面积": "54平方米(581平方英尺)",
+              "空重": "9,000公斤(19,840磅)",
+              "最大起飞重量": "15,000公斤(33,070磅)",
+              "动力系统": "2台布里斯托尔奥林巴斯发动机,每台推力为44千牛顿(10,000磅力)",
+              "最大飞行速度": "2.14马赫",
+              "实用升限": "18,000米(59,100英尺)",
+              "武器装备": "1枚重800至1,800公斤的核炸弹",
+              "数据来源": "aircraft_weapon_wiki_20251212/Saab_36_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "萨博公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a454daa70b63625ce9c2ce6cd8af0134",
+            "Name": "萨博公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "研制轰炸机等军事装备",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "萨博公司(Saab AB)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Saab_36_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "布里斯托尔奥林巴斯发动机",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "77ae311406a0e54c18fdd5d574a56595",
+            "Name": "布里斯托尔奥林巴斯发动机",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "英国布里斯托尔奥林巴斯公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "用途": "用于萨博36轰炸机和阿夫罗火神喷气式轰炸机",
+              "数据来源": "aircraft_weapon_wiki_20251212/Saab_36_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "阿夫罗火神",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "3420b077971b6c52185ad58724609205",
+            "Name": "阿夫罗火神",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "喷气式轰炸机",
+              "动力系统": "布里斯托尔奥林巴斯发动机",
+              "数据来源": "aircraft_weapon_wiki_20251212/Saab_36_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "萨博36",
+        "predicate": "制造",
+        "object": "萨博公司"
+      },
+      {
+        "subject": "萨博36",
+        "predicate": "使用",
+        "object": "布里斯托尔奥林巴斯发动机"
+      },
+      {
+        "subject": "布里斯托尔奥林巴斯发动机",
+        "predicate": "使用",
+        "object": "阿夫罗火神"
+      }
+    ]
+  }
+}

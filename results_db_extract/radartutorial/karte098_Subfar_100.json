@@ -1,0 +1,129 @@
+{
+  "dealStatus": 1,
+  "task_id": "8ae2c798-7b0b-412f-b3f2-462e103c8f0d",
+  "text_id": "karte098_Subfar_100",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "9GR600雷达系统",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "44de9b66aa991c2252c938418f26ebb1",
+            "Name": "9GR600雷达系统",
+            "Model": "9GR600",
+            "Alias": "",
+            "Category": "水面搜索雷达",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "lw3.png",
+            "ExtendInfo": {
+              "频率": "8.598.6 GHz(I波段)",
+              "探测范围": "30海里(约55公里)",
+              "天线旋转速度": "0.520分钟/圈",
+              "波束宽度": "2.4",
+              "工作波段及频率": "I波段",
+              "数据来源": "radartutorial/karte098_Subfar_100"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Subfar 100",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "89f80dcce8d34d1b98c55731dc677c52",
+            "Name": "Subfar 100",
+            "Model": "Subfar 100",
+            "Alias": "",
+            "Category": "潜艇专用雷达",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "液压驱动的天线",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte098_Subfar_100"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "8484489b4e82b16592322b39c5d6a965",
+            "Name": "Christian Wolff",
+            "FullName": "Christian Wolff",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte098_Subfar_100"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "9GR600雷达系统",
+        "predicate": "使用",
+        "object": "Subfar 100"
+      },
+      {
+        "subject": "9GR600雷达系统",
+        "predicate": "驻扎",
+        "object": "液压驱动的天线"
+      },
+      {
+        "subject": "Christian Wolff",
+        "predicate": "发布",
+        "object": "9GR600雷达系统"
+      }
+    ]
+  }
+}

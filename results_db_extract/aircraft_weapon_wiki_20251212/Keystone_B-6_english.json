@@ -1,0 +1,131 @@
+{
+  "dealStatus": 1,
+  "task_id": "e8623d0d-ee98-4e90-86cf-4a918a75f519",
+  "text_id": "Keystone_B-6_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "B6",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "7dfebdbdbed681e20176c1bd0b2fb52e",
+            "Name": "B6",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "轻型轰炸机",
+              "制造商": "Keystone Aircraft",
+              "主要使用者": "美国陆军航空队(United States Army Air Corps)",
+              "生产数量": "共5架Y1B6型号和39架B6A型号",
+              "机组人员": "5人",
+              "长度": "14.9米",
+              "翼展": "22.8米",
+              "高度": "4.8米",
+              "翼面积": "106.4平方米",
+              "空重": "3,665千克",
+              "总重": "6,056千克",
+              "动力系统": "2台Wright R1820径向发动机(每台功率575马力/429千瓦)",
+              "最大速度": "120 英里/小时(190 公里/小时,100 海里/小时)",
+              "巡航速度": "103 英里/小时(166 公里/小时,89 海里/小时)",
+              "航程": "825 英里(1,330 公里,717 海里)",
+              "升限": "14,100 英尺(6,400 米)",
+              "翼载荷": "11.66 磅/平方英尺(56.92 千克/平方米)",
+              "动力重量比": "0.0861(即每马力产生的推力为 142 瓦特)",
+              "武器装备": "3 枚 0.30 英寸(7.62 毫米)口径机枪(由布朗宁武器公司制造),最大可携带 2,500 磅(1,100 公斤)炸弹;在短途飞行中可携带 4,000 磅(1,800 公斤)炸弹",
+              "数据来源": "aircraft_weapon_wiki_20251212/Keystone_B-6_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军航空队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "a2594a15f9ce8376d911831ac613c281",
+            "Name": "美国陆军航空队",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Keystone_B-6_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Keystone Aircraft",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "5e116fa5f90c032f5ef5c1d76e946b70",
+            "Name": "Keystone Aircraft",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "B6轰炸机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Keystone_B-6_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "布朗宁武器公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "859d8e031d5e75e7ab58756ab2d81f11",
+            "Name": "布朗宁武器公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "武器制造",
+            "KeyProducts": "0.30英寸机枪",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Keystone_B-6_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "B6",
+        "predicate": "制造",
+        "object": "Keystone Aircraft"
+      },
+      {
+        "subject": "B6",
+        "predicate": "使用",
+        "object": "美国陆军航空队"
+      },
+      {
+        "subject": "B6",
+        "predicate": "使用",
+        "object": "布朗宁武器公司"
+      }
+    ]
+  }
+}

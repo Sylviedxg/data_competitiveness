@@ -1,0 +1,131 @@
+{
+  "dealStatus": 1,
+  "task_id": "9de0f86f-0510-446b-bd4d-f1f26ef622a5",
+  "text_id": "m981",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "M981火力支援小组车辆",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "a493771c7176c79a8cc9e6c596558a32",
+            "Name": "M981火力支援小组车辆",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "TACOM公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "M981A3 FISTV",
+              "搭载平台": "M113装甲车",
+              "描述": "基于M113装甲车的改进型车型，用于执行火力支援小组任务，提供指挥基地目标定位设备，具备与作战部队相当的机动性和生存能力",
+              "数据来源": "fas_20251202/m981"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ANGRC160",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "635f329e989ec9ad7d07bb10f32e264a",
+            "Name": "ANGRC160",
+            "Model": "ANGRC160",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数量": "6台",
+              "数据来源": "fas_20251202/m981"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ANVRC46",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "2ef98490feaf6c1562645eab2b7a94be",
+            "Name": "ANVRC46",
+            "Model": "ANVRC46",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数量": "1台",
+              "数据来源": "fas_20251202/m981"
+            }
+          }
+        ]
+      },
+      {
+        "name": "TACOM公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "3766bb3bfe254099f44b3c7af1dcdfe2",
+            "Name": "TACOM公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "军事装备研发与改进",
+            "KeyProducts": "M981FISTV",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/m981"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "M981火力支援小组车辆",
+        "predicate": "使用",
+        "object": "ANGRC160"
+      },
+      {
+        "subject": "M981火力支援小组车辆",
+        "predicate": "使用",
+        "object": "ANVRC46"
+      },
+      {
+        "subject": "TACOM公司",
+        "predicate": "制造",
+        "object": "M981火力支援小组车辆"
+      }
+    ]
+  },
+  "error_msg": ""
+}

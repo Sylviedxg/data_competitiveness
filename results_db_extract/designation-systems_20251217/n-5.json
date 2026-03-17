@@ -1,0 +1,187 @@
+{
+  "dealStatus": 1,
+  "task_id": "47f2ac11-ea6c-4d43-84ad-487e7cd0e90a",
+  "text_id": "n-5",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Cooper Development公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "802219d9a6ca1795e68a83759edd7f51",
+            "Name": "Cooper Development公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "探空火箭研发与生产",
+            "KeyProducts": "PWN5系列探空火箭",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Cooper Development公司",
+              "数据来源": "designation-systems_20251217/n-5"
+            }
+          }
+        ]
+      },
+      {
+        "name": "PWN5系列探空火箭",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "d7e00c497b9b508dece469ecf6732cc7",
+            "Name": "PWN5系列探空火箭",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Cooper Development公司",
+            "length": "2.64米(8英尺8英寸)",
+            "weight": "13.4千克(29.5磅)",
+            "image_url": "pwn5a.jpg",
+            "ExtendInfo": {
+              "最大飞行高度": "60公里(37英里/200,000英尺)",
+              "推进系统": "采用Cooper Development公司开发的RM2210固体燃料发动机",
+              "数据来源": "designation-systems_20251217/n-5"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Rocksonde 200",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "dbf88505b3c05344c40ca4e2060bb52d",
+            "Name": "Rocksonde 200",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Cooper Development公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "Rocksonde 200",
+              "最大飞行高度": "60公里(37英里/200,000英尺)",
+              "推进系统": "RM2210发动机",
+              "燃烧时间": "1.9秒",
+              "数据来源": "designation-systems_20251217/n-5"
+            }
+          }
+        ]
+      },
+      {
+        "name": "XRM88",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "514781aa76b8f984bfa2970fbbd45a73",
+            "Name": "XRM88",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "XRM88",
+              "最大飞行高度": "60公里(37英里)",
+              "载荷": "箔条载荷",
+              "数据来源": "designation-systems_20251217/n-5"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ANFMQ6",
+        "type": "导航系统",
+        "attributes": [
+          {
+            "ID": "5e405c82993711825b01cc7300f1882d",
+            "Name": "ANFMQ6",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "AidType": "地面风速监测系统",
+            "Frequency": "",
+            "Channel": "",
+            "Range": "高空至中层大气",
+            "Modulation": "",
+            "Azimuth": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/n-5"
+            }
+          }
+        ]
+      },
+      {
+        "name": "LokiDart",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "e74af9329d79001504c204ec4489a7b5",
+            "Name": "LokiDart",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Cooper Development公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "取代PWN5A成为美国空军标准低成本气象探测工具",
+              "数据来源": "designation-systems_20251217/n-5"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Cooper Development公司",
+        "predicate": "制造",
+        "object": "PWN5系列探空火箭"
+      },
+      {
+        "subject": "Cooper Development公司",
+        "predicate": "制造",
+        "object": "LokiDart"
+      },
+      {
+        "subject": "Rocksonde 200",
+        "predicate": "命名",
+        "object": "XRM88"
+      },
+      {
+        "subject": "XRM88",
+        "predicate": "使用",
+        "object": "ANFMQ6"
+      },
+      {
+        "subject": "LokiDart",
+        "predicate": "替代",
+        "object": "PWN5A"
+      }
+    ]
+  }
+}

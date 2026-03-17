@@ -1,0 +1,130 @@
+{
+  "dealStatus": 1,
+  "task_id": "1bdf3a23-6e90-4425-b341-55bf5fe3bda0",
+  "text_id": "S-51_Self-Propelled_Gun_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "S51",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "3505438333d0d144feb6c51933528b9c",
+            "Name": "S51",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "TsAKB",
+            "length": "9.35米",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "产地": "苏联",
+              "宽度": "3.35米",
+              "高度": "3.40米",
+              "质量": "49.7吨",
+              "乘员人数": "9人",
+              "装甲防护": "前部:75毫米, 侧面:60毫米, 后部:30毫米",
+              "主要武器": "1门203毫米M1931型榴弹炮(B4型号)",
+              "动力系统": "V2K型12缸柴油发动机(输出功率600马力), 机械式8速变速箱, 扭杆悬挂",
+              "最大行驶速度": "35公里/小时",
+              "弹药数量": "12发",
+              "弹药类型": "高爆弹和穿甲弹",
+              "设计单位": "中央炮兵设计局(TsAKB)",
+              "设计时间": "1943年",
+              "生产数量": "1辆",
+              "数据来源": "Artillery_weapon_wiki_20251211/S-51_Self-Propelled_Gun_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "TsAKB",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "f911be6d0ce4eb0fae39117fa0e88a6a",
+            "Name": "TsAKB",
+            "Country": "苏联",
+            "FoundedYear": "",
+            "BusinessScope": "武器装备研发",
+            "KeyProducts": "S51自行火炮",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Artillery_weapon_wiki_20251211/S-51_Self-Propelled_Gun_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Vasily Gavrilovich Grabin",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "9bf3cbda239b7e0d0b13962323bee18b",
+            "Name": "Vasily Gavrilovich Grabin",
+            "FullName": "Vasily Gavrilovich Grabin",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "苏联",
+            "BirthPlace": "",
+            "CurrentPosition": "中央炮兵设计局(TsAKB)领导",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "Artillery_weapon_wiki_20251211/S-51_Self-Propelled_Gun_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "KV1重型坦克",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "58699c40dacb6c99826b6144ec79763c",
+            "Name": "KV1重型坦克",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "国家": "苏联",
+              "数据来源": "Artillery_weapon_wiki_20251211/S-51_Self-Propelled_Gun_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "S51",
+        "predicate": "制造",
+        "object": "TsAKB"
+      },
+      {
+        "subject": "S51",
+        "predicate": "基于",
+        "object": "KV1重型坦克"
+      },
+      {
+        "subject": "TsAKB",
+        "predicate": "设计",
+        "object": "S51"
+      }
+    ]
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "dealStatus": 1,
+  "task_id": "fab710b9-67c7-4f0a-941d-053ac8a7dce4",
+  "text_id": "AN_ARC-231_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANARC231 Skyfire",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "fa7a85a3c09e719c4395ccae995c53dc",
+            "Name": "ANARC231 Skyfire",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "BAE Systems 公司",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "调幅(AM)与调频(FM)",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "工作频率": "30 至 512 赫兹",
+              "频段": "超高频(UHF)和甚高频(VHF)",
+              "功能": "支持双向多模式的语音及数据通信",
+              "支持功能": "卫星通信(SATCOM)功能,包括集成波形传输技术(IW)",
+              "数据总线标准": "MILSTD1553",
+              "应用": "美国各军种的直升机及部分固定翼飞机",
+              "设备数量": "截至 2012 年,全球已有超过 5000 台投入使用",
+              "数据来源": "Communication-Target_wiki_20251211/AN_ARC-231_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ANARC232",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "fcf168f13f856ae0f8c4f7e2763499e4",
+            "Name": "ANARC232",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "Raytheon 公司",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "设计目的": "作为老旧的 ANARC164 设备的替代品",
+              "频段": "超高频(UHF)",
+              "数据来源": "Communication-Target_wiki_20251211/AN_ARC-231_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "BAE Systems 公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "f5a7c7d648ceff4bdbc231d5d4cead2a",
+            "Name": "BAE Systems 公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "制造通信设备",
+            "KeyProducts": "ANARC231 Skyfire",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Communication-Target_wiki_20251211/AN_ARC-231_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Raytheon 公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "37d59f1f62c6c52b4f6915e1ae9db4f4",
+            "Name": "Raytheon 公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "开发通信设备",
+            "KeyProducts": "ANARC232",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Communication-Target_wiki_20251211/AN_ARC-231_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ANARC164",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "ac215641a667ee6158bcd90502db124d",
+            "Name": "ANARC164",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "被替代": "由 ANARC232 替代",
+              "数据来源": "Communication-Target_wiki_20251211/AN_ARC-231_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANARC231 Skyfire",
+        "predicate": "制造",
+        "object": "BAE Systems 公司"
+      },
+      {
+        "subject": "ANARC232",
+        "predicate": "制造",
+        "object": "Raytheon 公司"
+      },
+      {
+        "subject": "ANARC232",
+        "predicate": "替代",
+        "object": "ANARC164"
+      },
+      {
+        "subject": "ANARC231 Skyfire",
+        "predicate": "使用",
+        "object": "美国各军种的直升机及部分固定翼飞机"
+      }
+    ]
+  }
+}

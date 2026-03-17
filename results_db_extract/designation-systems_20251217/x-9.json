@@ -1,0 +1,105 @@
+{
+  "dealStatus": 1,
+  "task_id": "ad81a9e5-945e-4c9f-ac49-d8a58f5c41f9",
+  "text_id": "x-9",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "贝尔X9Shrike导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "5e05cc104c25b3d25d0af91379b3077d",
+            "Name": "贝尔X9Shrike导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "贝尔公司",
+            "length": "6.93米(22英尺9英寸)",
+            "weight": "1590千克(3500磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "翼展": "2.39米(7英尺10英寸)",
+              "直径": "56厘米(22英寸)",
+              "速度": "1.5马赫",
+              "最大升限": "20,000米(65,000英尺)",
+              "射程": "80公里(50英里)",
+              "推进系统": "Bell XLR65BA1液体燃料火箭发动机,推力为13.3千牛(3,000磅力)",
+              "回收机制": "动力飞行结束后,导弹可通过降落伞实现软着陆,从而保护其中的测量仪器",
+              "动力系统": "双室液体燃料火箭发动机,初期使用的是Aerojet型号,后期改用Bell XLR65BA1型号",
+              "发射方式": "该导弹通过专门改装的EB50D飞机的炸弹舱内的发射装置进行发射,并由发射飞机通过无线电指令进行控制",
+              "飞行控制系统": "包括两个可移动的垂直尾翼一对背腹方向的稳定鳍片带有可动后缘的小型舵面以及固定的尾部翼",
+              "更新日期": "2002年11月28日",
+              "数据来源": "designation-systems_20251217/x-9"
+            }
+          }
+        ]
+      },
+      {
+        "name": "贝尔公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "8555d01ad0f84f1f32269c7fb468a88e",
+            "Name": "贝尔公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "导弹研发与制造",
+            "KeyProducts": "贝尔X9Shrike导弹",
+            "MajorCustomers": "美国军方",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/x-9"
+            }
+          }
+        ]
+      },
+      {
+        "name": "EB50D飞机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "873a8c8dab66e29cf2e2dec85fb86e37",
+            "Name": "EB50D飞机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "EB50D",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "美国",
+              "数据来源": "designation-systems_20251217/x-9"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "贝尔X9Shrike导弹",
+        "predicate": "制造",
+        "object": "贝尔公司"
+      },
+      {
+        "subject": "贝尔X9Shrike导弹",
+        "predicate": "发射",
+        "object": "EB50D飞机"
+      }
+    ]
+  }
+}

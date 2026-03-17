@@ -1,0 +1,129 @@
+{
+  "dealStatus": 1,
+  "task_id": "a7759362-e063-4df6-8392-653f7482c046",
+  "text_id": "Fairey_Pintail_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "费里Pintail战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "e45a9f0c3bf54aa2de99a9f64621d656",
+            "Name": "费里Pintail战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "战斗侦察机",
+              "国籍": "英国",
+              "制造商": "费里航空公司",
+              "设计师": "F. Duncanson",
+              "主要使用者": "日本帝国海军",
+              "生产数量": "6架",
+              "首飞时间": "1920年7月7日",
+              "翼展": "12.19米",
+              "高度": "3.35米",
+              "最大速度": "海平面上125英里/小时(201公里/小时)",
+              "升空时间": "5分钟8秒(升至5,000英尺高度)",
+              "武器配置": "前部安装1挺.303英寸维克斯机枪,后部驾驶舱安装1至2挺.303英寸刘易斯机枪",
+              "型号": "Pintail I, Pintail II, Pintail III, Pintail IV",
+              "机组人员": "2人",
+              "长度": "9.83米",
+              "翼面积": "37平方米",
+              "总重量": "2,132公斤",
+              "动力系统": "1台纳皮尔Lion W12水冷发动机,输出功率475马力(354千瓦)",
+              "最终用户": "日本帝国海军航空队",
+              "数据来源": "aircraft_weapon_wiki_20251212/Fairey_Pintail_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "费里航空公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "6f2c3849f637b84c51ae9998edd8f299",
+            "Name": "费里航空公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "费里Pintail战斗机",
+            "MajorCustomers": "日本帝国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "费里航空公司",
+              "数据来源": "aircraft_weapon_wiki_20251212/Fairey_Pintail_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "日本帝国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "2dbf0bd2655dddcadb57850999806791",
+            "Name": "日本帝国海军",
+            "ServiceBranch": "海军",
+            "Country": "日本",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Fairey_Pintail_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "日本帝国海军航空队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "c6ac66052794646bab9e4374e7175259",
+            "Name": "日本帝国海军航空队",
+            "ServiceBranch": "海军航空",
+            "Country": "日本",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Fairey_Pintail_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "费里Pintail战斗机",
+        "predicate": "制造",
+        "object": "费里航空公司"
+      },
+      {
+        "subject": "费里Pintail战斗机",
+        "predicate": "使用",
+        "object": "日本帝国海军"
+      },
+      {
+        "subject": "费里Pintail战斗机",
+        "predicate": "使用",
+        "object": "日本帝国海军航空队"
+      }
+    ]
+  }
+}

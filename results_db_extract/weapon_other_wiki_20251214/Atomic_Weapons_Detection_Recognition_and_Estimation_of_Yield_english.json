@@ -1,0 +1,172 @@
+{
+  "dealStatus": 1,
+  "task_id": "1e6af531-b962-414d-bf1f-2b5fa9d36cf8",
+  "text_id": "Atomic_Weapons_Detection_Recognition_and_Estimation_of_Yield_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AWDREY",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "3d097cea395efbb6c77aec1877143efb",
+            "Name": "AWDREY",
+            "Model": "",
+            "Alias": "",
+            "Category": "桌面式自动检测仪器",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "部署时间": "1968年至1992年间",
+              "部署地点": "英国境内25个皇家观察团控制站中的13个站点",
+              "检测功能": "检测核爆炸",
+              "估算功能": "估算爆炸当量(以兆吨为单位)",
+              "检测头配置": "两组共5个光敏传感器",
+              "检测原理": "通过测量两次闪光之间的时间间隔估算爆炸威力并确定位置",
+              "系统组成": "传感器检测装置、显示装置",
+              "安装方式": "安装在高度为3英尺(0.91米)的钢制机柜内",
+              "维护单位": "皇家观察团工作人员",
+              "设计制造单位": "原子武器研究机构(奥尔德马斯顿)",
+              "验证时间": "1957年基里蒂马蒂岛核试验",
+              "使用方式": "通过记录冲击波峰值压力识别核武器威力",
+              "部署城市": "埃克塞特、牛津、霍舍姆、布里斯托尔、科尔切斯特、卡马森、考文垂、约克、邓迪、奥班、因弗内斯、贝尔法斯特",
+              "系统状态": "待命状态",
+              "信号特征": "双闪光现象",
+              "报告格式": "TOCSIN BANG + 站点标识符 + 爆炸当量数值",
+              "电磁防护": "检测装置安置在电磁屏蔽处理的专用房间内",
+              "数据来源": "weapon_other_wiki_20251214/Atomic_Weapons_Detection_Recognition_and_Estimation_of_Yield_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DIADEM",
+        "type": "电子战系统",
+        "attributes": [
+          {
+            "ID": "9c363af307034eafeb206c2e1fbffe44",
+            "Name": "DIADEM",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Bandwidth": "",
+            "Sensitivity": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "通过电子手段检测核爆炸所产生的电磁脉冲(EMP)",
+              "部署时间": "1968年至1992年间",
+              "部署地点": "英国境内皇家观察团控制站",
+              "数据来源": "weapon_other_wiki_20251214/Atomic_Weapons_Detection_Recognition_and_Estimation_of_Yield_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "皇家观察团",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "5a6369b9545d4f84f223afb678351a5a",
+            "Name": "皇家观察团",
+            "ServiceBranch": "",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "英国",
+              "职责": "维护AWDREY和DIADEM设备",
+              "驻扎地点": "英国境内25个控制站",
+              "数据来源": "weapon_other_wiki_20251214/Atomic_Weapons_Detection_Recognition_and_Estimation_of_Yield_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "原子武器研究机构",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "ec5e8f8a1cc08a9b3e4d8182dd90f0cc",
+            "Name": "原子武器研究机构",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "AWDREY系统的设计、制造与维护",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所在地": "奥尔德马斯顿",
+              "数据来源": "weapon_other_wiki_20251214/Atomic_Weapons_Detection_Recognition_and_Estimation_of_Yield_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AWDREY",
+        "predicate": "部署",
+        "object": "皇家观察团控制站"
+      },
+      {
+        "subject": "皇家观察团",
+        "predicate": "维护",
+        "object": "AWDREY"
+      },
+      {
+        "subject": "皇家观察团",
+        "predicate": "维护",
+        "object": "DIADEM"
+      },
+      {
+        "subject": "英国预警与监测组织",
+        "predicate": "使用",
+        "object": "AWDREY"
+      },
+      {
+        "subject": "原子武器研究机构",
+        "predicate": "制造",
+        "object": "AWDREY"
+      },
+      {
+        "subject": "AWDREY",
+        "predicate": "协同",
+        "object": "DIADEM"
+      }
+    ]
+  },
+  "error_msg": ""
+}

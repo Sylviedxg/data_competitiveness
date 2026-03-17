@@ -1,0 +1,196 @@
+{
+  "dealStatus": 1,
+  "task_id": "a7f8414e-8ac0-48e8-9aa3-007d30afd87d",
+  "text_id": "cg_00-94",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "MK 32鱼雷发射管",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "3156c65f01d5ad56042210adf1641d26",
+            "Name": "MK 32鱼雷发射管",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "MK 32",
+              "问题": "制动装置存在气压不足的问题，导致无法正常工作",
+              "数据来源": "fas_20251202/cg_00-94"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MK 50型鱼雷",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "20daecffd47efa1902cb5f264a40bacb",
+            "Name": "MK 50型鱼雷",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "MK 50",
+              "发射需求": "需要更高的最低压力",
+              "数据来源": "fas_20251202/cg_00-94"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MK 46型鱼雷",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "942731658c9082eac150e55c851e9051",
+            "Name": "MK 46型鱼雷",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "MK 46",
+              "数据来源": "fas_20251202/cg_00-94"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DDG51级舰艇",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "c67c0a14e59def73b6c58778d3718209",
+            "Name": "DDG51级舰艇",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "装备": "MK 32型鱼雷发射管",
+              "数据来源": "fas_20251202/cg_00-94"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ORDALT 15713升级软件",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "3c9003deaa9d6053891306e721b51972",
+            "Name": "ORDALT 15713升级软件",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "替换现有压力开关为新型压力开关",
+              "数据来源": "fas_20251202/cg_00-94"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Ron Carmichael",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "0ccbfac2469445f819e67a9e6535f3cc",
+            "Name": "Ron Carmichael",
+            "FullName": "Ron Carmichael",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "职位": "SEA 91W432",
+              "联系方式": "DSN:3326436",
+              "数据来源": "fas_20251202/cg_00-94"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "DDG51级舰艇",
+        "predicate": "使用",
+        "object": "MK 32鱼雷发射管"
+      },
+      {
+        "subject": "MK 32鱼雷发射管",
+        "predicate": "需要",
+        "object": "新型压力开关"
+      },
+      {
+        "subject": "ORDALT 15713升级软件",
+        "predicate": "替代",
+        "object": "压力开关"
+      },
+      {
+        "subject": "COMNAVSEASYSCOM",
+        "predicate": "发布",
+        "object": "DDG51CG47DD963DDG993FFG7型舰艇的MK 32鱼雷发射管相关问题通告"
+      },
+      {
+        "subject": "Ron Carmichael",
+        "predicate": "负责联系",
+        "object": "海军相关部门"
+      }
+    ]
+  }
+}

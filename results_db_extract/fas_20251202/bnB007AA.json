@@ -1,0 +1,164 @@
+{
+  "dealStatus": 1,
+  "task_id": "f6f93ca0-106d-4d91-a5fe-722e70a77535",
+  "text_id": "bnB007AA",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "M1068型标准化集成指挥所",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "2f9ba75efd9e5fa5ac9650190dc3f6d2",
+            "Name": "M1068型标准化集成指挥所",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "205英寸",
+            "weight": "24,142磅",
+            "image_url": "",
+            "ExtendInfo": {
+              "电气代码": "D2",
+              "电力需求": "初期使用4.2千瓦发电机,后续将更换为5千瓦电源设备",
+              "使用范围": "适用于军级师级营级独立旅级装甲骑兵团及使用ATCCS系统的其他部队单位",
+              "发放标准": "每辆运输车辆配发1套M1068型指挥所(发放代码:LIN C11158)",
+              "备注": "该产品符合AR 7113标准,适合纳入相关军事装备清单。最终计划将逐步淘汰所有M577A2型号,全部替换为M1068型指挥所",
+              "数据来源": "fas_20251202/bnB007AA"
+            }
+          }
+        ]
+      },
+      {
+        "name": "M577",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "b46a8b5362fcbde1b62169e317f239ad",
+            "Name": "M577",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "M1068型指挥所为M577型号进行改进",
+              "数据来源": "fas_20251202/bnB007AA"
+            }
+          }
+        ]
+      },
+      {
+        "name": "陆军战术指挥与控制系统(ATCCS)",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "2ccdcac18497c129cda8b167e062c140",
+            "Name": "陆军战术指挥与控制系统(ATCCS)",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "用于存放陆军战术指挥与控制系统(ATCCS)计算机硬件",
+              "数据来源": "fas_20251202/bnB007AA"
+            }
+          }
+        ]
+      },
+      {
+        "name": "C141",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "55bb2aa363cb9fec78e2565b700e9faf",
+            "Name": "C141",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型名称": "运输机",
+              "数据来源": "fas_20251202/bnB007AA"
+            }
+          }
+        ]
+      },
+      {
+        "name": "C5",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "10d36f2d9afada12db519bfe36a5d55a",
+            "Name": "C5",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型名称": "运输机",
+              "数据来源": "fas_20251202/bnB007AA"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "M1068型标准化集成指挥所",
+        "predicate": "基于",
+        "object": "M577"
+      },
+      {
+        "subject": "M1068型标准化集成指挥所",
+        "predicate": "使用",
+        "object": "陆军战术指挥与控制系统(ATCCS)"
+      },
+      {
+        "subject": "M1068型标准化集成指挥所",
+        "predicate": "运输",
+        "object": "C141"
+      },
+      {
+        "subject": "M1068型标准化集成指挥所",
+        "predicate": "运输",
+        "object": "C5"
+      }
+    ]
+  }
+}

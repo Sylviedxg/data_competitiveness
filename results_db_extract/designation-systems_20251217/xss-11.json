@@ -1,0 +1,204 @@
+{
+  "dealStatus": 1,
+  "task_id": "952a975b-9ca1-4423-a6f9-86e2b33e541b",
+  "text_id": "xss-11",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "XSS11卫星",
+        "type": "卫星",
+        "attributes": [
+          {
+            "ID": "b1835acb97eca8e10d26175f4ef4b137",
+            "Name": "XSS11卫星",
+            "acquire_time": "2005年4月11日",
+            "satellite_no": "",
+            "intl_code": "",
+            "e_name": "",
+            "satellite_altname": "",
+            "type_code": "",
+            "type_name": "",
+            "usage_code": "",
+            "usage_name": "",
+            "constellation": "",
+            "country_code": "",
+            "country_name": "美国",
+            "object_type_code": "",
+            "object_type_name": "",
+            "object_status_code": "",
+            "object_status_name": "",
+            "classification": "",
+            "owner_code": "",
+            "owner_name": "",
+            "dry_mass": "145公斤",
+            "total_mass": "",
+            "length": "",
+            "diamet": "",
+            "span": "",
+            "shape": "",
+            "rcs_size": "",
+            "launch_date": "",
+            "lauch_site_code": "",
+            "lauch_site_name": "范登堡空军基地",
+            "decay_date": "",
+            "period": "",
+            "inclination": "",
+            "apogee": "",
+            "perigee": "",
+            "sat_desc": "该卫星用于为其他卫星及废弃的火箭箭体提供维护与检查服务。该项目由美国空军资助，本质上属于反卫星技术实验；计划在18个月内让该卫星与其他太空物体发生六到七次碰撞（即进行多次接近或接触）。此外,XSS11卫星还搭载了海军研究实验室开发的微型地面通信系统（用于与航天器进行数据传输）、成像传感器以及星体跟踪装置。",
+            "vehicle": "米诺陶尔(Minotaur)",
+            "application": "测试自主太空操作技术，为其他卫星及废弃的火箭箭体提供维护与检查服务",
+            "operator": "",
+            "contractors": "洛克希德马丁公司",
+            "equipment": "",
+            "configuration": "",
+            "propulsion": "",
+            "sat_power": "",
+            "lifetime": "",
+            "friend_foe": "",
+            "update_time": "2007年7月28日",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属公司全称": "洛克希德马丁公司",
+              "数据来源": "designation-systems_20251217/xss-11"
+            }
+          }
+        ]
+      },
+      {
+        "name": "洛克希德马丁公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "f7255d9dae03a1d9bdbcea4acfef9924",
+            "Name": "洛克希德马丁公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "研制卫星",
+            "KeyProducts": "XSS11卫星",
+            "MajorCustomers": "美国空军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/xss-11"
+            }
+          }
+        ]
+      },
+      {
+        "name": "范登堡空军基地",
+        "type": "卫星发射场",
+        "attributes": [
+          {
+            "ID": "04f2a9ac43d26eaa043205ceda069374",
+            "Name": "范登堡空军基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "operator_e_name": "",
+            "operator_c_name": "",
+            "country_code": "",
+            "country_name": "",
+            "status": "",
+            "launches_count": "",
+            "first_orbital_launch": "",
+            "human_launch_year": "",
+            "payload_dest": "",
+            "payload_incline": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "发射场名称": "范登堡空军基地",
+              "所属国家": "美国",
+              "数据来源": "designation-systems_20251217/xss-11"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "27fe07f5d6a1d9eb56b1ec6ac819c94b",
+            "Name": "美国空军",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/xss-11"
+            }
+          }
+        ]
+      },
+      {
+        "name": "海军研究实验室",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "575fd3106658098b90c3bedb0b15ccfd",
+            "Name": "海军研究实验室",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "开发微型地面通信系统、成像传感器、星体跟踪装置",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/xss-11"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "XSS11卫星",
+        "predicate": "使用",
+        "object": "米诺陶尔(Minotaur)"
+      },
+      {
+        "subject": "XSS11卫星",
+        "predicate": "发射",
+        "object": "范登堡空军基地"
+      },
+      {
+        "subject": "XSS11卫星",
+        "predicate": "制造",
+        "object": "洛克希德马丁公司"
+      },
+      {
+        "subject": "XSS11卫星",
+        "predicate": "使用",
+        "object": "微型地面通信系统"
+      },
+      {
+        "subject": "XSS11卫星",
+        "predicate": "使用",
+        "object": "成像传感器"
+      },
+      {
+        "subject": "XSS11卫星",
+        "predicate": "使用",
+        "object": "星体跟踪装置"
+      },
+      {
+        "subject": "微型地面通信系统",
+        "predicate": "制造",
+        "object": "海军研究实验室"
+      },
+      {
+        "subject": "XSS11卫星",
+        "predicate": "资助",
+        "object": "美国空军"
+      }
+    ]
+  }
+}

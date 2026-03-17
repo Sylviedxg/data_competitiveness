@@ -1,0 +1,65 @@
+{
+  "dealStatus": 1,
+  "task_id": "4b823914-aec6-4405-816f-a821d6881df1",
+  "text_id": "tssam",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "TriService Standoff Attack Missile",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "d73d6d916312cbd8f3a980cc5c423587",
+            "Name": "TriService Standoff Attack Missile",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "诺斯罗普飞机公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "被誉为最有效的解决方案，因为它具有极低的被探测概率（即难以被敌方雷达或监视系统发现）",
+              "数据来源": "fas_20251202/tssam"
+            }
+          }
+        ]
+      },
+      {
+        "name": "诺斯罗普飞机公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e4660501b39fa8691d9ff074bb78e138",
+            "Name": "诺斯罗普飞机公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "导弹制造",
+            "KeyProducts": "TriService Standoff Attack Missile (TSSAM)",
+            "MajorCustomers": "联合系统项目办公室",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/tssam"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "TriService Standoff Attack Missile",
+        "predicate": "制造",
+        "object": "诺斯罗普飞机公司"
+      },
+      {
+        "subject": "诺斯罗普飞机公司",
+        "predicate": "提供",
+        "object": "联合系统项目办公室"
+      }
+    ]
+  }
+}

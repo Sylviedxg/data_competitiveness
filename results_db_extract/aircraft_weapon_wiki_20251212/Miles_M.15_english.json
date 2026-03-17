@@ -1,0 +1,139 @@
+{
+  "dealStatus": 1,
+  "task_id": "60c6486c-f18e-418f-b1fb-796f92ff12bf",
+  "text_id": "Miles_M.15_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Miles M.15",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "a2c3581b24e62362d2497096d90e1c33",
+            "Name": "Miles M.15",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "双座基础教练机",
+              "国籍": "英国",
+              "制造数量": "2架",
+              "首飞时间": "约1938年9月22日",
+              "退役时间": "1940年",
+              "发动机": "1台德哈维兰(De Havilland)Gipsy Six型六缸发动机",
+              "功率": "200马力(149千瓦)",
+              "翼展": "33英尺5英寸(10.19米)",
+              "空重": "1,830磅(830千克)",
+              "总重": "2,530磅(1,148千克)",
+              "翼载荷": "12.6磅/平方英尺(62千克/平方米)",
+              "机身结构": "采用单壳式设计,截面更为圆润",
+              "起落架": "主起落架为固定式,尾部装有尾轮",
+              "设计依据": "英国航空部的T.137规范",
+              "制造商": "Miles M.15",
+              "参与竞标制造商": "Parnall Aircraft(Parnall 382), Heston Aircraft(Heston T.137)",
+              "生产订单情况": "最终没有一家制造商获得批量生产订单",
+              "性能问题": "未能满足航空部的性能要求",
+              "总结": "20世纪30年代的一款单引擎单翼教练机,由于技术限制和性能不足,最终未能实现预期的市场成功",
+              "数据来源": "aircraft_weapon_wiki_20251212/Miles_M.15_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Phillips and Powis Aircraft Ltd",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "cd40e023f314f777b3d909a274d3de91",
+            "Name": "Phillips and Powis Aircraft Ltd",
+            "Country": "英国",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "雷丁",
+              "数据来源": "aircraft_weapon_wiki_20251212/Miles_M.15_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "6ca9c1eef4a227848835354bdb9ccc30",
+            "Name": "英国",
+            "Code": "UK",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "Phillips and Powis Aircraft Ltd, Putnam Company",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Miles_M.15_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Putnam Company",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "41b152503f9063d05f79617b1d9ca5ba",
+            "Name": "Putnam Company",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "国家": "英国",
+              "数据来源": "aircraft_weapon_wiki_20251212/Miles_M.15_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Miles M.15",
+        "predicate": "制造",
+        "object": "Phillips and Powis Aircraft Ltd"
+      },
+      {
+        "subject": "Phillips and Powis Aircraft Ltd",
+        "predicate": "位于",
+        "object": "雷丁"
+      },
+      {
+        "subject": "英国",
+        "predicate": "拥有",
+        "object": "Phillips and Powis Aircraft Ltd"
+      },
+      {
+        "subject": "英国",
+        "predicate": "拥有",
+        "object": "Putnam Company"
+      }
+    ]
+  }
+}

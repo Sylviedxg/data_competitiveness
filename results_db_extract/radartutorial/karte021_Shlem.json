@@ -1,0 +1,133 @@
+{
+  "dealStatus": 1,
+  "task_id": "f0bb1b94-9b02-4386-90f2-6b3c6b05e839",
+  "text_id": "karte021_Shlem",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Shmel",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "398e39fdadf9a82a5ce8fc0e0d589783",
+            "Name": "Shmel",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "S波段",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "1兆瓦(MW)",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "logosWEGALogo.png",
+            "ExtendInfo": {
+              "探测范围": "400公里",
+              "工作平台": "贝列耶夫A50运输机",
+              "天线技术": "频率控制的相控阵技术",
+              "发射机类型": "全相干式发射机",
+              "功率放大器": "速调管(klystron)",
+              "工作站数量": "五个自动化工作站",
+              "显示器类型": "大尺寸的阴极射线管彩色显示器",
+              "升级版本": "ShmelM和Shmel2",
+              "目标引导精度": "从12个目标提升至30个目标",
+              "目标跟踪能力": "从约50到60个目标提升至300个目标",
+              "显示器类型(升级后)": "更先进的LCD显示屏",
+              "设计年代": "20世纪70至80年代",
+              "英文名称": "Mainstay",
+              "所属公司": "WEGA电子工程集团",
+              "语言支持": "德语(Deutsch), 英语(English), 西班牙语(Espaol), 法语(Franais), 意大利语(Italiano), 荷兰语, 波兰语(Polska), 葡萄牙语(Portugus), 罗马尼亚语(Romn), 土耳其语(Trke)",
+              "作者": "Christian Wolff",
+              "视频发布平台": "YouTube",
+              "许可证": "GNU自由文档许可证(GNU Free Documentation License), 知识共享署名-相同方式共享3.0未本地化版本(Creative Commons Attribution-Share Alike 3.0 Unported License)",
+              "数据来源": "radartutorial/karte021_Shlem"
+            }
+          }
+        ]
+      },
+      {
+        "name": "贝列耶夫A50运输机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "d8bef6e2d717f69b02e5622dc85adb80",
+            "Name": "贝列耶夫A50运输机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "由伊柳申IL-76MD军用运输机改装而成",
+              "搭载设备": "Shmel雷达系统",
+              "额外设备": "光学和无线电侦察设备",
+              "数据来源": "radartutorial/karte021_Shlem"
+            }
+          }
+        ]
+      },
+      {
+        "name": "WEGA电子工程集团",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "985ab97124c1906fe626a1977ebc964e",
+            "Name": "WEGA电子工程集团",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "电子工程",
+            "KeyProducts": "Shmel雷达系统",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte021_Shlem"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Shmel",
+        "predicate": "使用",
+        "object": "贝列耶夫A50运输机"
+      },
+      {
+        "subject": "贝列耶夫A50运输机",
+        "predicate": "使用",
+        "object": "Shmel"
+      },
+      {
+        "subject": "Shmel",
+        "predicate": "制造",
+        "object": "WEGA电子工程集团"
+      }
+    ]
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "dealStatus": 1,
+  "task_id": "8c80489b-9e09-4672-a5cf-397c024675c4",
+  "text_id": "B_LoranC_transmitter",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "B-LoranC发射机",
+        "type": "导航系统",
+        "attributes": [
+          {
+            "ID": "0a5d998a932179e3e3e12ee20cbbff84",
+            "Name": "B-LoranC发射机",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "主控站",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "AidType": "",
+            "Frequency": "",
+            "Channel": "",
+            "Range": "",
+            "Modulation": "",
+            "Azimuth": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "挪威",
+              "建造年份": "1960年",
+              "所属导航链": "B导航链(GRI 7001)",
+              "功率": "400千瓦",
+              "停止使用时间": "2015年12月31日",
+              "隶属": "挪威北兰省(Nordland)的B市(B Municipality)",
+              "相关站点": "扬马延岛的LORANC发射机、贝勒夫格市的LORANC发射机、埃杰德的LORANC发射机、弗兰兰岛的LORANC发射机",
+              "所属导航系统": "LoranC导航系统",
+              "数据来源": "military_supply_depot_251217/B_LoranC_transmitter"
+            }
+          }
+        ]
+      },
+      {
+        "name": "LoranC导航系统",
+        "type": "导航系统",
+        "attributes": [
+          {
+            "ID": "539027b46168d27e9054fcaaaa7f0e06",
+            "Name": "LoranC导航系统",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "AidType": "",
+            "Frequency": "",
+            "Channel": "",
+            "Range": "",
+            "Modulation": "",
+            "Azimuth": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "技术原理": "基于双曲线原理的无线电导航系统",
+              "技术来源": "早期的LORAN系统",
+              "组成": "三到四个同步工作的发射机",
+              "信号特征": "通过接收来自导航信标的低频信号来帮助用户确定自身位置",
+              "导航方法": "利用无线电测向技术",
+              "导航链重复间隔": "GRI值",
+              "信号时间差计算": "GRI值乘以10后得出信号脉冲之间的时间差",
+              "停止使用时间": "2015年12月31日",
+              "被取代时间": "20世纪90年代起逐渐被民用卫星导航系统取代",
+              "数据来源": "military_supply_depot_251217/B_LoranC_transmitter"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "B-LoranC发射机",
+        "predicate": "隶属",
+        "object": "挪威北兰省(Nordland)的B市(B Municipality)"
+      },
+      {
+        "subject": "B-LoranC发射机",
+        "predicate": "隶属",
+        "object": "LoranC导航系统"
+      },
+      {
+        "subject": "B-LoranC发射机",
+        "predicate": "是",
+        "object": "B导航链(GRI 7001)的主控站"
+      },
+      {
+        "subject": "B-LoranC发射机",
+        "predicate": "是",
+        "object": "Ejde导航链(GRI 9007)的辅助发射机"
+      }
+    ]
+  }
+}

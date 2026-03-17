@@ -1,0 +1,173 @@
+{
+  "dealStatus": 1,
+  "task_id": "5ab61427-7e67-4c9b-ba60-7e2e3dbdce1b",
+  "text_id": "n-9",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Kangaroo火箭",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "05e4be2b073026f8cfd1f7441277c576",
+            "Name": "Kangaroo火箭",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "助推火箭部分3.05米(10英尺);探测部分1.22米(4英尺)",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "直径": "助推火箭部分16.5厘米(6.5英寸);探测部分4.1厘米(1.6英寸)",
+              "最大飞行高度": "122公里(76英里/40万英尺)",
+              "推进系统": "固体燃料火箭",
+              "用途": "测量宇宙辐射、太阳辐射水平以及高层大气和近地空间中的微流星体密度",
+              "发射方式": "通过简易的轨道发射装置进行发射",
+              "更新日期": "2003年8月31日",
+              "数据来源": "designation-systems_20251217/n-9"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Aerojet General公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a14da861299bdf0cb604f06843b8c1f9",
+            "Name": "Aerojet General公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "太空研发",
+            "KeyProducts": "Kangaroo火箭",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/n-9"
+            }
+          }
+        ]
+      },
+      {
+        "name": "UTC公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "499be936dbc4bb67ea7e6207ff0a22df",
+            "Name": "UTC公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "火箭探测系统设计",
+            "KeyProducts": "XPWN9A火箭",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/n-9"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "e4b0d670a06e3738868af8d76900beb1",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/n-9"
+            }
+          }
+        ]
+      },
+      {
+        "name": "奥克纳德海军水面武器研究中心",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "51770ba58822ada89cf7cb404d7f166d",
+            "Name": "奥克纳德海军水面武器研究中心",
+            "Location": "",
+            "Description": "对Kangaroo火箭表现出浓厚兴趣",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "国家": "美国",
+              "数据来源": "designation-systems_20251217/n-9"
+            }
+          }
+        ]
+      },
+      {
+        "name": "太平洋导弹试验场",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "615edda7d9ce29207ebadb40e43e8820",
+            "Name": "太平洋导弹试验场",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "穆古岛",
+              "描述": "用于Kangaroo火箭的发射测试",
+              "数据来源": "designation-systems_20251217/n-9"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Aerojet General公司",
+        "predicate": "制造",
+        "object": "Kangaroo火箭"
+      },
+      {
+        "subject": "UTC公司",
+        "predicate": "制造",
+        "object": "XPWN9A火箭"
+      },
+      {
+        "subject": "美国海军",
+        "predicate": "使用",
+        "object": "Kangaroo火箭"
+      },
+      {
+        "subject": "美国海军",
+        "predicate": "位于",
+        "object": "太平洋导弹试验场"
+      },
+      {
+        "subject": "Kangaroo火箭",
+        "predicate": "驻扎",
+        "object": "太平洋导弹试验场"
+      }
+    ]
+  }
+}

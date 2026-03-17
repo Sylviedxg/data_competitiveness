@@ -1,0 +1,131 @@
+{
+  "dealStatus": 1,
+  "task_id": "c312f089-ecef-4a04-9461-04ca71d308cf",
+  "text_id": "m-147",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "BQM147微型无人机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "4297fd3ff507e00d78f8ce0e3aef7003",
+            "Name": "BQM147微型无人机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "2002年10月10日",
+            "image_url": "无",
+            "ExtendInfo": {
+              "制造商": "BAI Aerosystems",
+              "型号": "BQM147A",
+              "别名": "Dragon Drone",
+              "作用": "通信干扰、侦察",
+              "动力系统": "单缸二冲程活塞发动机",
+              "起飞方式": "简易发射装置、火箭助推",
+              "传感器": "彩色电视摄像机、激光测距仪、红外摄像机、通信干扰设备",
+              "载荷": "可选载荷包括激光测距仪、红外摄像机、通信干扰设备等",
+              "飞行距离": "120公里（标准）/360公里（加装辅助燃料箱）",
+              "控制方式": "无线电指令、实时视频传输、编程任务自动执行",
+              "导航系统": "配备GPS接收器的自动驾驶系统",
+              "着陆方式": "滑行着陆、回收网回收",
+              "使用单位": "美国陆军、美国海军陆战队",
+              "生产时间": "1988年",
+              "升级时间": "1998年",
+              "累计产量": "超过400架",
+              "数据来源": "designation-systems_20251217/m-147"
+            }
+          }
+        ]
+      },
+      {
+        "name": "BAI Aerosystems",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e7ad2f0c492fd97229f587cc13326217",
+            "Name": "BAI Aerosystems",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "无人机研发与生产",
+            "KeyProducts": "BQM147微型无人机",
+            "MajorCustomers": "美国陆军、美国海军陆战队",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "BAI Aerosystems",
+              "数据来源": "designation-systems_20251217/m-147"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "6f7618552439325ba6bc138eade1d10c",
+            "Name": "美国陆军",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-147"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军陆战队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "ede405f0543319f371f1d2d6cd7f6c39",
+            "Name": "美国海军陆战队",
+            "ServiceBranch": "海军陆战队",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-147"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "BQM147微型无人机",
+        "predicate": "使用",
+        "object": "美国陆军"
+      },
+      {
+        "subject": "BQM147微型无人机",
+        "predicate": "使用",
+        "object": "美国海军陆战队"
+      },
+      {
+        "subject": "BAI Aerosystems",
+        "predicate": "制造",
+        "object": "BQM147微型无人机"
+      },
+      {
+        "subject": "美国海军陆战队",
+        "predicate": "升级",
+        "object": "BQM147A"
+      }
+    ]
+  }
+}

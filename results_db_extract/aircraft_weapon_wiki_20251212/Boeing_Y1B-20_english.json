@@ -1,0 +1,158 @@
+{
+  "dealStatus": 1,
+  "task_id": "8298ad41-87b4-4202-b546-c4fa7ae31abf",
+  "text_id": "Boeing_Y1B-20_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "波音Y1B20",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "4b625d1902b8e76c0d1da8615409e6ee",
+            "Name": "波音Y1B20",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "波音公司(Boeing)",
+            "length": "109英尺2英寸(33.3米)",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "重型轰炸机",
+              "现状": "已取消开发",
+              "主要使用者": "美国陆军航空队(United States Army Air Forces)",
+              "生产数量": "0架",
+              "翼展": "157英尺0英寸(47.8米)",
+              "高度": "23英尺4英寸(7.1米)",
+              "空重": "87,500磅(39,700千克)",
+              "总重": "91,500磅(41,500千克)",
+              "最大起飞重量": "105,100磅(47,700千克)",
+              "动力系统": "4台莱特GR2600径向发动机(每台输出1,350马力/1,000千瓦)",
+              "最大速度": "258英里/小时(415公里/小时)",
+              "巡航速度": "242英里/小时(389公里/小时)",
+              "航程": "4,000英里(6,400公里)",
+              "动力重量比": "0.059(即每磅重量对应的功率为97瓦特)",
+              "武器装备": "机枪:3挺7.62毫米机枪4挺12.7毫米机枪;载弹量:17,600磅(6,620千克)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Boeing_Y1B-20_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波音XB15",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "29141f50b2b42ab49601ceb4fb42b80b",
+            "Name": "波音XB15",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "波音Y1B20(又称波音316)是在波音XB15的基础上进行改进设计的",
+              "数据来源": "aircraft_weapon_wiki_20251212/Boeing_Y1B-20_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波音B29超级堡垒轰炸机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "09f9e04aeb2dd839b55cd4086bbb5de3",
+            "Name": "波音B29超级堡垒轰炸机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "XB15与Y1B20的设计为后来波音B29超级堡垒轰炸机的研发奠定了基础",
+              "数据来源": "aircraft_weapon_wiki_20251212/Boeing_Y1B-20_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军航空队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "c466eb309822b985209472ea5cdf08de",
+            "Name": "美国陆军航空队",
+            "ServiceBranch": "陆军航空队",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Boeing_Y1B-20_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波音公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "32de698c2eed4a1540f1df8bba9614be",
+            "Name": "波音公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "航空器制造",
+            "KeyProducts": "波音Y1B20、波音XB15、波音B29超级堡垒轰炸机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "波音公司",
+              "数据来源": "aircraft_weapon_wiki_20251212/Boeing_Y1B-20_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "波音Y1B20",
+        "predicate": "基于",
+        "object": "波音XB15"
+      },
+      {
+        "subject": "波音XB15",
+        "predicate": "影响",
+        "object": "波音B29超级堡垒轰炸机"
+      },
+      {
+        "subject": "波音Y1B20",
+        "predicate": "制造",
+        "object": "波音公司"
+      },
+      {
+        "subject": "波音Y1B20",
+        "predicate": "使用",
+        "object": "美国陆军航空队"
+      }
+    ]
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "dealStatus": 1,
+  "task_id": "f879a67d-e7b1-4321-ae1d-df0d31f7429e",
+  "text_id": "MX-7_Gagamba_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "MX7 Gagamba",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "69e9cebe93e6db759fff399d789c138d",
+            "Name": "MX7 Gagamba",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "昵称": "Gagamba",
+              "用途": "侦察与巡逻",
+              "武器配置": "单个 7.62 毫米机枪(安装在单人炮塔上),以及 6 枚烟雾弹发射器",
+              "乘员人数": "2 人",
+              "改装内容": "更换为柴油发动机改进了传动系统(配备五速手动变速箱),并升级了挡风玻璃",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/MX-7_Gagamba_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Steelcraft",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a43efb31f807f5b30ac93e62cc006326",
+            "Name": "Steelcraft",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "金属加工与机械制造",
+            "KeyProducts": "MX1 Kalakian, MX7 Gagamba, MX8",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/MX-7_Gagamba_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MX8",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "bdb4526b8b5d9aa5069468b05a157542",
+            "Name": "MX8",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "用途": "侦察与巡逻",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/MX-7_Gagamba_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "菲律宾陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "b8ff5f67277f4f62f408da7d2174efc5",
+            "Name": "菲律宾陆军",
+            "ServiceBranch": "陆军",
+            "Country": "菲律宾",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/MX-7_Gagamba_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "MX7 Gagamba",
+        "predicate": "制造",
+        "object": "Steelcraft"
+      },
+      {
+        "subject": "Steelcraft",
+        "predicate": "制造",
+        "object": "MX1 Kalakian"
+      },
+      {
+        "subject": "Steelcraft",
+        "predicate": "制造",
+        "object": "MX8"
+      },
+      {
+        "subject": "MX7 Gagamba",
+        "predicate": "评估",
+        "object": "菲律宾陆军"
+      }
+    ]
+  }
+}

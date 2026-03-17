@@ -1,0 +1,104 @@
+{
+  "dealStatus": 1,
+  "task_id": "e59258bc-44e6-4411-815c-38f1f4888fd4",
+  "text_id": "q-7",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "QB17",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "ff2a7f95cebc3eb075f7ddc274a8cf08",
+            "Name": "QB17",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "波音",
+            "length": "22.66米(74英尺4英寸)",
+            "weight": "",
+            "image_url": "USAAF",
+            "ExtendInfo": {
+              "翼展": "31.62米(103英尺9英寸)",
+              "高度": "5.84米(19英尺2英寸)",
+              "空重": "16,300千克(36,000磅)",
+              "最大飞行速度": "462公里/小时(287英里/小时,海拔7,600米处)",
+              "最大升限": "10,850米(35,600英尺)",
+              "动力系统": "4台Wright R182097活塞发动机,每台输出功率890千瓦(1,200马力)",
+              "更新日期": "2006年11月25日",
+              "数据来源": "designation-systems_20251217/q-7"
+            }
+          }
+        ]
+      },
+      {
+        "name": "B-17G飞行堡垒轰炸机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "3af74ec94a1f1ce19c42c2d4cc6ff619",
+            "Name": "B-17G飞行堡垒轰炸机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "2006年11月25日",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造国家": "美国",
+              "制造商": "波音",
+              "数据来源": "designation-systems_20251217/q-7"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军航空队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "305fa7f32377ba2113eff27b2ab332c0",
+            "Name": "美国陆军航空队",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/q-7"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "QB17",
+        "predicate": "改装",
+        "object": "B-17G飞行堡垒轰炸机"
+      },
+      {
+        "subject": "赖特航空开发中心",
+        "predicate": "提议",
+        "object": "QB17"
+      },
+      {
+        "subject": "空军研究与发展司令部",
+        "predicate": "驳回",
+        "object": "赖特航空开发中心"
+      }
+    ]
+  }
+}

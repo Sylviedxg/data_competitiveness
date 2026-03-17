@@ -1,0 +1,92 @@
+{
+  "dealStatus": 1,
+  "task_id": "f5e9f9d5-2fa0-4db1-8eb1-107a5e168447",
+  "text_id": "Forecast_1",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AN/SPN-44",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "8177147cc8cb60334928b1ff4275abcb",
+            "Name": "AN/SPN-44",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "91m~3656m",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl//b4da6f9f-c033-467d-a6dc-b722f199e294/markdown_96/imgs/img_in_image_box_685_217_1076_548.jpg?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2025-11-20T07%3A41%3A02Z%2F-1%2F%2F041e5e2401af91bebb5400280eadcf7f1ccaab1ec2c51369fb727a8cade81f4e",
+            "ExtendInfo": {
+              "功能": "飞机进场测速",
+              "体制": "连续波",
+              "频段": "J(10GHz~10.25GHz)",
+              "研制厂商": "美国应用设备公司",
+              "装备舰型": "航空母舰",
+              "测速范围": "40kn~200kn",
+              "测速精度": "±2.5kn",
+              "天馈线": "波束宽度：3.3°，电压驻波比：1.5：1",
+              "发射机": "类别：磁控管，输出功率：10W (最小)",
+              "接收机": "类型：零中频，多普勒带通：1.3kHz~7.1kHz，噪声系数：20dB，灵敏度：-104dBmW",
+              "可靠性": "MTBF：500h",
+              "电源及功耗": "115V，单相，60Hz",
+              "操作员": "2人",
+              "数据来源": "世界海用雷达手册/Forecast_1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国应用设备公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "d6f9f57abcea16b36ca8657917533d00",
+            "Name": "美国应用设备公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "研制厂商": "AN/SPN-44",
+              "数据来源": "世界海用雷达手册/Forecast_1"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "美国应用设备公司",
+        "predicate": "制造",
+        "object": "AN/SPN-44"
+      },
+      {
+        "subject": "AN/SPN-44",
+        "predicate": "驻扎",
+        "object": "航空母舰"
+      }
+    ]
+  }
+}

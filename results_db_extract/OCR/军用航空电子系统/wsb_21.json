@@ -1,0 +1,110 @@
+{
+  "dealStatus": 1,
+  "task_id": "767619d2-572c-4aa4-bcf1-2389c18de4d8",
+  "text_id": "未识别型号_21",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "北海 Piper Alpha 油井平台",
+        "type": "事件",
+        "attributes": [
+          {
+            "ID": "15922f18fd949e88da182ab16f05eee9",
+            "Name": "北海 Piper Alpha 油井平台",
+            "event_name": "北海 Piper Alpha 油井平台",
+            "event_type": "事件",
+            "occurrence_time": "",
+            "location": "北海",
+            "initiator": "",
+            "participant": "",
+            "ExtendInfo": {
+              "数据来源": "军用航空电子系统/wsb_21"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Kinloss 基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "73915d44977b86ec86ec607d9ceb1305",
+            "Name": "Kinloss 基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "英国",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "Kinloss 基地",
+              "类型": "军事基地",
+              "数据来源": "军用航空电子系统/wsb_21"
+            }
+          }
+        ]
+      },
+      {
+        "name": "猎迷(Nimrod MR2)",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "9ecfe2ac502be29a96a5897c6ba6a54a",
+            "Name": "猎迷(Nimrod MR2)",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "猎迷(Nimrod MR2)",
+              "类型": "飞机",
+              "所属国家名称": "英国",
+              "数据来源": "军用航空电子系统/wsb_21"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "猎迷(Nimrod MR2)",
+        "predicate": "驻扎",
+        "object": "Kinloss 基地"
+      },
+      {
+        "subject": "猎迷(Nimrod MR2)",
+        "predicate": "参与",
+        "object": "北海 Piper Alpha 油井平台"
+      }
+    ]
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "dealStatus": 1,
+  "task_id": "1d197a52-ad84-4e3a-a23f-ebe543ecca02",
+  "text_id": "Pompano_Beach_Airpark",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "庞帕诺海滩机场",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "547dc65491e772dd15fd664e1d233db5",
+            "Name": "庞帕诺海滩机场",
+            "acquire_time": "",
+            "icao": "",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "",
+            "apttype_name": "",
+            "country_code": "",
+            "country_name": "",
+            "state": "",
+            "city": "",
+            "full_name": "",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "",
+            "taf_elevation_m": "",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "airport_use": "",
+            "runways_count": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "IATA机场代码": "PPM",
+              "ICAO机场代码": "KPMP",
+              "所属机构": "美国联邦航空管理局(Federal Aviation Administration, FAA)",
+              "地理位置": "庞帕诺海滩市(Pompano Beach, Florida)",
+              "海拔高度": "19英尺(约6米)",
+              "地理坐标系统": "[具体坐标信息请参阅",
+              "控制塔建设归属": "美国联邦航空管理局(FAA)的合同塔计划(FAA Contract Tower Program)",
+              "年飞机起降次数": "169,722次",
+              "平均每日起降次数": "465次",
+              "通用航空起降次数": "169,506次",
+              "空中出租车服务起降次数": "136次",
+              "军事航空起降次数": "80次",
+              "驻留飞机总数": "131架",
+              "单引擎飞机数量": "125架",
+              "多引擎飞机数量": "12架",
+              "直升机数量": "17架",
+              "喷气式飞机数量": "4架",
+              "停泊飞艇": "固特异飞艇(Goodyear Blimp)Spirit of Innovation",
+              "固定基地航空服务运营商": "Sheltair Aviation Services, Pompano Aviation, Dare to Dream Aviation, Orange Wings Aviation Academy, Florida Aviation Academy, Learn to Fly Center, American Flyers Airline, Tailwheel Academy, XFlight, Skymax, PlaneTravel Air",
+              "事故与事件记录": "2025年1月10日,一架型号为Piper PA44 Seminole的飞机在庞帕诺海滩机场进行了带起落架的着陆操作。当时机上有两名人员(一名教练和一名学员),未发生任何人员伤亡",
+              "数据来源": "military_supply_depot_251217/Pompano_Beach_Airpark"
+            }
+          }
+        ]
+      },
+      {
+        "name": "固特异飞艇",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "eed731a3f666e92b100c3a7ab6815634",
+            "Name": "固特异飞艇",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "Spirit of Innovation",
+              "类型": "飞艇",
+              "数据来源": "military_supply_depot_251217/Pompano_Beach_Airpark"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Piper PA44 Seminole",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "aab14e6816c8572943129dfc2dd36979",
+            "Name": "Piper PA44 Seminole",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "Piper PA44 Seminole",
+              "数据来源": "military_supply_depot_251217/Pompano_Beach_Airpark"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "固特异飞艇",
+        "predicate": "停靠",
+        "object": "庞帕诺海滩机场"
+      },
+      {
+        "subject": "Piper PA44 Seminole",
+        "predicate": "位于",
+        "object": "庞帕诺海滩机场"
+      }
+    ]
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "dealStatus": 1,
+  "task_id": "e4a42064-f336-4a7d-88df-62b02928f03b",
+  "text_id": "991220-wire9932-2",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "诺斯罗普格鲁曼公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e784a5d318af61a4825499e6251d2035",
+            "Name": "诺斯罗普格鲁曼公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "电磁弹射系统(EMALS)项目的规划与风险降低阶段",
+            "KeyProducts": "电磁弹射系统(EMALS)",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/991220-wire9932-2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "通用原子能公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "91e2a738b1ff3414005d82c2886593f9",
+            "Name": "通用原子能公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "电磁弹射系统(EMALS)项目的规划与风险降低阶段",
+            "KeyProducts": "电磁弹射系统(EMALS)",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/991220-wire9932-2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "电磁弹射系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "7cb765aadb4159e76ab5aa716a86e4a4",
+            "Name": "电磁弹射系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "诺斯罗普格鲁曼公司、通用原子能公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/991220-wire9932-2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "CVNX系列航空母舰",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "87c7e028d9326cdf521d911174c548c1",
+            "Name": "CVNX系列航空母舰",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "美国",
+              "描述": "美国海军的最新型号航空母舰",
+              "数据来源": "fas_20251202/991220-wire9932-2"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "诺斯罗普格鲁曼公司",
+        "predicate": "制造",
+        "object": "电磁弹射系统"
+      },
+      {
+        "subject": "通用原子能公司",
+        "predicate": "制造",
+        "object": "电磁弹射系统"
+      },
+      {
+        "subject": "电磁弹射系统",
+        "predicate": "驻扎",
+        "object": "CVNX系列航空母舰"
+      },
+      {
+        "subject": "海军航空作战中心飞机部门",
+        "predicate": "执行",
+        "object": "电磁弹射系统"
+      }
+    ]
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "dealStatus": 1,
+  "task_id": "162d2fe2-d81e-4192-a96b-2837a3155eaf",
+  "text_id": "Great_Lakes_XSG_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "XSG",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "653706ac195f4a6919fbcefa4d5dee7e",
+            "Name": "XSG",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "侦察两栖飞机",
+              "制造商": "Great Lakes Aircraft",
+              "主要用户": "美国海军",
+              "生产数量": "1架",
+              "首飞时间": "1931年",
+              "设计背景": "XSG是一款两栖观测飞机,由Great Lakes Aircraft公司在20世纪30年代初为美国海军的竞赛项目而研制。该飞机采用独特的双翼结构,其下翼下方安装了一个大型浮筒;该浮筒向后延伸,并承载着飞机的尾部结构(包括尾翼)。机身的部分部件被安置在浮筒上方的短舱内,其中装有发动机及飞行员座舱;座舱后部装有玻璃窗,并预留了尾部炮手的操作位置。",
+              "研发结局": "由于试飞结果显示该飞机无法达到海军要求的飞行速度,研发工作很快终止,最终仅制造了一架原型机。",
+              "机组人员": "2人(飞行员和尾部炮手)",
+              "长度": "32英尺7英寸(9.90米)",
+              "翼展": "35英尺0英寸(10.60米)",
+              "高度": "13英尺0英寸(3.90米)",
+              "重量": "3,219磅(1,912千克)",
+              "动力系统": "1台Pratt Whitney R985发动机(功率400马力/300千瓦)",
+              "最大飞行速度": "136英里/小时(219公里/小时)",
+              "实用升限": "14,700英尺(4,480米)",
+              "武器配置": "尾部座舱内配备1挺可旋转的向后射击机枪",
+              "数据来源": "aircraft_weapon_wiki_20251212/Great_Lakes_XSG_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Great Lakes Aircraft",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "cfc5333aaee2a4fa612cb05f7156ca81",
+            "Name": "Great Lakes Aircraft",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "XSG",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Great Lakes Aircraft",
+              "数据来源": "aircraft_weapon_wiki_20251212/Great_Lakes_XSG_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "61022d5eb98321d04d886bef7f537e56",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Great_Lakes_XSG_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "XSG",
+        "predicate": "制造",
+        "object": "Great Lakes Aircraft"
+      },
+      {
+        "subject": "XSG",
+        "predicate": "隶属",
+        "object": "美国海军"
+      },
+      {
+        "subject": "Great Lakes Aircraft",
+        "predicate": "隶属",
+        "object": "Aerospace Manufacturer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "dealStatus": 1,
+  "task_id": "bb31173d-d6d0-43e8-b8fa-bb22f2eabe65",
+  "text_id": "Germania_C.I_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Germania C.I",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "fd9c52e173340d51e0b7e1b7625cb532",
+            "Name": "Germania C.I",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "侦察机",
+              "制造商": "Germania Flugzeugwerke(德国飞机制造公司)",
+              "主要使用者": "德国空军(Deutsche Luftwaffe)",
+              "机组人员": "2 人",
+              "长度": "8.10 米(26 英尺 7 英寸)",
+              "翼展": "12.40 米(40 英尺 8 英寸)",
+              "高度": "3.10 米(10 英尺 2 英寸)",
+              "空重": "790 千克(1,742 磅)",
+              "最大起飞重量": "1,210 千克(2,668 磅)",
+              "动力装置": "1 台 Maybach Mb.IVa 发动机(功率 180 千瓦/240 马力)",
+              "最大速度": "150 公里/小时(93 英里/小时,81 海里/小时)",
+              "巡航速度": "125 公里/小时(78 英里/小时,67 海里/小时)",
+              "武器配置": "前座驾驶舱配备 1 支 7.92 毫米 Parabellum MG14 步枪;后座驾驶舱配备 1 支可向前射击的 Spandau 步枪",
+              "数据来源": "aircraft_weapon_wiki_20251212/Germania_C.I_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "37818443a6b9e6e92d736bd287191516",
+            "Name": "德国空军",
+            "ServiceBranch": "空军",
+            "Country": "德国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Germania_C.I_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Germania Flugzeugwerke",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "729432578cfa2ece796777c59e2c46b1",
+            "Name": "Germania Flugzeugwerke",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "Germania C.I",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Germania_C.I_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Germania C.I",
+        "predicate": "隶属",
+        "object": "德国空军"
+      },
+      {
+        "subject": "Germania C.I",
+        "predicate": "制造",
+        "object": "Germania Flugzeugwerke"
+      }
+    ]
+  }
+}

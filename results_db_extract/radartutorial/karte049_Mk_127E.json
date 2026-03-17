@@ -1,0 +1,140 @@
+{
+  "dealStatus": 1,
+  "task_id": "77aaa6be-0fb1-491b-afff-9174ff4da687",
+  "text_id": "karte049_Mk_127E",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Mark 127E 雷达系统",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "c1782fdc818e591e5e8f15146fe775a9",
+            "Name": "Mark 127E 雷达系统",
+            "Model": "",
+            "Alias": "",
+            "Category": "水面搜索与导航",
+            "Role": "",
+            "Manufacturer": "Sperry Corporation(19101986)",
+            "Comments": "曾装备于加拿大皇家海军,取代了之前的Sperry Mk.2雷达",
+            "Country": "",
+            "Frequency": "X波段",
+            "Range": "25海里(约46公里)",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "HMCS Terra Nova (DDE 259)舰船",
+            "Time": "",
+            "Status": "",
+            "image_url": "picimg11704901s.jpg",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte049_Mk_127E"
+            }
+          }
+        ]
+      },
+      {
+        "name": "HMCS Terra Nova (DDE 259)",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "c8372e0b89eb7ba91c6f519a3081c2a7",
+            "Name": "HMCS Terra Nova (DDE 259)",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载平台": "Mark 127E 雷达系统",
+              "数据来源": "radartutorial/karte049_Mk_127E"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Sperry Corporation",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "4eda1d26e5e7593275d379b4451a71c8",
+            "Name": "Sperry Corporation",
+            "Country": "美国",
+            "FoundedYear": "1910",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Sperry Corporation(19101986)",
+              "数据来源": "radartutorial/karte049_Mk_127E"
+            }
+          }
+        ]
+      },
+      {
+        "name": "加拿大皇家海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "6c18fd1245713f52d3bef94009aec6b2",
+            "Name": "加拿大皇家海军",
+            "ServiceBranch": "海军",
+            "Country": "加拿大",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte049_Mk_127E"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Mark 127E 雷达系统",
+        "predicate": "使用",
+        "object": "HMCS Terra Nova (DDE 259)"
+      },
+      {
+        "subject": "Sperry Corporation",
+        "predicate": "制造",
+        "object": "Mark 127E 雷达系统"
+      },
+      {
+        "subject": "加拿大皇家海军",
+        "predicate": "使用",
+        "object": "Mark 127E 雷达系统"
+      }
+    ]
+  }
+}

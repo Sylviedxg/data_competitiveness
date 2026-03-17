@@ -1,0 +1,194 @@
+{
+  "dealStatus": 1,
+  "task_id": "64c8d888-222b-4c8c-a7db-c4fc3a9042a7",
+  "text_id": "mlrs",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "MLRS",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "76b173f8647432e80584590533491efe",
+            "Name": "MLRS",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "洛克希德马丁公司",
+            "length": "",
+            "weight": "",
+            "image_url": "洛克希德马丁公司",
+            "ExtendInfo": {
+              "研发时间": "20世纪70年代中期",
+              "服役时间": "1983年",
+              "发射装置类型": "M270, M270A1, M142 HIMARS",
+              "火箭类型": "M26, ERMLRS, M28, M28A1, M30/M31/M31A1, GMLRS, ERGMLRS",
+              "射程": "32公里至150公里",
+              "推进系统": "固体燃料火箭",
+              "弹头类型": "M77型DPICM子炸弹, M85型DPICM子炸弹, 钨合金碎片",
+              "更新日期": "2024年4月14日",
+              "数据来源": "designation-systems_20251217/mlrs"
+            }
+          }
+        ]
+      },
+      {
+        "name": "M26",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "3bb85e0a2ef7f97d7f684a283d8ce48c",
+            "Name": "M26",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "约306公斤",
+            "image_url": "",
+            "ExtendInfo": {
+              "射程": "32公里",
+              "弹头类型": "M77型DPICM子炸弹",
+              "数据来源": "designation-systems_20251217/mlrs"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ERMLRS",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "d78fab52f109d51bb6dfa7000080b053",
+            "Name": "ERMLRS",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "射程": "超过45公里",
+              "弹头类型": "M85型DPICM子炸弹",
+              "数据来源": "designation-systems_20251217/mlrs"
+            }
+          }
+        ]
+      },
+      {
+        "name": "M30/M31/M31A1",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "f59a3072f0450b608c13eb778910d9af",
+            "Name": "M30/M31/M31A1",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "射程": "超过60公里",
+              "制导方式": "惯性测量单元(IMU)和GPS接收器",
+              "弹头类型": "XM403, XM404",
+              "数据来源": "designation-systems_20251217/mlrs"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ERGMLRS",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "94e761a39916fc8fc84bb88c64051e19",
+            "Name": "ERGMLRS",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "洛克希德马丁公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "射程": "150公里",
+              "弹头类型": "XM403, XM404",
+              "推进系统": "固体燃料火箭",
+              "研发时间": "2020年",
+              "测试时间": "2021年3月",
+              "完成时间": "2023年底",
+              "数据来源": "designation-systems_20251217/mlrs"
+            }
+          }
+        ]
+      },
+      {
+        "name": "洛克希德马丁公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "91bf9585d63a2111f5b34fb28399ee0c",
+            "Name": "洛克希德马丁公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "武器系统研发与制造",
+            "KeyProducts": "MLRS, ERGMLRS",
+            "MajorCustomers": "美国陆军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/mlrs"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "洛克希德马丁公司",
+        "predicate": "制造",
+        "object": "MLRS"
+      },
+      {
+        "subject": "洛克希德马丁公司",
+        "predicate": "制造",
+        "object": "ERGMLRS"
+      },
+      {
+        "subject": "MLRS",
+        "predicate": "使用",
+        "object": "M26"
+      },
+      {
+        "subject": "MLRS",
+        "predicate": "使用",
+        "object": "ERMLRS"
+      },
+      {
+        "subject": "MLRS",
+        "predicate": "使用",
+        "object": "M30/M31/M31A1"
+      },
+      {
+        "subject": "MLRS",
+        "predicate": "使用",
+        "object": "GMLRS"
+      },
+      {
+        "subject": "MLRS",
+        "predicate": "使用",
+        "object": "ERGMLRS"
+      }
+    ]
+  }
+}

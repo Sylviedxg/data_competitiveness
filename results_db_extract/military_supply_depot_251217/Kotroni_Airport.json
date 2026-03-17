@@ -1,0 +1,85 @@
+{
+  "dealStatus": 1,
+  "task_id": "68b0bcd3-77d2-473d-8d7f-54783fa3486e",
+  "text_id": "Kotroni_Airport",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "科特罗尼机场",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "8af6b8ddce73fe97aa60fc10fe3e0770",
+            "Name": "科特罗尼机场",
+            "acquire_time": "",
+            "icao": "",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "",
+            "apttype_name": "",
+            "country_code": "",
+            "country_name": "",
+            "state": "",
+            "city": "",
+            "full_name": "",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "682英尺(约207米)",
+            "taf_elevation_m": "",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "airport_use": "",
+            "runways_count": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "位置": "阿提卡大区的马拉松纳斯市附近",
+              "跑道信息": "跑道1:长度1,005英尺(307米),材质为沥青混凝土;跑道2:长度1,938英尺(590米),材质同样为沥青混凝土",
+              "机场用途与特点": "主要为直升机提供服务,是希腊海军直升机部队的主要基地。该机场设有多个直升机停机坪以及16个直升机停放位。其周边地形以丘陵为主(西北方向),东南方向较为平坦;机场东南侧靠近一片海湾。",
+              "气候特征": "- 年平均气温:18摄氏度; - 最热月份:八月,平均气温28摄氏度; - 最冷月份:一月,平均气温8摄氏度; - 年降水量:1,812毫米; - 降雨量分布:十二月降雨量最多(154毫米),七月最少(13毫米)",
+              "机场所有者": "希腊海军(Hellenic Navy)",
+              "运营方": "希腊海军",
+              "机场代码": "IATA代码:LGKN;ICAO代码:LGKN",
+              "数据来源": "military_supply_depot_251217/Kotroni_Airport"
+            }
+          }
+        ]
+      },
+      {
+        "name": "希腊海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "b6c77c6b1d2383d870ebc2e55dc19bf0",
+            "Name": "希腊海军",
+            "ServiceBranch": "海军",
+            "Country": "希腊",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Kotroni_Airport"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "科特罗尼机场",
+        "predicate": "隶属",
+        "object": "希腊海军"
+      },
+      {
+        "subject": "科特罗尼机场",
+        "predicate": "位于",
+        "object": "阿提卡大区马拉松纳斯"
+      }
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "dealStatus": 1,
+  "task_id": "9bd67e15-c17e-4a8e-ab68-bedefe28902b",
+  "text_id": "karte006_KhortytsiaM",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "KhortytsiaM",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "d1a17c6e6b3562ce3a612e63a6913159",
+            "Name": "KhortytsiaM",
+            "Model": "",
+            "Alias": "",
+            "Category": "移动式无线电侦察设备",
+            "Role": "",
+            "Manufacturer": "Christian Wolff",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "45 公里",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "自 2018 年起",
+            "Status": "已正式交付给乌克兰武装部队",
+            "image_url": "picimg1200601s.jpg",
+            "ExtendInfo": {
+              "频率": "25 至 6000 MHz",
+              "探测范围": "45 公里",
+              "描述": "用于实时搜索拦截获取并分析无线电信号(包括伪随机频率跳变信号),并确定频率范围为 25 至 6000 MHz 内的无线电发射源位置。该设备可自主运行,也可用于控制其他无线电侦察系统的操作。",
+              "英文名称": "KhortytsiaM",
+              "更新日期": "信息来源: 制造商官网 - 制造商在 YouTube 上发布的视频文件",
+              "数据来源": "radartutorial/karte006_KhortytsiaM"
+            }
+          }
+        ]
+      },
+      {
+        "name": "乌克兰武装部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "f4ecd5fa1cdec80a692df728fe111459",
+            "Name": "乌克兰武装部队",
+            "ServiceBranch": "武装部队",
+            "Country": "乌克兰",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte006_KhortytsiaM"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "3684a90c90f9c8e55b58df40f9f82e64",
+            "Name": "Christian Wolff",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "KhortytsiaM",
+            "MajorCustomers": "乌克兰武装部队",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte006_KhortytsiaM"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "KhortytsiaM",
+        "predicate": "使用",
+        "object": "乌克兰武装部队"
+      },
+      {
+        "subject": "Christian Wolff",
+        "predicate": "制造",
+        "object": "KhortytsiaM"
+      }
+    ]
+  }
+}

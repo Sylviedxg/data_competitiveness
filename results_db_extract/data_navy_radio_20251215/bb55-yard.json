@@ -1,0 +1,149 @@
+{
+  "dealStatus": 1,
+  "task_id": "2434f471-fa68-4f7f-8ac2-301494a46c09",
+  "text_id": "bb55-yard",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "BB-55 北卡罗来纳号战列舰",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "f95f580973e40a14341c28da3aac40d6",
+            "Name": "BB-55 北卡罗来纳号战列舰",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "1941年",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "data_navy_radio_20251215/bb55-yard"
+            }
+          }
+        ]
+      },
+      {
+        "name": "无线电设备2",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "c1a1b78b6f8a01afabdfee1e111567af",
+            "Name": "无线电设备2",
+            "Model": "Radio 2",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "从船尾方向看",
+              "数据来源": "data_navy_radio_20251215/bb55-yard"
+            }
+          }
+        ]
+      },
+      {
+        "name": "无线电设备3",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "ad3bc8601420609e8857e8f1cc6edcd5",
+            "Name": "无线电设备3",
+            "Model": "Radio 3",
+            "Alias": "",
+            "Category": "",
+            "Role": "辅助无线电系统",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "位于船体内部",
+              "数据来源": "data_navy_radio_20251215/bb55-yard"
+            }
+          }
+        ]
+      },
+      {
+        "name": "TAQ设备",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "a20a83737450e5b237f73d91539be197",
+            "Name": "TAQ设备",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "位于船体内部",
+              "数据来源": "data_navy_radio_20251215/bb55-yard"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "BB-55 北卡罗来纳号战列舰",
+        "predicate": "使用",
+        "object": "无线电设备2"
+      },
+      {
+        "subject": "BB-55 北卡罗来纳号战列舰",
+        "predicate": "使用",
+        "object": "无线电设备3"
+      },
+      {
+        "subject": "BB-55 北卡罗来纳号战列舰",
+        "predicate": "使用",
+        "object": "TAQ设备"
+      }
+    ]
+  },
+  "error_msg": ""
+}

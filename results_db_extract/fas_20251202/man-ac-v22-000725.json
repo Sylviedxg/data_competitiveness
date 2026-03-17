@@ -1,0 +1,140 @@
+{
+  "dealStatus": 1,
+  "task_id": "242711c5-9336-498c-9706-77944803c1cb",
+  "text_id": "man-ac-v22-000725",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "CV22倾转旋翼机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "9283725a204419667a8e2620527e7466",
+            "Name": "CV22倾转旋翼机",
+            "acquire_time": "2000年7月25日",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "倾转旋翼机",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "是",
+            "friend_foe": "特种作战",
+            "update_time": "2000年7月25日",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家名称": "美国",
+              "数据来源": "fas_20251202/man-ac-v22-000725"
+            }
+          }
+        ]
+      },
+      {
+        "name": "贝尔直升机公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e1b51ebbbe4b722d63401ab7b013e059",
+            "Name": "贝尔直升机公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "直升机制造",
+            "KeyProducts": "CV22倾转旋翼机",
+            "MajorCustomers": "美国特种作战司令部",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/man-ac-v22-000725"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波音公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "98587081fce1aa3336f59ebf3b7205e1",
+            "Name": "波音公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "航空航天制造",
+            "KeyProducts": "CV22倾转旋翼机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/man-ac-v22-000725"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国特种作战司令部",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "e60f666304813c9984209c6cbe7adbdd",
+            "Name": "美国特种作战司令部",
+            "ServiceBranch": "特种作战",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/man-ac-v22-000725"
+            }
+          }
+        ]
+      },
+      {
+        "name": "空军特种作战司令部",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "086be0b97f99bfe4e7dec5717d02d4be",
+            "Name": "空军特种作战司令部",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/man-ac-v22-000725"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "CV22倾转旋翼机",
+        "predicate": "制造",
+        "object": "贝尔直升机公司"
+      },
+      {
+        "subject": "CV22倾转旋翼机",
+        "predicate": "制造",
+        "object": "波音公司"
+      },
+      {
+        "subject": "CV22倾转旋翼机",
+        "predicate": "驻扎",
+        "object": "空军特种作战司令部"
+      },
+      {
+        "subject": "贝尔直升机公司",
+        "predicate": "位于",
+        "object": "德克萨斯州沃思堡"
+      },
+      {
+        "subject": "美国特种作战司令部",
+        "predicate": "使用",
+        "object": "CV22倾转旋翼机"
+      }
+    ]
+  },
+  "error_msg": ""
+}

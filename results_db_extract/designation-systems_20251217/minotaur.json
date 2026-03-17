@@ -1,0 +1,99 @@
+{
+  "dealStatus": 1,
+  "task_id": "c2fb9401-09cc-4057-a580-e9d1faad7016",
+  "text_id": "minotaur",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Minotaur运载火箭",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "f5edd049eb6c43ba691165350c771855",
+            "Name": "Minotaur运载火箭",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Orbital Sciences公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "有效载荷": "640公斤",
+              "近地轨道": "近地轨道",
+              "首次发射时间": "2000年1月27日",
+              "阶段编号": "1, 2, 3, 4",
+              "长度(米)": "7.50, 4.10, 3.60, 2.10",
+              "直径(米)": "1.70, 1.22, 1.22, 1.22",
+              "发动机类型": "Thiokol TX55固体燃料发动机, Aerojet SR19固体燃料发动机, Alliant Techs. Orion 50XL固体燃料发动机, Alliant Techs. Orion 38固体燃料发动机",
+              "燃料类型": "固体燃料",
+              "推力(牛顿)": "791,424, 267,730, 153,508, 34,569",
+              "数据来源": "designation-systems_20251217/minotaur"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Orbital Sciences公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "da06f3f8e273e5e9a5563f1c1c6712bf",
+            "Name": "Orbital Sciences公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "航天器制造",
+            "KeyProducts": "Minotaur运载火箭",
+            "MajorCustomers": "美国军方",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/minotaur"
+            }
+          }
+        ]
+      },
+      {
+        "name": "LGM30F Minuteman II导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "0b71f47880f89b5d9be76f5bc26469ad",
+            "Name": "LGM30F Minuteman II导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "Orbital Sciences公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/minotaur"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Orbital Sciences公司",
+        "predicate": "制造",
+        "object": "Minotaur运载火箭"
+      },
+      {
+        "subject": "Orbital Sciences公司",
+        "predicate": "制造",
+        "object": "LGM30F Minuteman II导弹"
+      },
+      {
+        "subject": "Minotaur运载火箭",
+        "predicate": "使用",
+        "object": "LGM30F Minuteman II导弹"
+      }
+    ]
+  }
+}

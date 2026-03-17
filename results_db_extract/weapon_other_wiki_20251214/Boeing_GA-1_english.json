@@ -1,0 +1,105 @@
+{
+  "dealStatus": 1,
+  "task_id": "293b7a65-0621-44b7-b47a-ea2d06a7248c",
+  "text_id": "Boeing_GA-1_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "GA-1",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "0dea28c22203f9bdaf36fb61ecb02266",
+            "Name": "GA-1",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "地面攻击机",
+              "制造商": "波音公司(Boeing)",
+              "设计师": "艾萨克M拉登(Isaac M. Laddon)",
+              "主要使用者": "美国陆军航空队(USAAS)",
+              "生产数量": "10架",
+              "首次亮相时间": "1921年",
+              "首飞时间": "1920年5月",
+              "退役时间": "1926年",
+              "型号代号": "Model 10",
+              "重量": "5吨",
+              "最大速度": "105 英里/小时(169 公里/小时,91 海里/小时)",
+              "巡航速度": "95 英里/小时(153 公里/小时,83 海里/小时)",
+              "航程": "350 英里(563 公里,300 海里)",
+              "升限": "11,500 英尺(3,505 米)",
+              "爬升率": "600 英尺/分钟(3.05 米/秒)",
+              "武器配置": "1门 37毫米鲍德温(Baldwin)火炮, 8挺.30口径布朗宁(Browning)机枪, 若拆除部分机枪,则可携带10枚小型破片炸弹",
+              "数据来源": "weapon_other_wiki_20251214/Boeing_GA-1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波音公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "07fa05260aa7f042eed352f9cddf4523",
+            "Name": "波音公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "GA-1",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Boeing_GA-1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军航空队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "f93ed5f8977c7839fe86167c1f89e05a",
+            "Name": "美国陆军航空队",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Boeing_GA-1_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "GA-1",
+        "predicate": "制造",
+        "object": "波音公司"
+      },
+      {
+        "subject": "GA-1",
+        "predicate": "使用",
+        "object": "美国陆军航空队"
+      }
+    ]
+  },
+  "error_msg": ""
+}

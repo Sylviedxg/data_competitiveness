@@ -1,0 +1,78 @@
+{
+  "dealStatus": 1,
+  "task_id": "40a319d9-abee-473a-8978-7009cd9f11ad",
+  "text_id": "未识别型号_98",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "MM/SPQ-2B",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "3e535d7293f03a523fcefd476f0513ea",
+            "Name": "MM/SPQ-2B",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "对海搜索、低空搜索、导航、直升机引导、目标指示",
+              "体制频率捷变": "频段 I/J(8600MHz~9600MHz)",
+              "技术特点": "该雷达采用双发射系统和双输出通道，可交替发射宽、窄两种脉冲，以获得高工作比。采用了灵敏度时间控制和恒虚警率等抗干扰技术。天线底座通常装在稳定平台上。",
+              "改进型": "MM/SPQ-2D 雷达和 MM/SPQ-2F 雷达",
+              "数据来源": "世界海用雷达手册/wsb_98"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SMA(Segnalamento Marittimo ed Aereo)",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "2911802e98417ea7fc27dc53ce7fd0a1",
+            "Name": "SMA(Segnalamento Marittimo ed Aereo)",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "SMA(Segnalamento Marittimo ed Aereo)",
+              "数据来源": "世界海用雷达手册/wsb_98"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "MM/SPQ-2B",
+        "predicate": "制造",
+        "object": "SMA(Segnalamento Marittimo ed Aereo)"
+      }
+    ]
+  }
+}

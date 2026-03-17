@@ -1,0 +1,119 @@
+{
+  "dealStatus": 1,
+  "task_id": "2f14ac27-d0a4-444d-a4de-103d29983084",
+  "text_id": "AHS_Krab_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AHS Krab",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "7d1300622b357c910724ee5b7c940cc0",
+            "Name": "AHS Krab",
+            "c_name": "",
+            "e_name": "",
+            "category": "自行式履带榴弹炮",
+            "origin_country": "波兰",
+            "manufacturer": "Huta Stalowa Wola公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "质量": "48吨",
+              "数据来源": "weapon_other_wiki_20251214/AHS_Krab_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Huta Stalowa Wola公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "9f53f53efcaca16e58c5509daa9b7b72",
+            "Name": "Huta Stalowa Wola公司",
+            "Country": "波兰",
+            "FoundedYear": "",
+            "BusinessScope": "武器装备设计与制造",
+            "KeyProducts": "AHS Krab自行式履带榴弹炮",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/AHS_Krab_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "BAE Systems公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "2e194fab2004b1cb139d80cf2bc94c14",
+            "Name": "BAE Systems公司",
+            "Country": "英国",
+            "FoundedYear": "",
+            "BusinessScope": "火控系统设计与制造",
+            "KeyProducts": "AS90M Braveheart火控系统",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/AHS_Krab_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "WB Group公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "f690fdb237836fcabeb9cd9fcbaceef9",
+            "Name": "WB Group公司",
+            "Country": "韩国",
+            "FoundedYear": "",
+            "BusinessScope": "火控软件开发",
+            "KeyProducts": "Topaz火控软件",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/AHS_Krab_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AHS Krab",
+        "predicate": "制造",
+        "object": "Huta Stalowa Wola公司"
+      },
+      {
+        "subject": "AHS Krab",
+        "predicate": "使用",
+        "object": "AS90M Braveheart火控系统"
+      },
+      {
+        "subject": "AHS Krab",
+        "predicate": "使用",
+        "object": "Topaz火控软件"
+      },
+      {
+        "subject": "AS90M Braveheart火控系统",
+        "predicate": "制造",
+        "object": "BAE Systems公司"
+      },
+      {
+        "subject": "Topaz火控软件",
+        "predicate": "制造",
+        "object": "WB Group公司"
+      }
+    ]
+  },
+  "error_msg": ""
+}

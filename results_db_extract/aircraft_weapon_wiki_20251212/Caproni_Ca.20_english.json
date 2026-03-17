@@ -1,0 +1,178 @@
+{
+  "dealStatus": 1,
+  "task_id": "c8ae203f-704a-4389-810c-a80285c9692a",
+  "text_id": "Caproni_Ca.20_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "卡普罗尼 Ca.20",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "d8a6676e90b9fc1e0f105a96211fb4da",
+            "Name": "卡普罗尼 Ca.20",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "战斗机",
+              "制造商": "卡普罗尼(Caproni)",
+              "设计师": "乔瓦尼巴蒂斯塔卡普罗尼(Giovanni Battista Caproni)",
+              "生产数量": "1架",
+              "首飞时间": "1914年",
+              "制造国家": "意大利",
+              "长度": "8.24米",
+              "翼展": "7.80米",
+              "高度": "2.85米",
+              "翼面积": "13.0平方米",
+              "空重": "350千克",
+              "总重": "500千克",
+              "动力系统": "1台 Le Rhne 发动机(9缸,82千瓦/110马力)",
+              "最大速度": "165公里/小时(103英里/小时,90节)",
+              "机组人员": "1人",
+              "数据来源": "aircraft_weapon_wiki_20251212/Caproni_Ca.20_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "飞行博物馆",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "f6ef14438d5d8146b9823a6d8e04c58c",
+            "Name": "飞行博物馆",
+            "acquire_time": "",
+            "icao": "",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "",
+            "apttype_name": "",
+            "country_code": "",
+            "country_name": "",
+            "state": "",
+            "city": "",
+            "full_name": "美国华盛顿州西雅图的飞行博物馆(Museum of Flight)",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "",
+            "taf_elevation_m": "",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "airport_use": "开放",
+            "runways_count": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Caproni_Ca.20_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Le Rhne 发动机",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "078ea9d2ec62af9f8f51e47478ba34d4",
+            "Name": "Le Rhne 发动机",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Le Rhne",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功率": "82千瓦/110马力",
+              "数据来源": "aircraft_weapon_wiki_20251212/Caproni_Ca.20_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "刘易斯机枪",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "0d31776ec710d885f0b0be8751befa61",
+            "Name": "刘易斯机枪",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "刘易斯机枪(Lewis machine gun)",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Caproni_Ca.20_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "卡普罗尼公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "1794c53d7e2514f0d8222eae547cf85d",
+            "Name": "卡普罗尼公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "卡普罗尼 Ca.20",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Caproni_Ca.20_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "卡普罗尼 Ca.20",
+        "predicate": "位于",
+        "object": "飞行博物馆"
+      },
+      {
+        "subject": "卡普罗尼 Ca.20",
+        "predicate": "制造",
+        "object": "卡普罗尼公司"
+      },
+      {
+        "subject": "卡普罗尼 Ca.20",
+        "predicate": "使用",
+        "object": "刘易斯机枪"
+      },
+      {
+        "subject": "卡普罗尼 Ca.20",
+        "predicate": "使用",
+        "object": "Le Rhne 发动机"
+      }
+    ]
+  }
+}

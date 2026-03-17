@@ -1,0 +1,146 @@
+{
+  "dealStatus": 1,
+  "task_id": "81d386fb-fecb-4e73-a9bb-a0ad4ea6988a",
+  "text_id": "karte036_Varan",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Varan",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "bfc8091efb8db7ef3fa885a14cd17611",
+            "Name": "Varan",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "Iguane雷达技术",
+            "Comments": "该雷达基于Iguane雷达技术设计,其天线结构使其适合安装在中型海上巡逻机上。VaranS版本还具备侧视成像功能(sidelooking capability),能够生成合成孔径(synthetic aperture)图像。信息来源: Christian Wolff 视频平台: YouTube 版权声明: 本文遵循GNU自由文档许可证(GNU Free Documentation License)及Creative Commons Attribution-Share Alike 3.0 Unported许可证;可能适用其他附加条款",
+            "Country": "",
+            "Frequency": "X波段",
+            "Range": "200海里(约370公里)",
+            "Altitude": "",
+            "Diameter": "-",
+            "Azimuth": "-",
+            "Elevation": "",
+            "RangeAccuracy": "3米",
+            "AzimuthAccuracy": "",
+            "PeakPower": "-",
+            "AveragePower": "-",
+            "RPM": "-",
+            "Platform": "Falcon Guardian型飞机",
+            "Time": "",
+            "Status": "",
+            "image_url": "picimg11503601s.jpg",
+            "ExtendInfo": {
+              "系统总重量": "111公斤",
+              "服役时间": "1984年",
+              "语言支持": "德语(Deutsch) 英语(English) 西班牙语(Espaol) 法语(Franais) 意大利语(Italiano) 荷兰语 波兰语(Polski) 葡萄牙语(Portugus) 罗马尼亚语(Romn) 土耳其语(Trke)",
+              "发射机特性": "具有高频率灵活性宽频带支持以及脉冲内调制(intrapulse modulation)功能",
+              "接收机特性": "采用高效的脉冲压缩技术(压缩率极高)",
+              "探测距离": "200海里(约370公里)",
+              "距离分辨率": "3米",
+              "数据来源": "radartutorial/karte036_Varan"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Falcon Guardian",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "6db29ae6d95652c6c955ecb374b03ccc",
+            "Name": "Falcon Guardian",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载平台": "Varan雷达",
+              "数据来源": "radartutorial/karte036_Varan"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Iguane",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "cd846ce006cf6f98e758d718260a4b3f",
+            "Name": "Iguane",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "Varan雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte036_Varan"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "ad01e6d72b731daa61348fe5f21ce735",
+            "Name": "Christian Wolff",
+            "FullName": "",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "备注": "信息来源",
+              "数据来源": "radartutorial/karte036_Varan"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Varan",
+        "predicate": "使用",
+        "object": "Falcon Guardian"
+      },
+      {
+        "subject": "Varan",
+        "predicate": "制造",
+        "object": "Iguane"
+      },
+      {
+        "subject": "Christian Wolff",
+        "predicate": "提供信息",
+        "object": "Varan"
+      }
+    ]
+  }
+}

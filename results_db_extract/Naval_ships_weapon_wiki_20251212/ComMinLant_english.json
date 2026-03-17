@@ -1,0 +1,113 @@
+{
+  "dealStatus": 1,
+  "task_id": "557204e2-3e6a-4cf9-a1a9-bb7a92173ec3",
+  "text_id": "ComMinLant_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "大西洋舰队扫雷部队指挥官",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "983765ae66207ca846d4bbd7729f5ae9",
+            "Name": "大西洋舰队扫雷部队指挥官",
+            "ServiceBranch": "美国海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "成立时间": "1946年1月1日",
+              "隶属": "大西洋海军水面舰队指挥官",
+              "解散时间": "1975年7月1日",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/ComMinLant_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "埃米特P邦纳",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "56896c8b7f5b2f43b9ea8d52b7881d47",
+            "Name": "埃米特P邦纳",
+            "FullName": "埃米特P邦纳",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "第6巡洋舰驱逐舰舰队指挥官",
+            "Organization": "ComMinLant",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "任职时间": "1967年至1968年",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/ComMinLant_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第6巡洋舰驱逐舰舰队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "75d965b44a623e2a9a9e034cfdb79ff5",
+            "Name": "第6巡洋舰驱逐舰舰队",
+            "ServiceBranch": "",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "基地": "查尔斯顿",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/ComMinLant_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "大西洋海军水面舰队指挥官",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "d09a7901e46eac506cf56ada91b45bae",
+            "Name": "大西洋海军水面舰队指挥官",
+            "ServiceBranch": "",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "隶属": "美国海军",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/ComMinLant_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "大西洋舰队扫雷部队指挥官",
+        "predicate": "隶属",
+        "object": "大西洋海军水面舰队指挥官"
+      },
+      {
+        "subject": "埃米特P邦纳",
+        "predicate": "兼任",
+        "object": "大西洋舰队扫雷部队指挥官"
+      },
+      {
+        "subject": "埃米特P邦纳",
+        "predicate": "指挥",
+        "object": "第6巡洋舰驱逐舰舰队"
+      },
+      {
+        "subject": "第6巡洋舰驱逐舰舰队",
+        "predicate": "位于",
+        "object": "查尔斯顿"
+      }
+    ]
+  }
+}

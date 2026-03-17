@@ -1,0 +1,104 @@
+{
+  "dealStatus": 1,
+  "task_id": "258241c3-ad74-4739-8753-cfbc464edb22",
+  "text_id": "Martin_N2M_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "N2M",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "dfd6645f73acbaaf766dd5d6fcab3ad6",
+            "Name": "N2M",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "军用教练机",
+              "国家起源": "美国",
+              "制造商": "格伦L马丁公司",
+              "生产数量": "1架",
+              "首飞时间": "1924年",
+              "用途": "主要用于飞行员训练",
+              "设计者": "格伦L马丁公司",
+              "使用者": "美国海军",
+              "机组人员": "2人",
+              "长度": "27英尺10英寸(8.48米)",
+              "翼展": "41英尺0英寸(12.50米)",
+              "动力系统": "1台Wright-Hisso E4发动机,功率200马力(149千瓦)",
+              "最大速度": "112英里/小时(180公里/小时)",
+              "升限": "19,000英尺(5,800米)",
+              "备注": "N2M是一种双翼教练机,由格伦L马丁公司为美国海军研制。该机型从未正式投入海军服役,仅制造了1架原型机(编号为N2M1)。N2M1的设计基于Martin 66 Night Mail飞机,采用Wright-Hisso E4发动机作为动力来源。驾驶舱为开放式结构,可容纳两名机组人员",
+              "数据来源": "aircraft_weapon_wiki_20251212/Martin_N2M_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "格伦L马丁公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "f0fda169585787eb6d0f26ad079a79f0",
+            "Name": "格伦L马丁公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "格伦L马丁公司",
+              "数据来源": "aircraft_weapon_wiki_20251212/Martin_N2M_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "7b9fbac0099a6f1c563c4c1221f1e4fd",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Martin_N2M_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "N2M",
+        "predicate": "制造",
+        "object": "格伦L马丁公司"
+      },
+      {
+        "subject": "N2M",
+        "predicate": "使用",
+        "object": "美国海军"
+      }
+    ]
+  }
+}

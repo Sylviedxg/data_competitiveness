@@ -1,0 +1,117 @@
+{
+  "dealStatus": 1,
+  "task_id": "3ade4903-d5e7-4eb6-9598-f9730dbe5e28",
+  "text_id": "an-slq-49",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANSLQ49 护航气球/诱饵系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "12e720a1f320eeaf8a7af1686b5563b3",
+            "Name": "ANSLQ49 护航气球/诱饵系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "参考链接": "http://irvin-aerospace.com/",
+              "数据来源": "fas_20251202/an-slq-49"
+            }
+          }
+        ]
+      },
+      {
+        "name": "雷达阵列",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "e1af6df236af8daba07b9a6f9ecd5932",
+            "Name": "雷达阵列",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "作用": "模拟目标舰船的雷达特征，反射并重新发送雷达信号",
+              "设计特点": "高精度设计，使诱饵在导弹雷达系统中显得更加真实",
+              "数据来源": "fas_20251202/an-slq-49"
+            }
+          }
+        ]
+      },
+      {
+        "name": "气体加压系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "dbee5bcb89963bbdf1cf57c38bb34b9b",
+            "Name": "气体加压系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "技术": "气缸技术",
+              "功能": "为框架充压，帮助固定漂浮诱饵",
+              "特点": "保证最小存储体积和重量，实现快速高效充气",
+              "数据来源": "fas_20251202/an-slq-49"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANSLQ49 护航气球/诱饵系统",
+        "predicate": "使用",
+        "object": "雷达阵列"
+      },
+      {
+        "subject": "ANSLQ49 护航气球/诱饵系统",
+        "predicate": "使用",
+        "object": "气体加压系统"
+      },
+      {
+        "subject": "雷达阵列",
+        "predicate": "使用",
+        "object": "可充气框架"
+      },
+      {
+        "subject": "气体加压系统",
+        "predicate": "使用",
+        "object": "框架"
+      }
+    ]
+  }
+}

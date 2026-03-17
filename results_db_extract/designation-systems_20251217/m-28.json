@@ -1,0 +1,194 @@
+{
+  "dealStatus": 1,
+  "task_id": "237d3dcf-b439-443e-9d90-4fa3a134f445",
+  "text_id": "m-28",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AGM28",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "34705b0c533708e9ee452563c306fc3d",
+            "Name": "AGM28",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "北美航空公司",
+            "length": "12.95米",
+            "weight": "4500千克",
+            "image_url": "",
+            "ExtendInfo": {
+              "最大飞行速度": "马赫2.1",
+              "最大飞行高度": "16,800米",
+              "射程": "1100公里",
+              "推进系统": "Pratt Whitney J52P3涡轮喷气发动机",
+              "弹头": "W28热核弹头(威力1.1兆吨)",
+              "型号": "AGM28B",
+              "数据来源": "designation-systems_20251217/m-28"
+            }
+          }
+        ]
+      },
+      {
+        "name": "GAM77",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "a3ab6b0fdfd31c88e87dfb2447a67815",
+            "Name": "GAM77",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "北美航空公司",
+            "length": "12.95米",
+            "weight": "4500千克",
+            "image_url": "",
+            "ExtendInfo": {
+              "最大飞行速度": "马赫2.1",
+              "最大飞行高度": "16,800米",
+              "射程": "1100公里",
+              "推进系统": "Pratt Whitney J52P3涡轮喷气发动机",
+              "弹头": "W28热核弹头(威力1.1兆吨)",
+              "型号": "GAM77",
+              "数据来源": "designation-systems_20251217/m-28"
+            }
+          }
+        ]
+      },
+      {
+        "name": "B-52轰炸机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "964946a464024084e1b7b54c60147790",
+            "Name": "B-52轰炸机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "美国",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-28"
+            }
+          }
+        ]
+      },
+      {
+        "name": "北美航空公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "0fec5ff6ee16002578872666539d315c",
+            "Name": "北美航空公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "航空航天制造",
+            "KeyProducts": "GAM77导弹",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-28"
+            }
+          }
+        ]
+      },
+      {
+        "name": "W28热核弹头",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "58bf8db640d7606edbf593ab3cc84acd",
+            "Name": "W28热核弹头",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "威力": "1.1兆吨",
+              "数据来源": "designation-systems_20251217/m-28"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Pratt Whitney J52P3涡轮喷气发动机",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "40d950fc98b6fd39576aa3502b0b66fa",
+            "Name": "Pratt Whitney J52P3涡轮喷气发动机",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-28"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AGM28",
+        "predicate": "制造",
+        "object": "北美航空公司"
+      },
+      {
+        "subject": "GAM77",
+        "predicate": "制造",
+        "object": "北美航空公司"
+      },
+      {
+        "subject": "B-52轰炸机",
+        "predicate": "使用",
+        "object": "GAM77"
+      },
+      {
+        "subject": "GAM77",
+        "predicate": "使用",
+        "object": "W28热核弹头"
+      },
+      {
+        "subject": "GAM77",
+        "predicate": "使用",
+        "object": "Pratt Whitney J52P3涡轮喷气发动机"
+      },
+      {
+        "subject": "AGM28",
+        "predicate": "使用",
+        "object": "Pratt Whitney J52P3涡轮喷气发动机"
+      },
+      {
+        "subject": "AGM28",
+        "predicate": "使用",
+        "object": "W28热核弹头"
+      }
+    ]
+  }
+}

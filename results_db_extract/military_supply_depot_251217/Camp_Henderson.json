@@ -1,0 +1,129 @@
+{
+  "dealStatus": 1,
+  "task_id": "c71850c2-fac3-4899-96c6-79d4276d723a",
+  "text_id": "Camp_Henderson",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "亨德森营地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "8cabaff381bf4e077ab5acc8fb2a59af",
+            "Name": "亨德森营地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "位于俄勒冈州，坐落于克鲁克德溪畔，距离克鲁克德溪与奥威希河的交汇处约五英里，距离华盛顿州的瓦拉瓦拉市约有330英里，坐落在山谷东侧的悬崖脚下，具体位置在一条公路(俄勒冈州78号州道/美国95号国道)沿线的一个历史标志牌以南，该标志牌位于俄勒冈州伯恩斯枢纽站以东约六英里的地方",
+              "建造时间": "1864年",
+              "废弃时间": "1866年3月25日",
+              "名称来源": "以俄勒冈州首位国会议员詹姆斯亨利迪基亨德森的名字命名",
+              "历史作用": "在随后的很长一段时间里，它一直是俄勒冈州东南部地区蛇战军事行动的核心指挥中心",
+              "现状": "如今除了那些士兵们刻在悬崖上的名字外，已没有任何遗迹留存下来",
+              "数据来源": "military_supply_depot_251217/Camp_Henderson"
+            }
+          }
+        ]
+      },
+      {
+        "name": "俄勒冈州第一骑兵团",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "6886744171dfe74c37859a01e2048459",
+            "Name": "俄勒冈州第一骑兵团",
+            "ServiceBranch": "骑兵团",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Camp_Henderson"
+            }
+          }
+        ]
+      },
+      {
+        "name": "詹姆斯亨利迪基亨德森",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "199928fb60bb0459d8612925c53d51f8",
+            "Name": "詹姆斯亨利迪基亨德森",
+            "FullName": "詹姆斯亨利迪基亨德森",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "美国",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "俄勒冈州首位国会议员",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Camp_Henderson"
+            }
+          }
+        ]
+      },
+      {
+        "name": "蛇战",
+        "type": "事件",
+        "attributes": [
+          {
+            "ID": "7c5e2e5558c3f3d10705c31aa6003723",
+            "Name": "蛇战",
+            "event_name": "蛇战",
+            "event_type": "军事行动",
+            "occurrence_time": "",
+            "location": "俄勒冈州东南部地区",
+            "initiator": "",
+            "participant": "",
+            "ExtendInfo": {
+              "相关军事基地": "亨德森营地",
+              "数据来源": "military_supply_depot_251217/Camp_Henderson"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "亨德森营地",
+        "predicate": "位于",
+        "object": "俄勒冈州"
+      },
+      {
+        "subject": "亨德森营地",
+        "predicate": "参与",
+        "object": "蛇战"
+      },
+      {
+        "subject": "詹姆斯亨利迪基亨德森",
+        "predicate": "命名",
+        "object": "亨德森营地"
+      }
+    ]
+  }
+}

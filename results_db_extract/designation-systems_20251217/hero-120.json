@@ -1,0 +1,117 @@
+{
+  "dealStatus": 1,
+  "task_id": "ec08b52d-aba1-4550-90b0-67e947fb9539",
+  "text_id": "hero-120",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Hero120",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "1a238779222be4b4237467af298b7645",
+            "Name": "Hero120",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "以色列",
+            "manufacturer": "UVision",
+            "length": "",
+            "weight": "18公斤(含发射器)",
+            "image_url": "",
+            "ExtendInfo": {
+              "速度": "90260公里/小时(55160英里/小时)",
+              "最大作战高度": "5500米(18000英尺)",
+              "射程": "60公里(37英里)",
+              "续航时间": "1小时",
+              "推进方式": "电动机",
+              "弹头重量": "4.5公斤",
+              "作战高度": "360至900米(1200至3000英尺)",
+              "续航时间最大": "60分钟",
+              "使用场景": "情报收集(ISR), Intelligence, Surveillance, and Reconnaissance",
+              "攻击方式": "可从任何角度(甚至垂直方向)对目标发起攻击",
+              "回收方式": "可通过降落伞回收",
+              "目标设定方式": "可通过GPS定位数据进行预先设定,也可由操作员在飞行过程中随时选择",
+              "隐蔽性": "在视觉声学及红外信号方面具有极低的隐蔽性",
+              "机动性": "机翼的设计赋予了该无人机出色的机动性",
+              "发射方式": "一次性发射设计,通常通过车载式的4单元6单元或8单元多发射器进行发射",
+              "应用场景": "适用于对装甲战略目标进行远程攻击的武器",
+              "所属系列": "Hero系列",
+              "所属型号": "Hero120",
+              "所属军种": "美国海军陆战队",
+              "装备时间": "2021年",
+              "搭载平台": "88型轻型装甲车(LAVM), 44型联合轻型战术车(JLTV), 远程无人水面舰艇(LRUSV)",
+              "主要信息来源": "UVision, Rheinmetall",
+              "数据来源": "designation-systems_20251217/hero-120"
+            }
+          }
+        ]
+      },
+      {
+        "name": "UVision",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "9099b348a31a6bb7d0b58e5b59e6691d",
+            "Name": "UVision",
+            "Country": "以色列",
+            "FoundedYear": "",
+            "BusinessScope": "研发无人机武器",
+            "KeyProducts": "Hero系列无人机武器",
+            "MajorCustomers": "美国海军陆战队",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/hero-120"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军陆战队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "65b4f627ba41cdad7eb482754ff12672",
+            "Name": "美国海军陆战队",
+            "ServiceBranch": "海军陆战队",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/hero-120"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Hero120",
+        "predicate": "制造",
+        "object": "UVision"
+      },
+      {
+        "subject": "美国海军陆战队",
+        "predicate": "采购",
+        "object": "Hero120"
+      },
+      {
+        "subject": "Hero120",
+        "predicate": "使用",
+        "object": "88型轻型装甲车(LAVM)"
+      },
+      {
+        "subject": "Hero120",
+        "predicate": "使用",
+        "object": "44型联合轻型战术车(JLTV)"
+      },
+      {
+        "subject": "Hero120",
+        "predicate": "使用",
+        "object": "远程无人水面舰艇(LRUSV)"
+      }
+    ]
+  }
+}

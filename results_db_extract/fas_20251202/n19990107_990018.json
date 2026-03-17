@@ -1,0 +1,186 @@
+{
+  "dealStatus": 1,
+  "task_id": "918f1828-c946-466d-bcf7-32081c37c766",
+  "text_id": "n19990107_990018",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "T3A Firefly",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "59648590f4e3b44f50285cf7033e5d90",
+            "Name": "T3A Firefly",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/n19990107_990018"
+            }
+          }
+        ]
+      },
+      {
+        "name": "空军教育与训练司令部",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "ee757c50e7ef08714ef0653e52ce5a75",
+            "Name": "空军教育与训练司令部",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/n19990107_990018"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德克萨斯州兰道夫空军基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "d5285ffb299abb693b05aa3323279e16",
+            "Name": "德克萨斯州兰道夫空军基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "美国",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "美国",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/n19990107_990018"
+            }
+          }
+        ]
+      },
+      {
+        "name": "俄克拉荷马州廷克空军基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "f4ab976e6b5acf6fd489587f0fdae820",
+            "Name": "俄克拉荷马州廷克空军基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "美国",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "美国",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/n19990107_990018"
+            }
+          }
+        ]
+      },
+      {
+        "name": "俄克拉荷马城航空物流中心",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "f96b60c36ebbd49e45c1dd9653ef136b",
+            "Name": "俄克拉荷马城航空物流中心",
+            "Location": "俄克拉荷马州廷克空军基地",
+            "Description": "负责委托开发T3A Firefly飞机的改装套件",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/n19990107_990018"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Science Applications International Corporation",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "c2e504889748927f91ea5be579829a64",
+            "Name": "Science Applications International Corporation",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "航空物流与改装套件开发",
+            "KeyProducts": "T3A Firefly飞机改装套件",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/n19990107_990018"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "空军教育与训练司令部",
+        "predicate": "使用",
+        "object": "T3A Firefly"
+      },
+      {
+        "subject": "空军教育与训练司令部",
+        "predicate": "位于",
+        "object": "德克萨斯州兰道夫空军基地"
+      },
+      {
+        "subject": "俄克拉荷马城航空物流中心",
+        "predicate": "位于",
+        "object": "俄克拉荷马州廷克空军基地"
+      },
+      {
+        "subject": "俄克拉荷马城航空物流中心",
+        "predicate": "委托",
+        "object": "Science Applications International Corporation"
+      },
+      {
+        "subject": "美国联邦航空管理局",
+        "predicate": "认证",
+        "object": "T3A Firefly"
+      }
+    ]
+  }
+}

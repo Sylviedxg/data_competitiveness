@@ -1,0 +1,180 @@
+{
+  "dealStatus": 1,
+  "task_id": "28ff1e41-075f-4628-b692-a6ba86e2edcb",
+  "text_id": "bnI100AA",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "LOSAT",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "78b5cb586d1d00981d2b3d3600c884b4",
+            "Name": "LOSAT",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "用途": "为作战部队提供监视与攻击支援",
+              "部署单位": "机械化步兵营的反装甲连",
+              "替换方案": "按一对一的比例替换现有的M901 ITV反坦克系统(编号:E56896)",
+              "人员需求": "需要3名操作员和11名维修人员",
+              "特殊说明": "适用于AR 7113标准",
+              "数据来源": "fas_20251202/bnI100AA"
+            }
+          }
+        ]
+      },
+      {
+        "name": "M901 ITV反坦克系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "584c00aa50ce811ff16601177f4bc666",
+            "Name": "M901 ITV反坦克系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "编号": "E56896",
+              "替换情况": "被LOSAT按一对一的比例替换",
+              "数据来源": "fas_20251202/bnI100AA"
+            }
+          }
+        ]
+      },
+      {
+        "name": "M901 ITV的反坦克发射器",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "ce2497bdfc641b254aa3152f19eb066e",
+            "Name": "M901 ITV的反坦克发射器",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "编号": "L45740",
+              "替换情况": "不会被替换，将从反装甲连的编制中删除",
+              "数据来源": "fas_20251202/bnI100AA"
+            }
+          }
+        ]
+      },
+      {
+        "name": "M4卡宾枪",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "6bd10cdecd78205c08564f050563029b",
+            "Name": "M4卡宾枪",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "编号": "Z13153",
+              "替换情况": "仅会在LOSAT相关升级措施实施之前被替换",
+              "数据来源": "fas_20251202/bnI100AA"
+            }
+          }
+        ]
+      },
+      {
+        "name": "M4卡宾枪刺刀",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "ff460550411091d2e3cc1ae39207c5fa",
+            "Name": "M4卡宾枪刺刀",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "编号": "B49004",
+              "替换情况": "仅会在LOSAT相关升级措施实施之前被替换",
+              "数据来源": "fas_20251202/bnI100AA"
+            }
+          }
+        ]
+      },
+      {
+        "name": "先进战斗步枪",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "d6a08e9d699b224b97888e8e4a45579d",
+            "Name": "先进战斗步枪",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "编号": "Z97621",
+              "替换情况": "仅会在LOSAT相关升级措施实施之前被替换",
+              "数据来源": "fas_20251202/bnI100AA"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "LOSAT",
+        "predicate": "替代",
+        "object": "M901 ITV反坦克系统"
+      },
+      {
+        "subject": "M901 ITV的反坦克发射器",
+        "predicate": "删除",
+        "object": "反装甲连"
+      },
+      {
+        "subject": "M4卡宾枪",
+        "predicate": "替代",
+        "object": "LOSAT"
+      },
+      {
+        "subject": "M4卡宾枪刺刀",
+        "predicate": "替代",
+        "object": "LOSAT"
+      },
+      {
+        "subject": "先进战斗步枪",
+        "predicate": "替代",
+        "object": "LOSAT"
+      }
+    ]
+  }
+}

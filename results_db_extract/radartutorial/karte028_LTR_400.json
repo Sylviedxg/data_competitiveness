@@ -1,0 +1,119 @@
+{
+  "dealStatus": 1,
+  "task_id": "344d7cee-a05d-48b5-908a-bb5c5c699140",
+  "text_id": "karte028_LTR_400",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "LTR 400",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "f9c35ee3aa558f1cae5113fb5a49e9c7",
+            "Name": "LTR 400",
+            "Model": "LTR 400",
+            "Alias": "",
+            "Category": "轻量级应答器产品",
+            "Role": "",
+            "Manufacturer": "Christian Wolff",
+            "Comments": "适用于军事和民用领域的空中陆地及海上应用",
+            "Country": "",
+            "Frequency": "L波段",
+            "Range": "Range",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "Peak Power",
+            "AveragePower": "Average Power",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "picimg1402802.jpg",
+            "ExtendInfo": {
+              "工作频率": "L波段",
+              "距离分辨率": "Range Resolution",
+              "精度": "Accuracy",
+              "天线旋转速度": "Antenna Rotation Speed",
+              "平均无故障时间": "MTBCF Mean Time Between Critical Failures",
+              "平均修复时间": "MTTR Mean Time To Repair",
+              "支持模式": "民用模式3ACMode S(增强型)以及ADSB协议,军事模式12345(基于L1/L2频段的通信方式)",
+              "英文名称": "LTR 400",
+              "中文名称": "LTR 400",
+              "敌我识别": "机载识别系统(IFF)及Mode S通信系统的组成部分",
+              "数据来源": "radartutorial/karte028_LTR_400"
+            }
+          }
+        ]
+      },
+      {
+        "name": "控制与显示单元",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "d3b174206603c62833eca72ebfd153f2",
+            "Name": "控制与显示单元",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Christian Wolff",
+            "length": "",
+            "weight": "",
+            "image_url": "picimg1402802.jpg",
+            "ExtendInfo": {
+              "名称": "控制与显示单元",
+              "型号": "CADU",
+              "类别": "控制与显示单元",
+              "描述": "用于操控与监控LTR 400，也可集成到符合标准的航空电子系统中",
+              "数据来源": "radartutorial/karte028_LTR_400"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "71926379b1a45fb2000486dfaf4a87b6",
+            "Name": "Christian Wolff",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "雷达系统制造",
+            "KeyProducts": "LTR 400",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Christian Wolff",
+              "数据来源": "radartutorial/karte028_LTR_400"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "LTR 400",
+        "predicate": "使用",
+        "object": "控制与显示单元"
+      },
+      {
+        "subject": "控制与显示单元",
+        "predicate": "制造",
+        "object": "Christian Wolff"
+      },
+      {
+        "subject": "LTR 400",
+        "predicate": "制造",
+        "object": "Christian Wolff"
+      }
+    ]
+  }
+}

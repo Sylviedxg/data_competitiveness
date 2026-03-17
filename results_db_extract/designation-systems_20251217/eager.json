@@ -1,0 +1,79 @@
+{
+  "dealStatus": 1,
+  "task_id": "02d7c952-0f79-4007-b6dd-d3d027419594",
+  "text_id": "eager",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Eager无人机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "251f6268fe1c19701049e406374e5cd3",
+            "Name": "Eager无人机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "2006年2月8日",
+            "image_url": "图片说明: Eager无人机由电动机驱动主旋翼和辅助旋翼;它通过一根绳索与地面保持永久连接,该绳索不仅为电动机和有效载荷提供电力,还包含用于数据传输的光纤电缆。",
+            "ExtendInfo": {
+              "重量": "45公斤(100磅)",
+              "旋翼直径": "3米(10英尺)",
+              "续航时间": "1000小时(理论上可无限延长)",
+              "推进方式": "外部电力供应",
+              "有效载荷": "用于雷达诱饵任务的射频中继设备;如果采用其他重量不超过6.8公斤(15磅)的有效载荷,它还可以被用作多用途的舰载传感器或通信平台",
+              "制造商": "美国海军研究实验室(NRL)",
+              "首次飞行记录": "1997年7月",
+              "数据来源": "designation-systems_20251217/eager"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军研究实验室",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "d278c1bf72afd12a7c2597e0375082cd",
+            "Name": "美国海军研究实验室",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "开发电子对抗系统",
+            "KeyProducts": "Eager无人机",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/eager"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Eager无人机",
+        "predicate": "制造",
+        "object": "美国海军研究实验室"
+      },
+      {
+        "subject": "Eager无人机",
+        "predicate": "使用",
+        "object": "射频中继设备"
+      }
+    ]
+  }
+}

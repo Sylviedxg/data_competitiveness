@@ -1,0 +1,103 @@
+{
+  "dealStatus": 1,
+  "task_id": "78a19366-1e48-4093-9fe8-8715e70d67de",
+  "text_id": "karte084_ASR_10",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ASR10SS",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "d86bdcea7b5e60a20db0900397869278",
+            "Name": "ASR10SS",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "19.5 kW",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "logosRaytheon.logo.png",
+            "ExtendInfo": {
+              "工作频率": "S波段",
+              "脉冲重复频率(PRF)": "7101032 Hz(或825 Hz)",
+              "脉冲宽度": "1 s至100 s",
+              "探测范围": "60/80海里(约111/148公里)",
+              "每次扫描可检测到的目标数量": "13个",
+              "天线旋转速度": "每12分钟12.5分钟或15分钟旋转一次",
+              "波束宽度": "1.4",
+              "语言支持": "德语 (Deutsch), 英语 (English), 西班牙语 (Espaol), 法语 (Franais), 意大利语 (Italiano), 荷兰语, 波兰语 (Polska), 葡萄牙语 (Portugus), 罗马尼亚语 (Romn), 土耳其语 (Trke)",
+              "简介": "ASR10SS是一款工作在S波段的固态终端区域监视雷达,完全符合国际民航组织(ICAO)欧洲航空安全局及美国联邦航空管理局(FAAD)的监控标准。该雷达设计用于无人值守操作,配备了冗余子系统及内置测试设备(BITE),并可从多个地点进行远程控制与监控。其天线采用余弦平方波束模式,同时兼具高仰角与低仰角波束技术的优势,通常与COSSOR单脉冲SSR天线配合使用。",
+              "工作原理": "该雷达会连续发射由40个脉冲组成的序列(其中20个为短脉冲,20个为长脉冲),这些脉冲的载波频率(RF)和脉冲重复频率(PRF)各不相同。短脉冲以每组5个脉冲的形式分4次发射,且每组脉冲使用相同的RF和PRF;长脉冲则采用非线性频率调制技术。",
+              "应用情况": "ASR10SS自1996年至2008年间研发完成,已被全球超过15个国家选用于75个以上的监测站点。",
+              "作者信息": "Christian Wolff",
+              "视频来源": "YouTube频道",
+              "版权信息": "本文遵循GNU自由文档许可证(GNU Free Documentation License)及知识共享署名-相同方式共享3.0未本地化版本(Creative Commons Attribution-Share Alike 3.0 Unported License);可能适用其他附加条款",
+              "数据来源": "radartutorial/karte084_ASR_10"
+            }
+          }
+        ]
+      },
+      {
+        "name": "COSSOR MSSR",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "0de252bb6199da125d5e19b1ab9e32ab",
+            "Name": "COSSOR MSSR",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "logosRaytheon.logo.png",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte084_ASR_10"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ASR10SS",
+        "predicate": "协同",
+        "object": "COSSOR MSSR"
+      }
+    ]
+  }
+}

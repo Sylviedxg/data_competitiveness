@@ -1,0 +1,84 @@
+{
+  "dealStatus": 1,
+  "task_id": "7c876d19-1db0-4956-bf89-6735d333b003",
+  "text_id": "MQ_4C_Triton",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "MQ4C Triton",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "e3d2954083e44b32093ca62f3ecf67ff",
+            "Name": "MQ4C Triton",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "主要功能": "持续性的海上情报收集",
+              "制造商": "Northrop Grumman",
+              "推进系统": "Rolls-Royce AE3007H发动机",
+              "续航时间": "24小时",
+              "长度": "47.6英尺(14.5米)",
+              "翼展": "130.9英尺(39.9米)",
+              "高度": "15.4英尺(4.7米)",
+              "最大起飞重量": "32,250磅(14,628.4千克)",
+              "速度": "320节(约368英里/小时)",
+              "机组人员": "每个地面控制站配备五名工作人员(包括无人机操作员战术协调员两名任务载荷操作员及信号情报协调员)",
+              "数据来源": "weapon_equipment_nacy_20251210/MQ_4C_Triton"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Naval Maritime Patrol and Reconnaissance Force (MPRF)",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "2032ec926124601fbd5f50502a01b327",
+            "Name": "Naval Maritime Patrol and Reconnaissance Force (MPRF)",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_equipment_nacy_20251210/MQ_4C_Triton"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "MQ4C Triton",
+        "predicate": "隶属",
+        "object": "Naval Maritime Patrol and Reconnaissance Force (MPRF)"
+      },
+      {
+        "subject": "MQ4C Triton",
+        "predicate": "制造",
+        "object": "Northrop Grumman"
+      },
+      {
+        "subject": "Naval Air Systems Command Program Executive Office for Unmanned Aviation and Strike Weapons (PEO(UW))",
+        "predicate": "位于",
+        "object": "Naval Air Station Patuxent River, Maryland 20670"
+      }
+    ]
+  }
+}

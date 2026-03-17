@@ -1,0 +1,108 @@
+{
+  "dealStatus": 1,
+  "task_id": "d1a5fd77-cd0e-4b44-a563-7c053b921f0a",
+  "text_id": "AGO_S.I_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AGO S.I",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "a6cdf1f12e7f75018851df3cf46e089e",
+            "Name": "AGO S.I",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "地面攻击机",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "AGO Flugzeugwerke(德国航空制造商)",
+              "生产数量": "2架",
+              "机组人员": "1人(飞行员)",
+              "动力系统": "1台 Basse und Selve BuS.III 发动机(功率:113千瓦/150马力)",
+              "武器装备": "- 2挺机枪\n- 1门20毫米口径火炮(型号:20 mm Becker)",
+              "历史背景": "AGO S.I 是一款德国设计的地面攻击机原型机,于1918年10月开始制造,但可能从未在第一次世界大战结束前完成试飞。该机型采用单座布局,配备了一门可向下射击的20毫米火炮",
+              "数据来源": "aircraft_weapon_wiki_20251212/AGO_S.I_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Basse und Selve BuS.III",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "d9691431a8a93c9d7e925c7f95498d2c",
+            "Name": "Basse und Selve BuS.III",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功率": "113千瓦/150马力",
+              "数据来源": "aircraft_weapon_wiki_20251212/AGO_S.I_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "20 mm Becker",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "cf18eaa086cea8660c28644d0dbaa47d",
+            "Name": "20 mm Becker",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "口径": "20毫米",
+              "数据来源": "aircraft_weapon_wiki_20251212/AGO_S.I_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AGO S.I",
+        "predicate": "制造",
+        "object": "AGO Flugzeugwerke(德国航空制造商)"
+      },
+      {
+        "subject": "AGO S.I",
+        "predicate": "使用",
+        "object": "Basse und Selve BuS.III"
+      },
+      {
+        "subject": "AGO S.I",
+        "predicate": "使用",
+        "object": "20 mm Becker"
+      }
+    ]
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "dealStatus": 1,
+  "task_id": "337410ed-c9e9-4a05-b360-bcf47a2008a1",
+  "text_id": "Jane_200",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "1802SW",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "e980893dd670f66581970918a24e26c6",
+            "Name": "1802SW",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "30km(快艇) 25km (σ=4m²) 10km (σ=1m², Pd=90%)",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "服役",
+            "image_url": "https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl//3fe403c8-df0c-4c2f-ae3b-2294803ea5cd/markdown_14/imgs/img_in_image_box_153_1123_544_1518.jpg?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2025-11-20T07%3A36%3A34Z%2F-1%2F%2Fdd609648fadb59db99a46ebc35fa72315770eb24d08eb208a7583f4e979bdbd7",
+            "ExtendInfo": {
+              "功能": "目标探测、跟踪、火控",
+              "体制": "单脉冲、频率捷变、相参",
+              "频段": "I(8GHz~10GHz)",
+              "研制厂商": "Alenia Marconi Systems",
+              "装备情况": "2003 年 1 月，装备马来西亚 Lekiu 级护卫舰",
+              "装备舰型": "护卫舰",
+              "技术特点": "1802SW雷达是一种轻型火控雷达，有单雷达头和双雷达头两种结构形式，用于控制Sea wolf(海狼)点防御导弹和舰炮。该系统包括一部全相参I频段单脉冲频率捷变目标跟踪雷达，一部I频段导弹跟踪接收机，一个光电跟踪系统，一个微波导弹指令链路。该系统能与常规发射或垂直发射的“海狼”导弹联用，也能用来控制25mm~127mm口径的火炮，用于防空、对海监视和军舰炮火支援。“海狼”系统能自动反击所有指定的逼近目标。 该雷达用于控制多种火炮和导弹，自动控制录取指定目标的距离、方位以及舰的纵摇、横摇、航向、航速等数据。发射机采用全相参和频率捷变技术，配有计算机，与闭路电视摄像机和激光测距仪配合使用，具有完善的光电跟踪能力和电子抗干扰能力。",
+              "覆盖范围": "方位：360° 仰角：-30°~+85°",
+              "测量精度": "距离：5m(10km 目标) 角度：<0.05°",
+              "天馈线": "天线转速：20r/min 极化形式：垂直极化 波束宽度：2.4°",
+              "ECCM": "对数接收、恒虚警率电路、跟踪干扰源、频率捷变等",
+              "数据来源": "世界海用雷达手册/Jane_200"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Sea wolf",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "2e2c3db69bac29c4894120087936fd28",
+            "Name": "Sea wolf",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "英国",
+            "manufacturer": "Alenia Marconi Systems",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "世界海用雷达手册/Jane_200"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "1802SW",
+        "predicate": "驻扎",
+        "object": "马来西亚 Lekiu 级护卫舰"
+      },
+      {
+        "subject": "1802SW",
+        "predicate": "控制",
+        "object": "Sea wolf"
+      }
+    ]
+  }
+}

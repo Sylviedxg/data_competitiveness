@@ -1,0 +1,118 @@
+{
+  "dealStatus": 1,
+  "task_id": "8032a3fa-dab4-41b3-9fa3-77d794423acb",
+  "text_id": "Jane_181",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Sea Hunter",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "7e10da96572cc0399253ee92d70a122f",
+            "Name": "Sea Hunter",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "搜索和跟踪",
+              "频段及频率": "I/J",
+              "研制厂商": "康脱拉维公司",
+              "装备情况": "许多国家的海军舰艇",
+              "技术特点": "Sea Hunter(海上猎人)火控系统包括两部雷达，一部是搜索雷达，另一部是跟踪雷达。该系统的一个显著特点是各个分机都紧凑地装在一起，但其搜索雷达和跟踪雷达是单独分开的。在 Sea Hunter-4 火控系统中，这两部雷达装在四轴(横摇、纵摇、方位、仰角)稳定系统上。Sea Hunter 搜索雷达天线是装在稳定座架上的两部天线中较低的那一部天线，Sea Hunter 跟踪雷达则装在单独的座架上，它可以用于 Sea Hunter-4 火控系统或与其他搜索/目标指",
+              "搜索雷达天线": "装在稳定座架上的两部天线中较低的那一部天线",
+              "跟踪雷达": "装在单独的座架上，它可以用于 Sea Hunter-4 火控系统或与其他搜索/目标指",
+              "工作频段": "I/J",
+              "脉冲宽度": "可变",
+              "脉冲重复频率": "可变",
+              "接收机特点": "采用了抑制自然干扰和抑制人为干扰的各种措施",
+              "天线结构": "横向圆柱形反射体和端部馈电的裂缝波导馈源",
+              "辐射图": "余割平方辐射图",
+              "应用": "对空和对海搜索射击校准",
+              "天线转速": "很高",
+              "跟踪雷达组成": "Sea Hunter-2 或 Sea Hunter-4 火控系统的一个组成部分",
+              "机械连接情况": "在 Sea Hunter-2 火控系统中，它与 Sea Hunter 搜索雷达无机械连接，但在 Sea Hunter-4 火控系统中，它与 Sea Hunter 搜索雷达均装在同一稳定座架上",
+              "数据来源": "世界海用雷达手册/Jane_181"
+            }
+          }
+        ]
+      },
+      {
+        "name": "康脱拉维公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "cbfbbcfb9e1b891bad82863e9e37ec6d",
+            "Name": "康脱拉维公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "研制厂商": "Sea Hunter",
+              "数据来源": "世界海用雷达手册/Jane_181"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ITALY",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "b5b3b287cfcb4d35e4a126233381f230",
+            "Name": "意大利",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "世界海用雷达手册/Jane_181"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Sea Hunter",
+        "predicate": "制造",
+        "object": "康脱拉维公司"
+      },
+      {
+        "subject": "Sea Hunter",
+        "predicate": "使用",
+        "object": "许多国家的海军舰艇"
+      },
+      {
+        "subject": "康脱拉维公司",
+        "predicate": "位于",
+        "object": "ITALY"
+      }
+    ]
+  }
+}

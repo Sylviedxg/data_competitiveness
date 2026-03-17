@@ -1,0 +1,119 @@
+{
+  "dealStatus": 1,
+  "task_id": "8206b7ee-615f-4d8f-84b6-2b4f9a54078a",
+  "text_id": "FT_Sistemas_FT-100_Horus_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "FT100 Horus",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "8c1e8da620f5cd21570df24156b30723",
+            "Name": "FT100 Horus",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "FT Sistemas",
+            "length": "",
+            "weight": "6公斤至8公斤",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "无人驾驶飞行器(Unmanned Aerial Vehicle, UAV)",
+              "国家产地": "巴西(Brazil)",
+              "主要用户": "巴西陆军(Brazilian Army)与巴西海军(Brazilian Navy)",
+              "续航时间": "12小时",
+              "翼展": "2.7米(8.9英尺)",
+              "作战范围": "5海里(9.3公里)至8海里(15公里)",
+              "应用场景": "短距离监视任务",
+              "研发参与方": "巴西军方",
+              "使用时间": "2015年第一季度起",
+              "出口情况": "已售予某非洲国家军方",
+              "数据来源": "aircraft_weapon_wiki_20251212/FT_Sistemas_FT-100_Horus_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "巴西陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "c1ff424156cdaba7cb138df77ef32e01",
+            "Name": "巴西陆军",
+            "ServiceBranch": "陆军",
+            "Country": "巴西",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/FT_Sistemas_FT-100_Horus_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "巴西海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "5330b5e517b5cce4c766dd35ce87eef6",
+            "Name": "巴西海军",
+            "ServiceBranch": "海军",
+            "Country": "巴西",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/FT_Sistemas_FT-100_Horus_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "巴西",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "5b3e64d2366ff89c427ded797941a9e0",
+            "Name": "巴西",
+            "Code": "Brazil",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "FT Sistemas",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/FT_Sistemas_FT-100_Horus_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "FT100 Horus",
+        "predicate": "制造",
+        "object": "FT Sistemas"
+      },
+      {
+        "subject": "FT100 Horus",
+        "predicate": "使用",
+        "object": "巴西陆军"
+      },
+      {
+        "subject": "FT100 Horus",
+        "predicate": "使用",
+        "object": "巴西海军"
+      },
+      {
+        "subject": "FT100 Horus",
+        "predicate": "出口",
+        "object": "某非洲国家军方"
+      },
+      {
+        "subject": "FT Sistemas",
+        "predicate": "位于",
+        "object": "巴西"
+      }
+    ]
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "dealStatus": 1,
+  "task_id": "630c0fa6-f19f-4382-872c-8bf8d536aa41",
+  "text_id": "RAF_Durrington",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "帕拉廷学校",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "9f21960a0f7c202e97a4e3fd780447f5",
+            "Name": "帕拉廷学校",
+            "Location": "英国西萨塞克斯郡达林顿地区",
+            "Description": "专为有特殊教育需求的学生设立的学校",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radarstation_wikipedia_20251126/RAF_Durrington"
+            }
+          }
+        ]
+      },
+      {
+        "name": "雷达站",
+        "type": "雷达站",
+        "attributes": [
+          {
+            "ID": "8765ceaa754ff1d8c3b7ab04812d0c9b",
+            "Name": "雷达站",
+            "Location": "英国西萨塞克斯郡达林顿地区",
+            "Operator": "皇家空军(Royal Air Force, RAF)",
+            "Description": "二战期间用于地面控制拦截任务的雷达设施，1940年建造的六座沿海雷达站之一",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radarstation_wikipedia_20251126/RAF_Durrington"
+            }
+          }
+        ]
+      },
+      {
+        "name": "皇家空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "6821ac36699f278b8cc4912fa9c4591f",
+            "Name": "皇家空军",
+            "ServiceBranch": "空军",
+            "Country": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radarstation_wikipedia_20251126/RAF_Durrington"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "雷达站",
+        "predicate": "位于",
+        "object": "英国西萨塞克斯郡达林顿地区"
+      },
+      {
+        "subject": "雷达站",
+        "predicate": "隶属",
+        "object": "皇家空军"
+      },
+      {
+        "subject": "帕拉廷学校",
+        "predicate": "位于",
+        "object": "英国西萨塞克斯郡达林顿地区"
+      }
+    ]
+  }
+}

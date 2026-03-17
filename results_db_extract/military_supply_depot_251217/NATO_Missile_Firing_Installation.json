@@ -1,0 +1,144 @@
+{
+  "dealStatus": 1,
+  "task_id": "621a0edf-52ca-4400-b161-afa8df0451b5",
+  "text_id": "NATO_Missile_Firing_Installation",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "导弹发射场",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "2b1d9c79aae300b2eec26bfc693b0ea6",
+            "Name": "导弹发射场",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "苏达湾(Souda Bay),克里特岛(Crete),希腊(Greece),靠近哈尼亚(Chania)",
+              "类型": "导弹发射场",
+              "所有者": "希腊陆军(Hellenic Army)",
+              "运营方": "希腊德国荷兰美国",
+              "建设历史": "该导弹发射场建于1967年,是北约为训练防空系统而设立的军事基地。由于克里特岛全年气候条件良好,该基地具有理想的测试环境。",
+              "当前用途": "目前该发射场主要用于发射MIM104爱国者(MIM104 Patriot)和MIM23鹰(MIM23 Hawk)导弹;偶尔也会测试其他类型的地对空及空对地导弹。由于导弹飞行轨迹会经过繁忙的空中和海上区域,因此配备了先进的空中与海上监视雷达系统以防止潜在的安全风险。",
+              "相关背景": "该基地曾由比利时丹麦和挪威军队使用过",
+              "数据来源": "military_supply_depot_251217/NATO_Missile_Firing_Installation"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MIM104爱国者",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "0db5a9ef8422ea810ca43d78df46242d",
+            "Name": "MIM104爱国者",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "MIM104爱国者",
+              "数据来源": "military_supply_depot_251217/NATO_Missile_Firing_Installation"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MIM23鹰",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "7248572d18a43fbccf2d0968df885d22",
+            "Name": "MIM23鹰",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "MIM23鹰",
+              "数据来源": "military_supply_depot_251217/NATO_Missile_Firing_Installation"
+            }
+          }
+        ]
+      },
+      {
+        "name": "希腊陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "8d16f8db96521f0879500d0273c22a53",
+            "Name": "希腊陆军",
+            "ServiceBranch": "陆军",
+            "Country": "希腊",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/NATO_Missile_Firing_Installation"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "导弹发射场",
+        "predicate": "位于",
+        "object": "希腊"
+      },
+      {
+        "subject": "导弹发射场",
+        "predicate": "隶属",
+        "object": "北约"
+      },
+      {
+        "subject": "导弹发射场",
+        "predicate": "所有者",
+        "object": "希腊陆军"
+      },
+      {
+        "subject": "导弹发射场",
+        "predicate": "驻扎",
+        "object": "MIM104爱国者"
+      },
+      {
+        "subject": "导弹发射场",
+        "predicate": "驻扎",
+        "object": "MIM23鹰"
+      },
+      {
+        "subject": "导弹发射场",
+        "predicate": "使用",
+        "object": "空中与海上监视雷达系统"
+      }
+    ]
+  }
+}

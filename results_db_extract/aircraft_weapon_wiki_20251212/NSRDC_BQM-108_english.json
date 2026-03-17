@@ -1,0 +1,146 @@
+{
+  "dealStatus": 1,
+  "task_id": "75790676-5813-4afc-bb62-5fdbbfa91292",
+  "text_id": "NSRDC_BQM-108_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "XBQM108A",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "2a35b2c4a0ae1e852ec35ff13bdcf511",
+            "Name": "XBQM108A",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "无人驾驶飞行器(Unmanned Aerial Vehicle, UAV)",
+              "国家起源": "美国",
+              "开发机构": "海军武器中心(Naval Weapons Center)",
+              "项目状态": "已取消",
+              "主要用户": "美国海军(United States Navy)",
+              "生产数量": "1架",
+              "首飞时间": "1976年9月29日",
+              "研发基础": "BQM74 Chukar",
+              "飞行模式": "垂直起降(VATOL,即尾座式飞行方式)",
+              "动力系统": "Teledyne CAE YJ402 CA400涡轮喷气发动机,推力为660磅力(2.9千牛)",
+              "导航系统": "雷达高度计及AGM84鱼叉反舰导弹的制导技术",
+              "控制结构": "三角翼布局,并配备鸭翼式控制面",
+              "设计灵感": "基于MQM74 Chukar靶机进行改进,采用了新型三角翼结构与鸭翼控制面",
+              "研发目的": "验证垂直起降技术在实际应用中的可行性",
+              "数据来源": "aircraft_weapon_wiki_20251212/NSRDC_BQM-108_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "BQM74 Chukar",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "c4ed6f7c90b0e73f845707e4a7eac5da",
+            "Name": "BQM74 Chukar",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "靶机",
+              "数据来源": "aircraft_weapon_wiki_20251212/NSRDC_BQM-108_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AGM84鱼叉反舰导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "e7566133398510955a5ca71d76a97f3b",
+            "Name": "AGM84鱼叉反舰导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "反舰导弹",
+              "数据来源": "aircraft_weapon_wiki_20251212/NSRDC_BQM-108_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "503182d694242c76ce918b54b728c8ab",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/NSRDC_BQM-108_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "11378f6bc6034a84094938c6665e6093",
+            "Name": "美国",
+            "Code": "US",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/NSRDC_BQM-108_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "XBQM108A",
+        "predicate": "研发基础",
+        "object": "BQM74 Chukar"
+      },
+      {
+        "subject": "XBQM108A",
+        "predicate": "使用",
+        "object": "AGM84鱼叉反舰导弹"
+      },
+      {
+        "subject": "XBQM108A",
+        "predicate": "使用",
+        "object": "美国海军"
+      },
+      {
+        "subject": "XBQM108A",
+        "predicate": "隶属",
+        "object": "美国"
+      }
+    ]
+  }
+}

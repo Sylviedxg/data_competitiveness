@@ -1,0 +1,112 @@
+{
+  "dealStatus": 1,
+  "task_id": "4a36a9b9-5db1-428d-91c0-7415be0308f0",
+  "text_id": "Lexington_Army_Depot",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "莱克星顿陆军仓库",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "2030bf2146b1bd90ba49e8cb378044dd",
+            "Name": "莱克星顿陆军仓库",
+            "Location": "肯塔基州埃文市",
+            "Description": "曾是美国陆军的重要军事设施",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Lexington_Army_Depot"
+            }
+          }
+        ]
+      },
+      {
+        "name": "蓝草陆军仓库",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "995675a380e1feeb7c5de3a19c08bab7",
+            "Name": "蓝草陆军仓库",
+            "Location": "",
+            "Description": "与莱克星顿陆军仓库合并，共同组成了新的军事基地",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Lexington_Army_Depot"
+            }
+          }
+        ]
+      },
+      {
+        "name": "莱克星顿-蓝草陆军仓库",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "d73f5fa7d3e9da9215143add38c82a68",
+            "Name": "莱克星顿-蓝草陆军仓库",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "由莱克星顿陆军仓库与蓝草陆军仓库合并组成",
+              "数据来源": "military_supply_depot_251217/Lexington_Army_Depot"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "莱克星顿陆军仓库",
+        "predicate": "位于",
+        "object": "肯塔基州埃文市"
+      },
+      {
+        "subject": "莱克星顿陆军仓库",
+        "predicate": "合并",
+        "object": "蓝草陆军仓库"
+      },
+      {
+        "subject": "莱克星顿陆军仓库",
+        "predicate": "组成",
+        "object": "莱克星顿-蓝草陆军仓库"
+      },
+      {
+        "subject": "蓝草陆军仓库",
+        "predicate": "合并",
+        "object": "莱克星顿陆军仓库"
+      },
+      {
+        "subject": "蓝草陆军仓库",
+        "predicate": "组成",
+        "object": "莱克星顿-蓝草陆军仓库"
+      },
+      {
+        "subject": "基地重组与关闭委员会",
+        "predicate": "建议",
+        "object": "莱克星顿-蓝草陆军仓库"
+      }
+    ]
+  }
+}

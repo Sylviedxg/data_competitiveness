@@ -1,0 +1,162 @@
+{
+  "dealStatus": 1,
+  "task_id": "e883bc6f-2135-4d04-9b79-248282fae0f6",
+  "text_id": "GAM-67_Crossbow_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "GAM67十字弓导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "7211a5952d8e95ec1dd16de2e487677c",
+            "Name": "GAM67十字弓导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "Northrop Corporation",
+            "length": "19英尺1英寸(5.82米)",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "生产数量": "14枚",
+              "质量": "2,800磅(1,270千克)",
+              "高度": "4英尺6英寸(1.37米)",
+              "直径": "32英寸(81厘米)",
+              "翼展": "12英尺6英寸(3.81米)",
+              "发动机": "Continental J69涡轮喷气发动机",
+              "作战范围": "300英里(480公里)",
+              "飞行高度": "40,000英尺(12,200米)",
+              "最大速度": "675英里/小时(1,090公里/小时)",
+              "制导系统": "被动多频雷达制导系统自动驾驶仪及无线电指令制导系统",
+              "使用平台": "波音B47同温层喷气机",
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/GAM-67_Crossbow_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "WS121B长弓导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "58e5ae8d53c6f53e7e6968b0c9601c39",
+            "Name": "WS121B长弓导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "Northrop Corporation",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "生产数量": "不详(可能未生产任何型号)",
+              "作战范围": "至少300英里(480公里)",
+              "最大速度": "2,600英里/小时(4,200公里/小时,马赫数3.5)",
+              "制导系统": "类似于GAM67的被动多频雷达制导系统",
+              "使用平台": "战略轰炸机",
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/GAM-67_Crossbow_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Northrop Corporation",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a733cdf2ef54536812c956b6b1adf7e9",
+            "Name": "Northrop Corporation",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "导弹研制",
+            "KeyProducts": "GAM67十字弓导弹, WS121B长弓导弹",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/GAM-67_Crossbow_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波音B47同温层喷气机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "b62121510c2b2c6ec6511ee55d3ae694",
+            "Name": "波音B47同温层喷气机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "同温层喷气机",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "美国",
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/GAM-67_Crossbow_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国空军(USAF)",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "3925e83424c56674611402285b35f36b",
+            "Name": "美国空军(USAF)",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/GAM-67_Crossbow_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "GAM67十字弓导弹",
+        "predicate": "使用",
+        "object": "波音B47同温层喷气机"
+      },
+      {
+        "subject": "WS121B长弓导弹",
+        "predicate": "使用",
+        "object": "战略轰炸机"
+      },
+      {
+        "subject": "GAM67十字弓导弹",
+        "predicate": "制造",
+        "object": "Northrop Corporation"
+      },
+      {
+        "subject": "WS121B长弓导弹",
+        "predicate": "制造",
+        "object": "Northrop Corporation"
+      },
+      {
+        "subject": "GAM67十字弓导弹",
+        "predicate": "驻扎",
+        "object": "美国空军(USAF)"
+      }
+    ]
+  }
+}

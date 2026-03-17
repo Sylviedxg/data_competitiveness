@@ -1,0 +1,87 @@
+{
+  "dealStatus": 1,
+  "task_id": "d13bbce6-1791-4f3b-ab34-ada6ec8edb1c",
+  "text_id": "Bernard_20_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "伯纳德20",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "ff96f4e150c4c0b4cf863f88387375f0",
+            "Name": "伯纳德20",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "单座战斗机",
+            "country_code": "",
+            "country_name": "法国",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "伯纳德飞机公司",
+              "生产数量": "1架",
+              "首飞时间": "1929年",
+              "最大速度": "280公里/小时",
+              "长度": "7.45米",
+              "翼展": "10.80米",
+              "高度": "2.50米",
+              "翼面积": "16.70平方米",
+              "空重": "1,023千克",
+              "最大起飞重量": "1,370千克",
+              "动力装置": "1台HispanoSuiza 12Jb活塞发动机(水冷式V12型,输出功率300千瓦/400马力)",
+              "武器装备": "两挺7.7毫米(0.303英寸)同步机枪",
+              "数据来源": "aircraft_weapon_wiki_20251212/Bernard_20_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "HispanoSuiza 12Jb",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "1ba2e787c6f50ece96c645bdc39dc28d",
+            "Name": "HispanoSuiza 12Jb",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "输出功率": "300千瓦/400马力",
+              "数据来源": "aircraft_weapon_wiki_20251212/Bernard_20_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "伯纳德20",
+        "predicate": "制造",
+        "object": "伯纳德飞机公司"
+      },
+      {
+        "subject": "伯纳德20",
+        "predicate": "使用",
+        "object": "HispanoSuiza 12Jb"
+      }
+    ]
+  }
+}

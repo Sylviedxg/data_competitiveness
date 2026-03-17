@@ -1,0 +1,65 @@
+{
+  "dealStatus": 1,
+  "task_id": "1fd7d6c1-1d5d-4c6a-8e36-4610cea2eaa0",
+  "text_id": "8th_Operational_Support_Unit",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "第8作战支援部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "1164400bcf9f799a97166ebf5d1c307a",
+            "Name": "第8作战支援部队",
+            "ServiceBranch": "澳大利亚陆军",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "澳大利亚",
+              "隶属单位": "第2师",
+              "总部所在地": "蒂莫尔兵营(Timor Barracks),位于新南威尔士州邓达斯(Dundas, New South Wales)",
+              "现役状态": "2024年至今仍在服役",
+              "主要职责": "负责军事后勤保障工作",
+              "成立时间": "2024年",
+              "人员构成": "该部队主要由后勤专家组成,具备租赁所需装备及签订相关服务合同的能力,以确保部队部署的顺利进行",
+              "机构调整": "2024年12月,第2支援营(2nd Force Support Battalion)被并入第8作战支援部队。该支援营原本下辖位于塔斯马尼亚州和维多利亚州的四个分队,其人员全部编入了第8OSU。此次合并旨在为第2师提供更专业的后勤支持能力",
+              "数据来源": "military_supply_depot_251217/8th_Operational_Support_Unit"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第2师",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "062534e3a2ee76afd5c67b5f7049938f",
+            "Name": "第2师",
+            "ServiceBranch": "",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "隶属单位": "第8作战支援部队",
+              "数据来源": "military_supply_depot_251217/8th_Operational_Support_Unit"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "第8作战支援部队",
+        "predicate": "隶属",
+        "object": "第2师"
+      },
+      {
+        "subject": "第2支援营",
+        "predicate": "隶属",
+        "object": "第8作战支援部队"
+      }
+    ]
+  }
+}

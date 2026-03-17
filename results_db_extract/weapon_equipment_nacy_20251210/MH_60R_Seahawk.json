@@ -1,0 +1,104 @@
+{
+  "dealStatus": 1,
+  "task_id": "63eebbe0-5aba-445d-983d-1c91ad34765c",
+  "text_id": "MH_60R_Seahawk",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "MH60R海鹰直升机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "9ae0a6b9ce11e826b1554b68edb36f07",
+            "Name": "MH60R海鹰直升机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "主要用途": "反潜作战水面作战",
+              "制造商": "西科斯基公司(Sikorsky,隶属于洛克希德马丁集团)",
+              "部署时间": "2006年",
+              "动力系统": "两台GE T700GE401C/401D发动机",
+              "尺寸": "长度:64英尺10英寸;高度:17英尺",
+              "重量": "空重:15,170磅;最大起飞重量:23,500磅",
+              "机组人员": "三人",
+              "数据来源": "weapon_equipment_nacy_20251210/MH_60R_Seahawk"
+            }
+          }
+        ]
+      },
+      {
+        "name": "西科斯基公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "2eea1ba8d48b6702c63701098512bdba",
+            "Name": "西科斯基公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "直升机制造",
+            "KeyProducts": "MH60R海鹰直升机",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "西科斯基公司",
+              "数据来源": "weapon_equipment_nacy_20251210/MH_60R_Seahawk"
+            }
+          }
+        ]
+      },
+      {
+        "name": "洛克希德马丁集团",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e97424f851837ecf72cac937cce2f202",
+            "Name": "洛克希德马丁集团",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "航空航天与国防系统",
+            "KeyProducts": "西科斯基公司",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_equipment_nacy_20251210/MH_60R_Seahawk"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "MH60R海鹰直升机",
+        "predicate": "制造",
+        "object": "西科斯基公司"
+      },
+      {
+        "subject": "西科斯基公司",
+        "predicate": "隶属",
+        "object": "洛克希德马丁集团"
+      },
+      {
+        "subject": "MH60R海鹰直升机",
+        "predicate": "驻扎",
+        "object": "美国海军"
+      }
+    ]
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "dealStatus": 1,
+  "task_id": "defe4551-d884-4c54-b995-273100372599",
+  "text_id": "a129",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "A129Mangusta攻击直升机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "842acc625c0d0e18d20b945ddebd18fc",
+            "Name": "A129Mangusta攻击直升机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "![4101.gif](4101.gif)![a129s.jpg](a129.jpg)![a12941p03s.jpg](a12941p03.jpg)![a12941p04s.jpg](a12941p04.jpg)![a12941p06s.jpg](a12941p06.jpg)![a12941p07s.jpg](a12941p07.jpg)",
+            "ExtendInfo": {
+              "制造国家": "意大利",
+              "制造商": "阿古斯塔(Agusta)",
+              "长度": "14.3米(46英尺10英寸)",
+              "武器配置": "枪炮火箭弹导弹(支持Hellfire或HOT等反坦克武器)",
+              "机组人员": "2人",
+              "用户国家": "意大利",
+              "数据来源": "fas_20251202/a129"
+            }
+          }
+        ]
+      },
+      {
+        "name": "阿古斯塔(Agusta)",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "070f0e113ced5711f063f969117d5827",
+            "Name": "阿古斯塔(Agusta)",
+            "Country": "意大利",
+            "FoundedYear": "",
+            "BusinessScope": "直升机设计与制造",
+            "KeyProducts": "A129Mangusta攻击直升机",
+            "MajorCustomers": "意大利陆军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/a129"
+            }
+          }
+        ]
+      },
+      {
+        "name": "罗尔斯罗伊斯(Rolls-Royce)",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "5289f0bf28600e0151a09d08de3355cc",
+            "Name": "罗尔斯罗伊斯(Rolls-Royce)",
+            "Country": "英国",
+            "FoundedYear": "",
+            "BusinessScope": "航空发动机制造",
+            "KeyProducts": "Gem 1004涡轮轴发动机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/a129"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Gem 1004涡轮轴发动机",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "78268180a4a1c159cb5584e06f91a563",
+            "Name": "Gem 1004涡轮轴发动机",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "罗尔斯罗伊斯(Rolls-Royce)",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "输出功率": "900马力",
+              "数据来源": "fas_20251202/a129"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "A129Mangusta攻击直升机",
+        "predicate": "制造",
+        "object": "阿古斯塔(Agusta)"
+      },
+      {
+        "subject": "A129Mangusta攻击直升机",
+        "predicate": "使用",
+        "object": "Gem 1004涡轮轴发动机"
+      },
+      {
+        "subject": "Gem 1004涡轮轴发动机",
+        "predicate": "制造",
+        "object": "罗尔斯罗伊斯(Rolls-Royce)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "dealStatus": 1,
+  "task_id": "42e238a0-87fc-49bf-bb53-c2d7eebdaa36",
+  "text_id": "USCGC_Sangamon_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "桑加蒙号",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "8a863af253ee5ff1e339562e6647c551",
+            "Name": "桑加蒙号",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "1961至1962年间",
+            "service_status_code": "驻扎",
+            "service_status_name": "驻扎在伊利诺伊州的东皮奥里亚",
+            "registry_port": "伊利诺伊州的桑加蒙河",
+            "country_code": "",
+            "country_name": "美国",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "美国海岸警卫队",
+            "friend_foe": "非敌对",
+            "update_time": "2005年起",
+            "image_url": "",
+            "ExtendInfo": {
+              "船体编号": "WLR65506",
+              "类别": "瓦奇塔级河流浮标维护舰",
+              "制造商": "吉布斯燃气发动机公司",
+              "船长": "65英尺(约20米)",
+              "巡航速度": "10节(约19公里/小时)",
+              "续航里程": "3,100海里(约5,700公里)",
+              "船员人数": "12至19人",
+              "地理位置": "伊利诺伊州的东皮奥里亚",
+              "隶属": "上密西西比河辖区",
+              "设计地点": "佛罗里达州杰克逊维尔",
+              "船体宽度": "21英尺(6.4米)",
+              "吃水深度": "5英尺(1.5米)",
+              "动力系统": "两台柴油发动机,总功率约为450千瓦(450 kW)",
+              "最高航速": "10节(19公里/小时)",
+              "浮标运输能力": "可搭载长达90英尺(27米)的专用驳船",
+              "抗冰结构": "船体经过加固处理",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/USCGC_Sangamon_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "吉布斯燃气发动机公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "7e96bf2ea5f954f3351dc9056e085048",
+            "Name": "吉布斯燃气发动机公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "舰船制造",
+            "KeyProducts": "瓦奇塔级河流浮标维护舰",
+            "MajorCustomers": "美国海岸警卫队",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/USCGC_Sangamon_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海岸警卫队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "a65508ee907933ecc4b405d9731d031b",
+            "Name": "美国海岸警卫队",
+            "ServiceBranch": "海岸警卫队",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/USCGC_Sangamon_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "上密西西比河辖区",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "0ad0421921c45500adbba2367ae324cb",
+            "Name": "上密西西比河辖区",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "伊利诺伊州的东皮奥里亚",
+              "描述": "隶属于美国海岸警卫队的辖区",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/USCGC_Sangamon_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "桑加蒙号",
+        "predicate": "隶属",
+        "object": "上密西西比河辖区"
+      },
+      {
+        "subject": "桑加蒙号",
+        "predicate": "驻扎",
+        "object": "上密西西比河辖区"
+      },
+      {
+        "subject": "吉布斯燃气发动机公司",
+        "predicate": "制造",
+        "object": "桑加蒙号"
+      },
+      {
+        "subject": "美国海岸警卫队",
+        "predicate": "运营",
+        "object": "桑加蒙号"
+      }
+    ]
+  }
+}

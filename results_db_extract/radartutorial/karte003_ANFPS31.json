@@ -1,0 +1,111 @@
+{
+  "dealStatus": 1,
+  "task_id": "ebb3804c-0da4-463c-b905-5f9e41b31aaa",
+  "text_id": "karte003_ANFPS31",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANFPS31",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "78651827c474342aff657c06c91f6720",
+            "Name": "ANFPS31",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "麻省理工学院辐射实验室(MIT Radiation Laboratory)",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "250海里(约460公里)",
+            "Altitude": "",
+            "Diameter": "宽120英尺(约36.6米),高16英尺(约4.87米)",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "2 MW",
+            "AveragePower": "3.6 kW",
+            "RPM": "",
+            "Platform": "",
+            "Time": "1955年10月",
+            "Status": "该测试场地已于1962年关闭。目前,该雷达的发射塔仍被用作移动电话信号塔。",
+            "image_url": "logosMITlogo.png",
+            "ExtendInfo": {
+              "频率": "420430 MHz(UHF频段)",
+              "脉冲重复频率(PRF)": "300 Hz 或 10 Hz",
+              "脉冲宽度": "6 s",
+              "探测范围": "250海里(约460公里)",
+              "天线旋转速度": "6转/分钟(6 rpm)",
+              "地理位置": "缅因州West Bath的测试场地(坐标:北纬435407.0,西经695043.0)",
+              "发射设备": "由雷神公司(Raytheon)制造的QK508型液体冷却磁控管",
+              "数据来源": "radartutorial/karte003_ANFPS31"
+            }
+          }
+        ]
+      },
+      {
+        "name": "雷神公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "5f6942ae7509ac5089cacd4175933cbe",
+            "Name": "雷神公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "QK508型液体冷却磁控管",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "雷神公司(Raytheon)",
+              "数据来源": "radartutorial/karte003_ANFPS31"
+            }
+          }
+        ]
+      },
+      {
+        "name": "麻省理工学院辐射实验室",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "bb7841a923dd78ac360fcb8ab18e4303",
+            "Name": "麻省理工学院辐射实验室",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "ANFPS31雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "麻省理工学院辐射实验室(MIT Radiation Laboratory)",
+              "数据来源": "radartutorial/karte003_ANFPS31"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANFPS31",
+        "predicate": "制造",
+        "object": "麻省理工学院辐射实验室"
+      },
+      {
+        "subject": "ANFPS31",
+        "predicate": "使用",
+        "object": "雷神公司"
+      },
+      {
+        "subject": "ANFPS31",
+        "predicate": "位于",
+        "object": "缅因州West Bath的测试场地"
+      }
+    ]
+  }
+}

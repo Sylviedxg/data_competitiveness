@@ -1,0 +1,209 @@
+{
+  "dealStatus": 1,
+  "task_id": "c1ea1324-7666-42db-aff2-27973a950256",
+  "text_id": "javelin",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "标枪反坦克导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "89cbc97725ea0a347963e8d3f60d0dcd",
+            "Name": "标枪反坦克导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "1.76米",
+            "weight": "28公斤",
+            "image_url": "",
+            "ExtendInfo": {
+              "最大射程": "2000米",
+              "最小射程": "75米",
+              "弹头类型": "热能弹头",
+              "弹头重量": "8.4公斤",
+              "装甲穿透能力": "600毫米",
+              "发射方式": "便携式发射",
+              "数据来源": "fas_20251202/javelin"
+            }
+          }
+        ]
+      },
+      {
+        "name": "龙反坦克系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "69003e2036bddf44b2983161ed70f387",
+            "Name": "龙反坦克系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "最大射程": "约1250米",
+              "数据来源": "fas_20251202/javelin"
+            }
+          }
+        ]
+      },
+      {
+        "name": "指挥发射单元",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "c208939e1cb02258180ffbf821ea01d7",
+            "Name": "指挥发射单元",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "供电方式": "一次性电池",
+              "功能": "战场监视、目标锁定、导弹发射",
+              "数据来源": "fas_20251202/javelin"
+            }
+          }
+        ]
+      },
+      {
+        "name": "夜视瞄准系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "11035f09c66130f36f1769b758253e86",
+            "Name": "夜视瞄准系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "技术类型": "被动式红外成像技术",
+              "数据来源": "fas_20251202/javelin"
+            }
+          }
+        ]
+      },
+      {
+        "name": "红外成像系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "8357cf0fb7c1f5e616c66e20b2f692ff",
+            "Name": "红外成像系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "技术类型": "I2R",
+              "数据来源": "fas_20251202/javelin"
+            }
+          }
+        ]
+      },
+      {
+        "name": "动力分配组件",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "d3075d472db7ab79c4137e7d93ee4e02",
+            "Name": "动力分配组件",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "结构类型": "串联式结构",
+              "数据来源": "fas_20251202/javelin"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Explosive Protection Package",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "fcf4427a7b3765c28e7cbe986b7b57ae",
+            "Name": "Explosive Protection Package",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "结构": "包含PDA隔板",
+              "数据来源": "fas_20251202/javelin"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "标枪反坦克导弹",
+        "predicate": "替代",
+        "object": "龙反坦克系统"
+      },
+      {
+        "subject": "标枪反坦克导弹",
+        "predicate": "使用",
+        "object": "红外成像系统"
+      },
+      {
+        "subject": "标枪反坦克导弹",
+        "predicate": "使用",
+        "object": "夜视瞄准系统"
+      },
+      {
+        "subject": "标枪反坦克导弹",
+        "predicate": "组成",
+        "object": "指挥发射单元"
+      },
+      {
+        "subject": "标枪反坦克导弹",
+        "predicate": "升级",
+        "object": "动力分配组件"
+      },
+      {
+        "subject": "DOTE",
+        "predicate": "监督",
+        "object": "标枪反坦克导弹"
+      },
+      {
+        "subject": "TestFixTest",
+        "predicate": "使用",
+        "object": "标枪反坦克导弹"
+      }
+    ]
+  }
+}

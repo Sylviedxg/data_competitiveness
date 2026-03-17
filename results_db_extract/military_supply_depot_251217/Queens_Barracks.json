@@ -1,0 +1,149 @@
+{
+  "dealStatus": 1,
+  "task_id": "6e4b66fa-f390-4b45-b2e3-a9e8b09c6bf8",
+  "text_id": "Queens_Barracks",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "女王军营",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "73c85d235f64c4de081ad6221f172d5d",
+            "Name": "女王军营",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "军营",
+              "所有者": "英国国防部",
+              "运营方": "英国陆军",
+              "位置": "珀斯和金罗斯郡",
+              "建造时间": "1793年",
+              "建造方": "英国战争办公室",
+              "历史驻扎部队": "第2龙骑卫队,第42皇家高地步兵团,第79卡梅伦高地步兵团,黑卫队",
+              "现状": "2017年6月竖立纪念碑,现为苏格兰警察局总部",
+              "其他名称": "Queens Barracks",
+              "数据来源": "military_supply_depot_251217/Queens_Barracks"
+            }
+          }
+        ]
+      },
+      {
+        "name": "黑卫队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "c7888a7320fe15f79e25a902c46d48ea",
+            "Name": "黑卫队",
+            "ServiceBranch": "陆军",
+            "Country": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "历史驻地": "女王军营",
+              "组建时间": "1881年",
+              "数据来源": "military_supply_depot_251217/Queens_Barracks"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第7苏格兰皇家团",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "9e00d81b92eca7585cb929208a779bd5",
+            "Name": "第7苏格兰皇家团",
+            "ServiceBranch": "",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "指挥机构": "英国陆军预备役中心",
+              "驻地": "女王军营",
+              "数据来源": "military_supply_depot_251217/Queens_Barracks"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国陆军预备役中心",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "ccf83c5a9a371a58313377b72b65899f",
+            "Name": "英国陆军预备役中心",
+            "Location": "邓克尔德路附近",
+            "Description": "沿用女王军营名称,作为第7苏格兰皇家团的指挥机构及乐队驻地",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Queens_Barracks"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "女王军营",
+        "predicate": "驻扎",
+        "object": "第2龙骑卫队"
+      },
+      {
+        "subject": "女王军营",
+        "predicate": "驻扎",
+        "object": "第42皇家高地步兵团"
+      },
+      {
+        "subject": "女王军营",
+        "predicate": "驻扎",
+        "object": "第79卡梅伦高地步兵团"
+      },
+      {
+        "subject": "女王军营",
+        "predicate": "驻扎",
+        "object": "黑卫队"
+      },
+      {
+        "subject": "黑卫队",
+        "predicate": "总部",
+        "object": "女王军营"
+      },
+      {
+        "subject": "第7苏格兰皇家团",
+        "predicate": "指挥机构",
+        "object": "英国陆军预备役中心"
+      },
+      {
+        "subject": "英国陆军预备役中心",
+        "predicate": "位于",
+        "object": "邓克尔德路"
+      },
+      {
+        "subject": "英国陆军预备役中心",
+        "predicate": "沿用名称",
+        "object": "女王军营"
+      }
+    ]
+  }
+}

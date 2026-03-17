@@ -1,0 +1,177 @@
+{
+  "dealStatus": 1,
+  "task_id": "164e73e0-5358-44d4-929b-dda2c8e8f2c9",
+  "text_id": "AN_PRC-6809_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AN/PRC-148",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "0c20f12616d7dc22f4efe36f3b762ad1",
+            "Name": "AN/PRC-148",
+            "Model": "AN/PRC-148",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "泰雷兹通信公司",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "开发时间": "20世纪90年代",
+              "生产时间": "1994年",
+              "部署数量": "10万台",
+              "使用部队": "斯特赖克战斗小组,伊拉克和阿富汗的部队",
+              "所属国家": "美国",
+              "衍生型号": "AN/PRC-148 JEM",
+              "数据来源": "weapon_other_wiki_20251214/AN_PRC-6809_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "泰雷兹集团",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "732bc10c0902512f32fc1bb9b3d7305a",
+            "Name": "泰雷兹集团",
+            "Country": "法国",
+            "FoundedYear": "",
+            "BusinessScope": "通信系统制造",
+            "KeyProducts": "AN/PRC-148",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/AN_PRC-6809_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "泰雷兹通信公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "78ff50f40d9c716af26c97cca638e6de",
+            "Name": "泰雷兹通信公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "通信系统制造",
+            "KeyProducts": "AN/PRC-148",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属集团": "泰雷兹集团",
+              "数据来源": "weapon_other_wiki_20251214/AN_PRC-6809_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国特种作战司令部",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "aa14626939ff1614666e642a3b6c8cd7",
+            "Name": "美国特种作战司令部",
+            "ServiceBranch": "",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "美国",
+              "国家代码": "US",
+              "数据来源": "weapon_other_wiki_20251214/AN_PRC-6809_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "斯特赖克战斗小组",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "cfb4bdde9d6050e780397ebd7725d1b8",
+            "Name": "斯特赖克战斗小组",
+            "ServiceBranch": "",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "美国",
+              "数据来源": "weapon_other_wiki_20251214/AN_PRC-6809_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "JTRS",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "9dec0ab1ff0defcd1a560eb2ba33c4e5",
+            "Name": "JTRS",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "联合战术无线电系统",
+              "数据来源": "weapon_other_wiki_20251214/AN_PRC-6809_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AN/PRC-148",
+        "predicate": "制造",
+        "object": "泰雷兹通信公司"
+      },
+      {
+        "subject": "AN/PRC-148",
+        "predicate": "使用",
+        "object": "斯特赖克战斗小组"
+      },
+      {
+        "subject": "AN/PRC-148",
+        "predicate": "使用",
+        "object": "伊拉克和阿富汗的部队"
+      },
+      {
+        "subject": "泰雷兹通信公司",
+        "predicate": "隶属",
+        "object": "泰雷兹集团"
+      },
+      {
+        "subject": "AN/PRC-148 JEM",
+        "predicate": "升级至",
+        "object": "JTRS"
+      }
+    ]
+  },
+  "error_msg": ""
+}

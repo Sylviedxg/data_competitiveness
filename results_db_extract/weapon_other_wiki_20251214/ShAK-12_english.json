@@ -1,0 +1,72 @@
+{
+  "dealStatus": 1,
+  "task_id": "badfaae8-08a7-4c72-934b-3efb827fd120",
+  "text_id": "ShAK-12_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ShAK-12",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "26f7d91f1048280c2a0d8e7b03d54bd4",
+            "Name": "ShAK-12",
+            "c_name": "",
+            "e_name": "",
+            "category": "近战/城市战斗武器",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "1,020毫米",
+            "weight": "6公斤",
+            "image_url": "",
+            "ExtendInfo": {
+              "有效射程": "100-300米",
+              "供弹方式": "10/20发可拆卸弹匣",
+              "瞄准具": "铁制瞄准镜或Picatinny导轨(用于安装光学瞄准镜)",
+              "生产厂商": "TsKIB SOO(俄罗斯中央体育与狩猎武器设计局,隶属于KBP仪器设计局)",
+              "生产时间": "2010年至今",
+              "国家": "俄罗斯",
+              "数据来源": "weapon_other_wiki_20251214/ShAK-12_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "俄罗斯联邦安全局(FSB)",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "f3325fbe93bc3c393bc08da70bf752c9",
+            "Name": "俄罗斯联邦安全局(FSB)",
+            "ServiceBranch": "",
+            "Country": "俄罗斯",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/ShAK-12_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ShAK-12",
+        "predicate": "使用",
+        "object": "12.755毫米STs-130弹"
+      },
+      {
+        "subject": "俄罗斯联邦安全局(FSB)",
+        "predicate": "使用",
+        "object": "ShAK-12"
+      },
+      {
+        "subject": "TsKIB SOO",
+        "predicate": "制造",
+        "object": "ShAK-12"
+      }
+    ]
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "dealStatus": 1,
+  "task_id": "09ff7028-ab7a-4ebe-99ad-c45cdb410070",
+  "text_id": "Black_Mesa_Test_Range",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "布莱克梅萨",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "306ad229099ee1957419d887feed52a6",
+            "Name": "布莱克梅萨",
+            "Location": "犹他州",
+            "Description": "美国陆军在20世纪60年代初至70年代初使用的火箭测试设施",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "隶属": "美国陆军",
+              "数据来源": "military_supply_depot_251217/Black_Mesa_Test_Range"
+            }
+          }
+        ]
+      },
+      {
+        "name": "佩兴导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "42563117b9572b14ddc5fdbe998e6275",
+            "Name": "佩兴导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Black_Mesa_Test_Range"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "db30e5c57b2ad0408be936c38a9b5d78",
+            "Name": "美国陆军",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Black_Mesa_Test_Range"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "布莱克梅萨",
+        "predicate": "隶属",
+        "object": "美国陆军"
+      },
+      {
+        "subject": "佩兴导弹",
+        "predicate": "驻扎",
+        "object": "布莱克梅萨"
+      }
+    ]
+  }
+}

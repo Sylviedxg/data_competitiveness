@@ -1,0 +1,104 @@
+{
+  "dealStatus": 1,
+  "task_id": "bb310bbe-d845-4844-b0ce-7bafb8859179",
+  "text_id": "an-alq-184",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANALQ184电子攻击吊舱",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "d68b8ff0a219dc27750ea043c6099818",
+            "Name": "ANALQ184电子攻击吊舱",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "雷神电子系统公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载平台": "F16战斗机",
+              "升级改进": "集成ALE50拖曳式射频诱饵系统",
+              "功能": "提供自我保护功能，对抗射频威胁",
+              "安装兼容性": "几乎可安装在所有战术飞机上，无需改装",
+              "合同信息": "1993年签订78个吊舱供应合同；1996年追加2800万美元升级合同；1996年签订520万美元改进合同；1994年为台湾F16配备82个吊舱，价值1.06亿美元",
+              "数据来源": "fas_20251202/an-alq-184"
+            }
+          }
+        ]
+      },
+      {
+        "name": "雷神电子系统公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "5cb411b0185accd881c14b2443ebc422",
+            "Name": "雷神电子系统公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "电子战系统、雷达、通信系统等",
+            "KeyProducts": "ANALQ184电子攻击吊舱",
+            "MajorCustomers": "美国空军、台湾",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/an-alq-184"
+            }
+          }
+        ]
+      },
+      {
+        "name": "F16战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "3ec4466da58f2e7d83841e07df0cc4ef",
+            "Name": "F16战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "美国、台湾",
+              "数据来源": "fas_20251202/an-alq-184"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANALQ184电子攻击吊舱",
+        "predicate": "使用",
+        "object": "F16战斗机"
+      },
+      {
+        "subject": "雷神电子系统公司",
+        "predicate": "制造",
+        "object": "ANALQ184电子攻击吊舱"
+      },
+      {
+        "subject": "雷神电子系统公司",
+        "predicate": "供应",
+        "object": "ANALQ184电子攻击吊舱"
+      }
+    ]
+  }
+}

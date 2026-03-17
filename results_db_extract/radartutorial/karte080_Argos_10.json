@@ -1,0 +1,149 @@
+{
+  "dealStatus": 1,
+  "task_id": "67e7c3e8-7319-49d9-b9e5-fda8d6d8683f",
+  "text_id": "karte080_Argos_10",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Argos10",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "a9488b2d8c7566aad03a620f68898201",
+            "Name": "Argos10",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "加拿大雷神公司(Raytheon Corporation)",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "10兆瓦(MW)",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "1972年起",
+            "Status": "1999年后被Rat31SL雷达所取代",
+            "image_url": "..11.ancient2picimg1115101s.jpg",
+            "ExtendInfo": {
+              "工作频率": "L波段",
+              "探测范围": "250海里(约460公里)",
+              "天线旋转速度": "5转/分钟(5 rpm)",
+              "语言支持": "德语 (Deutsch), 英语 (English), 西班牙语 (Espaol), 法语 (Franais), 意大利语 (Italiano), 荷兰语, 波兰语 (Polska), 葡萄牙语 (Portugus), 罗马尼亚语 (Romn), 土耳其语 (Trke)",
+              "所属国家": "意大利",
+              "天线型号": "G14型",
+              "天线制造商": "Selenia公司",
+              "生产数量": "至少10套",
+              "作者": "Christian Wolff",
+              "版权信息": "本文采用GNU自由文档许可证(GNU Free Documentation License)以及Creative Commons Attribution-Share Alike 3.0 Unported许可证进行发布;可能还适用其他附加条款",
+              "数据来源": "radartutorial/karte080_Argos_10"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Rat31SL",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "9d6ec59d8f9065ded71ce9b93b9a0331",
+            "Name": "Rat31SL",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "取代Argos10雷达",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte080_Argos_10"
+            }
+          }
+        ]
+      },
+      {
+        "name": "加拿大雷神公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "b41403f3105f493ad6dc87a487ff5cdc",
+            "Name": "加拿大雷神公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "雷达设备生产",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "加拿大雷神公司(Raytheon Corporation)",
+              "数据来源": "radartutorial/karte080_Argos_10"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Selenia公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "67337eec70de88df9862e88ec32ae5fe",
+            "Name": "Selenia公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "雷达天线制造",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Selenia公司",
+              "数据来源": "radartutorial/karte080_Argos_10"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Argos10",
+        "predicate": "制造",
+        "object": "加拿大雷神公司"
+      },
+      {
+        "subject": "Argos10",
+        "predicate": "使用",
+        "object": "Selenia公司"
+      },
+      {
+        "subject": "Argos10",
+        "predicate": "替代",
+        "object": "Rat31SL"
+      }
+    ]
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "dealStatus": 1,
+  "task_id": "9d1926b1-9cff-445d-9eab-2a8b974f826f",
+  "text_id": "L-W-F_T-3_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "T3",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "611cd88bc5000099d6d2aa6a6eb79a50",
+            "Name": "T3",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "联络型双翼飞机",
+              "国籍": "美国",
+              "制造商": "LWF Engineering Company Inc.",
+              "主要使用者": "美国陆军航空队",
+              "首飞时间": "1923年",
+              "设计特点": "可搭载8名乘客的双翼运输机",
+              "动力系统": "1台Liberty L12A V12水冷活塞发动机(功率400马力/300千瓦)",
+              "螺旋桨": "双叶固定螺距螺旋桨",
+              "机组人员": "1人",
+              "载客量": "8人",
+              "长度": "12.80米(42英尺0英寸)",
+              "翼展": "15.85米(52英尺0英寸)",
+              "数据来源": "aircraft_weapon_wiki_20251212/L-W-F_T-3_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军航空队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "d3a761e487169ce64de724c1fc0d6b99",
+            "Name": "美国陆军航空队",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/L-W-F_T-3_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "LWF Engineering Company Inc.",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a7b1f4be21b24cdde942561622bf082a",
+            "Name": "LWF Engineering Company Inc.",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "T3飞机",
+            "MajorCustomers": "美国陆军航空队",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/L-W-F_T-3_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "T3",
+        "predicate": "制造",
+        "object": "LWF Engineering Company Inc."
+      },
+      {
+        "subject": "T3",
+        "predicate": "交付",
+        "object": "美国陆军航空队"
+      },
+      {
+        "subject": "美国陆军航空队",
+        "predicate": "使用",
+        "object": "T3"
+      }
+    ]
+  }
+}

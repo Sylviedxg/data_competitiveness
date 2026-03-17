@@ -1,0 +1,178 @@
+{
+  "dealStatus": 1,
+  "task_id": "1842de87-f090-4c76-aca3-5dfe5a68f2b2",
+  "text_id": "m-136",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AGM136A",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "3827f3286d5aee07fa518c69f624925b",
+            "Name": "AGM136A",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "Northrop公司",
+            "length": "2.54米(8英尺4英寸)",
+            "weight": "195公斤(430磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "射程": "430公里(270英里)",
+              "动力装置": "威廉姆斯F121WR涡扇发动机(推力310牛顿)",
+              "弹头": "WDU30B爆炸碎片弹头(重量18公斤)",
+              "飞行速度": "亚音速",
+              "数据来源": "designation-systems_20251217/m-136"
+            }
+          }
+        ]
+      },
+      {
+        "name": "BGM136B",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "e7e1ec1e14a56d2b592ca4fa448d5f36",
+            "Name": "BGM136B",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "Northrop公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "为美国陆军设计的地面发射型导弹(可通过多管火箭发射系统发射)",
+              "数据来源": "designation-systems_20251217/m-136"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Northrop公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "ae7ec602722af6284a1da41e9e7f1526",
+            "Name": "Northrop公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "导弹研发与制造",
+            "KeyProducts": "AGM136A、BGM136B",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-136"
+            }
+          }
+        ]
+      },
+      {
+        "name": "B-52轰炸机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "89a9a0df37c54c49cbf256c9016a202a",
+            "Name": "B-52轰炸机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "美国",
+              "数据来源": "designation-systems_20251217/m-136"
+            }
+          }
+        ]
+      },
+      {
+        "name": "威廉姆斯F121WR涡扇发动机",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "dfa5f3d85641f330c69880c0af230677",
+            "Name": "威廉姆斯F121WR涡扇发动机",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "推力": "310牛顿",
+              "数据来源": "designation-systems_20251217/m-136"
+            }
+          }
+        ]
+      },
+      {
+        "name": "WDU30B爆炸碎片弹头",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "cb836b9751dbc88b63dde679f2e1ea81",
+            "Name": "WDU30B爆炸碎片弹头",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "18公斤",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-136"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AGM136A",
+        "predicate": "制造",
+        "object": "Northrop公司"
+      },
+      {
+        "subject": "BGM136B",
+        "predicate": "制造",
+        "object": "Northrop公司"
+      },
+      {
+        "subject": "AGM136A",
+        "predicate": "使用",
+        "object": "B-52轰炸机"
+      },
+      {
+        "subject": "AGM136A",
+        "predicate": "使用",
+        "object": "威廉姆斯F121WR涡扇发动机"
+      },
+      {
+        "subject": "AGM136A",
+        "predicate": "使用",
+        "object": "WDU30B爆炸碎片弹头"
+      }
+    ]
+  }
+}

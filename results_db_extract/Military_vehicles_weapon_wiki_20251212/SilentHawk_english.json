@@ -1,0 +1,183 @@
+{
+  "dealStatus": 1,
+  "task_id": "3fa91b94-517f-4396-a35b-8fa9895754ba",
+  "text_id": "SilentHawk_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "SilentHawk",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "70f89afacbf72c5bc9d81b6418f3cff6",
+            "Name": "SilentHawk",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "Logos Technologies",
+            "length": "",
+            "weight": "122.47公斤",
+            "image_url": "",
+            "ExtendInfo": {
+              "最大续航里程": "273.59公里",
+              "最高时速": "128.75公里/小时",
+              "噪音水平(静音电动模式)": "55分贝",
+              "噪音水平(混合动力模式)": "75分贝",
+              "储物能力": "可容纳重达34公斤的装备",
+              "研发资助机构": "美国国防高级研究计划局(DARPA)",
+              "研发阶段": "原型阶段",
+              "研发时间": "2016年10月",
+              "研发项目": "小型企业创新研究(SBIR)项目",
+              "研发阶段资助时间": "2014年2月, 2014年12月",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/SilentHawk_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Logos Technologies",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "3ad4789a387767b01a3d03f09a198381",
+            "Name": "Logos Technologies",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "研发混合动力摩托车",
+            "KeyProducts": "SilentHawk",
+            "MajorCustomers": "美国国防高级研究计划局(DARPA)",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/SilentHawk_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Alta Motors",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "35e6627638b3b498fc64963fb3fe6653",
+            "Name": "Alta Motors",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "生产电动摩托车",
+            "KeyProducts": "RedShift MX电动摩托车",
+            "MajorCustomers": "Logos Technologies",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/SilentHawk_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Nightmare",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "efbf65e5f8f23f07d767849c1a6cbdf9",
+            "Name": "Nightmare",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "LSA Autonomy",
+            "length": "",
+            "weight": "约400磅",
+            "image_url": "",
+            "ExtendInfo": {
+              "研发机构": "美国国防高级研究计划局(DARPA)",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/SilentHawk_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MMX",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "eacc3190ed14eda876f252fd5945ade9",
+            "Name": "MMX",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "Zero Motorcycles",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "研发机构": "美国特种作战部队",
+              "电池充电周期": "每2小时充电一次",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/SilentHawk_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "SilentHawk",
+        "predicate": "制造",
+        "object": "Logos Technologies"
+      },
+      {
+        "subject": "SilentHawk",
+        "predicate": "使用",
+        "object": "RedShift MX电动摩托车"
+      },
+      {
+        "subject": "SilentHawk",
+        "predicate": "使用",
+        "object": "多元燃料发电机"
+      },
+      {
+        "subject": "SilentHawk",
+        "predicate": "研发资助",
+        "object": "DARPA"
+      },
+      {
+        "subject": "Logos Technologies",
+        "predicate": "制造",
+        "object": "SilentHawk"
+      },
+      {
+        "subject": "Alta Motors",
+        "predicate": "制造",
+        "object": "RedShift MX电动摩托车"
+      },
+      {
+        "subject": "DARPA",
+        "predicate": "资助",
+        "object": "SilentHawk"
+      },
+      {
+        "subject": "DARPA",
+        "predicate": "资助",
+        "object": "Nightmare"
+      },
+      {
+        "subject": "DARPA",
+        "predicate": "资助",
+        "object": "MMX"
+      },
+      {
+        "subject": "Nightmare",
+        "predicate": "制造",
+        "object": "LSA Autonomy"
+      },
+      {
+        "subject": "MMX",
+        "predicate": "制造",
+        "object": "Zero Motorcycles"
+      }
+    ]
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "dealStatus": 1,
+  "task_id": "449ef1cc-d5ca-4029-85c0-2bbc59ec6feb",
+  "text_id": "Díaz_Type_C_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "C型战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "c72603ee10a83e3bb701a828a2fa20cb",
+            "Name": "C型战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "战斗机",
+              "国籍": "西班牙",
+              "制造商": "Aerospace manufacturer Getafe",
+              "设计师": "阿马利奥达兹",
+              "生产数量": "1架",
+              "首飞时间": "1919年4月",
+              "动力系统": "1台HispanoSuiza 8Ab型V8水冷活塞发动机,输出功率134千瓦(180马力)",
+              "机组人员": "1人",
+              "数据来源": "aircraft_weapon_wiki_20251212/Díaz_Type_C_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "HispanoSuiza 8Ab型V8水冷活塞发动机",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "5c1d4fb2187f628607b052b97c1c5f05",
+            "Name": "HispanoSuiza 8Ab型V8水冷活塞发动机",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "西班牙",
+            "manufacturer": "HispanoSuiza",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "输出功率": "134千瓦(180马力)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Díaz_Type_C_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Cuatro Vientos机场",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "34dc65f23797980a16dbd69b88dce097",
+            "Name": "Cuatro Vientos机场",
+            "acquire_time": "1919年",
+            "icao": "",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "",
+            "apttype_name": "",
+            "country_code": "",
+            "country_name": "西班牙",
+            "state": "",
+            "city": "",
+            "full_name": "Cuatro Vientos机场",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "",
+            "taf_elevation_m": "",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "西班牙",
+            "friend_foe": "",
+            "airport_use": "",
+            "runways_count": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Díaz_Type_C_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "C型战斗机",
+        "predicate": "位于",
+        "object": "Cuatro Vientos机场"
+      },
+      {
+        "subject": "C型战斗机",
+        "predicate": "使用",
+        "object": "HispanoSuiza 8Ab型V8水冷活塞发动机"
+      }
+    ]
+  }
+}

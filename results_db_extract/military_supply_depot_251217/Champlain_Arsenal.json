@@ -1,0 +1,84 @@
+{
+  "dealStatus": 1,
+  "task_id": "7d8458ec-158d-4d5a-bd8f-ed54538313e9",
+  "text_id": "Champlain_Arsenal",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "尚普兰兵工厂",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "532e1590ea98ad0ecbd526e962774804",
+            "Name": "尚普兰兵工厂",
+            "Location": "美国佛蒙特州(Vermont)的尚普兰兵工厂(Champlain Arsenal),坐落于韦尔热讷斯附近",
+            "Description": "建于19世纪的防御工事,其中两栋建于1825年的建筑至今仍保存完好,它们属于佛蒙特工业学校(Vermont Industrial School)的遗留建筑;该学校如今已成为美国就业军团(Job Corps)的培训基地。这两栋建筑自20世纪70年代以来便一直处于关闭状态",
+            "FacilityType": "防御工事",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Champlain_Arsenal"
+            }
+          }
+        ]
+      },
+      {
+        "name": "佛蒙特工业学校",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "b895754b74552dc48b879efe73d7ac70",
+            "Name": "佛蒙特工业学校",
+            "Location": "美国佛蒙特州(Vermont)",
+            "Description": "尚普兰兵工厂的遗留建筑,如今已成为美国就业军团(Job Corps)的培训基地",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Champlain_Arsenal"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国就业军团",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "430aa9318a64f6a8fc0d14681250006e",
+            "Name": "美国就业军团",
+            "ServiceBranch": "美国就业军团",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Champlain_Arsenal"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "尚普兰兵工厂",
+        "predicate": "位于",
+        "object": "美国佛蒙特州(Vermont)"
+      },
+      {
+        "subject": "尚普兰兵工厂",
+        "predicate": "隶属",
+        "object": "佛蒙特工业学校"
+      },
+      {
+        "subject": "佛蒙特工业学校",
+        "predicate": "位于",
+        "object": "美国佛蒙特州(Vermont)"
+      },
+      {
+        "subject": "佛蒙特工业学校",
+        "predicate": "隶属",
+        "object": "美国就业军团"
+      }
+    ]
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "dealStatus": 1,
+  "task_id": "1651c9b4-dd98-48f7-915f-5cb10f8755d3",
+  "text_id": "Kennedy_Giant_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "肯尼迪巨人",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "c9d88d0a3012fb5969f2ea0d79df2846",
+            "Name": "肯尼迪巨人",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "重型轰炸机",
+              "制造商": "法里航空(Fairey Aviation)",
+              "设计师": "麦肯齐肯尼迪(McKenzie Kennedy)",
+              "主要使用者": "英国皇家飞行队(Royal Flying Corps)",
+              "制造数量": "1架",
+              "长度": "80英尺(24米)",
+              "翼展": "142英尺(43米)",
+              "空重": "19,000磅(8,618千克)",
+              "动力系统": "4台萨尔姆森2M.7(Salmson 2M.7)发动机(每台14缸水冷式输出功率200马力/150千瓦)",
+              "性能评价": "由于发动机性能不佳,该飞机在实际使用中表现极为有限",
+              "数据来源": "aircraft_weapon_wiki_20251212/Kennedy_Giant_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "诺索尔特机场",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "18d460c88551961b247d02f665db3e22",
+            "Name": "诺索尔特机场",
+            "acquire_time": "",
+            "icao": "",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "",
+            "apttype_name": "",
+            "country_code": "",
+            "country_name": "",
+            "state": "",
+            "city": "",
+            "full_name": "",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "",
+            "taf_elevation_m": "",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "英国",
+            "friend_foe": "",
+            "airport_use": "",
+            "runways_count": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "诺索尔特机场",
+              "数据来源": "aircraft_weapon_wiki_20251212/Kennedy_Giant_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国皇家飞行队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "d9bd2259876ea369353c138f83e9020a",
+            "Name": "英国皇家飞行队",
+            "ServiceBranch": "空军",
+            "Country": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Kennedy_Giant_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "法里航空",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "1626aebf1cdedfe8053b6facba0c0795",
+            "Name": "法里航空",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "肯尼迪巨人",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Kennedy_Giant_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "b83a295532c08be8a7ad1f5fa6ee42aa",
+            "Name": "英国",
+            "Code": "GB",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Kennedy_Giant_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "肯尼迪巨人",
+        "predicate": "位于",
+        "object": "诺索尔特机场"
+      },
+      {
+        "subject": "肯尼迪巨人",
+        "predicate": "制造",
+        "object": "法里航空"
+      },
+      {
+        "subject": "肯尼迪巨人",
+        "predicate": "使用",
+        "object": "英国皇家飞行队"
+      },
+      {
+        "subject": "英国皇家飞行队",
+        "predicate": "隶属",
+        "object": "英国"
+      },
+      {
+        "subject": "法里航空",
+        "predicate": "位于",
+        "object": "英国"
+      }
+    ]
+  }
+}

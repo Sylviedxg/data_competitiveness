@@ -1,0 +1,119 @@
+{
+  "dealStatus": 1,
+  "task_id": "80b2b2ce-1da4-4804-bfab-6fd548f48890",
+  "text_id": "marut",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "HF24Marut",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "759f9c3cbb85ba134c93c1f1361e865d",
+            "Name": "HF24Marut",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "年份": "1961年",
+              "机组人员": "1人",
+              "发动机": "2台HAL R.R. Orpheus Mk.703发动机(每台推力2200公斤)",
+              "翼展": "9.00米",
+              "长度": "15.87米",
+              "高度": "3.60米",
+              "翼面积": "28平方米",
+              "空重": "6195公斤",
+              "最大起飞重量": "10908公斤",
+              "最大速度": "1128公里/小时",
+              "升限": "13750米",
+              "航程": "800公里",
+              "武器装备": "4门30毫米机炮4门68毫米机炮(总重量约1814公斤)",
+              "资料来源": "HINDUSTAN FIGHTER HF24 MARUT",
+              "作者": "鲁帕克查托帕德亚(Rupak Chattopadhyay)",
+              "数据来源": "fas_20251202/marut"
+            }
+          }
+        ]
+      },
+      {
+        "name": "苏霍伊Su-7BM",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "4b2124879746615f65d8ae50a34c2b51",
+            "Name": "苏霍伊Su-7BM",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "交付时间": "1968年3月",
+              "数据来源": "fas_20251202/marut"
+            }
+          }
+        ]
+      },
+      {
+        "name": "印度空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "4444036249900f8766f00e63bbc70343",
+            "Name": "印度空军",
+            "ServiceBranch": "空军",
+            "Country": "印度",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/marut"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "印度空军",
+        "predicate": "采购",
+        "object": "苏霍伊Su-7BM"
+      },
+      {
+        "subject": "印度空军",
+        "predicate": "使用",
+        "object": "HF24Marut"
+      },
+      {
+        "subject": "印度空军",
+        "predicate": "淘汰",
+        "object": "HF24Marut"
+      }
+    ]
+  }
+}

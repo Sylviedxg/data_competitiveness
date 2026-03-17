@@ -1,0 +1,156 @@
+{
+  "dealStatus": 1,
+  "task_id": "cc8de26f-7da6-40f0-9165-71327a4fa4ec",
+  "text_id": "m-59",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "RGM59 Taurus导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "5b84c163d231133974198ea358da8744",
+            "Name": "RGM59 Taurus导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "射程": "31公里至93公里",
+              "弹头重量": "450公斤",
+              "制导系统": "惯性导航系统",
+              "精度": "190米(210码)（仅惯性导航）；27米(30码)（结合前端跟踪信标系统）",
+              "助推器结构": "固体燃料助推器",
+              "控制装置": "尾部无动力控制装置",
+              "数据来源": "designation-systems_20251217/m-59"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Terrier发射器",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "3142474eeda5bab580b8fcb34ee95015",
+            "Name": "Terrier发射器",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "RGM59 Taurus导弹可安装在现有的Terrier发射器上",
+              "数据来源": "designation-systems_20251217/m-59"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MGM29型导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "021f5587e3df578c14d1b36ca6a2925e",
+            "Name": "MGM29型导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "原计划于1965年初在美国陆军MGM29型导弹上测试惯性导航系统",
+              "数据来源": "designation-systems_20251217/m-59"
+            }
+          }
+        ]
+      },
+      {
+        "name": "RGM109 Tomahawk巡航导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "50090cac7fc2e50e2de5ed27751e32ea",
+            "Name": "RGM109 Tomahawk巡航导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "常规武装版的RGM109 Tomahawk巡航导弹问世后,美国海军才重新拥有可靠的远程舰载战术地对地攻击导弹",
+              "数据来源": "designation-systems_20251217/m-59"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国应用物理实验室(APL)",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "f6efdd1aa5cbbf535f2bb055c3c8ef90",
+            "Name": "美国应用物理实验室(APL)",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "导弹研发",
+            "KeyProducts": "RGM59 Taurus导弹",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-59"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "RGM59 Taurus导弹",
+        "predicate": "使用",
+        "object": "Terrier发射器"
+      },
+      {
+        "subject": "美国应用物理实验室(APL)",
+        "predicate": "制造",
+        "object": "RGM59 Taurus导弹"
+      },
+      {
+        "subject": "RGM59 Taurus导弹",
+        "predicate": "使用",
+        "object": "惯性导航系统"
+      },
+      {
+        "subject": "RGM59 Taurus导弹",
+        "predicate": "使用",
+        "object": "前端跟踪信标系统"
+      },
+      {
+        "subject": "RGM59 Taurus导弹",
+        "predicate": "替代",
+        "object": "MGM29型导弹"
+      },
+      {
+        "subject": "RGM109 Tomahawk巡航导弹",
+        "predicate": "替代",
+        "object": "RGM59 Taurus导弹"
+      }
+    ]
+  }
+}

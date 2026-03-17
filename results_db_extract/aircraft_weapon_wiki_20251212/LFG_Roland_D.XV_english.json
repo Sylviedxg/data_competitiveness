@@ -1,0 +1,116 @@
+{
+  "dealStatus": 1,
+  "task_id": "cb4fa282-091b-4e7d-b7ea-4aade19bfd05",
+  "text_id": "LFG_Roland_D.XV_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "LFG Roland D.XV",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "c83bd13764c4a8490f4ce36b7c3bc7e8",
+            "Name": "LFG Roland D.XV",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "单座战斗机",
+              "国籍": "德国",
+              "制造商": "LFG Roland",
+              "生产数量": "共4架(每种型号各2架)",
+              "机身结构": "采用了独特的烧结砖式(clinker-type)建造工艺,这种结构使得机身截面呈圆形,由多层薄木条构成,并通过轻质木质框架固定在一起",
+              "机翼特点": "机翼具有恒定的弦长(即机翼宽度与长度的比例),翼尖呈钝形;机翼布局为悬臂式双翼结构(单层翼梁结构),下翼的翼展较短,因此机翼间的支撑杆向外倾斜",
+              "动力装置": "1台Mercedes D.IIIa六缸水冷活塞发动机(120千瓦/160马力)",
+              "螺旋桨": "双叶式",
+              "武器": "2挺7.9毫米LMG 0815机枪",
+              "翼展": "8.64米",
+              "翼面积": "23.80平方米",
+              "空重": "730千克",
+              "总重": "910千克",
+              "机组人员": "1人",
+              "数据来源": "aircraft_weapon_wiki_20251212/LFG_Roland_D.XV_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Mercedes D.IIIa",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "ad08a618e4e6f1717f202f058bdf3f8c",
+            "Name": "Mercedes D.IIIa",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功率": "160马力",
+              "数据来源": "aircraft_weapon_wiki_20251212/LFG_Roland_D.XV_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "BMW IIIa",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "5a79ada37468f48066d0a1132fbb28b8",
+            "Name": "BMW IIIa",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功率": "185马力",
+              "数据来源": "aircraft_weapon_wiki_20251212/LFG_Roland_D.XV_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "LFG Roland D.XV",
+        "predicate": "制造",
+        "object": "LFG Roland"
+      },
+      {
+        "subject": "LFG Roland D.XV",
+        "predicate": "使用",
+        "object": "Mercedes D.IIIa"
+      },
+      {
+        "subject": "LFG Roland D.XV",
+        "predicate": "使用",
+        "object": "BMW IIIa"
+      }
+    ]
+  }
+}

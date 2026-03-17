@@ -1,0 +1,64 @@
+{
+  "dealStatus": 1,
+  "task_id": "6d4633c7-ca21-4ebc-babe-e1a43f6cceeb",
+  "text_id": "wac-021",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "WAC021 155毫米牵引式火炮",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "ebd661fa645e6c6601fb154230518d27",
+            "Name": "WAC021 155毫米牵引式火炮",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "北方工业集团(NORINCO)",
+            "length": "",
+            "weight": "",
+            "image_url": "!(W1321551.jpg), !(155mmhowitzer001.jpg)",
+            "ExtendInfo": {
+              "射速": "每分钟45发",
+              "射程": "39,000米(使用ERFBBB弹药)",
+              "数据来源": "fas_20251202/wac-021"
+            }
+          }
+        ]
+      },
+      {
+        "name": "PLZ45自行火炮系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "48fe09461b4ddf2ff1ab29eb6470ba5e",
+            "Name": "PLZ45自行火炮系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载": "WAC021 155毫米牵引式火炮",
+              "数据来源": "fas_20251202/wac-021"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "WAC021 155毫米牵引式火炮",
+        "predicate": "使用",
+        "object": "PLZ45自行火炮系统"
+      }
+    ]
+  }
+}

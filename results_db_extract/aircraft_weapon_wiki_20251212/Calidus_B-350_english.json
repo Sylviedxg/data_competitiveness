@@ -1,0 +1,102 @@
+{
+  "dealStatus": 1,
+  "task_id": "c7468cb1-cbbb-4dca-a3b5-c1a3c90da3c0",
+  "text_id": "Calidus_B-350_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Calidus B350",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "25a57f04f3685490c61df11ab5ddac2f",
+            "Name": "Calidus B350",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "攻击机",
+              "国籍": "阿拉伯联合酋长国",
+              "制造商": "Calidus",
+              "研发状态": "正在研发",
+              "动力系统": "1台Pratt Whitney Canada PW100涡轮螺旋桨发动机(输出功率1,900千瓦)",
+              "武器配置": "可通过机翼下的挂载点携带12枚武器",
+              "机组人员": "2人",
+              "翼展": "至少15米",
+              "最大起飞重量": "9,000公斤",
+              "数据来源": "aircraft_weapon_wiki_20251212/Calidus_B-350_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Pratt Whitney Canada PW100",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "1ccbdacff9427e078c2e74fc449f4952",
+            "Name": "Pratt Whitney Canada PW100",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Pratt Whitney Canada",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Calidus_B-350_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Charvt AXL",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "3481646ce87ed0e007fb343de713458f",
+            "Name": "Charvt AXL",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "制造可收放三轮起落架",
+            "KeyProducts": "",
+            "MajorCustomers": "Calidus B350",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Calidus_B-350_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Calidus B350",
+        "predicate": "制造",
+        "object": "Charvt AXL"
+      },
+      {
+        "subject": "Calidus B350",
+        "predicate": "使用",
+        "object": "Pratt Whitney Canada PW100"
+      }
+    ]
+  }
+}

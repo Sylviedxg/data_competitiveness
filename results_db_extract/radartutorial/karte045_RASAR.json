@@ -1,0 +1,94 @@
+{
+  "dealStatus": 1,
+  "task_id": "595fc3c4-b51c-4d05-a582-c6056592c612",
+  "text_id": "karte045_RASAR",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "RASAR",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "a3fac0a906e3e933a9d96b21267d2c5b",
+            "Name": "RASAR",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "SRC公司",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "11101390 MHz(L波段)",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "25 W",
+            "AveragePower": "5 W",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "logosSRCLogo2.png",
+            "ExtendInfo": {
+              "范围分辨率": "0.5 米",
+              "波束宽度": "80",
+              "工作电压": "28伏直流电",
+              "总功率": "不超过150瓦",
+              "系统重量": "小于25磅",
+              "舱体长度": "45英寸",
+              "舱体直径": "8英寸",
+              "发射信号类型": "线性频率调制脉冲",
+              "脉冲持续时间": "约200微秒",
+              "四极化技术": "HHVVHVVH",
+              "制造商所在地": "纽约州锡拉丘兹市",
+              "资料来源": "制造商宣传手册,制造商官方网站",
+              "发布者": "Christian Wolff",
+              "视频平台": "YouTube",
+              "文本许可": "GNU自由文档许可证(GNU Free Documentation License),Creative Commons Attribution-Share Alike 3.0 Unported许可证",
+              "数据来源": "radartutorial/karte045_RASAR"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SRC公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "533e920ecbff04455c3efed6cb4f7d9f",
+            "Name": "SRC公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "纽约州锡拉丘兹市",
+              "数据来源": "radartutorial/karte045_RASAR"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "RASAR",
+        "predicate": "制造",
+        "object": "SRC公司"
+      },
+      {
+        "subject": "RASAR",
+        "predicate": "使用",
+        "object": "无人机(UAS)"
+      }
+    ]
+  }
+}

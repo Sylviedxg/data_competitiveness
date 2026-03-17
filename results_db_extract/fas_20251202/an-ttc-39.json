@@ -1,0 +1,180 @@
+{
+  "dealStatus": 1,
+  "task_id": "b8ee9322-1a95-4659-9fda-f9633a034e74",
+  "text_id": "an-ttc-39",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANTTC39 TRITAC自动电话交换机",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "8dcebcf09183c497bac76730e62c57b3",
+            "Name": "ANTTC39 TRITAC自动电话交换机",
+            "Model": "ANTTC39 TRITAC",
+            "Alias": "",
+            "Category": "自动电话交换机",
+            "Role": "",
+            "Manufacturer": "美国各军种联合开发",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属军种": "陆军、空军",
+              "传输速率范围": "128 Kbps至460 Kbps",
+              "支持功能": "加密通信(COMSEC), 数字信号加密传输, 信道重分配多路复用, 压缩拨号呼叫转接, 远程呼叫服务单元(RCSP), CV4201线路终端单元(LTU)",
+              "线路接入能力": "最高712条线路(模拟/数字混合)",
+              "设计特点": "全数字化设计",
+              "兼容性": "兼容现役移动用户设备",
+              "升级计划": "美国空军计划于1996年底升级设备，使其具备洪水搜索功能，支持加密通信密钥生成与存储",
+              "数据来源": "fas_20251202/an-ttc-39"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ANTTC39A(V)4",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "cc60dd3a9208e6d7ed717a089507fdb0",
+            "Name": "ANTTC39A(V)4",
+            "Model": "ANTTC39A(V)4",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属军种": "美国空军",
+              "传输速率": "32 Kbps或16 Kbps",
+              "路由机制": "确定性路由机制",
+              "支持功能": "远程呼叫服务单元(RCSP), CV4201线路终端单元(LTU), 压缩拨号呼叫转接",
+              "区号": "需使用不同区号与39D区分",
+              "数据来源": "fas_20251202/an-ttc-39"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ANTTC39D",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "0bd6f1dbf6dd1cea8c1269a5a622f451",
+            "Name": "ANTTC39D",
+            "Model": "ANTTC39D",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属军种": "美国陆军",
+              "传输速率范围": "128 Kbps至460 Kbps",
+              "路由机制": "洪水搜索机制",
+              "线路接入能力": "支持712条线路(模拟/数字混合)",
+              "设计特点": "全数字化设计",
+              "兼容性": "完全兼容现役移动用户设备",
+              "支持功能": "加密通信(COMSEC), 数字信号加密传输, 信道重分配多路复用",
+              "数据来源": "fas_20251202/an-ttc-39"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "d0d00e2baa6437a3cfdd902beaad0c6c",
+            "Name": "美国空军",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/an-ttc-39"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "07df9e0345c094b2d5e2f975403d1b02",
+            "Name": "美国陆军",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/an-ttc-39"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANTTC39 TRITAC自动电话交换机",
+        "predicate": "使用",
+        "object": "美国空军"
+      },
+      {
+        "subject": "ANTTC39 TRITAC自动电话交换机",
+        "predicate": "使用",
+        "object": "美国陆军"
+      },
+      {
+        "subject": "ANTTC39A(V)4",
+        "predicate": "隶属",
+        "object": "美国空军"
+      },
+      {
+        "subject": "ANTTC39D",
+        "predicate": "隶属",
+        "object": "美国陆军"
+      },
+      {
+        "subject": "美国空军",
+        "predicate": "升级",
+        "object": "ANTTC39A(V)4"
+      },
+      {
+        "subject": "ANTTC39 TRITAC自动电话交换机",
+        "predicate": "支援",
+        "object": "加密通信(COMSEC)"
+      }
+    ]
+  },
+  "error_msg": ""
+}

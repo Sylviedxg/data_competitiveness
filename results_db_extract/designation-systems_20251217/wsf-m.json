@@ -1,0 +1,137 @@
+{
+  "dealStatus": 1,
+  "task_id": "08c75630-9870-4b9c-800e-cce96761a72f",
+  "text_id": "wsf-m",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "WSFM1",
+        "type": "卫星",
+        "attributes": [
+          {
+            "ID": "159a52de4dd84c1d9c7c84790f80511c",
+            "Name": "WSFM1",
+            "acquire_time": "",
+            "satellite_no": "",
+            "intl_code": "WSFM1",
+            "e_name": "",
+            "satellite_altname": "",
+            "type_code": "",
+            "type_name": "",
+            "usage_code": "",
+            "usage_name": "",
+            "constellation": "",
+            "country_code": "",
+            "country_name": "",
+            "object_type_code": "",
+            "object_type_name": "",
+            "object_status_code": "",
+            "object_status_name": "",
+            "classification": "",
+            "owner_code": "",
+            "owner_name": "",
+            "dry_mass": "",
+            "total_mass": "",
+            "length": "",
+            "diamet": "",
+            "span": "",
+            "shape": "",
+            "rcs_size": "",
+            "launch_date": "",
+            "lauch_site_code": "",
+            "lauch_site_name": "",
+            "decay_date": "",
+            "period": "",
+            "inclination": "",
+            "apogee": "",
+            "perigee": "",
+            "sat_desc": "",
+            "vehicle": "",
+            "application": "",
+            "operator": "",
+            "contractors": "",
+            "equipment": "",
+            "configuration": "",
+            "propulsion": "",
+            "sat_power": "",
+            "lifetime": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号名称": "ML1A",
+              "发射日期": "2024年4月11日",
+              "制造商": "Ball Aerospace",
+              "补充信息": "第二颗WSFM卫星(WSFM2)已于2023年订购,计划于2028年发射。",
+              "主要载荷": "一种被动式微波成像辐射计以及一种用于探测高能带电粒子的传感器(ECP传感器)",
+              "运行轨道": "太阳同步轨道",
+              "命名来源": "美国太空军正式将这套卫星系统命名为ML1A",
+              "最后更新时间": "2025年6月17日",
+              "数据来源": "designation-systems_20251217/wsf-m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Ball Aerospace",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "578340151d02e823631b920e3da13217",
+            "Name": "Ball Aerospace",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "卫星建造",
+            "KeyProducts": "WSFM卫星",
+            "MajorCustomers": "美国空军、美国太空军",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Ball Aerospace",
+              "数据来源": "designation-systems_20251217/wsf-m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "BAE Systems",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "0911fc96221240d460d791883cfe8f8e",
+            "Name": "BAE Systems",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "收购卫星制造公司",
+            "KeyProducts": "ML1A卫星系统",
+            "MajorCustomers": "美国空军、美国太空军",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "BAE Systems",
+              "数据来源": "designation-systems_20251217/wsf-m"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Ball Aerospace",
+        "predicate": "制造",
+        "object": "WSFM1"
+      },
+      {
+        "subject": "Ball Aerospace",
+        "predicate": "被收购",
+        "object": "BAE Systems"
+      },
+      {
+        "subject": "BAE Systems",
+        "predicate": "驻扎",
+        "object": "ML1A"
+      }
+    ]
+  }
+}

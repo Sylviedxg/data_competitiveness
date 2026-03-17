@@ -1,0 +1,155 @@
+{
+  "dealStatus": 1,
+  "task_id": "452466bb-5b49-4c53-9d15-5e6a02431bbb",
+  "text_id": "Jonstrup_Camp",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Jonstrup军营",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "79477e110d2648df054a981ac1095ff3",
+            "Name": "Jonstrup军营",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "为步兵部队建立训练基地",
+            "army_type": "丹麦国防部",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "!( Municipality)",
+              "建造年份": "1950年",
+              "面积": "30公顷",
+              "描述": "该军营内设有丹麦皇家空军军官学校(Royal Danish Air Force Officers School)、丹麦皇家空军图书馆以及丹麦国防部的征兵机构。建筑施工于1953年开始,其设计风格与附近法鲁姆(Farum)和斯尔斯马克(SjC3A6lsmark)地区的军营相似。1955年,该地区被移交给刚刚成立的丹麦皇家空军(成立于1950年10月1日,由Hrens Flyvetropper和Svrnets Flyvevsen合并而成)。在1953至1960年间,这里曾设有丹麦皇家空军的警察培训学校(Flyvevbnets Konstabelskole);2000年后,该校迁至Vrlse空军基地。自1995年起,丹麦皇家空军军官学校及图书馆一直设在Jonstrup军营内;丹麦国防部的征兵机构则于2003年迁入该军营",
+              "数据来源": "military_supply_depot_251217/Jonstrup_Camp"
+            }
+          }
+        ]
+      },
+      {
+        "name": "丹麦皇家空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "1e2496b3ce9aac1730b188f388b62369",
+            "Name": "丹麦皇家空军",
+            "ServiceBranch": "空军",
+            "Country": "丹麦",
+            "image_url": "",
+            "ExtendInfo": {
+              "成立时间": "1950年10月1日",
+              "隶属": "丹麦国防部",
+              "数据来源": "military_supply_depot_251217/Jonstrup_Camp"
+            }
+          }
+        ]
+      },
+      {
+        "name": "丹麦皇家空军军官学校",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "686446bc85a5631153499192fdbc2419",
+            "Name": "丹麦皇家空军军官学校",
+            "Location": "Jonstrup军营",
+            "Description": "自1995年起设在Jonstrup军营内",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Jonstrup_Camp"
+            }
+          }
+        ]
+      },
+      {
+        "name": "丹麦皇家空军图书馆",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "781eaa1a3e73e6b53127dd4f07af7551",
+            "Name": "丹麦皇家空军图书馆",
+            "Location": "Jonstrup军营",
+            "Description": "自1995年起设在Jonstrup军营内",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Jonstrup_Camp"
+            }
+          }
+        ]
+      },
+      {
+        "name": "丹麦皇家空军警察培训学校",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "be6988ffa996656093fa8c2e1aa7f322",
+            "Name": "丹麦皇家空军警察培训学校",
+            "Location": "",
+            "Description": "在1953至1960年间设于Jonstrup军营，2000年后迁至Vrlse空军基地",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Jonstrup_Camp"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Jonstrup军营",
+        "predicate": "位于",
+        "object": "!( Municipality)"
+      },
+      {
+        "subject": "Jonstrup军营",
+        "predicate": "驻扎",
+        "object": "丹麦皇家空军军官学校"
+      },
+      {
+        "subject": "Jonstrup军营",
+        "predicate": "驻扎",
+        "object": "丹麦皇家空军图书馆"
+      },
+      {
+        "subject": "Jonstrup军营",
+        "predicate": "驻扎",
+        "object": "丹麦国防部的征兵机构"
+      },
+      {
+        "subject": "丹麦皇家空军",
+        "predicate": "隶属",
+        "object": "丹麦国防部"
+      },
+      {
+        "subject": "丹麦皇家空军警察培训学校",
+        "predicate": "位于",
+        "object": "Jonstrup军营"
+      },
+      {
+        "subject": "丹麦皇家空军警察培训学校",
+        "predicate": "迁至",
+        "object": "Vrlse空军基地"
+      }
+    ]
+  }
+}

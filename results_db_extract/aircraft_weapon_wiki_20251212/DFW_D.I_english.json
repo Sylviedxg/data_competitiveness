@@ -1,0 +1,104 @@
+{
+  "dealStatus": 1,
+  "task_id": "79e4e980-e994-41e9-97c8-c69dca684ab2",
+  "text_id": "DFW_D.I_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "DFW D.I",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "2bdbe543555d4cc4b8cf234bcad34415",
+            "Name": "DFW D.I",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "战斗机",
+              "制造商": "德国飞机制造厂(Deutsche Flugzeugwerke)",
+              "主要使用者": "德国空军(Luftstreitkrfte)",
+              "生产数量": "3架",
+              "首飞时间": "1917年",
+              "机组人员": "1人",
+              "长度": "4.5 米",
+              "翼展": "6.2 米",
+              "高度": "2.4 米",
+              "翼面积": "15 平方米",
+              "空重": "420 千克",
+              "总重": "650 千克",
+              "动力装置": "1台 Mercedes D.I 发动机 (6 缸水冷活塞发动机,功率 75 千瓦/100 马力)",
+              "螺旋桨": "2 叶片",
+              "最大速度": "160 公里/小时(100 英里/小时,87 海里/小时)",
+              "续航时间": "1 小时",
+              "数据来源": "aircraft_weapon_wiki_20251212/DFW_D.I_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "241bdc31953adad23ba51704d9001bcc",
+            "Name": "德国空军",
+            "ServiceBranch": "空军",
+            "Country": "德国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/DFW_D.I_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国飞机制造厂",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "4dadf987b21a0e1167a8ca8364ec8c17",
+            "Name": "德国飞机制造厂",
+            "Country": "德国",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "DFW D.I",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/DFW_D.I_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "DFW D.I",
+        "predicate": "制造",
+        "object": "德国飞机制造厂"
+      },
+      {
+        "subject": "DFW D.I",
+        "predicate": "隶属",
+        "object": "德国空军"
+      }
+    ]
+  }
+}

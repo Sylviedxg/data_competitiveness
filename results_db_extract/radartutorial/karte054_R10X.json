@@ -1,0 +1,160 @@
+{
+  "dealStatus": 1,
+  "task_id": "dc3eebdd-799b-43dd-ac3b-f4e9c2978a2b",
+  "text_id": "karte054_R10X",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "R10",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "6fe9d6091db3a8085f27bc50ded082a8",
+            "Name": "R10",
+            "Model": "R10R11R10XR11X",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "X波段(IEEE命名)或I波段(NATO命名)",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "18英寸",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "1.5千瓦",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "s.svg",
+            "ExtendInfo": {
+              "工作频率": "944530 MHz(X波段)",
+              "脉冲重复频率(PRF)": "920 Hz",
+              "脉冲宽度": "0.12秒或0.5秒",
+              "探测范围": "24海里(30公里) 32海里(45公里)",
+              "距离分辨率": "30米",
+              "天线旋转速度": "24转/分钟(24 r.p.m.)",
+              "应用领域": "属于X波段(IEEE命名)或I波段(NATO命名)的地面搜索与导航雷达,适用于小型船只和游艇",
+              "数据来源": "radartutorial/karte054_R10X"
+            }
+          }
+        ]
+      },
+      {
+        "name": "R11X",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "dcf4195d07b08ba7a1936d435edb6679",
+            "Name": "R11X",
+            "Model": "R10R11R10XR11X",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "X波段(IEEE命名)或I波段(NATO命名)",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "1.5千瓦",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "picimg11605402s.jpg",
+            "ExtendInfo": {
+              "工作频率": "944530 MHz(X波段)",
+              "脉冲重复频率(PRF)": "920 Hz",
+              "脉冲宽度": "0.12秒或0.5秒",
+              "探测范围": "24海里(30公里) 32海里(45公里)",
+              "距离分辨率": "30米",
+              "天线旋转速度": "24转/分钟(24 r.p.m.)",
+              "应用领域": "属于X波段(IEEE命名)或I波段(NATO命名)的地面搜索与导航雷达,适用于小型船只和游艇",
+              "波导长度": "2.5英尺",
+              "磁控管类型": "RMC1",
+              "数据来源": "radartutorial/karte054_R10X"
+            }
+          }
+        ]
+      },
+      {
+        "name": "雷神公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "5fd62f791655cd9037dfa9dc37129175",
+            "Name": "雷神公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "logosRaytheon.logo.png",
+            "ExtendInfo": {
+              "英文名称": "Raytheon",
+              "数据来源": "radartutorial/karte054_R10X"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "9b25676d77f1f435798a7ee4b865a01e",
+            "Name": "Christian Wolff",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "出版商": "Christian Wolff",
+              "数据来源": "radartutorial/karte054_R10X"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "R11X",
+        "predicate": "制造",
+        "object": "雷神公司"
+      },
+      {
+        "subject": "R10",
+        "predicate": "制造",
+        "object": "雷神公司"
+      },
+      {
+        "subject": "R10",
+        "predicate": "出版商",
+        "object": "Christian Wolff"
+      },
+      {
+        "subject": "R11X",
+        "predicate": "出版商",
+        "object": "Christian Wolff"
+      }
+    ]
+  }
+}

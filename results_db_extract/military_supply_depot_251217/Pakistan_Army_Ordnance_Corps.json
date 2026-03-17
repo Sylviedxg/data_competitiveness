@@ -1,0 +1,96 @@
+{
+  "dealStatus": 1,
+  "task_id": "cd201d72-e998-4b42-984e-f069ee3bd6cf",
+  "text_id": "Pakistan_Army_Ordnance_Corps",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "巴基斯坦陆军军械部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "d84dcc9e02db223050982eb8b92ca34d",
+            "Name": "巴基斯坦陆军军械部队",
+            "ServiceBranch": "陆军",
+            "Country": "巴基斯坦",
+            "image_url": "",
+            "ExtendInfo": {
+              "成立年份": "1947年8月14日",
+              "主要任务": "为各作战单位提供武器弹药及爆炸物;负责相关物资的采购与运输",
+              "总部所在地": "巴基斯坦信德省的Malir军营",
+              "现任指挥官": "少将Shahab Shahid",
+              "数据来源": "military_supply_depot_251217/Pakistan_Army_Ordnance_Corps"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Shahab Shahid",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "6f2514a10dc6700d4ba5d4d842e18f69",
+            "Name": "Shahab Shahid",
+            "FullName": "Shahab Shahid",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "后勤参谋长(Chief of Logistics Staff)",
+            "Organization": "巴基斯坦陆军军械部队",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Pakistan_Army_Ordnance_Corps"
+            }
+          }
+        ]
+      },
+      {
+        "name": "中央军械仓库",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "0200bcf8062041c791ae39ee16dd2d53",
+            "Name": "中央军械仓库",
+            "Location": "巴基斯坦信德省的Malir军营",
+            "Description": "军械部队下属单位之一",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Pakistan_Army_Ordnance_Corps"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "巴基斯坦陆军军械部队",
+        "predicate": "隶属",
+        "object": "巴基斯坦陆军"
+      },
+      {
+        "subject": "巴基斯坦陆军军械部队",
+        "predicate": "位于",
+        "object": "巴基斯坦信德省的Malir军营"
+      },
+      {
+        "subject": "巴基斯坦陆军军械部队",
+        "predicate": "驻扎",
+        "object": "中央军械仓库"
+      },
+      {
+        "subject": "Shahab Shahid",
+        "predicate": "隶属",
+        "object": "巴基斯坦陆军军械部队"
+      }
+    ]
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "dealStatus": 1,
+  "task_id": "dc7bb87c-7c81-41ee-8142-6d3229c1f2d5",
+  "text_id": "karte002_Mammut",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Mammut Radar",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "fc8d0c0cc5fc0fc86777881a21b88373",
+            "Name": "Mammut Radar",
+            "Model": "FunkMeGert 65FuMG 4142",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "相对于主轴55的范围内进行旋转",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "200 kW",
+            "AveragePower": "8 kW",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "picimg1100201s.jpg",
+            "ExtendInfo": {
+              "频率": "120135 MHz",
+              "脉冲宽度": "23.5 s",
+              "探测范围": "200 公里",
+              "距离分辨率": "300 米",
+              "波束宽度": "0.5",
+              "设备重量": "约25吨",
+              "兼容性": "可与Malaja雷达系统配合使用",
+              "天线尺寸": "1030米",
+              "天线结构": "四层结构，每层包含16个偶极子天线单元（共64个偶极子）",
+              "波长": "2.2022.50米",
+              "距离测量精度": "300米",
+              "方位测量精度": "0.5",
+              "历史意义": "首款采用相控阵天线的三维雷达系统（1944年问世）",
+              "数据来源": "radartutorial/karte002_Mammut"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Malaja雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "f0b37dd67bd60371552e6590806d3ab0",
+            "Name": "Malaja雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "兼容性": "与Mammut雷达系统配合使用",
+              "功能": "辅助接收系统，利用天线的上下两层结构形成非常窄的垂直波束图",
+              "数据来源": "radartutorial/karte002_Mammut"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Mammut Radar",
+        "predicate": "兼容",
+        "object": "Malaja雷达"
+      }
+    ]
+  }
+}

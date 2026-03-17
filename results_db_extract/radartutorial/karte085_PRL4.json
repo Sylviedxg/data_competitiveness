@@ -1,0 +1,172 @@
+{
+  "dealStatus": 1,
+  "task_id": "fa87e211-3cef-4fb8-bd1c-402c9d8ada07",
+  "text_id": "karte085_PRL4",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "PRL4",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "fa98430e11ea744ed6bf66cfe8aaf580",
+            "Name": "PRL4",
+            "Model": "",
+            "Alias": "",
+            "Category": "移动式精密进近雷达",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "X波段(IEEE命名方式)或I波段(北约命名方式)",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "40千瓦",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "MAZ200型卡车",
+            "Time": "",
+            "Status": "",
+            "image_url": "picimg11708501s.jpg",
+            "ExtendInfo": {
+              "探测距离": "15公里",
+              "精度": "1.5米;0.7米",
+              "安装位置": "跑道起点左侧(朝向降落方向),距离跑道中心线150至200米处,且距离跑道起点约1,750米",
+              "所属系统": "RSP4进近系统",
+              "建造时间": "20世纪50年代初",
+              "数据来源": "radartutorial/karte085_PRL4"
+            }
+          }
+        ]
+      },
+      {
+        "name": "RSP4进近系统",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "01e6f80e85dbeaba947c8f40e868c6f1",
+            "Name": "RSP4进近系统",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "组成部分": "PRL4雷达系统",
+              "建造时间": "20世纪50年代初",
+              "数据来源": "radartutorial/karte085_PRL4"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MAZ200型卡车",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "4c39398a4b020582954ee50990f0973d",
+            "Name": "MAZ200型卡车",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载设备": "PRL4雷达系统",
+              "数据来源": "radartutorial/karte085_PRL4"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "273b66f5d6880cbfc200369db676350d",
+            "Name": "Christian Wolff",
+            "FullName": "",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "作者": "Christian Wolff",
+              "数据来源": "radartutorial/karte085_PRL4"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "PRL4",
+        "predicate": "隶属",
+        "object": "RSP4进近系统"
+      },
+      {
+        "subject": "PRL4",
+        "predicate": "使用",
+        "object": "MAZ200型卡车"
+      },
+      {
+        "subject": "RSP4进近系统",
+        "predicate": "包含",
+        "object": "PRL4"
+      }
+    ]
+  }
+}

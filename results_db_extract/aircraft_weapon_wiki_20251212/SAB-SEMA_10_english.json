@@ -1,0 +1,151 @@
+{
+  "dealStatus": 1,
+  "task_id": "a7214626-32c2-4a76-b569-4b19a6bcc6dc",
+  "text_id": "SAB-SEMA_10_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "SABSEMA 10",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "d395686b23e9673149fcaebb4afa5169",
+            "Name": "SABSEMA 10",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "中级教练机",
+              "国籍": "法国",
+              "制造商": "Socit Arienne Bordelaise(隶属于Aerospace manufacturer)",
+              "设计单位": "Societ dEtudes de Matriel dAviation (SEMA)",
+              "制造数量": "1架",
+              "动力系统": "Lorraine 7M Mizar九缸径向发动机",
+              "长度": "6.9米",
+              "翼展": "8.75米",
+              "高度": "2.82米",
+              "空重": "1,126千克",
+              "总重": "1,589千克",
+              "最大速度": "260公里/小时",
+              "航程": "575公里",
+              "升限": "6,000米",
+              "爬升时间": "5分钟(升至1,000米)",
+              "武器": "后驾驶舱配备双挺机枪",
+              "crew": "2人",
+              "数据来源": "aircraft_weapon_wiki_20251212/SAB-SEMA_10_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SABSEMA 12",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "da625a658abe86b4bbd464f67794139f",
+            "Name": "SABSEMA 12",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "中级教练机",
+              "国籍": "法国",
+              "动力系统": "Lorraine 9Na Algol九缸径向发动机(221千瓦)",
+              "长度": "6.9米",
+              "翼展": "8.75米",
+              "高度": "2.82米",
+              "空重": "1,126千克",
+              "总重": "1,589千克",
+              "最大速度": "260公里/小时",
+              "航程": "575公里",
+              "升限": "6,000米",
+              "爬升时间": "5分钟(升至1,000米)",
+              "武器": "后驾驶舱配备双挺机枪",
+              "crew": "2人",
+              "数据来源": "aircraft_weapon_wiki_20251212/SAB-SEMA_10_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "西班牙共和军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "b6575e215bf73d4f7ec6caa51be0d346",
+            "Name": "西班牙共和军",
+            "ServiceBranch": "空军",
+            "Country": "西班牙",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/SAB-SEMA_10_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Los Alczares飞行学校",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "d53e657f750255038bd9d601fe9b773d",
+            "Name": "Los Alczares飞行学校",
+            "Location": "穆尔西亚地区",
+            "Description": "用于飞行员训练任务",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/SAB-SEMA_10_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "SABSEMA 12",
+        "predicate": "驻扎",
+        "object": "Los Alczares飞行学校"
+      },
+      {
+        "subject": "西班牙共和军",
+        "predicate": "使用",
+        "object": "SABSEMA 12"
+      },
+      {
+        "subject": "SABSEMA 10",
+        "predicate": "改装",
+        "object": "SABSEMA 12"
+      }
+    ]
+  }
+}

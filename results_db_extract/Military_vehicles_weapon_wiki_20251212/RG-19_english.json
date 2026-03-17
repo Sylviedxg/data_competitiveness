@@ -1,0 +1,96 @@
+{
+  "dealStatus": 1,
+  "task_id": "c9e5c953-7660-4a99-b35f-d69a27aac579",
+  "text_id": "RG-19_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "RG19",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "b58cf6dec14be52b6d3ee3c62fdf6c17",
+            "Name": "RG19",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "南非TFM公司",
+            "length": "4.9米",
+            "weight": "6.48吨",
+            "image_url": "",
+            "ExtendInfo": {
+              "宽度": "2.2米",
+              "高度": "2.4米",
+              "乘员人数": "28人",
+              "发动机": "梅赛德斯-奔驰(Mercedes-Benz)OM 352柴油发动机,功率为123马力(90千瓦)",
+              "悬挂系统": "四轮独立悬挂系统",
+              "续航里程": "500公里",
+              "最高时速": "96公里/小时",
+              "产地": "南非",
+              "设计初衷": "满足军事运输需求",
+              "研制过程": "TFM公司的自主研发项目",
+              "基于底盘": "Unimog 416底盘",
+              "推出时间": "1982年",
+              "被收购公司": "Reunert Defence OMC公司",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/RG-19_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "TFM公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "f0c231ef4b07320db3966292add2f3aa",
+            "Name": "TFM公司",
+            "Country": "南非",
+            "FoundedYear": "",
+            "BusinessScope": "制造装甲人员运输车",
+            "KeyProducts": "RG19 Caddie",
+            "MajorCustomers": "军事运输需求相关单位",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/RG-19_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Reunert Defence OMC公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "95b04c7c81cf73893de1fbb3cd19ac23",
+            "Name": "Reunert Defence OMC公司",
+            "Country": "南非",
+            "FoundedYear": "",
+            "BusinessScope": "收购并生产装甲车辆",
+            "KeyProducts": "RG19 Caddie",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/RG-19_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "RG19",
+        "predicate": "制造",
+        "object": "南非TFM公司"
+      },
+      {
+        "subject": "南非TFM公司",
+        "predicate": "被收购",
+        "object": "Reunert Defence OMC公司"
+      }
+    ]
+  }
+}

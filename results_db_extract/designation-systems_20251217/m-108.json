@@ -1,0 +1,166 @@
+{
+  "dealStatus": 1,
+  "task_id": "758c48f4-48bf-487b-b692-dcce7282392f",
+  "text_id": "m-108",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "XBQM108A",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "f6630199e41aa6fe86753a068cda3f9e",
+            "Name": "XBQM108A",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "长度": "3.58米(11英尺91英寸)",
+              "翼展": "2.21米(7英尺3英寸)",
+              "直径": "36厘米(14英寸)",
+              "重量": "254千克(560磅)",
+              "最大速度": "740公里/小时(400节)",
+              "续航时间": "30分钟",
+              "推进系统": "Teledyne CAE YJ402CA400涡轮喷气发动机(推力:2.93千牛顿/660磅力)",
+              "结构特点": "采用了MQM74A靶机的外壳与垂直尾翼,并配备了新型的三角翼结构及小型前翼。其Teledyne CAE J402涡轮喷气发动机的排气系统经过了改装,配备了推力矢量控制系统(thrust vectoring system)。虽然该飞行器设计为通过尾部垂直着陆,但仍保留了MQM74A的降落伞回收系统以应对紧急情况;其无线电指令引导系统也与MQM74A完全相同。为了实现悬停控制,XBQM108A配备了AGM84A鱼叉导弹(AGM84A Harpoon)的制导单元和雷达高度计,这些设备用于调节推力矢量控制装置及发动机推力。",
+              "数据来源": "designation-systems_20251217/m-108"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AGM84A鱼叉导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "f39c1c84910f11c0aa852523a90b3073",
+            "Name": "AGM84A鱼叉导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制导单元": "用于调节推力矢量控制装置及发动机推力",
+              "数据来源": "designation-systems_20251217/m-108"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MQM74A",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "f9f6713e42397ac0680cb1b48f682cf4",
+            "Name": "MQM74A",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "降落伞回收系统": "用于应对紧急情况",
+              "无线电指令引导系统": "与XBQM108A完全相同",
+              "数据来源": "designation-systems_20251217/m-108"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军武器中心",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "85915cead8818c11b41c3feb5b46f1e9",
+            "Name": "美国海军武器中心",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "国家": "美国",
+              "数据来源": "designation-systems_20251217/m-108"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Teledyne CAE J402涡轮喷气发动机",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "30169debeac853b515c45548977a9381",
+            "Name": "Teledyne CAE J402涡轮喷气发动机",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "推力矢量控制系统": "配备",
+              "数据来源": "designation-systems_20251217/m-108"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "XBQM108A",
+        "predicate": "使用",
+        "object": "AGM84A鱼叉导弹"
+      },
+      {
+        "subject": "XBQM108A",
+        "predicate": "使用",
+        "object": "MQM74A"
+      },
+      {
+        "subject": "XBQM108A",
+        "predicate": "使用",
+        "object": "Teledyne CAE J402涡轮喷气发动机"
+      },
+      {
+        "subject": "美国海军武器中心",
+        "predicate": "制造",
+        "object": "XBQM108A"
+      }
+    ]
+  }
+}

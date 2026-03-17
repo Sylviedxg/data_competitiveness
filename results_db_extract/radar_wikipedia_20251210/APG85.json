@@ -1,0 +1,153 @@
+{
+  "dealStatus": 1,
+  "task_id": "7310a564-b795-47d6-8a3e-d0b19238b316",
+  "text_id": "APG85",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANAPG85",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "6f260e637a9054fdf6efeb392bca4d35",
+            "Name": "ANAPG85",
+            "Model": "ANAPG85",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "诺斯罗普格鲁曼公司",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "长距离探测与跟踪(空对空模式)",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "洛克希德马丁F35闪电II战斗机",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "高分辨率的地表目标成像能力(空对地模式)",
+              "成像功能": "合成孔径雷达(SAR)",
+              "兼容性": "与其他飞机系统兼容(包括电子战系统、武器及通信系统)",
+              "设计标准": "联合电子类型命名系统(JETDS)",
+              "产品代号": "第85代火控雷达产品",
+              "应用单位": "美国陆军/海军航空电子设备",
+              "所属国家": "美国",
+              "数据来源": "radar_wikipedia_20251210/APG85"
+            }
+          }
+        ]
+      },
+      {
+        "name": "洛克希德马丁F35闪电II战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "928c94be1cb8d38ca462f8bf02315e4b",
+            "Name": "洛克希德马丁F35闪电II战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "F35闪电II",
+              "制造商": "洛克希德马丁",
+              "装备时间": "预计2025年投入量产",
+              "搭载设备": "ANAPG85雷达系统",
+              "数据来源": "radar_wikipedia_20251210/APG85"
+            }
+          }
+        ]
+      },
+      {
+        "name": "诺斯罗普格鲁曼公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "5bbe1b0b53fcf8583ff80389dbec00e9",
+            "Name": "诺斯罗普格鲁曼公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "设计和制造雷达系统",
+            "KeyProducts": "ANAPG85雷达系统",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "诺斯罗普格鲁曼公司",
+              "英文名称": "Northrop Grumman",
+              "数据来源": "radar_wikipedia_20251210/APG85"
+            }
+          }
+        ]
+      },
+      {
+        "name": "联合电子类型命名系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "66310b6b73814a383e6a13963ed87d3b",
+            "Name": "联合电子类型命名系统",
+            "c_name": "联合电子类型命名系统",
+            "e_name": "Joint Electronics Type Designation System (JETDS)",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "用途": "为美国国防部电子系统命名",
+              "数据来源": "radar_wikipedia_20251210/APG85"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANAPG85",
+        "predicate": "使用",
+        "object": "洛克希德马丁F35闪电II战斗机"
+      },
+      {
+        "subject": "ANAPG85",
+        "predicate": "制造",
+        "object": "诺斯罗普格鲁曼公司"
+      },
+      {
+        "subject": "洛克希德马丁F35闪电II战斗机",
+        "predicate": "使用",
+        "object": "ANAPG85"
+      },
+      {
+        "subject": "联合电子类型命名系统",
+        "predicate": "使用",
+        "object": "美国国防部"
+      }
+    ]
+  },
+  "error_msg": ""
+}

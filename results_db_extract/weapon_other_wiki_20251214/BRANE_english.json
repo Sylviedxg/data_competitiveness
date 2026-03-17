@@ -1,0 +1,114 @@
+{
+  "dealStatus": 1,
+  "task_id": "85def024-5518-4a15-8c99-6558c219d0ad",
+  "text_id": "BRANE_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "BRANE",
+        "type": "导航系统",
+        "attributes": [
+          {
+            "ID": "8a703871d56d25a10d7cf8a93aa16344",
+            "Name": "BRANE",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "IBM公司",
+            "Comments": "",
+            "Country": "",
+            "AidType": "",
+            "Frequency": "",
+            "Channel": "",
+            "Range": "",
+            "Modulation": "",
+            "Azimuth": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "Platform": "波音B-52战略轰炸机",
+            "Time": "20世纪50年代",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "用于轰炸机导航系统的计算机设备",
+              "数据来源": "weapon_other_wiki_20251214/BRANE_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "IBM公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "298bc3282ca22a2782d55c4e036859fa",
+            "Name": "IBM公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "计算机设备制造",
+            "KeyProducts": "BRANE导航系统",
+            "MajorCustomers": "美国空军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/BRANE_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波音B-52战略轰炸机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "04b8d99450bcb925112580f16cf04de8",
+            "Name": "波音B-52战略轰炸机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载平台": "BRANE导航系统",
+              "数据来源": "weapon_other_wiki_20251214/BRANE_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "BRANE",
+        "predicate": "制造",
+        "object": "IBM公司"
+      },
+      {
+        "subject": "BRANE",
+        "predicate": "使用",
+        "object": "波音B-52战略轰炸机"
+      },
+      {
+        "subject": "IBM公司",
+        "predicate": "制造",
+        "object": "BRANE"
+      }
+    ]
+  },
+  "error_msg": ""
+}

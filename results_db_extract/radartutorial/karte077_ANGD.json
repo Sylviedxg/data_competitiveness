@@ -1,0 +1,157 @@
+{
+  "dealStatus": 1,
+  "task_id": "a7f05727-df14-4195-9497-6ab77580adb5",
+  "text_id": "karte077_ANGD",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANGD",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "56d450e923a87ffc436d93c8b19d03b7",
+            "Name": "ANGD",
+            "Model": "",
+            "Alias": "",
+            "Category": "移动式军事战术监视雷达",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "S波段(IEEE命名)或EF波段(北约命名)",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "picimg0207701s.jpg",
+            "ExtendInfo": {
+              "工作频率": "S波段",
+              "探测距离": "100公里",
+              "天线旋转速度": "12分钟/圈",
+              "开发时间": "1991年左右",
+              "替代设备": "TRS 2100型雷达",
+              "功能": "多普勒雷达(MSSR)",
+              "辐射器数量": "左右两侧各配备四个独立辐射器",
+              "应用场景": "保护敏感设施，探测小型无人机",
+              "数据来源": "radartutorial/karte077_ANGD"
+            }
+          }
+        ]
+      },
+      {
+        "name": "蒙德马桑空军基地",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "a1128570fdf13155a59b41fcbd63db41",
+            "Name": "蒙德马桑空军基地",
+            "acquire_time": "",
+            "icao": "",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "",
+            "apttype_name": "",
+            "country_code": "",
+            "country_name": "",
+            "state": "",
+            "city": "",
+            "full_name": "",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "",
+            "taf_elevation_m": "",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "airport_use": "",
+            "runways_count": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "法国蒙德马桑",
+              "描述": "ANGD雷达在此部署",
+              "数据来源": "radartutorial/karte077_ANGD"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Thales",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "1f6c13594183ed84b1a2a0b1451dc726",
+            "Name": "Thales",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "logosThales.print.png",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte077_ANGD"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "37316e20469778f2c8a6acad67f716b5",
+            "Name": "Christian Wolff",
+            "FullName": "Christian Wolff",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "职业": "作者",
+              "数据来源": "radartutorial/karte077_ANGD"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANGD",
+        "predicate": "驻扎",
+        "object": "蒙德马桑空军基地"
+      },
+      {
+        "subject": "Thales",
+        "predicate": "制造",
+        "object": "ANGD"
+      },
+      {
+        "subject": "Christian Wolff",
+        "predicate": "撰写",
+        "object": "ANGD雷达教程"
+      }
+    ]
+  }
+}

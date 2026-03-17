@@ -1,0 +1,133 @@
+{
+  "dealStatus": 1,
+  "task_id": "f388c58a-79c9-4387-807f-b0a5eb077dc7",
+  "text_id": "Harbour_launch_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "HMS Malabar号军舰",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "941b715d1c98e24f5266232fa91d1daf",
+            "Name": "HMS Malabar号军舰",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "56英尺",
+            "width": "13英尺6英寸",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "建造时间": "1850年代至1968年间",
+              "服役时间": "1850年代至1990年代",
+              "类型": "港用小艇(Harbour Launch)",
+              "排水量": "24.6吨",
+              "吃水深度": "5英尺5英寸",
+              "推进方式": "蒸汽机或柴油机",
+              "速度": "9.5节(约17.6公里/小时)",
+              "航程": "230英里",
+              "船体结构": "双层橡木结构(内外层木板以相反方向铺设,中间夹有油浸棉布)",
+              "船底形状": "早期船底呈完全圆形,后期船底略有弧度",
+              "驾驶室与锅炉机房设置": "早期独立设置,后期整合在一个钢制外壳中",
+              "船首形状": "早期直线状,后期倾斜角度",
+              "运营商": "英国皇家海军(Royal Navy)",
+              "制造厂商": "伯米达皇家造船厂(Royal Naval Dockyard, Bermuda)",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Harbour_launch_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国皇家海军(Royal Navy)",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "45bfc01ecc9da2b3323cb65bedfc9113",
+            "Name": "英国皇家海军(Royal Navy)",
+            "ServiceBranch": "海军",
+            "Country": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Harbour_launch_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国皇家空军(Royal Air Force)",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "a7f80fe2c1e874cf63313a4b29e7dc7a",
+            "Name": "英国皇家空军(Royal Air Force)",
+            "ServiceBranch": "空军",
+            "Country": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Harbour_launch_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "伯米达皇家造船厂(Royal Naval Dockyard, Bermuda)",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "115c2841bb81eb225ace760896cd10c0",
+            "Name": "伯米达皇家造船厂(Royal Naval Dockyard, Bermuda)",
+            "Country": "伯米达",
+            "FoundedYear": "",
+            "BusinessScope": "舰船制造",
+            "KeyProducts": "HMS Malabar号军舰",
+            "MajorCustomers": "英国皇家海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Harbour_launch_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "HMS Malabar号军舰",
+        "predicate": "制造",
+        "object": "伯米达皇家造船厂(Royal Naval Dockyard, Bermuda)"
+      },
+      {
+        "subject": "HMS Malabar号军舰",
+        "predicate": "隶属",
+        "object": "英国皇家海军(Royal Navy)"
+      },
+      {
+        "subject": "英国皇家空军(Royal Air Force)",
+        "predicate": "推出",
+        "object": "Type Two 63英尺港用小艇"
+      }
+    ]
+  }
+}

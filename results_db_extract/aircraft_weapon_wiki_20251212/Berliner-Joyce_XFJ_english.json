@@ -1,0 +1,91 @@
+{
+  "dealStatus": 1,
+  "task_id": "b9b2fa9e-8d03-4cfe-9ba3-fab813f021e5",
+  "text_id": "Berliner-Joyce_XFJ_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "XFJ",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "ecd183a2d0e00eb784cf82478e164458",
+            "Name": "XFJ",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "基于航空母舰的战斗机",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "美国",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "BerlinerJoyce Aircraft",
+              "设计目的": "该战斗机由BerlinerJoyce Aircraft为美国海军设计。其独特的设计结构(下翼位于机身下方距离地面仅约两英尺)导致飞机在着陆时容易发生地面打转(ground loop)现象,因此最终未能投入批量生产。",
+              "首飞时间": "1931年5月22日",
+              "开发过程": "BerlinerJoyce Aircraft成立于1929年,曾与美国陆军签订合同,开发了BerlinerJoyce P16战斗机。同时,该公司也向美国海军提交了另一款改进型战斗机设计方案(XFJ)。这款改进型飞机采用了半硬壳式金属机身结构肩部安装的上翼以及悬挂在下翼上的起落架。原型机XFJ1在完成初步飞行测试后被送往安纳科斯蒂亚进行进一步测试,但发现其存在严重的地面打转问题,导致坠机事故。为此,制造商对飞机进行了改装:更换了发动机(从Pratt Whitney R1340C升级为R134092 Wasp型号),并加装了Townend环(用于增强发动机稳定性)。这些改进使飞机的最大速度提升至193英里/小时(约310公里/小时)。尽管性能有所提升,但飞机的稳定性却受到影响;因此军方并未决定继续推进该项目的研发。尽管如此,XFJ原型机仍被用于后续的多种测试中。",
+              "机组人员": "2人",
+              "长度": "20英尺7英寸(6.27米)",
+              "翼展": "28英尺0英寸(8.53米)",
+              "高度": "9英尺10英寸(3.00米)",
+              "翼面积": "179平方英尺(16.6平方米)",
+              "空重": "2,046磅(928千克)",
+              "总重": "2,797磅(1,269千克)",
+              "动力系统": "1台Pratt Whitney R1340C型9缸风冷活塞发动机(功率450马力/340千瓦)",
+              "螺旋桨": "双叶螺旋桨",
+              "最大速度": "172英里/小时(277公里/小时)",
+              "航程": "404英里(650公里)",
+              "实用升限": "23,800英尺(7,300米)",
+              "爬升率": "1,282英尺/分钟(6.51米/秒)",
+              "武器配置": "2挺0.300英寸(7.6毫米)机枪",
+              "数据来源": "aircraft_weapon_wiki_20251212/Berliner-Joyce_XFJ_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "BerlinerJoyce Aircraft",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e988ff1a144a629cfbd22c6151548241",
+            "Name": "BerlinerJoyce Aircraft",
+            "Country": "",
+            "FoundedYear": "1929年",
+            "BusinessScope": "开发战斗机",
+            "KeyProducts": "BerlinerJoyce P16战斗机, XFJ战斗机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "BerlinerJoyce Aircraft",
+              "数据来源": "aircraft_weapon_wiki_20251212/Berliner-Joyce_XFJ_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "XFJ",
+        "predicate": "制造",
+        "object": "BerlinerJoyce Aircraft"
+      },
+      {
+        "subject": "BerlinerJoyce Aircraft",
+        "predicate": "制造",
+        "object": "XFJ"
+      }
+    ]
+  }
+}

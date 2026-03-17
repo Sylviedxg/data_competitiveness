@@ -1,0 +1,169 @@
+{
+  "dealStatus": 1,
+  "task_id": "bf014f68-3a0f-46f0-b95d-4849c1eb9a69",
+  "text_id": "AN_SPN-10",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AN/SPN-10",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "25b0d958eccbf3a199a4a1fc25ac5852",
+            "Name": "AN/SPN-10",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "14.8km(最大)",
+            "Altitude": "",
+            "Diameter": "1.2m(直径)",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "50kW",
+            "AveragePower": "20W",
+            "RPM": "",
+            "Platform": "",
+            "Time": "1954 年",
+            "Status": "已改装成 AN/SPN-42 雷达",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "飞机着陆控制",
+              "体制": "脉冲",
+              "频段及频率": "K(33GHz~33.4GHz)",
+              "研制厂商": "Bell Aerosystems Co.",
+              "装备情况": "美国海军的 “小鹰”、“福莱斯特”、“中途岛” 级和 “企业号” 等 18 艘大型攻击型航空母舰",
+              "装备舰型": "航空母舰",
+              "捕获窗口": "距离：1.85km~7.4km (NTDS 综合系统自动定位) 0~14.8km(手动定位)",
+              "着陆速度": "每分钟2架飞机，每通道1架",
+              "着陆方式": "自动、半自动和飞机进场控制台通话降落",
+              "锁定": "着陆飞机和捕获窗口恰好保持重合",
+              "信号关断": "手动或自动。在锁定至着陆期间的任何时刻都能手动关断：在锁定至着陆前 5s 的期间内，任何时刻都能自动关断",
+              "操作次序": "关断，等待，已准备好，工作",
+              "波束宽度": "方位0.7° 仰角0.7°",
+              "发射机类别": "磁控管",
+              "工作比": "0.04%",
+              "脉冲宽度": "0.2μs",
+              "重复频率": "2000±100 Hz",
+              "接收机类型": "超外差式",
+              "灵敏度": "-96dBmW",
+              "增益": "100dB",
+              "增益控制": "自动或手动",
+              "输出": "6V~8V",
+              "输出阻抗": "100Ω",
+              "电源及功耗": "440V(交流)，3 相，60Hz，41220V·A",
+              "数据来源": "世界海用雷达手册/AN_SPN-10"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AN/SPN-42",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "949b5bf1f30382e2c985e604cbba66ad",
+            "Name": "AN/SPN-42",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "AN/SPN-10 雷达已改装成 AN/SPN-42 全天候航空母舰着陆系统",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "世界海用雷达手册/AN_SPN-10"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Bell Aerosystems Co.",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "67d4588bc934619a9def394441a1c78d",
+            "Name": "Bell Aerosystems Co.",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "AN/SPN-10 雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "世界海用雷达手册/AN_SPN-10"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "1ba1ff250d4aa4655878ea76f6384f41",
+            "Name": "美国",
+            "Code": "USA",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "世界海用雷达手册/AN_SPN-10"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AN/SPN-10",
+        "predicate": "制造",
+        "object": "Bell Aerosystems Co."
+      },
+      {
+        "subject": "AN/SPN-10",
+        "predicate": "使用",
+        "object": "美国海军的 “小鹰”、“福莱斯特”、“中途岛” 级和 “企业号” 等 18 艘大型攻击型航空母舰"
+      },
+      {
+        "subject": "AN/SPN-10",
+        "predicate": "驻扎",
+        "object": "航空母舰"
+      },
+      {
+        "subject": "AN/SPN-10",
+        "predicate": "改装成",
+        "object": "AN/SPN-42"
+      },
+      {
+        "subject": "Bell Aerosystems Co.",
+        "predicate": "位于",
+        "object": "美国"
+      }
+    ]
+  }
+}

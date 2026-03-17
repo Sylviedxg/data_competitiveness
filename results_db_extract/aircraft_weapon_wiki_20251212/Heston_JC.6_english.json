@@ -1,0 +1,111 @@
+{
+  "dealStatus": 1,
+  "task_id": "dfe799e6-a4c9-45cb-8605-ca3e4c164341",
+  "text_id": "Heston_JC.6_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Heston JC.6",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "5ebaa70152b2016acfaca5b32ee3e827",
+            "Name": "Heston JC.6",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "空中观察单翼机",
+              "国籍": "英国",
+              "制造商": "Heston Aircraft Company",
+              "生产数量": "2架",
+              "设计规范": "A.245",
+              "机体结构": "全金属结构",
+              "动力系统": "De Havilland Gipsy Queen 六缸航空发动机",
+              "输出功率": "240 马力/180 千瓦",
+              "螺旋桨类型": "推进式螺旋桨",
+              "驾驶舱布局": "双座布局",
+              "座舱盖": "大型玻璃座舱盖",
+              "最大速度": "125 英里/小时(201 公里/小时)",
+              "航程": "745 英里(1,199 公里)",
+              "翼载荷": "11.3 磅/平方英尺(55 千克/平方米)",
+              "未实际制造的序列号": "VL531 和 VL532",
+              "衍生型号": "Saunders-Roe 公司的 Saro P.100 水上飞机版本",
+              "参考资料": "Flight International",
+              "数据来源": "aircraft_weapon_wiki_20251212/Heston_JC.6_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Heston Aircraft Company",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "385a6b0867654a0c502dccf196ca8b06",
+            "Name": "Heston Aircraft Company",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机设计与制造",
+            "KeyProducts": "Heston JC.6",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Heston Aircraft Company",
+              "数据来源": "aircraft_weapon_wiki_20251212/Heston_JC.6_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "5436229f7491711386450a61a98b282b",
+            "Name": "英国空军",
+            "ServiceBranch": "空军",
+            "Country": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Heston_JC.6_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Heston JC.6",
+        "predicate": "制造",
+        "object": "Heston Aircraft Company"
+      },
+      {
+        "subject": "Heston JC.6",
+        "predicate": "设计符合",
+        "object": "英国空军"
+      },
+      {
+        "subject": "Saunders-Roe 公司",
+        "predicate": "基于",
+        "object": "Heston JC.6"
+      }
+    ]
+  }
+}

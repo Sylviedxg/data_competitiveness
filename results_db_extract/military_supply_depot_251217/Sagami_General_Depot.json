@@ -1,0 +1,131 @@
+{
+  "dealStatus": 1,
+  "task_id": "c49ba5bb-324f-41f5-961c-10c8097f5b6d",
+  "text_id": "Sagami_General_Depot",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "相模综合补给厂",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "86b957738b48248d0ed13f9f1f5bdbd3",
+            "Name": "相模综合补给厂",
+            "Location": "日本神奈川县相模原市(Sagamihara, Kanagawa),距离东京约40公里(25英里),地处本州岛(Honshu)境内",
+            "Description": "该基地最初是日本帝国陆军的一个军火制造设施,由池田上校(Colonel Ikeda)于1935年建立,隶属于东京第一陆军军工厂(Tokyo First Army Arsenal)。1936年,该设施被独立为相模陆军军工厂(Sagami Army Arsenal),主要负责为日本陆军制造武器和装备(尤其是坦克)。此外,这里还曾用于研发120吨重的实验性重型坦克,并生产用于燃烧弹的装置(这些燃烧弹后来被日军从千叶县发射到美国西海岸地区)。1945年9月,该基地被美国陆军第5骑兵团占领。在朝鲜战争期间,该基地为美军提供了重要的后勤支持。1957年后,美国陆军逐步缩减了在该基地的驻军规模;越南战争结束后,负责维护重型装备和坦克的美国陆军维修单位也撤离了该基地。如今,该基地仍作为美国陆军的后勤与补给设施继续为日本的国防事业服务。",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "军事基地",
+              "管理方": "美国与日本共同管理",
+              "建设时间": "1935年",
+              "隶属": "美国陆军第35战斗支援营(35th Combat Support Battalion)",
+              "其他相关信息": "该基地内设有美国陆军第38防空炮兵旅(38th Air Defense Artillery Brigade)美国驻日部队的中央物资分配中心(Defense Commissary Agency Central Distribution Center)以及陆军医疗物资储存设施",
+              "数据来源": "military_supply_depot_251217/Sagami_General_Depot"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军第35战斗支援营",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "539d4c97e33e9cee4d318c1c86d2757c",
+            "Name": "美国陆军第35战斗支援营",
+            "ServiceBranch": "",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "隶属": "相模综合补给厂",
+              "数据来源": "military_supply_depot_251217/Sagami_General_Depot"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军第38防空炮兵旅",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "c3075b9455bc1edcee11f36cb430a442",
+            "Name": "美国陆军第38防空炮兵旅",
+            "ServiceBranch": "",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "隶属": "相模综合补给厂",
+              "数据来源": "military_supply_depot_251217/Sagami_General_Depot"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Defense Commissary Agency Central Distribution Center",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "dd7ba2d2d5ac58b01d584c5ded3cb8e9",
+            "Name": "Defense Commissary Agency Central Distribution Center",
+            "Location": "",
+            "Description": "",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "隶属": "相模综合补给厂",
+              "数据来源": "military_supply_depot_251217/Sagami_General_Depot"
+            }
+          }
+        ]
+      },
+      {
+        "name": "陆军医疗物资储存设施",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "28d1b6968648cd0e0b01417f90fad1c6",
+            "Name": "陆军医疗物资储存设施",
+            "Location": "",
+            "Description": "",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "隶属": "相模综合补给厂",
+              "数据来源": "military_supply_depot_251217/Sagami_General_Depot"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "相模综合补给厂",
+        "predicate": "隶属",
+        "object": "美国陆军第35战斗支援营"
+      },
+      {
+        "subject": "相模综合补给厂",
+        "predicate": "位于",
+        "object": "日本神奈川县相模原市"
+      },
+      {
+        "subject": "相模综合补给厂",
+        "predicate": "包含",
+        "object": "美国陆军第38防空炮兵旅"
+      },
+      {
+        "subject": "相模综合补给厂",
+        "predicate": "包含",
+        "object": "Defense Commissary Agency Central Distribution Center"
+      },
+      {
+        "subject": "相模综合补给厂",
+        "predicate": "包含",
+        "object": "陆军医疗物资储存设施"
+      }
+    ]
+  }
+}

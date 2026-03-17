@@ -1,0 +1,132 @@
+{
+  "dealStatus": 1,
+  "task_id": "16c389a0-6275-45e6-85c7-3029693d6ade",
+  "text_id": "Kawanishi_E10K_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "川西94型运输机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "7a653de6aba7e88533d71eb687f4787d",
+            "Name": "川西94型运输机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "夜间侦察/运输用飞艇",
+              "国籍": "日本",
+              "制造商": "川西飞机公司(Kawanishi Aircraft Company)",
+              "主要使用者": "日本帝国海军(Imperial Japanese Navy)",
+              "生产数量": "1架",
+              "长度": "15.00米",
+              "翼展": "11.00米",
+              "高度": "4.40米",
+              "翼面积": "52.0平方米",
+              "空重": "2,300千克",
+              "总重": "3,380千克",
+              "发动机": "1台Nakajima Kotobuki型9缸风冷径向发动机(功率530千瓦/710马力)",
+              "最大速度": "189公里/小时",
+              "巡航速度": "110公里/小时",
+              "续航里程": "1,190公里",
+              "实用升限": "3,460米",
+              "机组人员": "3人",
+              "数据来源": "aircraft_weapon_wiki_20251212/Kawanishi_E10K_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "日本帝国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "c9625ff5cf33f30b39fb569c2a08eb7a",
+            "Name": "日本帝国海军",
+            "ServiceBranch": "海军",
+            "Country": "日本",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Kawanishi_E10K_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "川西飞机公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "3a09dedf72ee710f7fc0dc2e46d75848",
+            "Name": "川西飞机公司",
+            "Country": "日本",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "川西94型运输机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Kawanishi_E10K_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Nakajima Kotobuki型",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "767f64145f2038c82130192df1b9ea90",
+            "Name": "Nakajima Kotobuki型",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "中岛飞机公司(Nakajima Aircraft Company)",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功率": "530千瓦/710马力",
+              "数据来源": "aircraft_weapon_wiki_20251212/Kawanishi_E10K_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "川西94型运输机",
+        "predicate": "制造",
+        "object": "川西飞机公司"
+      },
+      {
+        "subject": "川西94型运输机",
+        "predicate": "隶属",
+        "object": "日本帝国海军"
+      },
+      {
+        "subject": "川西94型运输机",
+        "predicate": "使用",
+        "object": "Nakajima Kotobuki型"
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "dealStatus": 1,
+  "task_id": "15466ebf-0996-47e5-b7da-7c5bf0b1afa4",
+  "text_id": "nh90",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "NH90直升机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "2337d12da61c13106f96d4c51deab7fb",
+            "Name": "NH90直升机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "![nh90701s.jpg](nh90701.jpg),![nh90731s.jpg],![nh90tths.jpg]",
+            "ExtendInfo": {
+              "制造国家": "法国",
+              "制造商": "欧罗科pter",
+              "用途": "运输海军作战",
+              "数据来源": "fas_20251202/nh90"
+            }
+          }
+        ]
+      },
+      {
+        "name": "欧罗科pter",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "aacf2d42e0a14c5aac2d4b7a51629513",
+            "Name": "欧罗科pter",
+            "Country": "法国",
+            "FoundedYear": "",
+            "BusinessScope": "直升机制造",
+            "KeyProducts": "NH90直升机",
+            "MajorCustomers": "欧洲各国军队",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/nh90"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "NH90直升机",
+        "predicate": "制造",
+        "object": "欧罗科pter"
+      },
+      {
+        "subject": "NH90直升机",
+        "predicate": "使用",
+        "object": "欧洲各国军队"
+      }
+    ]
+  }
+}

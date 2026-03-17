@@ -1,0 +1,167 @@
+{
+  "dealStatus": 1,
+  "task_id": "dfbc77db-114f-41c2-ac89-e4edc50c716f",
+  "text_id": "jaguar",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Jaguar",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "5b3ea203682874401cd05b8c96a2caad",
+            "Name": "Jaguar",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "美国空军的ARDC",
+            "length": "8.03米(26英尺4.1英寸)",
+            "weight": "725公斤(1600磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "最大射程": "800公里(500英里)",
+              "推进系统": "第一级:3枚Thiokol XM19 Recruit固体燃料火箭(每枚推力156千牛顿,持续1.5秒); 第二级:1枚Thiokol XM19 Recruit固体燃料火箭(推力156千牛顿,持续1.5秒); 第三级:Thiokol 5.4KS1975固体燃料火箭(推力8.8千牛顿,持续5.4秒)",
+              "最大载荷": "16公斤(35磅)",
+              "搭载平台": "B57A轰炸机",
+              "装备时间": "1960年",
+              "现状": "项目被终止",
+              "更新日期": "2004年7月13日",
+              "数据来源": "designation-systems_20251217/jaguar"
+            }
+          }
+        ]
+      },
+      {
+        "name": "B57A轰炸机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "58bfe7f4d4f3659474f0efe2ea38ff77",
+            "Name": "B57A轰炸机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "轰炸机",
+            "country_code": "",
+            "country_name": "美国",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/jaguar"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Thiokol XM19 Recruit",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "978a126c4e13493f27af03d5b2a49fd5",
+            "Name": "Thiokol XM19 Recruit",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "推力": "156千牛顿",
+              "持续时间": "1.5秒",
+              "数据来源": "designation-systems_20251217/jaguar"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Thiokol 5.4KS1975",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "57eaaf3584269feb0165a959ba1c5b8e",
+            "Name": "Thiokol 5.4KS1975",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "推力": "8.8千牛顿",
+              "持续时间": "5.4秒",
+              "数据来源": "designation-systems_20251217/jaguar"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ARDC",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e9f5d91496a268ed57d6b42ada903bf5",
+            "Name": "ARDC",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "航空研究与发展",
+            "KeyProducts": "Jaguar火箭",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/jaguar"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "ae6ca80137e507fd90fafbb11527bb5e",
+            "Name": "美国空军",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/jaguar"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Jaguar",
+        "predicate": "使用",
+        "object": "B57A轰炸机"
+      },
+      {
+        "subject": "Jaguar",
+        "predicate": "制造",
+        "object": "ARDC"
+      },
+      {
+        "subject": "ARDC",
+        "predicate": "隶属",
+        "object": "美国空军"
+      }
+    ]
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "dealStatus": 1,
+  "task_id": "ef276236-7d6a-44f9-8fea-b12d3933d272",
+  "text_id": "No_208_Radar_Station_RAAF",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "第208号雷达站",
+        "type": "雷达站",
+        "attributes": [
+          {
+            "ID": "0dc68b65d5a8683c660a9df66f5f13c8",
+            "Name": "第208号雷达站",
+            "Location": "澳大利亚新南威尔士州的凯瑟琳山湾莱克麦夸里市境内",
+            "Operator": "皇家澳大利亚空军(RAAF)",
+            "Description": "该雷达站由盟军工程委员会建造,旨在二战期间监测敌方飞机的威胁。它是澳大利亚本土部署的九座先进雷达设施之一。",
+            "image_url": "",
+            "ExtendInfo": {
+              "建造时间": "1942-1943年",
+              "类型": "国防雷达站",
+              "指定日期": "2008年7月22日",
+              "参考编号": "1752",
+              "主要任务": "通过无线电测向技术识别并预警接近该地区的敌机",
+              "数据来源": "military_supply_depot_251217/No_208_Radar_Station_RAAF"
+            }
+          }
+        ]
+      },
+      {
+        "name": "皇家澳大利亚空军(RAAF)",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "2bfd8620a46a89590ffe432005330177",
+            "Name": "皇家澳大利亚空军(RAAF)",
+            "ServiceBranch": "空军",
+            "Country": "澳大利亚",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/No_208_Radar_Station_RAAF"
+            }
+          }
+        ]
+      },
+      {
+        "name": "新南威尔士州",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "384015dcb50306fb09ae915911dc54b3",
+            "Name": "新南威尔士州",
+            "Code": "NSW",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/No_208_Radar_Station_RAAF"
+            }
+          }
+        ]
+      },
+      {
+        "name": "矿场营地",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "1a9252afe58d68def8e26daf08c39dc5",
+            "Name": "矿场营地",
+            "Location": "雷达站附近",
+            "Description": "曾是早期采矿时期的临时驻扎地;该地区的首批煤炭于1873年由New Wallsend Coal Company开采",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/No_208_Radar_Station_RAAF"
+            }
+          }
+        ]
+      },
+      {
+        "name": "New Wallsend Coal Company",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "7d5fcac8cd1b45bd36301173fe193244",
+            "Name": "New Wallsend Coal Company",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "煤炭开采",
+            "KeyProducts": "煤炭",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/No_208_Radar_Station_RAAF"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "第208号雷达站",
+        "predicate": "位于",
+        "object": "凯瑟琳山湾莱克麦夸里市"
+      },
+      {
+        "subject": "第208号雷达站",
+        "predicate": "制造",
+        "object": "盟军工程委员会"
+      },
+      {
+        "subject": "第208号雷达站",
+        "predicate": "运营",
+        "object": "皇家澳大利亚空军(RAAF)"
+      },
+      {
+        "subject": "矿场营地",
+        "predicate": "位于",
+        "object": "第208号雷达站附近"
+      },
+      {
+        "subject": "New Wallsend Coal Company",
+        "predicate": "开采",
+        "object": "矿场营地"
+      }
+    ]
+  }
+}

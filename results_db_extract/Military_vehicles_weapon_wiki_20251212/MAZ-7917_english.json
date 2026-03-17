@@ -1,0 +1,116 @@
+{
+  "dealStatus": 1,
+  "task_id": "8db7fcd6-694b-4761-95ed-ae955d65b377",
+  "text_id": "MAZ-7917_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "MAZ7917",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "6aacd1c0afff30db7bb12a6cbd30a25b",
+            "Name": "MAZ7917",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "白俄罗斯",
+            "manufacturer": "明斯克汽车制造厂(MAZ)",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "设计原理": "与MAZ547A相似",
+              "轴数": "7个轴(其中包含一个死轴)",
+              "车身长度": "增加1米",
+              "驾驶舱设计": "与MAZ7916车型相同",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/MAZ-7917_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "RT2PM型洲际弹道导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "79ad775219133171ad651659d1c5037c",
+            "Name": "RT2PM型洲际弹道导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载平台": "MAZ7917",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/MAZ-7917_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MZKT79221",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "3c6f220b55d18b1acdb97f3d1a6e6f44",
+            "Name": "MZKT79221",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "轴数": "8轴结构",
+              "搭载导弹型号": "RT2UTTH型洲际弹道导弹",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/MAZ-7917_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "RT2UTTH型洲际弹道导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "9fb499ece33048b64e41529e3a8479f6",
+            "Name": "RT2UTTH型洲际弹道导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "前身型号": "RT2PM",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/MAZ-7917_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "MAZ7917",
+        "predicate": "使用",
+        "object": "RT2PM型洲际弹道导弹"
+      },
+      {
+        "subject": "MZKT79221",
+        "predicate": "使用",
+        "object": "RT2UTTH型洲际弹道导弹"
+      }
+    ]
+  }
+}

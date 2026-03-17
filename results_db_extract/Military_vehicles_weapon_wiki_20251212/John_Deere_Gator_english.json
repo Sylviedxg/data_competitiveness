@@ -1,0 +1,169 @@
+{
+  "dealStatus": 1,
+  "task_id": "5d3835cd-bb7f-47a4-a725-0db13a025f50",
+  "text_id": "John_Deere_Gator_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "约翰迪尔",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "0354ce7c3b8800297b0489bbf5ed1ddb",
+            "Name": "约翰迪尔",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "生产Gator系列车辆",
+            "KeyProducts": "Gator系列",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "约翰迪尔公司",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/John_Deere_Gator_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Gator",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "9190d3a5c469ba4ddcc710119dfab496",
+            "Name": "Gator",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "约翰迪尔公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "最大载重能力": "600磅(272公斤)",
+              "发动机类型": "341毫升四冲程发动机或柴油发动机",
+              "变速器类型": "无级变速器",
+              "应用场景": "农场、建筑工地、牧场",
+              "产品系列": "传统系列、高性能系列、紧凑型系列、XUV系列、Trail Gator、Turf Gator、MGator",
+              "特殊应用": "伤员转运、美军专用版本(MGator)",
+              "改进版本": "MGator A1(三缸柴油发动机,支持JP8燃料)",
+              "无人驾驶版本": "RGator(由IRobot公司与约翰迪尔联合开发)",
+              "电动版本": "TE车型(电动汽车)",
+              "最高时速": "70公里/小时(汽油版),32英里/小时(柴油版)",
+              "其他配置": "可选电动卸载装置、铲雪机、打磨机等第三方配件",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/John_Deere_Gator_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第44医疗旅的第261支援医疗营",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "39a9b95dcd335a3b70b44885226f2002",
+            "Name": "第44医疗旅的第261支援医疗营",
+            "ServiceBranch": "",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "使用车辆": "改装后的Gator车辆",
+              "使用时间": "1997年至1998年",
+              "使用地点": "波斯尼亚",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/John_Deere_Gator_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "c269d6f34c70948300fcffdfdaaded85",
+            "Name": "美国陆军",
+            "ServiceBranch": "",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "使用车辆": "改进版MGator车型",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/John_Deere_Gator_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军陆战队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "0985e7eea062aae3eb5f84a16379fcf9",
+            "Name": "美国海军陆战队",
+            "ServiceBranch": "",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "使用车辆": "MGator A1",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/John_Deere_Gator_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "IRobot公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "2606edcd83a3e195f94585e4da3feb58",
+            "Name": "IRobot公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "合作开发": "与约翰迪尔联合开发RGator无人驾驶版本",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/John_Deere_Gator_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "约翰迪尔",
+        "predicate": "制造",
+        "object": "Gator"
+      },
+      {
+        "subject": "St. John Ambulance",
+        "predicate": "使用",
+        "object": "Gator"
+      },
+      {
+        "subject": "第44医疗旅的第261支援医疗营",
+        "predicate": "使用",
+        "object": "Gator"
+      },
+      {
+        "subject": "美国陆军",
+        "predicate": "使用",
+        "object": "MGator"
+      },
+      {
+        "subject": "美国海军陆战队",
+        "predicate": "使用",
+        "object": "MGator A1"
+      },
+      {
+        "subject": "IRobot公司",
+        "predicate": "合作开发",
+        "object": "RGator"
+      }
+    ]
+  }
+}

@@ -1,0 +1,210 @@
+{
+  "dealStatus": 1,
+  "task_id": "00bf1ed2-ffdc-4ab6-9b1d-ed8678b06392",
+  "text_id": "atcals",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "空中交通管制与着陆系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "2df868d8e1ad6a3d5763f64fbdbfc8a3",
+            "Name": "空中交通管制与着陆系统",
+            "c_name": "空中交通管制与着陆系统",
+            "e_name": "ATCALS",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属系统": "国家空域系统(NAS)",
+              "组成部分": "语音通信交换系统(VCSS),国防部先进自动化系统(DAAS),数字机场监视雷达(DASR)",
+              "现代化目标": "提升雷达引导控制服务效率,提升与FAA系统的兼容性",
+              "问题": "互操作性较差,运营及维护成本持续上升",
+              "数据来源": "fas_20251202/atcals"
+            }
+          }
+        ]
+      },
+      {
+        "name": "国家空域系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "d7dc55ff3361aabc8829b2ce6ab65222",
+            "Name": "国家空域系统",
+            "c_name": "国家空域系统",
+            "e_name": "NAS",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "项目目标": "现代化国防部下属基地的空中交通管制与着陆系统",
+              "整合系统": "军事空域管理系统(MAMS)",
+              "相关规划": "提升与FAA系统的兼容性",
+              "数据来源": "fas_20251202/atcals"
+            }
+          }
+        ]
+      },
+      {
+        "name": "军事空域管理系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "c2b6dc3b78f0e0c8cbea9185856775eb",
+            "Name": "军事空域管理系统",
+            "c_name": "军事空域管理系统",
+            "e_name": "MAMS",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "自动化特殊用途空域的调度与管理",
+              "数据存储": "军事行动区域限制区警告区等的利用情况",
+              "运行平台": "基于Web平台",
+              "支持功能": "实时或非实时的数据记录与分析,与FAA系统协同工作",
+              "数据来源": "fas_20251202/atcals"
+            }
+          }
+        ]
+      },
+      {
+        "name": "语音通信交换系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "35dbab1621a84cb20c50080c39a55ed8",
+            "Name": "语音通信交换系统",
+            "c_name": "语音通信交换系统",
+            "e_name": "VCSS",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "处理所有空中交通管制过程中的语音通信",
+              "数据来源": "fas_20251202/atcals"
+            }
+          }
+        ]
+      },
+      {
+        "name": "国防部先进自动化系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "43b45878a669a60924e96da834203311",
+            "Name": "国防部先进自动化系统",
+            "c_name": "国防部先进自动化系统",
+            "e_name": "DAAS",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "接收和处理雷达数据飞行计划信息天气数据等关键运营信息",
+              "数据来源": "fas_20251202/atcals"
+            }
+          }
+        ]
+      },
+      {
+        "name": "数字机场监视雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "b854c8040c6f91cd3739eac814017f7b",
+            "Name": "数字机场监视雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "数字机场监视雷达",
+              "英文名称": "DASR",
+              "功能": "提供高精度的目标监测数据,支持空中交通管制决策",
+              "数据来源": "fas_20251202/atcals"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "空中交通管制与着陆系统",
+        "predicate": "隶属",
+        "object": "国家空域系统"
+      },
+      {
+        "subject": "国家空域系统",
+        "predicate": "整合",
+        "object": "军事空域管理系统"
+      },
+      {
+        "subject": "空中交通管制与着陆系统",
+        "predicate": "包含",
+        "object": "语音通信交换系统"
+      },
+      {
+        "subject": "空中交通管制与着陆系统",
+        "predicate": "包含",
+        "object": "国防部先进自动化系统"
+      },
+      {
+        "subject": "空中交通管制与着陆系统",
+        "predicate": "包含",
+        "object": "数字机场监视雷达"
+      },
+      {
+        "subject": "国防部",
+        "predicate": "启动",
+        "object": "国家空域系统项目"
+      },
+      {
+        "subject": "美国联邦航空管理局",
+        "predicate": "使用",
+        "object": "现成的商用解决方案"
+      },
+      {
+        "subject": "军事空域管理系统",
+        "predicate": "支援",
+        "object": "特殊用途空域的调度与管理"
+      }
+    ]
+  }
+}

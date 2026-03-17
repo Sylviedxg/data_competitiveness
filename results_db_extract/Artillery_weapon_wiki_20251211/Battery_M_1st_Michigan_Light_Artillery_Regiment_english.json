@@ -1,0 +1,111 @@
+{
+  "dealStatus": 1,
+  "task_id": "871b26fc-5df3-4410-8ec2-9fe0dcacb21e",
+  "text_id": "Battery_M_1st_Michigan_Light_Artillery_Regiment_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "M炮兵连",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "92c299ecd185009f2bb2209e2ecc13cd",
+            "Name": "M炮兵连",
+            "ServiceBranch": "联邦军队(Union Army)",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "隶属": "密歇根州第一轻炮兵团",
+              "组建地点": "密歇根州的底特律(Detroit)克莱门斯山(Mount Clemens)和迪尔伯恩(Dearborn)",
+              "装备时间": "1863年6月30日",
+              "现状": "1865年8月1日正式解散",
+              "人数": "261名士兵",
+              "阵亡人数": "18人(3人死于战斗或重伤,15人因疾病去世)",
+              "指挥官": "埃德温G希利亚尔(Edwin G. Hilliar,美国海军上尉)",
+              "数据来源": "Artillery_weapon_wiki_20251211/Battery_M_1st_Michigan_Light_Artillery_Regiment_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "密歇根州第一轻炮兵团",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "5e320a9349612900d27db5439e85055c",
+            "Name": "密歇根州第一轻炮兵团",
+            "ServiceBranch": "",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "下属单位": "M炮兵连",
+              "数据来源": "Artillery_weapon_wiki_20251211/Battery_M_1st_Michigan_Light_Artillery_Regiment_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "联邦军队(Union Army)",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "6ed0560686225f485a3631e66c39d087",
+            "Name": "联邦军队(Union Army)",
+            "ServiceBranch": "",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "下属单位": "密歇根州第一轻炮兵团",
+              "数据来源": "Artillery_weapon_wiki_20251211/Battery_M_1st_Michigan_Light_Artillery_Regiment_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "埃德温G希利亚尔",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "dfef372ea403e661a5acfc49a33e079b",
+            "Name": "埃德温G希利亚尔",
+            "FullName": "埃德温G希利亚尔",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "美国海军上尉",
+            "Organization": "M炮兵连",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "Artillery_weapon_wiki_20251211/Battery_M_1st_Michigan_Light_Artillery_Regiment_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "M炮兵连",
+        "predicate": "隶属",
+        "object": "密歇根州第一轻炮兵团"
+      },
+      {
+        "subject": "密歇根州第一轻炮兵团",
+        "predicate": "隶属",
+        "object": "联邦军队(Union Army)"
+      },
+      {
+        "subject": "埃德温G希利亚尔",
+        "predicate": "指挥",
+        "object": "M炮兵连"
+      }
+    ]
+  }
+}

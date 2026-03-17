@@ -1,0 +1,109 @@
+{
+  "dealStatus": 1,
+  "task_id": "f5ab9741-7b00-44b0-beaa-886c5e6c8d30",
+  "text_id": "m-6",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "RGM6Regulus导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "83d159dd4540c326ae50e6340261e38b",
+            "Name": "RGM6Regulus导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "沃特公司",
+            "length": "10.1米",
+            "weight": "4670公斤",
+            "image_url": "",
+            "ExtendInfo": {
+              "射程": "925公里",
+              "推进系统": "艾利森J33A18A涡轮喷气发动机(推力20千牛), 两枚Aerojet General固体燃料火箭(每枚推力146千牛)",
+              "弹头": "W5型核裂变弹头(40千吨当量), W27型热核弹头(2兆吨当量)",
+              "速度": "960公里/小时(终端俯冲阶段可达1.1马赫)",
+              "最大升限": "12200米",
+              "备注": "部分数据来源可能存在差异,具体数值可能略有出入",
+              "数据来源": "designation-systems_20251217/m-6"
+            }
+          }
+        ]
+      },
+      {
+        "name": "沃特公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "eb11c43d4efae3dea7ce0ca206626035",
+            "Name": "沃特公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "导弹开发",
+            "KeyProducts": "RGM6Regulus导弹",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-6"
+            }
+          }
+        ]
+      },
+      {
+        "name": "USS Tunny号潜艇",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "52c780f9f1a12cfa32c172f43521c998",
+            "Name": "USS Tunny号潜艇",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "退役",
+            "service_status_name": "退役",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "军用",
+            "update_time": "1953年7月",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-6"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "沃特公司",
+        "predicate": "制造",
+        "object": "RGM6Regulus导弹"
+      },
+      {
+        "subject": "USS Tunny号潜艇",
+        "predicate": "发射",
+        "object": "RGM6Regulus导弹"
+      }
+    ]
+  }
+}

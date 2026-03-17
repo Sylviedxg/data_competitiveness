@@ -1,0 +1,108 @@
+{
+  "dealStatus": 1,
+  "task_id": "e797a13f-9fd8-4260-b26e-28d4e4e8cf81",
+  "text_id": "M2052",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ELM2052",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "56b2a68ffeb3f9efac32eaf079310808",
+            "Name": "ELM2052",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "产地": "以色列",
+              "雷达类型": "固态电子扫描阵列(AESA)雷达",
+              "用途": "火控雷达,适用于战斗机,支持空对空作战与打击任务",
+              "工作频率": "X波段(XBand)",
+              "探测范围": "对地面/海面目标为200公里,对空中目标为300公里",
+              "功率": "峰值10千瓦",
+              "特点": "采用全固态主动相控阵技术,具备多目标跟踪能力(最多可同时跟踪64个目标);雷达系统整合了以色列空军飞行员的操作反馈数据",
+              "功能": "支持远程多目标检测武器同步投放;具备合成孔径雷达(SAR)功能(高分辨率地图绘制移动目标检测等)",
+              "数据来源": "radar_wikipedia_20251210/M2052"
+            }
+          }
+        ]
+      },
+      {
+        "name": "NAV Technologies",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "48aaaa77b5e19cf8c3ef554ecab2138b",
+            "Name": "NAV Technologies",
+            "Country": "中国",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "位于北京的中国公司曾推出类似ELM2052的雷达产品",
+              "数据来源": "radar_wikipedia_20251210/M2052"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Elta Systems",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "0186e34a18f6e04dda88c2b0998207d4",
+            "Name": "Elta Systems",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "对NAV Technologies推出类似ELM2052雷达产品的事件予以否认",
+              "数据来源": "radar_wikipedia_20251210/M2052"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "NAV Technologies",
+        "predicate": "推出",
+        "object": "ELM2052"
+      },
+      {
+        "subject": "Elta Systems",
+        "predicate": "否认",
+        "object": "NAV Technologies"
+      }
+    ]
+  },
+  "error_msg": ""
+}

@@ -1,0 +1,146 @@
+{
+  "dealStatus": 1,
+  "task_id": "3a4d4530-d040-4915-a273-8978eda19ef3",
+  "text_id": "981217-splendid",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "NAVSEA",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "3b37146d301892217a5e4d780e860d64",
+            "Name": "NAVSEA",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "为海军提供系统支持与技术保障",
+            "KeyProducts": "Tomahawk导弹测试支持服务",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/981217-splendid"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国皇家海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "5fa9f92308a74a1a951618249d5f7ee7",
+            "Name": "英国皇家海军",
+            "ServiceBranch": "海军",
+            "Country": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/981217-splendid"
+            }
+          }
+        ]
+      },
+      {
+        "name": "HMS Splendid号潜艇",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "e374f17d2304abff043dc0c2b6e98731",
+            "Name": "HMS Splendid号潜艇",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "英国",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "友方",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/981217-splendid"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Tomahawk地对地攻击导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "875086ef370a74b612819741b2527d80",
+            "Name": "Tomahawk地对地攻击导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/981217-splendid"
+            }
+          }
+        ]
+      },
+      {
+        "name": "海军水下作战中心",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "35051b9ef94a0785c061c001e147a58d",
+            "Name": "海军水下作战中心",
+            "Location": "纽波特市",
+            "Description": "",
+            "FacilityType": "导弹测试与技术支持",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/981217-splendid"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "NAVSEA",
+        "predicate": "支援",
+        "object": "英国皇家海军"
+      },
+      {
+        "subject": "HMS Splendid号潜艇",
+        "predicate": "发射",
+        "object": "Tomahawk地对地攻击导弹"
+      },
+      {
+        "subject": "海军水下作战中心",
+        "predicate": "位于",
+        "object": "纽波特市"
+      },
+      {
+        "subject": "Tomahawk地对地攻击导弹",
+        "predicate": "打击",
+        "object": "通信设施目标"
+      }
+    ]
+  }
+}

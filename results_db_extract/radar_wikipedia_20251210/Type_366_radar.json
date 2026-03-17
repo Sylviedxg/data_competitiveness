@@ -1,0 +1,168 @@
+{
+  "dealStatus": 1,
+  "task_id": "ae0d9e6f-a843-460c-9d31-42911b521710",
+  "text_id": "Type_366_radar",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Type 366雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "6fe102248afbd52ffec3a8d403ac5772",
+            "Name": "Type 366雷达",
+            "Model": "Type 366",
+            "Alias": "",
+            "Category": "水面搜索雷达",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "20至35公里（低空二维防空模式）",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "最大探测距离": "250公里（主动模式下对驱逐舰级目标）",
+              "探测能力": "可同时跟踪的目标数量是俄罗斯原型的三倍",
+              "功能": "水面搜索、低空二维防空雷达，可拦截掠海反舰导弹",
+              "探测目标": "雷达截面积为0.1至1平方米的掠海目标",
+              "改进来源": "基于俄罗斯MR331 MineralME海军雷达进行改进",
+              "北约代号": "Band Stand",
+              "数据来源": "radar_wikipedia_20251210/Type_366_radar"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MR331 MineralME雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "56812936795299c52c606547c58629e4",
+            "Name": "MR331 MineralME雷达",
+            "Model": "MR331 MineralME",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "组成": "主动式雷达(MineralME1)与被动式雷达(MineralME2)",
+              "安装方式": "背靠背安装",
+              "探测距离": "主动模式下250公里，被动模式下80至450公里",
+              "功能": "探测跟踪并记录水面目标，包括地平线以外的目标",
+              "数据交换": "配备用于数据交换导航及联合作战指挥的控制装置",
+              "协同工作": "主动式与被动式子系统可协同工作",
+              "数据来源": "radar_wikipedia_20251210/Type_366_radar"
+            }
+          }
+        ]
+      },
+      {
+        "name": "苏维埃时代级驱逐舰",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "da815826aa2c26cd25f61366327283d7",
+            "Name": "苏维埃时代级驱逐舰",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "装备": "MR331 MineralME雷达系统",
+              "数据来源": "radar_wikipedia_20251210/Type_366_radar"
+            }
+          }
+        ]
+      },
+      {
+        "name": "中国人民解放军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "13bbd256c82fed8bd50375acaa2ef45b",
+            "Name": "中国人民解放军",
+            "ServiceBranch": "海军",
+            "Country": "中国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radar_wikipedia_20251210/Type_366_radar"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Type 366雷达",
+        "predicate": "基于",
+        "object": "MR331 MineralME雷达"
+      },
+      {
+        "subject": "MR331 MineralME雷达",
+        "predicate": "驻扎",
+        "object": "苏维埃时代级驱逐舰"
+      },
+      {
+        "subject": "中国人民解放军",
+        "predicate": "使用",
+        "object": "Type 366雷达"
+      }
+    ]
+  },
+  "error_msg": ""
+}

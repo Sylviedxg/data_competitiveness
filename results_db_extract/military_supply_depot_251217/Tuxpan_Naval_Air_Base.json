@@ -1,0 +1,157 @@
+{
+  "dealStatus": 1,
+  "task_id": "3fa82105-4993-41d2-85c7-37a04d2c747d",
+  "text_id": "Tuxpan_Naval_Air_Base",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "图斯潘海军航空基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "9e01249160fd695b8b6dde19c006543e",
+            "Name": "图斯潘海军航空基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置标识符": "FVS",
+              "机场类型": "军事用途",
+              "运营方": "墨西哥海军秘书处(Secretariat of the Navy)",
+              "服务区域": "图斯潘市(Tuxpan)及韦拉克鲁斯州(Veracruz州)",
+              "指挥官": "海军中将何塞埃尔米洛库埃沃萨拉斯(Contralmirante Jos Hermilo Cuervo Salas)",
+              "海拔高度": "9英尺(约3米)",
+              "跑道长度": "4,430英尺(约1,350米)",
+              "跑道材质": "沥青混凝土(Asphalt concrete)",
+              "跑道宽度": "28米",
+              "停机坪面积": "13,500平方米",
+              "停机坪容量": "可容纳多达20架小型飞机",
+              "设施类型": "未配备照明设施的沥青混凝土跑道",
+              "跑道两端设施": "混凝土制转弯坡道",
+              "使用状态": "仅限军事用途使用",
+              "数据来源": "military_supply_depot_251217/Tuxpan_Naval_Air_Base"
+            }
+          }
+        ]
+      },
+      {
+        "name": "墨西哥海军航空部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "d742b83b261b02dc6201f57d960b0c60",
+            "Name": "墨西哥海军航空部队",
+            "ServiceBranch": "海军",
+            "Country": "墨西哥",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Tuxpan_Naval_Air_Base"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Lincoln Standard L.S.5型飞机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "1263131142d42acf616d8ffe7a48fb4d",
+            "Name": "Lincoln Standard L.S.5型飞机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Lincoln Standard",
+              "数据来源": "military_supply_depot_251217/Tuxpan_Naval_Air_Base"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Ford Trimotor型飞机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "189d4546d4c7a987a5509f71d9a58821",
+            "Name": "Ford Trimotor型飞机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Ford",
+              "数据来源": "military_supply_depot_251217/Tuxpan_Naval_Air_Base"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "图斯潘海军航空基地",
+        "predicate": "驻扎",
+        "object": "墨西哥海军航空部队"
+      },
+      {
+        "subject": "图斯潘海军航空基地",
+        "predicate": "位于",
+        "object": "图斯潘市(Tuxpan Municipality)"
+      },
+      {
+        "subject": "墨西哥航空公司",
+        "predicate": "使用",
+        "object": "Lincoln Standard L.S.5型飞机"
+      },
+      {
+        "subject": "墨西哥航空公司",
+        "predicate": "使用",
+        "object": "Ford Trimotor型飞机"
+      }
+    ]
+  }
+}

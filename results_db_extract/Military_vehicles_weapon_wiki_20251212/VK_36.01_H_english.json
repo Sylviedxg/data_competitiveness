@@ -1,0 +1,149 @@
+{
+  "dealStatus": 1,
+  "task_id": "1ba5fa3a-b610-4ec2-940c-147a35ea3d5c",
+  "text_id": "VK_36.01_H_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "VK 36.01 (H)",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "9b107c68348f031f0288d0aff7213834",
+            "Name": "VK 36.01 (H)",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "产地": "德国",
+              "服役历史": "被德国军队使用",
+              "生产情况": "共制造了8个底盘及1辆完整的原型车(均由亨舍尔公司(Henschel)负责研发)",
+              "质量": "40吨",
+              "乘员人数": "5人",
+              "最大装甲厚度": "145毫米",
+              "功率重量比": "9.4马力/吨",
+              "悬挂系统": "独立扭杆式(torsion bar suspension)",
+              "最高时速": "50公里/小时",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/VK_36.01_H_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "亨舍尔公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "4255a68551541f6178c6ae7b6773fd31",
+            "Name": "亨舍尔公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "研制能够击败苏联的先进武器",
+            "KeyProducts": "VK 36.01 (H), VK 45.01, 其他实验性重型坦克及超级重型坦克",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/VK_36.01_H_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "克虏伯钢铁厂",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "000d8e50ba5a52d13079a44e0f4175ef",
+            "Name": "克虏伯钢铁厂",
+            "Location": "埃森(Essen)",
+            "Description": "1945年5月拍摄的照片中可见VK 36.01的炮塔与Panzer VIII Maus超级重型坦克的炮塔以及Jagdtiger坦克的炮盾并排摆放",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/VK_36.01_H_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Panzer VIII Maus",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "827c28a3bd204899289bfff4bc2c2269",
+            "Name": "Panzer VIII Maus",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "超级重型坦克",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/VK_36.01_H_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Jagdtiger坦克",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "cfa23db66f5bd029d577f80f1b990b07",
+            "Name": "Jagdtiger坦克",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "坦克的炮盾",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/VK_36.01_H_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "亨舍尔公司",
+        "predicate": "制造",
+        "object": "VK 36.01 (H)"
+      },
+      {
+        "subject": "VK 36.01 (H)",
+        "predicate": "位于",
+        "object": "克虏伯钢铁厂"
+      },
+      {
+        "subject": "亨舍尔公司",
+        "predicate": "制造",
+        "object": "VK 45.01"
+      },
+      {
+        "subject": "VK 36.01 (H)",
+        "predicate": "发展为",
+        "object": "VK 45.01"
+      },
+      {
+        "subject": "VK 45.01",
+        "predicate": "发展为",
+        "object": "Tiger I坦克"
+      }
+    ]
+  }
+}

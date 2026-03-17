@@ -1,0 +1,148 @@
+{
+  "dealStatus": 1,
+  "task_id": "498d9793-87da-4cd9-8885-c59d315808bf",
+  "text_id": "Ilyushin_PAK_VTA_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "PAK VTA",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "1bc5d202fe7cfa8fa35e5dd86375972d",
+            "Name": "PAK VTA",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "重型运输机",
+              "国家起源": "俄罗斯",
+              "制造商": "伊利乌申(Ilyushin)",
+              "研发状态": "正在开发中",
+              "主要用户": "俄罗斯航空航天部队(Russian Aerospace Forces)",
+              "全称": "Perspektivnyy aviatsionnyy kompleks voyenno-transportnoy aviatsii",
+              "设计特点": "机体结构沿用Il-106的设计,配备新型发动机和先进的航空电子设备",
+              "项目进展": "原计划到2024年生产80架该机型,2016年基于Il-106的设计,2018年宣布为Il-106的深度改进版本",
+              "首飞时间": "预计在2024至2026年间进行",
+              "最新进展": "2020年8月4日俄罗斯国防部批准技术要求,研究阶段于2020年12月结束",
+              "性能参数": "具备空中加油能力,航程5000公里内运送至少80吨货物,货舱长度27.5米,宽度5.8米,高度4.4米,搭载四台Aviadvigatel PD35涡轮风扇发动机,最大飞行高度12000米,巡航速度850公里/小时",
+              "数据来源": "aircraft_weapon_wiki_20251212/Ilyushin_PAK_VTA_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "俄罗斯航空航天部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "ca323ec5380e849e57be656f9ca3d6c2",
+            "Name": "俄罗斯航空航天部队",
+            "ServiceBranch": "空军",
+            "Country": "俄罗斯",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Ilyushin_PAK_VTA_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "伊利乌申(Ilyushin)",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "7069dff2534c224c54cc665db9f17bd9",
+            "Name": "伊利乌申(Ilyushin)",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "Il-106, PAK VTA",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Ilyushin_PAK_VTA_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Aviadvigatel PD35",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "41af0bcd88e636906584d7f35a5be1a1",
+            "Name": "Aviadvigatel PD35",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Aviadvigatel",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "推力": "2025千牛顿",
+              "数据来源": "aircraft_weapon_wiki_20251212/Ilyushin_PAK_VTA_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "俄罗斯",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "260e6cbb15a8a3b979eab0dce76d7b5e",
+            "Name": "俄罗斯",
+            "Code": "RU",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Ilyushin_PAK_VTA_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "PAK VTA",
+        "predicate": "制造",
+        "object": "伊利乌申(Ilyushin)"
+      },
+      {
+        "subject": "PAK VTA",
+        "predicate": "隶属",
+        "object": "俄罗斯航空航天部队"
+      },
+      {
+        "subject": "PAK VTA",
+        "predicate": "使用",
+        "object": "Aviadvigatel PD35"
+      },
+      {
+        "subject": "俄罗斯航空航天部队",
+        "predicate": "隶属",
+        "object": "俄罗斯"
+      }
+    ]
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "dealStatus": 1,
+  "task_id": "4cd9c5a6-d88d-4475-af9a-fae37a73eb45",
+  "text_id": "AN_APG-78_1",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AN/APG-78",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "2efd18d2b3ec6c056c59350621433b02",
+            "Name": "AN/APG-78",
+            "Model": "AN/APG-78",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "洛克希德·马丁导弹和火控系统公司, 诺斯罗普·格鲁曼电子系统分部",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "Ka 波段，35GHz 中心频率",
+            "Range": "55km² 范围内",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "AH-64D “阿帕奇”武装直升机",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "“长弓”火控雷达",
+              "英文名称": "Longbow Fire-Control Radar",
+              "研制年代": "20世纪90年代",
+              "描述": "AN/APG-78 雷达是 “长弓”“发射后不管” 反装甲系统的一部分，主要用来装备 AH-64D “阿帕奇”武装直升机。该系统的各部件均安装在旋翼轴顶上的轮胎状的雷达罩中，主要包括：①低旁瓣毫米波天线：②固态发射机，功率放大模块由 16 片单片 MIMIC 组成：③阵列处理模块：④低功率射频部件，包括稳定本振 STALO。该雷达能提供快速目标区域搜索、自动对地面或空中目标进行探测、分类和排序、固定目标和动目标探测以及导弹发射后不管能力。另外，还配有一个无线电干涉仪(AN/APR-48A)，以对有辐射特性的目标进行双机三角形法定位与识别。直升机探测系统具有低截获概率特性，综合雷达与 RFI 所获得的信息，可对目标进行三维定位与精确识别。",
+              "数据来源": "世界航母雷达与电子战系统手册/AN_APG-78_1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AN/APG-73",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "20aa870b3249a1ae9ff96855e17f667a",
+            "Name": "AN/APG-73",
+            "Model": "AN/APG-73",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "雷声公司",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "X 波段(8~12.5GHz)",
+            "Range": ">111km",
+            "Altitude": "",
+            "Diameter": "71cm",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "F/A-18C/D/E/F “大黄蜂”飞机",
+            "Time": "",
+            "Status": "仍在包括美国、澳大利亚、加拿大、芬兰、马来西亚、瑞士和泰国等在内的国家服役",
+            "image_url": "",
+            "ExtendInfo": {
+              "扫描方式": "机械扫描",
+              "处理机": "运算速度：6000万次/秒复数运算。A/D 变换：5MHz(空空)：58MHz(空地)。存储器：信号处理机为 1MB：数据处理机为 2MB",
+              "LRU": "5 个(不含天线)：发射机、运动传感分系统、电源、数据处理机、接收机",
+              "MTBF": "100h(期望值)",
+              "体积": "0.126m^{3}(天线除外)",
+              "重量": "154kg(天线除外)：227kg(雷达整机)",
+              "数据来源": "世界航母雷达与电子战系统手册/AN_APG-78_1"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AN/APG-78",
+        "predicate": "驻扎",
+        "object": "AH-64D “阿帕奇”武装直升机"
+      },
+      {
+        "subject": "AN/APG-73",
+        "predicate": "驻扎",
+        "object": "F/A-18C/D/E/F “大黄蜂”飞机"
+      }
+    ]
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "dealStatus": 1,
+  "task_id": "b9f9d7f2-fdee-499f-b3f4-545624be0ee6",
+  "text_id": "SIGMA_155_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "SIGMA 155",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "10e2092a34f97c00085a53dac7f227d4",
+            "Name": "SIGMA 155",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Elbit Systems",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "产地": "以色列",
+              "口径": "155毫米(6.1英寸)",
+              "最大射程": "80公里(50英里)",
+              "射速": "每分钟8发",
+              "最大携弹量": "40发",
+              "服役时间": "自2025年起",
+              "预计服役年限": "至少50年",
+              "搭载平台": "Oshkosh Corporation制造的1010吨级后勤运输车",
+              "操作人员": "任务指挥官、炮手、驾驶员三人",
+              "射程(基本型)": "40公里(25英里)",
+              "射程(出口型)": "80公里(50英里)",
+              "首次实弹测试时间": "2024年6月",
+              "数据来源": "Artillery_weapon_wiki_20251211/SIGMA_155_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "以色列国防军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "fe4a847457f79e98b9b7efb19934a7a4",
+            "Name": "以色列国防军",
+            "ServiceBranch": "陆军",
+            "Country": "以色列",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Artillery_weapon_wiki_20251211/SIGMA_155_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Elbit Systems",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "ac3c248df2ba5b8a3949cf0aa13a8684",
+            "Name": "Elbit Systems",
+            "Country": "以色列",
+            "FoundedYear": "",
+            "BusinessScope": "国防系统制造",
+            "KeyProducts": "SIGMA 155自行推进榴弹炮",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Artillery_weapon_wiki_20251211/SIGMA_155_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Oshkosh Corporation",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "36e5974318871e70792310dde7085005",
+            "Name": "Oshkosh Corporation",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "军事车辆制造",
+            "KeyProducts": "1010吨级后勤运输车",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Artillery_weapon_wiki_20251211/SIGMA_155_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "SIGMA 155",
+        "predicate": "制造",
+        "object": "Elbit Systems"
+      },
+      {
+        "subject": "SIGMA 155",
+        "predicate": "驻扎",
+        "object": "以色列国防军"
+      },
+      {
+        "subject": "SIGMA 155",
+        "predicate": "使用",
+        "object": "Oshkosh Corporation制造的1010吨级后勤运输车"
+      }
+    ]
+  }
+}

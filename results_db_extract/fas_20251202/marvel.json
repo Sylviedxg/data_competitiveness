@@ -1,0 +1,139 @@
+{
+  "dealStatus": 1,
+  "task_id": "09eb5f69-1b8c-4bae-ab0b-a945308a2ddb",
+  "text_id": "marvel",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Marvel Scorpion MBD",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "00639ada0917c0fffa06d50ad1eeb2ce",
+            "Name": "Marvel Scorpion MBD",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "用途": "海上与陆地任务",
+              "数据来源": "fas_20251202/marvel"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Scorpion无人机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "7c1de8082edaf958b490254245077e94",
+            "Name": "Scorpion无人机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "机体结构": "允许在小型场地(如直升机停机坪)上正常运行",
+              "数据来源": "fas_20251202/marvel"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Freewing公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "85468c71a4ca69a86d4c03d28f9952cf",
+            "Name": "Freewing公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "开发无人机系统",
+            "KeyProducts": "Scorpion无人机",
+            "MajorCustomers": "Matra BAe Dynamics公司",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/marvel"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Matra BAe Dynamics公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "5b6ece2d3822717d6e11f135fff8be2f",
+            "Name": "Matra BAe Dynamics公司",
+            "Country": "法国",
+            "FoundedYear": "",
+            "BusinessScope": "导弹及无人机制造",
+            "KeyProducts": "",
+            "MajorCustomers": "欧洲和中东地区",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/marvel"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MBD公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "03f4bd78b0d4bb95bd1d430e537866c6",
+            "Name": "MBD公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "无人机系统销售",
+            "KeyProducts": "",
+            "MajorCustomers": "欧洲和中东地区",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/marvel"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Matra BAe Dynamics公司",
+        "predicate": "销售",
+        "object": "Scorpion无人机"
+      },
+      {
+        "subject": "Freewing公司",
+        "predicate": "授权",
+        "object": "Matra BAe Dynamics公司"
+      },
+      {
+        "subject": "MBD公司",
+        "predicate": "销售",
+        "object": "Scorpion无人机"
+      }
+    ]
+  },
+  "error_msg": ""
+}

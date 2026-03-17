@@ -1,0 +1,161 @@
+{
+  "dealStatus": 1,
+  "task_id": "9f250d04-1ef5-4de8-a1da-7043e6620cd4",
+  "text_id": "AV-TM_300_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AV-TM 300",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "ccad2dedbf3e086bad2335dfe7fc6e2d",
+            "Name": "AV-TM 300",
+            "c_name": "",
+            "e_name": "",
+            "category": "巡航导弹",
+            "origin_country": "",
+            "manufacturer": "Avibras",
+            "length": "5400毫米",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "直径": "450毫米",
+              "翼展": "1250毫米",
+              "质量": "1140公斤",
+              "弹头重量": "200500公斤",
+              "发动机": "TJ1000涡轮喷气发动机(推力为1,000磅力)",
+              "推进剂": "第一级:固体燃料; 第二级:涡轮喷气发动机",
+              "最大飞行速度": "0.85马赫",
+              "作战范围": "30300公里(具体取决于发动机性能)",
+              "制导系统": "GPS/惯性导航系统(INS)",
+              "精度": "小于30米",
+              "发射平台": "Astros II; JAS 39 Gripen",
+              "用途": "战术巡航导弹",
+              "昵称": "Matador",
+              "国家": "巴西",
+              "现状": "仍处于测试阶段,尚未正式列装",
+              "研发历史": "自2001年起正式投入研发",
+              "所属国家": "巴西",
+              "数据来源": "weapon_other_wiki_20251214/AV-TM_300_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Astros II",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "fa9bf12bc0bbecf80a32920d4285277b",
+            "Name": "Astros II",
+            "c_name": "",
+            "e_name": "",
+            "category": "导弹防御系统",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "国家": "巴西",
+              "数据来源": "weapon_other_wiki_20251214/AV-TM_300_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "JAS 39 Gripen",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "29c6073ec61f22e5feeb58fc589a153c",
+            "Name": "JAS 39 Gripen",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "国家": "巴西",
+              "所属国家": "巴西",
+              "数据来源": "weapon_other_wiki_20251214/AV-TM_300_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Avibras",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a56a0907d9edf1de97068f307cf14b8c",
+            "Name": "Avibras",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "导弹研发与制造",
+            "KeyProducts": "AV-TM 300巡航导弹",
+            "MajorCustomers": "巴西陆军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/AV-TM_300_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "巴西陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "b3f814c413cf2d5faaf7cc19b363e87f",
+            "Name": "巴西陆军",
+            "ServiceBranch": "陆军",
+            "Country": "巴西",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/AV-TM_300_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AV-TM 300",
+        "predicate": "制造",
+        "object": "Avibras"
+      },
+      {
+        "subject": "AV-TM 300",
+        "predicate": "搭载",
+        "object": "Astros II"
+      },
+      {
+        "subject": "AV-TM 300",
+        "predicate": "搭载",
+        "object": "JAS 39 Gripen"
+      },
+      {
+        "subject": "巴西陆军",
+        "predicate": "使用",
+        "object": "AV-TM 300"
+      }
+    ]
+  },
+  "error_msg": ""
+}

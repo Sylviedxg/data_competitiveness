@@ -1,0 +1,159 @@
+{
+  "dealStatus": 1,
+  "task_id": "46b6e7c7-9464-4a1d-a22c-fd99b8422de9",
+  "text_id": "c-38",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "C38A",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "e6afb3f587dfeaf8605e3cc3d2d6dcfe",
+            "Name": "C38A",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造国家": "美国",
+              "制造商": "Tracor Inc.",
+              "机组人员": "两名",
+              "乘客容量": "八名",
+              "符合标准": "联邦航空管理局(FAA)制定的商业飞行标准",
+              "航空电子设备": "美军专用的全球定位系统(GPS)战术空中导航系统安全通信系统以及敌我识别系统",
+              "动力系统": "两台 AlliedSignal TFE 73140R200G 涡轮风扇发动机",
+              "燃油容量": "4,247 千克",
+              "巡航速度": "约 867 公里/小时",
+              "最大航程": "IFR(仪表飞行规则)条件下:5,465 公里;VFR(目视飞行规则)条件下:6,034 公里",
+              "最大升限": "13,716 米",
+              "翼展": "16.64 米",
+              "机身长度": "16.96 米",
+              "高度": "5.54 米",
+              "最大起飞重量": "11,179 千克",
+              "有效载荷": "1,496 千克;最大载荷可达 4,247 千克",
+              "价格": "11,750,000 美元",
+              "数据来源": "fas_20251202/c-38"
+            }
+          }
+        ]
+      },
+      {
+        "name": "全球定位系统",
+        "type": "导航系统",
+        "attributes": [
+          {
+            "ID": "455a3c6657bb095209595c1e1bd8c0ce",
+            "Name": "全球定位系统",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "AidType": "GPS战术空中导航系统",
+            "Frequency": "",
+            "Channel": "",
+            "Range": "",
+            "Modulation": "",
+            "Azimuth": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/c-38"
+            }
+          }
+        ]
+      },
+      {
+        "name": "敌我识别系统",
+        "type": "敌我识别系统",
+        "attributes": [
+          {
+            "ID": "97c7b1306c47be0c16ad4ab2c3fbbbf1",
+            "Name": "敌我识别系统",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Mode": "",
+            "Crypto": "",
+            "ReplyDelay": "",
+            "Sensitivity": "",
+            "PeakPower": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/c-38"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Tracor Inc.",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "03e7348dd99e47d01d5ecd6bfaf49253",
+            "Name": "Tracor Inc.",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机改装",
+            "KeyProducts": "C38A",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/c-38"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "C38A",
+        "predicate": "制造",
+        "object": "Tracor Inc."
+      },
+      {
+        "subject": "C38A",
+        "predicate": "使用",
+        "object": "全球定位系统"
+      },
+      {
+        "subject": "C38A",
+        "predicate": "使用",
+        "object": "敌我识别系统"
+      }
+    ]
+  }
+}

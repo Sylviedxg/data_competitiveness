@@ -1,0 +1,119 @@
+{
+  "dealStatus": 1,
+  "task_id": "6738a051-4236-4af9-8792-aa17ee3b4f05",
+  "text_id": "920430-cr",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "SSN21海狼级潜艇",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "59a2d511a04e59dd2ecdafeb545410a6",
+            "Name": "SSN21海狼级潜艇",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "海狼级潜艇",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "SSN21",
+              "数据来源": "fas_20251202/920430-cr"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Electric Boat",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "9e2dd3b2bb3e477ed62a10520c3a44fc",
+            "Name": "Electric Boat",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "潜艇制造",
+            "KeyProducts": "SSN21海狼级潜艇",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/920430-cr"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "3d8e86e1504e1c49c4e95645958a2e76",
+            "Name": "美国",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/920430-cr"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Electric Boat公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a212818d882106821c48a671913c957a",
+            "Name": "Electric Boat公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "潜艇制造",
+            "KeyProducts": "SSN21海狼级潜艇",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/920430-cr"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "SSN21海狼级潜艇",
+        "predicate": "制造",
+        "object": "Electric Boat"
+      },
+      {
+        "subject": "Electric Boat",
+        "predicate": "制造",
+        "object": "SSN21海狼级潜艇"
+      }
+    ]
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "dealStatus": 1,
+  "task_id": "fdef8829-a4e4-4f9a-bd86-e0e46cb3f989",
+  "text_id": "King_Faisal_Air_Base_Jordan",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "法伊萨尔国王空军基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "0a90002026ec59d70babc1632de7768b",
+            "Name": "法伊萨尔国王空军基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "空军基地",
+              "运营方": "约旦皇家空军(Royal Jordanian Air Force)",
+              "地理位置": "约旦境内，马安省(Maan Governorate),靠近阿尔贾夫尔(AlJafr)地区",
+              "数据来源": "military_supply_depot_251217/King_Faisal_Air_Base_Jordan"
+            }
+          }
+        ]
+      },
+      {
+        "name": "KC-130J赫拉克勒斯运输机",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "3ca5654be66b34172a494617223f0a40",
+            "Name": "KC-130J赫拉克勒斯运输机",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "美国海军陆战队",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/King_Faisal_Air_Base_Jordan"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "KC-130J赫拉克勒斯运输机",
+        "predicate": "起飞",
+        "object": "法伊萨尔国王空军基地"
+      },
+      {
+        "subject": "法伊萨尔国王空军基地",
+        "predicate": "位于",
+        "object": "约旦"
+      }
+    ]
+  }
+}

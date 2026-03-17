@@ -1,0 +1,87 @@
+{
+  "dealStatus": 1,
+  "task_id": "f70464ab-5d22-4879-ad9a-56f07ed3335c",
+  "text_id": "DELGA-1_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "DELGA-1",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "8bd246c5d969c4579dc4bad778075b4c",
+            "Name": "DELGA-1",
+            "c_name": "",
+            "e_name": "",
+            "category": "轻型突击车辆",
+            "origin_country": "格鲁吉亚",
+            "manufacturer": "STC Delta研究公司",
+            "length": "",
+            "weight": "极轻",
+            "image_url": "",
+            "ExtendInfo": {
+              "装备时间": "2001年",
+              "装甲": "未配备装甲",
+              "武器配置": "最多可安装两挺机枪、一个自动榴弹发射器或一门反坦克武器",
+              "驱动形式": "4x4及6x6",
+              "运输能力": "部分变体具备更强的运输能力",
+              "防护装甲": "部分变体配备了额外的防护装甲板",
+              "数据来源": "weapon_other_wiki_20251214/DELGA-1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "格鲁吉亚特种部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "972fba4e073864e6866f0f1754872cad",
+            "Name": "格鲁吉亚特种部队",
+            "ServiceBranch": "特种部队",
+            "Country": "格鲁吉亚",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/DELGA-1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "STC Delta研究公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "2c708a9703443608649c1dcd57930aef",
+            "Name": "STC Delta研究公司",
+            "Country": "格鲁吉亚",
+            "FoundedYear": "",
+            "BusinessScope": "研发轻型突击车辆",
+            "KeyProducts": "DELGA-1",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/DELGA-1_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "DELGA-1",
+        "predicate": "制造",
+        "object": "STC Delta研究公司"
+      },
+      {
+        "subject": "DELGA-1",
+        "predicate": "交付",
+        "object": "格鲁吉亚特种部队"
+      }
+    ]
+  },
+  "error_msg": ""
+}

@@ -1,0 +1,106 @@
+{
+  "dealStatus": 1,
+  "task_id": "f844ee68-7c5a-4437-9c05-3dc5fa0e833c",
+  "text_id": "E44-E_81_mm_Mortar_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "E44E",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "6a618ae56881354d8f66ede002ac0391",
+            "Name": "E44E",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "EBO公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "口径": "81毫米",
+              "备注": "现隶属于EAS公司,即希腊武器工业公司[Hellenic Arms Industry]",
+              "数据来源": "Artillery_weapon_wiki_20251211/E44-E_81_mm_Mortar_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "EBO公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e0776d687a649ededc000ea856ed785b",
+            "Name": "EBO公司",
+            "Country": "希腊",
+            "FoundedYear": "",
+            "BusinessScope": "武器制造",
+            "KeyProducts": "E44E迫击炮",
+            "MajorCustomers": "希腊陆军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Artillery_weapon_wiki_20251211/E44-E_81_mm_Mortar_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "EAS公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "fd3dcd4e4eb36af5c7b03cee754828bf",
+            "Name": "EAS公司",
+            "Country": "希腊",
+            "FoundedYear": "",
+            "BusinessScope": "武器制造",
+            "KeyProducts": "E44E迫击炮",
+            "MajorCustomers": "希腊陆军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Artillery_weapon_wiki_20251211/E44-E_81_mm_Mortar_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "希腊陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "c8c68b52a70982e7bf6c3ebb8a41c6e4",
+            "Name": "希腊陆军",
+            "ServiceBranch": "陆军",
+            "Country": "希腊",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Artillery_weapon_wiki_20251211/E44-E_81_mm_Mortar_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "EBO公司",
+        "predicate": "制造",
+        "object": "E44E"
+      },
+      {
+        "subject": "EBO公司",
+        "predicate": "隶属",
+        "object": "EAS公司"
+      },
+      {
+        "subject": "E44E",
+        "predicate": "驻扎",
+        "object": "希腊陆军"
+      }
+    ]
+  }
+}

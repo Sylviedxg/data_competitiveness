@@ -1,0 +1,132 @@
+{
+  "dealStatus": 1,
+  "task_id": "019a0901-8be9-431e-883e-7570711ce524",
+  "text_id": "Seaforth_Barracks",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "西福斯军营",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "f0d9b51da01aea341d1b05b5e0f415cd",
+            "Name": "西福斯军营",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "西福斯,默西塞德郡",
+              "类型": "军营",
+              "运营者": "英国陆军",
+              "历史": "该军营最初建于1882年,作为骑兵部队的驻扎地;19世纪末,皇家驻防炮兵和皇家野战炮兵的部队也曾驻扎于此。1910年起,该军营成为利物浦国王团的驻地,并在第一次世界大战期间成为利物浦地区的主要新兵招募中心。1958年,军营停止使用,其场地被改作住宅开发用途",
+              "数据来源": "military_supply_depot_251217/Seaforth_Barracks"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "b5591f51426f9646f887858f64ecc4e7",
+            "Name": "英国陆军",
+            "ServiceBranch": "陆军",
+            "Country": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Seaforth_Barracks"
+            }
+          }
+        ]
+      },
+      {
+        "name": "利物浦国王团",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "0f80dabfe94a84895544fe0765505c5d",
+            "Name": "利物浦国王团",
+            "ServiceBranch": "陆军",
+            "Country": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Seaforth_Barracks"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第一次世界大战",
+        "type": "事件",
+        "attributes": [
+          {
+            "ID": "107e890ab9df359d6575714f010c8296",
+            "Name": "第一次世界大战",
+            "event_name": "第一次世界大战",
+            "event_type": "战争",
+            "occurrence_time": "1914-1918",
+            "location": "全球多国",
+            "initiator": "同盟国",
+            "participant": "协约国",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Seaforth_Barracks"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "西福斯军营",
+        "predicate": "驻扎",
+        "object": "皇家驻防炮兵"
+      },
+      {
+        "subject": "西福斯军营",
+        "predicate": "驻扎",
+        "object": "皇家野战炮兵"
+      },
+      {
+        "subject": "西福斯军营",
+        "predicate": "驻扎",
+        "object": "利物浦国王团"
+      },
+      {
+        "subject": "利物浦国王团",
+        "predicate": "位于",
+        "object": "西福斯军营"
+      },
+      {
+        "subject": "英国陆军",
+        "predicate": "运营",
+        "object": "西福斯军营"
+      },
+      {
+        "subject": "西福斯军营",
+        "predicate": "参与",
+        "object": "第一次世界大战"
+      }
+    ]
+  }
+}

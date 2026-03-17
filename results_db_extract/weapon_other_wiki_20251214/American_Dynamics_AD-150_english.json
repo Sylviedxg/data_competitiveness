@@ -1,0 +1,138 @@
+{
+  "dealStatus": 1,
+  "task_id": "cfbecfc9-7855-4105-aa5c-f534cd2c49b3",
+  "text_id": "American_Dynamics_AD-150_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AD150",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "1d879e4dd79f81fc9f0455ba5ef13b89",
+            "Name": "AD150",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "国籍": "美国",
+              "制造商": "American Dynamics Flight Systems",
+              "类型": "可垂直起降(VTOL)无人机(Unmanned Aerial Vehicle, UAV)",
+              "长度": "14英尺6英寸(4.42米)",
+              "翼展": "17英尺6英寸(5.34米)",
+              "高度": "4英尺9英寸(1.49米)",
+              "总重量": "2,250磅(1,020千克)",
+              "动力系统": "1台Pratt Whitney Canada PW200涡轮轴发动机,输出功率750马力(560千瓦)",
+              "最大速度": "345英里/小时(556公里/小时)",
+              "续航时间": "4小时",
+              "最大飞行高度": "20,000英尺(6,100米)",
+              "人员配置": "无",
+              "数据来源": "weapon_other_wiki_20251214/American_Dynamics_AD-150_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "American Dynamics Flight Systems",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "64cec497f32325082b296037a9254caa",
+            "Name": "American Dynamics Flight Systems",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "无人机研发",
+            "KeyProducts": "AD150",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/American_Dynamics_AD-150_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军陆战队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "9350554357d9e2c77b1d4a7582d951e6",
+            "Name": "美国海军陆战队",
+            "ServiceBranch": "海军陆战队",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/American_Dynamics_AD-150_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Pratt Whitney Canada PW200",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "4f8529bca7afb5884144c018adbe56ce",
+            "Name": "Pratt Whitney Canada PW200",
+            "c_name": "",
+            "e_name": "",
+            "category": "涡轮轴发动机",
+            "origin_country": "加拿大",
+            "manufacturer": "Pratt & Whitney Canada",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "输出功率": "750马力(560千瓦)",
+              "数据来源": "weapon_other_wiki_20251214/American_Dynamics_AD-150_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AD150",
+        "predicate": "制造",
+        "object": "American Dynamics Flight Systems"
+      },
+      {
+        "subject": "AD150",
+        "predicate": "使用",
+        "object": "Pratt Whitney Canada PW200"
+      },
+      {
+        "subject": "American Dynamics Flight Systems",
+        "predicate": "制造",
+        "object": "AD150"
+      },
+      {
+        "subject": "AD150",
+        "predicate": "使用",
+        "object": "美国海军陆战队"
+      },
+      {
+        "subject": "马里兰大学",
+        "predicate": "资助",
+        "object": "AD150"
+      }
+    ]
+  },
+  "error_msg": ""
+}

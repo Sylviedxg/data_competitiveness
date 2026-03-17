@@ -1,0 +1,93 @@
+{
+  "dealStatus": 1,
+  "task_id": "c615a87d-b335-463e-b4d3-60bd0c6c0d47",
+  "text_id": "gau-8",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "GAU8复仇者机枪",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "b35c56d3054b3339ad7d58b13ca87679",
+            "Name": "GAU8复仇者机枪",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "射速": "每分钟1800发子弹",
+              "弹药供弹方式": "无链式供弹系统(Linkless Feed System)",
+              "口径": "30毫米",
+              "可使用的弹药类型": "PGU14B:穿甲燃烧弹(Armor-Piercing Incendiary), PGU13B:高爆燃烧弹(High Explosive Incendiary), PGU15B:训练用弹(Target Practice)",
+              "枪口初速": "1067米/秒",
+              "穿甲能力": "在500米距离上可穿透69毫米厚装甲;在1000米距离上可穿透38毫米厚装甲",
+              "最大射程": "超过1,250米",
+              "精度": "80的子弹在4,000英尺高度的射击范围内能命中目标(误差范围为5密耳)",
+              "炮身重量": "281千克",
+              "炮身长度": "6.40米",
+              "数据来源": "fas_20251202/gau-8"
+            }
+          }
+        ]
+      },
+      {
+        "name": "A10机枪",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "c9230960ace05179aa08c065b28e9850",
+            "Name": "A10机枪",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "射速": "每分钟3900发",
+              "数据来源": "fas_20251202/gau-8"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "GAU8复仇者机枪",
+        "predicate": "使用",
+        "object": "PGU14B"
+      },
+      {
+        "subject": "GAU8复仇者机枪",
+        "predicate": "使用",
+        "object": "PGU13B"
+      },
+      {
+        "subject": "GAU8复仇者机枪",
+        "predicate": "使用",
+        "object": "PGU15B"
+      },
+      {
+        "subject": "A10机枪",
+        "predicate": "使用",
+        "object": "PGU14B"
+      },
+      {
+        "subject": "A10机枪",
+        "predicate": "使用",
+        "object": "PGU13B"
+      }
+    ]
+  },
+  "error_msg": ""
+}

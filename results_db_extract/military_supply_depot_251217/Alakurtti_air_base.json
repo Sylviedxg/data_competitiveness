@@ -1,0 +1,180 @@
+{
+  "dealStatus": 1,
+  "task_id": "8c31b8d5-cd2e-416f-8ea4-79965cb17df5",
+  "text_id": "Alakurtti_air_base",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "阿拉库尔蒂",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "c0e345f832becac281a9f68bff1fb7aa",
+            "Name": "阿拉库尔蒂",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "俄罗斯摩尔曼斯克州(Murmansk Oblast)",
+              "基地类型": "海军航空基地",
+              "所有者": "俄罗斯国防部(Ministry of Defence)",
+              "运营方": "俄罗斯海军(Russian Navy)",
+              "建造时间": "1940年",
+              "使用时间": "1940年至2014年",
+              "海拔高度": "164米(538英尺)",
+              "跑道长度": "1230米,采用混凝土材料建造",
+              "主要用途": "部署轰炸机(如苏霍伊Su-24)和直升机(如米-24米-8),主要执行对周边地区的轰炸任务",
+              "现状": "目前该基地由约3000名无线电电子专家驻守。根据报道,该基地的兵力可能在未来增加到7000人",
+              "数据来源": "military_supply_depot_251217/Alakurtti_air_base"
+            }
+          }
+        ]
+      },
+      {
+        "name": "苏霍伊Su-24",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "25ba1171685c652ca6348cbaf50184ed",
+            "Name": "苏霍伊Su-24",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "轰炸机",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Alakurtti_air_base"
+            }
+          }
+        ]
+      },
+      {
+        "name": "米-24",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "c7cac58964e509d536a0b54e9afa6488",
+            "Name": "米-24",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "直升机",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Alakurtti_air_base"
+            }
+          }
+        ]
+      },
+      {
+        "name": "米-8",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "7052eac5ba9caadd4729b96a95506f92",
+            "Name": "米-8",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "直升机",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Alakurtti_air_base"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第22空军部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "7c3867cb2dd48fffdf5b75d7314e46ff",
+            "Name": "第22空军部队",
+            "ServiceBranch": "空军",
+            "Country": "苏联",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Alakurtti_air_base"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "阿拉库尔蒂",
+        "predicate": "驻扎",
+        "object": "苏霍伊Su-24"
+      },
+      {
+        "subject": "阿拉库尔蒂",
+        "predicate": "驻扎",
+        "object": "米-24"
+      },
+      {
+        "subject": "阿拉库尔蒂",
+        "predicate": "驻扎",
+        "object": "米-8"
+      },
+      {
+        "subject": "阿拉库尔蒂",
+        "predicate": "隶属",
+        "object": "第22空军部队"
+      }
+    ]
+  }
+}

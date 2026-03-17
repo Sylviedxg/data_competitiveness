@@ -1,0 +1,140 @@
+{
+  "dealStatus": 1,
+  "task_id": "5984bc43-6653-49ab-b767-964d742c48f0",
+  "text_id": "q-16",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "RQ16 THawk",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "b9aa373118f32194804d31b65d63961b",
+            "Name": "RQ16 THawk",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "2009年2月5日",
+            "image_url": "",
+            "ExtendInfo": {
+              "重量": "11公斤(25磅)",
+              "速度": "74公里/小时(46英里/小时)",
+              "最大飞行高度": "1500米(5000英尺)",
+              "续航时间": "约40分钟",
+              "动力系统": "采用Bower公司生产的双活塞发动机(型号:3W56,排量56立方厘米,输出功率3千瓦/4马力)",
+              "英文名称": "RQ16 THawk",
+              "中文名称": "RQ16 THawk",
+              "数据来源": "designation-systems_20251217/q-16"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Honeywell",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "2b8363cbff4338297be7d42c5325be5a",
+            "Name": "Honeywell",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "研发和生产无人机及相关设备",
+            "KeyProducts": "RQ16 THawk",
+            "MajorCustomers": "美国海军、美国陆军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/q-16"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "87f42418c4f50214febc85ebc1a2197c",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/q-16"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "0c3a655ebc4a7255d61dad5cf48b5f88",
+            "Name": "美国陆军",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/q-16"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Bower公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "5440faf4acd8317d0191bef13667a51b",
+            "Name": "Bower公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "生产发动机",
+            "KeyProducts": "双活塞发动机(型号:3W56)",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/q-16"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "RQ16 THawk",
+        "predicate": "制造",
+        "object": "Honeywell"
+      },
+      {
+        "subject": "RQ16 THawk",
+        "predicate": "使用",
+        "object": "Bower公司"
+      },
+      {
+        "subject": "RQ16 THawk",
+        "predicate": "驻扎",
+        "object": "美国海军"
+      },
+      {
+        "subject": "RQ16 THawk",
+        "predicate": "驻扎",
+        "object": "美国陆军"
+      }
+    ]
+  }
+}

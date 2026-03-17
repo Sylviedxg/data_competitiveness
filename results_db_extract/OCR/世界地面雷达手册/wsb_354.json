@@ -1,0 +1,129 @@
+{
+  "dealStatus": 1,
+  "task_id": "15bd71bb-4060-4920-a48f-b6aa015ae18a",
+  "text_id": "未识别型号_354",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Pawn Shop",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "20cadd27c4f814891385eef72ea48376",
+            "Name": "Pawn Shop",
+            "Model": "Pawn Shop",
+            "Alias": "",
+            "Category": "导弹制导雷达",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "部署位置": "莫斯科周围",
+              "天线数量": "三个",
+              "天线形状": "球形",
+              "设计特点": "模块式设计，各组成部分可以在需要前生产和贮存，并能隐藏和迅速组装起来",
+              "装备情况": "用于X—3反导防御系统，与“平双”雷达配合使用",
+              "研制单位": "苏联",
+              "研制时间": "1984年",
+              "数据来源": "世界地面雷达手册/wsb_354"
+            }
+          }
+        ]
+      },
+      {
+        "name": "X—3",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "0e890a97188ac6b352e1d35f1139ae78",
+            "Name": "X—3",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "装备情况": "与“平双”雷达配合使用",
+              "数据来源": "世界地面雷达手册/wsb_354"
+            }
+          }
+        ]
+      },
+      {
+        "name": "平双",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "d7b932c6892a14ed44f8c68a4498fdd3",
+            "Name": "平双",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "装备情况": "与“Pawn Shop”雷达配合使用",
+              "数据来源": "世界地面雷达手册/wsb_354"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Pawn Shop",
+        "predicate": "驻扎",
+        "object": "莫斯科周围"
+      },
+      {
+        "subject": "Pawn Shop",
+        "predicate": "协同",
+        "object": "平双"
+      },
+      {
+        "subject": "X—3",
+        "predicate": "协同",
+        "object": "平双"
+      }
+    ]
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "dealStatus": 1,
+  "task_id": "d0a770cb-5731-4688-b3e0-c201be716484",
+  "text_id": "Hanyang_HY4330_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "汉阳HY4330",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "83cc0b69be2bf33c1b1f274a18c91e5d",
+            "Name": "汉阳HY4330",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "汉阳特种车辆研究所(Hanyang Special Purpose Vehicle Institute)",
+            "length": "9.4米",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "质量": "16吨(空车状态)",
+              "宽度": "2.8米",
+              "高度": "3.75米",
+              "乘员人数": "14人",
+              "发动机": "德国杜茨(Deutz)BF12L513C柴油发动机,功率为540马力(400千瓦)",
+              "载荷能力": "60吨",
+              "最大行驶距离": "装载货物时可达1000公里(621英里)",
+              "最高时速": "69公里/小时",
+              "使用单位": "中国人民解放军火箭部队(Peoples Liberation Army Rocket Force)",
+              "搭载导弹型号": "DF31A型洲际弹道导弹",
+              "用途": "提升中国的核威慑能力(尤其是二次打击能力)",
+              "升级版本": "汉阳HY4260",
+              "生产情况": "产量一直较低",
+              "特点": "8x8轮式重型牵引车,具有更强的牵引能力",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Hanyang_HY4330_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DF31A型洲际弹道导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "019329d2af8fb67e4e16ea4a9bf9daf5",
+            "Name": "DF31A型洲际弹道导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载平台": "汉阳HY4330",
+              "能力": "具备反舰作战能力",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Hanyang_HY4330_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "中国人民解放军火箭部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "e8da30de323be8fcce582b7ad0d4ed4b",
+            "Name": "中国人民解放军火箭部队",
+            "ServiceBranch": "火箭军",
+            "Country": "中国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Hanyang_HY4330_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "汉阳特种车辆研究所",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "ebdda524e561fae96a61f5794f1d4ef3",
+            "Name": "汉阳特种车辆研究所",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "研发生产重型军用牵引车",
+            "KeyProducts": "汉阳HY4330",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Hanyang_HY4330_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "汉阳HY4330",
+        "predicate": "制造",
+        "object": "汉阳特种车辆研究所"
+      },
+      {
+        "subject": "汉阳HY4330",
+        "predicate": "驻扎",
+        "object": "中国人民解放军火箭部队"
+      },
+      {
+        "subject": "汉阳HY4330",
+        "predicate": "使用",
+        "object": "DF31A型洲际弹道导弹"
+      },
+      {
+        "subject": "DF31A型洲际弹道导弹",
+        "predicate": "使用",
+        "object": "汉阳HY4330"
+      }
+    ]
+  }
+}

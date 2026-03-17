@@ -1,0 +1,76 @@
+{
+  "dealStatus": 1,
+  "task_id": "e8dfe860-fcc2-4e9d-bac1-700ba8eb1e8f",
+  "text_id": "sd-5",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Fairchild SD5 Osprey",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "a613c64c5e1f89f159d186058b02519f",
+            "Name": "Fairchild SD5 Osprey",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "Fairchild公司",
+            "length": "11米(36英尺)",
+            "weight": "4000千克(9000磅)",
+            "image_url": "图片来源:美国陆军",
+            "ExtendInfo": {
+              "翼展": "7.3米(24英尺)",
+              "高度": "2.4米(8英尺)",
+              "最大飞行速度": "0.7马赫(约700公里/小时)",
+              "最大飞行高度": "10700米(35000英尺)",
+              "航程": "1600公里(1000英里)",
+              "动力系统": "Pratt Whitney J60涡轮喷气发动机(推力:13.3千牛顿/3000磅力)",
+              "武器与传感器配置": "该无人机配备了红外扫描仪侧视雷达以及光学测绘系统。传感器采集的数据可以通过无线电传输,也可以在回收后进行进一步分析。",
+              "数据来源": "designation-systems_20251217/sd-5"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Fairchild公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e4085e907fb485f466b1bc55e0e4d45c",
+            "Name": "Fairchild公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "开发喷气式侦察无人机",
+            "KeyProducts": "Fairchild SD5 Osprey",
+            "MajorCustomers": "美国陆军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/sd-5"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Fairchild公司",
+        "predicate": "制造",
+        "object": "Fairchild SD5 Osprey"
+      },
+      {
+        "subject": "Fairchild SD5 Osprey",
+        "predicate": "使用",
+        "object": "红外扫描仪侧视雷达"
+      },
+      {
+        "subject": "Fairchild SD5 Osprey",
+        "predicate": "使用",
+        "object": "光学测绘系统"
+      }
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "dealStatus": 1,
+  "task_id": "e4dbca76-99fb-4d08-8081-30d75c3e22e4",
+  "text_id": "未识别型号_202",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "苏-33战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "92c0b5b980ded5ba55566e66cbcea46b",
+            "Name": "苏-33战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "俄罗斯",
+              "装备时间": "20世纪90年代初",
+              "停产时间": "后来停产",
+              "搭载平台": "俄海军“库兹涅佐夫”号航母",
+              "数据来源": "世界航母雷达与电子战系统手册/wsb_202"
+            }
+          }
+        ]
+      },
+      {
+        "name": "库兹涅佐夫号航母",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "3f369eeecb1713256042c257aaf778d9",
+            "Name": "库兹涅佐夫号航母",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "俄罗斯",
+              "装备时间": "20世纪90年代初",
+              "搭载平台": "苏-33战斗机",
+              "数据来源": "世界航母雷达与电子战系统手册/wsb_202"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "苏-33战斗机",
+        "predicate": "驻扎",
+        "object": "库兹涅佐夫号航母"
+      },
+      {
+        "subject": "库兹涅佐夫号航母",
+        "predicate": "使用",
+        "object": "苏-33战斗机"
+      }
+    ]
+  }
+}

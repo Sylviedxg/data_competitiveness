@@ -1,0 +1,97 @@
+{
+  "dealStatus": 1,
+  "task_id": "3261e20c-8ae0-4a89-b53a-da276bcbcf92",
+  "text_id": "FPS5_Radar",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANFPS5",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "8c8de115c993146f910283e8f41ffc16",
+            "Name": "ANFPS5",
+            "Model": "ANFPS5",
+            "Alias": "",
+            "Category": "固定地面搜索雷达",
+            "Role": "",
+            "Manufacturer": "Hazeltine公司",
+            "Comments": "",
+            "Country": "美国",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "20世纪50年代初",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "用途": "远程搜索雷达",
+              "描述": "该雷达的独特之处在于它采用了固定的反射器与可移动的馈源装置来控制雷达波束的方向。通常与ANFPS3搜索雷达配合使用。",
+              "数据来源": "radar_wikipedia_20251210/FPS5_Radar"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Hazeltine公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "d03feaae6437f6eed888d615bbfff2ba",
+            "Name": "Hazeltine公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "研制电子设备",
+            "KeyProducts": "ANFPS5雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radar_wikipedia_20251210/FPS5_Radar"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国空军防空司令部",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "9458d4f9b4bf7edb8a5ddd02d8a5632c",
+            "Name": "美国空军防空司令部",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radar_wikipedia_20251210/FPS5_Radar"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANFPS5",
+        "predicate": "使用",
+        "object": "美国空军防空司令部"
+      },
+      {
+        "subject": "ANFPS5",
+        "predicate": "制造",
+        "object": "Hazeltine公司"
+      }
+    ]
+  },
+  "error_msg": ""
+}

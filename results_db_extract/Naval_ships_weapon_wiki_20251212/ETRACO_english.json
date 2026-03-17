@@ -1,0 +1,73 @@
+{
+  "dealStatus": 1,
+  "task_id": "c6f6afa3-bdb0-4c31-afb8-2bae4188cff0",
+  "text_id": "ETRACO_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ETRACO",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "346c494aa30ce324ba7327fdb00a442f",
+            "Name": "ETRACO",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "法国",
+            "manufacturer": "",
+            "length": "7.33米",
+            "weight": "2,500公斤",
+            "image_url": "",
+            "ExtendInfo": {
+              "速度": "45节(约83公里/小时;52英里/小时)",
+              "载员量": "12名士兵(包括1名驾驶员和11名全副武装的突击队员)",
+              "所属部队": "法国海军特种部队(Commandos Marine)",
+              "装备时间": "1996年",
+              "现状": "被ECUME取代",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/ETRACO_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ECUME",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "0d468418388ef7b361bf1166141085dd",
+            "Name": "ECUME",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "法国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "装备时间": "2015年夏季",
+              "现状": "取代ETRACO",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/ETRACO_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ETRACO",
+        "predicate": "替代",
+        "object": "ECUME"
+      },
+      {
+        "subject": "ETRACO",
+        "predicate": "隶属",
+        "object": "法国海军特种部队(Commandos Marine)"
+      }
+    ]
+  }
+}

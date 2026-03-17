@@ -1,0 +1,194 @@
+{
+  "dealStatus": 1,
+  "task_id": "08e39809-12e5-4590-8103-3b21dba4f096",
+  "text_id": "agm-130",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AGM130",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "463299e5dfc851d8a2519fd9fcd94d51",
+            "Name": "AGM130",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "波音公司",
+            "length": "保密",
+            "weight": "保密",
+            "image_url": "",
+            "ExtendInfo": {
+              "射程": "超过40海里",
+              "最大飞行高度": "30,000英尺(9,091米)",
+              "精度": "极高",
+              "战斗部类型": "BLU109/MK84",
+              "搭载平台": "F15E战斗机",
+              "使用数量": "每架飞机最多可携带两枚",
+              "开发时间": "1984年",
+              "投入使用时间": "1994年",
+              "采购数量": "2,300枚",
+              "开发成本": "1.92048亿美元",
+              "生产成本": "4.43908亿美元",
+              "总采购成本": "6.4747亿美元",
+              "数据来源": "fas_20251202/agm-130"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AGM130LW",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "8d144ae5223d310cba201692b55befb4",
+            "Name": "AGM130LW",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "设计特点": "专为单座战斗机设计，采用更轻量化的结构，具备更好的全天候作战能力",
+              "数据来源": "fas_20251202/agm-130"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AGM130C",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "eda19c0156b2a7e91b5f1a6d8d2ad955",
+            "Name": "AGM130C",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "设计特点": "自主制导型导弹，简化了操作流程，降低了对机组人员的依赖性",
+              "数据来源": "fas_20251202/agm-130"
+            }
+          }
+        ]
+      },
+      {
+        "name": "F15E",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "94dc7dccd0d77b788da321c3a60134e1",
+            "Name": "F15E",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "F15E",
+            "category_code": "",
+            "category_name": "战斗机",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "是",
+            "friend_foe": "友方",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/agm-130"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波音公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "b5b164bd44c8a2e976dc1339a0b845ae",
+            "Name": "波音公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "航空航天与国防产品",
+            "KeyProducts": "AGM130导弹",
+            "MajorCustomers": "美国空军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/agm-130"
+            }
+          }
+        ]
+      },
+      {
+        "name": "西摩约翰逊空军基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "97e56c33cbfe94668bcd6cd4646c1e28",
+            "Name": "西摩约翰逊空军基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "北卡罗来纳州",
+              "所属国家": "美国",
+              "数据来源": "fas_20251202/agm-130"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AGM130",
+        "predicate": "使用",
+        "object": "F15E"
+      },
+      {
+        "subject": "波音公司",
+        "predicate": "制造",
+        "object": "AGM130"
+      },
+      {
+        "subject": "F15E",
+        "predicate": "驻扎",
+        "object": "西摩约翰逊空军基地"
+      },
+      {
+        "subject": "AGM130",
+        "predicate": "驻扎",
+        "object": "西摩约翰逊空军基地"
+      }
+    ]
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "dealStatus": 1,
+  "task_id": "b39c9feb-9748-4641-a972-b9200262c0c9",
+  "text_id": "m-77",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "FGM77龙导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "2212340f149b64259073f5dd9df540d6",
+            "Name": "FGM77龙导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "麦道公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "射程": "最大1000米(3300英尺)",
+              "弹头": "2.45公斤重的线形聚能炸药",
+              "穿透能力": "厚度达600毫米的装甲",
+              "发射装置": "一次性使用的发射管",
+              "制导方式": "通过导弹尾部释放的制导电缆实现精确跟踪与控制",
+              "机动性": "依靠三片可展开的尾翼保持飞行稳定性,同时借助机身两侧的多组小型火箭发动机进行方向调整",
+              "退役时间": "20世纪90年代末",
+              "替代装备": "FGM148标枪导弹",
+              "生产数量": "累计生产了超过20万枚(其中约10万枚用于出口)",
+              "库存情况": "可能仍存有少量该导弹残余库存",
+              "改进计划": "1986年启动改进计划(PIP),旨在延长其使用寿命",
+              "使用情况": "在1991年的沙漠风暴行动中仍被使用",
+              "缺点": "缺乏操作人员保护机制无法有效对抗最先进的装甲",
+              "数据来源": "designation-systems_20251217/m-77"
+            }
+          }
+        ]
+      },
+      {
+        "name": "麦道公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "19d14a6c86baba29a6bb3ce4bfada1d7",
+            "Name": "麦道公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "武器装备研发与制造",
+            "KeyProducts": "FGM77龙导弹",
+            "MajorCustomers": "美国陆军、美国海军陆战队",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-77"
+            }
+          }
+        ]
+      },
+      {
+        "name": "雷神公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "983942cf725f3011f939ec96e23fba34",
+            "Name": "雷神公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "武器装备研发与制造",
+            "KeyProducts": "参与FGM77龙导弹后续生产",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-77"
+            }
+          }
+        ]
+      },
+      {
+        "name": "CMS公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "fcd1fc01dd9de06126f49a06ba54993a",
+            "Name": "CMS公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "技术专利收购与管理",
+            "KeyProducts": "FGM77龙导弹相关技术专利",
+            "MajorCustomers": "麦道公司",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-77"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "FGM77龙导弹",
+        "predicate": "制造",
+        "object": "麦道公司"
+      },
+      {
+        "subject": "FGM77龙导弹",
+        "predicate": "替代",
+        "object": "FGM148标枪导弹"
+      },
+      {
+        "subject": "麦道公司",
+        "predicate": "协同",
+        "object": "雷神公司"
+      },
+      {
+        "subject": "麦道公司",
+        "predicate": "出售",
+        "object": "CMS公司"
+      }
+    ]
+  }
+}

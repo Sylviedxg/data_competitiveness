@@ -1,0 +1,157 @@
+{
+  "dealStatus": 1,
+  "task_id": "062f596f-cb07-4cba-b088-1cca73e44f3e",
+  "text_id": "Indian_Doppler_Radar",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "INDRA",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "29a2bd6fdff7df8c5cbedeaba4fe988e",
+            "Name": "INDRA",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "巴拉特电子有限公司",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "35米至3000米",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "设计单位": "印度国防研究与发展组织下属的电子与雷达开发机构",
+              "类型": "次级监视雷达",
+              "工作频率": "L波段(L-band, NATO标准)",
+              "其他名称": "INDRA(印度多普勒雷达系列)",
+              "探测范围": "最大90公里(针对F16战斗机等机型)",
+              "单次扫描的探测概率": "90",
+              "误报率": "106",
+              "可同时跟踪的目标数量": "最多200个",
+              "系统特性": "完整的相干信号处理系统,频率灵活性强,先进的信号处理技术(MTD/MCFAR),支持二维目标跟踪",
+              "部署与运输": "雷达安装在两轮车辆上,便于运输和快速部署,部署时间约为60分钟",
+              "应用场景": "主要用于印度陆军和印度空军的低空目标监测任务",
+              "历史意义": "INDRA雷达是印度国防研究与发展组织(DRDO)自主研发并批量生产的第一款大型雷达系统,具有里程碑式的意义",
+              "用户情况": "印度陆军和印度空军均装备了该雷达,部分INDRA雷达已出口至斯里兰卡,用于打击当地武装组织的飞行目标",
+              "系统特点": "支持自动跟踪同时扫描(Track While Scan, TWS)功能,集成敌我识别(IFF, Identification Friend or Foe)系统,具有高扫描速率,适用于高速目标的检测,采用脉冲压缩技术(Pulse Compression)以提高探测精度,支持多色PPI(Point-to-Point Image)显示方式,可同时显示MTI(Moving Target Indication)和合成视频图像,具备强大的抗干扰能力(ECCM, Electronic Countermeasures)",
+              "数据来源": "radar_wikipedia_20251210/Indian_Doppler_Radar"
+            }
+          }
+        ]
+      },
+      {
+        "name": "巴拉特电子有限公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "5bf304d33e851f27fe2e6aa3995d1d03",
+            "Name": "巴拉特电子有限公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "雷达系统生产",
+            "KeyProducts": "INDRA雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "巴拉特电子有限公司",
+              "数据来源": "radar_wikipedia_20251210/Indian_Doppler_Radar"
+            }
+          }
+        ]
+      },
+      {
+        "name": "印度陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "112026db43bd2dcc1856d5763fb07cbc",
+            "Name": "印度陆军",
+            "ServiceBranch": "陆军",
+            "Country": "印度",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radar_wikipedia_20251210/Indian_Doppler_Radar"
+            }
+          }
+        ]
+      },
+      {
+        "name": "印度空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "82f332d31bd7c9e59feb256f06595fb6",
+            "Name": "印度空军",
+            "ServiceBranch": "空军",
+            "Country": "印度",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radar_wikipedia_20251210/Indian_Doppler_Radar"
+            }
+          }
+        ]
+      },
+      {
+        "name": "斯里兰卡空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "af21e966d4a8dcea33b0d07e54545fcc",
+            "Name": "斯里兰卡空军",
+            "ServiceBranch": "空军",
+            "Country": "斯里兰卡",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radar_wikipedia_20251210/Indian_Doppler_Radar"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "INDRA",
+        "predicate": "使用",
+        "object": "斯里兰卡空军"
+      },
+      {
+        "subject": "INDRA",
+        "predicate": "使用",
+        "object": "印度陆军"
+      },
+      {
+        "subject": "INDRA",
+        "predicate": "使用",
+        "object": "印度空军"
+      },
+      {
+        "subject": "巴拉特电子有限公司",
+        "predicate": "制造",
+        "object": "INDRA"
+      },
+      {
+        "subject": "印度国防研究与发展组织",
+        "predicate": "设计",
+        "object": "INDRA"
+      }
+    ]
+  },
+  "error_msg": ""
+}

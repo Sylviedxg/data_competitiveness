@@ -1,0 +1,96 @@
+{
+  "dealStatus": 1,
+  "task_id": "e0e617ed-f8ad-433b-a15f-561d91b5380f",
+  "text_id": "未识别型号_104",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AWS-3",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "ba52d219b6ba90ab5cb506b656d2d423",
+            "Name": "AWS-3",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "260km",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl//3fe403c8-df0c-4c2f-ae3b-2294803ea5cd/markdown_18/imgs/img_in_image_box_155_603_516_943.jpg?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2025-11-20T07%3A36%3A36Z%2F-1%2F%2Fae9a248494a3066c7055aa541ceab91d45f29af31114d862837ef71673123905",
+            "ExtendInfo": {
+              "功能": "远程对空搜索、目标指示",
+              "体制频率捷变": "频段 E/F",
+              "研制厂商": "Plessey Radar Ltd.",
+              "装备舰型": "1500t 以上舰艇",
+              "技术特点": "高性能的 E/F 频段脉冲压缩雷达，是 AWS-2 雷达的改进型，适合装备在 1500t 或更高吨位的舰船上，用作远程对空搜索和目标指示。与 AWS-2 雷达相比，AWS-3 雷达由于采用二级线性放大使发射机功率大大提高。此外，还采用了 AWS-5 雷达中的大多数先进技术，特别是在抑制杂波干扰和敌方人为干扰方面具有良好的能力。AWS-3 雷达具有下列特征：①远程探测能力：②高分辨力：③稳定的天线：④编码发射：⑤脉冲压缩接收机：⑥能抑制强电子干扰的频率捷变：⑦能补偿舰艇运动的动目标显示系统：⑧完善的点迹录取器：⑨工作方式可以选择：⑩极化可变。",
+              "天线系统": "稳定的轻型双波束天线，它包括喇叭馈源和双曲面反射体，并且可装敌我识别天线，均安装在稳定的旋转平台上。",
+              "发射机": "包括一个低电平脉冲信号发生器，该信号发生器激励一个二级大功率 E/F 频段线性放大器。所发射的射频脉冲，在甚高频振荡器中产生并由变容二极管提供脉内频率调制。然后，将产生的脉冲和频率调制信号上变频至 E/F 频段。上变频机的输出在二级线性放大器中进行放大。发射机具有在数字控制下工作的综合监视和自动联锁装置。",
+              "接收系统": "接收信号通过双工器与发射信号分开并馈至接收系统。接收包括两个分系统，即接收机、动目标显示处理器和点迹录取器。视频处理电路包括数字相关器、恒虚警率电路和点迹速率控制设备。",
+              "终端显示": "类型：PPI 显示器",
+              "天馈线": "天线类别：双曲面反射体；天线尺寸：5m(宽)×2m(高)；天线转速：10r/min，20r/min；天线增益：32dB(额定值)；波束宽度：方位1.5°；仰角40°(余割平方)；馈源形式：喇叭",
+              "发射机峰值功率": "1.1MW",
+              "质量": "天线：1900kg(包括敌我识别天线)",
+              "数据来源": "世界海用雷达手册/wsb_104"
+            }
+          }
+        ]
+      },
+      {
+        "name": "南京船舶雷达研究所",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "83184d1df8d7268a08ac8fe31d7a2163",
+            "Name": "南京船舶雷达研究所",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "国外舰载雷达手册, 1982： 82. Jane's Weapon Systems, 1982-1983： 552.",
+              "数据来源": "世界海用雷达手册/wsb_104"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AWS-3",
+        "predicate": "制造",
+        "object": "Plessey Radar Ltd."
+      },
+      {
+        "subject": "AWS-3",
+        "predicate": "驻扎",
+        "object": "1500t 以上舰艇"
+      },
+      {
+        "subject": "南京船舶雷达研究所",
+        "predicate": "制造",
+        "object": "AWS-3"
+      }
+    ]
+  }
+}

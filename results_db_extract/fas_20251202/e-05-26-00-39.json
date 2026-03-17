@@ -1,0 +1,130 @@
+{
+  "dealStatus": 1,
+  "task_id": "dd0811da-51c6-4cd0-a009-cb358420250a",
+  "text_id": "e-05-26-00-39",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "凯蒂霍克号",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "610fef19343c3f81cb0d44781b3ea8f1",
+            "Name": "凯蒂霍克号",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "访问中",
+            "service_status_name": "访问",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "美国",
+            "ais_type_code": "",
+            "ais_type_name": "航空母舰",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属部队": "美国第七舰队",
+              "所属国家": "美国",
+              "数据来源": "fas_20251202/e-05-26-00-39"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国第七舰队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "18d4e192d0560e21e14d6e916de60d3e",
+            "Name": "美国第七舰队",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/e-05-26-00-39"
+            }
+          }
+        ]
+      },
+      {
+        "name": "横须贺基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "3110537348d67d8a5165cd96c6298160",
+            "Name": "横须贺基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "国家名称": "日本",
+              "数据来源": "fas_20251202/e-05-26-00-39"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "凯蒂霍克号",
+        "predicate": "隶属",
+        "object": "美国第七舰队"
+      },
+      {
+        "subject": "凯蒂霍克号",
+        "predicate": "位于",
+        "object": "香港"
+      },
+      {
+        "subject": "凯蒂霍克号",
+        "predicate": "返回",
+        "object": "横须贺基地"
+      },
+      {
+        "subject": "美国第七舰队",
+        "predicate": "驻扎",
+        "object": "横须贺基地"
+      },
+      {
+        "subject": "导弹驱逐舰",
+        "predicate": "驻扎",
+        "object": "南海"
+      }
+    ]
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "dealStatus": 1,
+  "task_id": "326d600b-23d1-4a30-b7c9-81fe09274091",
+  "text_id": "an-ulq-24",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANULQ24(V) 对抗措施系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "7bac02eca19049a75b5c5375d58d4513",
+            "Name": "ANULQ24(V) 对抗措施系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "ulq24.jpg",
+            "ExtendInfo": {
+              "型号": "ANULQ24(V)",
+              "别名": "ULQ24",
+              "应用场景": "实验室环境、专用飞机",
+              "功能": "模拟电子对抗威胁，测试雷达及雷达制导导弹性能",
+              "控制方式": "计算机界面控制ECM参数",
+              "接口": "双路射频输入/输出接口、两个串行端口、VGA视频接口",
+              "兼容设备": "ANULQ21(V)系统模块、METE II控制盒",
+              "控制计算机": "AC/DC转换器",
+              "数据来源": "fas_20251202/an-ulq-24"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ANULQ21(V) 系统模块",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "1e6d1929372ab561f4f2b6c64cb0860c",
+            "Name": "ANULQ21(V) 系统模块",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "ANULQ21(V)",
+              "功能": "与ULQ24配合使用，提供更多电子对抗模式",
+              "数据来源": "fas_20251202/an-ulq-24"
+            }
+          }
+        ]
+      },
+      {
+        "name": "METE II 控制盒",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "c1040d1174fa477cbfcdcd54a2c4b5ce",
+            "Name": "METE II 控制盒",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "与ULQ24配合使用，适用于空中作战",
+              "数据来源": "fas_20251202/an-ulq-24"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANULQ24(V) 对抗措施系统",
+        "predicate": "兼容",
+        "object": "ANULQ21(V) 系统模块"
+      },
+      {
+        "subject": "ANULQ24(V) 对抗措施系统",
+        "predicate": "兼容",
+        "object": "METE II 控制盒"
+      }
+    ]
+  }
+}

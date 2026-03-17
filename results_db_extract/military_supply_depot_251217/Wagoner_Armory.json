@@ -1,0 +1,67 @@
+{
+  "dealStatus": 1,
+  "task_id": "25e0af60-c753-4cec-8084-dfd92b30919f",
+  "text_id": "Wagoner_Armory",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "瓦格纳军械库",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "376612d6657049b6fec5fd566aa8b971",
+            "Name": "瓦格纳军械库",
+            "Location": "509 East Cherokee Street, Wagoner, Oklahoma",
+            "Description": "",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "建造时间": "19371938年",
+              "建筑师": "Bryan W. Nolen",
+              "建筑风格": "受公共工程振兴署(Works Progress Administration)的建筑风格影响",
+              "列入国家历史遗迹名录的时间": "1994年5月20日",
+              "用途": "该军械库最初由公共工程振兴署建造,旨在为当地失业工人提供就业机会。自建成以来,它一直被俄克拉荷马州国民警卫队(Oklahoma National Guard)使用。2006年,根据联邦政府的命令,该军械库与俄克拉荷马州的另外58座军械库一同被关闭。与其他许多军械库一样,该建筑因地下射击场发射的子弹以及石棉污染而受到严重损害。俄克拉荷马州环境质量部门(Oklahoma Department of Environmental Quality)通过其场地清理援助计划对这座建筑进行了清理。2009年10月22日,瓦格纳市政府接管了该建筑的所有权,但目前尚不清楚他们对该建筑的具体使用计划(可能考虑将其提供给各类团体,例如老年人组织等)",
+              "数据来源": "military_supply_depot_251217/Wagoner_Armory"
+            }
+          }
+        ]
+      },
+      {
+        "name": "俄克拉荷马州国民警卫队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "3278a9273a3cdca79ab9f8d9a8ed8cea",
+            "Name": "俄克拉荷马州国民警卫队",
+            "ServiceBranch": "国民警卫队",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Wagoner_Armory"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "瓦格纳军械库",
+        "predicate": "驻扎",
+        "object": "俄克拉荷马州国民警卫队"
+      },
+      {
+        "subject": "俄克拉荷马州环境质量部门",
+        "predicate": "清理",
+        "object": "瓦格纳军械库"
+      },
+      {
+        "subject": "瓦格纳市政府",
+        "predicate": "接管",
+        "object": "瓦格纳军械库"
+      }
+    ]
+  }
+}

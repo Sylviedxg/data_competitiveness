@@ -1,0 +1,118 @@
+{
+  "dealStatus": 1,
+  "task_id": "dd5bafd1-ac51-4f71-b30d-cf94feaced5d",
+  "text_id": "Leyland_Beaver-Eel_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "莱兰海鳗装甲卡车",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "15563f271cd2cd68c12ccba19cc67226",
+            "Name": "莱兰海鳗装甲卡车",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "装甲卡车",
+              "产地": "英国(United Kingdom)",
+              "服役时间": "19401945年",
+              "使用者": "英国皇家空军(Royal Air Force)",
+              "应用战场": "第二次世界大战(World War II)",
+              "主武器": "20毫米火炮",
+              "辅助武器": ".303英寸机枪",
+              "驱动系统": "6x4轮式布局",
+              "备注": "该车型以其独特的开放式装甲结构与强大的火力而著称,成为当时重要的军事装备之一",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Leyland_Beaver-Eel_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国皇家空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "8ca2801c8b71faab1aed2eb9ac25e6ce",
+            "Name": "英国皇家空军",
+            "ServiceBranch": "空军",
+            "Country": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Leyland_Beaver-Eel_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "莱兰汽车公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "631ca50aaf0bc09dc8193e85fd491ef5",
+            "Name": "莱兰汽车公司",
+            "Country": "英国",
+            "FoundedYear": "",
+            "BusinessScope": "装甲车辆制造",
+            "KeyProducts": "莱兰海鳗装甲卡车",
+            "MajorCustomers": "英国皇家空军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Leyland_Beaver-Eel_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "伦敦-米德兰-苏格兰铁路公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a80a7f592f797e13325e6ffc9ae0c34d",
+            "Name": "伦敦-米德兰-苏格兰铁路公司",
+            "Country": "英国",
+            "FoundedYear": "",
+            "BusinessScope": "装甲车辆生产",
+            "KeyProducts": "莱兰海鳗装甲卡车",
+            "MajorCustomers": "英国皇家空军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Leyland_Beaver-Eel_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "莱兰海鳗装甲卡车",
+        "predicate": "驻扎",
+        "object": "英国皇家空军"
+      },
+      {
+        "subject": "莱兰海鳗装甲卡车",
+        "predicate": "制造",
+        "object": "莱兰汽车公司"
+      },
+      {
+        "subject": "莱兰海鳗装甲卡车",
+        "predicate": "制造",
+        "object": "伦敦-米德兰-苏格兰铁路公司"
+      },
+      {
+        "subject": "英国皇家空军",
+        "predicate": "使用",
+        "object": "莱兰海鳗装甲卡车"
+      }
+    ]
+  }
+}

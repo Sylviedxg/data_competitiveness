@@ -1,0 +1,144 @@
+{
+  "dealStatus": 1,
+  "task_id": "54ba1fa2-f47c-469b-976d-339daf0f326d",
+  "text_id": "AK-726_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AK726",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "328865b4a7c5a8b2ad2ecc436b452fa0",
+            "Name": "AK726",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "苏联",
+            "manufacturer": "TsKB-7武器设计局",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "质量": "约26吨",
+              "炮管长度": "相当于口径的59倍",
+              "炮手人数": "9人",
+              "弹药重量": "5.9千克",
+              "口径": "76.2毫米(3英寸)",
+              "炮管数量": "2门",
+              "发射方式": "后膛装填(滑动楔式闭锁机构)",
+              "射速": "每分钟200至45发",
+              "枪口初速": "980米/秒",
+              "最大射程": "水平方向:15,700米;垂直方向:11,000米(达到自毁设定前)",
+              "设计时间": "1958年",
+              "生产时间": "1962年至1987/1988年",
+              "服役历史": "自1964年起一直在使用中",
+              "使用平台": "米尔卡级护卫舰;科尔蒂纳级巡洋舰;卡申级驱逐舰;其他多种苏联及东欧国家的军舰",
+              "备注": "弹药需手动从弹药舱通过专用装置装入炮管;该火炮具备自动装填系统,但连续射击40至45发后需要冷却(冷却系统连接舰船的主供水系统);火控系统可通过MR105 Turel雷达实现自动控制,也可通过Prisma光学瞄准镜进行半自动操作;可攻击空中海上或陆地目标;提供两种高爆弹种(接触引信与近炸引信)",
+              "数据来源": "Artillery_weapon_wiki_20251211/AK-726_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "TsKB-7武器设计局",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "c55decdf9fe1d169e171b4f1cf3f0af1",
+            "Name": "TsKB-7武器设计局",
+            "Country": "苏联",
+            "FoundedYear": "1958年",
+            "BusinessScope": "武器设计",
+            "KeyProducts": "AK726海军火炮",
+            "MajorCustomers": "苏联海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Artillery_weapon_wiki_20251211/AK-726_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MR105 Turel雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "298b3aee35e740eb41d1c6177c1208ef",
+            "Name": "MR105 Turel雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "英文名称": "MR105 Turel",
+              "中文名称": "MR105 Turel",
+              "描述": "用于AK726火炮的火控系统",
+              "数据来源": "Artillery_weapon_wiki_20251211/AK-726_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Prisma光学瞄准镜",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "a0d42ffd75fe279dca438d59547bb530",
+            "Name": "Prisma光学瞄准镜",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "用于AK726火炮的半自动操作",
+              "数据来源": "Artillery_weapon_wiki_20251211/AK-726_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AK726",
+        "predicate": "制造",
+        "object": "TsKB-7武器设计局"
+      },
+      {
+        "subject": "AK726",
+        "predicate": "使用",
+        "object": "MR105 Turel雷达"
+      },
+      {
+        "subject": "AK726",
+        "predicate": "使用",
+        "object": "Prisma光学瞄准镜"
+      }
+    ]
+  }
+}

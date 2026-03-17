@@ -1,0 +1,160 @@
+{
+  "dealStatus": 1,
+  "task_id": "1c200ce0-ad79-48bd-974d-8b80022f9cb7",
+  "text_id": "karte015_ASR_Naval_Radar",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ASR(海军雷达)",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "61d1a26feab0b2bad172b0243a1334c4",
+            "Name": "ASR(海军雷达)",
+            "Model": "",
+            "Alias": "Era雷达",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "L波段",
+            "Range": "大于110海里(约200公里)",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "伊朗自主研发的Jamaran驱逐舰",
+            "Time": "",
+            "Status": "",
+            "image_url": "picimg07201501s.jpg",
+            "ExtendInfo": {
+              "频率": "L波段",
+              "探测范围": "大于110海里(约200公里)",
+              "天线旋转速度": "6分钟/圈",
+              "英文名称": "ASR radar",
+              "中文名称": "ASR(海军雷达)",
+              "技术规格": "基于固态电子技术的三维海空监视雷达，采用被动式相控阵技术",
+              "功能": "探测距离在5至110海里范围内的船只、低空飞行飞机及导弹，提供目标高度、距离和方位角信息，可同时跟踪多达100个目标，具备天气监测能力",
+              "数据来源": "radartutorial/karte015_ASR_Naval_Radar"
+            }
+          }
+        ]
+      },
+      {
+        "name": "伊朗伊斯兰共和国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "cbe52f04b7eee0d66a35e0b01fc4dec8",
+            "Name": "伊朗伊斯兰共和国",
+            "Code": "IR",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "图片链接": "logosiran.png",
+              "数据来源": "radartutorial/karte015_ASR_Naval_Radar"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Jamaran驱逐舰",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "74df2c55c23eb6e68edf897cf4e00c27",
+            "Name": "Jamaran驱逐舰",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载平台": "ASR(海军雷达)",
+              "所属国家": "伊朗伊斯兰共和国",
+              "数据来源": "radartutorial/karte015_ASR_Naval_Radar"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "bec600badcfb3385af6bc5e02b90ae39",
+            "Name": "Christian Wolff",
+            "FullName": "Christian Wolff",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "作者",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte015_ASR_Naval_Radar"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ASR(海军雷达)",
+        "predicate": "使用",
+        "object": "Jamaran驱逐舰"
+      },
+      {
+        "subject": "Jamaran驱逐舰",
+        "predicate": "位于",
+        "object": "伊朗伊斯兰共和国"
+      },
+      {
+        "subject": "ASR(海军雷达)",
+        "predicate": "制造",
+        "object": "伊朗伊斯兰共和国"
+      },
+      {
+        "subject": "Christian Wolff",
+        "predicate": "撰写",
+        "object": "ASR(海军雷达)"
+      }
+    ]
+  }
+}

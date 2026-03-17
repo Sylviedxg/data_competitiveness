@@ -1,0 +1,133 @@
+{
+  "dealStatus": 1,
+  "task_id": "21338eab-8010-42ff-a58b-27f8e5cea216",
+  "text_id": "CBC_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "CBC公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "f69571eef9d4986080bda4d772784351",
+            "Name": "CBC公司",
+            "Country": "巴西",
+            "FoundedYear": "1926年",
+            "BusinessScope": "武器制造",
+            "KeyProducts": "弹药",
+            "MajorCustomers": "巴西军方、北约",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "CBC公司",
+              "数据来源": "weapon_other_wiki_20251214/CBC_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Magtech",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "bf7a3d3af541f67e4a0356f2b473d67f",
+            "Name": "Magtech",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Magtech",
+              "所属公司": "CBC公司",
+              "数据来源": "weapon_other_wiki_20251214/CBC_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MEN Metallwerk Elisenhtte",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "3222d442fdee36172c896f5490aa612d",
+            "Name": "MEN Metallwerk Elisenhtte",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "MEN Metallwerk Elisenhtte",
+              "所属公司": "CBC公司",
+              "数据来源": "weapon_other_wiki_20251214/CBC_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Taurus Armas",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "c2a59abaa3aa7ff1c4506561c6ab311b",
+            "Name": "Taurus Armas",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Taurus Armas",
+              "所属公司": "CBC公司",
+              "数据来源": "weapon_other_wiki_20251214/CBC_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "CBC公司",
+        "predicate": "制造",
+        "object": "弹药"
+      },
+      {
+        "subject": "CBC公司",
+        "predicate": "收购",
+        "object": "Sellier Bellot"
+      },
+      {
+        "subject": "CBC公司",
+        "predicate": "收购",
+        "object": "MEN"
+      },
+      {
+        "subject": "CBC公司",
+        "predicate": "控股",
+        "object": "Taurus Armas"
+      },
+      {
+        "subject": "Magtech",
+        "predicate": "隶属",
+        "object": "CBC公司"
+      },
+      {
+        "subject": "MEN Metallwerk Elisenhtte",
+        "predicate": "隶属",
+        "object": "CBC公司"
+      },
+      {
+        "subject": "Taurus Armas",
+        "predicate": "隶属",
+        "object": "CBC公司"
+      }
+    ]
+  },
+  "error_msg": ""
+}

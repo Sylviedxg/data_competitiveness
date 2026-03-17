@@ -1,0 +1,93 @@
+{
+  "dealStatus": 1,
+  "task_id": "d6e2bf33-19a2-41de-84cf-fa5fc073b0b4",
+  "text_id": "Birth_of_the_B-29_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "B-29轰炸机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "8453737b7dcd975bf1ac83253a34f1a9",
+            "Name": "B-29轰炸机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "超级轰炸机",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "B-29轰炸机",
+              "所属国家": "美国",
+              "数据来源": "aircraft_weapon_wiki_20251212/Birth_of_the_B-29_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国第二十航空队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "4e41115410f3398b945ca82b5b980cdc",
+            "Name": "美国第二十航空队",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Birth_of_the_B-29_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "中国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "8c426c2cd34d1ed3ded53ad7745377b5",
+            "Name": "中国",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Birth_of_the_B-29_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "B-29轰炸机",
+        "predicate": "制造",
+        "object": "美国"
+      },
+      {
+        "subject": "美国第二十航空队",
+        "predicate": "驻扎",
+        "object": "中国"
+      },
+      {
+        "subject": "美国战争部",
+        "predicate": "制造",
+        "object": "B-29轰炸机"
+      }
+    ]
+  }
+}

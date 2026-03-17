@@ -1,0 +1,185 @@
+{
+  "dealStatus": 1,
+  "task_id": "2b302cd2-3266-441e-97da-797f378785a6",
+  "text_id": "n-8",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "LokiDart",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "d286b564fda0ba10149749b849bdefaf",
+            "Name": "LokiDart",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "PWN8A, PWN8B, PWN8D",
+              "尺寸与重量": "总长度(含助推器):2.95米, 火箭主体长度:1.24米, 助推器直径:7.62厘米, 火箭主体直径:3.49厘米, 翼展:13.7厘米, 总重量(含助推器):15千克, 火箭主体重量:4.3千克",
+              "飞行性能": "最大飞行高度:60公里",
+              "推进系统": "Aero Dyne SR71AD1固体燃料火箭, 推力:9.55千牛顿(持续1.9秒)",
+              "成本优势": "成本远低于Arcas火箭(PWN6 Kitty)",
+              "市场名称": "Loki Datasonde, PWN8D",
+              "升级信息": "20世纪70年代初被Super Loki系列取代",
+              "数据来源": "designation-systems_20251217/n-8"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Arcas",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "49172a1c599fa9f4da1328942408220e",
+            "Name": "Arcas",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "PWn6 Kitty",
+              "成本": "成本更高",
+              "数据来源": "designation-systems_20251217/n-8"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Super Loki",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "12ad5d87988895f2a9878c4d7b72ab83",
+            "Name": "Super Loki",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "n10.html, n11.html, n12.html",
+              "升级信息": "性能更强, 20世纪70年代初取代LokiDart",
+              "数据来源": "designation-systems_20251217/n-8"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Space Data Corporation",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "d7e0ad324bd3db509542e0812503011e",
+            "Name": "Space Data Corporation",
+            "Country": "",
+            "FoundedYear": "1963年",
+            "BusinessScope": "开发气象观测仪器",
+            "KeyProducts": "LokiDart火箭",
+            "MajorCustomers": "美国空军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/n-8"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Rocket Power Inc.",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "b21430dc89e71640df81813ac0a53609",
+            "Name": "Rocket Power Inc.",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "火箭发动机设计",
+            "KeyProducts": "Judi1设计方案",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/n-8"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Aero Dyne Corporation",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "354b04d2777cf9e241e55c54aba82a4d",
+            "Name": "Aero Dyne Corporation",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "火箭组装",
+            "KeyProducts": "LokiDart火箭",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/n-8"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "LokiDart",
+        "predicate": "使用",
+        "object": "Aero Dyne SR71AD1固体燃料火箭"
+      },
+      {
+        "subject": "LokiDart",
+        "predicate": "制造",
+        "object": "Rocket Power Inc."
+      },
+      {
+        "subject": "LokiDart",
+        "predicate": "制造",
+        "object": "Aero Dyne Corporation"
+      },
+      {
+        "subject": "Space Data Corporation",
+        "predicate": "制造",
+        "object": "LokiDart"
+      },
+      {
+        "subject": "Space Data Corporation",
+        "predicate": "使用",
+        "object": "Rocket Power Inc."
+      },
+      {
+        "subject": "Space Data Corporation",
+        "predicate": "使用",
+        "object": "Aero Dyne Corporation"
+      },
+      {
+        "subject": "LokiDart",
+        "predicate": "替代",
+        "object": "Arcas"
+      },
+      {
+        "subject": "LokiDart",
+        "predicate": "替代",
+        "object": "Super Loki"
+      }
+    ]
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "dealStatus": 1,
+  "task_id": "732374ab-3508-4393-87de-ceefc90d301b",
+  "text_id": "b-4",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "M1931型203毫米榴弹炮",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "c2d767aeafb3c796e68eec4ddaf90f9b",
+            "Name": "M1931型203毫米榴弹炮",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "M1931型203毫米榴弹炮",
+              "别名": "B4",
+              "射程": "18,025米",
+              "最大旋转角度": "8度",
+              "射速": "每分钟0.5发",
+              "改进型": "B4M",
+              "使用弹药类型": "分装式弹药",
+              "发射弹药类型": "高爆弹",
+              "弹药重量": "98.8公斤",
+              "是否可发射核弹": "是",
+              "牵引系统": "ATT型履带式火炮牵引车",
+              "部署部队": "前线的重型炮兵部队",
+              "装备时间": "1934年",
+              "退役时间": "被M1975型203毫米自行火炮取代",
+              "底盘类型": "早期型号为全履带式底盘，后期型号(B4M)为四轮底盘",
+              "运输方式": "早期型号需拆卸炮管通过专用四轮运输车运输，后期型号(B4M)无需拆卸炮管即可长距离移动",
+              "后坐力控制系统": "液压缓冲装置液气式后坐力控制系统",
+              "炮尾机构": "螺旋式炮尾机构",
+              "数据来源": "fas_20251202/b-4"
+            }
+          }
+        ]
+      },
+      {
+        "name": "B4M",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "90b968d1fd5358c4bdc16a216ec160f3",
+            "Name": "B4M",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "B4M",
+              "改进型": "M1975型203毫米自行火炮",
+              "底盘类型": "四轮底盘",
+              "运输方式": "无需拆卸炮管即可长距离移动",
+              "射击状态": "轮子被抬高，稳定放置在射击平台上",
+              "牵引系统": "ATT型履带式火炮牵引车",
+              "数据来源": "fas_20251202/b-4"
+            }
+          }
+        ]
+      },
+      {
+        "name": "M1975型203毫米自行火炮",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "c9c540d4de2362fee053b41101488ba1",
+            "Name": "M1975型203毫米自行火炮",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "M1975型203毫米自行火炮",
+              "底盘类型": "履带式底盘",
+              "替代型号": "M1931型203毫米榴弹炮",
+              "数据来源": "fas_20251202/b-4"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ATT型履带式火炮牵引车",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "7a29b9fe429aee8552cc15cbc73b714b",
+            "Name": "ATT型履带式火炮牵引车",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "ATT型",
+              "用途": "牵引M1931型203毫米榴弹炮",
+              "数据来源": "fas_20251202/b-4"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "M1931型203毫米榴弹炮",
+        "predicate": "替代",
+        "object": "M1975型203毫米自行火炮"
+      },
+      {
+        "subject": "M1931型203毫米榴弹炮",
+        "predicate": "使用",
+        "object": "ATT型履带式火炮牵引车"
+      },
+      {
+        "subject": "B4M",
+        "predicate": "改进自",
+        "object": "M1931型203毫米榴弹炮"
+      },
+      {
+        "subject": "B4M",
+        "predicate": "替代",
+        "object": "M1975型203毫米自行火炮"
+      },
+      {
+        "subject": "M1975型203毫米自行火炮",
+        "predicate": "使用",
+        "object": "履带式底盘"
+      },
+      {
+        "subject": "M1931型203毫米榴弹炮",
+        "predicate": "驻扎",
+        "object": "前线的重型炮兵部队"
+      }
+    ]
+  }
+}

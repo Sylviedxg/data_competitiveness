@@ -1,0 +1,162 @@
+{
+  "dealStatus": 1,
+  "task_id": "7f8c00fc-d4ba-484b-89aa-297493544f6c",
+  "text_id": "990708-jsow_daedalians",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "JSOW",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "c5df91d8788013463a55eda538269651",
+            "Name": "JSOW",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "Raytheon航空航天公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "远程攻击能力": "15至40海里",
+              "弹药类型": "三种不同类型的弹药",
+              "制导技术": "基于全球定位卫星的惯性制导技术",
+              "测试完成情况": "45次预定测试中的42次",
+              "关键性能指标验证": "所有关键性能指标均得到验证",
+              "打击成功率": "极高",
+              "数据来源": "fas_20251202/990708-jsow_daedalians"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Raytheon航空航天公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "895bec44a6bb194a598c55a5c470b8fc",
+            "Name": "Raytheon航空航天公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "航空航天",
+            "KeyProducts": "JSOW",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/990708-jsow_daedalians"
+            }
+          }
+        ]
+      },
+      {
+        "name": "NAVAIR常规打击武器项目办公室(PMA201)",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "1cde9bfbf8e4e3ea80f3cf49649a0dd3",
+            "Name": "NAVAIR常规打击武器项目办公室(PMA201)",
+            "ServiceBranch": "美国海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/990708-jsow_daedalians"
+            }
+          }
+        ]
+      },
+      {
+        "name": "伯特约翰斯顿(Bert Johnston)",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "832fae859295d872eb2cae22a78397d0",
+            "Name": "伯特约翰斯顿(Bert Johnston)",
+            "FullName": "伯特约翰斯顿",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "PMA201代表",
+            "Organization": "NAVAIR常规打击武器项目办公室(PMA201)",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/990708-jsow_daedalians"
+            }
+          }
+        ]
+      },
+      {
+        "name": "杰伊约翰逊(Jay Johnson)",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "22fc75e547606c52a3a97038ea5092d1",
+            "Name": "杰伊约翰逊(Jay Johnson)",
+            "FullName": "杰伊约翰逊",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "海军作战部长",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/990708-jsow_daedalians"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "JSOW",
+        "predicate": "制造",
+        "object": "Raytheon航空航天公司"
+      },
+      {
+        "subject": "NAVAIR常规打击武器项目办公室(PMA201)",
+        "predicate": "使用",
+        "object": "JSOW"
+      },
+      {
+        "subject": "Raytheon航空航天公司",
+        "predicate": "参与",
+        "object": "Daedalians武器系统奖"
+      },
+      {
+        "subject": "Daedalians基金会",
+        "predicate": "颁发",
+        "object": "Daedalians武器系统奖"
+      },
+      {
+        "subject": "Daedalians武器系统奖",
+        "predicate": "授予",
+        "object": "NAVAIR常规打击武器项目办公室(PMA201)"
+      },
+      {
+        "subject": "杰伊约翰逊(Jay Johnson)",
+        "predicate": "颁发",
+        "object": "Daedalians武器系统奖"
+      },
+      {
+        "subject": "伯特约翰斯顿(Bert Johnston)",
+        "predicate": "代表",
+        "object": "NAVAIR常规打击武器项目办公室(PMA201)"
+      }
+    ]
+  },
+  "error_msg": ""
+}

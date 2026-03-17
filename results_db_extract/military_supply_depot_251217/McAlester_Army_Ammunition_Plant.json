@@ -1,0 +1,83 @@
+{
+  "dealStatus": 1,
+  "task_id": "aaae3d6f-49ca-42b0-8db4-a18d9b8148c0",
+  "text_id": "McAlester_Army_Ammunition_Plant",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "麦卡莱斯特陆军弹药厂",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "aceed889b6969c36fcbc00eee9fa40aa",
+            "Name": "麦卡莱斯特陆军弹药厂",
+            "Location": "俄克拉荷马州麦卡莱斯特市",
+            "Description": "美国国防部在俄克拉荷马州麦卡莱斯特市设立的武器制造基地，隶属于美国陆军联合弹药司令部。其主要职责包括生产及翻新常规弹药及相关零部件，并负责储存军用储备弹药及训练用弹药。该工厂还承担弹药组件的接收退役处理（包括拆解与销毁）等工作。",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "设施功能": "制造、后勤支持、退役与销毁、培训支持、安全与环境保护、研发、翻新",
+              "储存规模": "美国国防部弹药库存的最大存储设施，储存量约占国防部总库存的三分之一",
+              "生产弹药类型": "从 20 毫米炮弹到重达 11 短吨（约 10 吨）的巨型炸弹（MOAB）等多种类型的弹药",
+              "历史背景": "1943 年 5 月成立，最初名为麦卡莱斯特海军仓库，后于 1977 年并入美国陆军常规弹药管理部门。根据 1995 年的军事基地重组计划，该工厂收购了红河弹药中心；2005 年的重组计划又使其接管了堪萨斯陆军弹药厂的传感器引爆装置及导弹弹头生产业务，以及红河弹药中心和孤星陆军弹药厂的退役处理储存及维护职能。",
+              "合同信息": "2020 年 8 月 26 日，伊利诺伊州洛克波特的 Toyal America 公司获得了总额约 1,270 万美元的合同，为 MCAAP 提供铝粉。",
+              "设施规模": "占地 44,964 英亩（182 平方公里），拥有 2,891 座建筑及 2,426 个临时仓储设施，总储存面积为 8,840,559 平方英尺（821,315 平方米）。",
+              "其他设施": "基地内设有托儿所和诊所，为驻扎在此的军人及平民提供医疗服务。2011 年 2 月 24 日，当地举行了一场仪式，庆祝新建的军事预备役中心正式启用，这座耗资 1,700 万美元占地 54,000 平方英尺（5,000 平方米）的设施将取代原有旧预备役中心及国民警卫队军械库，这些旧设施已被改造成社区中心或市政建筑",
+              "数据来源": "military_supply_depot_251217/McAlester_Army_Ammunition_Plant"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军联合弹药司令部",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "6d05b417e082ab11aff56923adb6e9ba",
+            "Name": "美国陆军联合弹药司令部",
+            "ServiceBranch": "美国陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/McAlester_Army_Ammunition_Plant"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Toyal America 公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e140ca2e9f283d20ddbca66d4ef8dfd1",
+            "Name": "Toyal America 公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "提供铝粉",
+            "KeyProducts": "铝粉",
+            "MajorCustomers": "麦卡莱斯特陆军弹药厂",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/McAlester_Army_Ammunition_Plant"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "麦卡莱斯特陆军弹药厂",
+        "predicate": "隶属",
+        "object": "美国陆军联合弹药司令部"
+      },
+      {
+        "subject": "Toyal America 公司",
+        "predicate": "制造",
+        "object": "麦卡莱斯特陆军弹药厂"
+      }
+    ]
+  }
+}

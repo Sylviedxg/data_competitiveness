@@ -1,0 +1,133 @@
+{
+  "dealStatus": 1,
+  "task_id": "775e6d79-ad75-4779-ad78-37eaf7986bba",
+  "text_id": "Comte_AC-1_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AC-1",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "413f6855abeac43266a970d60d59fdef",
+            "Name": "AC-1",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "单座战斗机",
+              "制造商": "Flugzeugbau A. Comte",
+              "主要使用者": "瑞士空军(Swiss Fliegertruppe)",
+              "生产数量": "1架",
+              "首飞时间": "1927年4月2日",
+              "长度": "7.13米",
+              "翼展": "12米",
+              "高度": "3.12米",
+              "翼面积": "24平方米",
+              "空重": "920千克",
+              "最大起飞重量": "1,320千克",
+              "动力系统": "Gnome et Rhne 9A Jupiter IX型发动机(313千瓦/420马力)",
+              "螺旋桨": "双叶固定螺距螺旋桨",
+              "最大速度": "245公里/小时(152英里/小时)",
+              "航程": "450公里",
+              "武器配置": "配备两挺前置机枪",
+              "机组人员": "1人",
+              "数据来源": "weapon_other_wiki_20251214/Comte_AC-1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "瑞士空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "d30fcba23b56e2cc2a99067eacea8622",
+            "Name": "瑞士空军",
+            "ServiceBranch": "空军",
+            "Country": "瑞士",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Comte_AC-1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Flugzeugbau A. Comte",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "d6b08d409825bac795364fcc96cb757a",
+            "Name": "Flugzeugbau A. Comte",
+            "Country": "瑞士",
+            "FoundedYear": "20世纪20年代初",
+            "BusinessScope": "德国飞机设计的许可生产",
+            "KeyProducts": "AC-1战斗机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Comte_AC-1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Gnome et Rhne 9A Jupiter IX型发动机",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "987b332ca816137aa8ccdda7e5cea7da",
+            "Name": "Gnome et Rhne 9A Jupiter IX型发动机",
+            "c_name": "",
+            "e_name": "",
+            "category": "发动机",
+            "origin_country": "法国",
+            "manufacturer": "Gnome et Rhne",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功率": "313千瓦/420马力",
+              "数据来源": "weapon_other_wiki_20251214/Comte_AC-1_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AC-1",
+        "predicate": "制造",
+        "object": "Flugzeugbau A. Comte"
+      },
+      {
+        "subject": "AC-1",
+        "predicate": "使用",
+        "object": "瑞士空军"
+      },
+      {
+        "subject": "Gnome et Rhne 9A Jupiter IX型发动机",
+        "predicate": "使用",
+        "object": "AC-1"
+      }
+    ]
+  },
+  "error_msg": ""
+}

@@ -1,0 +1,131 @@
+{
+  "dealStatus": 1,
+  "task_id": "01611035-327f-4b53-91be-cdd56e33be95",
+  "text_id": "m-4",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "休斯AIM4猎鹰导弹系列",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "87fc53070b05a86185dd2993028caa29",
+            "Name": "休斯AIM4猎鹰导弹系列",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "休斯公司",
+            "length": "",
+            "weight": "",
+            "image_url": "aim4d.jpg",
+            "ExtendInfo": {
+              "照片来源": "Phil Callihan",
+              "数据来源": "designation-systems_20251217/m-4"
+            }
+          }
+        ]
+      },
+      {
+        "name": "GAR1",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "54b7326e3997a109653f5f031f2559a3",
+            "Name": "GAR1",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "射程": "8公里",
+              "弹头": "3.4公斤的高爆弹头",
+              "发动机": "Thiokol M58固体燃料火箭发动机",
+              "数据来源": "designation-systems_20251217/m-4"
+            }
+          }
+        ]
+      },
+      {
+        "name": "GAR2B",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "30d33218575d189fa54e6639906e63b3",
+            "Name": "GAR2B",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "AIM4D",
+              "部署地点": "东南亚地区",
+              "搭载平台": "F4D幻影战斗机",
+              "发射器": "LAU42A",
+              "问题": "制导系统冷却机制不足，缺乏近炸引信",
+              "数据来源": "designation-systems_20251217/m-4"
+            }
+          }
+        ]
+      },
+      {
+        "name": "F4D幻影战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "b42bb66b317f652bbce4bac1aab082c2",
+            "Name": "F4D幻影战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载武器": "AIM4D导弹",
+              "数据来源": "designation-systems_20251217/m-4"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "休斯AIM4猎鹰导弹系列",
+        "predicate": "制造",
+        "object": "休斯公司"
+      },
+      {
+        "subject": "GAR2B",
+        "predicate": "使用",
+        "object": "F4D幻影战斗机"
+      },
+      {
+        "subject": "GAR2B",
+        "predicate": "驻扎",
+        "object": "东南亚地区"
+      }
+    ]
+  }
+}

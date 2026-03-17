@@ -1,0 +1,130 @@
+{
+  "dealStatus": 1,
+  "task_id": "14fdbc40-2f41-44ed-9a02-c5ae27ade484",
+  "text_id": "Curtiss_Twin_JN_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "柯蒂斯双翼飞机JN",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "f98687252eeeef5235528f95d2fe4cad",
+            "Name": "柯蒂斯双翼飞机JN",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "实验性双翼观察机",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "1B",
+              "代号": "JN5",
+              "制造商": "柯蒂斯飞机与发动机公司",
+              "所属军种": "美国陆军航空队",
+              "长度": "29英尺0英寸(8.83米)",
+              "翼展": "52英尺9.38英寸(16.08米)",
+              "高度": "10英尺8.38英寸(3.26米)",
+              "翼面积": "450.3平方英尺(41.83平方米)",
+              "空重": "2,030磅(921千克)",
+              "总重": "3,110磅(1,411千克)",
+              "动力装置": "两台柯蒂斯OXX2水冷V8活塞发动机(每台功率90马力/67千瓦)",
+              "最大速度": "85英里/小时(136公里/小时)",
+              "升限": "11,000英尺(3,350米)",
+              "爬升率": "400英尺/分钟(2.0米/秒)",
+              "生产数量": "8架",
+              "数据来源": "aircraft_weapon_wiki_20251212/Curtiss_Twin_JN_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "柯蒂斯OXX2水冷V8活塞发动机",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "a7b770860e6d96e1e40c8ca9d25b7b01",
+            "Name": "柯蒂斯OXX2水冷V8活塞发动机",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功率": "90马力/67千瓦",
+              "数据来源": "aircraft_weapon_wiki_20251212/Curtiss_Twin_JN_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "柯蒂斯飞机与发动机公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "1f0a80059fb2a494016b96be5514cb6f",
+            "Name": "柯蒂斯飞机与发动机公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机与发动机制造",
+            "KeyProducts": "柯蒂斯双翼飞机JN",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Curtiss_Twin_JN_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军航空队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "afc6814a9eb6bb61902a29467622b378",
+            "Name": "美国陆军航空队",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Curtiss_Twin_JN_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "柯蒂斯双翼飞机JN",
+        "predicate": "制造",
+        "object": "柯蒂斯飞机与发动机公司"
+      },
+      {
+        "subject": "柯蒂斯双翼飞机JN",
+        "predicate": "使用",
+        "object": "美国陆军航空队"
+      },
+      {
+        "subject": "柯蒂斯双翼飞机JN",
+        "predicate": "使用",
+        "object": "柯蒂斯OXX2水冷V8活塞发动机"
+      }
+    ]
+  }
+}

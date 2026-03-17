@@ -1,0 +1,172 @@
+{
+  "dealStatus": 1,
+  "task_id": "d36466cc-3553-435d-ad2c-1d29943663c2",
+  "text_id": "Convair_Model_23_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "康维尔Model 23",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "91a426d15c9a24981dd8f1402663800b",
+            "Name": "康维尔Model 23",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "核动力水上飞机",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "美国",
+              "长度": "171英尺",
+              "翼展": "131.5英尺",
+              "动力源": "普拉特惠特尼公司制造的核反应堆",
+              "发动机类型": "J75型涡轮喷气发动机",
+              "数据来源": "aircraft_weapon_wiki_20251212/Convair_Model_23_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "普拉特惠特尼公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "c60ea8272a07e524b19c36fd37d0a253",
+            "Name": "普拉特惠特尼公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "制造核反应堆、J75型涡轮喷气发动机",
+            "KeyProducts": "核反应堆、J75型涡轮喷气发动机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Convair_Model_23_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "467643cff22c550a65aa55ca296c4e95",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Convair_Model_23_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军航空队(USAAF)",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "cf27fc4b7ce63757ba17e20acf184fc2",
+            "Name": "美国陆军航空队(USAAF)",
+            "ServiceBranch": "陆军航空队",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Convair_Model_23_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "康维尔公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "b4bfd31119bac9e66286ed15631c603b",
+            "Name": "康维尔公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "制造核动力水上飞机",
+            "KeyProducts": "Model 23",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Convair_Model_23_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "马丁公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "87cce05ef7c782b1dd860265e1144f37",
+            "Name": "马丁公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "制造核动力水上飞机",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Convair_Model_23_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "美国海军",
+        "predicate": "制造",
+        "object": "康维尔Model 23"
+      },
+      {
+        "subject": "美国海军",
+        "predicate": "签订合同",
+        "object": "康维尔公司"
+      },
+      {
+        "subject": "美国海军",
+        "predicate": "签订合同",
+        "object": "马丁公司"
+      },
+      {
+        "subject": "普拉特惠特尼公司",
+        "predicate": "制造",
+        "object": "核反应堆"
+      },
+      {
+        "subject": "普拉特惠特尼公司",
+        "predicate": "制造",
+        "object": "J75型涡轮喷气发动机"
+      },
+      {
+        "subject": "美国陆军航空队(USAAF)",
+        "predicate": "协同",
+        "object": "NEPA"
+      },
+      {
+        "subject": "美国陆军航空队(USAAF)",
+        "predicate": "协同",
+        "object": "ANP"
+      }
+    ]
+  }
+}

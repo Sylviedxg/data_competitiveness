@@ -1,0 +1,225 @@
+{
+  "dealStatus": 1,
+  "task_id": "0692df61-a013-4056-92d1-66635d3ad2c7",
+  "text_id": "loki",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Loki",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "759be2af8a52c28bf9cd8de731ce51d1",
+            "Name": "Loki",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "2.69米",
+            "weight": "11公斤",
+            "image_url": "",
+            "ExtendInfo": {
+              "最大飞行速度": "6275公里/小时",
+              "最大射程": "32公里",
+              "推进系统": "JPL研制的固体燃料火箭(推力:14.9千牛顿,持续时间为0.8秒)",
+              "弹头类型": "高爆弹头",
+              "数据来源": "designation-systems_20251217/loki"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Bendix公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "c96edb8735f2fe6770e0c0fd8d0937c0",
+            "Name": "Bendix公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Bendix公司",
+              "数据来源": "designation-systems_20251217/loki"
+            }
+          }
+        ]
+      },
+      {
+        "name": "喷气推进实验室",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "57bde83e3f4c006e17486f298b0cd4b2",
+            "Name": "喷气推进实验室",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "喷气推进实验室",
+              "数据来源": "designation-systems_20251217/loki"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "644092f21280edd53c394e35ca673c89",
+            "Name": "美国陆军",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/loki"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "eae121bed6ebc9907d42422360da441e",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/loki"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "2ccbd58cc5b9c867819a7302d6bebe90",
+            "Name": "美国空军",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/loki"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SAMA7MIM3 Nike Ajax",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "2f3df4e644e215606d528eeff5750c45",
+            "Name": "SAMA7MIM3 Nike Ajax",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/loki"
+            }
+          }
+        ]
+      },
+      {
+        "name": "XRM82",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "ab0a91883b5071ea12cf5cecaf572d39",
+            "Name": "XRM82",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/loki"
+            }
+          }
+        ]
+      },
+      {
+        "name": "LokiWasp",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "cd04757c5fa3483edc37578eb50a7731",
+            "Name": "LokiWasp",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/loki"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Bendix公司",
+        "predicate": "制造",
+        "object": "Loki"
+      },
+      {
+        "subject": "美国陆军",
+        "predicate": "制造",
+        "object": "Loki"
+      },
+      {
+        "subject": "喷气推进实验室",
+        "predicate": "制造",
+        "object": "固体燃料助推器"
+      },
+      {
+        "subject": "美国海军",
+        "predicate": "改装",
+        "object": "LokiWasp"
+      },
+      {
+        "subject": "美国空军",
+        "predicate": "改装",
+        "object": "XRM82"
+      },
+      {
+        "subject": "Loki",
+        "predicate": "被终止",
+        "object": "Loki火箭项目"
+      },
+      {
+        "subject": "Loki",
+        "predicate": "性能劣于",
+        "object": "SAMA7MIM3 Nike Ajax"
+      }
+    ]
+  }
+}

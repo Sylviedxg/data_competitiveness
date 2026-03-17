@@ -1,0 +1,106 @@
+{
+  "dealStatus": 1,
+  "task_id": "ce529771-702f-458f-8fdc-a8f0c5f8cb55",
+  "text_id": "ILGAZ_II_4X4_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ILGAZ 4x4",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "fc67f90cdcdf2c120c6ee9e55506a06b",
+            "Name": "ILGAZ 4x4",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Nurol Makina",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "使用国家": "科特迪瓦, 卢旺达",
+              "所属部队": "土耳其陆军",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/ILGAZ_II_4X4_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Nurol Makina",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "08d40dfdd9374bab7a3316cfcb604c82",
+            "Name": "Nurol Makina",
+            "Country": "土耳其",
+            "FoundedYear": "",
+            "BusinessScope": "装甲车辆制造",
+            "KeyProducts": "ILGAZ 4x4",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/ILGAZ_II_4X4_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Nurol Holding",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "da2cc7937a533b399ca2142ebd205021",
+            "Name": "Nurol Holding",
+            "Country": "土耳其",
+            "FoundedYear": "",
+            "BusinessScope": "先进技术开发",
+            "KeyProducts": "用于ILGAZ 4x4的先进技术",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/ILGAZ_II_4X4_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "土耳其陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "567985ee571352224db4535b5b4c452e",
+            "Name": "土耳其陆军",
+            "ServiceBranch": "陆军",
+            "Country": "土耳其",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/ILGAZ_II_4X4_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ILGAZ 4x4",
+        "predicate": "制造",
+        "object": "Nurol Makina"
+      },
+      {
+        "subject": "ILGAZ 4x4",
+        "predicate": "使用",
+        "object": "土耳其陆军"
+      },
+      {
+        "subject": "Nurol Makina",
+        "predicate": "隶属",
+        "object": "Nurol Holding"
+      }
+    ]
+  }
+}

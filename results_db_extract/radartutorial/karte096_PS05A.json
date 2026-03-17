@@ -1,0 +1,122 @@
+{
+  "dealStatus": 1,
+  "task_id": "69c73339-33b6-4e76-9dfa-8f4d5901e424",
+  "text_id": "karte096_PS05A",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "PS05A",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "51bf303875a05c5b59dd6f2d10a180d4",
+            "Name": "PS05A",
+            "Model": "PS05A",
+            "Alias": "",
+            "Category": "多功能机载雷达",
+            "Role": "",
+            "Manufacturer": "瑞典",
+            "Comments": "专为战斗机设计，目前仅安装在瑞典制造的Gripen多用途战斗机上。可用于空对空及空对地作战任务，包括远程搜索、地形测绘以及导弹火控系统。",
+            "Country": "",
+            "Frequency": "X波段",
+            "Range": "数百公里(NM)",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "10千瓦",
+            "AveragePower": "1千瓦",
+            "RPM": "",
+            "Platform": "Gripen多用途战斗机",
+            "Time": "",
+            "Status": "",
+            "image_url": "l.png",
+            "ExtendInfo": {
+              "探测范围": "数百公里(NM)",
+              "工作频率": "X波段(根据IEEE标准)或I波段(根据北约标准)",
+              "数据来源": "radartutorial/karte096_PS05A"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Gripen多用途战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "72c0682c57f42bbf1046d89604187ef6",
+            "Name": "Gripen多用途战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "Gripen多用途战斗机",
+              "制造商": "瑞典",
+              "数据来源": "radartutorial/karte096_PS05A"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "99d922f198aa5ea376452696e6fd20c3",
+            "Name": "Christian Wolff",
+            "FullName": "Christian Wolff",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "发布者",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte096_PS05A"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "PS05A",
+        "predicate": "使用",
+        "object": "Gripen多用途战斗机"
+      },
+      {
+        "subject": "PS05A",
+        "predicate": "制造",
+        "object": "瑞典"
+      },
+      {
+        "subject": "Christian Wolff",
+        "predicate": "发布",
+        "object": "PS05A"
+      }
+    ]
+  }
+}

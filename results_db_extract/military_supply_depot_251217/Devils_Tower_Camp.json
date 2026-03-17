@@ -1,0 +1,180 @@
+{
+  "dealStatus": 1,
+  "task_id": "10f330d8-7b93-45a7-98a6-10e7d4b72ce8",
+  "text_id": "Devils_Tower_Camp",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "魔鬼塔营地",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "af61b4bdaa986148db9c344aa7de6800",
+            "Name": "魔鬼塔营地",
+            "Location": "直布罗陀",
+            "Description": "",
+            "FacilityType": "兵营",
+            "image_url": "",
+            "ExtendInfo": {
+              "所有者": "直布罗陀政府",
+              "建造时间": "1942年",
+              "历史背景": "最初由英国战争办公室建造,用于在第二次世界大战期间为英国皇家空军驻直布罗陀部队提供后勤支持。战后,这些设施逐渐被英国陆军使用,并成为皇家直布罗陀团的驻地。2009年,营地进行了扩建和翻新,新建了餐饮设施及住房,可容纳约450名士兵居住。",
+              "现状": "目前,魔鬼塔营地主要作为军事设施使用,同时部分区域也被用于民用目的(如足球场等)。2021年,该场地曾作为202021年直布罗陀女子足球联赛的比赛场地",
+              "其他设施": "皇家公主医疗中心",
+              "数据来源": "military_supply_depot_251217/Devils_Tower_Camp"
+            }
+          }
+        ]
+      },
+      {
+        "name": "皇家公主医疗中心",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "72c490a199228e8f560d5a0a53e109ad",
+            "Name": "皇家公主医疗中心",
+            "Location": "魔鬼塔营地",
+            "Description": "为军人提供医疗服务(该中心由安妮公主亲自揭幕)",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Devils_Tower_Camp"
+            }
+          }
+        ]
+      },
+      {
+        "name": "维多利亚体育场",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "bebbddb4be95360c60bb72c84df63e36",
+            "Name": "维多利亚体育场",
+            "acquire_time": "",
+            "icao": "",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "",
+            "apttype_name": "",
+            "country_code": "",
+            "country_name": "",
+            "state": "",
+            "city": "",
+            "full_name": "",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "",
+            "taf_elevation_m": "",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "airport_use": "",
+            "runways_count": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "直布罗陀",
+              "描述": "相关场地维护工作则在维多利亚体育场进行",
+              "数据来源": "military_supply_depot_251217/Devils_Tower_Camp"
+            }
+          }
+        ]
+      },
+      {
+        "name": "皇家直布罗陀团",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "8472df8e88c55abe53dfdc925d39a2e8",
+            "Name": "皇家直布罗陀团",
+            "ServiceBranch": "陆军",
+            "Country": "直布罗陀",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Devils_Tower_Camp"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国皇家空军驻直布罗陀部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "a94866b1479c5f99c0f1a6469ca596c5",
+            "Name": "英国皇家空军驻直布罗陀部队",
+            "ServiceBranch": "空军",
+            "Country": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Devils_Tower_Camp"
+            }
+          }
+        ]
+      },
+      {
+        "name": "安妮公主",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "310df7692e7b9dcc3a94e68e2150ac2f",
+            "Name": "安妮公主",
+            "FullName": "安妮公主",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "皇家公主医疗中心揭幕者",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Devils_Tower_Camp"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "魔鬼塔营地",
+        "predicate": "位于",
+        "object": "直布罗陀"
+      },
+      {
+        "subject": "皇家公主医疗中心",
+        "predicate": "位于",
+        "object": "魔鬼塔营地"
+      },
+      {
+        "subject": "皇家直布罗陀团",
+        "predicate": "驻扎",
+        "object": "魔鬼塔营地"
+      },
+      {
+        "subject": "英国皇家空军驻直布罗陀部队",
+        "predicate": "驻扎",
+        "object": "魔鬼塔营地"
+      },
+      {
+        "subject": "维多利亚体育场",
+        "predicate": "位于",
+        "object": "直布罗陀"
+      },
+      {
+        "subject": "安妮公主",
+        "predicate": "揭幕",
+        "object": "皇家公主医疗中心"
+      }
+    ]
+  }
+}

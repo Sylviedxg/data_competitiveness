@@ -1,0 +1,84 @@
+{
+  "dealStatus": 1,
+  "task_id": "bd8c846f-9753-4f3d-9eb4-6ef0664ad7bc",
+  "text_id": "A5-class_customs_vessels_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "A5级舰艇",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "a3fd55faf216e0833582925f2a7cb055",
+            "Name": "A5级舰艇",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "1930年",
+            "service_status_code": "被摧毁",
+            "service_status_name": "被摧毁",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "希腊",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "希腊",
+              "所属军种": "海军",
+              "建造地点": "劳里乌姆造船厂",
+              "设计来源": "意大利",
+              "武器装备": "76毫米火炮机枪、深水炸弹",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/A5-class_customs_vessels_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "希腊海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "a69c66c8c091f1424218120eff5712db",
+            "Name": "希腊海军",
+            "ServiceBranch": "海军",
+            "Country": "希腊",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/A5-class_customs_vessels_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "A5级舰艇",
+        "predicate": "隶属",
+        "object": "希腊海军"
+      },
+      {
+        "subject": "A5级舰艇",
+        "predicate": "制造",
+        "object": "劳里乌姆造船厂"
+      }
+    ]
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "dealStatus": 1,
+  "task_id": "7d131476-eda6-48ea-8eeb-67a8d0dc1b46",
+  "text_id": "2S40_Floks_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "2S40 Floks",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "492aaf290d20c0b1ffbb32e57246a741",
+            "Name": "2S40 Floks",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Rostec",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "质量": "20吨",
+              "乘员人数": "4人",
+              "主炮口径": "120毫米",
+              "最大射程": "8.5公里(普通弹药)/ 10公里(制导弹药)",
+              "搭载平台": "Ural-4320 6x6卡车底盘",
+              "装备时间": "2023年",
+              "现状": "仍在服役中",
+              "参与过的战争": "俄乌战争(Russo-Ukrainian War)",
+              "首次公开亮相": "2016年举行的Army2016国际军事技术论坛",
+              "创新之处": "采用了半自动火炮系统，能够发射各种类型的迫击炮弹和榴弹",
+              "兼容性": "与2A80自动榴弹炮兼容",
+              "操作方": "俄罗斯(Russia)",
+              "使用者": "俄罗斯地面部队(Russian Ground Forces)",
+              "数据来源": "Artillery_weapon_wiki_20251211/2S40_Floks_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "俄罗斯地面部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "f3fa76961f5ce6e061393b53e1a54d64",
+            "Name": "俄罗斯地面部队",
+            "ServiceBranch": "地面部队",
+            "Country": "俄罗斯",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Artillery_weapon_wiki_20251211/2S40_Floks_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "俄罗斯",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "5e7217d82ec7a2a380438e8294548b69",
+            "Name": "俄罗斯",
+            "Code": "Russia",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "Artillery_weapon_wiki_20251211/2S40_Floks_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "俄乌战争",
+        "type": "事件",
+        "attributes": [
+          {
+            "ID": "7fb9cf30bd97849bf0d60b895ebeb26c",
+            "Name": "俄乌战争",
+            "event_name": "俄乌战争",
+            "event_type": "战争",
+            "occurrence_time": "",
+            "location": "",
+            "initiator": "",
+            "participant": "俄罗斯、乌克兰",
+            "ExtendInfo": {
+              "数据来源": "Artillery_weapon_wiki_20251211/2S40_Floks_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Rostec",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "d36e79c7f7f7a36a9b0cf384982fa21a",
+            "Name": "Rostec",
+            "Country": "俄罗斯",
+            "FoundedYear": "",
+            "BusinessScope": "制造武器装备",
+            "KeyProducts": "2S40 Floks",
+            "MajorCustomers": "俄罗斯武装部队",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Artillery_weapon_wiki_20251211/2S40_Floks_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "2S40 Floks",
+        "predicate": "制造",
+        "object": "Rostec"
+      },
+      {
+        "subject": "2S40 Floks",
+        "predicate": "驻扎",
+        "object": "俄罗斯地面部队"
+      },
+      {
+        "subject": "2S40 Floks",
+        "predicate": "参与",
+        "object": "俄乌战争"
+      },
+      {
+        "subject": "俄罗斯地面部队",
+        "predicate": "隶属",
+        "object": "俄罗斯"
+      }
+    ]
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "dealStatus": 1,
+  "task_id": "6061d512-2deb-41fc-b68d-a54c335b2ed6",
+  "text_id": "CAMS_33_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "CAMS 33",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "eac5fa6f918b2ec623ecdcf1c6823041",
+            "Name": "CAMS 33",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "侦察飞艇",
+              "制造商": "Aerospace Manufacturer(法国航空制造商);Chantiers AroMaritimes de la Seine(塞纳河畔造船厂)",
+              "设计师": "Raffaele Conflenti",
+              "生产数量": "21架",
+              "长度": "13.23米",
+              "翼展": "17.62米",
+              "高度": "4.88米",
+              "最大起飞重量": "4,000千克",
+              "动力系统": "2台HispanoSuiza 8型发动机(每台输出功率208千瓦/275马力)",
+              "最大速度": "175公里/小时",
+              "航程": "820公里",
+              "续航时间": "18小时",
+              "实用升限": "5,000米",
+              "武器配置": "机头部位安装1挺.303口径刘易斯机枪;机尾部位安装1挺.303口径刘易斯机枪;可携带300公斤炸弹(悬挂在机翼下方)",
+              "机组人员": "3至4人",
+              "数据来源": "aircraft_weapon_wiki_20251212/CAMS_33_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Chantiers AroMaritimes de la Seine",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "81129a342ed5865ad1e67a5124095753",
+            "Name": "Chantiers AroMaritimes de la Seine",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞艇制造",
+            "KeyProducts": "CAMS 33",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/CAMS_33_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Cherbourg Chantereyne基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "70219c607cc368131fd95237daa8053f",
+            "Name": "Cherbourg Chantereyne基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "部署CAMS 33B飞艇的基地",
+              "数据来源": "aircraft_weapon_wiki_20251212/CAMS_33_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "1R1中队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "41b5e5513705388c4081f0afbf1394ac",
+            "Name": "1R1中队",
+            "ServiceBranch": "海军",
+            "Country": "法国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/CAMS_33_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "法国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "40d41ce32fcdde981f493f1ee0305795",
+            "Name": "法国",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/CAMS_33_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "南斯拉夫",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "84adff51104d5da2c7294a5cda6cff02",
+            "Name": "南斯拉夫",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/CAMS_33_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "CAMS 33",
+        "predicate": "制造",
+        "object": "Chantiers AroMaritimes de la Seine"
+      },
+      {
+        "subject": "CAMS 33B",
+        "predicate": "驻扎",
+        "object": "Cherbourg Chantereyne基地"
+      },
+      {
+        "subject": "1R1中队",
+        "predicate": "驻扎",
+        "object": "Cherbourg Chantereyne基地"
+      },
+      {
+        "subject": "法国海军",
+        "predicate": "采购",
+        "object": "CAMS 33B"
+      },
+      {
+        "subject": "南斯拉夫",
+        "predicate": "采购",
+        "object": "CAMS 33"
+      }
+    ]
+  }
+}

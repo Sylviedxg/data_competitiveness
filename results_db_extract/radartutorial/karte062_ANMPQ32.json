@@ -1,0 +1,120 @@
+{
+  "dealStatus": 1,
+  "task_id": "07f9bfa8-b77b-4887-b5aa-a08d775805cf",
+  "text_id": "karte062_ANMPQ32",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANMPQ32",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "1c5992fd849e5618068514e07da801b7",
+            "Name": "ANMPQ32",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "C波段(IEEE命名)或G波段(北约命名)",
+            "Range": "90公里",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "5 MW",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "s.svg",
+            "ExtendInfo": {
+              "频率": "53,855,885 MHz(C波段)",
+              "探测距离": "90公里",
+              "描述": "ANMPQ32是一款在C波段(IEEE命名)或G波段(北约命名)下运行的雷达系统,其研发目的是用于火炮定位。该雷达采用机械扫描方式,但由于当时技术的限制,其最终性能并未达到预期目标。通过这些研究,研究人员积累了相关设计及性能数据,这些数据后来成为ANTPQ37雷达的设计基础。",
+              "研发目的": "用于火炮定位",
+              "数据来源": "radartutorial/karte062_ANMPQ32"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ANTPQ37",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "df8037798ac0c2bf834909802d088340",
+            "Name": "ANTPQ37",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "该雷达的设计基础来源于ANMPQ32雷达的研究数据。",
+              "数据来源": "radartutorial/karte062_ANMPQ32"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "b64e04e9d406682f3fec1374d52179da",
+            "Name": "Christian Wolff",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Christian Wolff",
+              "出版者": "Christian Wolff",
+              "数据来源": "radartutorial/karte062_ANMPQ32"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANMPQ32",
+        "predicate": "设计基础",
+        "object": "ANTPQ37"
+      },
+      {
+        "subject": "Christian Wolff",
+        "predicate": "制造",
+        "object": "ANMPQ32"
+      }
+    ]
+  }
+}

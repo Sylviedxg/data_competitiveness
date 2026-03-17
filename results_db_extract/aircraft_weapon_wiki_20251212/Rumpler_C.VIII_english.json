@@ -1,0 +1,126 @@
+{
+  "dealStatus": 1,
+  "task_id": "fa61d37f-7d28-4a6c-8241-0acfbc3002f1",
+  "text_id": "Rumpler_C.VIII_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Rumpler Flugzeugwerke",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "f40663a5754650680c80456a2e3c53d1",
+            "Name": "Rumpler Flugzeugwerke",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "制造飞机",
+            "KeyProducts": "C.VIII高级教练机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Rumpler Flugzeugwerke",
+              "数据来源": "aircraft_weapon_wiki_20251212/Rumpler_C.VIII_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "C.VIII",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "342c469e5dc528f55d48e8c66355717f",
+            "Name": "C.VIII",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Rumpler Flugzeugwerke",
+            "length": "8米",
+            "weight": "1,374千克",
+            "image_url": "第11卷,无具体页码:Aeronaut Books出版社(wikiISBN标识符:ISBN )(wikiSpecial:BookSources9781935881216)",
+            "ExtendInfo": {
+              "武器配置": "前部:1挺7.92毫米LM 08 Spandau机枪;后部:1挺7.92毫米Parabellum MG 14机枪",
+              "载弹量": "50千克",
+              "数据来源": "aircraft_weapon_wiki_20251212/Rumpler_C.VIII_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "芬兰空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "68fb438b70f1160980ec4aebcbb0993f",
+            "Name": "芬兰空军",
+            "ServiceBranch": "空军",
+            "Country": "芬兰",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Rumpler_C.VIII_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "柏林约翰尼斯塔尔机场",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "a607628d111847e72d1acb95f2fd7c2a",
+            "Name": "柏林约翰尼斯塔尔机场",
+            "acquire_time": "1917年",
+            "icao": "Johannisthal Air Field",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "机场",
+            "apttype_name": "",
+            "country_code": "德国",
+            "country_name": "德国",
+            "state": "",
+            "city": "柏林",
+            "full_name": "柏林约翰尼斯塔尔机场",
+            "fltcat": "制造飞机",
+            "fltcat_name": "",
+            "elevation": "",
+            "taf_elevation_m": "",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "airport_use": "",
+            "runways_count": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Rumpler_C.VIII_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Rumpler Flugzeugwerke",
+        "predicate": "制造",
+        "object": "C.VIII"
+      },
+      {
+        "subject": "C.VIII",
+        "predicate": "位于",
+        "object": "柏林约翰尼斯塔尔机场"
+      },
+      {
+        "subject": "C.VIII",
+        "predicate": "使用",
+        "object": "芬兰空军"
+      }
+    ]
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "dealStatus": 1,
+  "task_id": "1646c19e-3a2e-4864-a8a3-f3f87d6bcb34",
+  "text_id": "aor-1",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AOR1 Wichita",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "fb254905e157e8fa1faefad27697e7bc",
+            "Name": "AOR1 Wichita",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "建造商": "通用动力公司(General Dynamics),昆西(Quincy);国家钢铁与造船公司(National Steel and Shipbuilding)",
+              "动力系统": "三台锅炉蒸汽轮机;双轴驱动系统,总输出功率为 32,000 马力",
+              "全长": "659 英尺",
+              "吃水线长度": "640 英尺",
+              "最大航速": "20 节",
+              "轻载排水量": "13,533 吨",
+              "满载排水量": "40,151 吨",
+              "自重": "26,618 吨",
+              "武器装备": "1套北约海雀导弹系统(NATO Sea Sparrow Missile System, NSSMS);2套近防武器系统(Close-In Weapon Systems, CIWS)",
+              "船员编制": "军官:34 名;士兵:463 名",
+              "搭载直升机": "2 架 CH-46E 海骑士(CH-46E Sea Knight)直升机",
+              "数据来源": "fas_20251202/aor-1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "北约海雀导弹系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "6d2a2a8a835ca0b173ad4c78e990cdcc",
+            "Name": "北约海雀导弹系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/aor-1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "近防武器系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "58686da037c8f5d329577810ad0edf54",
+            "Name": "近防武器系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/aor-1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "CH-46E 海骑士",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "4a79b522c8a1082ab549b3f503f37120",
+            "Name": "CH-46E 海骑士",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "CH-46E 海骑士(CH-46E Sea Knight)",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/aor-1"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AOR1 Wichita",
+        "predicate": "使用",
+        "object": "CH-46E 海骑士"
+      },
+      {
+        "subject": "AOR1 Wichita",
+        "predicate": "使用",
+        "object": "北约海雀导弹系统"
+      },
+      {
+        "subject": "AOR1 Wichita",
+        "predicate": "使用",
+        "object": "近防武器系统"
+      }
+    ]
+  }
+}

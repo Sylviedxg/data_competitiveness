@@ -1,0 +1,163 @@
+{
+  "dealStatus": 1,
+  "task_id": "b837f9fc-c253-4510-95b7-f6ef6cc569d2",
+  "text_id": "karte087_SON50",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "RPK1",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "886d44ab1fb06c7f8d2c1b5d1c8fc70a",
+            "Name": "RPK1",
+            "Model": "RPK1",
+            "Alias": "SON50",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "55公里",
+            "Altitude": "",
+            "Diameter": "1.15米",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "URAL-375型车",
+            "Time": "",
+            "Status": "",
+            "image_url": "logosalmaz.neu.png",
+            "ExtendInfo": {
+              "频率": "9.2599.7 GHz(X波段)",
+              "探测距离": "55公里",
+              "英文名称": "1RL35",
+              "中文名称": "Radiolokazionno-Priborny Kompleks 1",
+              "敌我识别": "Yagi天线",
+              "描述": "用于控制57毫米及130毫米高射炮火制的雷达系统",
+              "天线旋转速度": "Antenna Rotation Speed",
+              "平均故障间隔时间": "MTBCF,Mean Time Between Consecutive Failures",
+              "平均修复时间": "MTTR,Mean Time To Repair",
+              "数据来源": "radartutorial/karte087_SON50"
+            }
+          }
+        ]
+      },
+      {
+        "name": "URAL-375型车",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "75c966d42fb76415bf5492ffefe44418",
+            "Name": "URAL-375型车",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "RPK1雷达的搭载平台",
+              "数据来源": "radartutorial/karte087_SON50"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Yagi天线",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "f8016227cc364857ba22b8220a906bda",
+            "Name": "Yagi天线",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "用于识别敌我目标",
+              "数据来源": "radartutorial/karte087_SON50"
+            }
+          }
+        ]
+      },
+      {
+        "name": "罗马尼亚共和国武装部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "bf0a88a1931e633e13db2980326e4f6d",
+            "Name": "罗马尼亚共和国武装部队",
+            "ServiceBranch": "武装部队",
+            "Country": "罗马尼亚共和国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte087_SON50"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "6d7032601dd929d8bd48af83d2605e15",
+            "Name": "Christian Wolff",
+            "FullName": "Christian Wolff",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "出版者",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte087_SON50"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "RPK1",
+        "predicate": "使用",
+        "object": "URAL-375型车"
+      },
+      {
+        "subject": "罗马尼亚共和国武装部队",
+        "predicate": "使用",
+        "object": "RPK1"
+      },
+      {
+        "subject": "RPK1",
+        "predicate": "使用",
+        "object": "Yagi天线"
+      },
+      {
+        "subject": "Christian Wolff",
+        "predicate": "出版",
+        "object": "RPK1"
+      }
+    ]
+  }
+}

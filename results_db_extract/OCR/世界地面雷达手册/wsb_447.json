@@ -1,0 +1,142 @@
+{
+  "dealStatus": 1,
+  "task_id": "b7308714-40f2-4c9b-8212-26c6c4978ac7",
+  "text_id": "未识别型号_447",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AWS-8",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "84240ab2127f0d93784c843afc40ef4d",
+            "Name": "AWS-8",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "150公里(σ=4米²，h=15000米)",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "100千瓦(高波束), 125千瓦(低波束)",
+            "AveragePower": "1 千瓦(高波束), 1.25 千瓦(低波束)",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "工作频率": "2000~3000兆赫(高波束), 3000~4000兆赫(低波束)",
+              "脉冲宽度": "14微秒",
+              "发射管": "行波管",
+              "天线型式": "双曲抛物面",
+              "波束形状": "笔形、余割正方形",
+              "扫描方式": "机械",
+              "天线转速": "10、20 转/分",
+              "抗干扰措施": "双波束、变极化、频率分集、脉间可程序控制/随机捷变频、自适应相关数字式MTI、恒虚警处理、高分辨力视频录取等",
+              "改善因子 MTI": "23分贝",
+              "数据来源": "世界地面雷达手册/wsb_447"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MK10敌我识别天线",
+        "type": "敌我识别系统",
+        "attributes": [
+          {
+            "ID": "f7bb18e523f99f8878d2e4be7d778665",
+            "Name": "MK10敌我识别天线",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "2985~3045 兆赫",
+            "Range": "",
+            "Mode": "",
+            "Crypto": "",
+            "ReplyDelay": "",
+            "Sensitivity": "",
+            "PeakPower": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "天线尺寸": "5 × 1.1 米",
+              "馈源形式": "双喇叭",
+              "馈电方式": "前馈",
+              "波束形状": "笔形、余割平方",
+              "波束数目": "2 个",
+              "波束宽度": "水平 1.5°, 垂直 60°(余割平方)",
+              "极化形式": "线/圆(可变)",
+              "扫描方式": "机械",
+              "数据来源": "世界地面雷达手册/wsb_447"
+            }
+          }
+        ]
+      },
+      {
+        "name": "CAN01 MK2",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "f32b4f8d65ecf7ceeb4ceffda5240a5b",
+            "Name": "CAN01 MK2",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl//f549048b-ed82-40e9-8624-83138a76f556/markdown_41/imgs/img_in_image_box_73_933_422_1125.jpg?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2025-11-20T07%3A49%3A07Z%2F-1%2F%2F6d66fcda5e19076e2456da30010893f3796ed9704388741c853961642aebe4ce",
+            "ExtendInfo": {
+              "数据来源": "世界地面雷达手册/wsb_447"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AWS-8",
+        "predicate": "使用",
+        "object": "MK10敌我识别天线"
+      },
+      {
+        "subject": "AWS-8",
+        "predicate": "制造",
+        "object": "英国"
+      }
+    ]
+  }
+}

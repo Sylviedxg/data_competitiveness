@@ -1,0 +1,113 @@
+{
+  "dealStatus": 1,
+  "task_id": "ba0d2242-6e8c-43e6-b755-dc5ab7a73acc",
+  "text_id": "13_Signal_Group_United_Kingdom_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "第13信号兵团",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "74e3e73b50c6589675ea538b41fb858a",
+            "Name": "第13信号兵团",
+            "ServiceBranch": "英国陆军(British Army)",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "服役时间": "1967年1972年",
+              "解散时间": "1972年",
+              "所属国家": "英国(United Kingdom)",
+              "主要职责": "军事通信(Military Communications)",
+              "隶属关系": "英国陆军(United Kingdom Land Forces)",
+              "驻地": "奥尔德肖特兵营(Aldershot Garrison)",
+              "规模": "相当于一个旅级单位",
+              "成立时间": "1967年",
+              "合并时间": "1974年",
+              "合并对象": "第2信号兵团(2nd Signal Brigade)",
+              "解散时间2": "1972年",
+              "成立目的": "统一管理所有负责国家通信任务的信号部队",
+              "任务": "协助地方政府及军方机构进行通信保障工作",
+              "编制调整": "于1972年被并入第2信号兵团",
+              "数据来源": "Communication-Target_wiki_20251211/13_Signal_Group_United_Kingdom_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第2信号兵团",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "e51556cc4f9b1d71b179f63e01953861",
+            "Name": "第2信号兵团",
+            "ServiceBranch": "",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "合并时间": "1974年",
+              "合并对象": "第13信号兵团",
+              "数据来源": "Communication-Target_wiki_20251211/13_Signal_Group_United_Kingdom_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "d3e6642ca16ab449fe87fbece9172642",
+            "Name": "英国陆军",
+            "ServiceBranch": "",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "英国(United Kingdom)",
+              "下属单位": "第13信号兵团",
+              "数据来源": "Communication-Target_wiki_20251211/13_Signal_Group_United_Kingdom_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国国防部第2步兵师",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "a6d5bc20a458cbafc3805d7d0e39e49c",
+            "Name": "英国国防部第2步兵师",
+            "ServiceBranch": "",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属机构": "英国国防部",
+              "部队名称": "第2步兵师",
+              "数据来源": "Communication-Target_wiki_20251211/13_Signal_Group_United_Kingdom_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "第13信号兵团",
+        "predicate": "隶属",
+        "object": "英国陆军"
+      },
+      {
+        "subject": "第13信号兵团",
+        "predicate": "合并",
+        "object": "第2信号兵团"
+      },
+      {
+        "subject": "第13信号兵团",
+        "predicate": "支援",
+        "object": "英国国防部第2步兵师"
+      }
+    ]
+  }
+}

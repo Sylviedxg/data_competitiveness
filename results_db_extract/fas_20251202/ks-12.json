@@ -1,0 +1,70 @@
+{
+  "dealStatus": 1,
+  "task_id": "ee061dd1-801a-43ce-a190-ed2ef07b347f",
+  "text_id": "ks-12",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "KS12 85毫米单发高射炮",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "ab18fb0eaf9f5342c3268543c2191d61",
+            "Name": "KS12 85毫米单发高射炮",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "ks12.jpg",
+            "ExtendInfo": {
+              "射程": "无雷达辅助时:4,000米; 有雷达辅助时:10,200米",
+              "射速": "每分钟1,520发",
+              "旋转范围(方位角)": "720度",
+              "仰角范围": "3度至82度",
+              "火控系统": "光学瞄准镜雷达",
+              "弹药类型": "高爆弹(HET)穿甲弹(APCT,口径85毫米)",
+              "自毁时间": "1至33秒",
+              "自毁距离": "800至10,200米",
+              "数据来源": "fas_20251202/ks-12"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Type72",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "41e4094824e27281b001d7f273f33250",
+            "Name": "Type72",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "国产版本",
+              "数据来源": "fas_20251202/ks-12"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "KS12 85毫米单发高射炮",
+        "predicate": "别称",
+        "object": "Type72"
+      }
+    ]
+  }
+}

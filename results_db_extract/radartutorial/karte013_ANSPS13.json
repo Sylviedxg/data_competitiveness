@@ -1,0 +1,124 @@
+{
+  "dealStatus": 1,
+  "task_id": "6c6d946d-48ce-4020-adb9-8e7bea8756c4",
+  "text_id": "karte013_ANSPS13",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANSPS13",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "04d56c2ac082018fccd6411cce284490",
+            "Name": "ANSPS13",
+            "Model": "ANSPS13",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "Sperry Corporation(19101986年)",
+            "Comments": "ANSPS13是一款基于ANSPS2技术的3D空中监视雷达,可在S波段(IEEE命名)或E波段(NATO命名)工作。该雷达仅制造了一台原型机(ANSPS13(XN1)),并于20世纪60年代初被安装在USS Canberra号军舰上。",
+            "Country": "",
+            "Frequency": "S波段(IEEE命名)或E波段(NATO命名)",
+            "Range": "200海里(约370公里)",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "2.25 MW",
+            "AveragePower": "8 kW",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "picimg11701301s.jpg",
+            "ExtendInfo": {
+              "频率": "27702830 MHz(S波段)",
+              "脉冲重复频率(PRF)": "360 Hz",
+              "脉冲宽度": "10 s",
+              "探测范围": "200海里(约370公里)",
+              "波束宽度": "1.5 或 2.8",
+              "数据来源": "radartutorial/karte013_ANSPS13"
+            }
+          }
+        ]
+      },
+      {
+        "name": "USS Canberra号军舰",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "fe60fe336874694deb5f351c2d311b12",
+            "Name": "USS Canberra号军舰",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "ANSPS13(XN1)于20世纪60年代初被安装在该军舰上",
+              "数据来源": "radartutorial/karte013_ANSPS13"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Sperry Corporation",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "35e8a967688ccf537fe74b630ba5c3a1",
+            "Name": "Sperry Corporation",
+            "Country": "美国",
+            "FoundedYear": "1910",
+            "BusinessScope": "雷达设备制造",
+            "KeyProducts": "ANSPS13",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Sperry Corporation",
+              "数据来源": "radartutorial/karte013_ANSPS13"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANSPS13",
+        "predicate": "制造",
+        "object": "Sperry Corporation"
+      },
+      {
+        "subject": "ANSPS13(XN1)",
+        "predicate": "驻扎",
+        "object": "USS Canberra号军舰"
+      }
+    ]
+  }
+}

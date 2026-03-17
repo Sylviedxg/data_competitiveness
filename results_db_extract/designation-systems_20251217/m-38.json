@@ -1,0 +1,165 @@
+{
+  "dealStatus": 1,
+  "task_id": "6b07670e-05c1-43e4-9476-ed3fd638613c",
+  "text_id": "m-38",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AQM38",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "ab6169f7fd1663b77ab3bb94ac2c8dcc",
+            "Name": "AQM38",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "诺斯罗普公司",
+            "length": "2.95米(9英尺8英寸)",
+            "weight": "136千克(300磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "翼展": "1.52米(5英尺)",
+              "高度": "0.46米(1英尺6.2英寸)",
+              "直径": "30厘米(12英寸)",
+              "最大飞行速度": "0.94马赫至1.25马赫",
+              "最大升限": "18,300米(60,000英尺)/ 24,000米(78,700英尺)",
+              "续航时间": "23分钟(含动力运行时间9分钟)",
+              "航程": "约70公里(44英里)",
+              "推进系统": "Aerojet 530NS35固体燃料火箭发动机(推力160牛顿/440牛顿)",
+              "数据来源": "designation-systems_20251217/m-38"
+            }
+          }
+        ]
+      },
+      {
+        "name": "RP76",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "74c0fec98706d5d04f19e411b3c5ab32",
+            "Name": "RP76",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "诺斯罗普公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "动力系统": "Aerojet固体燃料火箭发动机,推力为160牛顿(37磅),可持续工作约9分钟",
+              "飞行速度": "0.94马赫",
+              "飞行控制系统": "配备3个前向控制舵以及一个位于垂直尾翼下方的固定水平尾翼",
+              "回收系统": "两级降落伞系统",
+              "雷达反射能力": "配备Luneberg透镜",
+              "跟踪辅助系统": "RPTA1",
+              "数据来源": "designation-systems_20251217/m-38"
+            }
+          }
+        ]
+      },
+      {
+        "name": "RP78",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "51fe63aa0e68803fec2b18b33b3982f9",
+            "Name": "RP78",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "诺斯罗普公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "飞行速度": "1.25马赫",
+              "推进系统": "推力更大的火箭发动机",
+              "数据来源": "designation-systems_20251217/m-38"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MIM3 Nike Ajax",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "68da3d7cfb89f763460b61c1b83addfc",
+            "Name": "MIM3 Nike Ajax",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "美国海军",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-38"
+            }
+          }
+        ]
+      },
+      {
+        "name": "F89 Scorpion",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "bef146a33e7f09c04dcd0a4dc2a4408d",
+            "Name": "F89 Scorpion",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "美国",
+              "制造商": "诺斯罗普公司",
+              "数据来源": "designation-systems_20251217/m-38"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AQM38",
+        "predicate": "使用",
+        "object": "MIM3 Nike Ajax"
+      },
+      {
+        "subject": "F89 Scorpion",
+        "predicate": "发射",
+        "object": "RP76"
+      },
+      {
+        "subject": "RP76",
+        "predicate": "改进型",
+        "object": "AQM38"
+      },
+      {
+        "subject": "RP78",
+        "predicate": "改进型",
+        "object": "RP76"
+      }
+    ]
+  }
+}

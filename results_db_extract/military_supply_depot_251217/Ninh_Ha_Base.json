@@ -1,0 +1,116 @@
+{
+  "dealStatus": 1,
+  "task_id": "5ee1e877-f444-4ed8-9244-95765049e8f5",
+  "text_id": "Ninh_Ha_Base",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "宁哈基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "aa3940dff1f0f8fafc747c3b69ef669f",
+            "Name": "宁哈基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "韩国第9步兵师(9th Infantry Division, Republic of Korea)",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "越南境内",
+              "运营者": "韩国陆军(Republic of Korea Army, ROK Army)以及美国陆军(United States Army)",
+              "现状": "已被废弃",
+              "建设与使用历史": "该基地建于1966年,自1966年至1973年间一直处于使用状态。在越南战争期间,它发挥了重要作用。",
+              "机场设施": "机场海拔高度为20英尺(6米),拥有一条跑道,跑道长度为1,600英尺(488米),铺设材料为沥青。",
+              "其他相关信息": "该基地原属于韩国陆军,后由美国陆军也曾短暂使用。目前基地已被废弃,改建为住宅区和农田",
+              "数据来源": "military_supply_depot_251217/Ninh_Ha_Base"
+            }
+          }
+        ]
+      },
+      {
+        "name": "韩国第9步兵师",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "82a07a9834fbb8a0994da4e7d0ad716b",
+            "Name": "韩国第9步兵师",
+            "ServiceBranch": "陆军",
+            "Country": "韩国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Ninh_Ha_Base"
+            }
+          }
+        ]
+      },
+      {
+        "name": "韩国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "01384b13366d97eb6b00cd193fc227ad",
+            "Name": "韩国陆军",
+            "ServiceBranch": "陆军",
+            "Country": "韩国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Ninh_Ha_Base"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "cd8ddbca323d1f65362cfb976cfea2de",
+            "Name": "美国陆军",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Ninh_Ha_Base"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "宁哈基地",
+        "predicate": "驻扎",
+        "object": "韩国第9步兵师"
+      },
+      {
+        "subject": "宁哈基地",
+        "predicate": "隶属",
+        "object": "韩国陆军"
+      },
+      {
+        "subject": "宁哈基地",
+        "predicate": "使用",
+        "object": "美国陆军"
+      }
+    ]
+  }
+}

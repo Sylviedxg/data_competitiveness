@@ -1,0 +1,153 @@
+{
+  "dealStatus": 1,
+  "task_id": "baf9fb41-949d-4e86-b2bf-d9a75af51cd2",
+  "text_id": "karte094_ST1802",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ST1802",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "3edde67f98c32cdb565c42a62e9a67fe",
+            "Name": "ST1802",
+            "Model": "ST1802",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "8.695 GHz(X波段)",
+            "Range": "40 公里",
+            "Altitude": "",
+            "Diameter": "1 米",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "50 kW",
+            "AveragePower": "150 W",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "s.svg",
+            "ExtendInfo": {
+              "天线类型": "卡塞格林天线",
+              "发射机制": "使用全相干(fully coherent)发射技术,可在宽频带内实现频率快速切换",
+              "接收系统": "配备三个独立通道,分别用于处理总信号方位角差信号以及高度角差信号",
+              "描述": "ST1802 是一款工作在 X 波段的单脉冲跟踪雷达。该设备结构紧凑坚固耐用,专为海军火炮的火控系统提供数据支持,是采用磁控管作为电源的 ST802 火控雷达的后续型号",
+              "数据来源": "radartutorial/karte094_ST1802"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ST1803",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "5bcc136ab4a399f9163e7b00e5035fd7",
+            "Name": "ST1803",
+            "Model": "ST1803",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "picimg1119401s.jpg",
+            "ExtendInfo": {
+              "描述": "ST1803 专为应对 20 世纪 90 年代出现的新型威胁而设计,其天线系统集成了电视摄像机红外热成像相机及激光测距仪等光电辅助装置,从而显著提升了系统的响应速度与跟踪能力",
+              "数据来源": "radartutorial/karte094_ST1802"
+            }
+          }
+        ]
+      },
+      {
+        "name": "GEC Marconi",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "1d5ef0fa785f35126aee636a58f55553",
+            "Name": "GEC Marconi",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "ST1802, ST1803",
+            "MajorCustomers": "",
+            "image_url": "logosGECMarconi.png",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte094_ST1802"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "3c4af51e229e8a62bdfc06055a7be90a",
+            "Name": "Christian Wolff",
+            "FullName": "Christian Wolff",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "作者",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte094_ST1802"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ST1802",
+        "predicate": "制造",
+        "object": "GEC Marconi"
+      },
+      {
+        "subject": "ST1803",
+        "predicate": "制造",
+        "object": "GEC Marconi"
+      },
+      {
+        "subject": "Christian Wolff",
+        "predicate": "发布",
+        "object": "ST1802"
+      },
+      {
+        "subject": "Christian Wolff",
+        "predicate": "发布",
+        "object": "ST1803"
+      }
+    ]
+  }
+}

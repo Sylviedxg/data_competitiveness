@@ -1,0 +1,119 @@
+{
+  "dealStatus": 1,
+  "task_id": "fd6ce28b-d056-4c0c-856b-f60749b73231",
+  "text_id": "Breda_A.8_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Societ Italiana Ernesto Breda",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "bdacbd9c77903fbadb72c6bf5a0585fe",
+            "Name": "Societ Italiana Ernesto Breda",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "Breda A.3",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Societ Italiana Ernesto Breda",
+              "国家": "意大利",
+              "数据来源": "aircraft_weapon_wiki_20251212/Breda_A.8_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Breda A.3",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "d4ce68fc2a6e0323c46590d294c3cdb4",
+            "Name": "Breda A.3",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Societ Italiana Ernesto Breda",
+            "length": "16.7米",
+            "weight": "5,600千克",
+            "image_url": "",
+            "ExtendInfo": {
+              "国家": "意大利",
+              "翼展": "23米",
+              "高度": "5.5米",
+              "武器装备": "前部背部和腹部各装1挺7.7毫米刘易斯机枪，可携带800千克炸弹",
+              "数据来源": "aircraft_weapon_wiki_20251212/Breda_A.8_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Lorraine-Dietrich 12Db",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "ea93ea5a17aa9183cdd5954ebdd40827",
+            "Name": "Lorraine-Dietrich 12Db",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Lorraine-Dietrich",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功率": "330千瓦(440马力)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Breda_A.8_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Isotta Fraschini Asso 500",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "3501acf935813bd5042eb3f6a636a9e8",
+            "Name": "Isotta Fraschini Asso 500",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Isotta Fraschini",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功率": "370千瓦(500马力)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Breda_A.8_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Societ Italiana Ernesto Breda",
+        "predicate": "制造",
+        "object": "Breda A.3"
+      },
+      {
+        "subject": "Breda A.3",
+        "predicate": "使用",
+        "object": "Lorraine-Dietrich 12Db"
+      },
+      {
+        "subject": "Breda A.3",
+        "predicate": "使用",
+        "object": "Isotta Fraschini Asso 500"
+      }
+    ]
+  }
+}

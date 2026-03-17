@@ -1,0 +1,144 @@
+{
+  "dealStatus": 1,
+  "task_id": "b5e20c98-671f-4073-a18e-bba4dd7d5588",
+  "text_id": "Huff-Daland_XB-1_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "XB1",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "d88d1777dc7a995c074266f38dfa4ab0",
+            "Name": "XB1",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "中型轰炸机",
+              "制造商": "HuffDaland Aero Company",
+              "状态": "已报废",
+              "生产数量": "1架",
+              "长度": "18.7米",
+              "翼展": "25.9米",
+              "高度": "5.9米",
+              "翼面积": "149.0平方米",
+              "空重": "4,292千克",
+              "总重": "7,480千克",
+              "动力系统": "2台Curtiss V1570型V12发动机(每台输出600马力/450千瓦)",
+              "最大速度": "160公里/小时(100英里/小时)",
+              "航程": "1,100公里",
+              "升限": "4,600米",
+              "翼载荷": "28.80千克/平方米",
+              "动力重量比": "0.072(千瓦/千克)",
+              "机枪": "6挺0.30英寸(7.62毫米)刘易斯机枪",
+              "载弹量": "最多可携带2,500磅(1,100千克)炸弹;在短距离飞行时可携带4,000磅(1,800千克)炸弹",
+              "首次试飞时间": "1927年9月",
+              "动力系统( XB1B型号)": "2台Curtiss V1570发动机(每台600马力)",
+              "机组人员": "5人",
+              "数据来源": "aircraft_weapon_wiki_20251212/Huff-Daland_XB-1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Curtiss V1570型V12发动机",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "7dcc5fa4725d0e43c1e3b9bfbdd95989",
+            "Name": "Curtiss V1570型V12发动机",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Curtiss",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "输出功率": "每台输出600马力/450千瓦",
+              "数据来源": "aircraft_weapon_wiki_20251212/Huff-Daland_XB-1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Curtiss Conqueror发动机",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "f6d482aaa6ab134efbc8c695ee190cc5",
+            "Name": "Curtiss Conqueror发动机",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Curtiss",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "输出功率": "每台输出600马力",
+              "数据来源": "aircraft_weapon_wiki_20251212/Huff-Daland_XB-1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军航空队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "1fe9fbc77b654c1d0f9ca2a66764eb35",
+            "Name": "美国陆军航空队",
+            "ServiceBranch": "陆军航空队",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Huff-Daland_XB-1_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "XB1",
+        "predicate": "制造",
+        "object": "HuffDaland Aero Company"
+      },
+      {
+        "subject": "XB1",
+        "predicate": "驻扎",
+        "object": "美国陆军航空队"
+      },
+      {
+        "subject": "XB1",
+        "predicate": "使用",
+        "object": "Curtiss V1570型V12发动机"
+      },
+      {
+        "subject": "XB1",
+        "predicate": "使用",
+        "object": "Curtiss Conqueror发动机"
+      }
+    ]
+  }
+}

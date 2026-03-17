@@ -1,0 +1,168 @@
+{
+  "dealStatus": 1,
+  "task_id": "71406cff-ff9a-4178-aeeb-d8b8863d7a30",
+  "text_id": "freighter_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "圣西奥多号",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "4824d26323ef25901852d7a94cff6000",
+            "Name": "圣西奥多号",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "英国或外国公司(具体信息不详)",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "注册港": "利物浦(根据维基百科资料)",
+              "建造商": "W. Hamilton Company(位于格拉斯哥)",
+              "下水时间": "1913年",
+              "服役时间": "1913年4月25日",
+              "最终命运": "被德国军舰SMS Mwe俘获,并于1917年2月14日被自沉",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/freighter_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "盖尔号",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "b9afdb64ddba32bd9328c4099e62b515",
+            "Name": "盖尔号",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "127.2米",
+            "width": "15.85米",
+            "height": "8.25米",
+            "gross_tonnage": "4,992吨",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "盖尔号(Geier,德文名称)",
+              "获取方式": "1916年12月12日被德国帝国海军俘获并接收为战利品",
+              "服役时间": "1916年12月28日正式投入服役",
+              "最终命运": "同样于1917年2月14日在特林达德岛附近被自沉",
+              "类型": "武装商船改装的辅助巡洋舰(Armed merchantman converted into an auxiliary cruiser)",
+              "排水量": "9,700长吨(9,856吨)",
+              "吃水深度": "6.4米",
+              "甲板数量": "2层",
+              "动力系统": "蒸汽发动机,输出功率1,800马力(1,300千瓦)",
+              "航速": "12.6节(约23.3公里/小时)",
+              "武器配置": "作为德国辅助巡洋舰时,装备了2门5.2厘米口径火炮",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/freighter_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SMS Mwe",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "0b1e56b82362ed1b64eace906be6da91",
+            "Name": "SMS Mwe",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "最终命运": "俘获圣西奥多号并将其改造成盖尔号",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/freighter_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "圣西奥多号",
+        "predicate": "被俘获",
+        "object": "SMS Mwe"
+      },
+      {
+        "subject": "圣西奥多号",
+        "predicate": "更名",
+        "object": "盖尔号"
+      },
+      {
+        "subject": "盖尔号",
+        "predicate": "被俘获",
+        "object": "SMS Mwe"
+      },
+      {
+        "subject": "盖尔号",
+        "predicate": "驻扎",
+        "object": "南海域"
+      }
+    ]
+  }
+}

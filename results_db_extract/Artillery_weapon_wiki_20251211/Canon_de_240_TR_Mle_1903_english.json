@@ -1,0 +1,158 @@
+{
+  "dealStatus": 1,
+  "task_id": "6e12ac9a-456f-414c-b3d0-19ddaf8002bf",
+  "text_id": "Canon_de_240_TR_Mle_1903_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "240毫米TR型火炮(Mle 1903)",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "edc40e0fa25e5d721bd4e8643abe0ab2",
+            "Name": "240毫米TR型火炮(Mle 1903)",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "法国",
+            "manufacturer": "Canet公司",
+            "length": "6.47米",
+            "weight": "47.8吨",
+            "image_url": "",
+            "ExtendInfo": {
+              "口径": "240毫米",
+              "射速": "526米/秒",
+              "最大射程": "17.3公里",
+              "弹丸重量": "140千克",
+              "制造年份": "1914年",
+              "制造数量": "16门",
+              "设计特点": "采用Canet旋转式后膛结构(Canet-type rotating breech),炮管由多层钢管加固而成,属于典型的组合式结构(built-up design)",
+              "射击系统": "采用分装式弹药(separate-loading ammunition),通过预先填充推进剂的弹壳来调节射程和速度;液压缓冲装置用于减缓后坐力",
+              "运输与部署": "铁路运输成为最实用的解决方案既能解决重量问题,又能缩短部署时间",
+              "使用情况": "主要用于第一次世界大战中的野战作战",
+              "服役历史": "被法国军队在第一次世界大战期间使用",
+              "数据来源": "Artillery_weapon_wiki_20251211/Canon_de_240_TR_Mle_1903_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "1914型运兵车",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "3e70eb049f4918483364b99d0cb6a149",
+            "Name": "1914型运兵车",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "运兵车",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载平台": "240毫米TR型火炮(Mle 1903)",
+              "数据来源": "Artillery_weapon_wiki_20251211/Canon_de_240_TR_Mle_1903_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "St Chamond公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "3ca521a77a5e8d966f86567f12619f6e",
+            "Name": "St Chamond公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "1914型运兵车车体",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Artillery_weapon_wiki_20251211/Canon_de_240_TR_Mle_1903_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Mortier de 293 Danois sur affuttruck modle 1914",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "ee4dea1f60c9a8ae3fba69ebfd6757dc",
+            "Name": "Mortier de 293 Danois sur affuttruck modle 1914",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型名称": "公路轮组",
+              "数据来源": "Artillery_weapon_wiki_20251211/Canon_de_240_TR_Mle_1903_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ALGP",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "ec7f4f5bc35378ac9a527a97743d0488",
+            "Name": "ALGP",
+            "ServiceBranch": "重型高威力火炮部队",
+            "Country": "法国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Artillery_weapon_wiki_20251211/Canon_de_240_TR_Mle_1903_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "240毫米TR型火炮(Mle 1903)",
+        "predicate": "使用",
+        "object": "1914型运兵车"
+      },
+      {
+        "subject": "St Chamond公司",
+        "predicate": "制造",
+        "object": "1914型运兵车"
+      },
+      {
+        "subject": "240毫米TR型火炮(Mle 1903)",
+        "predicate": "驻扎",
+        "object": "ALGP"
+      }
+    ]
+  }
+}

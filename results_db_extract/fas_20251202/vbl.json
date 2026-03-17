@@ -1,0 +1,64 @@
+{
+  "dealStatus": 1,
+  "task_id": "6ff9c8c3-ab49-4c95-a7b4-13f679e7ccb7",
+  "text_id": "vbl",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "MILAN反坦克导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "95009f76d72f74000c7118afb3510c82",
+            "Name": "MILAN反坦克导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/vbl"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Peugeot柴油发动机",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "85d4eb93b72e3bba97fab9efb56e3d10",
+            "Name": "Peugeot柴油发动机",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "XD 3T",
+              "输出功率": "95千瓦(DIN标准)",
+              "最大扭矩": "21兆达牛(2250转/分钟)",
+              "数据来源": "fas_20251202/vbl"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "MILAN反坦克导弹",
+        "predicate": "使用",
+        "object": "Peugeot柴油发动机"
+      }
+    ]
+  }
+}

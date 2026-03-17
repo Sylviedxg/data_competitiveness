@@ -1,0 +1,87 @@
+{
+  "dealStatus": 1,
+  "task_id": "3a8d4af6-774d-42dd-b19e-843f628f45b9",
+  "text_id": "paradel",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "APL RPD2 Paradel",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "d423cc1f64a5a52db2074fb4000ca07e",
+            "Name": "APL RPD2 Paradel",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "2.06米(6英尺9英寸)",
+            "weight": "46公斤(101磅)",
+            "image_url": "Janes",
+            "ExtendInfo": {
+              "翼展": "2.03米(6英尺8英寸)",
+              "高度": "0.72米(2英尺4.25英寸)",
+              "最大飞行速度": "258公里/小时(173英里/小时)",
+              "最大飞行高度": "5500米(18000英尺)",
+              "续航时间": "2.5小时",
+              "动力系统": "McCulloch MC101A活塞发动机(输出功率7.5千瓦/10马力)",
+              "数据来源": "designation-systems_20251217/paradel"
+            }
+          }
+        ]
+      },
+      {
+        "name": "约翰霍普金斯大学的应用物理实验室",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "8347bf3ddd0971bca5f2c21c37834d14",
+            "Name": "约翰霍普金斯大学的应用物理实验室",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "约翰霍普金斯大学的应用物理实验室",
+              "数据来源": "designation-systems_20251217/paradel"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军水面武器中心",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "0d22bf8e21f4e09417112b1205f4772c",
+            "Name": "美国海军水面武器中心",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/paradel"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "APL RPD2 Paradel",
+        "predicate": "制造",
+        "object": "约翰霍普金斯大学的应用物理实验室"
+      },
+      {
+        "subject": "APL RPD2 Paradel",
+        "predicate": "驻扎",
+        "object": "美国海军水面武器中心"
+      }
+    ]
+  }
+}

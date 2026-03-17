@@ -1,0 +1,82 @@
+{
+  "dealStatus": 1,
+  "task_id": "e09bdbcd-cd31-4847-a872-16989b79ea4c",
+  "text_id": "CDE_Nancekuke_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "RRH Portreath",
+        "type": "雷达站",
+        "attributes": [
+          {
+            "ID": "af8dabdc446d9dd9837531e134e60c7d",
+            "Name": "RRH Portreath",
+            "Location": "英格兰康沃尔郡的Portreath附近，Nancekuke Common地区，距离Portreath村东北方向约1.25公里",
+            "Operator": "英国国防部(Ministry of Defence), 皇家空军(RAF)",
+            "Description": "主体建筑被一个玻璃纤维制成的防护罩所覆盖，用于保护内部的雷达设备。该雷达属于BAE Systems公司制造的Type 102型防空雷达系统，具备远程探测能力，主要负责监控从西南方向接近英国的飞行器。建于1940年，1941年开始投入使用，运行至1950年左右。在第二次世界大战期间，承担了多种军事任务：最初作为皇家空军(RAF)的战斗机指挥中心；后来成为飞往北非和中东地区的军用飞机的中途停留点；同时也曾短暂地服务于美国陆军航空队和加拿大皇家空军。战争结束后，该站于1950年被移交给英国政府。目前由英国国防部(Ministry of Defence)负责管理，由皇家空军(RAF)运营，并隶属于空军指挥与控制部队(Air Command and Control Force)",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/CDE_Nancekuke_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "BAE Systems",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "499bf966e0750a45f72c0c8ca1caea1c",
+            "Name": "BAE Systems",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "制造Type 102型防空雷达系统",
+            "KeyProducts": "Type 102型防空雷达系统",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/CDE_Nancekuke_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "皇家空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "273e0b29f35faf44cac6afbef78a43c1",
+            "Name": "皇家空军",
+            "ServiceBranch": "空军",
+            "Country": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/CDE_Nancekuke_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "RRH Portreath",
+        "predicate": "隶属",
+        "object": "空军指挥与控制部队"
+      },
+      {
+        "subject": "BAE Systems",
+        "predicate": "制造",
+        "object": "Type 102型防空雷达系统"
+      },
+      {
+        "subject": "皇家空军",
+        "predicate": "隶属",
+        "object": "英国国防部"
+      }
+    ]
+  },
+  "error_msg": ""
+}

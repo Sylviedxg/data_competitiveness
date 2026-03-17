@@ -1,0 +1,144 @@
+{
+  "dealStatus": 1,
+  "task_id": "80fe340c-cdab-4f3a-874b-21d48001c4db",
+  "text_id": "MANTIS_Air_Defence_System_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "MANTIS防空系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "856da9c3f322ea4e792b8c38b7e0f114",
+            "Name": "MANTIS防空系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Rheinmetall Air Defence(隶属于德国Rheinmetall集团)",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "质量": "5800公斤(含弹药)",
+              "乘员人数": "4人",
+              "口径": "35228毫米",
+              "射高范围": "15至85度",
+              "旋转角度": "360度",
+              "射速": "每分钟1000发",
+              "生产情况": "该系统自2011年起持续生产至今",
+              "功能描述": "MANTIS是一种模块化全自动的防空系统,具备网络化作战能力,主要用于拦截来袭的火箭弹火炮弹和迫击炮弹。它基于Oerlikon Contraves公司的Skyshield防空炮系统开发,配备六门35毫米自动炮(射速为每分钟1000发),以及地面控制单元和传感器设备。系统能够自动识别目标并使用专用弹药进行拦截。每枚弹药可携带3.3克的钨制弹头",
+              "部署情况": "2017年底,MANTIS系统首次被部署到马里(但当时并未配备火炮)。首批两套系统耗资约1.108亿欧元,后续还计划采购更多系统。2023年2月7日,德国宣布将这两套系统捐赠给斯洛伐克,以加强其防空能力。2023年10月24日,斯洛伐克武装部队从德国空军手中接收了这些系统,并将其部署在尼特拉地区的第11空军旅,用于加强东部边境的防御",
+              "历史变更": "原计划中的第三批系统未被采购,最终全部移交给了德国空军",
+              "数据来源": "Artillery_weapon_wiki_20251211/MANTIS_Air_Defence_System_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Rheinmetall Air Defence",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "1d43f2765aa3d34e4b808ab52931fab4",
+            "Name": "Rheinmetall Air Defence",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Rheinmetall Air Defence(隶属于德国Rheinmetall集团)",
+              "数据来源": "Artillery_weapon_wiki_20251211/MANTIS_Air_Defence_System_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "70fbf2a4863f5cde1283f03f44127b32",
+            "Name": "德国空军",
+            "ServiceBranch": "空军",
+            "Country": "德国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Artillery_weapon_wiki_20251211/MANTIS_Air_Defence_System_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "斯洛伐克",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "e07738c8cb4907c6adce2a0032e355f6",
+            "Name": "斯洛伐克",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "Artillery_weapon_wiki_20251211/MANTIS_Air_Defence_System_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第11空军旅",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "da2a33b94b27850eff7d9afa9cc2779f",
+            "Name": "第11空军旅",
+            "ServiceBranch": "空军",
+            "Country": "斯洛伐克",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Artillery_weapon_wiki_20251211/MANTIS_Air_Defence_System_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "MANTIS防空系统",
+        "predicate": "制造",
+        "object": "Rheinmetall Air Defence"
+      },
+      {
+        "subject": "MANTIS防空系统",
+        "predicate": "驻扎",
+        "object": "马里"
+      },
+      {
+        "subject": "MANTIS防空系统",
+        "predicate": "驻扎",
+        "object": "尼特拉地区的第11空军旅"
+      },
+      {
+        "subject": "德国空军",
+        "predicate": "赠送",
+        "object": "斯洛伐克"
+      },
+      {
+        "subject": "MANTIS防空系统",
+        "predicate": "隶属",
+        "object": "德国空军"
+      },
+      {
+        "subject": "MANTIS防空系统",
+        "predicate": "隶属",
+        "object": "斯洛伐克武装部队"
+      }
+    ]
+  }
+}

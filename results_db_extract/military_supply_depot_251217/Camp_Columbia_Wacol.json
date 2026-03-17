@@ -1,0 +1,77 @@
+{
+  "dealStatus": 1,
+  "task_id": "ec70dfe4-5a51-45c8-ade1-9e555ec47d2f",
+  "text_id": "Camp_Columbia_Wacol",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Wacol军事营(Camp Columbia)",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "2ce80fa1748bf013c4b695346fa30610",
+            "Name": "Wacol军事营(Camp Columbia)",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "为美军提供驻扎设施",
+            "army_type": "美国陆军",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "1942年至1945年间曾为军官候补学校",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "澳大利亚昆士兰州Wacol地区",
+              "描述": "美国陆军在澳大利亚昆士兰州Wacol地区设立的军营，毗邻布里斯班",
+              "建造时间": "第二次世界大战期间",
+              "现状": "被澳大利亚军方接管，并被改造成移民接待与培训中心，后被正式命名为Wacol东部流离失所者收容营(Wacol East Dependants Holding Camp for Displaced Persons)",
+              "数据来源": "military_supply_depot_251217/Camp_Columbia_Wacol"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第六美国陆军(Sixth US Army)",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "8b1a8fd32db63bd131a8e256cb99f67e",
+            "Name": "第六美国陆军(Sixth US Army)",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Camp_Columbia_Wacol"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "第六美国陆军(Sixth US Army)",
+        "predicate": "驻扎",
+        "object": "Wacol军事营(Camp Columbia)"
+      },
+      {
+        "subject": "Wacol军事营(Camp Columbia)",
+        "predicate": "位于",
+        "object": "澳大利亚昆士兰州Wacol地区"
+      }
+    ]
+  }
+}

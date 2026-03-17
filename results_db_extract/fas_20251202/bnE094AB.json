@@ -1,0 +1,101 @@
+{
+  "dealStatus": 1,
+  "task_id": "7b679f42-d955-461e-bd37-9b4aff2d44da",
+  "text_id": "bnE094AB",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "M2002",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "7d26b4460630370715fd538a54a1669b",
+            "Name": "M2002",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "LIN Z20650",
+              "功能": "为M2001型155毫米自行榴弹炮提供弹药支持",
+              "载重能力": "携带多达130发预制弹药及相当于67有效装药量的推进剂",
+              "自动化程度": "可自动传输至M2001榴弹炮，无需人工干预",
+              "用途": "在军级、师级和营级单位中为M2001型自行榴弹炮提供直接支援",
+              "替代品": "M992型野战火炮弹药补给车辆（型号: LIN C10908）",
+              "运输方式": "公路、铁路或航空（符合C5或C17标准）",
+              "人员构成": "由三名负责弹药装卸的操作员组成",
+              "维护人员": "单位级维护人员需31U45D63D63J类技术人员，直接支援人员需35Y63G63H类技术人员，通用维护人员需63H类技术人员",
+              "数据来源": "fas_20251202/bnE094AB"
+            }
+          }
+        ]
+      },
+      {
+        "name": "M2001",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "e8a842c0e68a0b69710c63811781f4e5",
+            "Name": "M2001",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "M2001",
+              "类型": "155毫米自行榴弹炮",
+              "数据来源": "fas_20251202/bnE094AB"
+            }
+          }
+        ]
+      },
+      {
+        "name": "M992",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "c5a08bdfbc721d98101d19cee41204aa",
+            "Name": "M992",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "LIN C10908",
+              "类型": "野战火炮弹药补给车辆",
+              "数据来源": "fas_20251202/bnE094AB"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "M2002",
+        "predicate": "支援",
+        "object": "M2001"
+      },
+      {
+        "subject": "M2002",
+        "predicate": "替代",
+        "object": "M992"
+      }
+    ]
+  },
+  "error_msg": ""
+}

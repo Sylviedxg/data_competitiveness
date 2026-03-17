@@ -1,0 +1,144 @@
+{
+  "dealStatus": 1,
+  "task_id": "2430f5e2-8fc4-4cb7-935a-0030e7f05252",
+  "text_id": "karte068_ANAPG13",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANAPG13",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "5b09baf858aa52423c844e94c2604d37",
+            "Name": "ANAPG13",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "仅用于测距的火控雷达",
+            "Manufacturer": "通用电气(General Electric)",
+            "Comments": "该雷达最初安装在北美B-25Mitchell轰炸机的75毫米尾部机枪上;后来该机枪被两挺0.50英寸机枪所取代",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "1945年底",
+            "Status": "",
+            "image_url": "logosGE.png",
+            "ExtendInfo": {
+              "频率": "2.5 GHz(S波段)",
+              "探测距离": "数百公里(NM)",
+              "工作频率": "S波段(根据IEEE标准)或E波段(根据北约标准)",
+              "安装位置": "尾部炮塔",
+              "数据来源": "radartutorial/karte068_ANAPG13"
+            }
+          }
+        ]
+      },
+      {
+        "name": "B-25Mitchell轰炸机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "006d01660cb78651444c7fb86307a7c1",
+            "Name": "B-25Mitchell轰炸机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "ANAPG13雷达最初安装在该轰炸机的75毫米尾部机枪上",
+              "数据来源": "radartutorial/karte068_ANAPG13"
+            }
+          }
+        ]
+      },
+      {
+        "name": "通用电气",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "0aba85d9b2c60235eeae9134bf3f007a",
+            "Name": "通用电气",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "通用电气(General Electric)",
+              "备注": "ANAPG13雷达的制造商",
+              "数据来源": "radartutorial/karte068_ANAPG13"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "143e1da2cfff2791e65fbf801298aca0",
+            "Name": "Christian Wolff",
+            "FullName": "Christian Wolff",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "YouTube频道",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte068_ANAPG13"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANAPG13",
+        "predicate": "制造",
+        "object": "通用电气"
+      },
+      {
+        "subject": "ANAPG13",
+        "predicate": "使用",
+        "object": "B-25Mitchell轰炸机"
+      },
+      {
+        "subject": "Christian Wolff",
+        "predicate": "发布",
+        "object": "ANAPG13 雷达系统教程"
+      }
+    ]
+  }
+}

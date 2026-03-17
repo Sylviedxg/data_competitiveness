@@ -1,0 +1,124 @@
+{
+  "dealStatus": 1,
+  "task_id": "1a49c535-e1ba-42ea-a508-4b7a4282236e",
+  "text_id": "AN_SLQ-32",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ARBB 33 雷达干扰机",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "40151ebf3f7a89910052f23a2540875f",
+            "Name": "ARBB 33 雷达干扰机",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "500kg(天线罩)：400kg(机柜)",
+            "image_url": "图 3-6 安装在法国海军一艘战舰左舷的 ARBB 33 干扰机",
+            "ExtendInfo": {
+              "型号": "ARBB 33 雷达干扰机",
+              "生产厂商": "泰利斯公司宇航分部(Thales Aerospace Division)",
+              "研制年代": "1979年",
+              "频率范围": "H~J频段(6~20GHz)",
+              "体制": "多波束接收，电扫描干扰",
+              "方位覆盖": "360°(分两个180°扇区)",
+              "反应时间": "<0.5s",
+              "探测灵敏度": "优于-50dBm",
+              "测向精度": "优于 5° RMS",
+              "干扰功率": ">100kW",
+              "干扰样式": "连续波噪声、脉冲噪声、覆盖脉冲干扰、同步和异步假目标回波、距离波门拖引",
+              "尺寸": "1.2m×2.2m(天线罩)：1.8m×0.6m×0.78m(机柜)",
+              "数据来源": "世界航母雷达与电子战系统手册/AN_SLQ-32"
+            }
+          }
+        ]
+      },
+      {
+        "name": "泰利斯公司宇航分部",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "b0531bf733f51f4eade40833848dc0bb",
+            "Name": "泰利斯公司宇航分部",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "电子战系统研发与生产",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "泰利斯公司宇航分部",
+              "英文名称": "Thales Aerospace Division",
+              "数据来源": "世界航母雷达与电子战系统手册/AN_SLQ-32"
+            }
+          }
+        ]
+      },
+      {
+        "name": "法国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "0e8e21e6280f521c93834462ee476644",
+            "Name": "法国海军",
+            "ServiceBranch": "海军",
+            "Country": "法国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "世界航母雷达与电子战系统手册/AN_SLQ-32"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AN/SLQ-32 系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "096d268b27aff7a7c2fd5cc81ff3f5e2",
+            "Name": "AN/SLQ-32 系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "接收天线": "罗特曼透镜多波束天线",
+              "波束数量": "36",
+              "波束宽度": "5°",
+              "覆盖范围": "180° 方位扇区",
+              "数据来源": "世界航母雷达与电子战系统手册/AN_SLQ-32"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ARBB 33 雷达干扰机",
+        "predicate": "制造",
+        "object": "泰利斯公司宇航分部"
+      },
+      {
+        "subject": "ARBB 33 雷达干扰机",
+        "predicate": "驻扎",
+        "object": "法国海军"
+      },
+      {
+        "subject": "ARBB 33 雷达干扰机",
+        "predicate": "使用",
+        "object": "AN/SLQ-32 系统"
+      }
+    ]
+  }
+}

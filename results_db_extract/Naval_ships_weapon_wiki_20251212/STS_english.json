@@ -1,0 +1,130 @@
+{
+  "dealStatus": 1,
+  "task_id": "101231cf-1b84-44e1-9c38-5e961ec18159",
+  "text_id": "STS_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Young Endeavour II",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "b1ceeceb897793a8a5b4c7f1824ea5c3",
+            "Name": "Young Endeavour II",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "建造商": "Birdon Group",
+              "当前状态": "正在建造中",
+              "类型": "帆船训练舰",
+              "船员编制": "15名正式船员,外加42名青年志愿者",
+              "帆装配置": "共14面帆(采用巴肯廷式帆装结构,即Barquentine rig)",
+              "建造地点": "Port Macquarie",
+              "设计公司": "Dykstra Naval Architects",
+              "运营单位": "澳大利亚皇家海军",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/STS_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Birdon Group",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "9cf80591586f05751362b5d02d8cc73f",
+            "Name": "Birdon Group",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "舰船建造",
+            "KeyProducts": "Young Endeavour II",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/STS_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Dykstra Naval Architects",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "080151ca44f072fa05f29aff0426c8dd",
+            "Name": "Dykstra Naval Architects",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "船舶设计",
+            "KeyProducts": "Young Endeavour II",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/STS_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "澳大利亚皇家海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "46ff5eda9313ec16ba5f010b53badf85",
+            "Name": "澳大利亚皇家海军",
+            "ServiceBranch": "海军",
+            "Country": "澳大利亚",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/STS_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Young Endeavour II",
+        "predicate": "制造",
+        "object": "Birdon Group"
+      },
+      {
+        "subject": "Young Endeavour II",
+        "predicate": "设计",
+        "object": "Dykstra Naval Architects"
+      },
+      {
+        "subject": "Young Endeavour II",
+        "predicate": "运营",
+        "object": "澳大利亚皇家海军"
+      }
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "dealStatus": 1,
+  "task_id": "25673798-99d6-4b00-809c-9869ff3edbf6",
+  "text_id": "c-21",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "C21A",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "cf8786248159aed4ade2e9a422a0e71e",
+            "Name": "C21A",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "主要用途": "客运与货运运输",
+              "制造商": "Learjet公司(前身为Gates Learjet)",
+              "动力系统": "两台Garrett TFE73122B涡轮风扇发动机",
+              "推力": "每台发动机3,500磅(1,575千克)",
+              "长度": "48英尺7英寸(14.71米)",
+              "高度": "12英尺3英寸(3.71米)",
+              "最大起飞重量": "18,300磅(8,235千克)",
+              "翼展": "39英尺6英寸(11.97米)",
+              "航程": "2,306英里(2,005海里)",
+              "速度": "530英里/小时(马赫0.81,461节,848公里/小时)",
+              "单位成本": "280万美元",
+              "机组人员": "2人(飞行员和副驾驶)",
+              "服役时间": "1984年4月起投入使用",
+              "现役数量": "70架",
+              "空军国民警卫队(ANG)": "4架",
+              "预备役": "0架",
+              "数据来源": "fas_20251202/c-21"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Glasco公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "bf842f56b90dc43ec20795275c3976ad",
+            "Name": "Glasco公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "全面的后勤支持服务",
+            "KeyProducts": "C21A",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/c-21"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "C21A",
+        "predicate": "制造",
+        "object": "Learjet公司"
+      },
+      {
+        "subject": "Glasco公司",
+        "predicate": "提供",
+        "object": "C21A"
+      }
+    ]
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "dealStatus": 1,
+  "task_id": "532d4609-506e-4c28-98b7-78ddaa5c6db9",
+  "text_id": "LPD17NAVY",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "LPD 17",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "d60d5c830b3f9874c697617a238f6c1f",
+            "Name": "LPD 17",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "两栖船坞运输舰",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "02层、03层",
+              "描述": "LPD 17号舰的03层平面图展示了中央指挥中心(CIC)、部队行动区(Troop Operations)、TACLOG等区域的布局。CIC配备JMCIS和ACDS系统，具备实时作战态势显示功能。部队行动区具备与CIC相同的信息处理能力，并配备IVCS及23台电视设备。TACLOG应更靠近CIC以方便信息共享。",
+              "数据来源": "fas_20251202/LPD17NAVY"
+            }
+          }
+        ]
+      },
+      {
+        "name": "CIC",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "eaab96722f675f6c0d1effd3a2c9fd01",
+            "Name": "CIC",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "由传感器武器系统指挥控制系统(C2)及任务执行区域组成，配备JMCIS和ACDS系统，配备2至3人操作的指挥桌及指挥官席位，大型显示屏用于实时显示整体作战态势。",
+              "数据来源": "fas_20251202/LPD17NAVY"
+            }
+          }
+        ]
+      },
+      {
+        "name": "TACLOG",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "aa7810c96a841d876eb4eb792fccd3f0",
+            "Name": "TACLOG",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "应更靠近CIC以方便信息共享，需与CIC紧密配合。",
+              "数据来源": "fas_20251202/LPD17NAVY"
+            }
+          }
+        ]
+      },
+      {
+        "name": "PMS 317",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "6ac3cda7018592c18cfe0fd94dbab99a",
+            "Name": "PMS 317",
+            "Location": "",
+            "Description": "负责LPD 17项目的设计与实施，计划于1998年1月再次召开会议审查相关设计图纸及C4I系统配置方案。",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/LPD17NAVY"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Barbour",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "bbbb247c339b9834cb5ea68761b287f3",
+            "Name": "Barbour",
+            "FullName": "Barbour",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "PMS 317分队指挥官",
+            "Organization": "PMS 317",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/LPD17NAVY"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "LPD 17",
+        "predicate": "使用",
+        "object": "CIC"
+      },
+      {
+        "subject": "LPD 17",
+        "predicate": "使用",
+        "object": "部队行动区"
+      },
+      {
+        "subject": "LPD 17",
+        "predicate": "使用",
+        "object": "TACLOG"
+      },
+      {
+        "subject": "PMS 317",
+        "predicate": "指挥",
+        "object": "LPD 17"
+      },
+      {
+        "subject": "Barbour",
+        "predicate": "指挥",
+        "object": "PMS 317"
+      },
+      {
+        "subject": "CIC",
+        "predicate": "协同",
+        "object": "TACLOG"
+      },
+      {
+        "subject": "部队行动区",
+        "predicate": "协同",
+        "object": "CIC"
+      }
+    ]
+  }
+}

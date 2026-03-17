@@ -1,0 +1,119 @@
+{
+  "dealStatus": 1,
+  "task_id": "bb642536-cbda-453c-a986-295c28fa29f7",
+  "text_id": "caesar",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "CAESAR",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "0a9bfd24f91d671daf9187c42e7f597b",
+            "Name": "CAESAR",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "法国",
+            "manufacturer": "Giat Industries",
+            "length": "",
+            "weight": "",
+            "image_url": "!(caeser1.jpg) (caesars.jpg) (caesars1.jpg)",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/caesar"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Giat Industries",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "40e9126774fa4ad4cf5a18d6fc40c1eb",
+            "Name": "Giat Industries",
+            "Country": "法国",
+            "FoundedYear": "",
+            "BusinessScope": "武器装备研发与制造",
+            "KeyProducts": "CAESAR自行火炮系统",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/caesar"
+            }
+          }
+        ]
+      },
+      {
+        "name": "梅赛德斯-奔驰UNIMOG(66)",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "7de2f2e85d7782165267010a51694948",
+            "Name": "梅赛德斯-奔驰UNIMOG(66)",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/caesar"
+            }
+          }
+        ]
+      },
+      {
+        "name": "C-130赫拉克勒斯",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "c6063b2e79d2a8bba12e219eb8de5ebc",
+            "Name": "C-130赫拉克勒斯",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "C-130赫拉克勒斯",
+            "category_code": "",
+            "category_name": "运输机",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/caesar"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "CAESAR",
+        "predicate": "制造",
+        "object": "Giat Industries"
+      },
+      {
+        "subject": "CAESAR",
+        "predicate": "使用",
+        "object": "梅赛德斯-奔驰UNIMOG(66)"
+      },
+      {
+        "subject": "CAESAR",
+        "predicate": "驻扎",
+        "object": "C-130赫拉克勒斯"
+      }
+    ]
+  }
+}

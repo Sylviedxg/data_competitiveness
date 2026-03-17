@@ -1,0 +1,124 @@
+{
+  "dealStatus": 1,
+  "task_id": "d894b613-ae7f-4565-b3af-c64b88811eab",
+  "text_id": "Raisting_Earth_Station",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "拉伊斯廷天文台及地面站",
+        "type": "卫通站",
+        "attributes": [
+          {
+            "ID": "b60cb365c659564985885e6b73bf0803",
+            "Name": "拉伊斯廷天文台及地面站",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "status": "",
+            "antenna_count": "",
+            "antenna_diameter": "",
+            "antenna_manufacturer": "",
+            "uplink": "",
+            "downlink": "",
+            "datefiled": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "德国巴伐利亚州(Raisting, Bavaria)",
+              "建立时间": "1963年",
+              "海拔高度": "549米",
+              "现状": "2025年时,整个设施仍可向公众开放参观",
+              "运营者": "德国电信公司(Deutsche Telekom)至2005年,之后被出售给美国企业EMC;2016年EMC又被Anuvu公司收购,目前Anuvu公司仍在继续运营该设施的部分业务",
+              "描述": "作为德国首个商业卫星通信地面站,它至今仍是全球规模最大的地面站之一。该站曾用于传输包括阿波罗11号登月任务(Apollo 11)和1972年慕尼黑奥运会(1972 Summer Olympics)在内的重要信息。该地面站配备了先进的望远镜设备。",
+              "数据来源": "satellite_station_20251217/Raisting_Earth_Station"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国电信公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "4c1ef554db9dd298638b1c783e892cd7",
+            "Name": "德国电信公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "卫星通信",
+            "KeyProducts": "拉伊斯廷地面站",
+            "MajorCustomers": "拉伊斯廷地面站",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "satellite_station_20251217/Raisting_Earth_Station"
+            }
+          }
+        ]
+      },
+      {
+        "name": "EMC",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "eb46fa72364f35d72510e42df63ee08b",
+            "Name": "EMC",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "卫星通信设施运营",
+            "KeyProducts": "拉伊斯廷地面站",
+            "MajorCustomers": "拉伊斯廷地面站",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "satellite_station_20251217/Raisting_Earth_Station"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Anuvu公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "dd6c242c7f56f10bf847d5f691886c0c",
+            "Name": "Anuvu公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "卫星通信设施运营",
+            "KeyProducts": "拉伊斯廷地面站",
+            "MajorCustomers": "拉伊斯廷地面站",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "satellite_station_20251217/Raisting_Earth_Station"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "德国电信公司",
+        "predicate": "运营",
+        "object": "拉伊斯廷天文台及地面站"
+      },
+      {
+        "subject": "EMC",
+        "predicate": "收购",
+        "object": "拉伊斯廷天文台及地面站"
+      },
+      {
+        "subject": "Anuvu公司",
+        "predicate": "收购",
+        "object": "EMC"
+      }
+    ]
+  }
+}

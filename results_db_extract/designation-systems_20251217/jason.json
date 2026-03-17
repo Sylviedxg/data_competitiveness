@@ -1,0 +1,180 @@
+{
+  "dealStatus": 1,
+  "task_id": "a6bc3b2d-1336-4ea6-aaed-3dd717045634",
+  "text_id": "jason",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Argo E5",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "7ca2204a664bdc686a061a9c3e74a926",
+            "Name": "Argo E5",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "Aerolab公司",
+            "length": "17.49米",
+            "weight": "3310公斤",
+            "image_url": "",
+            "ExtendInfo": {
+              "飞行速度": "马赫数12.5",
+              "最大飞行高度": "500公里",
+              "推进系统": "第一级:ABL M6型固体燃料发动机(推力365千牛顿,持续5秒);第二级和第三级:ABL M5型固体燃料发动机(推力217千牛顿,持续3.5秒);第四级:Thiokol XM19E1型固体燃料发动机(推力156千牛顿,持续1.5秒);第五级:Thiokol T55型固体燃料发动机(推力21千牛顿,持续1.3秒)",
+              "有效载荷": "约30公斤",
+              "最高飞行高度": "937公里",
+              "数据来源": "designation-systems_20251217/jason"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Aerolab公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a0f50187f086b2c8861f8ad13eb2ebb7",
+            "Name": "Aerolab公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "研制探空火箭",
+            "KeyProducts": "Argo E5, Argo D4 Javelin",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/jason"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ABL公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "befaaec93f85f5af1f06622bbc4d93e9",
+            "Name": "ABL公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "提供固体燃料发动机",
+            "KeyProducts": "M6型固体燃料发动机, M5型固体燃料发动机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/jason"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Thiokol公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "b3f6c1e4ecfcbbae86f8a449c7094356",
+            "Name": "Thiokol公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "提供固体燃料发动机",
+            "KeyProducts": "XM19E1型固体燃料发动机, T55型固体燃料发动机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/jason"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "87fca81083bc182d94beeae175cedb51",
+            "Name": "美国空军",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/jason"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Argo D4 Javelin",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "a508eab131c8027487c92a3acc8a202b",
+            "Name": "Argo D4 Javelin",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Aerolab公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "用途": "用于500至1000公里高度区域观测",
+              "数据来源": "designation-systems_20251217/jason"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Aerolab公司",
+        "predicate": "制造",
+        "object": "Argo E5"
+      },
+      {
+        "subject": "Aerolab公司",
+        "predicate": "制造",
+        "object": "Argo D4 Javelin"
+      },
+      {
+        "subject": "美国空军",
+        "predicate": "使用",
+        "object": "Argo E5"
+      },
+      {
+        "subject": "美国空军",
+        "predicate": "使用",
+        "object": "Argo D4 Javelin"
+      },
+      {
+        "subject": "NASA",
+        "predicate": "使用",
+        "object": "Argo D4 Javelin"
+      },
+      {
+        "subject": "ABL公司",
+        "predicate": "提供",
+        "object": "M6型固体燃料发动机"
+      },
+      {
+        "subject": "ABL公司",
+        "predicate": "提供",
+        "object": "M5型固体燃料发动机"
+      },
+      {
+        "subject": "Thiokol公司",
+        "predicate": "提供",
+        "object": "XM19E1型固体燃料发动机"
+      },
+      {
+        "subject": "Thiokol公司",
+        "predicate": "提供",
+        "object": "T55型固体燃料发动机"
+      }
+    ]
+  }
+}

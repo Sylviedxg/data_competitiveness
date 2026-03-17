@@ -1,0 +1,78 @@
+{
+  "dealStatus": 1,
+  "task_id": "9d4fcb8e-e771-4df7-9a96-c11fbba7fca1",
+  "text_id": "Bleiker_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Bleiker",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "fd37f7b2d10b82de4d401b0a502023d1",
+            "Name": "Bleiker",
+            "Country": "瑞士",
+            "FoundedYear": "",
+            "BusinessScope": "生产栓动步枪",
+            "KeyProducts": "Challenger系列步枪、Bleiker 300米中心发火步枪、Bleiker Challenge Sport/Challenger Metallic/LADY系列步枪",
+            "MajorCustomers": "国际射击联合会(ISSF)、世界射击锦标赛(CISM)",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Bleiker_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Lilja",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "fa24c0632a4a5878d0850c98bbbdd126",
+            "Name": "Lilja",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "生产枪管",
+            "KeyProducts": "Lilja枪管",
+            "MajorCustomers": "Bleiker",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Bleiker_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Bleiker",
+        "predicate": "制造",
+        "object": "Challenger系列步枪"
+      },
+      {
+        "subject": "Bleiker",
+        "predicate": "制造",
+        "object": "Bleiker 300米中心发火步枪"
+      },
+      {
+        "subject": "Bleiker",
+        "predicate": "制造",
+        "object": "Bleiker Challenge Sport/Challenger Metallic/LADY系列步枪"
+      },
+      {
+        "subject": "Bleiker",
+        "predicate": "使用",
+        "object": "Lilja枪管"
+      },
+      {
+        "subject": "Bleiker",
+        "predicate": "经销",
+        "object": "Lilja品牌"
+      }
+    ]
+  },
+  "error_msg": ""
+}

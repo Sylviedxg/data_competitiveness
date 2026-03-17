@@ -1,0 +1,106 @@
+{
+  "dealStatus": 1,
+  "task_id": "e1e58d30-690f-4a6e-8c18-ab9d64b31170",
+  "text_id": "Camp_MacArthur",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "麦克阿瑟训练营",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "06d405670c3e36d25f0b8ebb3c4c9431",
+            "Name": "麦克阿瑟训练营",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "第32步兵师(ThirtySecond Division, also known as the Red Arrow Division)",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "训练营占地10,699英亩,位于德克萨斯州韦科市的西北部",
+              "名称": "麦克阿瑟训练营",
+              "存在时间": "存在于第一次世界大战期间",
+              "命名来源": "以阿瑟麦克阿瑟少将的名字命名",
+              "建设时间": "建设始于1917年7月20日",
+              "关闭后用途": "部分建筑材料被用于建设美墨边境的防御设施",
+              "驻扎时间": "1917年至1919年间",
+              "驻扎人数": "共有45,074名士兵在此驻扎",
+              "数据来源": "military_supply_depot_251217/Camp_MacArthur"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第32步兵师",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "8af76cf05c732b5fe4ddc25aa135fd0c",
+            "Name": "第32步兵师",
+            "ServiceBranch": "",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "第32步兵师",
+              "别名": "Red Arrow Division",
+              "参与战斗": "于1918年参与了法国的战斗",
+              "数据来源": "military_supply_depot_251217/Camp_MacArthur"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德克萨斯州",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "0c9af9a9d12acab70ce73e759fe6839d",
+            "Name": "德克萨斯州",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Camp_MacArthur"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "麦克阿瑟训练营",
+        "predicate": "位于",
+        "object": "德克萨斯州"
+      },
+      {
+        "subject": "麦克阿瑟训练营",
+        "predicate": "驻扎",
+        "object": "第32步兵师"
+      },
+      {
+        "subject": "第32步兵师",
+        "predicate": "参与",
+        "object": "法国的战斗"
+      }
+    ]
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "dealStatus": 1,
+  "task_id": "4a4ed52d-0afd-4f51-81a0-8c1cfefabbb2",
+  "text_id": "m730",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "M730A2型导弹运输车",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "01ac6237be469ecef263ac459ea826bb",
+            "Name": "M730A2型导弹运输车",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "美国军方",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "M730A2",
+              "改装来源": "M730A1",
+              "搭载平台": "M113系列车辆",
+              "升级设备": "RISE动力系统",
+              "防护系统": "核生化(NBC)防护系统",
+              "改装时间范围": "1988财年至1993财年",
+              "改装数量": "约500辆",
+              "改装完成时间": "1993财年第三季度",
+              "剩余改装套件用途": "用于M548A1至M548A3型车辆的升级改造",
+              "数据来源": "fas_20251202/m730"
+            }
+          }
+        ]
+      },
+      {
+        "name": "M54A2型Chaparral防空导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "c53a2b7f11b5ab9a6f335862dc427bf1",
+            "Name": "M54A2型Chaparral防空导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "M54A2",
+              "名称": "Chaparral防空导弹",
+              "数据来源": "fas_20251202/m730"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "M730A2型导弹运输车",
+        "predicate": "使用",
+        "object": "M54A2型Chaparral防空导弹"
+      },
+      {
+        "subject": "M730A2型导弹运输车",
+        "predicate": "升级",
+        "object": "RISE动力系统"
+      },
+      {
+        "subject": "M730A2型导弹运输车",
+        "predicate": "使用",
+        "object": "核生化(NBC)防护系统"
+      },
+      {
+        "subject": "M730A2型导弹运输车",
+        "predicate": "改装来源",
+        "object": "M730A1"
+      }
+    ]
+  }
+}

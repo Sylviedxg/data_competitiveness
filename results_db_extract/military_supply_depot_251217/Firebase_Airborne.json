@@ -1,0 +1,163 @@
+{
+  "dealStatus": 1,
+  "task_id": "59a383ca-b9fd-4db9-8e60-2708ee72080c",
+  "text_id": "Firebase_Airborne",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Firebase Airborne",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "f12ad65d64a6018312c7867a4f1161aa",
+            "Name": "Firebase Airborne",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属部队": "美国陆军",
+              "现状": "已被废弃",
+              "位置": "越南",
+              "建设时间": "1969年",
+              "投入使用时间": "1969年",
+              "参与过的战役": "越南战争(Vietnam War)",
+              "驻军信息": "该基地由美国陆军第101空降师(101st Airborne Division)负责驻守,属于美军火力支援基地(Fire Support Base)",
+              "地理位置": "越南中部的A Shau Valley山谷附近",
+              "数据来源": "military_supply_depot_251217/Firebase_Airborne"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军第101空降师",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "115fdcd8846364b2352ed052e41923ff",
+            "Name": "美国陆军第101空降师",
+            "ServiceBranch": "美国陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Firebase_Airborne"
+            }
+          }
+        ]
+      },
+      {
+        "name": "越南人民军(PAVN)",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "e45c9e65274395f27f6e258e32920047",
+            "Name": "越南人民军(PAVN)",
+            "ServiceBranch": "越南人民军",
+            "Country": "越南",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Firebase_Airborne"
+            }
+          }
+        ]
+      },
+      {
+        "name": "越南人民军第6炮兵团",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "7ce5fa60aaf5abe9f035b303e4574729",
+            "Name": "越南人民军第6炮兵团",
+            "ServiceBranch": "越南人民军",
+            "Country": "越南",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Firebase_Airborne"
+            }
+          }
+        ]
+      },
+      {
+        "name": "K12工兵营",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "69de59566285087da995ce08294957ff",
+            "Name": "K12工兵营",
+            "ServiceBranch": "越南人民军",
+            "Country": "越南",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Firebase_Airborne"
+            }
+          }
+        ]
+      },
+      {
+        "name": "越南战争",
+        "type": "事件",
+        "attributes": [
+          {
+            "ID": "a87e682b55a394597d760a7c45430fc3",
+            "Name": "越南战争",
+            "event_name": "越南战争",
+            "event_type": "战争",
+            "occurrence_time": "1969年",
+            "location": "越南",
+            "initiator": "美国",
+            "participant": "越南人民军",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Firebase_Airborne"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Firebase Airborne",
+        "predicate": "驻扎",
+        "object": "美国陆军第101空降师"
+      },
+      {
+        "subject": "Firebase Airborne",
+        "predicate": "位于",
+        "object": "越南"
+      },
+      {
+        "subject": "Firebase Airborne",
+        "predicate": "参与",
+        "object": "越南战争"
+      },
+      {
+        "subject": "越南人民军第6炮兵团",
+        "predicate": "参与",
+        "object": "越南战争"
+      },
+      {
+        "subject": "K12工兵营",
+        "predicate": "参与",
+        "object": "越南战争"
+      }
+    ]
+  }
+}

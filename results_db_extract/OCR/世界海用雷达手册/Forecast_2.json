@@ -1,0 +1,105 @@
+{
+  "dealStatus": 1,
+  "task_id": "72ec2d4e-93f3-4704-9ea3-d6a670d64482",
+  "text_id": "Forecast_2",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AN/SPS-100",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "dc15fcc24e8a2ce974e1488dd2c31624",
+            "Name": "AN/SPS-100",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "体制": "2D",
+              "频段": "D波段",
+              "研制厂商": "美国雷声公司",
+              "装备舰型": "护卫舰、轻型护卫舰、离岸巡逻船",
+              "技术特点": "由美国雷声公司研制的AN/SPS-100海用中程二坐标对空搜索雷达，工作在D波段，它是AN/SPS-495雷达的改进型。主要用于小型作战的护卫舰、反潜轻型护卫舰、海上巡逻舰等。其特点是对快速的小目标进行自动探测和跟踪，并具有良好的ECCM能力、先进脉冲多普勒处理、杂波和气候可靠探测的高分辨力杂波图像。",
+              "天线类型": "轻型两轴稳定的天线，双曲率反射器，形成余割平方和低旁瓣",
+              "天线增益": "27.8dB",
+              "发射机设计": "模块化、固态化设计(由ASR-22SS空中交通管制系统衍生而来)",
+              "脉冲重复频率": "参差",
+              "频率捷变": "用于改进多普勒处理",
+              "发射机输出峰值功率": "47kW",
+              "测量精度": "距离：55m，方位：0.5°",
+              "天线尺寸": "5.18m(宽)×3.3m(高)",
+              "天线转速": "15r/min",
+              "波束宽度": "方位：3.3°，仰角：30°(余割平方)",
+              "质量": "766kg (甲板上部), 2886kg (甲板下部)",
+              "频率": "1215MHz~1330MHz，固定或捷变",
+              "数据来源": "世界海用雷达手册/Forecast_2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国雷声公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "c48e454434ae038a56512375bc480760",
+            "Name": "美国雷声公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "研制雷达系统",
+            "KeyProducts": "AN/SPS-100雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "世界海用雷达手册/Forecast_2"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AN/SPS-100",
+        "predicate": "制造",
+        "object": "美国雷声公司"
+      },
+      {
+        "subject": "AN/SPS-100",
+        "predicate": "使用",
+        "object": "护卫舰"
+      },
+      {
+        "subject": "AN/SPS-100",
+        "predicate": "使用",
+        "object": "轻型护卫舰"
+      },
+      {
+        "subject": "AN/SPS-100",
+        "predicate": "使用",
+        "object": "离岸巡逻船"
+      }
+    ]
+  }
+}

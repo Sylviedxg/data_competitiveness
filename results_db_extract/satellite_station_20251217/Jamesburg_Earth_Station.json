@@ -1,0 +1,102 @@
+{
+  "dealStatus": 1,
+  "task_id": "5cfcdab0-7662-4ce6-8c44-181d5981cf6b",
+  "text_id": "Jamesburg_Earth_Station",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "詹姆斯堡地面通信站",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "55747ad74f5ac011f3baf4a640dc0412",
+            "Name": "詹姆斯堡地面通信站",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "场地已被划分为住宅区",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "加利福尼亚州詹姆斯堡",
+              "建造年份": "1968年",
+              "作用": "支持阿波罗11号登月任务以及ATT COMSAT公司的通信卫星网络",
+              "设施": "高30米(98英尺)的碟形天线，由VertexRSI 7210驱动系统控制",
+              "运行时间": "约35年",
+              "功能": "接收和处理来自地球同步轨道上通信卫星的数据",
+              "历史事件": "传输阿波罗11号登月任务的影像，记录1989年天安门广场抗议活动的视频",
+              "关闭时间": "2002年",
+              "关闭原因": "光纤海底通信技术逐渐普及并具备经济竞争力",
+              "后续使用": "被业余无线电爱好者接管并修复，实现通过月球反射无线电波进行信号传输",
+              "出售时间": "2005年",
+              "出售情况": "建筑被改造成度假屋并出售内部物品，碟形天线被保留",
+              "再次出售时间": "2012年1月",
+              "挂牌价格": "295万美元",
+              "租用情况": "2013年被Lone Signal短暂租用，用于向红矮星Gliese 526发送信息",
+              "数据来源": "satellite_station_20251217/Jamesburg_Earth_Station"
+            }
+          }
+        ]
+      },
+      {
+        "name": "VertexRSI 7210",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "4b5f6c968adf34afc5b113d815e98b72",
+            "Name": "VertexRSI 7210",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "设备类型": "驱动系统",
+              "关联设施": "高30米(98英尺)的碟形天线",
+              "数据来源": "satellite_station_20251217/Jamesburg_Earth_Station"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "詹姆斯堡地面通信站",
+        "predicate": "位于",
+        "object": "加利福尼亚州詹姆斯堡"
+      },
+      {
+        "subject": "詹姆斯堡地面通信站",
+        "predicate": "使用",
+        "object": "VertexRSI 7210"
+      },
+      {
+        "subject": "Lone Signal",
+        "predicate": "使用",
+        "object": "詹姆斯堡地面通信站"
+      }
+    ]
+  }
+}

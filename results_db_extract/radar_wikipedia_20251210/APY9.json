@@ -1,0 +1,142 @@
+{
+  "dealStatus": 1,
+  "task_id": "2dcff5b8-51b5-4b7a-8a51-aaf1aa3d7cbf",
+  "text_id": "APY9",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANAPY9",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "36fe2557d7413881f7b36938fc36e22e",
+            "Name": "ANAPY9",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "洛克希德马丁公司",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": " 来源:",
+            "ExtendInfo": {
+              "设计单位": "洛克希德马丁公司",
+              "上市时间": "2010年",
+              "雷达类型": "预警雷达",
+              "工作频率": "UHF频段(0.330 GHz)",
+              "探测范围": "350海里(400英里;650公里)",
+              "雷达直径": "24英尺(7.3米)",
+              "扫描范围": "360度",
+              "机械旋转速度": "6转/分钟",
+              "主要功能": "用于E2D Advanced Hawkeye预警机上执行空中预警与控制任务，能够探测跟踪并识别海面海岸区域及陆地环境中的目标，具备通过Link 16数据链引导其他舰船或飞机发射的武器的能力，可通过多种工作模式在360度范围内追踪不同类型的目标，具有全天候作战能力，可通过时空自适应处理技术有效抑制干扰信号",
+              "系统构成": "雷达天线由一组水平极化的Yagi-Uda天线组成(各天线长度不一),配备高功率固态发射器;系统采用开放式硬件架构(包括印刷电路板等组件)",
+              "技术参数": "- 工作频率: 0.330 GHz - 扫描范围: 360度 - 机械旋转速度: 6转/分钟 - 雷达直径: 24英尺(7.3米) - 探测距离: 约350海里(400英里;650公里)",
+              "数据来源": "radar_wikipedia_20251210/APY9"
+            }
+          }
+        ]
+      },
+      {
+        "name": "E2D Advanced Hawkeye",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "3ebde15945803b3140dc1495a3672766",
+            "Name": "E2D Advanced Hawkeye",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载平台": "ANAPY9雷达",
+              "数据来源": "radar_wikipedia_20251210/APY9"
+            }
+          }
+        ]
+      },
+      {
+        "name": "洛克希德马丁公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "5718b60cc25f3941a582c2c428bcdcfa",
+            "Name": "洛克希德马丁公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "研发并制造军用雷达系统",
+            "KeyProducts": "ANAPY9雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radar_wikipedia_20251210/APY9"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "db756acb683f08193c8fdd77e1a482af",
+            "Name": "美国",
+            "Code": "United States",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "洛克希德马丁公司",
+            "ExtendInfo": {
+              "数据来源": "radar_wikipedia_20251210/APY9"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANAPY9",
+        "predicate": "使用",
+        "object": "E2D Advanced Hawkeye"
+      },
+      {
+        "subject": "ANAPY9",
+        "predicate": "制造",
+        "object": "洛克希德马丁公司"
+      },
+      {
+        "subject": "E2D Advanced Hawkeye",
+        "predicate": "使用",
+        "object": "ANAPY9"
+      }
+    ]
+  },
+  "error_msg": ""
+}

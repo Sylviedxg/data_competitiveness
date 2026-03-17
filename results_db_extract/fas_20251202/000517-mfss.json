@@ -1,0 +1,172 @@
+{
+  "dealStatus": 1,
+  "task_id": "58a3158a-33b5-4fbd-92a3-b591129feba2",
+  "text_id": "000517-mfss",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "移动火力支援系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "694a9beca3d1ded06b972f9f6ebf5b71",
+            "Name": "移动火力支援系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "MFSS",
+              "最大射程": "8.2公里",
+              "使用火箭助推弹药时射程": "13公里",
+              "误差范围": "2米以内",
+              "机动性": "可由悍马牵引，或通过V-22运输机运送",
+              "所属机构": "海军陆战队作战实验室、新泽西州皮卡廷尼兵工厂、伊利诺伊州罗克岛兵工厂、Allied Signal公司、法国汤姆逊-戴姆勒武器公司",
+              "数据来源": "fas_20251202/000517-mfss"
+            }
+          }
+        ]
+      },
+      {
+        "name": "弗吉尼亚州昆蒂科海军陆战队基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "6c21f47279c2c41c270d78669b1575f6",
+            "Name": "弗吉尼亚州昆蒂科海军陆战队基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "弗吉尼亚州昆蒂科",
+              "数据来源": "fas_20251202/000517-mfss"
+            }
+          }
+        ]
+      },
+      {
+        "name": "悍马",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "83b25bf51e4cc38d391d2547fb6882a8",
+            "Name": "悍马",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "用途": "牵引移动火力支援系统",
+              "数据来源": "fas_20251202/000517-mfss"
+            }
+          }
+        ]
+      },
+      {
+        "name": "V-22运输机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "1d6a2808bd2250f2e2f6cef92370b700",
+            "Name": "V-22运输机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "用途": "运送移动火力支援系统",
+              "数据来源": "fas_20251202/000517-mfss"
+            }
+          }
+        ]
+      },
+      {
+        "name": "全球定位系统",
+        "type": "导航系统",
+        "attributes": [
+          {
+            "ID": "9b5bcd2629a0a3fd6a075a51f561daa6",
+            "Name": "全球定位系统",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "AidType": "野战无线电设备",
+            "Frequency": "",
+            "Channel": "",
+            "Range": "",
+            "Modulation": "",
+            "Azimuth": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/000517-mfss"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "移动火力支援系统",
+        "predicate": "驻扎",
+        "object": "弗吉尼亚州昆蒂科海军陆战队基地"
+      },
+      {
+        "subject": "移动火力支援系统",
+        "predicate": "使用",
+        "object": "全球定位系统"
+      }
+    ]
+  },
+  "error_msg": ""
+}

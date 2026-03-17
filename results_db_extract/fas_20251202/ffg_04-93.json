@@ -1,0 +1,221 @@
+{
+  "dealStatus": 1,
+  "task_id": "9f9dc8e8-f84f-47b7-8c5d-6e2aa89adfa6",
+  "text_id": "ffg_04-93",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "MK 36型诱饵发射系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "e84d03e68e4008f319a1f474fe1f67a4",
+            "Name": "MK 36型诱饵发射系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "MK 36",
+              "别名": "DKLS",
+              "数据来源": "fas_20251202/ffg_04-93"
+            }
+          }
+        ]
+      },
+      {
+        "name": "FFG 7级舰艇",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "a662c6dad511349ea2ac0d048fdb87d2",
+            "Name": "FFG 7级舰艇",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "FFG 7级",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/ffg_04-93"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MK 160",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "8c2e17f83b1e355826ad9d6bcb8a54e1",
+            "Name": "MK 160",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "MK 160",
+              "数据来源": "fas_20251202/ffg_04-93"
+            }
+          }
+        ]
+      },
+      {
+        "name": "F3型电缆",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "21d9c3e804c382b5ded8b2a94b117dcb",
+            "Name": "F3型电缆",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "订购编号": "AQBA101",
+              "元件规格": "15A",
+              "应用编号": "14032175",
+              "序列号": "5925011393139",
+              "数据来源": "fas_20251202/ffg_04-93"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ETN275010",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "49933fb2061216fd3fbc6e677375e1eb",
+            "Name": "ETN275010",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "部件编号": "ETN275010",
+              "数据来源": "fas_20251202/ffg_04-93"
+            }
+          }
+        ]
+      },
+      {
+        "name": "航空控制室",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "8cad83a27cdff05b004d27e6d0b3e99d",
+            "Name": "航空控制室",
+            "Location": "",
+            "Description": "",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "编号": "011800Q",
+              "数据来源": "fas_20251202/ffg_04-93"
+            }
+          }
+        ]
+      },
+      {
+        "name": "011832电源面板",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "77004e79bcaec88da3e5402b2f243530",
+            "Name": "011832电源面板",
+            "Location": "",
+            "Description": "",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "编号": "011832",
+              "数据来源": "fas_20251202/ffg_04-93"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "FFG 7级舰艇",
+        "predicate": "使用",
+        "object": "MK 36型诱饵发射系统"
+      },
+      {
+        "subject": "NAVSEA",
+        "predicate": "指挥",
+        "object": "FFG 7级舰艇"
+      },
+      {
+        "subject": "COMNAVSURFPAC",
+        "predicate": "建议",
+        "object": "FFG 7级舰艇"
+      },
+      {
+        "subject": "FFG 7级舰艇",
+        "predicate": "报告",
+        "object": "PMS330"
+      },
+      {
+        "subject": "MK 36型诱饵发射系统",
+        "predicate": "使用",
+        "object": "MK 160"
+      },
+      {
+        "subject": "FFG 7级舰艇",
+        "predicate": "使用",
+        "object": "F3型电缆"
+      },
+      {
+        "subject": "FFG 7级舰艇",
+        "predicate": "位于",
+        "object": "航空控制室"
+      },
+      {
+        "subject": "航空控制室",
+        "predicate": "包含",
+        "object": "011832电源面板"
+      }
+    ]
+  }
+}

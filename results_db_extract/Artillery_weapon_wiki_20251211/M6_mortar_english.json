@@ -1,0 +1,112 @@
+{
+  "dealStatus": 1,
+  "task_id": "c9bbd42c-c054-4f0f-90fb-822ae60fe46f",
+  "text_id": "M6_mortar_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "M6895 60毫米迫击炮",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "b43a64727a57c064d83b9dc1514a3c18",
+            "Name": "M6895 60毫米迫击炮",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "奥地利",
+            "manufacturer": "Hirtenberger公司",
+            "length": "977毫米",
+            "weight": "19.9公斤",
+            "image_url": "",
+            "ExtendInfo": {
+              "发射口径": "60毫米",
+              "射速": "持续发射时为每分钟112发",
+              "最大射程": "配备两脚架时为3,800米",
+              "弹药供给方式": "手动",
+              "瞄准装置": "机械式瞄准镜",
+              "炮管重量": "5.3千克",
+              "底座重量": "4.8千克",
+              "两脚架重量": "12千克",
+              "全长": "977毫米",
+              "最大工作气压": "650巴",
+              "适用地区": "荷兰、新西兰、英国",
+              "数据来源": "Artillery_weapon_wiki_20251211/M6_mortar_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Hirtenberger公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "7e393a66246f24169247a4582d7c3548",
+            "Name": "Hirtenberger公司",
+            "Country": "奥地利",
+            "FoundedYear": "",
+            "BusinessScope": "制造迫击炮及相关弹药",
+            "KeyProducts": "M6895 60毫米迫击炮",
+            "MajorCustomers": "荷兰海军陆战队、英国陆军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Artillery_weapon_wiki_20251211/M6_mortar_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "荷兰海军陆战队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "4951b2f01c4a73efac77fa09ce6fbeea",
+            "Name": "荷兰海军陆战队",
+            "ServiceBranch": "海军陆战队",
+            "Country": "荷兰",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Artillery_weapon_wiki_20251211/M6_mortar_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "b494e1fcc27cbefb41af2554de4b97a4",
+            "Name": "英国陆军",
+            "ServiceBranch": "陆军",
+            "Country": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Artillery_weapon_wiki_20251211/M6_mortar_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "M6895 60毫米迫击炮",
+        "predicate": "制造",
+        "object": "Hirtenberger公司"
+      },
+      {
+        "subject": "荷兰海军陆战队",
+        "predicate": "使用",
+        "object": "M6895 60毫米迫击炮"
+      },
+      {
+        "subject": "英国陆军",
+        "predicate": "使用",
+        "object": "M6895 60毫米迫击炮"
+      }
+    ]
+  }
+}

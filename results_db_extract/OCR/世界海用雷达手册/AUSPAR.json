@@ -1,0 +1,155 @@
+{
+  "dealStatus": 1,
+  "task_id": "8b2a1d5b-11e4-42e6-ab25-ce97c149f9a6",
+  "text_id": "数据处理机",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AUSPAR",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "f34c779127e6a63b6eb82239c52d6169",
+            "Name": "AUSPAR",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "体制": "有源相控阵",
+              "研制厂商": "CEA Technologies Pty Ltd.",
+              "升级版本": "CEA-FAR",
+              "参与研制公司": "R&D START Grant 公司",
+              "应用": "装备于澳大利亚皇家海军战船及用于出口",
+              "技术特点": "采用了高功率有源阵面，即使在数千米以外也能够检测到小目标。电子波束成形及扫描处理可对整个阵面上数千个发射/接收元进行动态、自适应调整。阵面可根据应用需求进行升级，其尺寸跨度为 1.5m~6m",
+              "数据来源": "世界海用雷达手册/AUSPAR"
+            }
+          }
+        ]
+      },
+      {
+        "name": "CEA Technologies Pty Ltd.",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "bf5b765b736fb2f7b51fa09d7a4c6171",
+            "Name": "CEA Technologies Pty Ltd.",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "研制产品": "AUSPAR",
+              "参与研制产品": "CEA-FAR",
+              "数据来源": "世界海用雷达手册/AUSPAR"
+            }
+          }
+        ]
+      },
+      {
+        "name": "R&D START Grant 公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "b162bbe3fa9016edad0643e4d8bdd618",
+            "Name": "R&D START Grant 公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "参与研制产品": "AUSPAR",
+              "数据来源": "世界海用雷达手册/AUSPAR"
+            }
+          }
+        ]
+      },
+      {
+        "name": "澳大利亚皇家海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "319167d672969a45e0db5ec7059fb014",
+            "Name": "澳大利亚皇家海军",
+            "ServiceBranch": "",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "装备": "AUSPAR 雷达",
+              "数据来源": "世界海用雷达手册/AUSPAR"
+            }
+          }
+        ]
+      },
+      {
+        "name": "澳大利亚",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "1272f2999414135ccf139cc6d891972a",
+            "Name": "澳大利亚",
+            "Code": "AUS",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "世界海用雷达手册/AUSPAR"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AUSPAR",
+        "predicate": "制造",
+        "object": "CEA Technologies Pty Ltd."
+      },
+      {
+        "subject": "AUSPAR",
+        "predicate": "制造",
+        "object": "R&D START Grant 公司"
+      },
+      {
+        "subject": "AUSPAR",
+        "predicate": "驻扎",
+        "object": "澳大利亚皇家海军"
+      },
+      {
+        "subject": "AUSPAR",
+        "predicate": "位于",
+        "object": "澳大利亚"
+      },
+      {
+        "subject": "CEA-FAR",
+        "predicate": "升级版本",
+        "object": "AUSPAR"
+      }
+    ]
+  }
+}

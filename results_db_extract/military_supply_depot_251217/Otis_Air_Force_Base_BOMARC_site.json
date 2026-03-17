@@ -1,0 +1,175 @@
+{
+  "dealStatus": 1,
+  "task_id": "fec1918c-db23-4590-8630-b17eaa97c29e",
+  "text_id": "Otis_Air_Force_Base_BOMARC_site",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "奥蒂斯空军基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "b3656c2d389d34283d92f94ca7453b92",
+            "Name": "奥蒂斯空军基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "第26防空导弹中队",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "马萨诸塞州桑威奇市",
+              "设施类型": "发射设施",
+              "描述": "冷战时期美国空军用于部署波音公司制造的CIM10 Bomarc地对空导弹的发射设施，配备了IM99B型导弹（共56枚，其中28枚为固体燃料导弹，28枚为液体燃料导弹），并设有28座IV型防护掩体，占地面积达60英亩（24公顷）",
+              "数据来源": "military_supply_depot_251217/Otis_Air_Force_Base_BOMARC_site"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第26防空导弹中队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "564de18608ae53cac176dbf1dfac8e3a",
+            "Name": "第26防空导弹中队",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Otis_Air_Force_Base_BOMARC_site"
+            }
+          }
+        ]
+      },
+      {
+        "name": "CIM10 Bomarc地对空导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "dcbc5539e610b8b46327ee9fe6217f22",
+            "Name": "CIM10 Bomarc地对空导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "波音公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Otis_Air_Force_Base_BOMARC_site"
+            }
+          }
+        ]
+      },
+      {
+        "name": "IM99B型导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "1942ff241bebd8e4e6c773f0a2da9edd",
+            "Name": "IM99B型导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数量": "56枚",
+              "燃料类型": "固体燃料和液体燃料",
+              "数据来源": "military_supply_depot_251217/Otis_Air_Force_Base_BOMARC_site"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波士顿防空系统",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "0a5fc1daf7d811afa628f3866419a989",
+            "Name": "波士顿防空系统",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Otis_Air_Force_Base_BOMARC_site"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波音公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "6252cec0d8e679bd90df1abf4b3cace0",
+            "Name": "波音公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "制造CIM10 Bomarc地对空导弹",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Otis_Air_Force_Base_BOMARC_site"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "奥蒂斯空军基地",
+        "predicate": "位于",
+        "object": "马萨诸塞州桑威奇市"
+      },
+      {
+        "subject": "奥蒂斯空军基地",
+        "predicate": "驻扎",
+        "object": "CIM10 Bomarc地对空导弹"
+      },
+      {
+        "subject": "奥蒂斯空军基地",
+        "predicate": "驻扎",
+        "object": "第26防空导弹中队"
+      },
+      {
+        "subject": "第26防空导弹中队",
+        "predicate": "隶属",
+        "object": "波士顿防空系统"
+      },
+      {
+        "subject": "第26防空导弹中队",
+        "predicate": "隶属",
+        "object": "第26防空师"
+      },
+      {
+        "subject": "CIM10 Bomarc地对空导弹",
+        "predicate": "制造",
+        "object": "波音公司"
+      }
+    ]
+  }
+}

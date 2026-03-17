@@ -1,0 +1,180 @@
+{
+  "dealStatus": 1,
+  "task_id": "68c3a6d8-e674-4764-9bc8-dd25ee453574",
+  "text_id": "an-spn-43",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANSPN43",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "c065eea86b4bfc5ad76f923ea95b53cb",
+            "Name": "ANSPN43",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "从 50 英里到最短 250 码",
+            "Altitude": "雷达可视范围至 30,000 英尺",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "技术原理": "基于相干接收原理",
+              "发射设备技术": "脉冲磁控管技术",
+              "升级套件": "MTIMTD 升级套件",
+              "升级套件组成": "商用现成部件(COTS)",
+              "升级套件适用平台": "VME 机箱以及射频/信号接口模块",
+              "升级套件功能": "为信号处理器与雷达设备之间建立必要的连接",
+              "升级方案改进措施": "数字信号直接转换为基带格式,从而提升信号的相位检测精度;对雷达回波信号进行均衡处理(以消除因磁控管发射脉冲引起的干扰);通过优化多普勒滤波算法有效抑制杂波干扰",
+              "数据来源": "fas_20251202/an-spn-43"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ANSPN42",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "d208ca51f16053c45c29ca549b76d422",
+            "Name": "ANSPN42",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "使用场景": "负责最终进近阶段的指挥",
+              "数据来源": "fas_20251202/an-spn-43"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MTIMTD 升级套件",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "d6e7402ce3cf73b81f761124e74b1583",
+            "Name": "MTIMTD 升级套件",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "组成": "商用现成部件(COTS)",
+              "适用平台": "VME 机箱以及射频/信号接口模块",
+              "功能": "为信号处理器与雷达设备之间建立必要的连接",
+              "改进措施": "数字信号直接转换为基带格式,从而提升信号的相位检测精度;对雷达回波信号进行均衡处理(以消除因磁控管发射脉冲引起的干扰);通过优化多普勒滤波算法有效抑制杂波干扰",
+              "数据来源": "fas_20251202/an-spn-43"
+            }
+          }
+        ]
+      },
+      {
+        "name": "水面舰艇作战学校",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "5505cb68a989715a1544483e497521e0",
+            "Name": "水面舰艇作战学校",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属机构": "水面舰艇作战学校(Surface Officer Warfare School)",
+              "数据来源": "fas_20251202/an-spn-43"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANSPN43",
+        "predicate": "使用",
+        "object": "ANSPN42"
+      },
+      {
+        "subject": "ANSPN43",
+        "predicate": "升级",
+        "object": "MTIMTD 升级套件"
+      },
+      {
+        "subject": "ANSPN43",
+        "predicate": "位于",
+        "object": "水面舰艇作战学校"
+      }
+    ]
+  }
+}

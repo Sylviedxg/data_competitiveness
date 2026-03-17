@@ -1,0 +1,137 @@
+{
+  "dealStatus": 1,
+  "task_id": "800afe62-8d0f-4976-ab95-6f881cc58cbf",
+  "text_id": "PZL.3_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "PZL.3",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "55ac26ca0822a2e0c4022bd197f114e1",
+            "Name": "PZL.3",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "重型轰炸机",
+              "制造商": "波兰的Pastwowe Zakady Lotnicze(飞机制造公司)",
+              "设计师": "瓦迪斯瓦夫扎莱夫斯基(Wadysaw Zalewski)",
+              "项目状态": "该项目最终未能成功研制(实际制造的飞机数量为0架)",
+              "长度": "22米",
+              "翼展": "36米",
+              "空重": "7,500千克",
+              "总重": "12,500千克",
+              "动力系统": "四台布里斯托尔朱庇特发动机(每台功率373千瓦/500马力)",
+              "最大飞行速度": "海平面高度时约280公里/小时(170英里/小时)",
+              "翼载荷": "73.6千克/平方米",
+              "武器配置": "前部背部及腹部各装有一挺手动瞄准机枪;可携带最多3,000公斤炸弹",
+              "机组人员": "5至6人",
+              "数据来源": "aircraft_weapon_wiki_20251212/PZL.3_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "布里斯托尔朱庇特发动机",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "46c3a094304aa9b64d09d75833111172",
+            "Name": "布里斯托尔朱庇特发动机",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "英国",
+            "manufacturer": "布里斯托尔公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功率": "373千瓦/500马力",
+              "数据来源": "aircraft_weapon_wiki_20251212/PZL.3_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "瓦迪斯瓦夫扎莱夫斯基",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "a32ffd9dfdbde5a241f40393ce1f6420",
+            "Name": "瓦迪斯瓦夫扎莱夫斯基",
+            "FullName": "瓦迪斯瓦夫扎莱夫斯基",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "设计了PZL.3重型轰炸机",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/PZL.3_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Pastwowe Zakady Lotnicze",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "9feea02fe251f8da669128b4afebf112",
+            "Name": "Pastwowe Zakady Lotnicze",
+            "Country": "波兰",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "PZL.3轰炸机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/PZL.3_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "PZL.3",
+        "predicate": "制造",
+        "object": "Pastwowe Zakady Lotnicze"
+      },
+      {
+        "subject": "PZL.3",
+        "predicate": "使用",
+        "object": "布里斯托尔朱庇特发动机"
+      },
+      {
+        "subject": "瓦迪斯瓦夫扎莱夫斯基",
+        "predicate": "设计",
+        "object": "PZL.3"
+      }
+    ]
+  }
+}

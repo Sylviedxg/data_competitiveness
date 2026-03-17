@@ -1,0 +1,103 @@
+{
+  "dealStatus": 1,
+  "task_id": "185cd7e9-f9cf-4cf6-b151-f486af6c6e91",
+  "text_id": "karte014_STAR_2000",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "STAR2000雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "3f829a5f39aed2e0b80b524c49b969d4",
+            "Name": "STAR2000雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "15 或 28 千瓦(kW)",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "picpic2141.jpg",
+            "ExtendInfo": {
+              "频率范围": "27002900 MHz",
+              "短脉冲": "10,000 次/秒",
+              "长脉冲": "8501,150 次/秒",
+              "脉冲宽度": "1 秒或 75 秒",
+              "探测距离": "在鼠标悬停时显示60纳米;鼠标移开后显示80纳米",
+              "距离分辨率": "700 英尺(ft)",
+              "数据来源": "radartutorial/karte014_STAR_2000"
+            }
+          }
+        ]
+      },
+      {
+        "name": "杜塞尔多夫机场",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "d78601c112a788fbd57779d01b7164ab",
+            "Name": "杜塞尔多夫机场",
+            "acquire_time": "",
+            "icao": "",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "",
+            "apttype_name": "",
+            "country_code": "",
+            "country_name": "",
+            "state": "",
+            "city": "",
+            "full_name": "",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "",
+            "taf_elevation_m": "",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "airport_use": "",
+            "runways_count": "",
+            "update_time": "",
+            "image_url": "picindexSSR.jpg",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte014_STAR_2000"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "STAR2000雷达",
+        "predicate": "位于",
+        "object": "杜塞尔多夫机场"
+      },
+      {
+        "subject": "DFS Deutsche Flugsicherung",
+        "predicate": "使用",
+        "object": "STAR2000雷达"
+      }
+    ]
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "dealStatus": 1,
+  "task_id": "4fa7d56c-d7f4-483f-ba9b-423dfdcba671",
+  "text_id": "karte086_ANAPQ114",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANAPQ114",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "2ad33a0e7c9b41e0171c241cff21a6f4",
+            "Name": "ANAPQ114",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "通用电气(General Electric)",
+            "Comments": "基于ANAPQ113雷达进行改进,新增了连续波(CW)工作模式,以支持半主动制导系统的运行",
+            "Country": "",
+            "Frequency": "Ku波段(IEEE命名)或J波段(北约命名)",
+            "Range": "40海里(约74公里)",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "65千瓦(kW)",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "FB111AAardvark战斗机",
+            "Time": "",
+            "Status": "",
+            "image_url": "s.svg",
+            "ExtendInfo": {
+              "探测距离": "40海里(约74公里)",
+              "数据来源": "radartutorial/karte086_ANAPQ114"
+            }
+          }
+        ]
+      },
+      {
+        "name": "通用电气",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "7125f2c6314a45051c4b4b8c67ea0e12",
+            "Name": "通用电气",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "雷达设备制造",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "通用电气(General Electric)",
+              "数据来源": "radartutorial/karte086_ANAPQ114"
+            }
+          }
+        ]
+      },
+      {
+        "name": "FB111AAardvark",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "d0f20c28f9dd850a17959a272ae11aeb",
+            "Name": "FB111AAardvark",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "FB111AAardvark",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载平台": "ANAPQ114雷达",
+              "数据来源": "radartutorial/karte086_ANAPQ114"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANAPQ114",
+        "predicate": "使用",
+        "object": "FB111AAardvark"
+      },
+      {
+        "subject": "ANAPQ114",
+        "predicate": "制造",
+        "object": "通用电气"
+      }
+    ]
+  }
+}

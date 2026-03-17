@@ -1,0 +1,186 @@
+{
+  "dealStatus": 1,
+  "task_id": "3bee4782-f446-4b72-8f29-fe88ed25db7c",
+  "text_id": "f-1",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "F1",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "54b9b10675a29426388a188c04bb935c",
+            "Name": "F1",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "攻击型战斗机",
+              "生产年份": "1977年",
+              "乘员人数": "1人",
+              "发动机": "2台,型号为Ishikawajima-Harime TF40801A(每台功率3300公斤)",
+              "翼展": "7.88米",
+              "长度": "17.66米",
+              "高度": "4.39米",
+              "翼面积": "21.18平方米",
+              "空重": "6358公斤",
+              "最大起飞重量": "13674公斤",
+              "最大飞行速度": "1700公里/小时",
+              "最大升限": "15250米",
+              "航程": "1130公里",
+              "内置燃料量": "3054公斤",
+              "外挂油箱": "可携带833升燃油的副油箱(每箱含659公斤燃料,航程约126海里)",
+              "空中加油能力": "无",
+              "有效载荷": "2722公斤",
+              "配备的传感器": "JAWG12雷达RWR(雷达告警接收器)以及基本的轰炸目标识别系统",
+              "火炮": "1门20毫米Vulcan火炮",
+              "空对地导弹": "Type 80反舰导弹",
+              "炸弹": "Mk82型500磅炸弹M117型750磅炸弹",
+              "火箭弹发射器": "LAU69型火箭弹发射器",
+              "防空导弹": "AAM-1",
+              "其他武器": "AIM-9L型空对空导弹",
+              "数据来源": "fas_20251202/f-1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "JAWG12雷达RWR",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "b21f60d88e0e930d7b092b63554e05a9",
+            "Name": "JAWG12雷达RWR",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "配备的传感器": "JAWG12雷达RWR(雷达告警接收器)以及基本的轰炸目标识别系统",
+              "数据来源": "fas_20251202/f-1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "基本的轰炸目标识别系统",
+        "type": "敌我识别系统",
+        "attributes": [
+          {
+            "ID": "75abc6023876423ed12524b693d668cf",
+            "Name": "基本的轰炸目标识别系统",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Mode": "",
+            "Crypto": "",
+            "ReplyDelay": "",
+            "Sensitivity": "",
+            "PeakPower": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "配备的传感器": "JAWG12雷达RWR(雷达告警接收器)以及基本的轰炸目标识别系统",
+              "数据来源": "fas_20251202/f-1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Soji Yamakawa",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "ed5597f930dad0f6218cdf13a49de99a",
+            "Name": "Soji Yamakawa",
+            "FullName": "",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "VRML模型": "Blue Impulse:由Soji Yamakawa制作",
+              "数据来源": "fas_20251202/f-1"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "F1",
+        "predicate": "使用",
+        "object": "JAWG12雷达RWR"
+      },
+      {
+        "subject": "F1",
+        "predicate": "使用",
+        "object": "基本的轰炸目标识别系统"
+      },
+      {
+        "subject": "Soji Yamakawa",
+        "predicate": "制造",
+        "object": "Mitsubishi F1"
+      },
+      {
+        "subject": "Soji Yamakawa",
+        "predicate": "制造",
+        "object": "Mitsubishi T2"
+      },
+      {
+        "subject": "Soji Yamakawa",
+        "predicate": "制造",
+        "object": "Blue Impulse"
+      }
+    ]
+  }
+}

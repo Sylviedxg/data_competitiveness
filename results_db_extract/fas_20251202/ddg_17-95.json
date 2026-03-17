@@ -1,0 +1,185 @@
+{
+  "dealStatus": 1,
+  "task_id": "b3235915-dd1b-4df1-83b7-50ac812588d1",
+  "text_id": "ddg_17-95",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "MK-34火炮武器系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "d2aaace2330cc5853c095ce3ea0a6f6c",
+            "Name": "MK-34火炮武器系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/ddg_17-95"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SPS-64水面搜索雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "0af0f3056f36b29ea2ee1ea8e8eecfb9",
+            "Name": "SPS-64水面搜索雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/ddg_17-95"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军研究实验室",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "d33cb8457b165c6da4b9bd132222f0da",
+            "Name": "美国海军研究实验室",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "军事研究与开发",
+            "KeyProducts": "MK-34火炮武器系统、SPS-64雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/ddg_17-95"
+            }
+          }
+        ]
+      },
+      {
+        "name": "洛克希德马丁公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "22da64d7fc44d46a2bb9985d06d7aa15",
+            "Name": "洛克希德马丁公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "国防系统与技术开发",
+            "KeyProducts": "SPS-64雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/ddg_17-95"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Norm Smithson",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "ab1e17abfa5223dd79e19c20073365e3",
+            "Name": "Norm Smithson",
+            "FullName": "Norm Smithson",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "联系人",
+            "Organization": "PMS400F511",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "联系方式": "DSN 3325981, 分机133 / 电话703-6025981, 分机133",
+              "数据来源": "fas_20251202/ddg_17-95"
+            }
+          }
+        ]
+      },
+      {
+        "name": "N. Maniquis",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "5f0aeb7582db9f65e5ad56733f030c0a",
+            "Name": "N. Maniquis",
+            "FullName": "N. Maniquis",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "副联系人",
+            "Organization": "PMS400B31",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "联系方式": "DSN 3327296, 分机239 / 电话703-6027296, 分机239",
+              "数据来源": "fas_20251202/ddg_17-95"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "MK-34火炮武器系统",
+        "predicate": "使用",
+        "object": "SPS-64水面搜索雷达"
+      },
+      {
+        "subject": "美国海军研究实验室",
+        "predicate": "制造",
+        "object": "MK-34火炮武器系统"
+      },
+      {
+        "subject": "美国海军研究实验室",
+        "predicate": "制造",
+        "object": "SPS-64水面搜索雷达"
+      },
+      {
+        "subject": "洛克希德马丁公司",
+        "predicate": "制造",
+        "object": "SPS-64水面搜索雷达"
+      },
+      {
+        "subject": "美国海军研究实验室",
+        "predicate": "协同",
+        "object": "洛克希德马丁公司"
+      }
+    ]
+  }
+}

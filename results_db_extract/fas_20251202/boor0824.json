@@ -1,0 +1,101 @@
+{
+  "dealStatus": 1,
+  "task_id": "9cb510be-9e33-4cfc-ad61-62d20344cd45",
+  "text_id": "boor0824",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Arsenal舰",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "dc866a33baf21c8f191e2a143ba6d1a9",
+            "Name": "Arsenal舰",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "作用": "提供火力支援，包括直接支援岸上部队和为登陆行动创造条件",
+              "武器类型": "携带大量导弹（如ATACM、Tomahawk导弹）",
+              "操作人员数量": "预计20多人（可能少至50人）",
+              "生存能力": "具备半潜功能，可降低干舷高度以减少被攻击目标面积",
+              "设计特点": "双层船体结构，武器无需频繁维护",
+              "任务": "向陆地投射火力支援陆上部队",
+              "打击能力": "与Tomahawk导弹相当",
+              "建造时间": "预计2000年左右开始施工",
+              "成本估算": "可能需要5亿美元至7到8亿美元",
+              "技术来源": "部分技术可利用现有商业技术，部分需自行研发",
+              "协同能力": "可与AEGIS巡洋舰协同作战，需火控系统提供目标信息",
+              "所属国家": "美国",
+              "数据来源": "fas_20251202/boor0824"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "7d71b5b971d04005d75761157fb40604",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/boor0824"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Arsenal舰",
+        "predicate": "隶属",
+        "object": "美国海军"
+      },
+      {
+        "subject": "Arsenal舰",
+        "predicate": "使用",
+        "object": "Tomahawk导弹"
+      },
+      {
+        "subject": "Arsenal舰",
+        "predicate": "使用",
+        "object": "ATACM导弹"
+      },
+      {
+        "subject": "Arsenal舰",
+        "predicate": "协同",
+        "object": "AEGIS巡洋舰"
+      }
+    ]
+  }
+}

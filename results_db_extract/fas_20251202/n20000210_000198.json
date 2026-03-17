@@ -1,0 +1,127 @@
+{
+  "dealStatus": 1,
+  "task_id": "d33ecc58-72b7-4eb4-b5e8-21df9b3451db",
+  "text_id": "n20000210_000198",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Tunner型装载机",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "e573503583d3467cdb06e6832a8c0bdc",
+            "Name": "Tunner型装载机",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Systems Electronics, Inc.公司",
+            "length": "",
+            "weight": "60,000磅",
+            "image_url": "",
+            "ExtendInfo": {
+              "交付数量": "318台",
+              "交付时间": "2004年完成",
+              "每月交付数量": "4台",
+              "替代装备": "上世纪60年代生产的40,000磅级运输装载机以及上世纪70年代生产的宽体货物搬运设备",
+              "性能": "更先进的技术和更高的性能",
+              "功能": "更快速地将各类设备和货物装载到军用及商用货机上",
+              "数据来源": "fas_20251202/n20000210_000198"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Systems Electronics, Inc.公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "4d20fee1868b138dedd569c751d94d84",
+            "Name": "Systems Electronics, Inc.公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "制造Tunner型装载机",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Systems Electronics, Inc.公司",
+              "数据来源": "fas_20251202/n20000210_000198"
+            }
+          }
+        ]
+      },
+      {
+        "name": "伊利诺伊州斯科特空军基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "2db289421d07eb34f4ec09afd65dc5c6",
+            "Name": "伊利诺伊州斯科特空军基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "伊利诺伊州斯科特空军基地(Scott Air Force Base, IL)",
+              "数据来源": "fas_20251202/n20000210_000198"
+            }
+          }
+        ]
+      },
+      {
+        "name": "空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "bd7f43d6331e049bb592f84dc2737da6",
+            "Name": "空军",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/n20000210_000198"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "空军",
+        "predicate": "接收",
+        "object": "Tunner型装载机"
+      },
+      {
+        "subject": "Systems Electronics, Inc.公司",
+        "predicate": "制造",
+        "object": "Tunner型装载机"
+      },
+      {
+        "subject": "Tunner型装载机",
+        "predicate": "位于",
+        "object": "伊利诺伊州斯科特空军基地"
+      }
+    ]
+  },
+  "error_msg": ""
+}

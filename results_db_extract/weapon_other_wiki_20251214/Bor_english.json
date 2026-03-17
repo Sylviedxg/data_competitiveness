@@ -1,0 +1,165 @@
+{
+  "dealStatus": 1,
+  "task_id": "ac867bcf-4ba9-4689-981f-ae77b275f9e3",
+  "text_id": "Bor_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Alex Tactical Sport.308 Winchester",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "1c2869d9016235c28afbb77008828d61",
+            "Name": "Alex Tactical Sport.308 Winchester",
+            "c_name": "",
+            "e_name": "",
+            "category": "狙击步枪",
+            "origin_country": "波兰",
+            "manufacturer": "",
+            "length": "",
+            "weight": "5.3 千克",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "Alex Tactical Sport.308 Winchester",
+              "枪管长度": "660 毫米",
+              "弹匣类型": "双排式 10 发弹匣",
+              "使用者": "民用市场",
+              "数据来源": "weapon_other_wiki_20251214/Bor_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Alex-338",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "7bc21c0027d18af269180e578c36d048",
+            "Name": "Alex-338",
+            "c_name": "",
+            "e_name": "",
+            "category": "狙击步枪",
+            "origin_country": "波兰",
+            "manufacturer": "",
+            "length": "",
+            "weight": "6.5 千克",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "Alex-338",
+              "弹匣类型": "5 发可拆卸弹匣",
+              "使用弹药": ".338 Lapua Magnum",
+              "使用者": "波兰军队,尼日利亚军队",
+              "数据来源": "weapon_other_wiki_20251214/Bor_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "OBR SM Tarnw",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "fa1413858c21c2eb80869461efc9506d",
+            "Name": "OBR SM Tarnw",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "武器装备制造",
+            "KeyProducts": "BOR 狙击步枪, Alex-338 狙击步枪",
+            "MajorCustomers": "波兰军队,尼日利亚军队",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "OBR SM Tarnw",
+              "数据来源": "weapon_other_wiki_20251214/Bor_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波兰",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "bc2ed2e2e783c032cff7d2b8d0094127",
+            "Name": "波兰",
+            "Code": "PL",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Bor_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "尼日利亚",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "420f1b03ee0ed602dacd1a67b42d5ed8",
+            "Name": "尼日利亚",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Bor_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SAMID",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "2f9d90c02bde35365745b79dffce441d",
+            "Name": "SAMID",
+            "c_name": "舰载反导集成防御系统",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Bor_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Alex-338",
+        "predicate": "制造",
+        "object": "OBR SM Tarnw"
+      },
+      {
+        "subject": "Alex Tactical Sport.308 Winchester",
+        "predicate": "制造",
+        "object": "OBR SM Tarnw"
+      },
+      {
+        "subject": "Alex-338",
+        "predicate": "使用",
+        "object": "波兰军队"
+      },
+      {
+        "subject": "Alex-338",
+        "predicate": "使用",
+        "object": "尼日利亚军队"
+      },
+      {
+        "subject": "Alex Tactical Sport.308 Winchester",
+        "predicate": "使用",
+        "object": "民用市场"
+      }
+    ]
+  },
+  "error_msg": ""
+}

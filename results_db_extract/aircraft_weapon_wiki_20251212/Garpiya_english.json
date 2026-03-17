@@ -1,0 +1,160 @@
+{
+  "dealStatus": 1,
+  "task_id": "13866ee6-03f8-43f0-ae7d-255aa6ec5fd8",
+  "text_id": "Garpiya_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Garpiya",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "1d2f39df669ee91932143b4852879bcc",
+            "Name": "Garpiya",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "俄罗斯",
+            "manufacturer": "IEMZ Kupol",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "Garpiya1A, Garpiya3",
+              "生产数量": "2023年下半年500架, 2024年上半年2000架",
+              "使用情况": "用于攻击乌克兰基础设施和军事目标",
+              "使用时间": "2024年首次报道使用, 2025年每月约500架投入使用",
+              "发动机": "Limbach L550E",
+              "发动机制造商": "厦门Limbach公司",
+              "研发协助": "中国",
+              "生产地点": "中国(零部件), 俄罗斯(最终组装)",
+              "隶属": "AlmazAntey集团",
+              "数据来源": "aircraft_weapon_wiki_20251212/Garpiya_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "IEMZ Kupol",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "aff3e584a5e2eed2f6a5dec48410ab14",
+            "Name": "IEMZ Kupol",
+            "Country": "俄罗斯",
+            "FoundedYear": "",
+            "BusinessScope": "无人机制造",
+            "KeyProducts": "Garpiya无人机",
+            "MajorCustomers": "俄罗斯, 中国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Garpiya_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Shahed 136",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "fd98aeed5cff00d3f745be515d43e6bc",
+            "Name": "Shahed 136",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "伊朗",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "仿制产品": "Garpiya",
+              "数据来源": "aircraft_weapon_wiki_20251212/Garpiya_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Limbach L550E",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "83e84cd2ec5ed407dc38205a1f98b948",
+            "Name": "Limbach L550E",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "厦门Limbach公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Garpiya_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "厦门Limbach公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "9ee5245de689ac78f9faa6d735533b2a",
+            "Name": "厦门Limbach公司",
+            "Country": "中国",
+            "FoundedYear": "",
+            "BusinessScope": "发动机制造",
+            "KeyProducts": "Limbach L550E",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Garpiya_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Garpiya",
+        "predicate": "制造",
+        "object": "IEMZ Kupol"
+      },
+      {
+        "subject": "IEMZ Kupol",
+        "predicate": "隶属",
+        "object": "AlmazAntey集团"
+      },
+      {
+        "subject": "Garpiya",
+        "predicate": "使用",
+        "object": "乌克兰基础设施和军事目标"
+      },
+      {
+        "subject": "Garpiya",
+        "predicate": "使用",
+        "object": "Limbach L550E"
+      },
+      {
+        "subject": "Limbach L550E",
+        "predicate": "制造",
+        "object": "厦门Limbach公司"
+      },
+      {
+        "subject": "Garpiya",
+        "predicate": "制造",
+        "object": "Shahed 136"
+      },
+      {
+        "subject": "路透社",
+        "predicate": "报道",
+        "object": "Garpiya A1在乌克兰战场的使用情况"
+      }
+    ]
+  }
+}

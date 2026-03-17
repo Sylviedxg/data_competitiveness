@@ -1,0 +1,162 @@
+{
+  "dealStatus": 1,
+  "task_id": "d284437b-4b2f-4371-ac9f-0db11aea70e6",
+  "text_id": "aam-n-5",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AAMN5 Meteor导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "2ba626b52189c34f4675080208b50c88",
+            "Name": "AAMN5 Meteor导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "2.90米(9英尺6英寸)",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "助推器长度": "1.35米(4英尺5.25英寸)",
+              "翼展": "0.75米(2英尺5.4英寸)",
+              "尾翼展开宽度": "1.02米(3英尺4.25英寸)",
+              "主火箭直径": "21厘米(8.25英寸)",
+              "助推器直径": "22.6厘米(8.9英寸)",
+              "整体重量": "177公斤(390磅)",
+              "助推器重量": "86公斤(190磅)",
+              "飞行速度": "2马赫(Mach 2)",
+              "射程": "40公里(25英里)",
+              "推进系统": "液体燃料火箭、固体燃料火箭",
+              "弹头": "11公斤(25磅)爆炸破片弹头",
+              "数据来源": "designation-systems_20251217/aam-n-5"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MIT",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "7bece0ac16ab7b114d9572da60f4d895",
+            "Name": "MIT",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "导弹研发",
+            "KeyProducts": "Meteor导弹",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/aam-n-5"
+            }
+          }
+        ]
+      },
+      {
+        "name": "贝尔公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "4b19c7ebfc5a32e2c7e868cbb1a9b67a",
+            "Name": "贝尔公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "导弹设计与制造",
+            "KeyProducts": "AAMN5 Meteor导弹",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/aam-n-5"
+            }
+          }
+        ]
+      },
+      {
+        "name": "JD1 Invader战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "75a8d8d19a74df76edfda7b613f4b114",
+            "Name": "JD1 Invader战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "Invader战斗机",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/aam-n-5"
+            }
+          }
+        ]
+      },
+      {
+        "name": "F3D Skynight战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "966c7390ba47ce42e0ec98387e7c2643",
+            "Name": "F3D Skynight战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "Skynight战斗机",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/aam-n-5"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "MIT",
+        "predicate": "制造",
+        "object": "AAMN5 Meteor导弹"
+      },
+      {
+        "subject": "贝尔公司",
+        "predicate": "制造",
+        "object": "AAMN5 Meteor导弹"
+      },
+      {
+        "subject": "AAMN5 Meteor导弹",
+        "predicate": "使用",
+        "object": "JD1 Invader战斗机"
+      },
+      {
+        "subject": "AAMN5 Meteor导弹",
+        "predicate": "使用",
+        "object": "F3D Skynight战斗机"
+      }
+    ]
+  }
+}

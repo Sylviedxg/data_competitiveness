@@ -1,0 +1,89 @@
+{
+  "dealStatus": 1,
+  "task_id": "d3d961ed-3a7a-4ddc-b1f3-9c9cad51c842",
+  "text_id": "Landgraf_H-2_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Landgraf Helicopter Company",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "50e77d23824ca7854f2232c9de50e966",
+            "Name": "Landgraf Helicopter Company",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "直升机制造",
+            "KeyProducts": "H2直升机",
+            "MajorCustomers": "美国陆军",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Landgraf Helicopter Company",
+              "数据来源": "aircraft_weapon_wiki_20251212/Landgraf_H-2_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "H2",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "771872c052ee8e1c837291010b0fe4c2",
+            "Name": "H2",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Landgraf Helicopter Company",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "设计师": "Fred Landgraf",
+              "生产数量": "1架",
+              "首飞时间": "1944年11月2日",
+              "结构": "采用封闭式机身设计,可容纳1名飞行员;配备一台85马力(63千瓦)的径向发动机,驱动两侧的双旋翼",
+              "起落架": "采用三轮式起落架",
+              "传动系统": "采用拉杆传动方式来驱动双旋翼;叶片的俯仰角度通过位于旋翼末端的副翼进行调节",
+              "最大速度": "100英里/小时(160公里/小时,87节)",
+              "备注": "与传统的直升机不同,H2采用了独特的传动系统及叶片控制方式",
+              "数据来源": "aircraft_weapon_wiki_20251212/Landgraf_H-2_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "7cbe4b85b88bbc65f4d3703cb0e516ce",
+            "Name": "美国陆军",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Landgraf_H-2_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "美国陆军",
+        "predicate": "制造",
+        "object": "H2"
+      },
+      {
+        "subject": "Landgraf Helicopter Company",
+        "predicate": "制造",
+        "object": "H2"
+      }
+    ]
+  }
+}

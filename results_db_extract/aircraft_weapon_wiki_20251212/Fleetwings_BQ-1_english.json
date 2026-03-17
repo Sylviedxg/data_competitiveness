@@ -1,0 +1,95 @@
+{
+  "dealStatus": 1,
+  "task_id": "49d17b9e-59e0-4afa-82e4-040549b02e9a",
+  "text_id": "Fleetwings_BQ-1_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "XBQ1",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "b54b45da6e22916a4e43addd57bac4b5",
+            "Name": "XBQ1",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "Fleetwings公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造数量": "1架",
+              "首飞时间": "1944年5月",
+              "衍生型号": "Fleetwings BQ2",
+              "最大航程": "1,717英里(2,763公里)",
+              "最大载荷": "2,000磅(910公斤)",
+              "飞行速度": "225英里/小时(362公里/小时)",
+              "机组人员": "1人(可选)",
+              "翼展": "48英尺7英寸(14.81米)",
+              "总重量": "7,700磅(3,493公斤)",
+              "动力系统": "两台Franklin O405活塞发动机(每台输出功率225马力/168千瓦)",
+              "巡航速度": "225英里/小时(362公里/小时)",
+              "武器载荷": "2,000磅(910公斤)",
+              "主要使用者": "美国陆军航空队(United States Army Air Forces)",
+              "开发背景": "属于当时空中鱼雷(即携带内部炸弹的无人驾驶飞行器)研发计划的一部分",
+              "项目终止原因": "由于原型机在起飞过程中因发动机故障坠毁",
+              "数据来源": "aircraft_weapon_wiki_20251212/Fleetwings_BQ-1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Fleetwings公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "77cbc98c3c9f63e22a99296548029f51",
+            "Name": "Fleetwings公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "制造无人机",
+            "KeyProducts": "XBQ1",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Fleetwings_BQ-1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军航空队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "651de63f45918fe37b71748f476c4d85",
+            "Name": "美国陆军航空队",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Fleetwings_BQ-1_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "XBQ1",
+        "predicate": "制造",
+        "object": "Fleetwings公司"
+      },
+      {
+        "subject": "XBQ1",
+        "predicate": "使用",
+        "object": "美国陆军航空队"
+      }
+    ]
+  }
+}

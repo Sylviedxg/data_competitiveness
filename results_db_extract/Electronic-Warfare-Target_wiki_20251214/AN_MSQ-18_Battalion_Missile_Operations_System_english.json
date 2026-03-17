@@ -1,0 +1,126 @@
+{
+  "dealStatus": 1,
+  "task_id": "83c7cdb9-3769-4a2a-b856-b30dbd806185",
+  "text_id": "AN_MSQ-18_Battalion_Missile_Operations_System_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANMSQ18",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "17dff735d3d37b2f9b5a862cd68bb23b",
+            "Name": "ANMSQ18",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "雷神公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "ANMSQ18",
+              "描述": "该系统主要用于对各个导弹发射单元进行指挥控制与协调，由雷神公司开发，主要包括两个独立的子系统：ANMSQ18 指挥中心和数据解码与传输装置",
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/AN_MSQ-18_Battalion_Missile_Operations_System_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ANTSQ38",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "017c1e2af7167df402943f588e2b6301",
+            "Name": "ANTSQ38",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "雷神公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "ANTSQ38",
+              "描述": "ANMSQ18 的直升机运输型版本",
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/AN_MSQ-18_Battalion_Missile_Operations_System_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "雷神公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "0a1947c43599079344be4870ce9902fb",
+            "Name": "雷神公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "开发导弹作战系统及其他电子设备",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "雷神公司",
+              "英文名称": "Raytheon Company",
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/AN_MSQ-18_Battalion_Missile_Operations_System_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Nike 项目",
+        "type": "事件",
+        "attributes": [
+          {
+            "ID": "408f7a61cbc8c0f9108459d5cea291f5",
+            "Name": "Nike 项目",
+            "event_name": "Nike 项目",
+            "event_type": "",
+            "occurrence_time": "",
+            "location": "",
+            "initiator": "",
+            "participant": "",
+            "ExtendInfo": {
+              "描述": "ANMSQ18 属于 Nike 项目系列",
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/AN_MSQ-18_Battalion_Missile_Operations_System_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANMSQ18",
+        "predicate": "制造",
+        "object": "雷神公司"
+      },
+      {
+        "subject": "ANTSQ38",
+        "predicate": "制造",
+        "object": "雷神公司"
+      },
+      {
+        "subject": "ANMSQ18",
+        "predicate": "隶属",
+        "object": "Nike 项目"
+      },
+      {
+        "subject": "ANMSQ18",
+        "predicate": "使用",
+        "object": "联合电子设备命名系统"
+      },
+      {
+        "subject": "美国国防部",
+        "predicate": "使用",
+        "object": "联合电子设备命名系统"
+      }
+    ]
+  }
+}

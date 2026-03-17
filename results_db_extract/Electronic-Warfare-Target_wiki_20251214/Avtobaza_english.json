@@ -1,0 +1,133 @@
+{
+  "dealStatus": 1,
+  "task_id": "f39510f3-1524-4c03-9c98-05eeb6ea12d8",
+  "text_id": "Avtobaza_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Kvant 1L222",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "88f8160192dcb2c050c2974f3d751cbd",
+            "Name": "Kvant 1L222",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "Kvant 1L222",
+              "型号": "1L222",
+              "类别": "信号情报设备",
+              "作用距离": "最高150公里",
+              "波段及频率": "800017544 MHz",
+              "操作范围": "方位角范围360度;A/B波段的仰角范围为1830度",
+              "目标数据传输延迟": "最大为500微秒",
+              "同时可检测的目标数量": "在15个目标的情况下最多可同时检测60个目标",
+              "雷达类型识别准确率": "高达0.8(满分1.0)",
+              "故障恢复时间": "不超过25分钟",
+              "功耗": "不超过12千瓦",
+              "操作人员人数": "4人",
+              "搭载平台": "Ural-4320底盘设计,配备K1.4320型厢式货车",
+              "电源系统": "ED2x16T230P1VAS型发电机",
+              "显示功能": "通过电视屏幕实时显示被探测目标的信息,包括目标的方向角坐标(方位角和仰角)辐射信号参数(载波频率脉冲重复频率)以及雷达类型(侧视式雷达火控雷达或低空飞行控制雷达)",
+              "数据传输": "目标数据通过电缆传输至APUR自动干扰控制系统;传输距离最远可达100米",
+              "使用案例": "2011年12月4日,伊朗军队据称使用该系统拦截了美国的RQ170无人机;2014年3月,在俄罗斯吞并克里米亚期间,也有报道称俄军曾利用该系统干扰美国无人机的控制系统",
+              "展出时间": "2014年",
+              "展出地点": "俄罗斯莫斯科州茹科夫斯基市",
+              "展会名称": "国际工程技术论坛(Engineering Technologies International Forum)",
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/Avtobaza_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "1L125M APUR",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "00c9238c613770362b4ed374102f1da9",
+            "Name": "1L125M APUR",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "1L125M APUR",
+              "类别": "情报收集系统",
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/Avtobaza_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "RQ170",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "2178a7f96a6d9052b7899477c0fbf87f",
+            "Name": "RQ170",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "无人机",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "RQ170",
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/Avtobaza_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Kvant 1L222",
+        "predicate": "使用",
+        "object": "1L125M APUR"
+      },
+      {
+        "subject": "Kvant 1L222",
+        "predicate": "识别",
+        "object": "侧视式机载雷达"
+      },
+      {
+        "subject": "Kvant 1L222",
+        "predicate": "识别",
+        "object": "空对地火控雷达"
+      },
+      {
+        "subject": "Kvant 1L222",
+        "predicate": "识别",
+        "object": "低空飞行控制雷达"
+      },
+      {
+        "subject": "Kvant 1L222",
+        "predicate": "干扰",
+        "object": "RQ170"
+      }
+    ]
+  }
+}

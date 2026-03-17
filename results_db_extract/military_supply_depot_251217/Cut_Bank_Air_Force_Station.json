@@ -1,0 +1,52 @@
+{
+  "dealStatus": 1,
+  "task_id": "c1c36cd2-01a9-4b9f-9fdc-c6c0a41b6dac",
+  "text_id": "Cut_Bank_Air_Force_Station",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "雷达站",
+        "type": "雷达站",
+        "attributes": [
+          {
+            "ID": "db610ebe3d645920f4f321b04116a8d1",
+            "Name": "雷达站",
+            "Location": "",
+            "Operator": "美国空军",
+            "Description": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Cut_Bank_Air_Force_Station"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "177c4c0826999bed32f78b98d52aeb11",
+            "Name": "美国空军",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Cut_Bank_Air_Force_Station"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "雷达站",
+        "predicate": "隶属",
+        "object": "美国空军"
+      }
+    ]
+  }
+}

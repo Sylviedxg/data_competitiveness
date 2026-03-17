@@ -1,0 +1,130 @@
+{
+  "dealStatus": 1,
+  "task_id": "0985e277-cda5-4888-ae15-09e4719a95c6",
+  "text_id": "karte013_Poldirad",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Poldirad",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "3c05cdc185bc966da1164b82fe24ec6a",
+            "Name": "Poldirad",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "Enterprise Electronics Corporation (EEC)",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "5米",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "180千瓦",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "picimg7131.jpg",
+            "ExtendInfo": {
+              "频率": "5.504 GHz(C波段)",
+              "脉冲重复频率(PRF)": "4002400 Hz",
+              "脉冲宽度": "1秒至2秒",
+              "探测范围": "0300公里",
+              "距离分辨率": "75米150米300米",
+              "波束宽度": "1度",
+              "天线旋转速度": "最大2转/分钟",
+              "类型": "极化多样性多普勒雷达",
+              "描述": "Poldirad是一种用于气象观测的极化雷达,由德国航空航天中心(Deutsches Zentrum fr Luft- und Raumfahrt)开发,主要用于高精度地测量降水分布。该雷达自1986年起一直安装在研究所的屋顶上,也可被用于特定的野外研究任务。雷达数据可通过PPI(Planar Position Indicator)显示器或RHI(Range Height Indicator)显示器进行显示。其天线为直径为5米的偏置抛物面天线;雷达支持椭圆极化圆极化以及水平/垂直线性极化模式,并能够接收交叉极化的回波信号。通过极化测量可以判断降水区域中存在的不同类型颗粒;而多普勒测量则能提供有关云层运动的额外信息。",
+              "数据来源": "radartutorial/karte013_Poldirad"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国航空航天中心",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "e2a04de189ae01402aeaa77033037485",
+            "Name": "德国",
+            "Code": "DE",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte013_Poldirad"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Enterprise Electronics Corporation (EEC)",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "2aacc084363e1d54eab39dad39a9fbd2",
+            "Name": "Enterprise Electronics Corporation (EEC)",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "雷达设备制造",
+            "KeyProducts": "Poldirad雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Enterprise Electronics Corporation (EEC)",
+              "数据来源": "radartutorial/karte013_Poldirad"
+            }
+          }
+        ]
+      },
+      {
+        "name": "GEMATRONIK GmbH",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "d8b46039e65709270d51ef693e8fad6b",
+            "Name": "GEMATRONIK GmbH",
+            "Country": "德国",
+            "FoundedYear": "",
+            "BusinessScope": "雷达设备升级",
+            "KeyProducts": "Poldirad雷达升级服务",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "GEMATRONIK GmbH",
+              "数据来源": "radartutorial/karte013_Poldirad"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Poldirad",
+        "predicate": "制造",
+        "object": "Enterprise Electronics Corporation (EEC)"
+      },
+      {
+        "subject": "Poldirad",
+        "predicate": "升级",
+        "object": "GEMATRONIK GmbH"
+      },
+      {
+        "subject": "Poldirad",
+        "predicate": "驻扎",
+        "object": "德国航空航天中心"
+      }
+    ]
+  }
+}

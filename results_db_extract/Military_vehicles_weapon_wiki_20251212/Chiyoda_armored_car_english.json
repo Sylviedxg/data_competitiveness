@@ -1,0 +1,118 @@
+{
+  "dealStatus": 1,
+  "task_id": "d0b396b5-731c-40b9-9f6b-1f0305865718",
+  "text_id": "Chiyoda_armored_car_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "92式千代田装甲车",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "6cfd7d40cfa3f451a8ac62b3b7bd15fc",
+            "Name": "92式千代田装甲车",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "日本",
+            "manufacturer": "千代田汽车工厂",
+            "length": "5.0米",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "质量": "5.6吨",
+              "宽度": "1.9米",
+              "高度": "2.6米",
+              "乘员人数": "5人",
+              "装甲厚度": "最高达6毫米",
+              "主要武器": "3挺6.5毫米Type 11轻机枪",
+              "动力系统": "4缸汽油发动机,输出功率75马力",
+              "悬挂系统": "叶弹簧(Leaf spring)",
+              "最大行驶速度": "60公里/小时",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Chiyoda_armored_car_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "千代田汽车工厂",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "25f00fde2ac6bae52d9f6c15e7176ed7",
+            "Name": "千代田汽车工厂",
+            "Country": "日本",
+            "FoundedYear": "",
+            "BusinessScope": "汽车制造",
+            "KeyProducts": "92式千代田装甲车",
+            "MajorCustomers": "日本帝国陆军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Chiyoda_armored_car_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "日本帝国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "d1fe43261d1af0b2bbad9d3bdd0e1fe6",
+            "Name": "日本帝国陆军",
+            "ServiceBranch": "陆军",
+            "Country": "日本",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Chiyoda_armored_car_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "东京瓦斯电气工业公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "5a554e1d5b09ed4d878d315f180f967c",
+            "Name": "东京瓦斯电气工业公司",
+            "Country": "日本",
+            "FoundedYear": "",
+            "BusinessScope": "工业制造",
+            "KeyProducts": "千代田汽车工厂",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Chiyoda_armored_car_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "92式千代田装甲车",
+        "predicate": "制造",
+        "object": "千代田汽车工厂"
+      },
+      {
+        "subject": "千代田汽车工厂",
+        "predicate": "隶属",
+        "object": "Isuzu集团"
+      },
+      {
+        "subject": "千代田汽车工厂",
+        "predicate": "隶属",
+        "object": "东京瓦斯电气工业公司"
+      },
+      {
+        "subject": "92式千代田装甲车",
+        "predicate": "驻扎",
+        "object": "日本帝国陆军"
+      }
+    ]
+  }
+}

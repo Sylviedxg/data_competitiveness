@@ -1,0 +1,131 @@
+{
+  "dealStatus": 1,
+  "task_id": "5894491c-dd2c-4268-a156-c513bc89b5e6",
+  "text_id": "an-sps-48",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANSPS48C雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "046cee737062c5214b14c22a723ffc8a",
+            "Name": "ANSPS48C雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "仰角或方位角",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "工作原理": "通过改变发送至雷达天线的射频能量频率,从而生成一系列细长的雷达波束",
+              "抗干扰能力": "更强的抗干扰能力",
+              "目标分辨率": "受到限制",
+              "接收器带宽": "需要较宽的带宽或能够根据发射频率自动调整自身的工作频率范围",
+              "高度数据获取方式": "通过考虑船舶的俯仰/横摇运动对发射频率的影响来获得精确的高度数据",
+              "数据来源": "fas_20251202/an-sps-48"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ANSPS48E雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "c2a69e1fd40152bcbe4839c0ff9c50b6",
+            "Name": "ANSPS48E雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "自动检测与跟踪功能": "可自动识别并跟踪多个空中目标",
+              "移动目标识别能力": "能在杂波或假目标干扰下准确区分移动目标与静止目标",
+              "反舰导弹检测功能": "能在强电子对抗环境下提前发现来自飞机的反舰导弹",
+              "跟踪性能": "专为复杂电子对抗环境设计,具备出色的跟踪能力",
+              "辅助检测处理器(ADP)单元": "添加后性能得到提升",
+              "目标检测能力": "在陆地附近区域也能有效检测目标",
+              "低空低速目标识别": "能够识别低空低速或雷达反射截面较小的目标",
+              "目标跟踪效率": "提高",
+              "威胁响应时间": "缩短",
+              "协同交战传输处理系统(CETPS)": "与ANUSG2(V)协同交战传输处理系统(CETPS)配合,提升了目标检测的准确性",
+              "数据来源": "fas_20251202/an-sps-48"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ANUSG2(V)协同交战传输处理系统(CETPS)",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "8e3a082695606951f739d650ebe2fb58",
+            "Name": "ANUSG2(V)协同交战传输处理系统(CETPS)",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "协同能力": "与ANSPS48E雷达配合,提升了目标检测的准确性",
+              "数据来源": "fas_20251202/an-sps-48"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANSPS48E雷达",
+        "predicate": "协同",
+        "object": "ANUSG2(V)协同交战传输处理系统(CETPS)"
+      },
+      {
+        "subject": "ANSPS48C雷达",
+        "predicate": "使用",
+        "object": "船舶的陀螺仪系统"
+      }
+    ]
+  }
+}

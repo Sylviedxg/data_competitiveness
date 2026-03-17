@@ -1,0 +1,125 @@
+{
+  "dealStatus": 1,
+  "task_id": "6ac258d3-3f06-4f34-9bfd-f225bf0622d1",
+  "text_id": "未识别型号_134",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "S124",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "ee37be9f01fd5514242adee062ad47b7",
+            "Name": "S124",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "350km(大型船只), >200km(低空大型飞机), 150km(巡航导弹)",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "对海监视",
+              "体制": "超视距",
+              "频段及频率": "VHF(4MHz~10MHz)",
+              "研制厂商": "Alenia Maconi Systems",
+              "工作频率": "4MHz~10MHz",
+              "发射峰值功率": "10kW",
+              "接收天线阵长": "100m",
+              "波束扫描角范围": "不大于90°",
+              "探测能力": "对大型船只大于350km；4级海情时对护卫舰的探测距离小于240km；对低空大垂尾翼飞机大于200km；对巡航导弹约为150km",
+              "数据来源": "世界海用雷达手册/wsb_134"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Alenia Maconi Systems",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "1d5f25ec41c212541c6e74cbf6c5b16d",
+            "Name": "Alenia Maconi Systems",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "S124雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Alenia Maconi Systems",
+              "数据来源": "世界海用雷达手册/wsb_134"
+            }
+          }
+        ]
+      },
+      {
+        "name": "监督员",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "3d2f71cf9d0c565833e8c7b6c8086200",
+            "Name": "监督员",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "基于": "S124雷达",
+              "用途": "专属经济区的监视",
+              "数据来源": "世界海用雷达手册/wsb_134"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "S124",
+        "predicate": "制造",
+        "object": "Alenia Maconi Systems"
+      },
+      {
+        "subject": "监督员",
+        "predicate": "基于",
+        "object": "S124"
+      }
+    ]
+  }
+}

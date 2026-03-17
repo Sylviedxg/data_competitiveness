@@ -1,0 +1,96 @@
+{
+  "dealStatus": 1,
+  "task_id": "5662c283-e3b1-4322-9a23-47b269234307",
+  "text_id": "karte038_CWIR",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANMPQ3339",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "722d9dd1f7cdb938bb1dd5a1ec4847f8",
+            "Name": "ANMPQ3339",
+            "Model": "ANMPQ3339",
+            "Alias": "",
+            "Category": "连续波照明雷达",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "125 W",
+            "RPM": "",
+            "Platform": "独立的移动拖车",
+            "Time": "",
+            "Status": "",
+            "image_url": "picpic4261.jpg",
+            "ExtendInfo": {
+              "英文名称": "Continuous Wave Illumination Radar",
+              "简称": "CWIR",
+              "频率": "10.25 GHz(X波段)",
+              "用途说明": "主要用于Hawk导弹系统中的目标探测与跟踪",
+              "输出功率": "约125瓦",
+              "外壳结构": "与MPQ33型号相同",
+              "升级版本": "ANMPQ39",
+              "被取代": "低功率照明雷达(Low-Power Illuminating Radar)",
+              "更高功率版本": "高功率照明雷达(High-Power Illuminating Radar, HiPIR)",
+              "出版商": "Christian Wolff YouTube频道",
+              "数据来源": "radartutorial/karte038_CWIR"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Hawk导弹系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "2e1ef8597e5fe931c8f612a726423bac",
+            "Name": "Hawk导弹系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "使用设备": "ANMPQ3339连续波照明雷达",
+              "数据来源": "radartutorial/karte038_CWIR"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANMPQ3339",
+        "predicate": "使用",
+        "object": "Hawk导弹系统"
+      },
+      {
+        "subject": "ANMPQ3339",
+        "predicate": "替代",
+        "object": "低功率照明雷达"
+      },
+      {
+        "subject": "ANMPQ3339",
+        "predicate": "升级版本",
+        "object": "ANMPQ39"
+      }
+    ]
+  }
+}

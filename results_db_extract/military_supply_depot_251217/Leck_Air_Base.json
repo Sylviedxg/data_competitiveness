@@ -1,0 +1,80 @@
+{
+  "dealStatus": 1,
+  "task_id": "0e01016d-452d-4173-b62a-baf6ecff666d",
+  "text_id": "Leck_Air_Base",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "莱克机场",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "9027dd32fcadc3b635b11891081950d3",
+            "Name": "莱克机场",
+            "acquire_time": "",
+            "icao": "",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "",
+            "apttype_name": "",
+            "country_code": "",
+            "country_name": "",
+            "state": "",
+            "city": "",
+            "full_name": "",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "",
+            "taf_elevation_m": "",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "airport_use": "",
+            "runways_count": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "ICAO机场代码": "EDXK",
+              "机场类型": "公共机场",
+              "服务区域": "莱克(北弗里斯兰州,德国)",
+              "地理位置": "莱克",
+              "海拔高度": "15英尺(约4米)",
+              "跑道信息": "长度:7,980英尺(2,432米),材质:沥青混凝土",
+              "描述": "该机场曾作为军事基地使用,但现在仅有一小部分区域对公众开放。在冷战期间,它具有重要的战略意义,因为它可作为附近军事基地的备用设施。当时,来自美国和西德的地面支持人员在此交流维护飞机及提供操作支援的经验。1994年至2012年间,这里曾是德国空军的地对空导弹部队的驻地(主要部署MIM-23霍克导弹和罗兰导弹),目前则由德国联合支援服务部的电子战部队驻扎。",
+              "数据来源": "military_supply_depot_251217/Leck_Air_Base"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国联合支援服务部的电子战部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "89c0c62ddd0ca8eb04d21ca2d286680e",
+            "Name": "德国联合支援服务部的电子战部队",
+            "ServiceBranch": "电子战部队",
+            "Country": "德国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Leck_Air_Base"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "德国联合支援服务部的电子战部队",
+        "predicate": "驻扎",
+        "object": "莱克机场"
+      }
+    ]
+  }
+}

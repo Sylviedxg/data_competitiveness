@@ -1,0 +1,183 @@
+{
+  "dealStatus": 1,
+  "task_id": "112c7567-1eb3-4041-ad66-2efcf33022e4",
+  "text_id": "bov",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "BOVM系列装甲车辆",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "1c8f71e15e3c5ad4d3d3367ce4332332",
+            "Name": "BOVM系列装甲车辆",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "前南斯拉夫",
+            "manufacturer": "前南斯拉夫",
+            "length": "5.8米",
+            "weight": "",
+            "image_url": "Ivan Bajlo(Ivan Bajlo)提供的",
+            "ExtendInfo": {
+              "宽度": "2.5米",
+              "高度": "3.2米",
+              "战斗重量": "9,400千克",
+              "发动机": "戴克F6L413F六缸柴油发动机(功率148马力)",
+              "最大行驶速度": "93.4公里/小时",
+              "最大续航里程": "500公里",
+              "装甲厚度": "8毫米",
+              "武器配置": "6x9M113反坦克导弹, 3门20毫米M55A4B1火炮, 2个烟雾弹发射器, 2门30毫米M5359火炮",
+              "火控系统": "光学瞄准装置",
+              "数据来源": "fas_20251202/bov"
+            }
+          }
+        ]
+      },
+      {
+        "name": "BOV1",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "468189fb76764080f90f084fc8d1ef12",
+            "Name": "BOV1",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "Polo M83",
+              "武器配置": "6x9M113反坦克导弹, 7.62毫米机枪",
+              "数据来源": "fas_20251202/bov"
+            }
+          }
+        ]
+      },
+      {
+        "name": "BOV3",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "520a6ab7976ffdf251b6e991b21da8d0",
+            "Name": "BOV3",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "武器配置": "3门20毫米M55A4B1火炮, 2个烟雾弹发射器",
+              "火控系统": "光学瞄准装置",
+              "数据来源": "fas_20251202/bov"
+            }
+          }
+        ]
+      },
+      {
+        "name": "BOV30",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "363576fc733cf39e128fb9f02198d09f",
+            "Name": "BOV30",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "武器配置": "2门30毫米M5359火炮",
+              "火控系统": "光学瞄准装置",
+              "数据来源": "fas_20251202/bov"
+            }
+          }
+        ]
+      },
+      {
+        "name": "人民民兵",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "5c393c5c5d2876aa4a384dbb35e96cef",
+            "Name": "人民民兵",
+            "ServiceBranch": "准军事组织",
+            "Country": "南斯拉夫联邦",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/bov"
+            }
+          }
+        ]
+      },
+      {
+        "name": "戴克",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "9619c485b675efad5f78246f15b97b29",
+            "Name": "戴克",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "柴油发动机制造",
+            "KeyProducts": "F6L413F六缸柴油发动机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/bov"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "BOVM系列装甲车辆",
+        "predicate": "制造",
+        "object": "前南斯拉夫"
+      },
+      {
+        "subject": "人民民兵",
+        "predicate": "使用",
+        "object": "BOVM系列装甲车辆"
+      },
+      {
+        "subject": "南斯拉夫联邦内政部",
+        "predicate": "管理",
+        "object": "人民民兵"
+      },
+      {
+        "subject": "BOV1",
+        "predicate": "隶属",
+        "object": "BOVM系列装甲车辆"
+      },
+      {
+        "subject": "BOV3",
+        "predicate": "隶属",
+        "object": "BOVM系列装甲车辆"
+      },
+      {
+        "subject": "BOV30",
+        "predicate": "隶属",
+        "object": "BOVM系列装甲车辆"
+      },
+      {
+        "subject": "戴克",
+        "predicate": "制造",
+        "object": "戴克F6L413F六缸柴油发动机"
+      }
+    ]
+  }
+}

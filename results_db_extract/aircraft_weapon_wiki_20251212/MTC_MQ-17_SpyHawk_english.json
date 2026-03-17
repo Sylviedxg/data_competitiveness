@@ -1,0 +1,118 @@
+{
+  "dealStatus": 1,
+  "task_id": "a2624857-3822-43fc-8171-6a77e24df95a",
+  "text_id": "MTC_MQ-17_SpyHawk_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "XMQ17A SpyHawk",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "94fe0c02f141d9e5f64307deafb35dbc",
+            "Name": "XMQ17A SpyHawk",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "MTC Technologies",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "无人驾驶飞行器(Unmanned Aerial Vehicle, UAV)",
+              "现状": "已停产/项目取消",
+              "主要使用者": "美国海军陆战队(U.S. Marine Corps)",
+              "机组人员": "0人",
+              "翼展": "12英尺9英寸(3.89米)",
+              "最大起飞重量": "85磅(39公斤)",
+              "发动机": "1台本田GX57型汽油发动机",
+              "最大速度": "103英里/小时(167公里/小时)",
+              "巡航速度": "52英里/小时(83公里/小时)",
+              "航程": "50英里(90公里)",
+              "续航时间": "16小时",
+              "升限": "15,000英尺(4,500米)",
+              "数据来源": "aircraft_weapon_wiki_20251212/MTC_MQ-17_SpyHawk_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MTC Technologies",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "ba395416d234f954fa46fbacce464dc0",
+            "Name": "MTC Technologies",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "研发无人驾驶飞行器",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "MTC Technologies",
+              "数据来源": "aircraft_weapon_wiki_20251212/MTC_MQ-17_SpyHawk_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "BAE Systems",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "6974e974893f281d2e9c29b3a9169a2b",
+            "Name": "BAE Systems",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "BAE Systems",
+              "数据来源": "aircraft_weapon_wiki_20251212/MTC_MQ-17_SpyHawk_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军陆战队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "3b80cb09ff8ec7b15dc79e08823309ed",
+            "Name": "美国海军陆战队",
+            "ServiceBranch": "海军陆战队",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/MTC_MQ-17_SpyHawk_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "XMQ17A SpyHawk",
+        "predicate": "制造",
+        "object": "MTC Technologies"
+      },
+      {
+        "subject": "MTC Technologies",
+        "predicate": "被收购",
+        "object": "BAE Systems"
+      },
+      {
+        "subject": "XMQ17A SpyHawk",
+        "predicate": "使用",
+        "object": "美国海军陆战队"
+      }
+    ]
+  }
+}

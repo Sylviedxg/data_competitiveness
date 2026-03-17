@@ -1,0 +1,109 @@
+{
+  "dealStatus": 1,
+  "task_id": "6c138f00-bc1e-457c-a0e4-28cce8375b40",
+  "text_id": "lpd-1",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "LPD1罗利号(Raleigh)",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "a0b57b94d9de154eec3f7d27e43372ed",
+            "Name": "LPD1罗利号(Raleigh)",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "建造商": "纽约造船公司(New York Shipbuilding Corporation)",
+              "尺寸": "全长:522英尺; 水线长度:500英尺; 最大宽度:100英尺; 最小吃水深度:23英尺",
+              "排水量": "轻载排水量:8,650吨; 满载排水量:14,113吨; 自重:5,463吨",
+              "武器装备": "6门MK33型3英寸50倍径火炮; 2套20毫米Phalanx近防系统(CIWS)",
+              "航速": "21节",
+              "船员编制": "船员:429人; 部队人员:930人",
+              "舰载飞机": "仅用于舰载飞机的起降",
+              "服役开始时间": "1962年9月8日",
+              "退役时间": "1991年12月31日",
+              "服役基地": "温哥华",
+              "数据来源": "fas_20251202/lpd-1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "纽约造船公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "c77ec64c125a570324934ab5dd7d922c",
+            "Name": "纽约造船公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "舰船建造",
+            "KeyProducts": "LPD1罗利号(Raleigh)",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/lpd-1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "0158276da5ac2ef5a643418e0fbb6fb5",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/lpd-1"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "LPD1罗利号(Raleigh)",
+        "predicate": "制造",
+        "object": "纽约造船公司"
+      },
+      {
+        "subject": "LPD1罗利号(Raleigh)",
+        "predicate": "隶属",
+        "object": "美国海军"
+      }
+    ]
+  },
+  "error_msg": ""
+}

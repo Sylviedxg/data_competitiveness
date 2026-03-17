@@ -1,0 +1,147 @@
+{
+  "dealStatus": 1,
+  "task_id": "894053be-aeae-4c7e-b409-cdd298605374",
+  "text_id": "Springer_vehicle_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Springer",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "ec941b2e5da646d4c14a8af6bda4d838",
+            "Name": "Springer",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "纳粹德国",
+            "manufacturer": "NSU",
+            "length": "3.17米(10英尺5英寸)",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "Sd.Kfz. 304",
+              "服役时间": "1944-1945年",
+              "生产数量": "约50辆",
+              "质量": "2.4吨",
+              "宽度": "1.43米(4英尺8英寸)",
+              "高度": "1.45米",
+              "最大装甲厚度": "10毫米",
+              "主要武器": "330公斤(730磅)炸药",
+              "发动机": "1.5升Opel Olympia发动机",
+              "悬挂系统": "扭杆式悬挂(torsion bar suspension)",
+              "用途": "德国国防军在第二次世界大战期间使用的一种专用爆破车辆",
+              "设计基础": "基于NSU公司开发的Sd.Kfz. 2轻型履带车设计",
+              "制造时间": "1944年10月至1945年4月",
+              "载重能力": "在车辆后部加装了两对相互重叠的轮子(每侧共6个轮子),从而增强了车辆的稳定性和承载能力",
+              "驾驶员位置": "驾驶员需坐在车辆后部,接近目标后再下车进行操作",
+              "触发方式": "爆炸装置通过有线或无线遥控器触发",
+              "现存实例": "一辆Sd.Kfz. 304现陈列在英国的坦克博物馆(The Tank Museum)中,另一辆则保存在法国斯特拉斯堡附近的MM PARK博物馆中",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Springer_vehicle_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "坦克博物馆",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "10acf219a28c5c49839a6e18c0958b28",
+            "Name": "坦克博物馆",
+            "Location": "英国",
+            "Description": "陈列有Sd.Kfz. 304爆破车辆",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Springer_vehicle_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MM PARK博物馆",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "734d711b15e7f4c7bff406a96114b440",
+            "Name": "MM PARK博物馆",
+            "Location": "法国斯特拉斯堡附近",
+            "Description": "保存有Sd.Kfz. 304爆破车辆",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Springer_vehicle_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "NSU",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "92d26751f4cb691023b9e4a0cacaeea1",
+            "Name": "NSU",
+            "Country": "纳粹德国",
+            "FoundedYear": "",
+            "BusinessScope": "开发和制造军事车辆",
+            "KeyProducts": "Sd.Kfz. 2轻型履带车、Sd.Kfz. 304爆破车辆",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Springer_vehicle_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "纳粹德国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "1c32fe6eda8c54d9177b29ac39b17249",
+            "Name": "纳粹德国",
+            "Code": "Nazi Germany",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "NSU",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Springer_vehicle_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Springer",
+        "predicate": "位于",
+        "object": "坦克博物馆"
+      },
+      {
+        "subject": "Springer",
+        "predicate": "位于",
+        "object": "MM PARK博物馆"
+      },
+      {
+        "subject": "NSU",
+        "predicate": "制造",
+        "object": "Springer"
+      },
+      {
+        "subject": "NSU",
+        "predicate": "制造",
+        "object": "Sd.Kfz. 2轻型履带车"
+      },
+      {
+        "subject": "纳粹德国",
+        "predicate": "隶属",
+        "object": "NSU"
+      }
+    ]
+  }
+}

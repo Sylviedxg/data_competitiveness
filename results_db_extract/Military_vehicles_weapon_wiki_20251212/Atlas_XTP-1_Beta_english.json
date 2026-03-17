@@ -1,0 +1,149 @@
+{
+  "dealStatus": 1,
+  "task_id": "44963d32-ac62-4912-8d97-c11527d46856",
+  "text_id": "Atlas_XTP-1_Beta_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Atlas XTP1 Beta",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "069346005ef2b5940b8796371d97eca5",
+            "Name": "Atlas XTP1 Beta",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Atlas Aircraft Corporation",
+              "改装来源": "Aerospatiale SA.330 Puma直升机",
+              "用途": "测试和评估Denel Rooivalk直升机的动态系统性能",
+              "制造数量": "两架",
+              "机翼特征": "较短",
+              "挂架数量": "每个机翼下装有两个挂架",
+              "武器悬挂点": "机翼尖端配备了额外的武器悬挂点",
+              "配置": "每个机翼的挂架上安装了两个火箭发射装置;机身下方装有20毫米GA1口径的火炮;机头右侧还安装了一个数据采集装置",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Atlas_XTP-1_Beta_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Denel Rooivalk直升机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "d41cb14314240214bfb658ca888d2870",
+            "Name": "Denel Rooivalk直升机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "动态系统性能": "被Atlas XTP1 Beta测试和评估",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Atlas_XTP-1_Beta_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Aerospatiale SA.330 Puma直升机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "a78c64057bd3a77ff078ec9c2f40f345",
+            "Name": "Aerospatiale SA.330 Puma直升机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "改装后机型": "Atlas XTP1 Beta",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Atlas_XTP-1_Beta_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "GA1火炮",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "b50376332a2fc04e7027a041855ed100",
+            "Name": "GA1火炮",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "口径": "20毫米",
+              "安装位置": "机身下方",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Atlas_XTP-1_Beta_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Atlas XTP1 Beta",
+        "predicate": "改装",
+        "object": "Aerospatiale SA.330 Puma直升机"
+      },
+      {
+        "subject": "Atlas XTP1 Beta",
+        "predicate": "测试",
+        "object": "Denel Rooivalk直升机"
+      },
+      {
+        "subject": "Atlas XTP1 Beta",
+        "predicate": "使用",
+        "object": "GA1火炮"
+      }
+    ]
+  }
+}

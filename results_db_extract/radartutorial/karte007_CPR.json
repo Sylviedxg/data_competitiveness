@@ -1,0 +1,123 @@
+{
+  "dealStatus": 1,
+  "task_id": "c17cc332-ed7a-430b-a1f9-143121558dcf",
+  "text_id": "karte007_CPR",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "CPR",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "4440948c688b2d0b907262cad721b6f7",
+            "Name": "CPR",
+            "Model": "CPR",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "雷达设备的字母顺序列表: CPR(Card Index of Radar Sets)",
+            "Country": "",
+            "Frequency": "94.05 GHz(W波段)",
+            "Range": "30 km",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "485 m",
+            "AzimuthAccuracy": "",
+            "PeakPower": "1.6 kW",
+            "AveragePower": "15 W",
+            "RPM": "",
+            "Platform": "CloudSat卫星",
+            "Time": "",
+            "Status": "",
+            "image_url": "picimg0900701s.jpg",
+            "ExtendInfo": {
+              "波束宽度": "小于0.1",
+              "英文名称": "Cloud Profiling Radar",
+              "探测范围": "30 km",
+              "脉冲重复频率(PRF)": "37004300 Hz",
+              "脉冲宽度": "3.3 s",
+              "信息来源": "Christian Wolff",
+              "版权信息": "本文采用GNU自由文档许可证(GNU Free Documentation License)及Creative Commons Attribution-Share Alike 3.0 Unported许可证进行发布",
+              "数据来源": "radartutorial/karte007_CPR"
+            }
+          }
+        ]
+      },
+      {
+        "name": "CloudSat卫星",
+        "type": "卫星",
+        "attributes": [
+          {
+            "ID": "ac6f67e0e7e651fa2f11779984052ace",
+            "Name": "CloudSat卫星",
+            "acquire_time": "",
+            "satellite_no": "",
+            "intl_code": "",
+            "e_name": "",
+            "satellite_altname": "",
+            "type_code": "",
+            "type_name": "",
+            "usage_code": "",
+            "usage_name": "",
+            "constellation": "",
+            "country_code": "",
+            "country_name": "",
+            "object_type_code": "",
+            "object_type_name": "",
+            "object_status_code": "",
+            "object_status_name": "已停止运行",
+            "classification": "",
+            "owner_code": "",
+            "owner_name": "",
+            "dry_mass": "",
+            "total_mass": "",
+            "length": "",
+            "diamet": "",
+            "span": "",
+            "shape": "",
+            "rcs_size": "",
+            "launch_date": "2006年6月2日",
+            "lauch_site_code": "",
+            "lauch_site_name": "",
+            "decay_date": "",
+            "period": "",
+            "inclination": "",
+            "apogee": "",
+            "perigee": "",
+            "sat_desc": "CloudSat卫星于2006年6月2日发射升空,其任务已于2023年结束,此时该雷达已停止运行",
+            "vehicle": "",
+            "application": "",
+            "operator": "",
+            "contractors": "",
+            "equipment": "",
+            "configuration": "",
+            "propulsion": "",
+            "sat_power": "",
+            "lifetime": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "任务结束时间": "2023年",
+              "搭载设备": "CPR雷达",
+              "数据来源": "radartutorial/karte007_CPR"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "CPR",
+        "predicate": "使用",
+        "object": "CloudSat卫星"
+      }
+    ]
+  }
+}

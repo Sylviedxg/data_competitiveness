@@ -1,0 +1,146 @@
+{
+  "dealStatus": 1,
+  "task_id": "78b274c2-503a-42d3-9b0c-7ca0633796bd",
+  "text_id": "AN_AVR-2A",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AN/AVR-2A激光探测设备",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "f596b4bbe08e928dc6dffd5fa1625e11",
+            "Name": "AN/AVR-2A激光探测设备",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "3.6kg(天线 LRU)：3.9kg(接收机 LRU)：5.4kg(处理器 LRU)：13.4kg(全系统 LRU)",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "AN/AVR-2A",
+              "生产厂商": "古德里奇 ISR 公司",
+              "研制年代": "1985年开始服役",
+              "方位覆盖": "360° (粗测向)：120° (精测向)",
+              "功耗": "150W",
+              "MTBF": "1900h",
+              "尺寸": "254mm×145mm×178mm(处理器)：279mm×216mm×178mm(接收机)：533mm×196mm×99mm(天线)",
+              "特性": "按优先级排序的声、光威胁告警；多用途集成激光交战系统训练时可用作接收机；虚警率低；可通过 MIL-STD-1553B 接口用做扩展设备；使用可重编程、可移动用户数据模块；预先计划的产品升级图；能全天候使用；内置光、电自检",
+              "数据来源": "世界航母雷达与电子战系统手册/AN_AVR-2A"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AN/APR-39/A系列雷达信号探测设备",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "efd1653ea7aaa8ab3fdce858cc709200",
+            "Name": "AN/APR-39/A系列雷达信号探测设备",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "AN/APR-39/A系列",
+              "数据来源": "世界航母雷达与电子战系统手册/AN_AVR-2A"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AN/APR-48A",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "ab18ff0e4c1ec2136315dcf063dc7693",
+            "Name": "AN/APR-48A",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "AN/APR-48A",
+              "研制年代": "1995年4季度",
+              "生产厂商": "洛克希德·马丁系统集成公司",
+              "交付数量": "330多套",
+              "使用情况": "已在美国陆军和国际上其他用户使用，参与过“沙漠风暴”、“持久自由”和“伊拉克自由”等军事行动",
+              "数据来源": "世界航母雷达与电子战系统手册/AN_AVR-2A"
+            }
+          }
+        ]
+      },
+      {
+        "name": "古德里奇 ISR 公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "0c21e77fce04373857063a816f13874c",
+            "Name": "古德里奇 ISR 公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "AN/AVR-2A激光探测设备",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "古德里奇 ISR 公司",
+              "数据来源": "世界航母雷达与电子战系统手册/AN_AVR-2A"
+            }
+          }
+        ]
+      },
+      {
+        "name": "洛克希德·马丁系统集成公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "299ea625409dd5a0eb6ebb8fd8fd6096",
+            "Name": "洛克希德·马丁系统集成公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "AN/APR-48A",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "洛克希德·马丁系统集成公司",
+              "数据来源": "世界航母雷达与电子战系统手册/AN_AVR-2A"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AN/AVR-2A激光探测设备",
+        "predicate": "制造",
+        "object": "古德里奇 ISR 公司"
+      },
+      {
+        "subject": "AN/APR-48A",
+        "predicate": "制造",
+        "object": "洛克希德·马丁系统集成公司"
+      },
+      {
+        "subject": "AN/AVR-2A激光探测设备",
+        "predicate": "使用",
+        "object": "AN/APR-39/A系列雷达信号探测设备"
+      }
+    ]
+  }
+}

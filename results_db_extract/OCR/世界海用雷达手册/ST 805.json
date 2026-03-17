@@ -1,0 +1,113 @@
+{
+  "dealStatus": 1,
+  "task_id": "f4676225-080c-436b-bacf-aa7bbdb03cf7",
+  "text_id": "总共有三种",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ST 805 系列",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "0c5f76c067ea010ba4d1cd066e6313d7",
+            "Name": "ST 805 系列",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "50km ~ 55km (σ = 4m²)",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "服役",
+            "image_url": "",
+            "ExtendInfo": {
+              "体制": "单脉冲",
+              "频段及频率": "I/J(8600MHz~9500MHz)",
+              "研制厂商": "Marconi Radar Systems Ltd.",
+              "装备舰型": "驱逐舰、轻型护卫舰",
+              "测量精度": "距离：1m",
+              "天馈线": "波束宽度：1.8°",
+              "发射机": "峰值功率：180 kW",
+              "重复频率": "1 500 Hz，4 400 Hz",
+              "信号处理": "DMTI 改善因子：30dB",
+              "数据来源": "世界海用雷达手册/ST 805"
+            }
+          }
+        ]
+      },
+      {
+        "name": "南京船舶雷达研究所",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "eea616bc181263897ea0373a62e33cd4",
+            "Name": "南京船舶雷达研究所",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "国外舰载雷达手册, 1982：236.",
+              "数据来源": "世界海用雷达手册/ST 805"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Marconi Radar Systems Ltd.",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "6631bc1b52ef610e9d896b31076c0860",
+            "Name": "Marconi Radar Systems Ltd.",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "研制厂商",
+              "数据来源": "世界海用雷达手册/ST 805"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ST 805 系列",
+        "predicate": "制造",
+        "object": "Marconi Radar Systems Ltd."
+      },
+      {
+        "subject": "ST 805 系列",
+        "predicate": "驻扎",
+        "object": "驱逐舰"
+      },
+      {
+        "subject": "ST 805 系列",
+        "predicate": "驻扎",
+        "object": "轻型护卫舰"
+      }
+    ]
+  }
+}

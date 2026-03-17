@@ -1,0 +1,137 @@
+{
+  "dealStatus": 1,
+  "task_id": "667a786a-9822-443a-8c5e-6731aa9e842d",
+  "text_id": "Focke-Wulf_Flitzer_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Focke-Wulf Flitzer",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "09b174ae48577f66c668d3e495ca7014",
+            "Name": "Focke-Wulf Flitzer",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "长度": "10.55 米(34 英尺 7 英寸)",
+              "翼展": "8.00 米(26 英尺 3 英寸)",
+              "高度": "2.35 米(7 英尺 8 英寸)",
+              "翼面积": "17.0 平方米(183 平方英尺)",
+              "空重": "2,730 千克(6,018 磅)",
+              "总重": "4,350 千克(9,589 磅)",
+              "动力系统": "1 台 Heinkel HeS 011 涡轮喷气发动机(推力:14.7 kN/3,306 lbf), 1 台 Walter HWK 109509 液体火箭发动机(推力:16.7 kN/3,750 lbf)",
+              "最大速度": "955 公里/小时(593 英里/小时,515 节)",
+              "续航时间": "1 小时 50 分钟",
+              "实用升限": "13,000 米(42,500 英尺)",
+              "爬升率": "18.2 米/秒(3,600 英尺/分钟)",
+              "武器装备": "2 枚 30 毫米 MK 103 加农炮, 2 枚 20 毫米 MG 151 步枪",
+              "机组人员": "1 名飞行员",
+              "数据来源": "aircraft_weapon_wiki_20251212/Focke-Wulf_Flitzer_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "纳粹德国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "d160d1c62325e325725dd19f8c1d4955",
+            "Name": "纳粹德国",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Focke-Wulf_Flitzer_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Walter HWK 109509",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "8b8b5e27d704d9b4c5851633a6e5ca24",
+            "Name": "Walter HWK 109509",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "推力": "16.7 kN/3,750 lbf",
+              "数据来源": "aircraft_weapon_wiki_20251212/Focke-Wulf_Flitzer_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Heinkel HeS 011",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "f737a07567ec5eb721aba97cea3fdd5b",
+            "Name": "Heinkel HeS 011",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "推力": "14.7 kN/3,306 lbf",
+              "数据来源": "aircraft_weapon_wiki_20251212/Focke-Wulf_Flitzer_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Focke-Wulf Flitzer",
+        "predicate": "制造",
+        "object": "纳粹德国"
+      },
+      {
+        "subject": "Focke-Wulf Flitzer",
+        "predicate": "使用",
+        "object": "Walter HWK 109509"
+      },
+      {
+        "subject": "Focke-Wulf Flitzer",
+        "predicate": "使用",
+        "object": "Heinkel HeS 011"
+      },
+      {
+        "subject": "Focke-Wulf Flitzer",
+        "predicate": "未获得批准",
+        "object": "德国空军部(RLM)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "dealStatus": 1,
+  "task_id": "9f91fb22-5858-4950-b465-570c00e00715",
+  "text_id": "Chihhang_Air_Base",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "志航空军基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "50f3c08eb193b8be61af34a94e5c114c",
+            "Name": "志航空军基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "台湾省台东县",
+              "运营者": "中华民国空军",
+              "描述": "其跑道可容纳大型飞机起降。该基地最著名的特色是其庞大的地下机库设施。石子山地下机库及配套设施位于空军基地的北端,属于先进的地下机库系统,其隧道结构可容纳多达80架军用飞机",
+              "数据来源": "military_supply_depot_251217/Chihhang_Air_Base"
+            }
+          }
+        ]
+      },
+      {
+        "name": "中华民国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "3728a861a4e5b8cd3863059ee769e180",
+            "Name": "中华民国空军",
+            "ServiceBranch": "空军",
+            "Country": "中华民国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Chihhang_Air_Base"
+            }
+          }
+        ]
+      },
+      {
+        "name": "F-16V战机",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "8a1f0c92fa27b2f14cf53ea09b4106bc",
+            "Name": "F-16V战机",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "驻扎地": "志航空军基地",
+              "数据来源": "military_supply_depot_251217/Chihhang_Air_Base"
+            }
+          }
+        ]
+      },
+      {
+        "name": "自动化的防空系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "5115b599a0da2408f9928007140c5d70",
+            "Name": "自动化的防空系统",
+            "c_name": "Close-In Weapon System",
+            "e_name": "CIWS",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Chihhang_Air_Base"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "中华民国空军",
+        "predicate": "运营",
+        "object": "志航空军基地"
+      },
+      {
+        "subject": "F-16V战机",
+        "predicate": "驻扎",
+        "object": "志航空军基地"
+      },
+      {
+        "subject": "自动化的防空系统",
+        "predicate": "驻扎",
+        "object": "志航空军基地"
+      },
+      {
+        "subject": "国防安全研究院",
+        "predicate": "提出",
+        "object": "志航空军基地"
+      }
+    ]
+  }
+}

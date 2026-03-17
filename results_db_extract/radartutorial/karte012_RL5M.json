@@ -1,0 +1,171 @@
+{
+  "dealStatus": 1,
+  "task_id": "650998a6-e1f3-4424-bd79-8fd6d5a3f802",
+  "text_id": "karte012_RL5M",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "RL5M雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "5d4759b78aa278e9c1a59e4f92320f32",
+            "Name": "RL5M雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "2800千瓦",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "picimg11501201.jpg",
+            "ExtendInfo": {
+              "频率": "2.722.9 GHz(S波段)",
+              "脉冲宽度": "2秒",
+              "探测距离": "110海里(约200公里)",
+              "距离分辨率": "300米",
+              "精度": "120米;相对误差为0.7",
+              "波束宽度": "2度",
+              "天线旋转速度": "6转/分钟或12转/分钟",
+              "特点": "RL5M雷达工作在S波段。该雷达采用了IFF(Identification Friend or Foe)标准中的询问器功能。雷达信号处理系统支持天气信息显示功能;目标信号由专门的信号提取模块进行数字化处理。",
+              "数据来源": "radartutorial/karte012_RL5M"
+            }
+          }
+        ]
+      },
+      {
+        "name": "捷克斯拉夫(Slav)",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "82079a0bfec4ab2d660db220bbfe21ec",
+            "Name": "捷克斯拉夫(Slav)",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "捷克斯拉夫(Slav)",
+              "数据来源": "radartutorial/karte012_RL5M"
+            }
+          }
+        ]
+      },
+      {
+        "name": "帕尔杜比采",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "9790b6b98f45aebf0d92f08179da6f14",
+            "Name": "帕尔杜比采",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "帕尔杜比采",
+              "数据来源": "radartutorial/karte012_RL5M"
+            }
+          }
+        ]
+      },
+      {
+        "name": "IFF(Identification Friend or Foe)",
+        "type": "敌我识别系统",
+        "attributes": [
+          {
+            "ID": "f90ab774223ab7e1ec5b226b864517e5",
+            "Name": "IFF(Identification Friend or Foe)",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "S波段",
+            "Range": "",
+            "Mode": "询问器功能",
+            "Crypto": "",
+            "ReplyDelay": "",
+            "Sensitivity": "",
+            "PeakPower": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte012_RL5M"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "RL5M雷达",
+        "predicate": "驻扎",
+        "object": "捷克斯拉夫(Slav)"
+      },
+      {
+        "subject": "RL5M雷达",
+        "predicate": "驻扎",
+        "object": "帕尔杜比采"
+      },
+      {
+        "subject": "RL5M雷达",
+        "predicate": "使用",
+        "object": "IFF(Identification Friend or Foe)"
+      }
+    ]
+  }
+}

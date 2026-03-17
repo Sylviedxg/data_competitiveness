@@ -1,0 +1,143 @@
+{
+  "dealStatus": 1,
+  "task_id": "059716fe-0d8a-4e65-b20f-b780c3939cde",
+  "text_id": "karte084_Type_267",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "267型雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "56146804ab64b303e4776e4bf5a06a47",
+            "Name": "267型雷达",
+            "Model": "267型",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "X波段:9,659.7 GHz; VHF波段:214 MHz",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "30 kW / 100 kW",
+            "AveragePower": "18 W / 60 W",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "picimg11408401.jpg, picimg11408402.jpg",
+            "ExtendInfo": {
+              "天线旋转速度": "4.55 转/分钟",
+              "用途": "安装在英国的267型潜艇上，包含VHF波段空中警戒雷达和X波段地面警戒雷达",
+              "数据来源": "radartutorial/karte084_Type_267"
+            }
+          }
+        ]
+      },
+      {
+        "name": "267型潜艇",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "e25e9ef71b88e4baa4636045c40f5a82",
+            "Name": "267型潜艇",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "装备": "267型雷达",
+              "数据来源": "radartutorial/karte084_Type_267"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "67622d296429433d35c048960327bea7",
+            "Name": "英国",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte084_Type_267"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "2e7a7ad78673263dac16694806cf4c06",
+            "Name": "Christian Wolff",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Christian Wolff",
+              "数据来源": "radartutorial/karte084_Type_267"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "267型雷达",
+        "predicate": "使用",
+        "object": "267型潜艇"
+      },
+      {
+        "subject": "267型雷达",
+        "predicate": "位于",
+        "object": "英国"
+      },
+      {
+        "subject": "267型雷达",
+        "predicate": "制造",
+        "object": "Christian Wolff"
+      }
+    ]
+  }
+}

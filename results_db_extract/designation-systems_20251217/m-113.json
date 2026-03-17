@@ -1,0 +1,70 @@
+{
+  "dealStatus": 1,
+  "task_id": "bc505b71-4cd9-4a10-8200-5fa84a650901",
+  "text_id": "m-113",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "RIM113 SIRCS",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "50f3ffa704c74ed62d00dd22a610a3c4",
+            "Name": "RIM113 SIRCS",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "McDonnell Douglas, Sperry",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "研发时间": "1976年",
+              "研发项目名称": "SIRCS(舰载中程战斗系统)",
+              "研发目标": "开发一种能够抵御未来反舰威胁(尤其是巡航导弹)的导弹防御系统",
+              "项目取消时间": "1979年",
+              "项目取消原因": "资金问题",
+              "替代系统": "m7.html",
+              "命名": "XRIM113A",
+              "研发完成时间": "1978年",
+              "最终状态": "研发在设计方案正式确定之前便已被终止",
+              "数据来源": "designation-systems_20251217/m-113"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "1185f37ebc9f81896b68db2e01b93a6d",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-113"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "RIM113 SIRCS",
+        "predicate": "制造",
+        "object": "美国海军"
+      },
+      {
+        "subject": "RIM113 SIRCS",
+        "predicate": "替代",
+        "object": "m7.html"
+      }
+    ]
+  }
+}

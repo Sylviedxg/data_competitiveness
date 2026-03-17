@@ -1,0 +1,113 @@
+{
+  "dealStatus": 1,
+  "task_id": "89a7c593-585f-490a-ac32-b3144e378c0d",
+  "text_id": "Aero_A.20_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Aero A.20",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "f519db82de7fd8bb5b8fcba0d93c221b",
+            "Name": "Aero A.20",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "战斗机",
+              "制造商": "Aero Vodochody",
+              "生产状态": "未投入批量生产",
+              "主要用户": "捷克空军",
+              "制造数量": "1架",
+              "长度": "6.6米",
+              "翼展": "9.7米",
+              "翼面积": "23.3平方米",
+              "空重": "784千克",
+              "最大起飞重量": "1,080千克",
+              "动力系统": "1台Skoda Works制造的HispanoSuiza 8Fb型V8水冷活塞发动机(功率220千瓦/300马力)",
+              "最大速度": "225公里/小时(140英里/小时)",
+              "升限": "7,500米",
+              "爬升率": "5.88米/秒",
+              "武器": "2挺7.7毫米Vickers机枪",
+              "数据来源": "aircraft_weapon_wiki_20251212/Aero_A.20_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "捷克空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "b62e76ff34f11b57b4fdb795f98756eb",
+            "Name": "捷克空军",
+            "ServiceBranch": "空军",
+            "Country": "捷克",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Aero_A.20_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Aero公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "9873a38b4a2734b4636dbdfbad1e54a6",
+            "Name": "Aero公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "A.18、A.19",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Aero_A.20_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Aero A.20",
+        "predicate": "制造",
+        "object": "Aero Vodochody"
+      },
+      {
+        "subject": "Aero A.20",
+        "predicate": "驻扎",
+        "object": "捷克空军"
+      },
+      {
+        "subject": "A.18",
+        "predicate": "制造",
+        "object": "Aero公司"
+      },
+      {
+        "subject": "A.19",
+        "predicate": "制造",
+        "object": "Aero公司"
+      }
+    ]
+  }
+}

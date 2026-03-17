@@ -1,0 +1,144 @@
+{
+  "dealStatus": 1,
+  "task_id": "38bd9ac2-d0a8-447a-91a4-12017ac20005",
+  "text_id": "m-15",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "RGM15Regulus II巡航导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "07719faa4586b14abd38c5c4b6ae29b6",
+            "Name": "RGM15Regulus II巡航导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "飞行速度": "马赫2",
+              "最大高度": "14,300米(47,000英尺)/ 18,000米(59,000英尺)",
+              "射程": "550公里(300海里)/ 1,850公里(1,000海里)",
+              "推进系统": "Wright J65W6涡轮喷气发动机(推力65千牛顿), Aerojet General固体燃料火箭(推力3,170千牛顿), General Electric J79GE3涡轮喷气发动机(推力69千牛顿), Rocketdyne固体燃料火箭(推力600千牛顿)",
+              "备注": "在Regulus II项目后期(约1958年),曾有人提议为其加装雷达地形匹配制导系统(TERCOM)。这种制导方式能使导弹精确地沿预定路径飞行。不过这些改进方案最终并未投入实际生产。项目取消后,剩余的试验导弹被美国海军和空军改作超音速靶机使用(例如KD2U1型号)。KD2U1在IM99CIM10地对空导弹的测试中发挥了重要作用;1963年,KD2U1的代号又被重新定为MQM15A",
+              "制造数量": "总共仅制造了54枚Regulus II试验导弹",
+              "数据来源": "designation-systems_20251217/m-15"
+            }
+          }
+        ]
+      },
+      {
+        "name": "沃特公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "9af477a30dd95e2dba734da22dc75842",
+            "Name": "沃特公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "导弹研发与制造",
+            "KeyProducts": "RGM15Regulus II巡航导弹",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-15"
+            }
+          }
+        ]
+      },
+      {
+        "name": "UGM27Polaris潜射弹道导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "f8df9d0a4412b03acec9cb3f98e56ddc",
+            "Name": "UGM27Polaris潜射弹道导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-15"
+            }
+          }
+        ]
+      },
+      {
+        "name": "KD2U1",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "c93abaff2544d65cb2d2effea54c2896",
+            "Name": "KD2U1",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "代号": "MQM15A",
+              "数据来源": "designation-systems_20251217/m-15"
+            }
+          }
+        ]
+      },
+      {
+        "name": "IM99CIM10地对空导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "c62f11ce2003a71a06893b945d69eeda",
+            "Name": "IM99CIM10地对空导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-15"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "沃特公司",
+        "predicate": "制造",
+        "object": "RGM15Regulus II巡航导弹"
+      },
+      {
+        "subject": "RGM15Regulus II巡航导弹",
+        "predicate": "被改作",
+        "object": "KD2U1"
+      },
+      {
+        "subject": "KD2U1",
+        "predicate": "用于测试",
+        "object": "IM99CIM10地对空导弹"
+      },
+      {
+        "subject": "UGM27Polaris潜射弹道导弹",
+        "predicate": "使过时",
+        "object": "RGM15Regulus II巡航导弹"
+      }
+    ]
+  }
+}

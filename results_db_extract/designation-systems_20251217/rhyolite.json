@@ -1,0 +1,192 @@
+{
+  "dealStatus": 1,
+  "task_id": "24b128b8-0bf4-452c-a919-65b2ea637ae7",
+  "text_id": "rhyolite",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "RHYOLITE",
+        "type": "卫星",
+        "attributes": [
+          {
+            "ID": "e4d1f26543cdc1e14fe8ad1a71f9db03",
+            "Name": "RHYOLITE",
+            "acquire_time": "",
+            "satellite_no": "",
+            "intl_code": "",
+            "e_name": "",
+            "satellite_altname": "",
+            "type_code": "",
+            "type_name": "",
+            "usage_code": "",
+            "usage_name": "",
+            "constellation": "",
+            "country_code": "",
+            "country_name": "美国",
+            "object_type_code": "",
+            "object_type_name": "",
+            "object_status_code": "",
+            "object_status_name": "",
+            "classification": "",
+            "owner_code": "",
+            "owner_name": "",
+            "dry_mass": "",
+            "total_mass": "",
+            "length": "",
+            "diamet": "",
+            "span": "",
+            "shape": "",
+            "rcs_size": "",
+            "launch_date": "",
+            "lauch_site_code": "",
+            "lauch_site_name": "",
+            "decay_date": "",
+            "period": "",
+            "inclination": "",
+            "apogee": "",
+            "perigee": "",
+            "sat_desc": "",
+            "vehicle": "",
+            "application": "",
+            "operator": "",
+            "contractors": "TRW公司",
+            "equipment": "",
+            "configuration": "",
+            "propulsion": "",
+            "sat_power": "",
+            "lifetime": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "官方名称": "RHYOLITE",
+              "非机密代号": "Program 720",
+              "所属机构": "美国国家侦察局(NRO)",
+              "参与机构": "中央情报局(CIA), 美国国家安全局(NSA)",
+              "时间": "1963至1965年间",
+              "项目名称": "RAINFALL项目",
+              "任务": "拦截来自苏联泰乌拉塔姆(Tyuratam)和萨雷沙甘(Sary Shagan)试验中心的战略导弹测试所发出的遥测信号(Telemetry Intelligence, TELINT)",
+              "数据来源": "designation-systems_20251217/rhyolite"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AQUACADE",
+        "type": "卫星",
+        "attributes": [
+          {
+            "ID": "8849913596ed5fdb7164189750ce8821",
+            "Name": "AQUACADE",
+            "acquire_time": "",
+            "satellite_no": "",
+            "intl_code": "",
+            "e_name": "",
+            "satellite_altname": "",
+            "type_code": "",
+            "type_name": "",
+            "usage_code": "",
+            "usage_name": "",
+            "constellation": "",
+            "country_code": "",
+            "country_name": "",
+            "object_type_code": "",
+            "object_type_name": "",
+            "object_status_code": "",
+            "object_status_name": "",
+            "classification": "",
+            "owner_code": "",
+            "owner_name": "",
+            "dry_mass": "",
+            "total_mass": "",
+            "length": "",
+            "diamet": "",
+            "span": "",
+            "shape": "",
+            "rcs_size": "",
+            "launch_date": "",
+            "lauch_site_code": "",
+            "lauch_site_name": "",
+            "decay_date": "",
+            "period": "",
+            "inclination": "",
+            "apogee": "",
+            "perigee": "",
+            "sat_desc": "",
+            "vehicle": "",
+            "application": "",
+            "operator": "",
+            "contractors": "",
+            "equipment": "",
+            "configuration": "",
+            "propulsion": "",
+            "sat_power": "",
+            "lifetime": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "项目名称": "RAINFALL项目",
+              "参与机构": "中央情报局(CIA)",
+              "数据来源": "designation-systems_20251217/rhyolite"
+            }
+          }
+        ]
+      },
+      {
+        "name": "TRW公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "01d6f6e18d92f32a77b6bda927cd265d",
+            "Name": "TRW公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "建造卫星",
+            "KeyProducts": "RHYOLITE卫星",
+            "MajorCustomers": "美国国家侦察局(NRO)",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/rhyolite"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "RHYOLITE",
+        "predicate": "参与",
+        "object": "RAINFALL项目"
+      },
+      {
+        "subject": "AQUACADE",
+        "predicate": "参与",
+        "object": "RAINFALL项目"
+      },
+      {
+        "subject": "TRW公司",
+        "predicate": "制造",
+        "object": "RHYOLITE"
+      },
+      {
+        "subject": "美国国家安全局(NSA)",
+        "predicate": "参与",
+        "object": "RAINFALL项目"
+      },
+      {
+        "subject": "美国国家侦察局(NRO)",
+        "predicate": "统筹管理",
+        "object": "RHYOLITE / AQUACADE项目"
+      },
+      {
+        "subject": "中央情报局(CIA)",
+        "predicate": "设计",
+        "object": "RHYOLITE / AQUACADE系统"
+      }
+    ]
+  }
+}

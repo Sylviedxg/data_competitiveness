@@ -1,0 +1,127 @@
+{
+  "dealStatus": 1,
+  "task_id": "7ad73275-fdfc-45cd-8e60-756b215039e0",
+  "text_id": "karte006_SMARTL",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "SMARTL雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "51816a4dce0e3548f8a52d1072382284",
+            "Name": "SMARTL雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "Thales Naval Nederland(前身为Hollandse Signaalapparaten BV / SIGNAAL)",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "D波段",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "12转/分钟",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "picimg5113.jpg",
+            "ExtendInfo": {
+              "探测范围": "250海里(约460公里)",
+              "波束宽度": "2.2度",
+              "天线结构": "采用相控阵天线,由24个线性阵列组成",
+              "波束控制": "通过调节连接到16个天线单元的射频能量的相位,可精确控制波束形状并保持其稳定性",
+              "信号处理": "接收到的雷达信号由24个接收通道进行处理后,被送入波束形成网络,生成0至70度仰角范围内的14个独立波束",
+              "目标信息提取": "波束形成后的信号会经过多普勒处理器处理,以获取目标的速度信息区分杂波,并实现快速可靠的跟踪(最多可同时跟踪1000个目标)",
+              "杂波抑制与干扰应对": "雷达内置杂波地图与干扰地图功能,有助于识别和跟踪具有特殊飞行轨迹的目标或干扰源",
+              "水面监视": "配备专门用于水面监视的D波段通道,能够自动检测并跟踪多达100个水面目标",
+              "主要特点": "全自动检测三维空间中的目标跟踪功能;支持多种照明模式(包括用于穿透敌方雷达系统的特殊照明模式);当接收到指令时,系统可快速启动搜索任务(由 MFR 或 MTTR 负责执行);天线具有较低的旁瓣辐射水平;具备自适应干扰抑制能力(能够有效对抗来自方位角和仰角的干扰信号);系统会自动选择受干扰最少的频率,并使用欺骗性波形来迷惑敌方雷达;集成地面监视功能;采用固态发射器;具有电子稳定装置;内置自动测试系统(BITE)",
+              "数据来源": "radartutorial/karte006_SMARTL"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Thales Naval Nederland",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "f781d9ba7e46340a4b9f87a654bdd563",
+            "Name": "Thales Naval Nederland",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Thales Naval Nederland(前身为Hollandse Signaalapparaten BV / SIGNAAL)",
+              "数据来源": "radartutorial/karte006_SMARTL"
+            }
+          }
+        ]
+      },
+      {
+        "name": "荷兰皇家海军防空护卫舰De Zeven Provincin",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "946ee604deabe357ae1ad3237a87c3b4",
+            "Name": "荷兰皇家海军防空护卫舰De Zeven Provincin",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "picimg5113.jpg",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte006_SMARTL"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "SMARTL雷达",
+        "predicate": "使用",
+        "object": "荷兰皇家海军防空护卫舰De Zeven Provincin"
+      },
+      {
+        "subject": "SMARTL雷达",
+        "predicate": "制造",
+        "object": "Thales Naval Nederland"
+      }
+    ]
+  }
+}

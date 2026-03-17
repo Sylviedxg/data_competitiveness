@@ -1,0 +1,178 @@
+{
+  "dealStatus": 1,
+  "task_id": "22eb92ca-c675-40ca-9555-3b50b553d16a",
+  "text_id": "AQM-127_SLAT_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AQM127",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "986dd38938f26af5701d92c7b94484aa",
+            "Name": "AQM127",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "马丁马瑞塔公司",
+            "length": "17.9英尺(5.47米)",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "直径": "21英寸(54厘米)",
+              "质量": "2,400磅(1,100公斤)",
+              "发动机": "由马夸特公司研制的高超音速冲压发动机,配备蒂奥科尔公司提供的固体火箭助推器",
+              "最大飞行距离": "55海里(102公里)",
+              "最大飞行速度": "2.5马赫(Mach 2.5)",
+              "推进系统": "混合式推进系统(火箭冲压发动机固体火箭助推器)",
+              "其他特性": "配备了雷达反射装置及雷达寻的器模拟器",
+              "数据来源": "aircraft_weapon_wiki_20251212/AQM-127_SLAT_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "马丁马瑞塔公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "df0aeb5afe49edf2475f8e36639cef96",
+            "Name": "马丁马瑞塔公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "研发和制造武器装备",
+            "KeyProducts": "AQM127目标无人机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/AQM-127_SLAT_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "马夸特公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "f647d72abea95c6982b52f8874828563",
+            "Name": "马夸特公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "研制高超音速冲压发动机",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/AQM-127_SLAT_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "蒂奥科尔公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "606322ecaa9afe732f10d474418c3832",
+            "Name": "蒂奥科尔公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "提供固体火箭助推器",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/AQM-127_SLAT_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "a298dd32d2f80d6f2cc75f48e830da2a",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/AQM-127_SLAT_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "俄罗斯",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "9639ef2a2d47fab0c613f5556d9b1ce4",
+            "Name": "俄罗斯",
+            "Code": "RU",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/AQM-127_SLAT_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MA31导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "df42fafb4bc62cd03d326292dc91fb4a",
+            "Name": "MA31导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "俄罗斯",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/AQM-127_SLAT_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AQM127",
+        "predicate": "制造",
+        "object": "马丁马瑞塔公司"
+      },
+      {
+        "subject": "AQM127",
+        "predicate": "使用",
+        "object": "马夸特公司"
+      },
+      {
+        "subject": "AQM127",
+        "predicate": "使用",
+        "object": "蒂奥科尔公司"
+      },
+      {
+        "subject": "美国海军",
+        "predicate": "使用",
+        "object": "AQM127"
+      },
+      {
+        "subject": "美国海军",
+        "predicate": "使用",
+        "object": "MA31导弹"
+      }
+    ]
+  }
+}

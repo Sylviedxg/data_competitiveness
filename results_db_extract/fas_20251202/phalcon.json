@@ -1,0 +1,191 @@
+{
+  "dealStatus": 1,
+  "task_id": "b30ba35b-3bc2-46ca-92e9-0d2df33d86fd",
+  "text_id": "phalcon",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "IAI Phalcon 707",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "7b020ab7db7e15899152be2728785295",
+            "Name": "IAI Phalcon 707",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "产地": "以色列",
+              "制造商": "IAI",
+              "翼展": "44.60米",
+              "翼面积": "283.40平方米",
+              "长度": "44.40米",
+              "高度": "12.90米",
+              "发动机": "4台PW JT3D3B发动机",
+              "最大速度": "973公里/小时",
+              "航程": "6,920公里",
+              "数据来源": "fas_20251202/phalcon"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AWEC相控阵雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "47c55de40232200941f1be87bd306192",
+            "Name": "AWEC相控阵雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "数百公里",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "360度",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "目标跟踪启动时间": "2至4秒",
+              "数据来源": "fas_20251202/phalcon"
+            }
+          }
+        ]
+      },
+      {
+        "name": "IFF系统",
+        "type": "敌我识别系统",
+        "attributes": [
+          {
+            "ID": "3cea9d300ee90fd035d64b14b3eeae65",
+            "Name": "IFF系统",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "未提供",
+            "Range": "未提供",
+            "Mode": "未提供",
+            "Crypto": "未提供",
+            "ReplyDelay": "未提供",
+            "Sensitivity": "",
+            "PeakPower": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "灵敏度(应答机)": "未提供",
+              "峰值功率(询问机)": "未提供",
+              "数据来源": "fas_20251202/phalcon"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ESMELINT系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "fd405242853f52e080dd7cdbd13c1ac6",
+            "Name": "ESMELINT系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "电子战作用距离": "360度",
+              "带宽": "未提供",
+              "灵敏度（最小信号功率）": "未提供",
+              "俯仰角覆盖范围": "未提供",
+              "数据来源": "fas_20251202/phalcon"
+            }
+          }
+        ]
+      },
+      {
+        "name": "CSMCOMINT系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "bef02fd5953628da2c6ba2ea9f6bc5ac",
+            "Name": "CSMCOMINT系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "电子战作用距离": "未提供",
+              "带宽": "未提供",
+              "灵敏度（最小信号功率）": "未提供",
+              "俯仰角覆盖范围": "未提供",
+              "数据来源": "fas_20251202/phalcon"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "IAI Phalcon 707",
+        "predicate": "使用",
+        "object": "AWEC相控阵雷达"
+      },
+      {
+        "subject": "IAI Phalcon 707",
+        "predicate": "使用",
+        "object": "IFF系统"
+      },
+      {
+        "subject": "IAI Phalcon 707",
+        "predicate": "使用",
+        "object": "ESMELINT系统"
+      },
+      {
+        "subject": "IAI Phalcon 707",
+        "predicate": "使用",
+        "object": "CSMCOMINT系统"
+      }
+    ]
+  }
+}

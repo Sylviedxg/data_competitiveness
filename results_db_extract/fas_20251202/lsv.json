@@ -1,0 +1,84 @@
+{
+  "dealStatus": 1,
+  "task_id": "9e1f8ec9-b3d9-4799-adb2-91c151eaa5b3",
+  "text_id": "lsv",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "轻型攻击车辆",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "18356634ca138bd64d29fce5f4f56156",
+            "Name": "轻型攻击车辆",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属部队": "美国特种作战司令部, 美国海军陆战队",
+              "测试完成时间": "1999财年之前",
+              "兼容运输机": "V22运输机",
+              "货舱开口尺寸": "宽度及高度均为68英寸",
+              "维护者": "Robert Sherman",
+              "最初创建者": "John Pike",
+              "更新时间": "1998年9月12日星期六,上午6:35:55",
+              "数据来源": "fas_20251202/lsv"
+            }
+          }
+        ]
+      },
+      {
+        "name": "V22运输机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "91e4a350551c42952eba6cfac4a1b28f",
+            "Name": "V22运输机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "非敌对",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属部队": "美国特种作战司令部, 美国海军陆战队",
+              "兼容装备": "轻型攻击车辆",
+              "数据来源": "fas_20251202/lsv"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "轻型攻击车辆",
+        "predicate": "兼容",
+        "object": "V22运输机"
+      },
+      {
+        "subject": "轻型攻击车辆",
+        "predicate": "使用",
+        "object": "V22运输机"
+      }
+    ]
+  },
+  "error_msg": ""
+}

@@ -1,0 +1,107 @@
+{
+  "dealStatus": 1,
+  "task_id": "80e7173d-e07a-41c2-850e-e925da4cba80",
+  "text_id": "Niess_1-80_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Niess 180",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "ce093ce63c836d082656b123a3787489",
+            "Name": "Niess 180",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "教练机",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Fbrica do Galeo",
+              "生产数量": "70架",
+              "首飞时间": "1950年",
+              "投入服役时间": "1952年",
+              "长度": "6.45米",
+              "翼展": "9.60米",
+              "高度": "2米",
+              "翼面积": "14.5平方米",
+              "空重": "358公斤",
+              "总重": "622公斤",
+              "燃油容量": "80升",
+              "发动机": "1台Continental O190(功率63千瓦/85马力)",
+              "最大速度": "180公里/小时",
+              "巡航速度": "150公里/小时",
+              "航程": "500公里",
+              "用途": "主要用于军事和民用训练",
+              "设计背景": "由Marc Niess基于CAP4 Paulistinha原型机改进而成",
+              "性能": "虽然航程较长,但机动性较差,难以控制,因此不适用于基础飞行训练",
+              "后续发展": "该机型后来被命名为Galeo 5 FG,并继续在巴西及其他国家使用",
+              "数据来源": "aircraft_weapon_wiki_20251212/Niess_1-80_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Fbrica do Galeo",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "ae1f516dfadf480908b3d77ee45bb67c",
+            "Name": "Fbrica do Galeo",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "航空制造",
+            "KeyProducts": "Niess 180",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Niess_1-80_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "巴西海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "8092be076f05d8c73e66f8b278c96c8d",
+            "Name": "巴西海军",
+            "ServiceBranch": "海军",
+            "Country": "巴西",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Niess_1-80_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Niess 180",
+        "predicate": "制造",
+        "object": "Fbrica do Galeo"
+      },
+      {
+        "subject": "巴西海军",
+        "predicate": "使用",
+        "object": "Niess 180"
+      }
+    ]
+  }
+}

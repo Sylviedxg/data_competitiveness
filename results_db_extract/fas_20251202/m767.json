@@ -1,0 +1,76 @@
+{
+  "dealStatus": 1,
+  "task_id": "7ba38048-572e-4f2f-b2ba-9e094068387c",
+  "text_id": "m767",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "XM767型60毫米红外照明弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "802b0c5d7cec7490e943e03621dd18e2",
+            "Name": "XM767型60毫米红外照明弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "Pine Bluff Arsenal",
+            "length": "",
+            "weight": "1.7千克",
+            "image_url": "",
+            "ExtendInfo": {
+              "射程": "200米至3200米",
+              "爆炸高度": "约425米",
+              "燃烧时间": "约55秒",
+              "最大射速": "每分钟30发",
+              "持续射速": "每分钟15发",
+              "采购类型": "量产型",
+              "合同类型": "成本加成合同(Cost-Plus contract)",
+              "生产数量": "800枚",
+              "特殊要求": "该弹药由政府拥有并负责运营",
+              "数据来源": "fas_20251202/m767"
+            }
+          }
+        ]
+      },
+      {
+        "name": "M721照明弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "0cf52047fd77f4d2cf1153816cb650e0",
+            "Name": "M721照明弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "发光强度": "约30万烛光",
+              "数据来源": "fas_20251202/m767"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "XM767型60毫米红外照明弹",
+        "predicate": "升级",
+        "object": "M721照明弹"
+      },
+      {
+        "subject": "XM767型60毫米红外照明弹",
+        "predicate": "使用",
+        "object": "M776型机械定时引信"
+      }
+    ]
+  }
+}

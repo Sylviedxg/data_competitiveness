@@ -1,0 +1,153 @@
+{
+  "dealStatus": 1,
+  "task_id": "bea65ddd-a644-4ea7-931c-148392e28066",
+  "text_id": "BNT_Shibsha_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Shibsha",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "cfbd5bd6d712201d3c0333c1ddbc5543",
+            "Name": "Shibsha",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "30米(98英尺)",
+            "width": "8.4米(28英尺)",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "建造时间": "1999年",
+              "服役日期": "2004年10月3日",
+              "现状": "仍在现役中",
+              "排水量": "330吨(满载)",
+              "吃水深度": "3.5米(11英尺)",
+              "动力系统": "配备2台卡特彼勒12V 3512B型柴油发动机,总功率为2700马力;采用双轴推进系统",
+              "航速": "12节(22公里/小时;14英里/小时)",
+              "续航里程": "在满载状态下,以12节的速度航行时,续航里程为1,800海里(3,300公里;2,100英里)",
+              "船员编制": "23人",
+              "备注": "Shibsha属于丹曼斯坦(Damen Stan)Tug 3008系列沿海拖船,隶属于孟加拉国海军。该船于2004年10月3日正式投入孟加拉国海军服役。其设计属于中型港口拖船类型,由库尔纳造船厂在荷兰的技术支持下建造,部分设备和材料来自韩国",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/BNT_Shibsha_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "孟加拉国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "fd8ab5872c65e500f921319bce28aa91",
+            "Name": "孟加拉国海军",
+            "ServiceBranch": "海军",
+            "Country": "孟加拉国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/BNT_Shibsha_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "库尔纳造船厂",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "be4665fbce408f58c8c323842a159501",
+            "Name": "库尔纳造船厂",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "在荷兰的技术支持下建造Shibsha",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/BNT_Shibsha_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "荷兰",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "4ac2abc34d301ad9a52c06d178c05435",
+            "Name": "荷兰",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/BNT_Shibsha_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "韩国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "5d3afd597ff29d0a563209c3cb30ac9c",
+            "Name": "韩国",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/BNT_Shibsha_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Shibsha",
+        "predicate": "隶属",
+        "object": "孟加拉国海军"
+      },
+      {
+        "subject": "Shibsha",
+        "predicate": "制造",
+        "object": "库尔纳造船厂"
+      },
+      {
+        "subject": "库尔纳造船厂",
+        "predicate": "支援",
+        "object": "荷兰"
+      },
+      {
+        "subject": "Shibsha",
+        "predicate": "部分设备和材料来自",
+        "object": "韩国"
+      }
+    ]
+  }
+}

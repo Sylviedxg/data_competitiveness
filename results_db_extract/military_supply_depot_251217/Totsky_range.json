@@ -1,0 +1,53 @@
+{
+  "dealStatus": 1,
+  "task_id": "a2d05546-3127-4d3a-800d-99723b36ef46",
+  "text_id": "Totsky_range",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "托茨基射击场",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "23a2362d7e4bb2d5431c5357478ccb0e",
+            "Name": "托茨基射击场",
+            "Location": "俄罗斯奥伦堡州",
+            "Description": "属于俄罗斯中央军区的军事训练设施，主要用于各类军事训练和射击活动",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "占地面积": "45,700公顷",
+              "数据来源": "military_supply_depot_251217/Totsky_range"
+            }
+          }
+        ]
+      },
+      {
+        "name": "俄罗斯中央军区",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "c805e0ab9df129edf938a95d2c84e18f",
+            "Name": "俄罗斯中央军区",
+            "ServiceBranch": "中央军区",
+            "Country": "俄罗斯",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Totsky_range"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "托茨基射击场",
+        "predicate": "隶属",
+        "object": "俄罗斯中央军区"
+      }
+    ]
+  }
+}

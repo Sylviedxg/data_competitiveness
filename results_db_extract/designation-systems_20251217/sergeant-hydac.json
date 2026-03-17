@@ -1,0 +1,118 @@
+{
+  "dealStatus": 1,
+  "task_id": "727c2c8d-69f5-418d-a40d-242b37a1da2f",
+  "text_id": "sergeant-hydac",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Hydac系列火箭",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "7643e625ce0fb84ca9544da7b09f920e",
+            "Name": "Hydac系列火箭",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "第一级:13.8米(45英尺3英寸), 第二级:17.3米(56英尺9英寸)",
+            "weight": "4800公斤(10,600磅), 6100公斤(13,400磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "直径": "第一级:79厘米(31英寸), 第二级:23厘米(9英寸), 第三级:23厘米(9英寸)",
+              "最大飞行高度": "400公里(250英里), 500公里(310英里)",
+              "推进系统": "第一级:Thiokol SR-75发动机,推力220千牛顿(49,400磅力),燃烧时间23.8秒; 第二级:Space Data Hydac发动机,推力58.7千牛顿(13,200磅力); 第三级:Thiokol SR-75发动机,推力58.7千牛顿(13,200磅力)",
+              "燃料类型": "固体燃料",
+              "数据来源": "designation-systems_20251217/sergeant-hydac"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Talos系列火箭",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "540c20b2279981be477e5bb411c9ea5d",
+            "Name": "Talos系列火箭",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/sergeant-hydac"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Jonathan McDowell的发射载具数据库",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "7c63474c1203e2c9cad0685364a2fcd3",
+            "Name": "Jonathan McDowell的发射载具数据库",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "发射载具数据库",
+            "KeyProducts": "发射载具数据库",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/sergeant-hydac"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国军用火箭与导弹目录",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "f50063c89fe65b70ad1c35442442246b",
+            "Name": "美国军用火箭与导弹目录",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "军用火箭与导弹目录",
+            "KeyProducts": "军用火箭与导弹目录",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/sergeant-hydac"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Hydac系列火箭",
+        "predicate": "使用",
+        "object": "HAVE SLED项目"
+      },
+      {
+        "subject": "Talos系列火箭",
+        "predicate": "使用",
+        "object": "HAVE JEEP VII测试系列"
+      },
+      {
+        "subject": "Jonathan McDowell的发射载具数据库",
+        "predicate": "提供数据",
+        "object": "Hydac系列火箭"
+      },
+      {
+        "subject": "美国军用火箭与导弹目录",
+        "predicate": "提供数据",
+        "object": "Hydac系列火箭"
+      }
+    ]
+  }
+}

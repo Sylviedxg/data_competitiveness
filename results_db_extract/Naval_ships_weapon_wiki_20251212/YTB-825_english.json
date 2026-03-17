@@ -1,0 +1,121 @@
+{
+  "dealStatus": 1,
+  "task_id": "b3495746-1519-435a-b025-0f5cbd651d9f",
+  "text_id": "YTB-825_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Wathena",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "37b1956b0add72b8b45a27a5a830ddf6",
+            "Name": "Wathena",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "108英尺(33米)",
+            "width": "31英尺(9.4米)",
+            "height": "",
+            "gross_tonnage": "286长吨(轻载状态)/ 346长吨(满载状态)",
+            "deadweight": "",
+            "build_year": "1973年",
+            "service_status_code": "已除名",
+            "service_status_name": "已从美国海军编制中除名",
+            "registry_port": "诺福克市(Norfolk, Virginia)",
+            "country_code": "美国",
+            "country_name": "美国",
+            "ais_type_code": "大型港湾拖船",
+            "ais_type_name": "Natick级大型港湾拖船",
+            "vessel_class_code": "Natick-class large harbor tug",
+            "vessel_class_name": "Natick级大型港湾拖船",
+            "vessel_type_code": "港湾拖船",
+            "vessel_type_name": "大型港湾拖船",
+            "owner": "美国海军",
+            "friend_foe": "非战斗舰船",
+            "update_time": "1997年10月28日",
+            "image_url": "",
+            "ExtendInfo": {
+              "建造商": "Marinette Marine Corporation",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/YTB-825_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "诺福克海军基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "d2243a8693e5df46b34825b642f97809",
+            "Name": "诺福克海军基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "US",
+            "country_name": "美国",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "提供拖航与支援服务",
+            "army_type": "",
+            "position_country_code2": "美国",
+            "position_country_name": "美国",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/YTB-825_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Marinette Marine Corporation",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "71dda28ea3ddc6430780ecc9343b9f88",
+            "Name": "Marinette Marine Corporation",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "舰船建造",
+            "KeyProducts": "Natick级大型港湾拖船",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/YTB-825_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Wathena",
+        "predicate": "位于",
+        "object": "诺福克海军基地"
+      },
+      {
+        "subject": "Wathena",
+        "predicate": "制造",
+        "object": "Marinette Marine Corporation"
+      },
+      {
+        "subject": "Wathena",
+        "predicate": "驻扎",
+        "object": "诺福克海军基地"
+      }
+    ]
+  }
+}

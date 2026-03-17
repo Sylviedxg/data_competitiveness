@@ -1,0 +1,99 @@
+{
+  "dealStatus": 1,
+  "task_id": "aeea2b58-2f7d-4fe0-9be1-e19017ff79cb",
+  "text_id": "Octatron_SkySeer_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Octatron SkySeer",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "6be8c0e80338ac501bc620c1b4b3c553",
+            "Name": "Octatron SkySeer",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "美国",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "别名": "Octatron",
+              "制造商": "Octatron公司",
+              "最大飞行距离": "3.2公里(2英里)",
+              "翼展": "6.5英尺(1.98米)",
+              "重量": "3.125磅(1.42千克)",
+              "续航时间": "在23英里/小时(37公里/小时)的巡航速度下可持续飞行45至60分钟",
+              "数据来源": "aircraft_weapon_wiki_20251212/Octatron_SkySeer_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Octatron公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "94a6a709738d805519c603b69526c585",
+            "Name": "Octatron公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "研发制造无人驾驶飞行器",
+            "KeyProducts": "Octatron SkySeer",
+            "MajorCustomers": "洛杉矶县治安局",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Octatron_SkySeer_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "洛杉矶县治安局",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "719f59fd69471a542aaef650077c8e98",
+            "Name": "洛杉矶县治安局",
+            "ServiceBranch": "治安",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Octatron_SkySeer_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Octatron SkySeer",
+        "predicate": "制造",
+        "object": "Octatron公司"
+      },
+      {
+        "subject": "洛杉矶县治安局",
+        "predicate": "使用",
+        "object": "Octatron SkySeer"
+      },
+      {
+        "subject": "Octatron SkySeer",
+        "predicate": "使用",
+        "object": "GPS系统"
+      }
+    ]
+  }
+}

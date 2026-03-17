@@ -1,0 +1,175 @@
+{
+  "dealStatus": 1,
+  "task_id": "5f79e6c0-af41-4ff8-a9e9-496f2ff5fe68",
+  "text_id": "karte018_Eagle_Ericsson",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Eagle雷达系统",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "2e9f59c5edb6d8b14e4ba65e1d3c098f",
+            "Name": "Eagle雷达系统",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "Ka波段",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "20瓦",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "picimg0601801s.jpg",
+            "ExtendInfo": {
+              "探测距离": "20公里",
+              "精度": "0.01米",
+              "功能": "属于瑞典RBS23 BAMSE防空系统中的火控雷达，工作在Ka波段，采用LPI(Low-Pulse Intensity)技术，能够同时跟踪两个目标",
+              "数据来源": "radartutorial/karte018_Eagle_Ericsson"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Giraffe AMD监视雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "4f2bd8de51655ebcf49918e4a90c2a98",
+            "Name": "Giraffe AMD监视雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "与Eagle雷达协同工作",
+              "数据来源": "radartutorial/karte018_Eagle_Ericsson"
+            }
+          }
+        ]
+      },
+      {
+        "name": "RBS23 BAMSE防空系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "03e4b369ce2716894e436a6e125de1a5",
+            "Name": "RBS23 BAMSE防空系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "包含Eagle雷达系统作为火控雷达",
+              "数据来源": "radartutorial/karte018_Eagle_Ericsson"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "e3fba42751ae4c0d5d2efb7518ef64a1",
+            "Name": "Christian Wolff",
+            "FullName": "",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "作者": "Christian Wolff",
+              "数据来源": "radartutorial/karte018_Eagle_Ericsson"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Sericsson公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "ddee91c2a0412264dc100daabde48594",
+            "Name": "Sericsson公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "l.print.png",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte018_Eagle_Ericsson"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Eagle雷达系统",
+        "predicate": "隶属",
+        "object": "RBS23 BAMSE防空系统"
+      },
+      {
+        "subject": "Eagle雷达系统",
+        "predicate": "协同",
+        "object": "Giraffe AMD监视雷达"
+      },
+      {
+        "subject": "Eagle雷达系统",
+        "predicate": "使用",
+        "object": "LPI(Low-Pulse Intensity)技术"
+      },
+      {
+        "subject": "Sericsson公司",
+        "predicate": "提供",
+        "object": "Eagle雷达系统"
+      }
+    ]
+  }
+}

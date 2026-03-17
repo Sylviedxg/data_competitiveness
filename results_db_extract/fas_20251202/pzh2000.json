@@ -1,0 +1,77 @@
+{
+  "dealStatus": 1,
+  "task_id": "4fc5dd5e-6dc8-4b7f-a9b6-54f496465ea7",
+  "text_id": "pzh2000",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "PzH 2000",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "b7bca3b957a1be499d6859f830a09e2c",
+            "Name": "PzH 2000",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "德国",
+            "manufacturer": "Krauss-Maffei Wegmann公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "射程": "使用标准北约弹药时:30公里;使用辅助弹药时:近40公里",
+              "弹药容量": "60发炮弹,288个装药模块或等效的传统装药",
+              "补给能力": "两名操作员可在10分50秒内完成60发炮弹的补充",
+              "武器系统": "1门155毫米52倍径火炮,1门7.62毫米机枪",
+              "自动瞄准与射击功能": "具备自动瞄准与射击功能,每次发射后系统会自动校准火炮的瞄准位置,并在需要时进行修正",
+              "自动装弹系统": "支持半自动及手动操作模式,配备自动引信装配装置",
+              "导航系统": "采用混合式全球定位系统(GPS)进行导航与定位",
+              "车载弹道计算机": "通过无线电数据链路与外部火控中心相连",
+              "数据来源": "fas_20251202/pzh2000"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Krauss-Maffei Wegmann公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "42d3e304ce9c99205593d2b34c309e4d",
+            "Name": "Krauss-Maffei Wegmann公司",
+            "Country": "德国",
+            "FoundedYear": "",
+            "BusinessScope": "研制自行榴弹炮等军事装备",
+            "KeyProducts": "PzH 2000自行榴弹炮",
+            "MajorCustomers": "德国军队",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/pzh2000"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "PzH 2000",
+        "predicate": "制造",
+        "object": "Krauss-Maffei Wegmann公司"
+      },
+      {
+        "subject": "PzH 2000",
+        "predicate": "使用",
+        "object": "混合式全球定位系统(GPS)"
+      },
+      {
+        "subject": "PzH 2000",
+        "predicate": "使用",
+        "object": "车载弹道计算机"
+      }
+    ]
+  }
+}

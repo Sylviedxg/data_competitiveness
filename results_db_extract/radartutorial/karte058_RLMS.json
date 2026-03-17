@@ -1,0 +1,136 @@
+{
+  "dealStatus": 1,
+  "task_id": "23338290-1ccc-458c-8892-2c07d9e39486",
+  "text_id": "karte058_RLMS",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "RLMS雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "cd5248cee54a4d75b08296f9e9cc1665",
+            "Name": "RLMS雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "Thomson CSF公司",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "8 kW",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "l.png",
+            "ExtendInfo": {
+              "频率": "31003300 MHz(S波段)",
+              "脉冲重复频率(PRF)": "525 Hz 或 2600 Hz",
+              "脉冲宽度(PW)": "0.25 s 或 72 s",
+              "探测距离": "100海里(约185公里)",
+              "天线旋转速度": "12转/分钟或24转/分钟",
+              "用途": "属于智利海军使用的战术性海军雷达,工作在S波段(IEEE命名方式)或F波段(NATO命名方式)",
+              "天线结构": "抛物面反射器",
+              "波束分布特性": "余割平方型波束图案",
+              "发射机类型": "风冷式固态发射机",
+              "替代雷达": "TritonG雷达",
+              "替代时间": "自2005年起",
+              "数据来源": "radartutorial/karte058_RLMS"
+            }
+          }
+        ]
+      },
+      {
+        "name": "TritonG雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "399f7146eaacc935c9d755b6a673c70e",
+            "Name": "TritonG雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "Thomson CSF公司",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte058_RLMS"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "1ad27fc033a3e204df593605a01516fa",
+            "Name": "Christian Wolff",
+            "FullName": "",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "信息来源": "视频平台: YouTube",
+              "数据来源": "radartutorial/karte058_RLMS"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "RLMS雷达",
+        "predicate": "替代",
+        "object": "TritonG雷达"
+      },
+      {
+        "subject": "RLMS雷达",
+        "predicate": "使用",
+        "object": "智利海军"
+      },
+      {
+        "subject": "Christian Wolff",
+        "predicate": "提供信息",
+        "object": "RLMS雷达"
+      }
+    ]
+  }
+}

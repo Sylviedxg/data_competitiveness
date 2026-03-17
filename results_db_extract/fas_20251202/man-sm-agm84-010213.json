@@ -1,0 +1,96 @@
+{
+  "dealStatus": 1,
+  "task_id": "ac0421f7-ec51-4b7e-93e9-67e2810be88b",
+  "text_id": "man-sm-agm84-010213",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "波音公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "9fddadf0be5c7370f831c2b3e921aeb3",
+            "Name": "波音公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "导弹生产",
+            "KeyProducts": "SLAMER导弹",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "波音公司",
+              "数据来源": "fas_20251202/man-sm-agm84-010213"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SLAMER导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "d986b6dcb04a987d67420855210e6b3c",
+            "Name": "SLAMER导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "波音公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "最大发射距离": "超过150海里",
+              "升级版本": "SLAMER",
+              "基础型号": "SLAM",
+              "弹头升级": "增强弹头的穿透力及对硬目标的有效杀伤能力",
+              "机翼设计": "采用平面翼型以提升射程和空气动力性能",
+              "软件优化": "使控制飞机能够更精确地锁定目标位置",
+              "生产数量": "346枚",
+              "生产时间": "2001财年至2004年之后",
+              "升级改造数量": "约700枚",
+              "适用平台": "航母、陆基飞机、舰载发射系统",
+              "数据来源": "fas_20251202/man-sm-agm84-010213"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "2be37b1cbd4d31e32b96025d4eb73272",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/man-sm-agm84-010213"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "波音公司",
+        "predicate": "制造",
+        "object": "SLAMER导弹"
+      },
+      {
+        "subject": "美国海军",
+        "predicate": "采购",
+        "object": "SLAMER导弹"
+      },
+      {
+        "subject": "美国海军航空系统司令部(NAVAIR)",
+        "predicate": "提交",
+        "object": "合同"
+      }
+    ]
+  }
+}

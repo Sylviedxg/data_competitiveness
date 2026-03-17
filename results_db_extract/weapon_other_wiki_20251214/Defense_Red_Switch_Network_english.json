@@ -1,0 +1,133 @@
+{
+  "dealStatus": 1,
+  "task_id": "b3f2c1cf-a53d-456c-adf4-516f35b1b931",
+  "text_id": "Defense_Red_Switch_Network_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "MLP-1A多线路电话",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "7302160073b800aeba62e01fd0f6bfe3",
+            "Name": "MLP-1A多线路电话",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "Electrospace Se Systems公司",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属机构": "美国国防部",
+              "所属网络": "Defense Red Switch Network",
+              "功能": "连接安全与非安全的通信线路",
+              "按钮配置": "额外的4个MLPP按钮以及48个可编程按钮",
+              "数据来源": "weapon_other_wiki_20251214/Defense_Red_Switch_Network_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Defense Red Switch Network",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "194c51f144c2a863a019fc7321dce7aa",
+            "Name": "Defense Red Switch Network",
+            "Model": "",
+            "Alias": "多层安全语音服务(Multilevel Secure Voice Service)",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "国防红色交换网络",
+              "简称": "DRSN",
+              "维护机构": "美国国防信息系统局(DISA)",
+              "通信安全级别": "Top Secret(绝密)",
+              "功能": "为美国武装部队的指挥与控制系统提供全球范围内的安全通信服务",
+              "支持功能": "多层次的安全语音通话及语音会议",
+              "服务对象": "美国最高指挥机构、国防部下属机构、政府部门、北约盟国",
+              "接入条件": "需经联合参谋长联席会议批准",
+              "子系统": "交换子系统、传输子系统、定时与同步子系统、网络管理系统",
+              "设备类型": "RED和BLACK交换设备",
+              "通话量": "2001年9月11日前约15,000个/天，此后峰值达45,000个/天，2003年中旬降至约25,000个/天",
+              "扩展功能": "支持美国政府18项国土防御计划",
+              "所属系统": "全球安全语音系统(Global Secure Voice System, GSVS)",
+              "使用场景": "和平时期、危机时刻、常规战争期间",
+              "作用": "承载国家级别会议需求，确保与战术及战略通信网络的互联互通",
+              "数据来源": "weapon_other_wiki_20251214/Defense_Red_Switch_Network_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国国防信息系统局",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "3a4f761fe23de20a9d82cef05b009797",
+            "Name": "美国国防信息系统局",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "美国国防信息系统局",
+              "英文名称": "Defense Information Systems Agency (DISA)",
+              "所属国家": "美国",
+              "职责": "维护Defense Red Switch Network",
+              "数据来源": "weapon_other_wiki_20251214/Defense_Red_Switch_Network_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "MLP-1A多线路电话",
+        "predicate": "隶属",
+        "object": "Defense Red Switch Network"
+      },
+      {
+        "subject": "Defense Red Switch Network",
+        "predicate": "保障",
+        "object": "美国国防信息系统局"
+      },
+      {
+        "subject": "Defense Red Switch Network",
+        "predicate": "隶属",
+        "object": "美国国防部"
+      },
+      {
+        "subject": "联合参谋长联席会议",
+        "predicate": "批准",
+        "object": "国防部及联邦政府机构"
+      }
+    ]
+  },
+  "error_msg": ""
+}

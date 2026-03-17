@@ -1,0 +1,84 @@
+{
+  "dealStatus": 1,
+  "task_id": "2a477984-ceae-41eb-b594-70571baf0d14",
+  "text_id": "Defense_Supply_Center_Columbus",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "国防电子供应中心",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "ca50262b75462ef2bfc15a662da6ef8e",
+            "Name": "国防电子供应中心",
+            "Location": "俄亥俄州哥伦布市的怀特霍尔郊区",
+            "Description": "隶属于美国国防后勤局的三大库存控制点之一，主要运营单位为DLA陆战与海事部门，国防财务与会计服务局也是该基地的重要使用者",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "隶属": "美国国防后勤局",
+              "数据来源": "military_supply_depot_251217/Defense_Supply_Center_Columbus"
+            }
+          }
+        ]
+      },
+      {
+        "name": "国防建设供应中心",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "bb118c73941b0bfd43a756426f18ff62",
+            "Name": "国防建设供应中心",
+            "Location": "俄亥俄州哥伦布市",
+            "Description": "",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Defense_Supply_Center_Columbus"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "国防电子供应中心",
+        "predicate": "隶属",
+        "object": "美国国防后勤局"
+      },
+      {
+        "subject": "国防电子供应中心",
+        "predicate": "运营单位",
+        "object": "DLA陆战与海事部门"
+      },
+      {
+        "subject": "国防电子供应中心",
+        "predicate": "使用",
+        "object": "国防财务与会计服务局"
+      },
+      {
+        "subject": "国防电子供应中心",
+        "predicate": "由…合并而成",
+        "object": "国防建设供应中心"
+      },
+      {
+        "subject": "国防电子供应中心",
+        "predicate": "由…合并而成",
+        "object": "国防电子供应中心"
+      },
+      {
+        "subject": "国防建设供应中心",
+        "predicate": "位于",
+        "object": "俄亥俄州哥伦布市"
+      },
+      {
+        "subject": "国防电子供应中心",
+        "predicate": "位于",
+        "object": "俄亥俄州代顿市"
+      }
+    ]
+  }
+}

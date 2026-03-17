@@ -1,0 +1,130 @@
+{
+  "dealStatus": 1,
+  "task_id": "6608e85b-1cbe-4942-94a8-ebeeb9f6afca",
+  "text_id": "m-70",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "LEM70 Minuteman ERCS导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "fde590a6862be242dcabc2b9002082ac",
+            "Name": "LEM70 Minuteman ERCS导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "17.6米(57英尺7英寸)",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "直径": "第一级:1.7米(5英尺6英寸)",
+              "速度": "24,100公里/小时(15,000英里/小时)",
+              "推进系统": "第一级:Thiokol M55固体燃料火箭(推力:933千牛顿); 第二级:Aerojet General SR19AJ1固体燃料火箭(推力:268千牛顿); 第三级:Hercules M57固体燃料火箭(推力:156千牛顿)",
+              "服役时间": "1967年10月至1991年",
+              "备注": "我尚未获得确凿证据,证明LEM70这一编号确实指的是Minuteman ERCS导弹。该导弹的类型名称(LEM表示从地下发射的特殊电子设备导弹)其服役时间(1965年末至1966年初),以及编号中缺乏X或Z前缀(这些前缀通常用于标识试验性或非实战型号)都暗示了这种可能性。",
+              "数据来源": "designation-systems_20251217/m-70"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ERCS(Emergency Rocket Communications System)",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "69a9496b563af29a77a68dfa388ab1ab",
+            "Name": "ERCS(Emergency Rocket Communications System)",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "ERCS导弹配备了预先录制的指令信息,这些信息会在火箭到达轨道远地点时被发送给所有处于其视线范围内的部队。",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "作用": "确保指挥所与发射控制中心之间的可靠通信",
+              "部署时间": "1963年部署MER6A Blue Scout火箭作为替代方案; 1967年10月正式投入使用",
+              "数据来源": "designation-systems_20251217/m-70"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MER6A Blue Scout火箭",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "c2ec7141381e22089f4f4a0faed99c7b",
+            "Name": "MER6A Blue Scout火箭",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "部署时间": "1963年",
+              "备注": "作为临时解决方案,美国空军于1963年部署了MER6A Blue Scout火箭作为替代方案。",
+              "数据来源": "designation-systems_20251217/m-70"
+            }
+          }
+        ]
+      },
+      {
+        "name": "LGM30F Minuteman II洲际弹道导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "9fd1a480347501da10b241e904090d3f",
+            "Name": "LGM30F Minuteman II洲际弹道导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "最终采用的ERCS导弹实际上是经过改装的LGM30F Minuteman II洲际弹道导弹。",
+              "数据来源": "designation-systems_20251217/m-70"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "LEM70 Minuteman ERCS导弹",
+        "predicate": "使用",
+        "object": "ERCS(Emergency Rocket Communications System)"
+      },
+      {
+        "subject": "LEM70 Minuteman ERCS导弹",
+        "predicate": "基于",
+        "object": "LGM30F Minuteman II洲际弹道导弹"
+      },
+      {
+        "subject": "美国空军",
+        "predicate": "驻扎",
+        "object": "MER6A Blue Scout火箭"
+      }
+    ]
+  }
+}

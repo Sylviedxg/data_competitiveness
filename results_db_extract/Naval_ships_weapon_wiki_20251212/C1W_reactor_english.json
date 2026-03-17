@@ -1,0 +1,111 @@
+{
+  "dealStatus": 1,
+  "task_id": "be2e37b5-ab9a-4192-9182-df42d7444a59",
+  "text_id": "C1W_reactor_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "长滩号巡洋舰",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "c1d25553653c10368bfd142149ba13be",
+            "Name": "长滩号巡洋舰",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "长滩号巡洋舰",
+              "型号": "CGN9",
+              "服役时间": "1961年9月",
+              "退役时间": "1995年5月",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/C1W_reactor_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "C1W反应堆",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "841a77fd5fdb9569a6da00d8de126290",
+            "Name": "C1W反应堆",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "西屋电气公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "C1W反应堆",
+              "应用平台": "长滩级导弹巡洋舰",
+              "类型": "压水反应堆",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/C1W_reactor_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "西屋电气公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "072c1c352cc3c13a768b12b53dd60da7",
+            "Name": "西屋电气公司",
+            "Country": "美国",
+            "FoundedYear": "1886",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "西屋电气公司",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/C1W_reactor_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "长滩号巡洋舰",
+        "predicate": "使用",
+        "object": "C1W反应堆"
+      },
+      {
+        "subject": "C1W反应堆",
+        "predicate": "制造",
+        "object": "西屋电气公司"
+      }
+    ]
+  }
+}

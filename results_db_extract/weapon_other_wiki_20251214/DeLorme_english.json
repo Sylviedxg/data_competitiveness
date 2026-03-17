@@ -1,0 +1,63 @@
+{
+  "dealStatus": 1,
+  "task_id": "eec532ee-778b-4988-bfca-cade53d7583c",
+  "text_id": "DeLorme_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "DeLorme出版公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "63d52df3681e08a1cd170c75cb95649a",
+            "Name": "DeLorme出版公司",
+            "Country": "美国",
+            "FoundedYear": "1976年",
+            "BusinessScope": "个人卫星追踪信息传输及导航技术",
+            "KeyProducts": "inReach, 印刷地图及导航软件(DeLorme Atlas, Topo系列)",
+            "MajorCustomers": "户外爱好者",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/DeLorme_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Garmin",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "2341ede3c5bb26b7ceeca8a894691bb6",
+            "Name": "Garmin",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "GPS产品与服务",
+            "KeyProducts": "InReach",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/DeLorme_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "DeLorme出版公司",
+        "predicate": "被收购",
+        "object": "Garmin"
+      },
+      {
+        "subject": "Garmin",
+        "predicate": "收购",
+        "object": "DeLorme出版公司"
+      }
+    ]
+  },
+  "error_msg": ""
+}

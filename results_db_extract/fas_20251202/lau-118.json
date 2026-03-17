@@ -1,0 +1,129 @@
+{
+  "dealStatus": 1,
+  "task_id": "33d9bad1-8018-4950-a878-e473e6475830",
+  "text_id": "lau-118",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "LAU118A导弹发射器",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "76a8602127cb7558c2eb6e5b48b4db6b",
+            "Name": "LAU118A导弹发射器",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "AERO5",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载平台": "F16FA18等战机",
+              "支持悬挂方式": "14英寸或30英寸",
+              "配合使用设备": "BRU32A炸弹挂架",
+              "数据传输接口": "MILSTD1553B数字数据总线",
+              "功能": "在战机与AGM88 HARM导弹之间建立机械与电气连接",
+              "数据来源": "fas_20251202/lau-118"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AGM88 HARM反辐射导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "90f5f0dcb7d88110abf21fbe328374a2",
+            "Name": "AGM88 HARM反辐射导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "发射器": "LAU118A导弹发射器",
+              "通信接口": "MILSTD1553B数字数据总线",
+              "使用系统": "战机的雷达预警系统及专用发射控制系统",
+              "数据来源": "fas_20251202/lau-118"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AERO5B1及LAU118系列导轨式发射器",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "7db5b04668c18af348a151b8820947b9",
+            "Name": "AERO5B1及LAU118系列导轨式发射器",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "发射导弹": "AGM45 SHRIKE反辐射导弹",
+              "功能": "在导弹与发射战机之间提供电气与机械连接",
+              "数据来源": "fas_20251202/lau-118"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AGM45 SHRIKE反辐射导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "5019fec969a5640acf6ba77b5cdd004d",
+            "Name": "AGM45 SHRIKE反辐射导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "发射器": "AERO5B1及LAU118系列导轨式发射器",
+              "数据来源": "fas_20251202/lau-118"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "LAU118A导弹发射器",
+        "predicate": "使用",
+        "object": "AGM88 HARM反辐射导弹"
+      },
+      {
+        "subject": "LAU118A导弹发射器",
+        "predicate": "协同",
+        "object": "BRU32A炸弹挂架"
+      },
+      {
+        "subject": "AGM88 HARM反辐射导弹",
+        "predicate": "使用",
+        "object": "MILSTD1553B数字数据总线"
+      },
+      {
+        "subject": "AERO5B1及LAU118系列导轨式发射器",
+        "predicate": "使用",
+        "object": "AGM45 SHRIKE反辐射导弹"
+      }
+    ]
+  }
+}

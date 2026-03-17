@@ -1,0 +1,111 @@
+{
+  "dealStatus": 1,
+  "task_id": "d7cd335e-4380-4305-90d4-08bdb3633fd5",
+  "text_id": "CANSA_FC.12_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "FC.12",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "1922fa8b055d88fa7b6fa04073ccdfc9",
+            "Name": "FC.12",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "是",
+            "friend_foe": "友方",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "地面攻击机",
+              "国籍": "意大利",
+              "制造商": "Construzioni Aeronautiche Novaresi S.A.(隶属于菲亚特集团)",
+              "主要使用者": "意大利皇家空军(Regia Aeronautica)",
+              "生产数量": "11架",
+              "生产数量(服役情况)": "10架",
+              "机组人员": "2人",
+              "长度": "7.52米",
+              "翼展": "10.00米",
+              "高度": "2.31米",
+              "翼面积": "19.8平方米",
+              "空重": "1,796千克",
+              "总重": "2,320千克",
+              "动力系统": "菲亚特A.30 R.A.型V12发动机(液冷,450千瓦)",
+              "最大速度": "452公里/小时",
+              "航程": "1,339公里",
+              "升限": "7,120米",
+              "武器配置": "5挺12.7毫米机枪(机翼2挺机身2挺后座1挺)",
+              "数据来源": "aircraft_weapon_wiki_20251212/CANSA_FC.12_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "意大利皇家空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "b8529c9773d704513cbbfaa32be42fbf",
+            "Name": "意大利皇家空军",
+            "ServiceBranch": "空军",
+            "Country": "意大利",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/CANSA_FC.12_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "菲亚特集团",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "63a69788ea47a0ec0d165e581041594f",
+            "Name": "菲亚特集团",
+            "Country": "意大利",
+            "FoundedYear": "",
+            "BusinessScope": "航空制造",
+            "KeyProducts": "菲亚特A.30 R.A.型V12发动机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/CANSA_FC.12_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "FC.12",
+        "predicate": "制造",
+        "object": "Construzioni Aeronautiche Novaresi S.A."
+      },
+      {
+        "subject": "Construzioni Aeronautiche Novaresi S.A.",
+        "predicate": "隶属",
+        "object": "菲亚特集团"
+      },
+      {
+        "subject": "FC.12",
+        "predicate": "驻扎",
+        "object": "意大利皇家空军"
+      }
+    ]
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "dealStatus": 1,
+  "task_id": "85148805-cb13-49cc-a3c0-415691700467",
+  "text_id": "AV-8B Harrier",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AV8B鹞式攻击机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "634608c75a1ed31b66c69e853cecda0a",
+            "Name": "AV8B鹞式攻击机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "主要用途": "近距离空中支援中程拦截及攻击任务",
+              "制造商": "麦克唐纳道格拉斯公司(机体制造);罗尔斯罗伊斯公司(发动机制造)",
+              "首飞日期": "1968年5月25日",
+              "正式服役日期": "1971年7月",
+              "动力系统": "日间攻击型(AV8B DA):配备一台罗尔斯罗伊斯Pegasus F402RR406涡轮风扇发动机(推力约20,280磅);夜间攻击型(AV8B NA):配备一台罗尔斯罗伊斯Pegasus F402RR408A涡轮风扇发动机(推力约22,200磅)",
+              "尺寸": "长度:46英尺4英寸(14.12米);高度:11英尺8英寸(3.55米);翼展:30英尺4英寸(9.25米)",
+              "数据来源": "weapon_equipment_navair_20251210/AV-8B Harrier"
+            }
+          }
+        ]
+      },
+      {
+        "name": "VMA(海军陆战队航空兵)",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "f0f424623b37fef6d3fb7c70767b4ba0",
+            "Name": "VMA(海军陆战队航空兵)",
+            "ServiceBranch": "海军陆战队",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_equipment_navair_20251210/AV-8B Harrier"
+            }
+          }
+        ]
+      },
+      {
+        "name": "麦克唐纳道格拉斯公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "6dc997ed32a695acd7af160e39f0ae2c",
+            "Name": "麦克唐纳道格拉斯公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "机体制造",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_equipment_navair_20251210/AV-8B Harrier"
+            }
+          }
+        ]
+      },
+      {
+        "name": "罗尔斯罗伊斯公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "1d4a2d52306bb71da58f75d36bf6648f",
+            "Name": "罗尔斯罗伊斯公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "发动机制造",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_equipment_navair_20251210/AV-8B Harrier"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AV8B鹞式攻击机",
+        "predicate": "隶属",
+        "object": "VMA(海军陆战队航空兵)"
+      },
+      {
+        "subject": "AV8B鹞式攻击机",
+        "predicate": "制造",
+        "object": "麦克唐纳道格拉斯公司"
+      },
+      {
+        "subject": "AV8B鹞式攻击机",
+        "predicate": "制造",
+        "object": "罗尔斯罗伊斯公司"
+      }
+    ]
+  }
+}

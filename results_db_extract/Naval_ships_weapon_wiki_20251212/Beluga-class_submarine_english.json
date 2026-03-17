@@ -1,0 +1,152 @@
+{
+  "dealStatus": 1,
+  "task_id": "e0f92425-e11b-4712-b5ae-ec5ea9c214b0",
+  "text_id": "Beluga-class_submarine_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Admiralty Shipyard",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "3029b3357b97900b81174b07ad223886",
+            "Name": "Admiralty Shipyard",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "196",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "俄罗斯",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Beluga-class_submarine_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "S553号",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "caf0038701c1a2cb1ae8e716905bfc65",
+            "Name": "S553号",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "绰号": "Forel",
+              "下水时间": "1986年",
+              "停止使用时间": "1998年",
+              "最后一次航行时间": "1997年",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Beluga-class_submarine_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Malakhit Design Bureau",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "38a5851bc4f47a17e0596be94f3bcf30",
+            "Name": "Malakhit Design Bureau",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "研发潜艇",
+            "KeyProducts": "Project 1710潜艇",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Beluga-class_submarine_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Project 1710",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "4604a2d74197a2b487c618c11e71a2b9",
+            "Name": "Project 1710",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "俄罗斯",
+            "manufacturer": "Malakhit Design Bureau",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "研发终止时间": "2000年代中期",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Beluga-class_submarine_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "S553号",
+        "predicate": "制造",
+        "object": "Admiralty Shipyard"
+      },
+      {
+        "subject": "Project 1710",
+        "predicate": "制造",
+        "object": "Malakhit Design Bureau"
+      },
+      {
+        "subject": "Project 1710",
+        "predicate": "制造",
+        "object": "Admiralty Shipyard"
+      }
+    ]
+  }
+}

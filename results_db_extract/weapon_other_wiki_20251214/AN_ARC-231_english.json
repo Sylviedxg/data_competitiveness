@@ -1,0 +1,163 @@
+{
+  "dealStatus": 1,
+  "task_id": "0cfa04ef-fe33-4c1f-9682-df47aa47adc5",
+  "text_id": "AN_ARC-231_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AN/ARC-231 Skyfire",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "9610211555c9e91d218079406eb906e6",
+            "Name": "AN/ARC-231 Skyfire",
+            "Model": "AN/ARC-231 Skyfire",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "BAE Systems",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "30至512 MHz频段",
+            "Modulation": "AM/FM",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "支持双向多模式语音和数据传输，具备AM/FM以及卫星通信(SATCOM)功能",
+              "抗干扰技术": "HAVE QUICK, SINCGARS",
+              "数据总线标准": "MIL-STD-1553",
+              "应用对象": "美国各军种的直升机及部分固定翼飞机",
+              "部署数量": "截至2012年，全球已部署超过5000台",
+              "配套附件": "遥控器、发射功率放大器、卫星通信前置放大器、地面支持设备",
+              "数据来源": "weapon_other_wiki_20251214/AN_ARC-231_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AN/ARC-232",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "c92e16485c3cdd07d0b3f5c22638206c",
+            "Name": "AN/ARC-232",
+            "Model": "AN/ARC-232",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "具备类似的视距通信能力，作为AN/ARC-164的替代品",
+              "设计目的": "替代老旧的AN/ARC-164",
+              "数据来源": "weapon_other_wiki_20251214/AN_ARC-231_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "BAE Systems",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "8cf32317b5f175dbc1493f17960ce40f",
+            "Name": "BAE Systems",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "制造通信设备",
+            "KeyProducts": "AN/ARC-231 Skyfire",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "BAE Systems",
+              "数据来源": "weapon_other_wiki_20251214/AN_ARC-231_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "雷神公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "33627ed9345ee9bdcaeaf8fb3d6b84d9",
+            "Name": "雷神公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "AN/ARC-232",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "雷神公司",
+              "数据来源": "weapon_other_wiki_20251214/AN_ARC-231_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AN/ARC-164",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "c718970b4def307a015954eeccf63ab1",
+            "Name": "AN/ARC-164",
+            "Model": "AN/ARC-164",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "仅支持UHF频段的无线电设备",
+              "数据来源": "weapon_other_wiki_20251214/AN_ARC-231_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AN/ARC-231 Skyfire",
+        "predicate": "制造",
+        "object": "BAE Systems"
+      },
+      {
+        "subject": "AN/ARC-232",
+        "predicate": "制造",
+        "object": "雷神公司"
+      },
+      {
+        "subject": "AN/ARC-232",
+        "predicate": "替代",
+        "object": "AN/ARC-164"
+      }
+    ]
+  },
+  "error_msg": ""
+}

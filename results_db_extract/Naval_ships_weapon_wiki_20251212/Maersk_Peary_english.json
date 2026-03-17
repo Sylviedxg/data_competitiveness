@@ -1,0 +1,145 @@
+{
+  "dealStatus": 1,
+  "task_id": "9da449a4-3f8a-4bd2-bf63-2861c8c0ba65",
+  "text_id": "Maersk_Peary_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "马士基皮里号",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "3a326e16f923ae618de8c6e898df3b59",
+            "Name": "马士基皮里号",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "180米",
+            "width": "32米",
+            "height": "",
+            "gross_tonnage": "25,487吨",
+            "deadweight": "",
+            "build_year": "2004年",
+            "service_status_code": "已更名",
+            "service_status_name": "Acadia Trader",
+            "registry_port": "挪威",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "马士基集团",
+            "friend_foe": "民用",
+            "update_time": "2023年8月11日",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "油轮",
+              "载重吨位": "38,177吨",
+              "净吨位": "9,528吨",
+              "吃水深度": "10.275米",
+              "冰级": "1B级",
+              "动力系统": "配备7台MAN Diesel公司的7S50MCC柴油发动机,总功率为15,000马力",
+              "航速": "14.8节(27.4公里/小时)",
+              "载货能力": "45,186.7立方米",
+              "所属国家": "美国",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Maersk_Peary_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "图勒空军基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "350ded9ac0895be3c5a5ade411e154bc",
+            "Name": "图勒空军基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "格陵兰岛",
+              "描述": "美国空军基地",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Maersk_Peary_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "麦克默多站",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "ca0f87c9776c3acb5fe029d0a01efa00",
+            "Name": "麦克默多站",
+            "Location": "南极洲",
+            "Description": "美国科研基地",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Maersk_Peary_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国军事海运司令部",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "ec404121d958390af99fe6b40a82bc56",
+            "Name": "美国军事海运司令部",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Maersk_Peary_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "马士基皮里号",
+        "predicate": "驻扎",
+        "object": "图勒空军基地"
+      },
+      {
+        "subject": "马士基皮里号",
+        "predicate": "驻扎",
+        "object": "麦克默多站"
+      },
+      {
+        "subject": "马士基皮里号",
+        "predicate": "隶属",
+        "object": "美国军事海运司令部"
+      }
+    ]
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "dealStatus": 1,
+  "task_id": "1c29dfc8-4695-4043-a540-ad51eaca7293",
+  "text_id": "karte029_ANSPS64",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANSPS64",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "7ff79549ede74f5f1dda214b4ae1c785",
+            "Name": "ANSPS64",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "X波段:9,375 9,420 MHz; S波段:3,030 MHz",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "logosRaytheon.logo.png",
+            "ExtendInfo": {
+              "脉冲重复频率(PRF)": "900 Hz1,800 Hz3,600 Hz",
+              "数据来源": "radartutorial/karte029_ANSPS64"
+            }
+          }
+        ]
+      },
+      {
+        "name": "西奥多罗斯福号航空母舰",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "830cca2595308ea68d72a98f5c0fa6c0",
+            "Name": "西奥多罗斯福号航空母舰",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "picimg0702901s.jpg",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte029_ANSPS64"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Raytheon",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "012f1090637dc035790c8ba3aee50f62",
+            "Name": "Raytheon",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "logosRaytheon.logo.png",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte029_ANSPS64"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANSPS64",
+        "predicate": "使用",
+        "object": "西奥多罗斯福号航空母舰"
+      },
+      {
+        "subject": "ANSPS64",
+        "predicate": "制造",
+        "object": "Raytheon"
+      }
+    ]
+  }
+}

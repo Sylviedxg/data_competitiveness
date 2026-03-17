@@ -1,0 +1,115 @@
+{
+  "dealStatus": 1,
+  "task_id": "d8bc318d-bf65-4035-976b-1dadd371e8df",
+  "text_id": "Reid_and_Sigrist_R.S.3_Desford_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "R.S.3 Desford",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "dcf115a4ae279d1356c3e9f3dc1def1a",
+            "Name": "R.S.3 Desford",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "双引擎三座高级教练机",
+              "设计者": "查尔斯鲍威尔(Charles Bower)",
+              "开发背景": "为战后训练用途而设计,属于英国雷德与西格里斯特公司(Reid and Sigrist)在第二次世界大战期间开发的机型",
+              "动力系统": "配备两台德哈维兰吉普赛梅杰(De Havilland Gipsy Major)I型发动机(每台功率130马力)",
+              "首飞时间": "1945年7月9日",
+              "使用情况": "虽被评估为优秀的多引擎教练机,但由于当时军用训练机过剩,最终未投入批量生产",
+              "数据来源": "aircraft_weapon_wiki_20251212/Reid_and_Sigrist_R.S.3_Desford_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "R.S.4 Bobsleigh",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "8a2b2b4d5f782163093072bdf24384c9",
+            "Name": "R.S.4 Bobsleigh",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "设计目的": "为了研究低速飞行条件下的飞行员生理反应",
+              "改装内容": "将R.S.3的机身结构进行大幅改造,将驾驶舱移至机头前方,并配备透明材料以改善视野",
+              "飞行记录": "最后一次公开飞行是在1951年6月13日",
+              "数据来源": "aircraft_weapon_wiki_20251212/Reid_and_Sigrist_R.S.3_Desford_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "雷德与西格里斯特公司(Reid and Sigrist)",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "4f374250ca7fce6306a95a8e2c766527",
+            "Name": "雷德与西格里斯特公司(Reid and Sigrist)",
+            "Country": "英格兰",
+            "FoundedYear": "",
+            "BusinessScope": "航空设备研发",
+            "KeyProducts": "R.S.3 Desford, R.S.4 Bobsleigh",
+            "MajorCustomers": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Reid_and_Sigrist_R.S.3_Desford_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "R.S.3 Desford",
+        "predicate": "改装",
+        "object": "R.S.4 Bobsleigh"
+      },
+      {
+        "subject": "雷德与西格里斯特公司(Reid and Sigrist)",
+        "predicate": "制造",
+        "object": "R.S.3 Desford"
+      },
+      {
+        "subject": "雷德与西格里斯特公司(Reid and Sigrist)",
+        "predicate": "制造",
+        "object": "R.S.4 Bobsleigh"
+      }
+    ]
+  }
+}

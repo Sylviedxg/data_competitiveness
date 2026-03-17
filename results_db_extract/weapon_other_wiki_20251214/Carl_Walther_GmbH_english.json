@@ -1,0 +1,120 @@
+{
+  "dealStatus": 1,
+  "task_id": "01ca0685-692d-47d3-9e95-3bc4b80c99b1",
+  "text_id": "Carl_Walther_GmbH_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "卡尔瓦尔特有限公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "dfec9c9547d0eeebf14cf157400e80ef",
+            "Name": "卡尔瓦尔特有限公司",
+            "Country": "德国",
+            "FoundedYear": "1886年",
+            "BusinessScope": "枪械制造",
+            "KeyProducts": "手枪、气枪",
+            "MajorCustomers": "美国史密斯-韦森公司",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "卡尔瓦尔特有限公司",
+              "数据来源": "weapon_other_wiki_20251214/Carl_Walther_GmbH_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Walther Arms, Inc.",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "1cc4ba252898b346681591c0874f86a4",
+            "Name": "Walther Arms, Inc.",
+            "Country": "美国",
+            "FoundedYear": "1999年",
+            "BusinessScope": "枪械销售与分销",
+            "KeyProducts": "卡尔瓦尔特产品",
+            "MajorCustomers": "美国市场",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Walther Arms, Inc.",
+              "数据来源": "weapon_other_wiki_20251214/Carl_Walther_GmbH_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "史密斯-韦森公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "bb0fdf90cf109470b5bbeb6402a550fe",
+            "Name": "史密斯-韦森公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "枪械进口与销售",
+            "KeyProducts": "卡尔瓦尔特产品",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "史密斯-韦森公司",
+              "数据来源": "weapon_other_wiki_20251214/Carl_Walther_GmbH_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "PW集团",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e336b09c874cf399746eafb020184907",
+            "Name": "PW集团",
+            "Country": "德国",
+            "FoundedYear": "",
+            "BusinessScope": "国防企业集团",
+            "KeyProducts": "卡尔瓦尔特有限公司",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "PW集团",
+              "数据来源": "weapon_other_wiki_20251214/Carl_Walther_GmbH_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "卡尔瓦尔特有限公司",
+        "predicate": "隶属",
+        "object": "PW集团"
+      },
+      {
+        "subject": "卡尔瓦尔特有限公司",
+        "predicate": "制造",
+        "object": "手枪"
+      },
+      {
+        "subject": "卡尔瓦尔特有限公司",
+        "predicate": "制造",
+        "object": "气枪"
+      },
+      {
+        "subject": "史密斯-韦森公司",
+        "predicate": "进口",
+        "object": "卡尔瓦尔特产品"
+      },
+      {
+        "subject": "Walther Arms, Inc.",
+        "predicate": "隶属",
+        "object": "PW集团"
+      }
+    ]
+  },
+  "error_msg": ""
+}

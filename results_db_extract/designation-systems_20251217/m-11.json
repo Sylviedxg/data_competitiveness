@@ -1,0 +1,114 @@
+{
+  "dealStatus": 1,
+  "task_id": "82f92162-c2a9-43ac-952b-ad7719210376",
+  "text_id": "m-11",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "红石导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "a0ba7a13fcb18cefb869400623734a6e",
+            "Name": "红石导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "克莱斯勒公司",
+            "length": "21.1米(69英尺4英寸)",
+            "weight": "27,800公斤(61,300磅)",
+            "image_url": "美国陆军",
+            "ExtendInfo": {
+              "推进系统": "北美火箭发动机公司NAA75100液体燃料发动机(推力347千牛顿)",
+              "弹头": "W39热核弹头(当量4兆吨)",
+              "射程": "325公里(175英里)",
+              "最大飞行高度": "92公里(57英里)",
+              "数据来源": "designation-systems_20251217/m-11"
+            }
+          }
+        ]
+      },
+      {
+        "name": "克莱斯勒公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "5e8f25eddf41e9587fdb2a1242cb1dc5",
+            "Name": "克莱斯勒公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "导弹生产",
+            "KeyProducts": "红石导弹",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-11"
+            }
+          }
+        ]
+      },
+      {
+        "name": "北美火箭发动机公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "7b3ad9520b9dc19ae3492dab2b6c4826",
+            "Name": "北美火箭发动机公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "火箭发动机生产",
+            "KeyProducts": "NAA75110液体燃料火箭发动机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-11"
+            }
+          }
+        ]
+      },
+      {
+        "name": "W39热核弹头",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "49adfb9690390777fa4718f0f04af09b",
+            "Name": "W39热核弹头",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "当量": "4兆吨",
+              "数据来源": "designation-systems_20251217/m-11"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "红石导弹",
+        "predicate": "制造",
+        "object": "克莱斯勒公司"
+      },
+      {
+        "subject": "红石导弹",
+        "predicate": "使用",
+        "object": "北美火箭发动机公司NAA75110液体燃料火箭发动机"
+      },
+      {
+        "subject": "红石导弹",
+        "predicate": "使用",
+        "object": "W39热核弹头"
+      }
+    ]
+  }
+}

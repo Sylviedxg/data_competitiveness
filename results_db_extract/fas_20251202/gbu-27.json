@@ -1,0 +1,181 @@
+{
+  "dealStatus": 1,
+  "task_id": "0f8ec043-88ca-4d3f-a840-a1c34a34a6d0",
+  "text_id": "gbu-27",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "GBU-27制导炸弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "c6fc052861476390deec6f237a57c697",
+            "Name": "GBU-27制导炸弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "雷神导弹系统公司, 洛克希德马丁公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "用途": "近距离空中支援拦截任务进攻性防空作战海军反水面作战",
+              "攻击目标类型": "移动式硬目标固定式硬目标固定式软目标",
+              "服役单位": "美国空军",
+              "研发状态": "已投入实战使用",
+              "首次投入使用时间": "1987年",
+              "制导方式": "激光制导(主动寻的制导方式)",
+              "射程": "超过10海里",
+              "生产成本": "1.76715亿美元",
+              "单件生产价格": "5.5万美元",
+              "累计生产数量": "3,213枚",
+              "数据来源": "fas_20251202/gbu-27"
+            }
+          }
+        ]
+      },
+      {
+        "name": "雷神导弹系统公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "3bebc99e2624f086781b792a771fc8b3",
+            "Name": "雷神导弹系统公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "导弹系统",
+            "KeyProducts": "GBU-27制导炸弹",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/gbu-27"
+            }
+          }
+        ]
+      },
+      {
+        "name": "洛克希德马丁公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a0d6faa330897d48e98a33a46989bec8",
+            "Name": "洛克希德马丁公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "导弹系统",
+            "KeyProducts": "GBU-27制导炸弹",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/gbu-27"
+            }
+          }
+        ]
+      },
+      {
+        "name": "兰利空军基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "f8063ced5a7e5ecca3f599dc39f1f8e0",
+            "Name": "兰利空军基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "美国",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "美国",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/gbu-27"
+            }
+          }
+        ]
+      },
+      {
+        "name": "F-16战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "b1bc71467ae50595cdf36126c24fb07f",
+            "Name": "F-16战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "美国",
+              "数据来源": "fas_20251202/gbu-27"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "GBU-27制导炸弹",
+        "predicate": "制造",
+        "object": "雷神导弹系统公司"
+      },
+      {
+        "subject": "GBU-27制导炸弹",
+        "predicate": "制造",
+        "object": "洛克希德马丁公司"
+      },
+      {
+        "subject": "GBU-27制导炸弹",
+        "predicate": "驻扎",
+        "object": "美国空军"
+      },
+      {
+        "subject": "雷神导弹系统公司",
+        "predicate": "参与",
+        "object": "GBU-27制导炸弹与F-16战斗机的兼容性测试"
+      },
+      {
+        "subject": "洛克希德马丁公司",
+        "predicate": "参与",
+        "object": "GBU-27制导炸弹与F-16战斗机的兼容性测试"
+      },
+      {
+        "subject": "兰利空军基地",
+        "predicate": "参与",
+        "object": "GBU-27制导炸弹与F-16战斗机的兼容性测试"
+      },
+      {
+        "subject": "F-16战斗机",
+        "predicate": "兼容",
+        "object": "GBU-27制导炸弹"
+      }
+    ]
+  }
+}

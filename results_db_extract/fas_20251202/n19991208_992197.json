@@ -1,0 +1,192 @@
+{
+  "dealStatus": 1,
+  "task_id": "f66d686b-47eb-476c-af64-ceaed4c0d73c",
+  "text_id": "n19991208_992197",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "C5运输机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "6c2f676a4d30dd4c9e9abaf4a8d5f678",
+            "Name": "C5运输机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "C5运输机",
+            "category_code": "",
+            "category_name": "运输机",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "非敌方",
+            "update_time": "1999年12月8日",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/n19991208_992197"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第436空运联队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "70293b2868ff3a1d25fbaf2c1dd6c7d1",
+            "Name": "第436空运联队",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/n19991208_992197"
+            }
+          }
+        ]
+      },
+      {
+        "name": "多佛空军基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "b201a701860ec0d6069377bff61a0b07",
+            "Name": "多佛空军基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "美国",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/n19991208_992197"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Jim Mills",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "1d4d1589ca3565257b2aaeb4bf4eaf8a",
+            "Name": "Jim Mills",
+            "FullName": "Jim Mills",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "中校",
+            "Organization": "多佛空军基地特种作战部门",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/n19991208_992197"
+            }
+          }
+        ]
+      },
+      {
+        "name": "David Appel",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "9c40f503819af479da50f18de905fb38",
+            "Name": "David Appel",
+            "FullName": "David Appel",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "少校",
+            "Organization": "第436联队特种作战部门",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/n19991208_992197"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Paul Fazzini",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "71f262825ef9f91be6f5a392115ede09",
+            "Name": "Paul Fazzini",
+            "FullName": "Paul Fazzini",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "技术军士",
+            "Organization": "SOLL II作战小组",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/n19991208_992197"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "第436空运联队",
+        "predicate": "驻扎",
+        "object": "多佛空军基地"
+      },
+      {
+        "subject": "C5运输机",
+        "predicate": "使用",
+        "object": "第436空运联队"
+      },
+      {
+        "subject": "Jim Mills",
+        "predicate": "指挥",
+        "object": "第436空运联队"
+      },
+      {
+        "subject": "David Appel",
+        "predicate": "指挥",
+        "object": "第436空运联队特种作战部门"
+      },
+      {
+        "subject": "Paul Fazzini",
+        "predicate": "参与",
+        "object": "SOLL II训练任务"
+      }
+    ]
+  }
+}

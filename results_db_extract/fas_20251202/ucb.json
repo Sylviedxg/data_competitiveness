@@ -1,0 +1,205 @@
+{
+  "dealStatus": 1,
+  "task_id": "5cf4ee8c-0d7c-40b6-9d5f-4ad3653682c2",
+  "text_id": "ucb",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANALQ167(V)(ALQ167)",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "2b0e004588ee49fbc620252eb857a904",
+            "Name": "ANALQ167(V)(ALQ167)",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "ALQ167",
+              "支持模式": "15种工作模式",
+              "数据来源": "fas_20251202/ucb"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ANAST6(V)(AST6)",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "aa348a672b05209a133e89b4442eab49",
+            "Name": "ANAST6(V)(AST6)",
+            "Model": "AST6",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "支持模式": "99种预先编程好的导弹模拟场景",
+              "数据来源": "fas_20251202/ucb"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ANALE43(ALE43)",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "c879ebd6bd71c1b28e1fdd77bef7728d",
+            "Name": "ANALE43(ALE43)",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "ALE43",
+              "发射模式": "三种可编程的发射模式",
+              "时间调节功能": "其中两种模式具备时间调节功能",
+              "数据来源": "fas_20251202/ucb"
+            }
+          }
+        ]
+      },
+      {
+        "name": "通用控制盒",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "14334f612fa35a4b541a29fa9e34ef11",
+            "Name": "通用控制盒",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "操控电子对抗系统及干扰装置",
+              "数据来源": "fas_20251202/ucb"
+            }
+          }
+        ]
+      },
+      {
+        "name": "迷你通用控制盒",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "e0ccecc24724b986f143c45c1f578f6a",
+            "Name": "迷你通用控制盒",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "C12459AL",
+              "功能": "完全可编程数字控制",
+              "控制能力": "仅能同时控制一个电子对抗系统或一个主动式雷达干扰装置",
+              "设计适配": "专为适应A4飞机的有限空间而设计",
+              "数据来源": "fas_20251202/ucb"
+            }
+          }
+        ]
+      },
+      {
+        "name": "A4飞机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "cfeff57c18739e42ae9ea9c0fbe765fb",
+            "Name": "A4飞机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "适配设备": "迷你通用控制盒",
+              "数据来源": "fas_20251202/ucb"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "通用控制盒",
+        "predicate": "控制",
+        "object": "ANALQ167(V)(ALQ167)"
+      },
+      {
+        "subject": "通用控制盒",
+        "predicate": "控制",
+        "object": "ANAST6(V)(AST6)"
+      },
+      {
+        "subject": "通用控制盒",
+        "predicate": "控制",
+        "object": "ANALE43(ALE43)"
+      },
+      {
+        "subject": "迷你通用控制盒",
+        "predicate": "控制",
+        "object": "ANALQ167(V)(ALQ167)"
+      },
+      {
+        "subject": "迷你通用控制盒",
+        "predicate": "控制",
+        "object": "ANAST6(V)(AST6)"
+      },
+      {
+        "subject": "迷你通用控制盒",
+        "predicate": "适配",
+        "object": "A4飞机"
+      }
+    ]
+  },
+  "error_msg": ""
+}

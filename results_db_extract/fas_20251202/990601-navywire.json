@@ -1,0 +1,132 @@
+{
+  "dealStatus": 1,
+  "task_id": "0e37a5dd-7e06-43f9-88c0-60d8dec77905",
+  "text_id": "990601-navywire",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "USS Kamehameha号",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "e7d25476b7cdbd8d7f3d7b053027f583",
+            "Name": "USS Kamehameha号",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "1965年",
+            "service_status_code": "服役",
+            "service_status_name": "改装为常规潜艇",
+            "registry_port": "夏威夷珍珠港",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "友方",
+            "update_time": "1999年6月1日",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "USS Kamehameha号",
+              "型号": "SSN-642",
+              "类别": "多用途多功能型潜艇",
+              "国家": "美国",
+              "船员数量": "150名",
+              "装备": "MK48型鱼雷",
+              "所属军种": "美国海军(USN)",
+              "数据来源": "fas_20251202/990601-navywire"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "0257407055354d734c674484649c593a",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/990601-navywire"
+            }
+          }
+        ]
+      },
+      {
+        "name": "夏威夷珍珠港",
+        "type": "港口",
+        "attributes": [
+          {
+            "ID": "3c9021d4100972fbeef97ead43fff9d3",
+            "Name": "夏威夷珍珠港",
+            "e_name": "",
+            "c_name": "",
+            "alt_name": "",
+            "country_code": "US",
+            "country_name": "美国",
+            "continent_e_name": "",
+            "continent_c_name": "",
+            "locode": "",
+            "longitude": "",
+            "latitude": "",
+            "port_type": "",
+            "port_type_name": "",
+            "port_type_c_name": "",
+            "related_anch_id": "",
+            "related_anch_name": "",
+            "related_anch_c_name": "",
+            "area_code_name": "",
+            "area_name": "",
+            "area_c_name": "",
+            "anchorages": "",
+            "ports": "",
+            "terminals_cnt": "",
+            "berths_cnt": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/990601-navywire"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "USS Kamehameha号",
+        "predicate": "位于",
+        "object": "夏威夷珍珠港"
+      },
+      {
+        "subject": "USS Kamehameha号",
+        "predicate": "隶属",
+        "object": "美国海军"
+      },
+      {
+        "subject": "美国海军通讯服务局",
+        "predicate": "发布",
+        "object": "USS Kamehameha号潜艇将执行为期六个月的任务"
+      }
+    ]
+  }
+}

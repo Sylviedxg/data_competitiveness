@@ -1,0 +1,131 @@
+{
+  "dealStatus": 1,
+  "task_id": "7f1f070d-beef-4bfa-9800-f60f57520b18",
+  "text_id": "Vitebsk_air_base",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "维捷布斯克机场",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "25a2686689179b46f6aa6f418b65287d",
+            "Name": "维捷布斯克机场",
+            "acquire_time": "",
+            "icao": "",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "",
+            "apttype_name": "",
+            "country_code": "",
+            "country_name": "",
+            "state": "",
+            "city": "",
+            "full_name": "",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "",
+            "taf_elevation_m": "",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "airport_use": "",
+            "runways_count": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "位置": "白俄罗斯维捷布斯克市北部",
+              "机场类型": "军用机场",
+              "海拔高度": "636英尺(约194米)",
+              "跑道信息": "- 跑道编号:0624 - 长度:8,200英尺(约2,500米) - 材质:混凝土",
+              "描述": "该机场原为苏联时期的军事基地,位于维捷布斯克市东北方向8公里处。机场内设有一条大型混凝土跑道,主要用于运输任务。在苏联时期,这里驻扎着第339军事航空运输团(339th Military Air Transport Regiment),该团主要运营伊尔-76(Il-76)和安-22(An-22)型运输机。该部队已于1996年解散",
+              "数据来源": "military_supply_depot_251217/Vitebsk_air_base"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第339军事航空运输团",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "430ab9976bdcdfa1cd30b1895093d14c",
+            "Name": "第339军事航空运输团",
+            "ServiceBranch": "",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "该团主要运营伊尔-76(Il-76)和安-22(An-22)型运输机。该部队已于1996年解散",
+              "数据来源": "military_supply_depot_251217/Vitebsk_air_base"
+            }
+          }
+        ]
+      },
+      {
+        "name": "伊尔-76",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "c5f9ebed084dd77e639a42f34089c823",
+            "Name": "伊尔-76",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Vitebsk_air_base"
+            }
+          }
+        ]
+      },
+      {
+        "name": "安-22",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "96cab29550834d112c6465435636db4e",
+            "Name": "安-22",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Vitebsk_air_base"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "第339军事航空运输团",
+        "predicate": "驻扎",
+        "object": "维捷布斯克机场"
+      },
+      {
+        "subject": "伊尔-76",
+        "predicate": "使用",
+        "object": "第339军事航空运输团"
+      },
+      {
+        "subject": "安-22",
+        "predicate": "使用",
+        "object": "第339军事航空运输团"
+      }
+    ]
+  }
+}

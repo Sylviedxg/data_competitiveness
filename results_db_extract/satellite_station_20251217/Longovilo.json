@@ -1,0 +1,92 @@
+{
+  "dealStatus": 1,
+  "task_id": "1bb58f12-2aa9-40d1-a232-1a605a579de5",
+  "text_id": "Longovilo",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Entel",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "fb45eb0b6eb2216f888449f390496125",
+            "Name": "Entel",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "电信",
+            "KeyProducts": "卫星通信地面站",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "satellite_station_20251217/Longovilo"
+            }
+          }
+        ]
+      },
+      {
+        "name": "埃杜阿多弗雷蒙塔尔瓦",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "9476825bfc81824006edd7ba9341f9d5",
+            "Name": "埃杜阿多弗雷蒙塔尔瓦",
+            "FullName": "埃杜阿多弗雷蒙塔尔瓦",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "智利",
+            "BirthPlace": "",
+            "CurrentPosition": "总统",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "satellite_station_20251217/Longovilo"
+            }
+          }
+        ]
+      },
+      {
+        "name": "阿波罗11号",
+        "type": "事件",
+        "attributes": [
+          {
+            "ID": "a279cc4239e864b3db6706cf215beb55",
+            "Name": "阿波罗11号",
+            "event_name": "阿波罗11号登月任务",
+            "event_type": "",
+            "occurrence_time": "1969年",
+            "location": "",
+            "initiator": "",
+            "participant": "",
+            "ExtendInfo": {
+              "数据来源": "satellite_station_20251217/Longovilo"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Entel",
+        "predicate": "位于",
+        "object": "朗戈维洛"
+      },
+      {
+        "subject": "埃杜阿多弗雷蒙塔尔瓦",
+        "predicate": "主持",
+        "object": "卫星通信地面站正式启用仪式"
+      },
+      {
+        "subject": "朗戈维洛",
+        "predicate": "实现",
+        "object": "阿波罗11号登月任务实时直播"
+      }
+    ]
+  }
+}

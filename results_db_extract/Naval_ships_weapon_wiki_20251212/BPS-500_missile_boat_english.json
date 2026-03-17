@@ -1,0 +1,137 @@
+{
+  "dealStatus": 1,
+  "task_id": "314bda01-b830-449b-917d-8017f7d071bb",
+  "text_id": "BPS-500_missile_boat_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "BPS500",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "bbe5337d8f4f2f40563f4917aba72b23",
+            "Name": "BPS500",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "62米",
+            "width": "11米",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "建造商": "Ba Son造船厂",
+              "下水时间": "1999年",
+              "服役时间": "1999年至今",
+              "母港": "Cam Ranh海军基地(位于Khanh Hoa省)",
+              "状态": "现役",
+              "级别": "BPS500型",
+              "标准排水量": "517吨",
+              "满载排水量": "600吨",
+              "吃水深度": "2.2米",
+              "推进系统": "2台柴油发动机,总功率为19,600马力",
+              "最大航速": "30节(56公里/小时)",
+              "巡航航速": "16节(30公里/小时)",
+              "续航里程": "在16节航速下可航行2,200海里(约3,848公里),足以支持30天的海上任务",
+              "船员编制": "49人",
+              "武器": "1门76毫米AK176火炮,1套Igla防空导弹系统,1套AK630M近程防御武器系统,2挺12.7毫米机枪,8枚Kh35 UranE反舰导弹",
+              "雷达系统": "PozitivME监视雷达MR12303火控雷达",
+              "所属国家": "越南",
+              "所属部队": "越南人民海军",
+              "项目": "KBO 2000项目",
+              "设计单位": "俄罗斯Severnoye Project Design Bureau(SPKB)",
+              "推进系统类型": "泵喷射推进系统",
+              "建造终止原因": "设计较为陈旧,无法满足日益变化的军事需求,性能逊色于俄罗斯的Molniya-1241.8级导弹艇,泵喷射推进系统的复杂性导致了较高的建造成本和制造难度,船体设计存在缺陷(如耐波性较差)",
+              "维护支持": "俄罗斯Severnoye Project Design Bureau自2013年起提供技术支持与升级服务",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/BPS-500_missile_boat_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "俄罗斯Severnoye Project Design Bureau",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "becda5ac63381c5ad59535ebc80ba588",
+            "Name": "俄罗斯Severnoye Project Design Bureau",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "舰船设计",
+            "KeyProducts": "BPS500级导弹艇设计",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "俄罗斯",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/BPS-500_missile_boat_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "越南人民海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "22d790e159a2be20f3ec4d9b81fab08e",
+            "Name": "越南人民海军",
+            "ServiceBranch": "海军",
+            "Country": "越南",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/BPS-500_missile_boat_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "BPS500",
+        "predicate": "隶属",
+        "object": "越南人民海军"
+      },
+      {
+        "subject": "BPS500",
+        "predicate": "位于",
+        "object": "Cam Ranh海军基地"
+      },
+      {
+        "subject": "BPS500",
+        "predicate": "制造",
+        "object": "Ba Son造船厂"
+      },
+      {
+        "subject": "俄罗斯Severnoye Project Design Bureau",
+        "predicate": "参与设计",
+        "object": "BPS500"
+      },
+      {
+        "subject": "俄罗斯Severnoye Project Design Bureau",
+        "predicate": "支援",
+        "object": "BPS500"
+      }
+    ]
+  }
+}

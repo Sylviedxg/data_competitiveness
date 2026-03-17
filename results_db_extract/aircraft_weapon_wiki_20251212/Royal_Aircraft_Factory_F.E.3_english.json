@@ -1,0 +1,129 @@
+{
+  "dealStatus": 1,
+  "task_id": "31ee226c-5bf1-45d4-a382-cae63ff1e4c3",
+  "text_id": "Royal_Aircraft_Factory_F.E.3_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "F.E.3",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "c676b81a590b09616f2d364dbcec920e",
+            "Name": "F.E.3",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "实验性武装飞机",
+              "国籍": "英国",
+              "制造商": "皇家飞机工厂",
+              "状态": "原型机",
+              "制造数量": "1架",
+              "设计初衷": "用于执行战斗任务",
+              "火炮制造商": "考文垂军械厂",
+              "火炮重量": "1磅",
+              "火炮特点": "可快速装填",
+              "发动机类型": "水冷式Chenu直列发动机",
+              "发动机功率": "100马力(75千瓦)",
+              "传动方式": "链条传动系统",
+              "机组人员": "2人",
+              "长度": "29英尺3英寸(8.92米)",
+              "翼展": "40英尺0英寸(12.19米)",
+              "高度": "11英尺3英寸(3.43米)",
+              "翼面积": "436.5平方英尺(40.55平方米)",
+              "空重": "1,400磅(635千克)",
+              "最大起飞重量": "2,080磅(943千克)",
+              "最大速度": "海平面高度时75英里/小时(121公里/小时)",
+              "实用升限": "5,000英尺(1,500米)",
+              "爬升率": "每分钟350英尺(1.8米/秒)",
+              "发动机布局": "推进式发动机布局(推力式发动机)",
+              "火炮安装位置": "发动机的冷却进气口处",
+              "尾梁结构": "管状尾梁与四叶螺旋桨相连",
+              "尾梁固定方式": "通过轴承固定在螺旋桨上",
+              "尾梁连接方式": "通过拉索与机翼及起落架相连",
+              "座舱材料": "木材和金属",
+              "座舱位置": "位于发动机前部",
+              "测试情况": "1913年夏季进行过飞行测试,但在飞行过程中螺旋桨发生故障,导致飞机迫降。后续测试并未继续进行,因为人们发现尾梁的结构强度不足以保障飞行安全。研究人员曾将飞机悬挂在机库屋顶上进行火炮安装后的测试,结果显示火炮的后坐力并未超出安全范围。",
+              "首飞时间": "1913年",
+              "数据来源": "aircraft_weapon_wiki_20251212/Royal_Aircraft_Factory_F.E.3_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "皇家飞机工厂",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "c962c89567e7427b60d26d35bb453dce",
+            "Name": "皇家飞机工厂",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "F.E.3",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "国家": "英国",
+              "数据来源": "aircraft_weapon_wiki_20251212/Royal_Aircraft_Factory_F.E.3_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "考文垂军械厂",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "8079c29716333dfd7113ec910a0ed952",
+            "Name": "考文垂军械厂",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "火炮制造",
+            "KeyProducts": "1磅重可快速装填的火炮",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "国家": "英国",
+              "数据来源": "aircraft_weapon_wiki_20251212/Royal_Aircraft_Factory_F.E.3_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "F.E.3",
+        "predicate": "制造",
+        "object": "皇家飞机工厂"
+      },
+      {
+        "subject": "F.E.3",
+        "predicate": "使用",
+        "object": "1磅重可快速装填的火炮"
+      },
+      {
+        "subject": "1磅重可快速装填的火炮",
+        "predicate": "制造",
+        "object": "考文垂军械厂"
+      }
+    ]
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "dealStatus": 1,
+  "task_id": "5222eddf-927e-46f6-9d70-e7603f697777",
+  "text_id": "IRIS_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Zoubin",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "a7b1da3a3a18ee797bfdd723b66f9176",
+            "Name": "Zoubin",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "47米(154英尺2英寸)",
+            "width": "7.1米(23英尺4英寸)",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "建造方": "法国公司 Constructions Mcaniques de Normandie(位于瑟堡)",
+              "订购时间": "1974年2月19日",
+              "下水时间": "1975年4月4日",
+              "服役时间": "1977年9月12日",
+              "现役状态": "正在服役中",
+              "舰级": "卡曼级(Kaman-class fast attack craft)",
+              "排水量": "标准排水量249吨;满载排水量275吨",
+              "吃水深度": "1.9米(6英尺3英寸)",
+              "动力系统": "4台MTU Friedrichshafen公司生产的16V538 TB91柴油发动机,总功率为14,400马力(10.7兆瓦)",
+              "航速": "最大航速36节(67公里/小时);经济航速15节(28公里/小时)",
+              "续航里程": "以15节航速行驶时为2,000海里(3,200公里);以33.7节航速行驶时为700海里(1,100公里)",
+              "船员编制": "30人",
+              "武器装备": "4枚鱼叉导弹(Harpoon missiles,单发射管);1门76毫米65倍径火炮;1门40毫米Bofors自动炮",
+              "备注": "根据Janes Defense Weekly(1979年报道),Zoubin属于伊朗伊斯兰共和国海军的卡曼级快速攻击艇,隶属于该国南部舰队。该舰由法国公司Constructions Mcaniques de Normandie在瑟堡建造,是1974年2月19日签订的首批建造合同中的六艘舰艇之一。其龙骨于1975年4月4日正式铺设,1976年4月14日举行下水仪式,并于1977年9月12日正式服役。",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/IRIS_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "伊朗伊斯兰共和国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "bbdb20061e2657b047a7fbb7cf7402f9",
+            "Name": "伊朗伊斯兰共和国海军",
+            "ServiceBranch": "海军",
+            "Country": "伊朗",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/IRIS_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "法国公司 Constructions Mcaniques de Normandie",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "44c0e17f1c5089985b67d2ad15599e0e",
+            "Name": "法国公司 Constructions Mcaniques de Normandie",
+            "Country": "法国",
+            "FoundedYear": "",
+            "BusinessScope": "舰船建造",
+            "KeyProducts": "卡曼级快速攻击艇",
+            "MajorCustomers": "伊朗伊斯兰共和国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/IRIS_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Zoubin",
+        "predicate": "隶属",
+        "object": "伊朗伊斯兰共和国海军"
+      },
+      {
+        "subject": "Zoubin",
+        "predicate": "制造",
+        "object": "法国公司 Constructions Mcaniques de Normandie"
+      }
+    ]
+  }
+}

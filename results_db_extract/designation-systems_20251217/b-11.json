@@ -1,0 +1,177 @@
+{
+  "dealStatus": 1,
+  "task_id": "345c4f90-d82d-470b-82cd-d1352ab5dc27",
+  "text_id": "b-11",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Pegasus",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "9615134854e11435ca25c116d01d7ed2",
+            "Name": "Pegasus",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "Orbital Sciences",
+            "length": "15.50米",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/b-11"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Pegasus XL",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "58aef19f771dba0ff6484f412a0453c8",
+            "Name": "Pegasus XL",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "Orbital Sciences",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/b-11"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Orbital Sciences",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "ad6d80d0d9a88c036b43ce13592786f4",
+            "Name": "Orbital Sciences",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "航天器制造",
+            "KeyProducts": "Pegasus运载火箭",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/b-11"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Hercules Aerospace",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e0386f2b322f2dd9c46eca7035c337e7",
+            "Name": "Hercules Aerospace",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/b-11"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Tristar运输机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "11fb85a831cbf423958e672ca69b21af",
+            "Name": "Tristar运输机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "Tristar",
+            "category_code": "",
+            "category_name": "运输机",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/b-11"
+            }
+          }
+        ]
+      },
+      {
+        "name": "B-52轰炸机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "9781b52266d051f9e2fff25986004713",
+            "Name": "B-52轰炸机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "B-52",
+            "category_code": "",
+            "category_name": "轰炸机",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "是",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/b-11"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Orbital Sciences",
+        "predicate": "制造",
+        "object": "Pegasus"
+      },
+      {
+        "subject": "Orbital Sciences",
+        "predicate": "制造",
+        "object": "Pegasus XL"
+      },
+      {
+        "subject": "Orbital Sciences",
+        "predicate": "协同",
+        "object": "Hercules Aerospace"
+      },
+      {
+        "subject": "Tristar运输机",
+        "predicate": "发射",
+        "object": "Pegasus"
+      },
+      {
+        "subject": "B-52轰炸机",
+        "predicate": "发射",
+        "object": "Pegasus"
+      }
+    ]
+  }
+}

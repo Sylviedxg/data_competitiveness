@@ -1,0 +1,172 @@
+{
+  "dealStatus": 1,
+  "task_id": "8575542b-f979-45e6-bac6-50f6058bdc56",
+  "text_id": "bnE090AA",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "M270A1型多管火箭发射系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "636d524fb163174ee8975cb6a12c5ef9",
+            "Name": "M270A1型多管火箭发射系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "22英尺5英寸(约6.86米)",
+            "weight": "27.2吨",
+            "image_url": "",
+            "ExtendInfo": {
+              "宽度": "9英尺9英寸(约2.96米)",
+              "高度": "8英尺6英寸(约2.63米)",
+              "电源需求": "24伏直流电",
+              "运输方式": "C141C17或C5运输机",
+              "配备情况": "部署在师级或旅级的MLRS部队中",
+              "操作人员": "每套发射装置需配备3名操作员",
+              "维护人员": "单位内部维护人员31名，直接支持维护人员27名，通用支持人员63名",
+              "特殊说明": "符合AR 7132标准的要求",
+              "配备数量": "每套MLRS系统配备一套完整的发射装置(包含装甲车辆及配套火箭，型号为L44894)",
+              "系统性能": "高度机动化，具备全天候作战能力，高射速，可使用常规火箭或导弹打击各类目标",
+              "数据来源": "fas_20251202/bnE090AA"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Z57250",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "b60bcd4cafe09dda67689b884dba6993",
+            "Name": "Z57250",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "Z57250",
+              "所属系统": "M270A1型多管火箭发射系统",
+              "改进内容": "火控系统(IFCS)和机械控制系统(ILMS)",
+              "测试用电子系统": "ANPSM95(型号Z24989)",
+              "配备情况": "每套M270A1发射装置及每个维护团队均需配备1套该系统",
+              "数据来源": "fas_20251202/bnE090AA"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ANVIC3型对讲机",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "5dc4a982fd8762af0c4d76633b91809b",
+            "Name": "ANVIC3型对讲机",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属系统": "M270A1型多管火箭发射系统",
+              "角色": "关键组件",
+              "数据来源": "fas_20251202/bnE090AA"
+            }
+          }
+        ]
+      },
+      {
+        "name": "IFCS",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "b11ce9fd412d8258309d1f77059ca2af",
+            "Name": "IFCS",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "全称": "Improved Fire Control System",
+              "功能": "指挥控制功能及人与武器之间的交互界面",
+              "设计": "开放式架构设计",
+              "兼容性": "支持未来几十年内推出的所有新型火箭弹药",
+              "组成": "火控面板(FCP)、定位导航单元(PNU)、发射接口单元(LIU)、电源切换单元(PSU)、武器接口单元(WIU)",
+              "优势": "降低运营与维护成本，提升指挥控制效率、人机交互体验及定位精度，内置全球定位系统(GPS)",
+              "数据来源": "fas_20251202/bnE090AA"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ILMS",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "1e63f711dec152c21ab357e5f8a005ec",
+            "Name": "ILMS",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "全称": "Improved Launch Mechanism System",
+              "功能": "机械控制系统",
+              "调整时间": "从收纳状态调整到射击状态所需时间约为90秒",
+              "未来改进": "采用基于微处理器的控制系统，缩短发射准备时间约85%",
+              "优势": "减少零部件更换频率，降低维护成本，兼容所有类型的MLRS弹药",
+              "数据来源": "fas_20251202/bnE090AA"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "M270A1型多管火箭发射系统",
+        "predicate": "使用",
+        "object": "Z57250"
+      },
+      {
+        "subject": "M270A1型多管火箭发射系统",
+        "predicate": "使用",
+        "object": "ANVIC3型对讲机"
+      },
+      {
+        "subject": "M270A1型多管火箭发射系统",
+        "predicate": "使用",
+        "object": "IFCS"
+      },
+      {
+        "subject": "M270A1型多管火箭发射系统",
+        "predicate": "使用",
+        "object": "ILMS"
+      },
+      {
+        "subject": "Z57250",
+        "predicate": "使用",
+        "object": "ANPSM95"
+      }
+    ]
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "dealStatus": 1,
+  "task_id": "a69b62a6-8f88-4b5b-b160-18f795dbcbe1",
+  "text_id": "karte045_ANFPS60",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANFPS60",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "c665bb885899aa45122aaf42eb0b3cae",
+            "Name": "ANFPS60",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "通用电气(General Electric)",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "12001300 MHz(L波段)",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "2.2 MW",
+            "AveragePower": "4.3 kW 或 8.6 kW",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "s.svg",
+            "ExtendInfo": {
+              "描述": "ANFPS60 是一款工作在L波段的测高雷达,配备了两台发射器。该雷达既可以在单发模式下(仅使用一台发射器)运行,也可以在双发模式下(两台发射器同时工作,通过频率分集技术实现数据传输)。它主要用于空中交通管制,通常与ANFPS20雷达配合使用。",
+              "数据来源": "radartutorial/karte045_ANFPS60"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ANFPS20",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "68d462f568232df68d97d9fb3b841318",
+            "Name": "ANFPS20",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "通常与ANFPS60雷达配合使用",
+              "数据来源": "radartutorial/karte045_ANFPS60"
+            }
+          }
+        ]
+      },
+      {
+        "name": "通用电气",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "cdf51c117420a11a1d623d47e80ad1e6",
+            "Name": "通用电气",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "通用电气(General Electric)",
+              "备注": "ANFPS60雷达的制造商",
+              "数据来源": "radartutorial/karte045_ANFPS60"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANFPS60",
+        "predicate": "协同",
+        "object": "ANFPS20"
+      },
+      {
+        "subject": "ANFPS60",
+        "predicate": "制造",
+        "object": "通用电气"
+      }
+    ]
+  }
+}

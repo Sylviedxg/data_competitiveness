@@ -1,0 +1,104 @@
+{
+  "dealStatus": 1,
+  "task_id": "ab77e2d1-7f07-40ba-b0d9-20e31bdbffe6",
+  "text_id": "oq-12",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "OQ12",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "14e609b8819c1ca85f125607395c6dc0",
+            "Name": "OQ12",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "2003 年 3 月 20 日",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "OQ12",
+              "制造国家": "美国",
+              "制造商": "Radioplane 公司",
+              "服务状态": "测试",
+              "服务状态名称": "测试",
+              "建造年份": "1941 年 10 月",
+              "数据来源": "designation-systems_20251217/oq-12"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Radioplane 公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "827ba4f8c583bb9954bf7539e0eb71d0",
+            "Name": "Radioplane 公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "OQ12",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Radioplane 公司",
+              "数据来源": "designation-systems_20251217/oq-12"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Simmonds 公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "1cde5f447dc6d7667edb1705175e3ffb",
+            "Name": "Simmonds 公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "OQ11",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Simmonds 公司",
+              "数据来源": "designation-systems_20251217/oq-12"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "OQ12",
+        "predicate": "制造",
+        "object": "Radioplane 公司"
+      },
+      {
+        "subject": "Radioplane 公司",
+        "predicate": "供应",
+        "object": "OQ12"
+      },
+      {
+        "subject": "OQ12",
+        "predicate": "相关",
+        "object": "Simmonds 公司"
+      }
+    ]
+  }
+}

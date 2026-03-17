@@ -1,0 +1,107 @@
+{
+  "dealStatus": 1,
+  "task_id": "e6673c55-6af7-4416-b437-8515732472b3",
+  "text_id": "Aistyonok_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Aistyonok",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "5575b3dfc8fab999b3b3caf421096399",
+            "Name": "Aistyonok",
+            "Model": "",
+            "Alias": "",
+            "Category": "便携式反炮兵雷达系统",
+            "Role": "",
+            "Manufacturer": "AlmazAntey",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "原产国": "俄罗斯",
+              "设计单位": "AlmazAntey",
+              "服役时间": "2008年",
+              "探测范围": "20公里",
+              "识别范围": "5公里",
+              "射程范围": "5公里至15公里",
+              "部署地区": "北高加索地区",
+              "使用场景": "俄乌战争",
+              "数据来源": "Communication-Target_wiki_20251211/Aistyonok_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AlmazAntey",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "96cdc9361e111edb7258eb8ac277469f",
+            "Name": "AlmazAntey",
+            "Country": "俄罗斯",
+            "FoundedYear": "",
+            "BusinessScope": "研制并生产雷达系统",
+            "KeyProducts": "Aistyonok雷达系统",
+            "MajorCustomers": "俄罗斯武装部队",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Communication-Target_wiki_20251211/Aistyonok_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "俄罗斯武装部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "849c7fda063bc00489207467a299f4f4",
+            "Name": "俄罗斯武装部队",
+            "ServiceBranch": "陆军",
+            "Country": "俄罗斯",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Communication-Target_wiki_20251211/Aistyonok_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Aistyonok",
+        "predicate": "制造",
+        "object": "AlmazAntey"
+      },
+      {
+        "subject": "Aistyonok",
+        "predicate": "驻扎",
+        "object": "俄罗斯武装部队"
+      },
+      {
+        "subject": "AlmazAntey",
+        "predicate": "制造",
+        "object": "Aistyonok"
+      }
+    ]
+  }
+}

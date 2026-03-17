@@ -1,0 +1,152 @@
+{
+  "dealStatus": 1,
+  "task_id": "360cb913-3fa8-47ca-951d-b251a745589b",
+  "text_id": "emb-145",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "EMB145 SA",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "fa87ebd1505f492abeb78bab31834f89",
+            "Name": "EMB145 SA",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "巴西",
+              "制造商": "Embraer",
+              "用途": "空中监视",
+              "同类机型": "S-100B Argus",
+              "发动机": "2台Allison AE3007A涡轮风扇发动机(每台推力为7,426磅/3,368公斤)",
+              "长度": "98英尺(29.87米)",
+              "高度": "22英尺2英寸(6.75米)",
+              "翼展": "65英尺9英寸(20.04米)",
+              "客舱宽度": "6英尺11英寸(2.11米)",
+              "客舱高度": "6英尺(1.82米)",
+              "行李舱容量": "325立方英尺(9.20立方米)",
+              "最大起飞重量": "45,415磅(20,600公斤)",
+              "最大着陆重量": "41,226磅(18,700公斤)",
+              "典型任务续航时间": "在亚马逊地区执行任务时,续航时间可超过8小时",
+              "加固的机体结构": "加固的机体结构",
+              "导航与通信系统": "先进的导航与通信系统",
+              "辅助动力装置": "性能更强的辅助动力装置(APU)",
+              "燃油容量": "更大的燃油容量",
+              "内部布局": "重新设计的内部布局",
+              "飞行性能": "出色的飞行性能与可靠性",
+              "适用环境": "特别适合在复杂环境中执行长期监视任务",
+              "数据来源": "fas_20251202/emb-145"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Erieye AEW雷达系统",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "34780a6d089e61257ec9a556b4597d53",
+            "Name": "Erieye AEW雷达系统",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "爱立信(Ericsson)",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "EMB145 SA",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/emb-145"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Embraer",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "b96b9ee3f7365fc7e96ff640e17d3027",
+            "Name": "Embraer",
+            "Country": "巴西",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "EMB145 SA",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/emb-145"
+            }
+          }
+        ]
+      },
+      {
+        "name": "爱立信(Ericsson)",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "99cffea917535b793ed4e49565a387be",
+            "Name": "爱立信(Ericsson)",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "雷达系统开发",
+            "KeyProducts": "Erieye AEW雷达系统",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/emb-145"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "EMB145 SA",
+        "predicate": "使用",
+        "object": "Erieye AEW雷达系统"
+      },
+      {
+        "subject": "EMB145 SA",
+        "predicate": "制造",
+        "object": "Embraer"
+      },
+      {
+        "subject": "Erieye AEW雷达系统",
+        "predicate": "制造",
+        "object": "爱立信(Ericsson)"
+      }
+    ]
+  }
+}

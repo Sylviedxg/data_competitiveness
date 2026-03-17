@@ -1,0 +1,116 @@
+{
+  "dealStatus": 1,
+  "task_id": "a2155a1b-cbdb-4d48-bc4b-59a062d3d673",
+  "text_id": "AB_Flygindustri_Fi-3_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Fi3",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "0d90521ab100aa15a7c2ed194c0c0fde",
+            "Name": "Fi3",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "高翼单翼飞机",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "运输滑翔机",
+              "国家起源": "瑞典",
+              "制造商": "AB Flygindustri",
+              "主要使用者": "瑞典空军",
+              "生产数量": "5架",
+              "首飞时间": "1944年2月",
+              "编号": "Lg 105",
+              "设计背景": "为瑞典空军设计的军用运输滑翔机",
+              "结构": "机身中部采用焊接钢管结构并覆盖胶合板,其余部分为木质结构",
+              "驾驶舱": "两名飞行员并排坐在封闭式驾驶舱内",
+              "起落架": "采用三轮式起落架,机头装有减震装置,两个主轮采用充气轮胎",
+              "制动系统": "机翼上装有空气制动装置",
+              "机组人员": "2人",
+              "载载量": "10名士兵",
+              "长度": "9.70米",
+              "翼展": "16.50米",
+              "高度": "3.30米",
+              "翼面积": "32.00平方米",
+              "空重": "790千克",
+              "总重": "1,800千克",
+              "最大起飞重量": "2,100千克",
+              "最大速度": "350公里/小时(滑翔速度);250公里/小时(牵引速度)",
+              "最大滑翔比": "1:12",
+              "数据来源": "aircraft_weapon_wiki_20251212/AB_Flygindustri_Fi-3_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AB Flygindustri",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "26abf2d27196684611d390bf44b78f7e",
+            "Name": "AB Flygindustri",
+            "Country": "瑞典",
+            "FoundedYear": "1937年",
+            "BusinessScope": "德国设计的训练滑翔机的许可生产和维护工作",
+            "KeyProducts": "Fi3滑翔机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/AB_Flygindustri_Fi-3_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "瑞典空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "1ed0304289f871a5a828ad4881406857",
+            "Name": "瑞典空军",
+            "ServiceBranch": "空军",
+            "Country": "瑞典",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/AB_Flygindustri_Fi-3_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Fi3",
+        "predicate": "制造",
+        "object": "AB Flygindustri"
+      },
+      {
+        "subject": "Fi3",
+        "predicate": "使用",
+        "object": "瑞典空军"
+      },
+      {
+        "subject": "AB Flygindustri",
+        "predicate": "制造",
+        "object": "Fi3"
+      }
+    ]
+  }
+}

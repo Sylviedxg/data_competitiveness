@@ -1,0 +1,129 @@
+{
+  "dealStatus": 1,
+  "task_id": "aed3dbcf-aa48-439b-aa90-5cbc8dc360c8",
+  "text_id": "ARDC-13_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ARDC13",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "092945e8aa1658bade931e67ddcccf5c",
+            "Name": "ARDC13",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "84英尺",
+            "width": "389英尺",
+            "height": "14英尺",
+            "gross_tonnage": "2800吨",
+            "deadweight": "",
+            "build_year": "1946年3月",
+            "service_status_code": "已摧毁",
+            "service_status_name": "已摧毁",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "美国",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "辅助浮动干船坞",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "联合特遣部队一号",
+            "friend_foe": "非军事",
+            "update_time": "1946年8月6日",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "美国",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/ARDC-13_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Haddock公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "27b98b8b9382c3e94f528ad2a734734a",
+            "Name": "Haddock公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "建造辅助浮动干船坞",
+            "KeyProducts": "ARDC13",
+            "MajorCustomers": "联合特遣部队一号",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/ARDC-13_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "联合特遣部队一号",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "f9c1b26d720f2aaf68c98f745bda28b9",
+            "Name": "联合特遣部队一号",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/ARDC-13_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "十字路口行动",
+        "type": "事件",
+        "attributes": [
+          {
+            "ID": "698b9b64955c33dcf85f2718914f7794",
+            "Name": "十字路口行动",
+            "event_name": "十字路口行动",
+            "event_type": "核武器试验",
+            "occurrence_time": "1946年7月1日及1946年7月24日",
+            "location": "比基尼环礁",
+            "initiator": "联合特遣部队一号",
+            "participant": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/ARDC-13_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ARDC13",
+        "predicate": "制造",
+        "object": "Haddock公司"
+      },
+      {
+        "subject": "ARDC13",
+        "predicate": "驻扎",
+        "object": "比基尼环礁"
+      },
+      {
+        "subject": "联合特遣部队一号",
+        "predicate": "指挥",
+        "object": "十字路口行动"
+      },
+      {
+        "subject": "ARDC13",
+        "predicate": "参与",
+        "object": "十字路口行动"
+      }
+    ]
+  },
+  "error_msg": ""
+}

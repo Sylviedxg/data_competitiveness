@@ -1,0 +1,108 @@
+{
+  "dealStatus": 1,
+  "task_id": "02c56aa2-8a64-48c2-a723-8ce09b1b42f0",
+  "text_id": "Aselsan_Albatros-K_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AlbatrosK",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "75f661489a19ac44033172f6188f1094",
+            "Name": "AlbatrosK",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "1016 米(3352 英尺)",
+            "width": "4.50 米(14.8 英尺)",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "土耳其国防公司 Aselsan",
+              "运营商": "土耳其海军(Turkish Navy)",
+              "类型": "无人水面舰艇(Unmanned Surface Vehicle, USV)",
+              "推进系统": "两台柴油发动机(内燃机,安装在船体尾部)",
+              "速度": "35 节(65 公里/小时;40 英里/小时)",
+              "航程": "10 海里(19 公里;12 英里)",
+              "应用场景": "主要用于海军训练中的模拟目标任务,帮助评估武器系统的性能",
+              "技术特点": "航速:最高可达 35 节(65 公里/小时);航程:最大 10 海里(19 公里);续航时间:总计 6 小时;动力系统:配备两台柴油发动机,提供强劲的动力输出",
+              "背景与用途": "AlbatrosK 是由土耳其国防公司 Aselsan 开发的一种高速无人水面舰艇,专为土耳其海军设计。该舰艇采用双体船结构,主要用于在海上训练中作为模拟目标,供火炮近战武器及导弹进行射击练习。它具备自主航行半自主航行或远程控制模式,可搭载多种载荷执行不同任务。训练过程中,舰艇上的 Aselsan ARI1T 旋翼无人机会实时拍摄目标图像并传输至控制中心",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Aselsan_Albatros-K_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Aselsan ARI1T 旋翼无人机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "55e0cca563ed706ac2bfbcd87627e91e",
+            "Name": "Aselsan ARI1T 旋翼无人机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Aselsan",
+              "应用场景": "训练过程中,舰艇上的 Aselsan ARI1T 旋翼无人机会实时拍摄目标图像并传输至控制中心",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Aselsan_Albatros-K_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AlbatrosK",
+        "predicate": "制造",
+        "object": "土耳其国防公司 Aselsan"
+      },
+      {
+        "subject": "AlbatrosK",
+        "predicate": "驻扎",
+        "object": "土耳其海军(Turkish Navy)"
+      },
+      {
+        "subject": "AlbatrosK",
+        "predicate": "使用",
+        "object": "Aselsan ARI1T 旋翼无人机"
+      }
+    ]
+  }
+}

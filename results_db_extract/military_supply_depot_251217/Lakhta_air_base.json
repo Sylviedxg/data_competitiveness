@@ -1,0 +1,140 @@
+{
+  "dealStatus": 1,
+  "task_id": "73a6246e-490c-4b51-8b7c-a602cadc00ce",
+  "text_id": "Lakhta_air_base",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "拉克哈塔航空基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "78233128982cb41dc2f882db3f8b5cd5",
+            "Name": "拉克哈塔航空基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "海军航空基地",
+              "所有者": "俄罗斯国防部",
+              "运营方": "俄罗斯海军及俄罗斯海军航空部队",
+              "地理位置": "拉克哈塔位于阿尔汉格尔斯克州境内",
+              "历史沿革": "该基地建于1956年,自建成以来一直投入使用直至2002年",
+              "机场设施": "跑道长度:2,900米(9,514英尺),采用混凝土材质建造",
+              "其他备注": "拉克哈塔航空基地曾部署有第574海上导弹航空团(574th Maritime Missile Aviation Regiment),该团主要使用图波列夫Tu-16和图波列夫Tu-22M轰炸机执行任务。该基地具备储存核武器的能力。根据谷歌地球(Google Earth)的记录,2006年时基地内仅存两架Tu-22M轰炸机,这些飞机随后被撤出基地。2010年拍摄的Panoramio照片显示,旧跑道上停放着报废车辆,周围杂草丛生,表明该基地已于2000年代中期至晚期被废弃",
+              "数据来源": "military_supply_depot_251217/Lakhta_air_base"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第574海上导弹航空团",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "e20dcb063720926a6bc2316b5305846a",
+            "Name": "第574海上导弹航空团",
+            "ServiceBranch": "海军航空部队",
+            "Country": "俄罗斯",
+            "image_url": "",
+            "ExtendInfo": {
+              "装备": "图波列夫Tu-16和图波列夫Tu-22M轰炸机",
+              "数据来源": "military_supply_depot_251217/Lakhta_air_base"
+            }
+          }
+        ]
+      },
+      {
+        "name": "图波列夫Tu-16",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "de81be86bd197d7b23c4aff56b7222be",
+            "Name": "图波列夫Tu-16",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "俄罗斯",
+            "manufacturer": "图波列夫",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "使用单位": "第574海上导弹航空团",
+              "数据来源": "military_supply_depot_251217/Lakhta_air_base"
+            }
+          }
+        ]
+      },
+      {
+        "name": "图波列夫Tu-22M",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "7498819199840d52db9e8b6788c42a19",
+            "Name": "图波列夫Tu-22M",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "俄罗斯",
+            "manufacturer": "图波列夫",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "使用单位": "第574海上导弹航空团",
+              "数据来源": "military_supply_depot_251217/Lakhta_air_base"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "第574海上导弹航空团",
+        "predicate": "驻扎",
+        "object": "拉克哈塔航空基地"
+      },
+      {
+        "subject": "图波列夫Tu-16",
+        "predicate": "使用",
+        "object": "第574海上导弹航空团"
+      },
+      {
+        "subject": "图波列夫Tu-22M",
+        "predicate": "使用",
+        "object": "第574海上导弹航空团"
+      },
+      {
+        "subject": "俄罗斯海军航空部队",
+        "predicate": "运营",
+        "object": "拉克哈塔航空基地"
+      },
+      {
+        "subject": "俄罗斯海军",
+        "predicate": "运营",
+        "object": "拉克哈塔航空基地"
+      }
+    ]
+  }
+}

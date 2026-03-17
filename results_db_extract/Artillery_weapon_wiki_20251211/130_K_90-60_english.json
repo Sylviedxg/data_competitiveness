@@ -1,0 +1,94 @@
+{
+  "dealStatus": 1,
+  "task_id": "bf1462cf-8876-4883-a42b-369a7cb75337",
+  "text_id": "130_K_90-60_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "130 K 9060",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "9b6dc76c3274f9a3f2ff6b92ac4ee2eb",
+            "Name": "130 K 9060",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "芬兰",
+            "manufacturer": "Vammas公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "质量": "10,150公斤",
+              "炮管长度": "6.851米(L52.7口径)",
+              "口径": "130毫米",
+              "发射方式": "半自动(后装式)",
+              "射速": "每分钟8发",
+              "生产时间": "20世纪80年代",
+              "研发时间": "1960年",
+              "退役时间": "2006年",
+              "使用者": "芬兰海军",
+              "数据来源": "Artillery_weapon_wiki_20251211/130_K_90-60_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "芬兰海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "ec3b667f150dd9adf92e1c537fbf77c4",
+            "Name": "芬兰海军",
+            "ServiceBranch": "海军",
+            "Country": "芬兰",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Artillery_weapon_wiki_20251211/130_K_90-60_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Vammas公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "853ce17bf6c830f90a59b6d00f5642d2",
+            "Name": "Vammas公司",
+            "Country": "芬兰",
+            "FoundedYear": "",
+            "BusinessScope": "火炮制造",
+            "KeyProducts": "130 K 9060、155毫米火炮系列",
+            "MajorCustomers": "芬兰军队",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Artillery_weapon_wiki_20251211/130_K_90-60_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "130 K 9060",
+        "predicate": "制造",
+        "object": "Vammas公司"
+      },
+      {
+        "subject": "130 K 9060",
+        "predicate": "使用",
+        "object": "芬兰海军"
+      },
+      {
+        "subject": "Vammas公司",
+        "predicate": "制造",
+        "object": "130 K 9060"
+      }
+    ]
+  }
+}

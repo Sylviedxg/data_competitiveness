@@ -1,0 +1,108 @@
+{
+  "dealStatus": 1,
+  "task_id": "6187be6b-6862-47b6-8f85-38a3d7ed936f",
+  "text_id": "DFW_Dr.I_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "DFW Dr.I",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "d181b4181ca7c92786a110dac9eef3c6",
+            "Name": "DFW Dr.I",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "战斗机",
+              "制造商": "德国飞机制造公司(Deutsche Flugzeugwerke)",
+              "状态": "仅作为原型机存在",
+              "主要使用者": "德国空军(Luftstreitkrfte)",
+              "生产数量": "1架",
+              "首飞时间": "1917年",
+              "机组人员": "1人",
+              "长度": "4.5米(14英尺9英寸)",
+              "翼展": "8.2米(26英尺11英寸)",
+              "高度": "2.7米(8英尺10英寸)",
+              "动力系统": "1台梅赛德斯 D.III 水冷六缸活塞发动机(输出功率75千瓦/100马力)",
+              "武器配置": "2挺7.92毫米 Spandau 机枪",
+              "数据来源": "aircraft_weapon_wiki_20251212/DFW_Dr.I_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "b2181816cb8cb9ec897eed6d6e6b994b",
+            "Name": "德国空军",
+            "ServiceBranch": "空军",
+            "Country": "德国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/DFW_Dr.I_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "梅赛德斯 D.III",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "2ec0ef9bd06f47252b503e9cc84c1cac",
+            "Name": "梅赛德斯 D.III",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "德国",
+            "manufacturer": "梅赛德斯",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "输出功率": "75千瓦/100马力",
+              "数据来源": "aircraft_weapon_wiki_20251212/DFW_Dr.I_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "DFW Dr.I",
+        "predicate": "制造",
+        "object": "德国飞机制造公司(Deutsche Flugzeugwerke)"
+      },
+      {
+        "subject": "DFW Dr.I",
+        "predicate": "使用",
+        "object": "德国空军"
+      },
+      {
+        "subject": "DFW Dr.I",
+        "predicate": "使用",
+        "object": "梅赛德斯 D.III"
+      }
+    ]
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "dealStatus": 1,
+  "task_id": "61780ee2-1752-48fa-9b9e-a5f126e3019e",
+  "text_id": "vcc-1",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "VCC1 Camallino装甲战斗车辆",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "10efdefe0e58c5e2292e247dd3e29ccc",
+            "Name": "VCC1 Camallino装甲战斗车辆",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "5040毫米",
+            "weight": "",
+            "image_url": "skeda64.jpg",
+            "ExtendInfo": {
+              "宽度": "2680毫米",
+              "高度": "2080毫米",
+              "武器配置": "主武器:1门12.7毫米机枪, 辅助武器:1门7.62毫米机枪",
+              "乘员人数": "1名驾驶员",
+              "最大爬坡能力": "60度",
+              "载员量": "8人",
+              "续航里程": "450公里",
+              "最高时速": "64公里/小时",
+              "数据来源": "fas_20251202/vcc-1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "OTOBreda公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "cf2995a11ef78e73243225b9245a249d",
+            "Name": "OTOBreda公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "研制装甲战斗车辆",
+            "KeyProducts": "VCC1 Camallino装甲战斗车辆",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "OTOBreda公司",
+              "数据来源": "fas_20251202/vcc-1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Systems Electronics Inc公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "edcbd72dbc9a12a7dbb7719ce77fba63",
+            "Name": "Systems Electronics Inc公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "TOW UnderArmour (TUA)炮塔",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Systems Electronics Inc公司",
+              "数据来源": "fas_20251202/vcc-1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "沙特阿拉伯",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "76ea93bcd174638f7f1d5ea2e62484fd",
+            "Name": "沙特阿拉伯",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/vcc-1"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "VCC1 Camallino装甲战斗车辆",
+        "predicate": "制造",
+        "object": "OTOBreda公司"
+      },
+      {
+        "subject": "VCC1 Camallino装甲战斗车辆",
+        "predicate": "驻扎",
+        "object": "沙特阿拉伯"
+      },
+      {
+        "subject": "TOW UnderArmour (TUA)炮塔",
+        "predicate": "使用",
+        "object": "VCC1 Camallino装甲战斗车辆"
+      },
+      {
+        "subject": "TOW UnderArmour (TUA)炮塔",
+        "predicate": "制造",
+        "object": "Systems Electronics Inc公司"
+      }
+    ]
+  }
+}

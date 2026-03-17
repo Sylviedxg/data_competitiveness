@@ -1,0 +1,183 @@
+{
+  "dealStatus": 1,
+  "task_id": "60465911-f5a9-4773-b0b6-4f358ef97fa2",
+  "text_id": "m-73",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "UGM73海神导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "5883fd425520939147af2bce7722bc13",
+            "Name": "UGM73海神导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "洛克希德",
+            "length": "10.39米(34英尺1.2英寸)",
+            "weight": "29,200公斤(64,400磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "直径": "1.88米(6英尺2英寸)",
+              "最大飞行高度": "800公里(500英里)",
+              "射程": "5280公里(2850海里)",
+              "推进系统": "第一级:Hercules-Thiokol固体燃料火箭; 第二级:Hercules固体燃料火箭",
+              "弹头配置": "10个W68热核弹头(每个弹头50千吨),配10个MIRV弹头",
+              "备注": "部分数据可能存在细微差异(来源不同)",
+              "数据来源": "designation-systems_20251217/m-73"
+            }
+          }
+        ]
+      },
+      {
+        "name": "UGM27北极星",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "04dc633d616c5f97d9f67906cfd4672b",
+            "Name": "UGM27北极星",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-73"
+            }
+          }
+        ]
+      },
+      {
+        "name": "詹姆斯麦迪逊号核潜艇",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "184d68b65f53a3912a5a3efb12e2f600",
+            "Name": "詹姆斯麦迪逊号核潜艇",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "詹姆斯麦迪逊号",
+              "类型": "核潜艇",
+              "编号": "USS James Madison, SSBN-627",
+              "数据来源": "designation-systems_20251217/m-73"
+            }
+          }
+        ]
+      },
+      {
+        "name": "拉斐特级核潜艇",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "aec841f851b576a949672114059daef1",
+            "Name": "拉斐特级核潜艇",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "编号": "SSBN-616",
+              "数据来源": "designation-systems_20251217/m-73"
+            }
+          }
+        ]
+      },
+      {
+        "name": "洛克希德公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "4eeeb978f20ba01c5c98b83b22392e99",
+            "Name": "洛克希德公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "导弹制造",
+            "KeyProducts": "UGM73海神导弹",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-73"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "UGM73海神导弹",
+        "predicate": "替代",
+        "object": "UGM27北极星"
+      },
+      {
+        "subject": "UGM73海神导弹",
+        "predicate": "使用",
+        "object": "詹姆斯麦迪逊号核潜艇"
+      },
+      {
+        "subject": "UGM73海神导弹",
+        "predicate": "使用",
+        "object": "拉斐特级核潜艇"
+      },
+      {
+        "subject": "洛克希德公司",
+        "predicate": "制造",
+        "object": "UGM73海神导弹"
+      }
+    ]
+  }
+}

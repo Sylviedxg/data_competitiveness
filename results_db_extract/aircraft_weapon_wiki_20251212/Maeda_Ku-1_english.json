@@ -1,0 +1,143 @@
+{
+  "dealStatus": 1,
+  "task_id": "a11fe09d-33d7-485e-ba16-7aba74c8d581",
+  "text_id": "Maeda_Ku-1_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Ku1",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "21c3dcd1b7e9a436e019ff44a78ecbe7",
+            "Name": "Ku1",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "运输滑翔机",
+              "国籍": "日本",
+              "设计者": "佐藤宏教授(Professor Hiroshi Sato)",
+              "用途": "主要用于训练",
+              "主要使用者": "日本帝国陆军航空队(Imperial Japanese Army Air Force)",
+              "生产数量": "约100架",
+              "首飞时间": "1941年1月9日",
+              "衍生型号": "Maeda Ku7(该型号实际上为Ku1的放大版本)",
+              "长度": "9.75米",
+              "翼展": "16.76米",
+              "翼面积": "30.1平方米",
+              "空重": "698.5千克",
+              "最大牵引速度": "129公里/小时",
+              "最大载重能力": "8名士兵或600公斤货物",
+              "机身材料": "主要由木材和胶合板制成",
+              "尾部结构": "采用双尾梁设计,每根尾梁末端装有垂直尾翼和方向舵;尾梁之间还装有水平安定面和升降舵",
+              "起落架": "机身两侧各装有一个主轮(短轴),机身前后两端装有防滑装置",
+              "机翼结构": "三段式结构(中间部分与机身相连,两侧为逐渐变细的翼面板,用于实现滚转控制)",
+              "备注": "Ku1最初被命名为Maeda Army Type 2 Small Glider,后来正式命名为Ku1。该滑翔机几乎完全由木材制成,属于高翼布局(high-wing design)",
+              "生产背景": "由于欧洲出现了空降作战的实例,九州帝国大学工程学院的佐藤宏教授为日本帝国陆军设计了这款滑翔机。原型机由Maeda Aircraft Corporation制造,并被命名为Ku1。该机型在量产后获得了Maeda Army Type 2 Small Glider的正式名称",
+              "数据来源": "aircraft_weapon_wiki_20251212/Maeda_Ku-1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Maeda Ku7",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "5dca3aefb69017473aec09f7e7e6ca8e",
+            "Name": "Maeda Ku7",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "衍生型号": "Maeda Ku7(该型号实际上为Ku1的放大版本)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Maeda_Ku-1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "日本帝国陆军航空队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "092d6b1d426fb302b0cfab0b397bc51a",
+            "Name": "日本帝国陆军航空队",
+            "ServiceBranch": "陆军",
+            "Country": "日本",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Maeda_Ku-1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Maeda Aircraft Corporation",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "9bd02eab8272a971bfde879b1211b870",
+            "Name": "Maeda Aircraft Corporation",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "Ku1",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Maeda_Ku-1_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Ku1",
+        "predicate": "制造",
+        "object": "Maeda Aircraft Corporation"
+      },
+      {
+        "subject": "Ku1",
+        "predicate": "隶属",
+        "object": "日本帝国陆军航空队"
+      },
+      {
+        "subject": "Maeda Ku7",
+        "predicate": "衍生",
+        "object": "Ku1"
+      }
+    ]
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "dealStatus": 1,
+  "task_id": "ad6963f6-297a-4b3e-a674-cf9c8b934fad",
+  "text_id": "Type_10_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "10式主战坦克",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "7bbeda0efb76c4795edfae02f822571d",
+            "Name": "10式主战坦克",
+            "c_name": "",
+            "e_name": "",
+            "category": "主战坦克",
+            "origin_country": "日本",
+            "manufacturer": "三菱重工业公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Type_10_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "三菱重工业公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "d1f9520beadd589793dad4678a89f0b5",
+            "Name": "三菱重工业公司",
+            "Country": "日本",
+            "FoundedYear": "",
+            "BusinessScope": "制造武器装备",
+            "KeyProducts": "10式主战坦克",
+            "MajorCustomers": "日本自卫队",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Type_10_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "日本自卫队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "fe2933158ddf04dbd94598e251b8dc5f",
+            "Name": "日本自卫队",
+            "ServiceBranch": "",
+            "Country": "日本",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Type_10_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "日本钢铁公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "c223efacd3c06ba67f69fe281c32edaa",
+            "Name": "日本钢铁公司",
+            "Country": "日本",
+            "FoundedYear": "",
+            "BusinessScope": "制造武器装备",
+            "KeyProducts": "120毫米滑膛炮",
+            "MajorCustomers": "日本自卫队",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Type_10_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "10式主战坦克",
+        "predicate": "制造",
+        "object": "三菱重工业公司"
+      },
+      {
+        "subject": "10式主战坦克",
+        "predicate": "使用",
+        "object": "日本自卫队"
+      },
+      {
+        "subject": "120毫米滑膛炮",
+        "predicate": "制造",
+        "object": "日本钢铁公司"
+      }
+    ]
+  }
+}

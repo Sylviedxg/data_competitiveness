@@ -1,0 +1,123 @@
+{
+  "dealStatus": 1,
+  "task_id": "e6f5693a-333a-474b-9103-58636154f9ab",
+  "text_id": "karte095_ANAPG82V",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANAPG82(V)",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "987c2f125ba7bc08f55270f6150f42d9",
+            "Name": "ANAPG82(V)",
+            "Model": "ANAPG82(V)",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "Raytheon",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "麦道F15鹰式战斗机",
+            "Time": "2011年1月18日",
+            "Status": "",
+            "image_url": "logosRaytheon.logo.png",
+            "ExtendInfo": {
+              "频率": "X波段",
+              "探测范围": "100海里(约185公里)",
+              "工作波段": "X波段(IEEE命名方式)或I波段(北约命名方式)",
+              "继承功能": "ANAPG70",
+              "集成设备": "ANAPG79处理器、ANAPG63(V)3型号的AESA天线、全新冷却系统",
+              "优势": "更远的探测距离、更强的多目标跟踪能力、更高的精确打击性能",
+              "维护成本": "大幅降低",
+              "可靠性": "提高20倍",
+              "数据来源": "radartutorial/karte095_ANAPG82V"
+            }
+          }
+        ]
+      },
+      {
+        "name": "F15鹰式战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "c57ab80b3495e79443b132146db29a76",
+            "Name": "F15鹰式战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "F15鹰式",
+              "搭载设备": "ANAPG82(V)雷达",
+              "数据来源": "radartutorial/karte095_ANAPG82V"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "b392d265d0d8961e156555cc73f73023",
+            "Name": "Christian Wolff",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "出版雷达系统教程",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Christian Wolff",
+              "数据来源": "radartutorial/karte095_ANAPG82V"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANAPG82(V)",
+        "predicate": "使用",
+        "object": "F15鹰式战斗机"
+      },
+      {
+        "subject": "F15鹰式战斗机",
+        "predicate": "使用",
+        "object": "ANAPG82(V)"
+      },
+      {
+        "subject": "Christian Wolff",
+        "predicate": "出版",
+        "object": "ANAPG82(V)雷达系统教程"
+      }
+    ]
+  }
+}

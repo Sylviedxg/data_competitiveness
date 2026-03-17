@@ -1,0 +1,159 @@
+{
+  "dealStatus": 1,
+  "task_id": "a5a91039-752a-4720-95e5-7bb83cd00aae",
+  "text_id": "Mitsubishi_1MF9_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "三菱1MF9",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "8c4cd7276bef53a62723a4e706a92a9a",
+            "Name": "三菱1MF9",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "舰载战斗机",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "国籍": "日本",
+              "制造商": "三菱集团",
+              "生产数量": "2架",
+              "首飞时间": "1927年7月",
+              "长度": "8.443米",
+              "翼展": "10.80米",
+              "高度": "3.403米",
+              "翼面积": "41.50平方米",
+              "空重": "1,200千克",
+              "总重": "1,855千克",
+              "发动机": "1台三菱Hi V12水冷V12发动机(功率450千瓦)",
+              "最大速度": "244公里/小时(152英里/小时)",
+              "实用升限": "7,000米",
+              "上升到3,000米所需时间": "6分10秒",
+              "武器配置": "2挺7.7毫米机枪",
+              "备注": "由于固定起落架在海上迫降时存在安全隐患(水阻力可能导致飞机翻覆),因此该机型配备了可抛弃的起落架",
+              "数据来源": "aircraft_weapon_wiki_20251212/Mitsubishi_1MF9_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "三菱集团",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "1c5c490894cad051f0541d876d528b64",
+            "Name": "三菱集团",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "航空器制造",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "三菱集团",
+              "数据来源": "aircraft_weapon_wiki_20251212/Mitsubishi_1MF9_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "日本帝国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "b192a0789d468a5ae7a0d8aa416b8fa8",
+            "Name": "日本帝国海军",
+            "ServiceBranch": "海军",
+            "Country": "日本",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Mitsubishi_1MF9_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "中岛公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "70b1bbcbc07d3a6921286d2f2a1485fb",
+            "Name": "中岛公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "航空器制造",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "中岛公司",
+              "数据来源": "aircraft_weapon_wiki_20251212/Mitsubishi_1MF9_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Nakama A1N",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "4b16b3913c83ba43032908d897f02699",
+            "Name": "Nakama A1N",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "舰载战斗机",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Mitsubishi_1MF9_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "三菱1MF9",
+        "predicate": "制造",
+        "object": "三菱集团"
+      },
+      {
+        "subject": "三菱1MF9",
+        "predicate": "隶属",
+        "object": "日本帝国海军"
+      },
+      {
+        "subject": "日本帝国海军",
+        "predicate": "制造",
+        "object": "Nakama A1N"
+      }
+    ]
+  }
+}

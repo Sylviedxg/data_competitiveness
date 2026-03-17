@@ -1,0 +1,120 @@
+{
+  "dealStatus": 1,
+  "task_id": "197ae886-7a96-4cc3-835a-b52d47fded09",
+  "text_id": "Anti-Drone_System_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Drone Dome",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "528d2267925b49df470e2e1eab22a316",
+            "Name": "Drone Dome",
+            "c_name": "",
+            "e_name": "",
+            "category": "反无人机系统",
+            "origin_country": "",
+            "manufacturer": "Rafael Advanced Defense Systems",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "装备时间": "2016年",
+              "备注": "属于Rafael公司研发的一系列防空防护装备之一",
+              "数据来源": "weapon_other_wiki_20251214/Anti-Drone_System_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Rafael Advanced Defense Systems",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "5aedb1a58b1869e584decfdd070da497",
+            "Name": "Rafael Advanced Defense Systems",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "开发反无人机系统、防空防护装备",
+            "KeyProducts": "Drone Dome, Iron Dome",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Anti-Drone_System_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "RADA Electronic Industries",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "1c582f2a3ef8228b3d15ac9885a46bd1",
+            "Name": "RADA Electronic Industries",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "RPS-42雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Anti-Drone_System_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "CONTROP Precision Technologies",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "c839dda1d09188f414261752fe0b8839",
+            "Name": "CONTROP Precision Technologies",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "成像系统",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Anti-Drone_System_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Drone Dome",
+        "predicate": "制造",
+        "object": "Rafael Advanced Defense Systems"
+      },
+      {
+        "subject": "Drone Dome",
+        "predicate": "使用",
+        "object": "RPS-42雷达"
+      },
+      {
+        "subject": "Drone Dome",
+        "predicate": "使用",
+        "object": "成像系统"
+      },
+      {
+        "subject": "RPS-42雷达",
+        "predicate": "制造",
+        "object": "RADA Electronic Industries"
+      },
+      {
+        "subject": "成像系统",
+        "predicate": "制造",
+        "object": "CONTROP Precision Technologies"
+      }
+    ]
+  },
+  "error_msg": ""
+}

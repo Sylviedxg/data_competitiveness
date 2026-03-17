@@ -1,0 +1,172 @@
+{
+  "dealStatus": 1,
+  "task_id": "5eb7a4cd-1052-4ba5-b764-ed0c5b57c53b",
+  "text_id": "blu-106",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "BLU106B BKEP",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "615c5b404bbbb07f9e791a6162d77447",
+            "Name": "BLU106B BKEP",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "Textron Systems",
+            "length": "1.10米(3英尺7.5英寸)",
+            "weight": "20.4公斤(45磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "弹头直径": "8.6厘米(3.4英寸)",
+              "火箭发动机直径": "10.2厘米(4英寸)",
+              "推进方式": "固体燃料火箭",
+              "用途": "攻击跑道及加固型飞机掩体",
+              "备注": "由于成本较高,以及新型武器(如重达900公斤的BLU109B穿甲弹头)的出现,BLU106B及其配套武器系统并未实际投入服役",
+              "数据来源": "designation-systems_20251217/blu-106"
+            }
+          }
+        ]
+      },
+      {
+        "name": "CBU98B DAACM",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "221f11578e6e8dc4eb446a2c8800bd94",
+            "Name": "CBU98B DAACM",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载": "HB876反水雷弹",
+              "搭载数量": "24枚HB876反水雷弹",
+              "数据来源": "designation-systems_20251217/blu-106"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AGM109H TAAM",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "d655dc3b37fbb337c14b65728a45f614",
+            "Name": "AGM109H TAAM",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载": "BLU106B弹丸",
+              "搭载数量": "24枚BLU106B弹丸",
+              "数据来源": "designation-systems_20251217/blu-106"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AGM130B",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "45283d1d75707891989edd9f53a3ed33",
+            "Name": "AGM130B",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载": "HB876反水雷弹",
+              "搭载数量": "75枚HB876反水雷弹",
+              "数据来源": "designation-systems_20251217/blu-106"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Textron Systems",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "9f6534165001b29cb21e4eed6029eee9",
+            "Name": "Textron Systems",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "武器系统开发",
+            "KeyProducts": "BLU106B BKEP",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/blu-106"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Avco",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "d130fb0decbd68f8bbc9dd992255ed34",
+            "Name": "Avco",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "武器系统开发",
+            "KeyProducts": "BLU106B BKEP",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/blu-106"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "BLU106B BKEP",
+        "predicate": "使用",
+        "object": "CBU98B DAACM"
+      },
+      {
+        "subject": "BLU106B BKEP",
+        "predicate": "使用",
+        "object": "AGM109H TAAM"
+      },
+      {
+        "subject": "BLU106B BKEP",
+        "predicate": "使用",
+        "object": "AGM130B"
+      },
+      {
+        "subject": "Textron Systems",
+        "predicate": "制造",
+        "object": "BLU106B BKEP"
+      },
+      {
+        "subject": "Avco",
+        "predicate": "制造",
+        "object": "BLU106B BKEP"
+      }
+    ]
+  }
+}

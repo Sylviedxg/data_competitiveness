@@ -1,0 +1,125 @@
+{
+  "dealStatus": 1,
+  "task_id": "23e6ba75-be28-4365-98cf-e39aea25d253",
+  "text_id": "farside",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Farside",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "5bbfa0cdf7ef35b9e43d00512512ed71",
+            "Name": "Farside",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "Aeronutronic Systems公司",
+            "length": "7.3米(24英尺)",
+            "weight": "890公斤(1970磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "最大速度": "29,000公里/小时(18,000英里/小时)",
+              "最大飞行高度": "3200公里(2000英里)",
+              "推进系统": "第一级:4枚Thiokol Recruit火箭(每枚推力167千牛顿,燃烧时间1.56秒);第二级:1枚Thiokol Recruit火箭(推力167千牛顿,燃烧时间1.56秒);第三级:4枚Grand Central Arrow II火箭(每枚推力10.1千牛顿,燃烧时间1.78秒);第四级:1枚Grand Central Arrow II火箭(推力10.1千牛顿,燃烧时间1.78秒)",
+              "有效载荷重量": "1.433公斤(35磅)",
+              "任务": "利用固体推进技术将小型科学载荷送至尽可能高的高度;测试更大型五级运载火箭概念",
+              "数据来源": "designation-systems_20251217/farside"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Thiokol Recruit火箭",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "aa29720d71c2fb440775ec03909476b1",
+            "Name": "Thiokol Recruit火箭",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "推力": "167千牛顿",
+              "燃烧时间": "1.56秒",
+              "数据来源": "designation-systems_20251217/farside"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Grand Central Arrow II火箭",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "fdc63f8c5f9f1bcec6bac4fa40c1e001",
+            "Name": "Grand Central Arrow II火箭",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "推力": "10.1千牛顿",
+              "燃烧时间": "1.78秒",
+              "数据来源": "designation-systems_20251217/farside"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Aeronutronic Systems公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "6228511b694048658da4dfac5faef850",
+            "Name": "Aeronutronic Systems公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "研制研究火箭",
+            "KeyProducts": "Farside研究火箭",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/farside"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Aeronutronic Systems公司",
+        "predicate": "制造",
+        "object": "Farside"
+      },
+      {
+        "subject": "Farside",
+        "predicate": "使用",
+        "object": "Thiokol Recruit火箭"
+      },
+      {
+        "subject": "Farside",
+        "predicate": "使用",
+        "object": "Grand Central Arrow II火箭"
+      },
+      {
+        "subject": "Farside",
+        "predicate": "发射",
+        "object": "埃尼威托克岛"
+      }
+    ]
+  }
+}

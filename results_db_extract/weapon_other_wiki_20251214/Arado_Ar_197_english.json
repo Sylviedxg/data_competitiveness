@@ -1,0 +1,197 @@
+{
+  "dealStatus": 1,
+  "task_id": "5bea7b5e-4b1a-4ecb-a63f-8a132a1de3d5",
+  "text_id": "Arado_Ar_197_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "阿拉多Ar 197",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "c5e5977a55de57e94f33ee46a10cb64c",
+            "Name": "阿拉多Ar 197",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "海军战斗机",
+              "制造商": "阿拉多飞机制造公司(Arado Flugzeugwerke)",
+              "状态": "原型机",
+              "主要使用者": "德国空军",
+              "生产数量": "3架",
+              "首飞时间": "1937年春季",
+              "开发背景": "基于阿拉多Ar 68H机型进行改进",
+              "所属类别": "海军战斗机",
+              "数据来源": "weapon_other_wiki_20251214/Arado_Ar_197_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "8b635c260b42afa8800fa299d8b7362f",
+            "Name": "德国空军",
+            "ServiceBranch": "空军",
+            "Country": "德国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Arado_Ar_197_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "格拉夫齐柏林号",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "6a3b4c65642af0d8e6ac43b8e3aa466a",
+            "Name": "格拉夫齐柏林号",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "航空母舰",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Arado_Ar_197_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MG 17",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "6aa3344b777e77fd37ba5dd094ba4e66",
+            "Name": "MG 17",
+            "c_name": "",
+            "e_name": "",
+            "category": "机枪",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "射速": "500发/分钟",
+              "数据来源": "weapon_other_wiki_20251214/Arado_Ar_197_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MG FF",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "f7d2c6981ed33e3e01ffac6b80494f13",
+            "Name": "MG FF",
+            "c_name": "",
+            "e_name": "",
+            "category": "火炮",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "射速": "500发/分钟",
+              "数据来源": "weapon_other_wiki_20251214/Arado_Ar_197_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SC50",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "6ca1005e15bfa85dbf16dc16cd37191a",
+            "Name": "SC50",
+            "c_name": "",
+            "e_name": "",
+            "category": "炸弹",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "50公斤",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Arado_Ar_197_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "阿拉多Ar 197",
+        "predicate": "使用",
+        "object": "MG 17"
+      },
+      {
+        "subject": "阿拉多Ar 197",
+        "predicate": "使用",
+        "object": "MG FF"
+      },
+      {
+        "subject": "阿拉多Ar 197",
+        "predicate": "使用",
+        "object": "SC50"
+      },
+      {
+        "subject": "阿拉多Ar 197",
+        "predicate": "设计用于",
+        "object": "格拉夫齐柏林号"
+      },
+      {
+        "subject": "德国空军",
+        "predicate": "使用",
+        "object": "阿拉多Ar 197"
+      }
+    ]
+  },
+  "error_msg": ""
+}

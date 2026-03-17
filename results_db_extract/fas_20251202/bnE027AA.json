@@ -1,0 +1,163 @@
+{
+  "dealStatus": 1,
+  "task_id": "69de7f36-cdc5-44a8-b706-cb2b7ceaec3e",
+  "text_id": "bnE027AA",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "M113A1型主战坦克",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "48b2936e1ae5219fd935af8b9a5bc27b",
+            "Name": "M113A1型主战坦克",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "导航系统": "配备",
+              "数据来源": "fas_20251202/bnE027AA"
+            }
+          }
+        ]
+      },
+      {
+        "name": "XM901型牵引车",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "dc69498d070e7f42770a6b4983aa1763",
+            "Name": "XM901型牵引车",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "夜视设备": "适配",
+              "数据来源": "fas_20251202/bnE027AA"
+            }
+          }
+        ]
+      },
+      {
+        "name": "四网通信系统",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "66165f77ac0b5db261602c2445e59f83",
+            "Name": "四网通信系统",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "全履带式装甲车辆",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/bnE027AA"
+            }
+          }
+        ]
+      },
+      {
+        "name": "全履带式装甲车辆",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "40cbb35882ec9826c985e50c12c6f0bd",
+            "Name": "全履带式装甲车辆",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "具备火力支援功能，同时可作为人员运输工具",
+              "导航系统": "M113A1型主战坦克的导航系统",
+              "适配设备": "XM901型牵引车夜视设备",
+              "通信系统": "四网通信系统",
+              "用途": "由装甲部队机械化部队或装甲骑兵单位的火力支援小组使用",
+              "运输方式": "C130型运输车辆",
+              "数据来源": "fas_20251202/bnE027AA"
+            }
+          }
+        ]
+      },
+      {
+        "name": "C130型运输车辆",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "32f00bfdb8c99925e3f5d9bf106e56b3",
+            "Name": "C130型运输车辆",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "用途": "运输全履带式装甲车辆",
+              "数据来源": "fas_20251202/bnE027AA"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "全履带式装甲车辆",
+        "predicate": "使用",
+        "object": "四网通信系统"
+      },
+      {
+        "subject": "全履带式装甲车辆",
+        "predicate": "使用",
+        "object": "M113A1型主战坦克的导航系统"
+      },
+      {
+        "subject": "全履带式装甲车辆",
+        "predicate": "适配",
+        "object": "XM901型牵引车夜视设备"
+      },
+      {
+        "subject": "全履带式装甲车辆",
+        "predicate": "运输",
+        "object": "C130型运输车辆"
+      }
+    ]
+  }
+}

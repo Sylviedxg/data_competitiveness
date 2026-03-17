@@ -1,0 +1,118 @@
+{
+  "dealStatus": 1,
+  "task_id": "bd7d44ce-e291-4d72-b767-f3d6aeefb46f",
+  "text_id": "L_Intrépide_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "LIntrpide",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "0ae9a62db12593ef0f07eaaf5ce00575",
+            "Name": "LIntrpide",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "法国",
+            "manufacturer": "Compagnie dArostiers",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "直径": "9.8米",
+              "木质驾驶舱尺寸": "1.14米0.75米",
+              "栏杆高度": "1.05米",
+              "历史": "可追溯至1795年",
+              "使用时间": "1795年交付给法国军队使用",
+              "最后一次飞行时间": "1796年9月",
+              "现状": "保存在维也纳的s Museum博物馆中供公众参观",
+              "参与事件": "1795年的美因茨战役(Siege of Mainz)",
+              "数据来源": "aircraft_weapon_wiki_20251212/L_Intrépide_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Compagnie dArostiers",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "3a993562db4ca5b359d9895be0dd4f0d",
+            "Name": "Compagnie dArostiers",
+            "Country": "法国",
+            "FoundedYear": "",
+            "BusinessScope": "制造热气球",
+            "KeyProducts": "LIntrpide",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/L_Intrépide_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "维也纳的s Museum博物馆",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "3cd12be4bc2d5111f3073f23a4a51d0a",
+            "Name": "维也纳的s Museum博物馆",
+            "Location": "维也纳",
+            "Description": "保存LIntrpide热气球供公众参观",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/L_Intrépide_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美因茨战役",
+        "type": "事件",
+        "attributes": [
+          {
+            "ID": "e0fb97ba7cb6ab35c9c69a05cef12e4d",
+            "Name": "美因茨战役",
+            "event_name": "美因茨战役",
+            "event_type": "军事行动",
+            "occurrence_time": "1795年",
+            "location": "美因茨",
+            "initiator": "",
+            "participant": "LIntrpide热气球",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/L_Intrépide_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "LIntrpide",
+        "predicate": "制造",
+        "object": "Compagnie dArostiers"
+      },
+      {
+        "subject": "LIntrpide",
+        "predicate": "参与",
+        "object": "美因茨战役"
+      },
+      {
+        "subject": "LIntrpide",
+        "predicate": "位于",
+        "object": "维也纳的s Museum博物馆"
+      },
+      {
+        "subject": "Compagnie dArostiers",
+        "predicate": "隶属",
+        "object": "法国热气球部队"
+      }
+    ]
+  }
+}

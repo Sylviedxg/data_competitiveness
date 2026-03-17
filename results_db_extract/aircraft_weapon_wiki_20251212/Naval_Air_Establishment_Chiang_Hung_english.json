@@ -1,0 +1,106 @@
+{
+  "dealStatus": 1,
+  "task_id": "cd71eb82-5ca4-4f06-9cf1-105f94d951a7",
+  "text_id": "Naval_Air_Establishment_Chiang_Hung_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "江鸿",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "e587a0f67296d1770697f45b9c54d429",
+            "Name": "江鸿",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "侦察水上飞机",
+              "制造商": "航空航天制造商",
+              "使用单位": "中国海军",
+              "生产数量": "2架",
+              "设计特点": "这款飞机是为中国海军在20世纪20年代末研发的侦察型水上飞机,采用传统的双翼结构(双翼机),机翼呈单层排列翼展相等;驾驶舱与观察员座位并排布置(开放式座舱设计)。起落装置为双浮筒式。",
+              "最大飞行速度": "177公里/小时(110英里/小时,96节)",
+              "着陆速度": "85公里/小时(53英里/小时,46节)",
+              "实用升限": "4,700米(15,500英尺)",
+              "爬升率": "2.61米/秒(514英尺/分钟)",
+              "达到3,050米高度所需时间": "31分钟",
+              "翼载荷": "37.6公斤/平方米",
+              "功率重量比": "9.58公斤/千瓦(15.75磅/马力)",
+              "历史背景": "江鸿水上飞机由航空航天制造商(Aerospace Manufacturer)专为中国人民解放军海军设计并制造。其名称江鸿在中文中意为江中的天鹅",
+              "数据来源": "aircraft_weapon_wiki_20251212/Naval_Air_Establishment_Chiang_Hung_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "航空航天制造商",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "49b2e9a8a9f1679c19a1b1b6f3cd4457",
+            "Name": "航空航天制造商",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "制造飞机",
+            "KeyProducts": "江鸿水上飞机",
+            "MajorCustomers": "中国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Naval_Air_Establishment_Chiang_Hung_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "中国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "177173ea4735a02d949a814f5d2c5cab",
+            "Name": "中国海军",
+            "ServiceBranch": "海军",
+            "Country": "中国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Naval_Air_Establishment_Chiang_Hung_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "江鸿",
+        "predicate": "制造",
+        "object": "航空航天制造商"
+      },
+      {
+        "subject": "江鸿",
+        "predicate": "驻扎",
+        "object": "中国海军"
+      },
+      {
+        "subject": "航空航天制造商",
+        "predicate": "制造",
+        "object": "江鸿"
+      }
+    ]
+  }
+}

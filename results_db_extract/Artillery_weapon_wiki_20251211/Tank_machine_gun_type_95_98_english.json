@@ -1,0 +1,65 @@
+{
+  "dealStatus": 1,
+  "task_id": "8f3975da-dfd6-4cae-8bde-414e2041d299",
+  "text_id": "Tank_machine_gun_type_95_98_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Prototypa公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a2a74583db6f004cfa16442c3bcee9f9",
+            "Name": "Prototypa公司",
+            "Country": "捷克共和国",
+            "FoundedYear": "",
+            "BusinessScope": "设计武器装备",
+            "KeyProducts": "9598型机枪",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Artillery_weapon_wiki_20251211/Tank_machine_gun_type_95_98_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "T72坦克",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "7d89370863dee5ec5588727fd36eedf5",
+            "Name": "T72坦克",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "捷克",
+            "manufacturer": "Prototypa公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "敌我类型": "友方",
+              "数据来源": "Artillery_weapon_wiki_20251211/Tank_machine_gun_type_95_98_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Prototypa公司",
+        "predicate": "制造",
+        "object": "9598型机枪"
+      },
+      {
+        "subject": "9598型机枪",
+        "predicate": "使用",
+        "object": "T72坦克"
+      }
+    ]
+  }
+}

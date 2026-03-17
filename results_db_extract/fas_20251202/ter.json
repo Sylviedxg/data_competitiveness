@@ -1,0 +1,107 @@
+{
+  "dealStatus": 1,
+  "task_id": "5fc7d82c-6a61-4664-912b-e9b32d821d55",
+  "text_id": "ter",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "BRU42三联弹射架",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "2e15ba5d2ecf6749e1d7d4ce46eaebc4",
+            "Name": "BRU42三联弹射架",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Marvin Engineering公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "TER9A",
+              "结构": "适配器组件、三个弹射单元、线束、专用航空硬件配件",
+              "最大挂载数量": "三枚炸弹",
+              "悬挂接头间距": "14英寸",
+              "释放方式": "触发特定装置驱动活塞弹出",
+              "安全装置": "安全止动杆",
+              "改进版本": "改进型BRU42版本",
+              "控制方式": "电子控制单元",
+              "数据来源": "fas_20251202/ter"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Marvin Engineering公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "70326aa44bac9953dd1ead56965a3cfe",
+            "Name": "Marvin Engineering公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "生产弹射架等武器装备",
+            "KeyProducts": "BRU42三联弹射架",
+            "MajorCustomers": "美国海军、美国空军、多个外国政府",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Marvin Engineering公司",
+              "数据来源": "fas_20251202/ter"
+            }
+          }
+        ]
+      },
+      {
+        "name": "F16战机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "76768ff2e29d2437c511d0ffd75907da",
+            "Name": "F16战机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/ter"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "BRU42三联弹射架",
+        "predicate": "制造",
+        "object": "Marvin Engineering公司"
+      },
+      {
+        "subject": "BRU42三联弹射架",
+        "predicate": "使用",
+        "object": "F16战机"
+      },
+      {
+        "subject": "Marvin Engineering公司",
+        "predicate": "制造",
+        "object": "BRU42三联弹射架"
+      }
+    ]
+  }
+}

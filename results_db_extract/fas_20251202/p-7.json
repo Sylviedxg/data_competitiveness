@@ -1,0 +1,134 @@
+{
+  "dealStatus": 1,
+  "task_id": "1659c66d-4fc0-46dc-81e3-c639af6107e6",
+  "text_id": "p-7",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "P7远程反潜巡逻机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "b5db246824c04366a9ce74f35fd9b9f2",
+            "Name": "P7远程反潜巡逻机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "P7",
+            "category_code": "",
+            "category_name": "远程反潜巡逻机",
+            "country_code": "",
+            "country_name": "美国",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "1988年10月",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "P7远程反潜巡逻机",
+              "英文名称": "LRAACA",
+              "所属军种": "海军",
+              "数据来源": "fas_20251202/p-7"
+            }
+          }
+        ]
+      },
+      {
+        "name": "P3猎户座飞机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "ba009c4084cab4fcbb9e670d4b004fbf",
+            "Name": "P3猎户座飞机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "P3",
+            "category_code": "",
+            "category_name": "反潜巡逻机",
+            "country_code": "",
+            "country_name": "美国",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "P3猎户座飞机",
+              "英文名称": "P3 Orion",
+              "所属军种": "海军",
+              "数据来源": "fas_20251202/p-7"
+            }
+          }
+        ]
+      },
+      {
+        "name": "洛克希德公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "3fc3fbd1fef814b2bbfca916ca02e2ff",
+            "Name": "洛克希德公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "P3系列飞机",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "洛克希德公司",
+              "数据来源": "fas_20251202/p-7"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "dc90734943b5502c4dcc0e87f1e75b26",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/p-7"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "P7远程反潜巡逻机",
+        "predicate": "替代",
+        "object": "P3猎户座飞机"
+      },
+      {
+        "subject": "美国海军",
+        "predicate": "选定",
+        "object": "洛克希德公司"
+      },
+      {
+        "subject": "洛克希德公司",
+        "predicate": "制造",
+        "object": "P7远程反潜巡逻机"
+      },
+      {
+        "subject": "美国海军",
+        "predicate": "使用",
+        "object": "P3猎户座飞机"
+      }
+    ]
+  }
+}

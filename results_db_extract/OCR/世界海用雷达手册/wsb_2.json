@@ -1,0 +1,104 @@
+{
+  "dealStatus": 1,
+  "task_id": "f13b8525-a58e-4d5d-b1b1-b00362fef258",
+  "text_id": "未识别型号_2",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "船帆",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "c90544a9185f9a02ecf6defcf45753f1",
+            "Name": "船帆",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "330km(最大) 150km(对中空飞机) 90km(对低空飞机)",
+            "Altitude": "",
+            "Diameter": "大型钝角形网状抛物面反射体",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "1961 年",
+            "Status": "退役",
+            "image_url": "https：//pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl//526ab4d7-fe67-4db5-9ff0-37520593c598/markdown_55/imgs/img_in_image_box_667_543_1091_852.jpg?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2025-11-20T07%3A36%3A08Z%2F-1%2F%2F2195ab1009d682158c1f83b8c8b37765819d2a125588430faca7be90a4fd12ff",
+            "ExtendInfo": {
+              "功能": "远程对空和对海搜索雷达",
+              "频段及频率": "D 或 E/F",
+              "装备情况": "曾装备俄罗斯 W 级常规动力警戒潜艇",
+              "装备舰型": "潜艇",
+              "技术特点": "雷达天线采用大型钝角形网状抛物面反射体，呈橘皮状，后面接U形支架，安装在管状旋转基座上，采用喇叭馈源。天线可以折叠和收缩。通常与“停车灯”(Stop Light)宽带无源电子对抗雷达配合使用。",
+              "天馈线": "天线类别：钝角形网状抛物面反射体；馈源形式：喇叭",
+              "数据来源": "世界海用雷达手册/wsb_2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "停车灯",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "64dfe849d34dc2b06987b33720e36585",
+            "Name": "停车灯",
+            "c_name": "停车灯",
+            "e_name": "Stop Light",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类别": "宽带无源电子对抗雷达",
+              "数据来源": "世界海用雷达手册/wsb_2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "俄罗斯",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "4227e3ae831c8899c68671e6f1f94946",
+            "Name": "俄罗斯",
+            "Code": "RUSSIA",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "世界海用雷达手册/wsb_2"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "船帆",
+        "predicate": "协同",
+        "object": "停车灯"
+      },
+      {
+        "subject": "船帆",
+        "predicate": "使用",
+        "object": "俄罗斯 W 级常规动力警戒潜艇"
+      }
+    ]
+  }
+}

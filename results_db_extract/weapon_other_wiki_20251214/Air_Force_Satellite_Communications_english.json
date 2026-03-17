@@ -1,0 +1,132 @@
+{
+  "dealStatus": 1,
+  "task_id": "da0db34a-a08c-4c8f-a783-9730c119dc07",
+  "text_id": "Air_Force_Satellite_Communications_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "空军卫星通信系统",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "d8c8c9a052249c3d7149d4150abdff6d",
+            "Name": "空军卫星通信系统",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "美国",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "空军卫星通信系统",
+              "英文名称": "AFSATCOM",
+              "作用": "向全球用户快速传递信息",
+              "建立时期": "冷战时期",
+              "主要目的": "确保战略空军司令部能够及时接收到紧急行动指令",
+              "数据来源": "weapon_other_wiki_20251214/Air_Force_Satellite_Communications_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "舰队卫星通信系统",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "122119c17ea6a0c3ac15bfbdcd8833b1",
+            "Name": "舰队卫星通信系统",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "舰队卫星通信系统",
+              "英文名称": "FLTSATCOM",
+              "所属国家": "美国",
+              "所属部队": "美国海军",
+              "使用方式": "提供租赁式转发器",
+              "数据来源": "weapon_other_wiki_20251214/Air_Force_Satellite_Communications_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "战略空军司令部",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "b1186a564b0a6a1241992156a60996d2",
+            "Name": "战略空军司令部",
+            "ServiceBranch": "空军",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "美国",
+              "国家代码": "US",
+              "数据来源": "weapon_other_wiki_20251214/Air_Force_Satellite_Communications_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "46fb4d579458caba00ae64d175232ae1",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "美国",
+              "国家代码": "US",
+              "数据来源": "weapon_other_wiki_20251214/Air_Force_Satellite_Communications_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "空军卫星通信系统",
+        "predicate": "使用",
+        "object": "舰队卫星通信系统"
+      },
+      {
+        "subject": "战略空军司令部",
+        "predicate": "隶属",
+        "object": "美国空军"
+      },
+      {
+        "subject": "舰队卫星通信系统",
+        "predicate": "隶属",
+        "object": "美国海军"
+      }
+    ]
+  },
+  "error_msg": ""
+}

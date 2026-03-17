@@ -1,0 +1,173 @@
+{
+  "dealStatus": 1,
+  "task_id": "18d581b9-08cd-4d72-8796-0fa94a341f60",
+  "text_id": "DFW_R.II_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "DFW R.II",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "42d5cccd938f5600b719729f3d524c22",
+            "Name": "DFW R.II",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "轰炸机",
+              "制造商": "德国飞机制造公司(Deutsche Flugzeugwerke)",
+              "主要使用者": "德国空军(Luftstreitkrfte)",
+              "生产数量": "3架",
+              "首飞时间": "1917年9月17日",
+              "公司内部代号": "T26 II",
+              "长度": "20.93米",
+              "翼展": "35.06米",
+              "高度": "6.4米",
+              "翼面积": "266平方米",
+              "空重": "8,634千克",
+              "总重": "11,693千克",
+              "燃油容量": "2,450升",
+              "动力系统": "4台梅赛德斯D.IVa水冷直列式活塞发动机(每台功率190千瓦/260马力)",
+              "螺旋桨": "双叶螺旋桨,直径3.5米",
+              "最大飞行速度": "135公里/小时(84英里/小时)",
+              "升空时间": "58分钟(升至2,000米高度)",
+              "翼载荷": "44千克/平方米",
+              "武器配置": "机头腹部及背部均配备了枪炮装置",
+              "机组人员": "5人",
+              "数据来源": "aircraft_weapon_wiki_20251212/DFW_R.II_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国飞机制造公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "6ce679c5913fcda36d3d6a579cc4bc48",
+            "Name": "德国飞机制造公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "德国飞机制造公司(Deutsche Flugzeugwerke)",
+              "数据来源": "aircraft_weapon_wiki_20251212/DFW_R.II_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "ec078c0d07c93d4f4daea54b5bedde27",
+            "Name": "德国空军",
+            "ServiceBranch": "空军",
+            "Country": "德国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/DFW_R.II_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国帝国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "2adf39a9c02f4382efefd85ec295eb23",
+            "Name": "德国帝国陆军",
+            "ServiceBranch": "",
+            "Country": "德国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/DFW_R.II_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国帝国航空队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "74ffd459dc139cb7e43befb0444987f8",
+            "Name": "德国帝国航空队",
+            "ServiceBranch": "",
+            "Country": "德国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/DFW_R.II_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "梅赛德斯D.IVa",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "f19ecf5084e5295f37ce5d4e3862fa27",
+            "Name": "梅赛德斯D.IVa",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "德国",
+            "manufacturer": "梅赛德斯",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功率": "190千瓦/260马力",
+              "数据来源": "aircraft_weapon_wiki_20251212/DFW_R.II_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "DFW R.II",
+        "predicate": "制造",
+        "object": "德国飞机制造公司"
+      },
+      {
+        "subject": "DFW R.II",
+        "predicate": "隶属",
+        "object": "德国帝国航空队"
+      },
+      {
+        "subject": "DFW R.II",
+        "predicate": "使用",
+        "object": "德国空军"
+      },
+      {
+        "subject": "梅赛德斯D.IVa",
+        "predicate": "使用",
+        "object": "DFW R.II"
+      }
+    ]
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "dealStatus": 1,
+  "task_id": "17b912f6-a531-4e96-8608-024105c5d45d",
+  "text_id": "AN_ALQ-218_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANALQ218",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "9696059ffaa29ec62dfce8ac3fc9ddd6",
+            "Name": "ANALQ218",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "诺斯罗普格鲁曼公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "使用国家/军种": "美国海军(US Navy)",
+              "应用平台": "EA18G Growler飞机",
+              "系统功能": "被动式雷达预警接收器，属于电子战支持措施(Electronic Warfare Support Measures)，用于收集电子信号情报(Electronic Signals Intelligence, ELINT)，检测、识别、定位并分析射频(Radio Frequency)信号源",
+              "版本": "ANALQ218(V)2",
+              "所属机型系列": "EA18G Growler",
+              "应用场景": "部署在美国海军的EA18G Growler战机上，该机型已取代早期的EA6B Prowler；早期版本安装在EA6B Prowler上，后升级整合到EA18G的机载电子攻击系统(Airborne Electronic Attack, AEA)中；可应用于无人机(Unmanned Aerial Vehicles, UAV)",
+              "相关设备": "ANALQ249下一代干扰器(Next Generation Jammer, NGJMB)",
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/AN_ALQ-218_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "EA18G Growler",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "21f13ebef45969fb53ed5d0205c93d43",
+            "Name": "EA18G Growler",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "美国",
+            "country_name": "美国",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "是",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属机型系列": "FA18E Super Hornet",
+              "应用平台": "ANALQ218",
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/AN_ALQ-218_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "EA6B Prowler",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "bd3add6821c95e2bd8cfbddaeac8023c",
+            "Name": "EA6B Prowler",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "美国",
+            "country_name": "美国",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "是",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "应用平台": "ANALQ218（早期版本）",
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/AN_ALQ-218_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "诺斯罗普格鲁曼公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "45c405c8a618f465b11ca49160ac5e22",
+            "Name": "诺斯罗普格鲁曼公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "国防系统、电子战系统、雷达、通信系统等",
+            "KeyProducts": "ANALQ218(V)2",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/AN_ALQ-218_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ANALQ249下一代干扰器",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "286bcd5570dacbc01459aca9b17840ad",
+            "Name": "ANALQ249下一代干扰器",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "ANALQ249下一代干扰器",
+              "别名": "Next Generation Jammer (NGJMB)",
+              "相关设备": "ANALQ218",
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/AN_ALQ-218_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANALQ218",
+        "predicate": "使用",
+        "object": "EA18G Growler"
+      },
+      {
+        "subject": "ANALQ218",
+        "predicate": "制造",
+        "object": "诺斯罗普格鲁曼公司"
+      },
+      {
+        "subject": "ANALQ218",
+        "predicate": "使用",
+        "object": "美国海军"
+      },
+      {
+        "subject": "ANALQ218",
+        "predicate": "集成",
+        "object": "ANALQ249下一代干扰器"
+      },
+      {
+        "subject": "EA18G Growler",
+        "predicate": "替代",
+        "object": "EA6B Prowler"
+      },
+      {
+        "subject": "EA6B Prowler",
+        "predicate": "使用",
+        "object": "ANALQ218"
+      },
+      {
+        "subject": "ANALQ218",
+        "predicate": "升级",
+        "object": "EA18G Growler"
+      }
+    ]
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "dealStatus": 1,
+  "task_id": "8d9e881c-94ae-472f-8861-dd776f500a78",
+  "text_id": "man-sm-agm154-010213",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "JSOW Unitary",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "8bd0144b3a4eb5fafe65b222cbc214d3",
+            "Name": "JSOW Unitary",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "雷神公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "杀伤力": "更高",
+              "精度": "更高",
+              "制导系统": "红外成像制导系统",
+              "制导技术": "自主目标锁定(ATA)技术",
+              "搭载平台": "FA18 Hornet战斗机",
+              "测试设施": "雷神设施",
+              "测试目标": "建筑物、发电厂、变电站、机场设施",
+              "测试时间": "2001年2月13日",
+              "测试阶段": "第二阶段飞行测试",
+              "测试地点": "亚利桑那州图森市",
+              "测试机构": "美国海军航空兵部(NAVAIR)公共事务办公室(PEO(W))",
+              "测试内容": "自主目标锁定与跟踪功能",
+              "测试平台": "Convair 580飞机",
+              "后续测试地点": "加利福尼亚州China Lake的海军航空战中心",
+              "后续测试时间": "今年夏季",
+              "研发计划": "持续到2002财年",
+              "生产计划": "2003财年启动低产量生产",
+              "管理机构": "常规打击武器项目办公室(Conventional Strike Weapons Program Office)",
+              "所属办公室": "打击武器与无人航空项目执行办公室(Program Executive Office, PEO(W))",
+              "数据来源": "fas_20251202/man-sm-agm154-010213"
+            }
+          }
+        ]
+      },
+      {
+        "name": "雷神公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "78584b5462db5e47f6c8cf45794f5dc7",
+            "Name": "雷神公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "武器系统开发",
+            "KeyProducts": "JSOW Unitary",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/man-sm-agm154-010213"
+            }
+          }
+        ]
+      },
+      {
+        "name": "FA18 Hornet",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "f8f69041f21822977447f1474cdd4077",
+            "Name": "FA18 Hornet",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "FA18",
+            "category_code": "",
+            "category_name": "Hornet",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "是",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "美国",
+              "数据来源": "fas_20251202/man-sm-agm154-010213"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Convair 580",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "d5a4138335a1e9b5948900b7ecec648c",
+            "Name": "Convair 580",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "Convair 580",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "是",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "美国",
+              "数据来源": "fas_20251202/man-sm-agm154-010213"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "JSOW Unitary",
+        "predicate": "制造",
+        "object": "雷神公司"
+      },
+      {
+        "subject": "JSOW Unitary",
+        "predicate": "使用",
+        "object": "FA18 Hornet"
+      },
+      {
+        "subject": "JSOW Unitary",
+        "predicate": "测试",
+        "object": "Convair 580"
+      },
+      {
+        "subject": "JSOW Unitary",
+        "predicate": "测试",
+        "object": "亚利桑那州图森市"
+      },
+      {
+        "subject": "JSOW Unitary",
+        "predicate": "管理",
+        "object": "常规打击武器项目办公室"
+      },
+      {
+        "subject": "常规打击武器项目办公室",
+        "predicate": "隶属",
+        "object": "打击武器与无人航空项目执行办公室"
+      }
+    ]
+  }
+}

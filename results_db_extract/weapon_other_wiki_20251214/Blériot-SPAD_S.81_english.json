@@ -1,0 +1,127 @@
+{
+  "dealStatus": 1,
+  "task_id": "7c8f0aba-595a-4b7d-a8e0-84590f422b30",
+  "text_id": "Blériot-SPAD_S.81_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Blriot-SPAD S.81",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "91cbc0f779d369b4da3b584c924b321e",
+            "Name": "Blriot-SPAD S.81",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "战斗机",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Blriot",
+              "主要使用者": "法国空军",
+              "生产数量": "约85架",
+              "首飞时间": "1923年3月13日",
+              "数据来源": "weapon_other_wiki_20251214/Blériot-SPAD_S.81_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "法国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "8204a3b263ee5fb63870c5c460a23d60",
+            "Name": "法国空军",
+            "ServiceBranch": "空军",
+            "Country": "法国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Blériot-SPAD_S.81_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Blriot",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "3f6cbf87bd67067797186b867637936d",
+            "Name": "Blriot",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "战斗机制造",
+            "KeyProducts": "Blriot-SPAD S.81",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Blériot-SPAD_S.81_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Dewoitine D.1",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "86601286a18564722ab086b5e78826e8",
+            "Name": "Dewoitine D.1",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "战斗机",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Blériot-SPAD_S.81_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Blriot-SPAD S.81",
+        "predicate": "制造",
+        "object": "Blriot"
+      },
+      {
+        "subject": "Blriot-SPAD S.81",
+        "predicate": "使用",
+        "object": "法国空军"
+      },
+      {
+        "subject": "法国空军",
+        "predicate": "订购",
+        "object": "Blriot-SPAD S.81"
+      }
+    ]
+  },
+  "error_msg": ""
+}

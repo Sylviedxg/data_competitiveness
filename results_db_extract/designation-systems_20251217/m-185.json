@@ -1,0 +1,92 @@
+{
+  "dealStatus": 1,
+  "task_id": "e2d7a4e5-a23d-438f-b722-8133adebf556",
+  "text_id": "m-185",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "QinetiQ",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "9025bd9fbadbb274a6bcec872ba573b0",
+            "Name": "QinetiQ",
+            "Country": "英国",
+            "FoundedYear": "",
+            "BusinessScope": "生产空中靶机",
+            "KeyProducts": "MQM185 Banshee Jet 80",
+            "MajorCustomers": "美国陆军",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "QinetiQ",
+              "数据来源": "designation-systems_20251217/m-185"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MQM185 Banshee Jet 80",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "d75d5c946e4d9d5ac32b2e033c639b1a",
+            "Name": "MQM185 Banshee Jet 80",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "英国",
+            "manufacturer": "QinetiQ",
+            "length": "2.49 米(8 英尺 2 英寸)",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "翼展": "2.85 米(9 英尺 5 英寸)",
+              "高度": "0.78 米(2 英尺 6 英寸)",
+              "速度": "720 公里/小时(450 英里/小时)",
+              "航程": "100 公里(60 英里)",
+              "最大飞行高度": "9000 米(30000 英尺)",
+              "推进系统": "2 台涡轮喷气发动机(每台输出 440 牛顿推力)",
+              "飞行高度范围": "6 米至 9000 米",
+              "任务持续时间": "45 分钟",
+              "可安装设备": "红外发射器、干扰箔条投放装置、主动雷达增强装置、敌我识别应答器",
+              "适用场景": "评估各类空对空及地对空导弹及火炮系统的性能与作战准备状态",
+              "更新日期": "2024 年 1 月 3 日",
+              "数据来源": "designation-systems_20251217/m-185"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "366928e0eaa6356f8325a9d3f43c98b1",
+            "Name": "美国陆军",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-185"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "QinetiQ",
+        "predicate": "制造",
+        "object": "MQM185 Banshee Jet 80"
+      },
+      {
+        "subject": "美国陆军",
+        "predicate": "使用",
+        "object": "MQM185 Banshee Jet 80"
+      }
+    ]
+  }
+}

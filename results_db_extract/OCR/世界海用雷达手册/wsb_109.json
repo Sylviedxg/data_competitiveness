@@ -1,0 +1,102 @@
+{
+  "dealStatus": 1,
+  "task_id": "ffed3c40-0df3-4b03-a4e4-0ecd0cb68f7d",
+  "text_id": "未识别型号_109",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Decca",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "ec2f1400a5eb05a61eb6d83b29ac5b79",
+            "Name": "Decca",
+            "Model": "DRBN 34A",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "对海搜索、导航",
+              "体制": "脉冲",
+              "技术特点": "船用固态导航雷达，采用了新型调制器、本振、能改善抗雨杂波特性的对数接收机以及特殊的干扰抑制电路等。通过更换组件可以进行快速检修，具有较高的可靠性",
+              "类型": "导航系统",
+              "性能参数": "作用距离 25m(最小) 110km(最大) 精度 距离：75m 方位： <1°",
+              "天馈线": "波束宽度：方位 0.8° 仰角 15°",
+              "发射机": "峰值功率：25kW 脉冲宽度：0.05μs，0.75μs，1μs 重复频率 850Hz，1700Hz，3400Hz",
+              "数据来源": "世界海用雷达手册/wsb_109"
+            }
+          }
+        ]
+      },
+      {
+        "name": "南京船舶雷达研究所",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "ee8f093289232acec98466bf38bc56e3",
+            "Name": "南京船舶雷达研究所",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "研制厂商",
+              "数据来源": "世界海用雷达手册/wsb_109"
+            }
+          }
+        ]
+      },
+      {
+        "name": "总参谋部第四部",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "e59ec6f782eb5cd32ebed871d4b7bd7c",
+            "Name": "总参谋部第四部",
+            "ServiceBranch": "总参谋部",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "世界海用雷达手册/wsb_109"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "南京船舶雷达研究所",
+        "predicate": "制造",
+        "object": "Decca"
+      },
+      {
+        "subject": "总参谋部第四部",
+        "predicate": "出版",
+        "object": "外军作战平台电子装备大全"
+      }
+    ]
+  }
+}

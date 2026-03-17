@@ -1,0 +1,77 @@
+{
+  "dealStatus": 1,
+  "task_id": "15ee3d7b-ead3-46c3-bfa0-49913fc3d067",
+  "text_id": "nsa",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "新型战略飞机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "52718dac2365cfec27f40bb341d5dcdf",
+            "Name": "新型战略飞机",
+            "acquire_time": "资料来源: [新型战略飞机(NSA)](https://www.lockheedmartin.com/aircraft/nsa/)",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "战略飞机",
+            "category_code": "",
+            "category_name": "战略飞机",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "是",
+            "friend_foe": "军用",
+            "update_time": "资料来源: [新型战略飞机(NSA)](https://www.lockheedmartin.com/aircraft/nsa/)",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "新型战略飞机",
+              "英文名称": "NSA",
+              "所属国家名称": "美国",
+              "数据来源": "fas_20251202/nsa"
+            }
+          }
+        ]
+      },
+      {
+        "name": "洛克希德马丁航空系统公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "15ac732cb052001c955e20b30dbd1f41",
+            "Name": "洛克希德马丁航空系统公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "航空系统",
+            "KeyProducts": "新型战略飞机",
+            "MajorCustomers": "美国空军",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "洛克希德马丁航空系统公司",
+              "英文名称": "LMAS",
+              "数据来源": "fas_20251202/nsa"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "新型战略飞机",
+        "predicate": "制造",
+        "object": "洛克希德马丁航空系统公司"
+      },
+      {
+        "subject": "新型战略飞机",
+        "predicate": "使用",
+        "object": "美国空军"
+      }
+    ]
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "dealStatus": 1,
+  "task_id": "3c188dd3-03cb-45dc-a4af-b3bcaf0e2275",
+  "text_id": "Farman_NC.470_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "NC.470",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "4014298e930de37a25afe31677758f5d",
+            "Name": "NC.470",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "双引擎浮筒飞机",
+              "国籍": "法国",
+              "制造商": "SNCAC",
+              "主要用户": "法国海军",
+              "生产数量": "35架",
+              "首飞时间": "1937年12月27日",
+              "最大速度": "230公里/小时",
+              "巡航速度": "190公里/小时",
+              "航程": "1,140公里",
+              "升限": "6,000米",
+              "载弹量": "最多可携带200公斤炸弹及一门达恩机枪(Darne machine gun)",
+              "服役经历": "虽然NC.470最初被设计为训练机,但由于海岸侦察机短缺,它也被临时用于这一任务。1939年8月,3架NC.470与3架CAMS 55水上飞机共同组成了第3S4飞行中队(Escadrille 3S4),执行侦察任务。在1942年德国占领法国南部期间,共有14架NC.470被德军俘获。",
+              "衍生型号": "NC.470:标准生产型,配备两台Gnome Rhne 9Akx发动机(358千瓦/480马力),共生产34架。NC.471:改进型,配备Gnome Rhne 9Kgr发动机(373千瓦/500马力),仅生产2架。NC.472:计划中的升级版本,配备Pratt Whitney R1340 Wasp发动机(447千瓦/599马力),但未实际投产。",
+              "运营商": "法国海军",
+              "技术规格(NC.471)": "机组人员:6人,长度:16.1米,翼展:24.45米,高度:4.85米,翼面积:95.00平方米,空重:3,717千克,总重:6,013千克,动力系统:两台Gnome Rhne 9Kgr发动机(每台373千瓦/500马力),螺旋桨:三叶恒速螺旋桨",
+              "武器": "1挺7.5毫米(0.295英寸)口径的达恩机枪(Darne machine gun),使用7.554毫米法国弹药(7.5x54mm French cartridge)",
+              "炸弹": "4枚50公斤(110磅)重的炸弹",
+              "数据来源": "aircraft_weapon_wiki_20251212/Farman_NC.470_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SNCAC",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a0b64246bb5e7da89515fa38ec3a580f",
+            "Name": "SNCAC",
+            "Country": "法国",
+            "FoundedYear": "",
+            "BusinessScope": "航空航天制造",
+            "KeyProducts": "NC.470",
+            "MajorCustomers": "法国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "SNCAC",
+              "数据来源": "aircraft_weapon_wiki_20251212/Farman_NC.470_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "法国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "2eeb2978209113151af9077e8705639b",
+            "Name": "法国海军",
+            "ServiceBranch": "海军",
+            "Country": "法国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Farman_NC.470_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "法国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "e7412308116bd0c32a31c0b8c9c67434",
+            "Name": "法国",
+            "Code": "FR",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "SNCAC",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Farman_NC.470_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "NC.470",
+        "predicate": "制造",
+        "object": "SNCAC"
+      },
+      {
+        "subject": "NC.470",
+        "predicate": "隶属",
+        "object": "法国海军"
+      },
+      {
+        "subject": "SNCAC",
+        "predicate": "位于",
+        "object": "法国"
+      },
+      {
+        "subject": "法国海军",
+        "predicate": "隶属",
+        "object": "法国"
+      }
+    ]
+  }
+}

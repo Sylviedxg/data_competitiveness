@@ -1,0 +1,121 @@
+{
+  "dealStatus": 1,
+  "task_id": "fdb1a745-13c6-4b8c-85a8-30cc61640e86",
+  "text_id": "Riverbank_Army_Ammunition_Plant",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "里弗班克陆军弹药厂",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "08909ad99e697b7981a87575568fe933",
+            "Name": "里弗班克陆军弹药厂",
+            "Location": "美国加利福尼亚州斯坦尼斯劳斯县",
+            "Description": "",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "现状": "2005年关闭，职能转移至罗克岛兵工厂；2010年由里弗班克当地重建委员会接管；2022年部分土地被Aemetis公司收购用于建设碳捕获与封存设施",
+              "面积": "172英亩(0.70平方公里)",
+              "建筑数量": "192栋",
+              "历史背景": "建于1942年，最初由美国铝业公司运营，为二战军用飞机生产铝材料；1951年重新启用，为朝鲜战争提供军需物资；1958年成为美国最大钢制弹壳生产商；1966年为越南战争制造迫击炮弹和弹药，持续至1981年",
+              "数据来源": "military_supply_depot_251217/Riverbank_Army_Ammunition_Plant"
+            }
+          }
+        ]
+      },
+      {
+        "name": "罗克岛兵工厂",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "13dd0d227d70706982ae2992a3b1a819",
+            "Name": "罗克岛兵工厂",
+            "Location": "",
+            "Description": "",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "2005年接收里弗班克陆军弹药厂的职能",
+              "数据来源": "military_supply_depot_251217/Riverbank_Army_Ammunition_Plant"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Aemetis公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "35cec19d28cc98544d508071a74cae4a",
+            "Name": "Aemetis公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "碳捕获与封存设施建设，低碳运输燃料生产",
+            "KeyProducts": "Carbon Zero生产项目",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Riverbank_Army_Ammunition_Plant"
+            }
+          }
+        ]
+      },
+      {
+        "name": "里弗班克工业综合体",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "471e0aae64610aabfd4e58115ad38c61",
+            "Name": "里弗班克工业综合体",
+            "Location": "",
+            "Description": "",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "面积": "125英亩",
+              "目标": "每年永久封存100万吨二氧化碳",
+              "数据来源": "military_supply_depot_251217/Riverbank_Army_Ammunition_Plant"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "里弗班克陆军弹药厂",
+        "predicate": "位于",
+        "object": "美国加利福尼亚州斯坦尼斯劳斯县"
+      },
+      {
+        "subject": "里弗班克陆军弹药厂",
+        "predicate": "隶属",
+        "object": "美国军方"
+      },
+      {
+        "subject": "里弗班克陆军弹药厂",
+        "predicate": "转移职能至",
+        "object": "罗克岛兵工厂"
+      },
+      {
+        "subject": "里弗班克陆军弹药厂",
+        "predicate": "被接管",
+        "object": "里弗班克当地重建委员会"
+      },
+      {
+        "subject": "Aemetis公司",
+        "predicate": "收购",
+        "object": "里弗班克陆军弹药厂24英亩土地"
+      },
+      {
+        "subject": "里弗班克陆军弹药厂",
+        "predicate": "隶属",
+        "object": "里弗班克工业综合体"
+      }
+    ]
+  }
+}

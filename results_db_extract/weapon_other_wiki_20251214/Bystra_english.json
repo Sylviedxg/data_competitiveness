@@ -1,0 +1,63 @@
+{
+  "dealStatus": 1,
+  "task_id": "0fadb6b7-0d5c-447b-8b76-fe8a05913671",
+  "text_id": "Bystra_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ZDPSR Bystra",
+        "type": "雷达站",
+        "attributes": [
+          {
+            "ID": "8c1bb456b33921f50960f96371432e9c",
+            "Name": "ZDPSR Bystra",
+            "Location": "波兰",
+            "Operator": "波兰陆军",
+            "Description": "用于短程/超短程防空(SHORAD/VSHORAD)系统的雷达站，配备主动电子扫描天线(AESA)，可部署在ubr-P装甲车上，具备三坐标测量能力，适用于短程防空及超短程防空系统，具有反火箭反炮火和反迫击炮攻击的能力，专为检测和跟踪目标而设计，主要用于保护战术作战部队免受空中威胁，能够识别并追踪多种类型的空中目标，包括战斗机、直升机（包括悬停状态下的飞行器）、导弹、无人机以及迫击炮弹，支持多种识别系统(IFF:Identification System):Mod 123/AC;SIF:Mod 4SM及Mod S，需要两名操作人员进行维护和操作",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "PIT-RADWAR",
+              "服役时间": "自2019年起投入使用,目前仍在服役中",
+              "数据来源": "weapon_other_wiki_20251214/Bystra_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "PIT-RADWAR",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "f195c6b801e9427d90c81421f6be21aa",
+            "Name": "PIT-RADWAR",
+            "Country": "波兰",
+            "FoundedYear": "",
+            "BusinessScope": "雷达系统制造",
+            "KeyProducts": "ZDPSR Bystra",
+            "MajorCustomers": "波兰陆军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Bystra_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ZDPSR Bystra",
+        "predicate": "制造",
+        "object": "PIT-RADWAR"
+      },
+      {
+        "subject": "ZDPSR Bystra",
+        "predicate": "使用",
+        "object": "波兰陆军"
+      }
+    ]
+  },
+  "error_msg": ""
+}

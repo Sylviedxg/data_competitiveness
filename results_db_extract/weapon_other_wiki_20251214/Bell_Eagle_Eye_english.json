@@ -1,0 +1,140 @@
+{
+  "dealStatus": 1,
+  "task_id": "7d4126a3-da6c-45ed-a015-d280e1ab0d95",
+  "text_id": "Bell_Eagle_Eye_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Eagle Eye",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "53abcfd5b9c56258519c5c0947289ae5",
+            "Name": "Eagle Eye",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "倾转旋翼式无人机(Tiltrotor Unmanned Aerial Vehicle)",
+              "国籍": "美国",
+              "制造商": "贝尔直升机公司(Bell Helicopter)",
+              "首飞时间": "1998年3月6日",
+              "最大速度": "360公里/小时(225英里/小时)",
+              "续航时间": "5.5小时",
+              "载荷能力": "91公斤(200磅)",
+              "动力系统": "配备Allison 250-C20涡轮轴发动机,驱动每个机翼末端的可倾斜旋翼",
+              "复合材料机身": "由加州研究公司Scaled Composites为贝尔直升机公司设计并制造",
+              "数据来源": "weapon_other_wiki_20251214/Bell_Eagle_Eye_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "贝尔直升机公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "48987d5300ccf3f275b994d965badbe7",
+            "Name": "贝尔直升机公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "直升机制造",
+            "KeyProducts": "Eagle Eye无人机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Bell_Eagle_Eye_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海岸警卫队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "df1947538e43f0a5cce91ac7598e6c5c",
+            "Name": "美国海岸警卫队",
+            "ServiceBranch": "海岸警卫队",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Bell_Eagle_Eye_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "7850e616f92fa638f395ad2af4250553",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Bell_Eagle_Eye_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军陆战队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "a2bfb30d96ab6560c60aeebd846c0586",
+            "Name": "美国海军陆战队",
+            "ServiceBranch": "海军陆战队",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Bell_Eagle_Eye_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "贝尔直升机公司",
+        "predicate": "制造",
+        "object": "Eagle Eye"
+      },
+      {
+        "subject": "美国海岸警卫队",
+        "predicate": "采购",
+        "object": "Eagle Eye"
+      },
+      {
+        "subject": "美国海军",
+        "predicate": "使用",
+        "object": "Eagle Eye"
+      },
+      {
+        "subject": "美国海军陆战队",
+        "predicate": "使用",
+        "object": "Eagle Eye"
+      }
+    ]
+  },
+  "error_msg": ""
+}

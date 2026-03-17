@@ -1,0 +1,147 @@
+{
+  "dealStatus": 1,
+  "task_id": "faea0a94-ab10-43b6-9baf-436aa5c18caa",
+  "text_id": "tmpc-aps",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "MK 37 战斧武器系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "c196e84acf5480635f482cb83470532a",
+            "Name": "MK 37 战斧武器系统",
+            "c_name": "战斧武器系统",
+            "e_name": "TOMAHAWK Weapon System",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "MK 37",
+              "数据来源": "fas_20251202/tmpc-aps"
+            }
+          }
+        ]
+      },
+      {
+        "name": "海上规划系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "54bbf1d1b28ac3597c913decd8131358",
+            "Name": "海上规划系统",
+            "c_name": "海上规划系统",
+            "e_name": "Afloat Planning System",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "APS",
+              "数据来源": "fas_20251202/tmpc-aps"
+            }
+          }
+        ]
+      },
+      {
+        "name": "战区任务规划中心",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "d54f3a1e6025cf552ff9a3579e8564c9",
+            "Name": "战区任务规划中心",
+            "Location": "",
+            "Description": "",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "战区任务规划中心",
+              "英文名称": "Theater Mission Planning Center",
+              "型号": "TMPC",
+              "数据来源": "fas_20251202/tmpc-aps"
+            }
+          }
+        ]
+      },
+      {
+        "name": "战斧陆基攻击导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "a8cdf415a888756f76a532ae9d8d4b28",
+            "Name": "战斧陆基攻击导弹",
+            "c_name": "战斧陆基攻击导弹",
+            "e_name": "TOMAHAWK Land Attack Missile",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "TLAM",
+              "数据来源": "fas_20251202/tmpc-aps"
+            }
+          }
+        ]
+      },
+      {
+        "name": "TOMAHAWK武器控制系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "3cb9d25e350b0c1ed471078568e2c81e",
+            "Name": "TOMAHAWK武器控制系统",
+            "c_name": "TOMAHAWK武器控制系统",
+            "e_name": "TOMAHAWK Weapon Control System",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "TWCS",
+              "数据来源": "fas_20251202/tmpc-aps"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "战区任务规划中心",
+        "predicate": "负责",
+        "object": "战斧陆基攻击导弹"
+      },
+      {
+        "subject": "战区任务规划中心",
+        "predicate": "负责",
+        "object": "生成和处理数据库数据"
+      },
+      {
+        "subject": "战区任务规划中心",
+        "predicate": "负责",
+        "object": "准备并分发飞行任务"
+      },
+      {
+        "subject": "战区任务规划中心",
+        "predicate": "驻扎",
+        "object": "战斧武器系统"
+      },
+      {
+        "subject": "战区任务规划中心",
+        "predicate": "驻扎",
+        "object": "海上规划系统"
+      }
+    ]
+  }
+}

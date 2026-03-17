@@ -1,0 +1,110 @@
+{
+  "dealStatus": 1,
+  "task_id": "863ee048-9cf5-4309-aa61-f8fb01910ad4",
+  "text_id": "Battle_of_Vavunathivu",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "斯里兰卡军队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "d51a7d6e4d478b259d1535915c5cc748",
+            "Name": "斯里兰卡军队",
+            "ServiceBranch": "军队",
+            "Country": "斯里兰卡",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Battle_of_Vavunathivu"
+            }
+          }
+        ]
+      },
+      {
+        "name": "泰米尔伊拉姆解放猛虎组织",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "79967b8da81544613497b12e33fa8194",
+            "Name": "泰米尔伊拉姆解放猛虎组织",
+            "ServiceBranch": "武装组织",
+            "Country": "斯里兰卡",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Battle_of_Vavunathivu"
+            }
+          }
+        ]
+      },
+      {
+        "name": "苏达特达巴雷上尉",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "65d934855a697b70783c0dd38d6bd6ce",
+            "Name": "苏达特达巴雷上尉",
+            "FullName": "苏达特达巴雷",
+            "Gender": "男",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "上尉",
+            "Organization": "斯里兰卡军队",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "因在瓦武纳蒂武战役中的英勇表现被授予韦拉维克拉玛维布沙纳亚勋章",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Battle_of_Vavunathivu"
+            }
+          }
+        ]
+      },
+      {
+        "name": "瓦武纳蒂武战役",
+        "type": "事件",
+        "attributes": [
+          {
+            "ID": "caedee818d4ae57b1205f58e444c4048",
+            "Name": "瓦武纳蒂武战役",
+            "event_name": "瓦武纳蒂武战役",
+            "event_type": "战役",
+            "occurrence_time": "1997年3月7日",
+            "location": "斯里兰卡瓦武纳蒂武地区",
+            "initiator": "泰米尔伊拉姆解放猛虎组织",
+            "participant": "斯里兰卡军队,泰米尔伊拉姆解放猛虎组织",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Battle_of_Vavunathivu"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "苏达特达巴雷上尉",
+        "predicate": "隶属",
+        "object": "斯里兰卡军队"
+      },
+      {
+        "subject": "瓦武纳蒂武战役",
+        "predicate": "参与",
+        "object": "斯里兰卡军队"
+      },
+      {
+        "subject": "瓦武纳蒂武战役",
+        "predicate": "参与",
+        "object": "泰米尔伊拉姆解放猛虎组织"
+      },
+      {
+        "subject": "苏达特达巴雷上尉",
+        "predicate": "获得",
+        "object": "韦拉维克拉玛维布沙纳亚勋章"
+      }
+    ]
+  }
+}

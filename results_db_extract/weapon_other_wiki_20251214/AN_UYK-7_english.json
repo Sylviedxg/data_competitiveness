@@ -1,0 +1,99 @@
+{
+  "dealStatus": 1,
+  "task_id": "db1e7e60-166a-421e-aee1-1ace747db37c",
+  "text_id": "AN_UYK-7_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AN/UYK-7",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "2dcc9eb5cf93e85297b6937555328a56",
+            "Name": "AN/UYK-7",
+            "c_name": "",
+            "e_name": "",
+            "category": "军用/海军通用数据处理设备",
+            "origin_country": "",
+            "manufacturer": "UNIVAC 公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "AN/UYK-7",
+              "地址寻址能力": "18 位",
+              "配置": "三颗 CPU 和两个 I/O 控制器",
+              "多处理器架构设计": "基于 UNIVAC 1108 的设计",
+              "机载版本": "UNIVAC 1832",
+              "退役后处理": "拆解以获取可用的零部件用于维修仍在服役中的设备",
+              "数据来源": "weapon_other_wiki_20251214/AN_UYK-7_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "UNIVAC 公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e83990a0ea5a66a8d696c148f34b1e33",
+            "Name": "UNIVAC 公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "制造军用电子设备",
+            "KeyProducts": "AN/UYK-7",
+            "MajorCustomers": "美国海军、美国海岸警卫队、美国陆军、美国盟国海军部队",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/AN_UYK-7_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AN/UYK-43",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "f5ed7018c53baba0aa32db8d69ac81c5",
+            "Name": "AN/UYK-43",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "AN/UYK-43",
+              "与AN/UYK-7关系": "性能更强，使用相同的指令集",
+              "数据来源": "weapon_other_wiki_20251214/AN_UYK-7_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AN/UYK-7",
+        "predicate": "制造",
+        "object": "UNIVAC 公司"
+      },
+      {
+        "subject": "AN/UYK-7",
+        "predicate": "替代",
+        "object": "AN/UYK-43"
+      },
+      {
+        "subject": "UNIVAC 公司",
+        "predicate": "制造",
+        "object": "AN/UYK-7"
+      }
+    ]
+  },
+  "error_msg": ""
+}

@@ -1,0 +1,184 @@
+{
+  "dealStatus": 1,
+  "task_id": "6096ae4e-4329-4065-8b92-9682e43ab1a8",
+  "text_id": "karte042_RC400",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "RDY雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "05ecd02d95abd546b56e244df9a010ee",
+            "Name": "RDY雷达",
+            "Model": "RDY",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "Thomson CSF公司",
+            "Comments": "支持合成孔径雷达(SAR)模式，可实现地面测绘(分辨率低于1米)，优化了对移动目标的跟踪性能；现代化版本RDY2的探测距离提升了15%",
+            "Country": "",
+            "Frequency": "X波段",
+            "Range": "120公里",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "4千瓦",
+            "AveragePower": "400瓦",
+            "RPM": "",
+            "Platform": "Mirage 2000战斗机",
+            "Time": "1996年",
+            "Status": "",
+            "image_url": "s.svg",
+            "ExtendInfo": {
+              "探测距离": "120公里",
+              "英文名称": "Radar Doppler modle Y",
+              "中文名称": "RDY雷达",
+              "数据来源": "radartutorial/karte042_RC400"
+            }
+          }
+        ]
+      },
+      {
+        "name": "RC400",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "b957896d5e34b0a0e6de173be3b43dc9",
+            "Name": "RC400",
+            "Model": "RC400",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "功率较低；使用尺寸较小的天线；性能相对较弱",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte042_RC400"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Thomson CSF公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "0e4a93d2b009f44c8a067a475ca3190c",
+            "Name": "Thomson CSF公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "雷达设备开发",
+            "KeyProducts": "RDY雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Thomson CSF公司",
+              "数据来源": "radartutorial/karte042_RC400"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Mirage 2000战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "7751bb5ff5b6c4cd76d623aaf0ad99ec",
+            "Name": "Mirage 2000战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载平台": "Mirage 2000战斗机",
+              "装备时间": "1996年",
+              "数据来源": "radartutorial/karte042_RC400"
+            }
+          }
+        ]
+      },
+      {
+        "name": "IFF系统",
+        "type": "敌我识别系统",
+        "attributes": [
+          {
+            "ID": "fff8f74be0f3b7d7a42b5f37a73c4a26",
+            "Name": "IFF系统",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "X波段",
+            "Range": "",
+            "Mode": "",
+            "Crypto": "",
+            "ReplyDelay": "",
+            "Sensitivity": "",
+            "PeakPower": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte042_RC400"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "RDY雷达",
+        "predicate": "使用",
+        "object": "Mirage 2000战斗机"
+      },
+      {
+        "subject": "RDY雷达",
+        "predicate": "制造",
+        "object": "Thomson CSF公司"
+      },
+      {
+        "subject": "IFF系统",
+        "predicate": "使用",
+        "object": "RDY雷达"
+      }
+    ]
+  }
+}

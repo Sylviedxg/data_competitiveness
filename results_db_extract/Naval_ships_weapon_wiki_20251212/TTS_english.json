@@ -1,0 +1,187 @@
+{
+  "dealStatus": 1,
+  "task_id": "ac742c19-1216-4c1e-996b-f72c5a571e23",
+  "text_id": "TTS_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Scarborough",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "814601ef7f4c870491f2831567247704",
+            "Name": "Scarborough",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "58.1米(190英尺7英寸)",
+            "width": "10.6米(34英尺9英寸)",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "吃水深度": "3.1米(10英尺2英寸)",
+              "动力系统": "2台Caterpillar 3516C柴油发动机,总功率6,770马力(5,050千瓦),配备2个推进轴及1个艏推器",
+              "航速": "最大航速26节(48公里/小时;30英里/小时)",
+              "续航里程": "在12节(22公里/小时;14英里/小时)的航速下,续航里程为4,000海里(7,400公里;4,600英里)",
+              "所属国家": "特立尼达和多巴哥",
+              "服役时间": "2021年11月",
+              "制造商": "Austal公司",
+              "舰船类型": "CapeClass级巡逻艇",
+              "名称来源": "特立尼达和多巴哥的著名城镇斯卡伯勒",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/TTS_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Port of Spain",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "eef3e635057f18545f5428e972fb7e1a",
+            "Name": "Port of Spain",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "特立尼达和多巴哥",
+              "制造商": "Austal公司",
+              "舰船类型": "CapeClass级巡逻艇",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/TTS_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Austal公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "24a86dd0d0f0ae6d2a13480b287652a8",
+            "Name": "Austal公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "舰船建造",
+            "KeyProducts": "CapeClass级巡逻艇",
+            "MajorCustomers": "特立尼达和多巴哥海岸警卫队",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/TTS_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "特立尼达和多巴哥海岸警卫队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "562c63c55168659ba12905dcf1f4ab49",
+            "Name": "特立尼达和多巴哥海岸警卫队",
+            "ServiceBranch": "海岸警卫队",
+            "Country": "特立尼达和多巴哥",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/TTS_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "特立尼达和多巴哥",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "349afb75330d8b2a7289c979062a74b5",
+            "Name": "特立尼达和多巴哥",
+            "Code": "TT",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "Austal公司",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/TTS_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Scarborough",
+        "predicate": "制造",
+        "object": "Austal公司"
+      },
+      {
+        "subject": "Port of Spain",
+        "predicate": "制造",
+        "object": "Austal公司"
+      },
+      {
+        "subject": "Scarborough",
+        "predicate": "驻扎",
+        "object": "特立尼达和多巴哥海岸警卫队"
+      },
+      {
+        "subject": "Port of Spain",
+        "predicate": "驻扎",
+        "object": "特立尼达和多巴哥海岸警卫队"
+      },
+      {
+        "subject": "Austal公司",
+        "predicate": "制造",
+        "object": "CapeClass级巡逻艇"
+      },
+      {
+        "subject": "特立尼达和多巴哥海岸警卫队",
+        "predicate": "隶属",
+        "object": "特立尼达和多巴哥"
+      }
+    ]
+  },
+  "error_msg": ""
+}

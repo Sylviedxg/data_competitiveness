@@ -1,0 +1,131 @@
+{
+  "dealStatus": 1,
+  "task_id": "0a5c3990-5e50-47c6-81af-e4d22d3f2df9",
+  "text_id": "Dassault_Étendard_VI_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "达索Tendard VI战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "e0b0d9b62d6ea79fa509218fb75ac1f6",
+            "Name": "达索Tendard VI战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "原型战斗机",
+              "制造商": "达索航空(Dassault Aviation)",
+              "生产状态": "未投入批量生产",
+              "主要用户": "法国空军(French Air Force)",
+              "制造数量": "2架",
+              "首飞时间": "1957年3月15日",
+              "后续发展型号": "达索Tendard IV",
+              "数据来源": "weapon_other_wiki_20251214/Dassault_Étendard_VI_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "达索Tendard IV",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "57b9ab976ddc0635d2b0a8bf342cabca",
+            "Name": "达索Tendard IV",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "后续发展型号": "达索Tendard VI",
+              "数据来源": "weapon_other_wiki_20251214/Dassault_Étendard_VI_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "法国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "867afe77c78411664e855a7b2bf5c338",
+            "Name": "法国空军",
+            "ServiceBranch": "空军",
+            "Country": "法国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Dassault_Étendard_VI_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "达索航空",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "1796fb9a49e92ad95683d56f0334b9d9",
+            "Name": "达索航空",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "战斗机制造",
+            "KeyProducts": "达索Tendard VI战斗机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Dassault_Étendard_VI_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "达索Tendard VI战斗机",
+        "predicate": "制造",
+        "object": "达索航空"
+      },
+      {
+        "subject": "达索Tendard VI战斗机",
+        "predicate": "使用",
+        "object": "法国空军"
+      },
+      {
+        "subject": "达索Tendard IV",
+        "predicate": "后续发展型号",
+        "object": "达索Tendard VI战斗机"
+      }
+    ]
+  },
+  "error_msg": ""
+}

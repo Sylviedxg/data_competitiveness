@@ -1,0 +1,129 @@
+{
+  "dealStatus": 1,
+  "task_id": "8a487663-503b-4696-a535-753412f2e738",
+  "text_id": "Curtiss-Wright_VZ-7_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "VZ7",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "c576f0ec48036e4957d153a8dee7de5f",
+            "Name": "VZ7",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "垂直起降(VTOL)多用途飞机",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "VZ7",
+              "国籍": "美国",
+              "制造商": "柯蒂斯-莱特公司(Curtiss-Wright)",
+              "现状": "已停产",
+              "主要用户": "美国空军(United States Air Force)",
+              "生产数量": "2架",
+              "首飞时间": "1958年",
+              "退役时间": "1960年",
+              "长度": "5.18米(17英尺)",
+              "宽度": "4.88米(16英尺)",
+              "高度": "2.84米(9英尺4英寸)",
+              "空重": "771公斤(1,700磅)",
+              "最大起飞重量": "953公斤(2,100磅)",
+              "动力系统": "1台Turbomeca Artouste IIB涡轮轴发动机(输出功率317千瓦/425马力)",
+              "最大速度": "51公里/小时(32英里/小时)",
+              "巡航速度": "40公里/小时(25英里/小时)",
+              "升限": "61米(200英尺)",
+              "机组人员": "1人",
+              "数据来源": "aircraft_weapon_wiki_20251212/Curtiss-Wright_VZ-7_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军航空博物馆",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "3cd2b6f0eeedf819868eb015e9a5f937",
+            "Name": "美国陆军航空博物馆",
+            "Location": "Fort Novosel",
+            "Description": "目前,其中一架VZ7保存在美国陆军航空博物馆的藏品中,但由于空间限制暂未对外展出。",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Curtiss-Wright_VZ-7_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "柯蒂斯-莱特公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "96ba66ac21620c62a2c9585e55778843",
+            "Name": "柯蒂斯-莱特公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "设计和制造垂直起降飞机",
+            "KeyProducts": "VZ7",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "柯蒂斯-莱特公司",
+              "数据来源": "aircraft_weapon_wiki_20251212/Curtiss-Wright_VZ-7_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "2b8df86565718e53c365bf853ee1a9b2",
+            "Name": "美国空军",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Curtiss-Wright_VZ-7_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "VZ7",
+        "predicate": "制造",
+        "object": "柯蒂斯-莱特公司"
+      },
+      {
+        "subject": "VZ7",
+        "predicate": "驻扎",
+        "object": "美国陆军航空博物馆"
+      },
+      {
+        "subject": "VZ7",
+        "predicate": "隶属",
+        "object": "美国空军"
+      }
+    ]
+  }
+}

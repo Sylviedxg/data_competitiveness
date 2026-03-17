@@ -1,0 +1,111 @@
+{
+  "dealStatus": 1,
+  "task_id": "6d838fff-6418-42ed-b7fa-43dc8513597e",
+  "text_id": "KEA_Chelidon_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Chelidon",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "5e99772ef82d6e498b7779e7970d48f3",
+            "Name": "Chelidon",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "用途": "训练与侦察",
+              "制造商": "EAF(KEA)",
+              "设计者": "由查尔斯H洛威-怀尔德(Charles H. Lowe-Wylde)领导的团队",
+              "生产数量": "1架(原定订单为18架)",
+              "制造时间": "1927年",
+              "首飞时间": "1927年2月20日",
+              "退役时间": "1938年",
+              "名称由来": "源自希腊语,意为狮子与燕子",
+              "所属国家": "希腊",
+              "动力系统": "配备1台120马力(89千瓦)的Salmson 9AC发动机(后续型号改用Armstrong Siddeley Lynx发动机)",
+              "最大速度": "150公里/小时(93英里/小时;81节)",
+              "机组人员": "2人",
+              "长度": "5.79米(19英尺0英寸)",
+              "翼展": "8.17米(26英尺10英寸)",
+              "备注": "该飞机最初由希腊海军订购了18架,但在经过三个月的试飞后被认为性能不如其他候选机型,因此未继续批量生产。唯一制造的这架飞机被用于EAF工厂的技术人员培训,可能于1938年被报废。",
+              "数据来源": "aircraft_weapon_wiki_20251212/KEA_Chelidon_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "EAF(KEA)",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a2831f533d25370a27331b2668719daf",
+            "Name": "EAF(KEA)",
+            "Country": "希腊",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "Chelidon",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/KEA_Chelidon_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Blackburn Aircraft Limited",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "f5aed04c7a7042d76002c62e5443ee09",
+            "Name": "Blackburn Aircraft Limited",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机管理与开发",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/KEA_Chelidon_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Chelidon",
+        "predicate": "制造",
+        "object": "EAF(KEA)"
+      },
+      {
+        "subject": "Chelidon",
+        "predicate": "设计",
+        "object": "查尔斯H洛威-怀尔德"
+      },
+      {
+        "subject": "Chelidon",
+        "predicate": "管理",
+        "object": "Blackburn Aircraft Limited"
+      }
+    ]
+  }
+}

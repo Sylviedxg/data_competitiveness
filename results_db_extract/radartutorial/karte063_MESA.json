@@ -1,0 +1,93 @@
+{
+  "dealStatus": 1,
+  "task_id": "5505ccd9-1196-4130-9804-4140717ddbd4",
+  "text_id": "karte063_MESA",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "MESA雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "5c44dfe52d79163fb5d01400d287845b",
+            "Name": "MESA雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "L波段",
+            "Range": "600公里",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "Peak Power",
+            "AveragePower": "Average Power",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "l.png",
+            "ExtendInfo": {
+              "探测范围": "600公里",
+              "最大探测范围": "超过600公里(俯视模式)",
+              "空对空作战模式最大探测距离": "370公里以上",
+              "空对海作战模式探测距离": "超过240公里(针对护卫舰级目标)",
+              "目标跟踪数量": "180个",
+              "拦截操作次数": "24次",
+              "信息来源": "制造商宣传手册, 制造商官方网站",
+              "发布者": "Christian Wolff",
+              "文本许可": "本文档遵循GNU自由文档许可证(GNU Free Documentation License)及Creative Commons Attribution-Share Alike 3.0 Unported许可证",
+              "数据来源": "radartutorial/karte063_MESA"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波音737 AEWC飞机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "e5769720f41411318ce9090f27c909a6",
+            "Name": "波音737 AEWC飞机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "l.png",
+            "ExtendInfo": {
+              "描述": "安装MESA雷达的飞机",
+              "数据来源": "radartutorial/karte063_MESA"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "MESA雷达",
+        "predicate": "使用",
+        "object": "波音737 AEWC飞机"
+      }
+    ]
+  }
+}

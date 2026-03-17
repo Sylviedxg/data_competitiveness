@@ -1,0 +1,78 @@
+{
+  "dealStatus": 1,
+  "task_id": "c863ca1e-3a21-4e6e-88bf-0673dd3988d9",
+  "text_id": "kdh",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "McDonnell KDH Katydid",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "79113867facd7db6fc03f88d3a5fca89",
+            "Name": "McDonnell KDH Katydid",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "麦克唐纳公司",
+            "length": "3.40米(11英尺2英寸)",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "翼展": "3.71米(12英尺2英寸)",
+              "速度": "400公里/小时(250英里/小时)",
+              "续航时间": "40分钟",
+              "推进系统": "麦克唐纳公司的脉冲喷气发动机(McDonnell pulsejet)",
+              "发射方式": "可通过弹射器在地面发射,或从PBY卡塔利娜(PBY Catalina)飞机的机翼下挂架中通过飞机空中投放进行发射",
+              "飞行控制": "陀螺稳定系统",
+              "操控方式": "无线电指令",
+              "回收方式": "降落伞回收",
+              "备注": "不同资料来源提供的数据可能存在细微差异,因此以下数据仅供参考",
+              "数据来源": "designation-systems_20251217/kdh"
+            }
+          }
+        ]
+      },
+      {
+        "name": "PBY卡塔利娜",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "37f8a03a21cc30c9d2b21e92badf5129",
+            "Name": "PBY卡塔利娜",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "PBY卡塔利娜",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "非军用",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/kdh"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "McDonnell KDH Katydid",
+        "predicate": "发射",
+        "object": "PBY卡塔利娜"
+      }
+    ]
+  }
+}

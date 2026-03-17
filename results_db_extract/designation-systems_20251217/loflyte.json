@@ -1,0 +1,170 @@
+{
+  "dealStatus": 1,
+  "task_id": "2c327a00-a424-4c96-8ba0-83cdd68df7b0",
+  "text_id": "loflyte",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "LoFLYTE无人机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "1082b7591d55337f77b5458be6ba1cd0",
+            "Name": "LoFLYTE无人机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Accurate Automation公司",
+              "长度": "2.54米(8英尺4英寸)",
+              "翼展": "1.58米(5英尺2.2英寸)",
+              "高度": "0.61米(2英尺)",
+              "重量": "32千克(70磅)",
+              "速度": "465公里/小时(290英里/小时)",
+              "动力系统": "SWB3型涡轮喷气发动机,推力为0.156千牛顿(35磅力)",
+              "导航系统": "基于GPS的导航系统",
+              "设计特点": "采用高度后掠式的三角翼设计,配备两片垂直尾翼;动力来源为安装在机身腹部的小型涡轮喷气发动机;配备可收放的三轮起落架,适用于常规起降;机体采用波动翼结构",
+              "飞行控制系统": "自主研发的神经自适应控制器(Neural Adaptive Controller, NAC)",
+              "主要任务": "测试专为高超音速飞行(马赫数5)优化的机体在低速条件下的飞行性能,并开发相应的自动稳定与控制系统",
+              "测试地点": "爱德华兹空军基地(Edwards AFB)",
+              "测试时间": "1996年12月16日首次完成飞行测试;1997年6月重新开始测试;1997年12月至1998年进行NAC系统测试",
+              "制造数量": "三架原型机",
+              "后续发展": "NASA随后向AAC颁发了后续合同,要求其继续研发HyFLYTE无人机(后来更名为X43ALS)",
+              "最后更新时间": "2004年6月2日",
+              "数据来源": "designation-systems_20251217/loflyte"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Accurate Automation公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "8fe98039dbeebde65c7090246ea9a285",
+            "Name": "Accurate Automation公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "无人机研发与制造",
+            "KeyProducts": "LoFLYTE无人机,HyFLYTE无人机(X43ALS)",
+            "MajorCustomers": "NASA,美国空军研究实验室(AFRL),美国空军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/loflyte"
+            }
+          }
+        ]
+      },
+      {
+        "name": "爱德华兹空军基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "d2c674422ff36adb73c25bb191ee52da",
+            "Name": "爱德华兹空军基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "美国",
+              "描述": "LoFLYTE无人机的飞行测试在此进行",
+              "数据来源": "designation-systems_20251217/loflyte"
+            }
+          }
+        ]
+      },
+      {
+        "name": "X43ALS",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "a9b2614d7ea8346b7fc6c914a7ea8270",
+            "Name": "X43ALS",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Accurate Automation公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "前身": "HyFLYTE无人机",
+              "数据来源": "designation-systems_20251217/loflyte"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Accurate Automation公司",
+        "predicate": "制造",
+        "object": "LoFLYTE无人机"
+      },
+      {
+        "subject": "Accurate Automation公司",
+        "predicate": "制造",
+        "object": "X43ALS"
+      },
+      {
+        "subject": "LoFLYTE无人机",
+        "predicate": "位于",
+        "object": "爱德华兹空军基地"
+      },
+      {
+        "subject": "LoFLYTE无人机",
+        "predicate": "使用",
+        "object": "基于GPS的导航系统"
+      },
+      {
+        "subject": "NASA",
+        "predicate": "协同",
+        "object": "Accurate Automation公司"
+      },
+      {
+        "subject": "美国空军研究实验室(AFRL)",
+        "predicate": "协同",
+        "object": "Accurate Automation公司"
+      },
+      {
+        "subject": "Accurate Automation公司",
+        "predicate": "制造",
+        "object": "神经自适应控制器(Neural Adaptive Controller, NAC)"
+      }
+    ]
+  }
+}

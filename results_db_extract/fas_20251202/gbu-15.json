@@ -1,0 +1,98 @@
+{
+  "dealStatus": 1,
+  "task_id": "5aae8a62-a5a7-43f9-b0e5-738edad67288",
+  "text_id": "gbu-15",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "GBU-15",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "03150038e153c37f924c45c8b898ab66",
+            "Name": "GBU-15",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "洛克威尔国际公司(Rockwell International Corp.)",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "适用任务": "进攻性防空作战,近距离空中支援,海上反水面作战",
+              "攻击目标": "移动式软目标,固定式硬目标,固定式软目标",
+              "发射平台": "F-15E,F-111战斗机",
+              "重量/尺寸": "发射重量:3640磅/3655磅,长度:12英尺10.5英寸(3.91米),直径:18英寸(0.45米),翼展:4英尺11英寸(1.49米)",
+              "射程": "超过5海里",
+              "最大飞行高度": "30,000英尺(9,091米)",
+              "弹头类型": "MK84通用弹头或BLU109穿透弹头",
+              "爆炸威力": "MK84弹头:945磅Tritonal炸药,BLU109弹头:535磅Tritonal炸药",
+              "引信": "FMU124AB型",
+              "研发成本": "1.883亿美元",
+              "生产成本": "5.862亿美元",
+              "单位采购成本": "274,354美元(初始型号)/195,000美元(改进型号)",
+              "累计产量": "2,823枚",
+              "服役情况": "目前由美国空军使用",
+              "合同状态": "已投入实际部署",
+              "衍生型号": "GBU-15V1B,GBU-15V2B",
+              "首次服役时间": "分别于1983年和1985年",
+              "数据来源": "fas_20251202/gbu-15"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ITAG",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "e429688d0c665c53acff718370c5904b",
+            "Name": "ITAG",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "主要功能": "惯性地形辅助制导系统",
+              "适用条件": "恶劣天气条件",
+              "开发单位": "桑迪亚国家实验室",
+              "功能描述": "利用雷达高度计数据结合地形高程图进行导航;GPS用于初始化惯性导航系统",
+              "数据来源": "fas_20251202/gbu-15"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "GBU-15",
+        "predicate": "使用",
+        "object": "MK84"
+      },
+      {
+        "subject": "GBU-15",
+        "predicate": "使用",
+        "object": "BLU109"
+      },
+      {
+        "subject": "GBU-15",
+        "predicate": "制造",
+        "object": "洛克威尔国际公司(Rockwell International Corp.)"
+      },
+      {
+        "subject": "ITAG",
+        "predicate": "制造",
+        "object": "桑迪亚国家实验室"
+      }
+    ]
+  },
+  "error_msg": ""
+}

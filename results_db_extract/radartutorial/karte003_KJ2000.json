@@ -1,0 +1,140 @@
+{
+  "dealStatus": 1,
+  "task_id": "7ec13ef1-e5d0-4dea-b4e5-86a195e2e525",
+  "text_id": "karte003_KJ2000",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "KJ2000",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "d78237a1aa7cb5eed6fb48d5d1eee8d4",
+            "Name": "KJ2000",
+            "Model": "KJ2000",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "中国电子科技集团公司(China Electronics Technology Group Corporation)",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "12001400 MHz(L波段)",
+            "Range": "255海里(约470公里)",
+            "Altitude": "",
+            "Diameter": "14米",
+            "Azimuth": "每部天线可覆盖120度的圆周范围",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "Peak Power",
+            "AveragePower": "Average Power",
+            "RPM": "",
+            "Platform": "伊尔-76运输机",
+            "Time": "2006年至2007年间",
+            "Status": "",
+            "image_url": "picimg08200301s.jpg",
+            "ExtendInfo": {
+              "所属国家": "中国",
+              "研制单位": "南京电子技术研究院(NRIET)",
+              "技术规格": "三维脉冲多普勒技术",
+              "描述": "KJ2000是中国空军使用的一款机载预警与控制系统(Airborne Warning and Control System, AWACS),工作在L波段(IEEE命名)或D波段(NATO命名)。该雷达由隶属于中国电子科技集团(CETC)的南京电子技术研究院(NRIET)研制。其雷达系统采用三维脉冲多普勒技术。雷达装置安装在一个直径为14米的固定雷达罩内,其中包含三部相控阵天线,每部天线可覆盖120度的圆周范围。改装后的伊尔-76运输机机身内部配备了指挥控制通信及情报处理(C3I)设备。首批KJ2000雷达系统于2006年至2007年间正式投入使用。",
+              "数据来源": "radartutorial/karte003_KJ2000"
+            }
+          }
+        ]
+      },
+      {
+        "name": "中国电子科技集团公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "f4b11f29b636d6b6f8e85100eef4a1bd",
+            "Name": "中国电子科技集团公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "电子科技",
+            "KeyProducts": "KJ2000雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "中国电子科技集团公司",
+              "英文名称": "China Electronics Technology Group Corporation",
+              "数据来源": "radartutorial/karte003_KJ2000"
+            }
+          }
+        ]
+      },
+      {
+        "name": "南京电子技术研究院",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "743b1c6e701c957a20ca9727d0fbee7e",
+            "Name": "南京电子技术研究院",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "KJ2000雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "南京电子技术研究院",
+              "所属集团": "中国电子科技集团(CETC)",
+              "数据来源": "radartutorial/karte003_KJ2000"
+            }
+          }
+        ]
+      },
+      {
+        "name": "伊尔-76运输机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "060eac3f58dafd816d84a45c471578ee",
+            "Name": "伊尔-76运输机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "伊尔-76运输机",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载设备": "指挥控制通信及情报处理(C3I)设备",
+              "数据来源": "radartutorial/karte003_KJ2000"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "KJ2000",
+        "predicate": "制造",
+        "object": "南京电子技术研究院"
+      },
+      {
+        "subject": "南京电子技术研究院",
+        "predicate": "隶属",
+        "object": "中国电子科技集团公司"
+      },
+      {
+        "subject": "KJ2000",
+        "predicate": "使用",
+        "object": "伊尔-76运输机"
+      }
+    ]
+  }
+}

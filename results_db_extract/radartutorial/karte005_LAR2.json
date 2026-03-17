@@ -1,0 +1,159 @@
+{
+  "dealStatus": 1,
+  "task_id": "5af2b592-dd31-49f1-b313-c6be49360235",
+  "text_id": "karte005_LAR2",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Jupiter",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "aadaad56a10191511a92fa28124723c3",
+            "Name": "Jupiter",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "Hollandse Signaalapparaten BV(SIGNAAL)",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "D波段",
+            "Range": "140海里(约270公里)",
+            "Altitude": "",
+            "Diameter": "2.2",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "0.5海里",
+            "AzimuthAccuracy": "",
+            "PeakPower": "150 kW",
+            "AveragePower": "5 kW",
+            "RPM": "7.5或15转/分钟",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "logossignaal.png",
+            "ExtendInfo": {
+              "探测距离": "260公里",
+              "目标反射截面积": "2平方米",
+              "目标数量": "15至20个",
+              "天线稳定技术": "液压系统",
+              "波束模式": "余弦平方波束模式",
+              "雷达类型": "远程防空监视雷达",
+              "应用场景": "中大型舰船",
+              "所属舰船": "德国Brandenburg级护卫舰",
+              "发展历程": "最初由Hollandse Signaalapparaten公司开发,内部代号为DRBV 26;随后在ThomsonCSF收购该公司后更名为TRS 3010,最终由Thales公司继续生产并命名为JUPITERLW 08",
+              "民用版本": "LAR2",
+              "民用用途": "空中交通管制(ATC)",
+              "其他代号": "ANSPQ502",
+              "出版商": "Christian Wolff YouTube频道",
+              "许可证": "GNU 自由文档许可证(GNU Free Documentation License)以及知识共享署名-相同方式共享 3.0 未本地化版本许可协议(Creative Commons Attribution-Share Alike 3.0 Unported License)",
+              "数据来源": "radartutorial/karte005_LAR2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Hollandse Signaalapparaten BV(SIGNAAL)",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "7fcf7c9273224b679f6bd23dfd127635",
+            "Name": "Hollandse Signaalapparaten BV(SIGNAAL)",
+            "Country": "荷兰",
+            "FoundedYear": "",
+            "BusinessScope": "雷达设备制造",
+            "KeyProducts": "Jupiter雷达",
+            "MajorCustomers": "德国海军,加拿大皇家海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Hollandse Signaalapparaten BV(SIGNAAL)",
+              "数据来源": "radartutorial/karte005_LAR2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国Brandenburg级护卫舰",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "c212a78980ff9cb86518c458fd366a98",
+            "Name": "德国Brandenburg级护卫舰",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "装备雷达": "Jupiter雷达",
+              "数据来源": "radartutorial/karte005_LAR2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "加拿大皇家海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "d59e54ed9b7204bda5e4decdb032b693",
+            "Name": "加拿大皇家海军",
+            "ServiceBranch": "海军",
+            "Country": "加拿大",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte005_LAR2"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Jupiter",
+        "predicate": "制造",
+        "object": "Hollandse Signaalapparaten BV(SIGNAAL)"
+      },
+      {
+        "subject": "Jupiter",
+        "predicate": "驻扎",
+        "object": "德国Brandenburg级护卫舰"
+      },
+      {
+        "subject": "德国Brandenburg级护卫舰",
+        "predicate": "使用",
+        "object": "Jupiter"
+      },
+      {
+        "subject": "Jupiter",
+        "predicate": "使用",
+        "object": "加拿大皇家海军"
+      }
+    ]
+  }
+}

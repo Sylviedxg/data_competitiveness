@@ -1,0 +1,114 @@
+{
+  "dealStatus": 1,
+  "task_id": "5c573fa9-667e-4a2e-803a-07f772176dd6",
+  "text_id": "starshield",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Starshield",
+        "type": "卫星",
+        "attributes": [
+          {
+            "ID": "b58857d328084d72b5974846a2898314",
+            "Name": "Starshield",
+            "acquire_time": "",
+            "satellite_no": "",
+            "intl_code": "",
+            "e_name": "",
+            "satellite_altname": "",
+            "type_code": "",
+            "type_name": "",
+            "usage_code": "",
+            "usage_name": "",
+            "constellation": "",
+            "country_code": "",
+            "country_name": "",
+            "object_type_code": "",
+            "object_type_name": "",
+            "object_status_code": "",
+            "object_status_name": "",
+            "classification": "",
+            "owner_code": "",
+            "owner_name": "",
+            "dry_mass": "",
+            "total_mass": "",
+            "length": "",
+            "diamet": "",
+            "span": "",
+            "shape": "",
+            "rcs_size": "",
+            "launch_date": "",
+            "lauch_site_code": "",
+            "lauch_site_name": "",
+            "decay_date": "",
+            "period": "",
+            "inclination": "",
+            "apogee": "",
+            "perigee": "",
+            "sat_desc": "",
+            "vehicle": "",
+            "application": "地球观测与通信任务",
+            "operator": "",
+            "contractors": "",
+            "equipment": "",
+            "configuration": "",
+            "propulsion": "",
+            "sat_power": "",
+            "lifetime": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属公司全称": "SpaceX",
+              "主要客户": "美国的国家侦察局(National Reconnaissance Office, NRO)",
+              "部署计划": "分布式星座(Proliferated Architecture)计划",
+              "主要用途": "实时情报收集(ISR,涵盖信号情报图像情报等),以及地面移动目标的监测",
+              "发射批次": "至少10批",
+              "发射数量": "共计187颗",
+              "数据来源": "designation-systems_20251217/starshield"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SpaceX",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "519071f082a58f4a153d536fbfe3bd85",
+            "Name": "SpaceX",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "卫星发射与开发",
+            "KeyProducts": "Starlink卫星平台, Starshield卫星",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/starshield"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Starshield",
+        "predicate": "制造",
+        "object": "SpaceX"
+      },
+      {
+        "subject": "Starshield",
+        "predicate": "使用",
+        "object": "国家侦察局"
+      },
+      {
+        "subject": "国家侦察局",
+        "predicate": "驻扎",
+        "object": "Starshield"
+      }
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "dealStatus": 1,
+  "task_id": "d3917fbd-21ed-4739-95ba-89c7f745a013",
+  "text_id": "tridon",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "TRIDON防空炮系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "4f33d6db58b518937af97ffe0df630f9",
+            "Name": "TRIDON防空炮系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "瑞典",
+            "manufacturer": "Bofors公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/tridon"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Bofors公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "48dc851dee69db2ae286525836c65395",
+            "Name": "Bofors公司",
+            "Country": "瑞典",
+            "FoundedYear": "",
+            "BusinessScope": "武器装备制造",
+            "KeyProducts": "40毫米3P型弹药",
+            "MajorCustomers": "瑞典海岸防御部队",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/tridon"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "TRIDON防空炮系统",
+        "predicate": "制造",
+        "object": "Bofors公司"
+      },
+      {
+        "subject": "TRIDON防空炮系统",
+        "predicate": "使用",
+        "object": "40毫米3P型弹药"
+      }
+    ]
+  },
+  "error_msg": ""
+}

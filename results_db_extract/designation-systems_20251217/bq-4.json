@@ -1,0 +1,175 @@
+{
+  "dealStatus": 1,
+  "task_id": "350df973-3e17-4539-80e7-30511986ef4e",
+  "text_id": "bq-4",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "TDR1",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "208f7c0bb856d99aaa1362657a802212",
+            "Name": "TDR1",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "Interstate公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/bq-4"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Interstate公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a2c249ad494af9240b4352c7a04c8577",
+            "Name": "Interstate公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "无人机制造",
+            "KeyProducts": "TDR1",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/bq-4"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "169f410fcf3e454ad341d6b35ebc36cf",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/bq-4"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Lycoming O4352",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "495f83b1e5e59d38c7726566e0f9ed89",
+            "Name": "Lycoming O4352",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/bq-4"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Franklin O8052",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "4963e2d858620be43d49b92e4db1e3c3",
+            "Name": "Franklin O8052",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/bq-4"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Wright R97513",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "08cdb89e5b22db5ad5eca83650e1245c",
+            "Name": "Wright R97513",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/bq-4"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "b4ae0f00056d924c033be70d5d94a030",
+            "Name": "美国",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/bq-4"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "美国海军",
+        "predicate": "采购",
+        "object": "TDR1"
+      },
+      {
+        "subject": "Interstate公司",
+        "predicate": "制造",
+        "object": "TDR1"
+      },
+      {
+        "subject": "TDR1",
+        "predicate": "使用",
+        "object": "Lycoming O4352"
+      },
+      {
+        "subject": "XTD3R1",
+        "predicate": "使用",
+        "object": "Wright R97513"
+      },
+      {
+        "subject": "XTD2R1",
+        "predicate": "使用",
+        "object": "Franklin O8052"
+      }
+    ]
+  }
+}

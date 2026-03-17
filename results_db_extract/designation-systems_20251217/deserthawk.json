@@ -1,0 +1,156 @@
+{
+  "dealStatus": 1,
+  "task_id": "4cc202a1-5442-435f-811f-736902347c1f",
+  "text_id": "deserthawk",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "沙漠之鹰",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "e35061452f1e26bce492a19d72111d5b",
+            "Name": "沙漠之鹰",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "2005年8月26日",
+            "image_url": "",
+            "ExtendInfo": {
+              "长度": "0.86米(2英尺10英寸)",
+              "翼展": "1.32米(4英尺4英寸)",
+              "重量": "3.2千克(7磅)",
+              "最大飞行高度": "300米(1000英尺)",
+              "续航时间": "1小时",
+              "动力来源": "电动机",
+              "制造商": "洛克希德马丁公司",
+              "应用场景": "监视任务",
+              "使用单位": "美军",
+              "应用地区": "伊拉克",
+              "装备时间": "2002年7月初",
+              "数据来源": "designation-systems_20251217/deserthawk"
+            }
+          }
+        ]
+      },
+      {
+        "name": "洛克希德马丁公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "3ff6f482ec42e24d0a1da03f5bd17a8b",
+            "Name": "洛克希德马丁公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "无人机研发与生产",
+            "KeyProducts": "沙漠之鹰微型无人机",
+            "MajorCustomers": "美国空军",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "洛克希德马丁公司",
+              "数据来源": "designation-systems_20251217/deserthawk"
+            }
+          }
+        ]
+      },
+      {
+        "name": "FPASS系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "0dc0846aca0fb4d94201c7cf3e39df4c",
+            "Name": "FPASS系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "洛克希德马丁公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "包含设备": "沙漠之鹰无人机、地面控制站、显示终端、现场支持设备",
+              "部署单位": "美军",
+              "应用地区": "伊拉克",
+              "装备时间": "2002年7月初",
+              "数据来源": "designation-systems_20251217/deserthawk"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "e355d72df4ed49b96049756c6597a31a",
+            "Name": "美国空军",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/deserthawk"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "767762144729f954381d9608b073ec30",
+            "Name": "美军",
+            "ServiceBranch": "",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/deserthawk"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "洛克希德马丁公司",
+        "predicate": "制造",
+        "object": "沙漠之鹰"
+      },
+      {
+        "subject": "洛克希德马丁公司",
+        "predicate": "驻扎",
+        "object": "FPASS系统"
+      },
+      {
+        "subject": "沙漠之鹰",
+        "predicate": "使用",
+        "object": "美军"
+      },
+      {
+        "subject": "FPASS系统",
+        "predicate": "驻扎",
+        "object": "美军"
+      },
+      {
+        "subject": "沙漠之鹰",
+        "predicate": "使用",
+        "object": "伊拉克"
+      }
+    ]
+  }
+}

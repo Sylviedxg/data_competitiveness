@@ -1,0 +1,83 @@
+{
+  "dealStatus": 1,
+  "task_id": "51c6c431-110a-4b02-a17e-69ee6dbc5bab",
+  "text_id": "NU_1B_Otter",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "NU1B Otter",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "4d4b7c21a35efe64f36c501ccf2e8ae0",
+            "Name": "NU1B Otter",
+            "acquire_time": "1952年",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "NU1B Otter",
+            "category_code": "单引擎尾拖式飞机",
+            "category_name": "固定翼飞机",
+            "country_code": "加拿大",
+            "country_name": "加拿大",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "否",
+            "friend_foe": "民用",
+            "update_time": "1952年",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "德哈维兰加拿大公司",
+              "长度": "41英尺10英寸",
+              "高度": "12英尺5英寸",
+              "翼展": "58英尺",
+              "空重": "4,900磅",
+              "总重": "8,000磅",
+              "最大空速": "153英里/小时",
+              "最大升限": "18,000英尺",
+              "最大航程": "携带2,100磅载荷及燃油储备时可达875英里",
+              "推进系统": "1台600马力的普拉特惠特尼R1340S1H1G发动机",
+              "用途": "训练机及通用航空飞机",
+              "数据来源": "weapon_equipment_nacy_20251210/NU_1B_Otter"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德哈维兰加拿大公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "2701b1ff6a781f4904831d3a85c515a9",
+            "Name": "德哈维兰加拿大公司",
+            "Country": "加拿大",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "NU1B Otter",
+            "MajorCustomers": "海军航空系统司令部",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_equipment_nacy_20251210/NU_1B_Otter"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "NU1B Otter",
+        "predicate": "制造",
+        "object": "德哈维兰加拿大公司"
+      },
+      {
+        "subject": "海军航空系统司令部公共事务办公室",
+        "predicate": "联系",
+        "object": "NU1B Otter"
+      }
+    ]
+  }
+}

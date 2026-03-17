@@ -1,0 +1,123 @@
+{
+  "dealStatus": 1,
+  "task_id": "0a6fdf3d-4ca5-4f98-b5b8-83b2e8a4a539",
+  "text_id": "12-inch_50-caliber_gun_Argentina_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "贝塞斯达式海军炮",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "01029da992ad789d1bf7f43d645d88a9",
+            "Name": "贝塞斯达式海军炮",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "贝塞斯达钢铁公司",
+            "length": "",
+            "weight": "66吨",
+            "image_url": "",
+            "ExtendInfo": {
+              "口径": "12.50英寸",
+              "炮管长度": "50英尺6英寸(15.39米)",
+              "后坐力": "38英寸(97厘米)",
+              "射速": "每分钟2至3发",
+              "最大射程": "24,000码(22,000米)",
+              "备注": "其中六门火炮后来被智利政府采购用于海岸防御,但由于第一次世界大战爆发,这些火炮被美国政府征用。其中一半火炮被改装成铁路运输车辆,另一半则作为备用零件保存下来。1940年,巴西从美国军方剩余物资中购入了全部六门火炮,但最终并未实际使用它们。",
+              "数据来源": "Artillery_weapon_wiki_20251211/12-inch_50-caliber_gun_Argentina_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "里瓦达维亚级战列舰",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "fddeabce7c4edef8b112cda143ba9d2d",
+            "Name": "里瓦达维亚级战列舰",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "阿根廷",
+              "装备时间": "1915年至1956年间",
+              "武器装备": "贝塞斯达式海军炮",
+              "数量": "每艘配备六门此类火炮(每侧两门前后各两门)",
+              "数据来源": "Artillery_weapon_wiki_20251211/12-inch_50-caliber_gun_Argentina_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "贝塞斯达钢铁公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "06b3b69cd4a050c1ef10a766e4809a8f",
+            "Name": "贝塞斯达钢铁公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "制造海军火炮",
+            "KeyProducts": "贝塞斯达式海军炮",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Artillery_weapon_wiki_20251211/12-inch_50-caliber_gun_Argentina_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "贝塞斯达式海军炮",
+        "predicate": "制造",
+        "object": "贝塞斯达钢铁公司"
+      },
+      {
+        "subject": "贝塞斯达式海军炮",
+        "predicate": "驻扎",
+        "object": "里瓦达维亚级战列舰"
+      },
+      {
+        "subject": "贝塞斯达式海军炮",
+        "predicate": "被征用",
+        "object": "美国政府"
+      },
+      {
+        "subject": "贝塞斯达式海军炮",
+        "predicate": "被购入",
+        "object": "巴西"
+      }
+    ]
+  }
+}

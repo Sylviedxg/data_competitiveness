@@ -1,0 +1,92 @@
+{
+  "dealStatus": 1,
+  "task_id": "f22a56fe-8376-4231-9283-acf1e53d5e91",
+  "text_id": "Aurora_X-65_CRANE_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Aurora X65",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "ef8d208cf69da38d65f487263d183d18",
+            "Name": "Aurora X65",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "Aurora X65",
+              "研发目的": "验证主动流控技术(Active Flow Control, AFC)的可行性",
+              "研发单位": "美国国防高级研究计划局(DARPA)及其子公司 Aurora Flight Sciences",
+              "研发时间": "2020 年 11 月启动研发",
+              "所属计划": "DARPA 的 CRANE 计划",
+              "测试时间": "2022 年 5 月在加利福尼亚州圣地亚哥市的风洞实验室进行测试",
+              "资金提供方": "DARPA",
+              "制造开始时间": "2024 年 1 月开始制造全尺寸实验机型",
+              "数据来源": "aircraft_weapon_wiki_20251212/Aurora_X-65_CRANE_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Aurora Flight Sciences",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "9feedbeabc4cfb09837395f612414b0f",
+            "Name": "Aurora Flight Sciences",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "研发实验性飞机",
+            "KeyProducts": "Aurora X65",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "Aurora Flight Sciences",
+              "所属组织": "美国国防高级研究计划局",
+              "数据来源": "aircraft_weapon_wiki_20251212/Aurora_X-65_CRANE_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Aurora X65",
+        "predicate": "制造",
+        "object": "美国国防高级研究计划局"
+      },
+      {
+        "subject": "Aurora X65",
+        "predicate": "制造",
+        "object": "Aurora Flight Sciences"
+      },
+      {
+        "subject": "Aurora Flight Sciences",
+        "predicate": "隶属",
+        "object": "美国国防高级研究计划局"
+      },
+      {
+        "subject": "Aurora X65",
+        "predicate": "位于",
+        "object": "圣地亚哥市"
+      }
+    ]
+  }
+}

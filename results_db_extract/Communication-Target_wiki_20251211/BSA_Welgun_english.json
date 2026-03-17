@@ -1,0 +1,139 @@
+{
+  "dealStatus": 1,
+  "task_id": "1ee5ea97-9843-4b25-966d-c835cbfc85e7",
+  "text_id": "BSA_Welgun_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Welgun",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "56ba4cd0fdce212f8de968baafe3ee14",
+            "Name": "Welgun",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "英国",
+            "manufacturer": "伯明翰小型武器公司",
+            "length": "27.5英寸(70厘米)",
+            "weight": "6.8磅(3.1公斤)",
+            "image_url": "",
+            "ExtendInfo": {
+              "枪管长度": "7.8英寸(20厘米)",
+              "使用的弹药": "919毫米帕拉贝鲁姆弹",
+              "射击方式": "开膛式",
+              "射速": "每分钟500发",
+              "初速": "365米/秒(1,198英尺/秒)",
+              "供弹系统": "32发可拆卸弹匣",
+              "设计者": "F.T. Bridgman",
+              "设计时间": "1942年",
+              "生产时间": "1943年",
+              "服役历史": "仅用于试验阶段;由英国军队使用",
+              "作战经历": "第二次世界大战",
+              "背景信息": "Welgun是一款由英国特种作战组织特别行动执行局(Special Operations Executive, SOE)开发的原型冲锋枪。尽管在测试中表现良好,但最终并未被正式采用,产量也非常有限。",
+              "使用案例": "SOE成员Peter Kemp曾携带Welgun空降到阿尔巴尼亚,但在一次伏击德国军车的战斗中,该武器发生了故障。1944年,克罗地亚的J. Barbari也在Livno地区发明了一种类似的武器;这种武器的样本现陈列在贝尔格莱德军事博物馆中。",
+              "设计特点": "Welgun采用了传统的结构设计,使用与Sten相同的919毫米帕拉贝鲁姆弹;由于这种弹药也被轴心国军队使用,抵抗运动战士可以从敌方手中获取弹药。其弹匣容量为32发,但这种设计存在可靠性问题(在实际使用中容易发生故障)。Welgun的弹匣为垂直供弹方式(而非Sten的侧向供弹方式)。该武器配有可折叠的枪托,折叠后整体长度约为16英寸,便于携带和隐藏;枪柄采用木质材料,有助于提升射击精度与稳定性。",
+              "名称由来": "武器名称中的Wel前缀源自其研发基地Welwyn村的名称;该前缀还用于标识由该机构设计或生产的其他武器(如Welrod暗杀武器)",
+              "数据来源": "Communication-Target_wiki_20251211/BSA_Welgun_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "伯明翰小型武器公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "5d456ce917511432f4e69a74e9ab9ec3",
+            "Name": "伯明翰小型武器公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "武器制造",
+            "KeyProducts": "Welgun冲锋枪",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Communication-Target_wiki_20251211/BSA_Welgun_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Sten冲锋枪",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "ad4902e41120336bbf40dc7feacb2e4a",
+            "Name": "Sten冲锋枪",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "英国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "可靠性": "较差(容易出现意外走火现象)",
+              "制造质量": "部分Sten武器的制造质量极差(枪管或部件存在毛刺,甚至可能在射击时引发爆炸)",
+              "数据来源": "Communication-Target_wiki_20251211/BSA_Welgun_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "贝尔格莱德军事博物馆",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "44164b1b560351ca358be1a3706675e6",
+            "Name": "贝尔格莱德军事博物馆",
+            "Location": "",
+            "Description": "陈列有克罗地亚J. Barbari发明的类似Welgun的武器样本",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Communication-Target_wiki_20251211/BSA_Welgun_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Welgun",
+        "predicate": "制造",
+        "object": "伯明翰小型武器公司"
+      },
+      {
+        "subject": "Welgun",
+        "predicate": "设计",
+        "object": "F.T. Bridgman"
+      },
+      {
+        "subject": "Welgun",
+        "predicate": "制造",
+        "object": "特别行动执行局"
+      },
+      {
+        "subject": "Sten冲锋枪",
+        "predicate": "替代",
+        "object": "Welgun"
+      },
+      {
+        "subject": "克罗地亚的J. Barbari",
+        "predicate": "发明",
+        "object": "类似Welgun的武器"
+      },
+      {
+        "subject": "类似Welgun的武器",
+        "predicate": "位于",
+        "object": "贝尔格莱德军事博物馆"
+      }
+    ]
+  }
+}

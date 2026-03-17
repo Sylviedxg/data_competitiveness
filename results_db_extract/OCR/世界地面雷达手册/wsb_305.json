@@ -1,0 +1,162 @@
+{
+  "dealStatus": 1,
+  "task_id": "5f323f5f-27dd-4f32-a699-ffe4eb7144f8",
+  "text_id": "未识别型号_305",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Giraffe",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "55dc5e9d818de4fd8093f42afb00e836",
+            "Name": "Giraffe",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "40 公里(监视) 公里(目标指示)",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "15千瓦(PS-70/R) 60千瓦(PS-707/R)",
+            "AveragePower": "300瓦(PS-70/R) 1100瓦(PS-707/R)",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "工作波段": "G/H",
+              "角覆盖范围": "方位 360^{°} 仰角 60^{°}",
+              "测速范围": "30~375米/秒",
+              "重复频率": "3000/6000 赫，参差或天线转一圈转换 (PS-70/R) 赫 (PS-707/R)",
+              "脉冲宽度": "3 或 6 微秒 (PS-70/R) 微秒 (PS-707/R)",
+              "天线型式": "扁平抛物面",
+              "天线尺寸": "2.3 × 0.7 米",
+              "天线增益": "29分贝",
+              "波束形状": "余割平方",
+              "波束宽度": "方位 ^{2^{°}} 仰角 ^{60^{°}}",
+              "天线转速": "60转/秒",
+              "终端显示": "PPI显示器，12英寸CRT",
+              "体积": "雷达车运输宽度 2.5 米， 运输高度 3.4 米",
+              "重量": "6500公斤",
+              "数据来源": "世界地面雷达手册/wsb_305"
+            }
+          }
+        ]
+      },
+      {
+        "name": "PS-70/R",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "1aa556a431f90fcf2734b8b9e940fa74",
+            "Name": "PS-70/R",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "15千瓦",
+            "AveragePower": "300瓦",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "重复频率": "3000/6000 赫，参差或天线转一圈转换",
+              "脉冲宽度": "3 或 6 微秒",
+              "数据来源": "世界地面雷达手册/wsb_305"
+            }
+          }
+        ]
+      },
+      {
+        "name": "PS-707/R",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "0505bac95b49631f554fab77184e7d3b",
+            "Name": "PS-707/R",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "60千瓦",
+            "AveragePower": "1100瓦",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "重复频率": "赫",
+              "脉冲宽度": "微秒",
+              "数据来源": "世界地面雷达手册/wsb_305"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Giraffe",
+        "predicate": "使用",
+        "object": "电子抗干扰和敌我识别装置"
+      },
+      {
+        "subject": "Giraffe",
+        "predicate": "使用",
+        "object": "瑞典新的陆军/搏福斯近程地空导弹系统 RBS70"
+      },
+      {
+        "subject": "Giraffe",
+        "predicate": "使用",
+        "object": "任何近程地空导弹和高炮系统"
+      },
+      {
+        "subject": "PS-70/R",
+        "predicate": "隶属",
+        "object": "Giraffe"
+      },
+      {
+        "subject": "PS-707/R",
+        "predicate": "隶属",
+        "object": "Giraffe"
+      }
+    ]
+  }
+}

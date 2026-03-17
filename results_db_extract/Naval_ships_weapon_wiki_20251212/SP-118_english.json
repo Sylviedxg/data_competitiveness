@@ -1,0 +1,123 @@
+{
+  "dealStatus": 1,
+  "task_id": "37429e6a-7f19-4202-8833-30d18e0d2318",
+  "text_id": "SP-118_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "USS Mira",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "3b29f132079ba3043ba8bdc2ae94f422",
+            "Name": "USS Mira",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "Charles L. Poor",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "USS Mira",
+              "建造者": "Holmes Motor Company",
+              "建造完成时间": "1911年",
+              "正式服役时间": "从未服役",
+              "最终命运": "1918年5月8日被归还给所有者",
+              "类型": "巡逻舰",
+              "项目编号": "SP118",
+              "制造地点": "康涅狄格州West Mystic",
+              "部署计划": "第一次世界大战期间部署在第三海军区(3rd Naval District)执行巡逻任务",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/SP-118_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Holmes Motor Company",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "3f6c724059731dc9f9fce4c36b162ad5",
+            "Name": "Holmes Motor Company",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "制造木质机动船",
+            "KeyProducts": "USS Mira",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Holmes Motor Company",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/SP-118_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Charles L. Poor",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "5d29671e417a5ff7898cdbfd814d45e9",
+            "Name": "Charles L. Poor",
+            "FullName": "Charles L. Poor",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "职业": "船主",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/SP-118_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "USS Mira",
+        "predicate": "制造",
+        "object": "Holmes Motor Company"
+      },
+      {
+        "subject": "USS Mira",
+        "predicate": "隶属",
+        "object": "Charles L. Poor"
+      },
+      {
+        "subject": "美国海军",
+        "predicate": "采购",
+        "object": "USS Mira"
+      }
+    ]
+  }
+}

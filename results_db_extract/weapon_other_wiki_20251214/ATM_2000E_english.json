@@ -1,0 +1,135 @@
+{
+  "dealStatus": 1,
+  "task_id": "19d9cbed-60d1-4ec4-abf2-5735353044e2",
+  "text_id": "ATM_2000E_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ATM 2000E型反坦克地雷",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "73060376e98e601596340b9e0d276497",
+            "Name": "ATM 2000E型反坦克地雷",
+            "c_name": "",
+            "e_name": "",
+            "category": "反坦克地雷",
+            "origin_country": "奥地利",
+            "manufacturer": "Dynamit Nobel Wien(维也纳诺贝尔炸药公司)",
+            "length": "251毫米",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "质量": "6公斤",
+              "宽度": "251毫米",
+              "高度": "130毫米",
+              "弹头类型": "自锻式破片弹头",
+              "装药量": "1.9公斤炸药",
+              "引爆机制": "通过地震传感器、磁传感器和压力传感器触发电子微处理器进行引爆",
+              "防拆装置": "具有防拆装置",
+              "远程引爆": "支持远程遥控引爆功能",
+              "服役历史": "被奥地利军队使用",
+              "铺设时间": "铺设后10分钟内即可进入待爆状态",
+              "破片穿透能力": "能够击穿厚度达200毫米的钢铁",
+              "数据来源": "weapon_other_wiki_20251214/ATM_2000E_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ATM 2000PzMi 88",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "21f8d763818cb31d62daac2f2ccf29c6",
+            "Name": "ATM 2000PzMi 88",
+            "c_name": "",
+            "e_name": "",
+            "category": "反坦克地雷",
+            "origin_country": "奥地利",
+            "manufacturer": "Dynamit Nobel Wien(维也纳诺贝尔炸药公司)",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "弹头设计原理": "Misznay-Schardin效应原理",
+              "引爆机制": "电子微处理器控制的引信",
+              "传感器类型": "磁传感器、地震传感器、压力传感器",
+              "目标区分能力": "能够区分不同类型的目标",
+              "铺设方式": "可通过人工或机械装置铺设",
+              "服役状态": "继续在奥地利军队中服役",
+              "数据来源": "weapon_other_wiki_20251214/ATM_2000E_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Dynamit Nobel Wien",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "b8d41c0059707ba1431190a63d635efc",
+            "Name": "Dynamit Nobel Wien",
+            "Country": "奥地利",
+            "FoundedYear": "",
+            "BusinessScope": "制造反坦克地雷",
+            "KeyProducts": "ATM 2000E型反坦克地雷、ATM 2000PzMi 88",
+            "MajorCustomers": "奥地利军队",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/ATM_2000E_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "奥地利",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "4d441369702cf7c61aad3b651cd52573",
+            "Name": "奥地利",
+            "Code": "AT",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "Dynamit Nobel Wien",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/ATM_2000E_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ATM 2000E型反坦克地雷",
+        "predicate": "制造",
+        "object": "Dynamit Nobel Wien"
+      },
+      {
+        "subject": "ATM 2000PzMi 88",
+        "predicate": "制造",
+        "object": "Dynamit Nobel Wien"
+      },
+      {
+        "subject": "ATM 2000E型反坦克地雷",
+        "predicate": "使用",
+        "object": "奥地利"
+      },
+      {
+        "subject": "ATM 2000PzMi 88",
+        "predicate": "使用",
+        "object": "奥地利"
+      },
+      {
+        "subject": "Dynamit Nobel Wien",
+        "predicate": "隶属于",
+        "object": "奥地利"
+      }
+    ]
+  },
+  "error_msg": ""
+}

@@ -1,0 +1,161 @@
+{
+  "dealStatus": 1,
+  "task_id": "d54146e4-c056-4ce4-a098-92a81cd18f3a",
+  "text_id": "karte002_ASDE",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ASDE雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "8806225fca49e7615e6fae1c0a23bf0f",
+            "Name": "ASDE雷达",
+            "Model": "ASDE",
+            "Alias": "",
+            "Category": "地面移动雷达",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "Ku 波段",
+            "Range": "600 米至 7300 米",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "0.25 至 1.6",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "3 千瓦",
+            "AveragePower": "",
+            "RPM": "60 转/分钟",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "picpic2021.jpg",
+            "ExtendInfo": {
+              "描述": "用于扫描机场表面以确定飞机和地面车辆的位置,并将这些信息显示给空中交通管制员",
+              "英文名称": "Airport Surface Detection Equipment",
+              "应用地区": "孟买和新德里等地的机场",
+              "数据来源": "radartutorial/karte002_ASDE"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Raytheon公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "f6ebb4c655cc09a9f00cb62aee9d8483",
+            "Name": "Raytheon公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "ASDR雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Raytheon公司",
+              "数据来源": "radartutorial/karte002_ASDE"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Logan International Airport",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "6c3ad5304c9bb0b3a0651d00dd3f2fba",
+            "Name": "Logan International Airport",
+            "acquire_time": "",
+            "icao": "KBOS",
+            "e_name": "",
+            "c_name": "",
+            "iata": "BOS",
+            "apttype": "",
+            "apttype_name": "国际机场",
+            "country_code": "US",
+            "country_name": "",
+            "state": "",
+            "city": "波士顿",
+            "full_name": "",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "",
+            "taf_elevation_m": "",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "美国",
+            "friend_foe": "",
+            "airport_use": "",
+            "runways_count": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "Logan International Airport",
+              "数据来源": "radartutorial/karte002_ASDE"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "9c4668f78fc25663f0c987b75fcffd9f",
+            "Name": "Christian Wolff",
+            "FullName": "Christian Wolff",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "作者",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte002_ASDE"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Raytheon公司",
+        "predicate": "制造",
+        "object": "ASDR雷达"
+      },
+      {
+        "subject": "ASDE雷达",
+        "predicate": "驻扎",
+        "object": "Logan International Airport"
+      },
+      {
+        "subject": "ASDE雷达",
+        "predicate": "驻扎",
+        "object": "孟买"
+      },
+      {
+        "subject": "ASDE雷达",
+        "predicate": "驻扎",
+        "object": "新德里"
+      },
+      {
+        "subject": "Christian Wolff",
+        "predicate": "作者",
+        "object": "ASDE雷达教程"
+      }
+    ]
+  }
+}

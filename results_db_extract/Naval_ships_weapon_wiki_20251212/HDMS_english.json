@@ -1,0 +1,155 @@
+{
+  "dealStatus": 1,
+  "task_id": "d20c71f5-f0eb-490a-8811-3e351263ff9f",
+  "text_id": "HDMS_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Flyvefisken",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "07b3dc30154bb3439d89d042e7ef5275",
+            "Name": "Flyvefisken",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "54米(177英尺2英寸)",
+            "width": "9米(29英尺6英寸)",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "铺设龙骨时间": "1985年8月15日",
+              "下水时间": "1986年4月26日",
+              "服役时间": "1989年12月19日",
+              "退役时间": "2008年5月30日",
+              "类别": "Flyvefisken级巡逻舰",
+              "吃水深度": "2.5米(8英尺2英寸)",
+              "推进系统": "2台MTU Friedrichshafen公司生产的16V 396TB94型柴油发动机,总功率为4,226千瓦(5,667马力)",
+              "航速": "20节(37公里/小时;23英里/小时)",
+              "续航里程": "在18节(33公里/小时;21英里/小时)的速度下可航行3,860海里(7,150公里)",
+              "船员编制": "根据任务需求而定(通常为1920人)",
+              "武器装备": "1门OTO Melara公司制造的76毫米火炮, 2挺12.7毫米机枪",
+              "备注": "HDMS Flyvefisken是一艘丹麦制造的军舰,属于Flyvefisken级巡逻舰(该级别也被称为Standardflex 300或SF300级)。2007年,该舰被出售给立陶宛海军,并更名为LKL Zemaitis",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/HDMS_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Zemaitis",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "301abd3e12d6ed3f3c95c03ce8166c98",
+            "Name": "Zemaitis",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "服役时间": "2008年7月",
+              "备注": "HDMS Flyvefisken是一艘丹麦制造的军舰,属于Flyvefisken级巡逻舰(该级别也被称为Standardflex 300或SF300级)。2007年,该舰被出售给立陶宛海军,并更名为LKL Zemaitis",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/HDMS_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "立陶宛海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "6ef5d5aefaae55237fb4aa704feea1ff",
+            "Name": "立陶宛海军",
+            "ServiceBranch": "海军",
+            "Country": "立陶宛",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/HDMS_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "丹麦",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "ce5a352ebbd72c78c17eda2f3b49771d",
+            "Name": "丹麦",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/HDMS_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Flyvefisken",
+        "predicate": "退役",
+        "object": "Zemaitis"
+      },
+      {
+        "subject": "Flyvefisken",
+        "predicate": "制造",
+        "object": "丹麦"
+      },
+      {
+        "subject": "Zemaitis",
+        "predicate": "隶属",
+        "object": "立陶宛海军"
+      }
+    ]
+  },
+  "error_msg": ""
+}

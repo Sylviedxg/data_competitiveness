@@ -1,0 +1,120 @@
+{
+  "dealStatus": 1,
+  "task_id": "2af0aad9-7478-44c9-82dd-7a39613b3d46",
+  "text_id": "Seasparrow_Missile_RIM_7",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "海雀导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "d88279ced08aaefa4ff236a914cd0d15",
+            "Name": "海雀导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "雷神导弹系统公司(Raytheon Missile Systems)与通用动力公司(General Dynamics)",
+            "length": "12英尺(3.64米)",
+            "weight": "发射时重量约为500磅(225公斤)",
+            "image_url": "",
+            "ExtendInfo": {
+              "服役时间": "1976年",
+              "单位成本": "165,400美元",
+              "推进系统": "使用Alliant TechSystems公司生产的Hercules型固体火箭发动机",
+              "直径": "8英寸(20.3厘米)",
+              "翼展": "3英尺4英寸(1米)",
+              "制导方式": "半主动制导,利用连续波或脉冲多普勒雷达信号进行导航",
+              "适用平台": "美国海军各类水面舰艇(航空母舰两栖攻击舰濒海战斗舰)",
+              "弹头类型": "环形爆炸破片弹头,重量90磅(40.5公斤)",
+              "数据来源": "weapon_equipment_nacy_20251210/Seasparrow_Missile_RIM_7"
+            }
+          }
+        ]
+      },
+      {
+        "name": "雷神导弹系统公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a82cc473b47c316f6f1970cb1b58b109",
+            "Name": "雷神导弹系统公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "导弹系统研制",
+            "KeyProducts": "海雀导弹",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_equipment_nacy_20251210/Seasparrow_Missile_RIM_7"
+            }
+          }
+        ]
+      },
+      {
+        "name": "通用动力公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "552cc2ce1ee82c0a0583e91aee7ab7be",
+            "Name": "通用动力公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "导弹系统研制",
+            "KeyProducts": "海雀导弹",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_equipment_nacy_20251210/Seasparrow_Missile_RIM_7"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Alliant TechSystems公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "cf2d926b6a9be2a5267604e4bfdc4950",
+            "Name": "Alliant TechSystems公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "固体火箭发动机生产",
+            "KeyProducts": "Hercules型固体火箭发动机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_equipment_nacy_20251210/Seasparrow_Missile_RIM_7"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "海雀导弹",
+        "predicate": "制造",
+        "object": "雷神导弹系统公司"
+      },
+      {
+        "subject": "海雀导弹",
+        "predicate": "制造",
+        "object": "通用动力公司"
+      },
+      {
+        "subject": "海雀导弹",
+        "predicate": "使用",
+        "object": "Alliant TechSystems公司生产的Hercules型固体火箭发动机"
+      },
+      {
+        "subject": "海雀导弹",
+        "predicate": "驻扎",
+        "object": "美国海军各类水面舰艇"
+      }
+    ]
+  }
+}

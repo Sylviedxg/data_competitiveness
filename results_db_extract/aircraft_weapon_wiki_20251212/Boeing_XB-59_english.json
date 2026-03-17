@@ -1,0 +1,179 @@
+{
+  "dealStatus": 1,
+  "task_id": "f1794c34-3ee8-4598-b4da-71e86db6284a",
+  "text_id": "Boeing_XB-59_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "XB59",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "91e60a7a7db41adc24893c48b6d28796",
+            "Name": "XB59",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "超音速中型轰炸机",
+              "国籍": "美国",
+              "研发状态": "1952年取消项目",
+              "主要使用者": "美国空军",
+              "机组人员": "3人",
+              "长度": "123英尺4英寸(37.59米)",
+              "翼展": "81英尺4英寸(24.79米)",
+              "高度": "25英尺5英寸(7.75米)",
+              "翼面积": "1,650平方英尺(153平方米)",
+              "空重": "63,200磅(28,667千克)",
+              "总重": "148,300磅(67,268千克)",
+              "动力系统": "4台通用电气J73X24A涡轮喷气发动机(推力:14,000磅力/秒)",
+              "最大飞行速度": "马赫2",
+              "航程": "2,380英里(3,830公里)",
+              "实用升限": "51,000英尺(16,000米)",
+              "武器配置": "尾部配备1门30毫米机关炮",
+              "数据来源": "aircraft_weapon_wiki_20251212/Boeing_XB-59_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "B47同温层喷气式轰炸机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "8b2ab68746c5f6840cc6c67ef6929fea",
+            "Name": "B47同温层喷气式轰炸机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "同温层喷气式轰炸机",
+              "数据来源": "aircraft_weapon_wiki_20251212/Boeing_XB-59_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "B58 Hustler",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "c21f31ab83fc99430f9296d74b40e6da",
+            "Name": "B58 Hustler",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "超音速中型轰炸机",
+              "数据来源": "aircraft_weapon_wiki_20251212/Boeing_XB-59_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波音公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "c078ab3c8090a007871abe5cd2e6ff47",
+            "Name": "波音公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机研发与制造",
+            "KeyProducts": "XB59, B47同温层喷气式轰炸机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "国家": "美国",
+              "数据来源": "aircraft_weapon_wiki_20251212/Boeing_XB-59_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "康维尔公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "cb0a221af665eed9c3d1861047c406db",
+            "Name": "康维尔公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机研发与制造",
+            "KeyProducts": "B58 Hustler",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "国家": "美国",
+              "数据来源": "aircraft_weapon_wiki_20251212/Boeing_XB-59_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "XB59",
+        "predicate": "制造",
+        "object": "波音公司"
+      },
+      {
+        "subject": "B47同温层喷气式轰炸机",
+        "predicate": "制造",
+        "object": "波音公司"
+      },
+      {
+        "subject": "B58 Hustler",
+        "predicate": "制造",
+        "object": "康维尔公司"
+      },
+      {
+        "subject": "XB59",
+        "predicate": "替代",
+        "object": "B47同温层喷气式轰炸机"
+      }
+    ]
+  }
+}

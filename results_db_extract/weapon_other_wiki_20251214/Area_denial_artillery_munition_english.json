@@ -1,0 +1,96 @@
+{
+  "dealStatus": 1,
+  "task_id": "180fb54e-26d9-4250-bfc5-07a7623ac308",
+  "text_id": "Area_denial_artillery_munition_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "M731 155 毫米炮弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "6b357cff6ad567f102e8a9a88e0d4364",
+            "Name": "M731 155 毫米炮弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "899 毫米",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "重量(含引信)": "46.7 千克",
+              "口径": "155 毫米",
+              "内部结构": "包含 36 发 M67 地雷(长延迟型)或 36 发 M72 地雷(短延迟型)",
+              "特点": "该炮弹采用了独特的结构设计,能够确保炮弹无论以何种姿态发射,其内部的推进剂都能在重力作用下正确地沉积在弹头下方,从而实现向上发射的效果",
+              "数据来源": "weapon_other_wiki_20251214/Area_denial_artillery_munition_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "M67 地雷",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "b8ca6474f1b3a8c1d8fa4f6024bfa05d",
+            "Name": "M67 地雷",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "自毁时间": "48 小时",
+              "尺寸": "高度 82.5 毫米,宽度 57 毫米,重量 540 克",
+              "爆炸物成分": "21.9 克 A5/RDX 炸药(含蜡)",
+              "数据来源": "weapon_other_wiki_20251214/Area_denial_artillery_munition_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "M72 地雷",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "29b83b4c90c7863c810b2bfbb15dee53",
+            "Name": "M72 地雷",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "自毁时间": "4 小时",
+              "数据来源": "weapon_other_wiki_20251214/Area_denial_artillery_munition_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "M731 155 毫米炮弹",
+        "predicate": "发射",
+        "object": "M67 地雷"
+      },
+      {
+        "subject": "M731 155 毫米炮弹",
+        "predicate": "发射",
+        "object": "M72 地雷"
+      }
+    ]
+  },
+  "error_msg": ""
+}

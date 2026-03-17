@@ -1,0 +1,131 @@
+{
+  "dealStatus": 1,
+  "task_id": "be60c2b7-b28c-497a-abf5-0ff21b168f5e",
+  "text_id": "Jane_194",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "RAWL",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "b96f4086434d84a8a7cf87dabbef3407",
+            "Name": "RAWL",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "对空搜索",
+              "频段及频率": "E/F",
+              "研制厂商": "印度 Bharat 公司",
+              "装备情况": "装备印度海军 SHIVALIK 级护卫舰",
+              "装备舰型": "护卫舰",
+              "数据来源": "世界海用雷达手册/Jane_194"
+            }
+          }
+        ]
+      },
+      {
+        "name": "印度",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "b18b17e1d9a07b30f664767a329b8a77",
+            "Name": "印度",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "世界海用雷达手册/Jane_194"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SHIVALIK 级护卫舰",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "c5f6d644adea7e8e0c35922b4aad25a2",
+            "Name": "SHIVALIK 级护卫舰",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "装备情况": "装备 RAWL 雷达",
+              "数据来源": "世界海用雷达手册/Jane_194"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "RAWL",
+        "predicate": "使用",
+        "object": "SHIVALIK 级护卫舰"
+      },
+      {
+        "subject": "RAWL",
+        "predicate": "制造",
+        "object": "印度 Bharat 公司"
+      },
+      {
+        "subject": "SHIVALIK 级护卫舰",
+        "predicate": "隶属",
+        "object": "印度海军"
+      },
+      {
+        "subject": "印度 Bharat 公司",
+        "predicate": "位于",
+        "object": "印度"
+      }
+    ]
+  }
+}

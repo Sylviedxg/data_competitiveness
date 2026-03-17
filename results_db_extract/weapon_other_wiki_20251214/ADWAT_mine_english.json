@@ -1,0 +1,73 @@
+{
+  "dealStatus": 1,
+  "task_id": "2b020cde-c864-4c5c-bd6b-f4cb89543ff9",
+  "text_id": "ADWAT_mine_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ADWAT",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "a464a123393fcb1515a530960e3bd912",
+            "Name": "ADWAT",
+            "c_name": "",
+            "e_name": "",
+            "category": "反坦克地雷",
+            "origin_country": "法国",
+            "manufacturer": "",
+            "length": "282毫米",
+            "weight": "5.7千克",
+            "image_url": "",
+            "ExtendInfo": {
+              "宽度": "188毫米",
+              "高度": "104毫米",
+              "爆药含量": "3.9千克(TNT炸药)",
+              "引爆机制": "机械式与电子式引信",
+              "延迟时间": "30分钟",
+              "自毁功能": "可通过外部编程器设置",
+              "编程器接口": "三针接口",
+              "激活有效期": "1至365天",
+              "抗爆炸冲击能力": "具备",
+              "反布雷措施能力": "具备",
+              "数据来源": "weapon_other_wiki_20251214/ADWAT_mine_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Matenin布雷系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "ee30e11b623583f8ac27c958c74f815f",
+            "Name": "Matenin布雷系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "使用地雷类型": "ADWAT",
+              "数据来源": "weapon_other_wiki_20251214/ADWAT_mine_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ADWAT",
+        "predicate": "使用",
+        "object": "Matenin布雷系统"
+      }
+    ]
+  },
+  "error_msg": ""
+}

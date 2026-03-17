@@ -1,0 +1,88 @@
+{
+  "dealStatus": 1,
+  "task_id": "32a841d6-35d7-4dec-84da-7f5ff6d58498",
+  "text_id": "Arash_2_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "DIO Arash",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "7a9de491ab70b9755c563d40d7438674",
+            "Name": "DIO Arash",
+            "c_name": "",
+            "e_name": "",
+            "category": "远程巡航导弹",
+            "origin_country": "伊朗",
+            "manufacturer": "",
+            "length": "4.5米(15英尺)",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "攻击范围": "最大2000公里",
+              "弹头重量": "150公斤",
+              "装备时间": "2020年起",
+              "使用单位": "伊朗陆军",
+              "研发单位": "伊朗",
+              "数据来源": "weapon_other_wiki_20251214/Arash_2_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "伊朗陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "41ad0516bac853825057e77f454e33ee",
+            "Name": "伊朗陆军",
+            "ServiceBranch": "陆军",
+            "Country": "伊朗",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Arash_2_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "伊朗伊斯兰共和国军队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "ac2ed149945a88a0eb27e4e96c2faf69",
+            "Name": "伊朗伊斯兰共和国军队",
+            "ServiceBranch": "",
+            "Country": "伊朗",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Arash_2_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "DIO Arash",
+        "predicate": "使用",
+        "object": "伊朗陆军"
+      },
+      {
+        "subject": "DIO Arash",
+        "predicate": "隶属",
+        "object": "伊朗伊斯兰共和国军队"
+      },
+      {
+        "subject": "DIO Arash",
+        "predicate": "升级版本",
+        "object": "Kian 2"
+      }
+    ]
+  },
+  "error_msg": ""
+}

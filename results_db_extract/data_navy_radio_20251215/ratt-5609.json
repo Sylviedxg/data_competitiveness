@@ -1,0 +1,229 @@
+{
+  "dealStatus": 1,
+  "task_id": "c7018b0c-0a13-4859-8961-97c699e7bdda",
+  "text_id": "ratt-5609",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "海军的调频无线电电传打字系统",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "777f3e9736d379119c6b309be7bffc7b",
+            "Name": "海军的调频无线电电传打字系统",
+            "Model": "",
+            "Alias": "",
+            "Category": "调频无线电电传打字系统",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "摘自BuShips Journal1956年9月刊，用于短距离通信，系统包含发送电路与接收电路，核心部件为音调转换器",
+              "数据来源": "data_navy_radio_20251215/ratt-5609"
+            }
+          }
+        ]
+      },
+      {
+        "name": "音调转换器",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "5c1a7c11a5ff575ac70c61e9bee2ac00",
+            "Name": "音调转换器",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "系统的核心部件，负责信号的发送与接收功能，将直流电传信号转换为音频频率信号，实现通过无线电传输文本信息的功能",
+              "数据来源": "data_navy_radio_20251215/ratt-5609"
+            }
+          }
+        ]
+      },
+      {
+        "name": "电传打字机",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "da85947bcfad63c2f62e7fded359a1d6",
+            "Name": "电传打字机",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "与音调转换器相连，用于发送和接收文本信息",
+              "数据来源": "data_navy_radio_20251215/ratt-5609"
+            }
+          }
+        ]
+      },
+      {
+        "name": "切换控制单元",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "8741d20980f60ab6fdd6e4a63d015440",
+            "Name": "切换控制单元",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "仅支持发送-接收模式，当电传打字机发出启动指令时，音调转换器会自动进入发送状态",
+              "数据来源": "data_navy_radio_20251215/ratt-5609"
+            }
+          }
+        ]
+      },
+      {
+        "name": "发射机",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "d1661cce0ddb9b9cca7fa4a1b9cf804a",
+            "Name": "发射机",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "包含射频振荡器，生成载波信号，音频信号在调制阶段被放大，最终通过将放大的音频信号叠加到载波上来完成对载波的调制",
+              "数据来源": "data_navy_radio_20251215/ratt-5609"
+            }
+          }
+        ]
+      },
+      {
+        "name": "接收器",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "1a8ee2950fd5c7e65288c0ecc012e4e7",
+            "Name": "接收器",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "将接收到的调频载波解调为音频信号，这些音频信号再次经过音调转换器后被还原为直流电传信号",
+              "数据来源": "data_navy_radio_20251215/ratt-5609"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "海军的调频无线电电传打字系统",
+        "predicate": "使用",
+        "object": "音调转换器"
+      },
+      {
+        "subject": "海军的调频无线电电传打字系统",
+        "predicate": "使用",
+        "object": "电传打字机"
+      },
+      {
+        "subject": "海军的调频无线电电传打字系统",
+        "predicate": "使用",
+        "object": "发射机"
+      },
+      {
+        "subject": "海军的调频无线电电传打字系统",
+        "predicate": "使用",
+        "object": "接收器"
+      },
+      {
+        "subject": "音调转换器",
+        "predicate": "连接",
+        "object": "电传打字机"
+      },
+      {
+        "subject": "音调转换器",
+        "predicate": "连接",
+        "object": "切换控制单元"
+      },
+      {
+        "subject": "发射机",
+        "predicate": "使用",
+        "object": "射频振荡器"
+      },
+      {
+        "subject": "接收器",
+        "predicate": "连接",
+        "object": "音调转换器"
+      }
+    ]
+  },
+  "error_msg": ""
+}

@@ -1,0 +1,85 @@
+{
+  "dealStatus": 1,
+  "task_id": "8a7cc163-f38a-4480-9e3a-78e7ca78fd2a",
+  "text_id": "n19990827_991606",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "联合空对地导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "b96224392bc4e8cf1a65e53044599a05",
+            "Name": "联合空对地导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "JASSM",
+              "数据来源": "fas_20251202/n19990827_991606"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Teledyne",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "ab82fea981490de007383618be4d42eb",
+            "Name": "Teledyne",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "发动机开发",
+            "KeyProducts": "发动机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/n19990827_991606"
+            }
+          }
+        ]
+      },
+      {
+        "name": "洛克希德马丁公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "2159d292dcca7bec60afcf8ff38516f0",
+            "Name": "洛克希德马丁公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "导弹外壳模具设计",
+            "KeyProducts": "导弹外壳模具",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/n19990827_991606"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "联合空对地导弹",
+        "predicate": "制造",
+        "object": "洛克希德马丁公司"
+      },
+      {
+        "subject": "联合空对地导弹",
+        "predicate": "使用",
+        "object": "Teledyne"
+      }
+    ]
+  },
+  "error_msg": ""
+}

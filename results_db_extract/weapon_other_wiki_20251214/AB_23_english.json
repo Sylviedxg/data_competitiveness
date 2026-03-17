@@ -1,0 +1,75 @@
+{
+  "dealStatus": 1,
+  "task_id": "8caf6baf-5b31-4be6-9b44-821914c53d3d",
+  "text_id": "AB_23_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AB 23",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "cd2f6effcf0aff42c5df044610a4dee8",
+            "Name": "AB 23",
+            "c_name": "",
+            "e_name": "",
+            "category": "集束炸弹",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "1.09米(3英尺7英寸)",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "质量": "46公斤(101磅)",
+              "直径": "20厘米(8英寸)",
+              "外壳材质": "薄钢板",
+              "稳定结构": "四个鳍状结构",
+              "内部结构": "分为前后两部分，通过钢丝连接",
+              "载荷配置": "可携带23枚SD 2型反人员地雷或金属箔条",
+              "用途": "干扰敌方雷达系统",
+              "数据来源": "weapon_other_wiki_20251214/AB_23_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SD 2型反人员地雷",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "dcce2153d1fd1275b48f2668fc439f91",
+            "Name": "SD 2型反人员地雷",
+            "c_name": "",
+            "e_name": "",
+            "category": "反人员地雷",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "载荷配置": "由AB 23携带",
+              "数据来源": "weapon_other_wiki_20251214/AB_23_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AB 23",
+        "predicate": "使用",
+        "object": "SD 2型反人员地雷"
+      },
+      {
+        "subject": "AB 23",
+        "predicate": "使用",
+        "object": "金属箔条"
+      }
+    ]
+  },
+  "error_msg": ""
+}

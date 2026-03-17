@@ -1,0 +1,154 @@
+{
+  "dealStatus": 1,
+  "task_id": "1db48096-d422-47ba-96e0-bcea03aa0384",
+  "text_id": "AN_ALQ-99_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANALQ99",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "c79dcc46f639603045924a464a3f1bd9",
+            "Name": "ANALQ99",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "工作频率范围": "64赫兹",
+              "型号": "ANALQ99",
+              "别名": "电子对抗设备",
+              "所属国家": "美国",
+              "装备时间": "最初装备在EA6B Prowler战机上，现被EA18G Growler战机使用",
+              "现状": "老旧的ANALQ99正逐渐被下一代干扰系统所取代",
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/AN_ALQ-99_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "EA6B Prowler",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "db15ba56dc419413cb834d5c9f46caab",
+            "Name": "EA6B Prowler",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "EA6B Prowler",
+              "装备时间": "最初装备ANALQ99系统",
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/AN_ALQ-99_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "EA18G Growler",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "8df808a83d85841651fa6f47d6d43347",
+            "Name": "EA18G Growler",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "EA18G Growler",
+              "装备时间": "现使用ANALQ99系统",
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/AN_ALQ-99_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "EF111A Raven",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "e3d25cdfb74701410d65d77aaf9291a4",
+            "Name": "EF111A Raven",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "EF111A Raven",
+              "装备时间": "曾安装ALQ99E版本的ANALQ99系统",
+              "数据来源": "Electronic-Warfare-Target_wiki_20251214/AN_ALQ-99_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANALQ99",
+        "predicate": "使用",
+        "object": "EA6B Prowler"
+      },
+      {
+        "subject": "ANALQ99",
+        "predicate": "使用",
+        "object": "EA18G Growler"
+      },
+      {
+        "subject": "ANALQ99",
+        "predicate": "使用",
+        "object": "EF111A Raven"
+      },
+      {
+        "subject": "联合电子型号命名系统",
+        "predicate": "命名",
+        "object": "ANALQ99"
+      }
+    ]
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "dealStatus": 1,
+  "task_id": "1116e80b-0ff1-4209-9088-06dd77c7be11",
+  "text_id": "Hanriot_HD.7_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "HD.7",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "7bc4f3c981dc41e2d5d2433361af6799",
+            "Name": "HD.7",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "战斗机",
+            "country_code": "",
+            "country_name": "法国",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "汉利奥特(Hanriot)",
+              "生产数量": "1架",
+              "首飞时间": "1918年夏季",
+              "研发基础": "汉利奥特HD.3(Hanriot HD.3)",
+              "设计目的": "取代SPAD S.XIII战斗机",
+              "机组人员": "1人",
+              "长度": "7.20米(23英尺7.5英寸)",
+              "翼展": "9.80米(32英尺1.63英寸)",
+              "高度": "3.00米(9英尺10英寸)",
+              "翼面积": "28.00平方米(301.39平方英尺)",
+              "空重": "1,230千克(2,712磅)",
+              "总重": "1,900千克(4,189磅)",
+              "动力系统": "1台Hispano-Suiza 8Fb水冷发动机(功率:224千瓦/300马力)",
+              "最大速度": "218公里/小时(135英里/小时,117节)",
+              "航程": "900公里(559英里,486海里)",
+              "武器配置": "2挺同步式.303口径维克斯机枪(Vickers gun)",
+              "备注": "HD.7作为1910年代的法国战斗机,虽然未能实现大规模量产,但在当时仍具有一定的作战价值",
+              "数据来源": "aircraft_weapon_wiki_20251212/Hanriot_HD.7_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "汉利奥特HD.3",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "13bd2d7e5e7e38a6ac7eba135387d596",
+            "Name": "汉利奥特HD.3",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "汉利奥特(Hanriot)",
+              "备注": "HD.7是在汉利奥特HD.3的基础上开发的法国战斗机,主要采用了该型号的机翼和尾翼结构",
+              "数据来源": "aircraft_weapon_wiki_20251212/Hanriot_HD.7_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "尼乌波特-德拉格NiD 29",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "c871a60440286b321404e482c6d6879d",
+            "Name": "尼乌波特-德拉格NiD 29",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "后者于1918年开始正式投入法国军队的服役",
+              "数据来源": "aircraft_weapon_wiki_20251212/Hanriot_HD.7_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SPAD S.XIII",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "a7de2e43c71f36ee6c36663cc2050ddb",
+            "Name": "SPAD S.XIII",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "HD.7的设计目的是取代SPAD S.XIII战斗机",
+              "数据来源": "aircraft_weapon_wiki_20251212/Hanriot_HD.7_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "HD.7",
+        "predicate": "研发基础",
+        "object": "汉利奥特HD.3"
+      },
+      {
+        "subject": "HD.7",
+        "predicate": "设计目的",
+        "object": "SPAD S.XIII"
+      },
+      {
+        "subject": "尼乌波特-德拉格NiD 29",
+        "predicate": "服役",
+        "object": "法国军队"
+      }
+    ]
+  }
+}

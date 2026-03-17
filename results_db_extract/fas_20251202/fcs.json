@@ -1,0 +1,89 @@
+{
+  "dealStatus": 1,
+  "task_id": "6354f0d8-d976-4bca-abeb-cd57dc572c3b",
+  "text_id": "fcs",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "未来战斗系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "1632b8f78c64c473fb72e9e934fa65e6",
+            "Name": "未来战斗系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "约40吨",
+            "weight": "约40吨",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/fcs"
+            }
+          }
+        ]
+      },
+      {
+        "name": "M1A2艾布拉姆斯主战坦克",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "e6bcb2671fe8b210ea24bf4261f48e72",
+            "Name": "M1A2艾布拉姆斯主战坦克",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/fcs"
+            }
+          }
+        ]
+      },
+      {
+        "name": "XM291火炮",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "57bb317dabfba8bc67759e3e3714f325",
+            "Name": "XM291火炮",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "口径": "120毫米",
+              "数据来源": "fas_20251202/fcs"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "未来战斗系统",
+        "predicate": "基于",
+        "object": "M1A2艾布拉姆斯主战坦克"
+      },
+      {
+        "subject": "未来战斗系统",
+        "predicate": "使用",
+        "object": "XM291火炮"
+      }
+    ]
+  },
+  "error_msg": ""
+}

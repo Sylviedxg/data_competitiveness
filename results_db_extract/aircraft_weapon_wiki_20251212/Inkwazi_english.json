@@ -1,0 +1,108 @@
+{
+  "dealStatus": 1,
+  "task_id": "004efe8c-7d02-4242-a06d-ca4fedb45425",
+  "text_id": "Inkwazi_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Inkwazi",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "28ac4705d27c6621bdedfd779be5649c",
+            "Name": "Inkwazi",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "2018年",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "波音商务喷气机(Boeing Business Jet)",
+              "所属单位": "南非空军第21中队(21 Squadron SAAF)",
+              "所有者": "南非政府",
+              "注册编号": "ZSRSA",
+              "无线电呼号": "LMG1",
+              "名称": "Inkwazi",
+              "购置成本": "3亿兰特",
+              "内部装修费用": "1.08亿兰特",
+              "可容纳乘客": "最多15名乘客",
+              "使用时间": "自2001年起投入使用",
+              "当前状态": "已恢复正式服役",
+              "所属国家": "南非",
+              "数据来源": "aircraft_weapon_wiki_20251212/Inkwazi_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "南非空军第21中队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "b86ea51c8d8e035d358a28793e3a6523",
+            "Name": "南非空军第21中队",
+            "ServiceBranch": "空军",
+            "Country": "南非",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Inkwazi_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "南非政府",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "6e954b8f177f95f3955b1178cc277b64",
+            "Name": "南非",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Inkwazi_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Inkwazi",
+        "predicate": "隶属",
+        "object": "南非空军第21中队"
+      },
+      {
+        "subject": "Inkwazi",
+        "predicate": "所有者",
+        "object": "南非政府"
+      },
+      {
+        "subject": "南非空军第21中队",
+        "predicate": "隶属",
+        "object": "南非国防军"
+      },
+      {
+        "subject": "Inkwazi",
+        "predicate": "租借",
+        "object": "Fortune Air"
+      }
+    ]
+  }
+}

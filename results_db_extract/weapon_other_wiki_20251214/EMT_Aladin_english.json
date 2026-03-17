@@ -1,0 +1,151 @@
+{
+  "dealStatus": 1,
+  "task_id": "d89d74f2-2caf-4cb6-815b-abf9ebfbf976",
+  "text_id": "EMT_Aladin_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Aladin",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "05f29476b1a81c7b271ea0b134ea8769",
+            "Name": "Aladin",
+            "c_name": "",
+            "e_name": "",
+            "category": "无人机",
+            "origin_country": "德国",
+            "manufacturer": "",
+            "length": "1.53米",
+            "weight": "3.20千克",
+            "image_url": "",
+            "ExtendInfo": {
+              "翼展": "1.46米",
+              "高度(含天线)": "0.36米",
+              "推进系统": "无刷直流电动机(电压12伏)",
+              "电池": "锂离子聚合物电池(电压14伏,容量9安时)",
+              "最大飞行速度": "4590公里/小时",
+              "飞行距离": "超过15公里",
+              "续航时间": "30至60分钟",
+              "飞行高度": "最低30米,典型飞行高度为100至300米,最大飞行高度可达4500米",
+              "地面控制站": "支持UHF频段和C频段的通信",
+              "数据来源": "weapon_other_wiki_20251214/EMT_Aladin_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Fennek",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "414a49606d95288f32bac1fcd0442658",
+            "Name": "Fennek",
+            "c_name": "",
+            "e_name": "",
+            "category": "侦察车",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "装备": "Aladin无人机",
+              "数据来源": "weapon_other_wiki_20251214/EMT_Aladin_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AeroVironment Raven B",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "644938298f131e2bf106d04730067c37",
+            "Name": "AeroVironment Raven B",
+            "c_name": "",
+            "e_name": "",
+            "category": "无人机",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/EMT_Aladin_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "ce88ede8b829eba9945dc28987bd4831",
+            "Name": "德国陆军",
+            "ServiceBranch": "陆军",
+            "Country": "德国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/EMT_Aladin_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "荷兰",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "fc9470173bd5cf11f099b1f50d358a2f",
+            "Name": "荷兰",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/EMT_Aladin_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "德国陆军",
+        "predicate": "使用",
+        "object": "Aladin"
+      },
+      {
+        "subject": "德国陆军",
+        "predicate": "部署",
+        "object": "Aladin"
+      },
+      {
+        "subject": "Fennek",
+        "predicate": "搭载",
+        "object": "Aladin"
+      },
+      {
+        "subject": "荷兰",
+        "predicate": "采购",
+        "object": "Aladin"
+      },
+      {
+        "subject": "荷兰",
+        "predicate": "采购",
+        "object": "AeroVironment Raven B"
+      },
+      {
+        "subject": "德国陆军",
+        "predicate": "使用",
+        "object": "Fennek"
+      }
+    ]
+  },
+  "error_msg": ""
+}

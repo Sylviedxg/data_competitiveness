@@ -1,0 +1,99 @@
+{
+  "dealStatus": 1,
+  "task_id": "24c38913-2c30-4cbb-beb6-c784bccb9348",
+  "text_id": "Defense_Ammunition_Center_United_States",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "国防弹药中心",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "a605d720ce2046d2780dcd7c3f42673d",
+            "Name": "国防弹药中心",
+            "Location": "俄克拉荷马州麦克阿莱斯特市的麦克阿莱斯特陆军弹药厂",
+            "Description": "美国国防部在弹药相关知识与后勤支持方面的核心机构，负责弹药的安全性、运输与储存流程、培训、弹药库管理规范、退役技术研发、弹药系统可靠性提升、技术支持与人员职业发展管理服务，全面负责从弹药研发到最终处置的所有相关流程",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "隶属": "美国陆军的联合弹药司令部",
+              "成立年份": "1920年",
+              "历史沿革": "最初位于伊利诺伊州萨凡纳市的萨凡纳陆军仓库，1971年更名为陆军物资开发与备战司令部弹药中心，1994年更名为国防弹药中心，1998年迁至麦克阿莱斯特陆军弹药厂",
+              "数据来源": "military_supply_depot_251217/Defense_Ammunition_Center_United_States"
+            }
+          }
+        ]
+      },
+      {
+        "name": "联合弹药司令部",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "71113d200d0ae9fa5f94982c28e81dbc",
+            "Name": "联合弹药司令部",
+            "ServiceBranch": "美国陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Defense_Ammunition_Center_United_States"
+            }
+          }
+        ]
+      },
+      {
+        "name": "麦克阿莱斯特陆军弹药厂",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "669a88d64d485001ca2aefcddcb735a4",
+            "Name": "麦克阿莱斯特陆军弹药厂",
+            "Location": "俄克拉荷马州麦克阿莱斯特市",
+            "Description": "国防弹药中心的运营地点，DAC作为租户单位入驻该工厂的两栋建筑内",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Defense_Ammunition_Center_United_States"
+            }
+          }
+        ]
+      },
+      {
+        "name": "萨凡纳陆军仓库",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "4d6c72ac60c7f58fb49cad27326e32aa",
+            "Name": "萨凡纳陆军仓库",
+            "Location": "伊利诺伊州萨凡纳市",
+            "Description": "国防弹药中心最初的所在地",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Defense_Ammunition_Center_United_States"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "国防弹药中心",
+        "predicate": "隶属",
+        "object": "联合弹药司令部"
+      },
+      {
+        "subject": "国防弹药中心",
+        "predicate": "位于",
+        "object": "麦克阿莱斯特陆军弹药厂"
+      },
+      {
+        "subject": "国防弹药中心",
+        "predicate": "位于",
+        "object": "萨凡纳陆军仓库"
+      }
+    ]
+  }
+}

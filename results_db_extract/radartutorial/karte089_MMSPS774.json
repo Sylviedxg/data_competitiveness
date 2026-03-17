@@ -1,0 +1,160 @@
+{
+  "dealStatus": 1,
+  "task_id": "e3d5acad-ec25-48bf-97c5-7ce36cf6daa8",
+  "text_id": "karte089_MMSPS774",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "RAN 10S",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "0f116379311361307a198fc79d20ef2d",
+            "Name": "RAN 10S",
+            "Model": "RAN 10S",
+            "Alias": "MMSPS774",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "Selenia Rom",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "160 kW",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "logosselenia2.print.png",
+            "ExtendInfo": {
+              "频率": "F波段",
+              "脉冲重复频率(PRF)": "900 Hz",
+              "探测范围": "60海里(约110公里)",
+              "精度": "20米;误差范围为0.35米",
+              "天线旋转速度": "每15分钟或30分钟旋转一次",
+              "工作频段": "F波段",
+              "类型": "高功率海面/空中监视雷达(ASuRadar)",
+              "适用对象": "中型军舰(如驱逐舰护卫舰和轻型护卫舰)",
+              "设计特点": "高仰角覆盖能力;数据传输速率快;高精度与高分辨率;通过使用编码波形并对接收信号进行数字处理,该雷达具备出色的抗干扰能力,能够在保持抗杂波性能的同时实现全频段的灵活操作",
+              "天线结构": "雷达天线采用宽抛物面反射器设计,通过喇叭状馈源进行信号传输。由于反射器边缘的形状略有偏差(非理想的抛物线形状),因此其波束图案呈现余弦平方分布(cosecant squared pattern)。该天线具有滚动和俯仰稳定功能,并可安装用于识别友方或敌方目标的附加天线组件",
+              "数据来源": "radartutorial/karte089_MMSPS774"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Fenice",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "645c3db16c968e456b4f707f38284646",
+            "Name": "Fenice",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "picimg1118901.jpg",
+            "ExtendInfo": {
+              "描述": "1989年,意大利海军护卫舰Fenice上安装的RAN 10S雷达天线",
+              "数据来源": "radartutorial/karte089_MMSPS774"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Selenia Rom",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "9f92395dddf9e2bef76c8b77c616669a",
+            "Name": "Selenia Rom",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "制造商:Selenia Rom",
+              "数据来源": "radartutorial/karte089_MMSPS774"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "274a5736a94fe476c1cbe1e1a50b0dd1",
+            "Name": "Christian Wolff",
+            "FullName": "",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "作者": "Christian Wolff",
+              "数据来源": "radartutorial/karte089_MMSPS774"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "RAN 10S",
+        "predicate": "使用",
+        "object": "Fenice"
+      },
+      {
+        "subject": "RAN 10S",
+        "predicate": "制造",
+        "object": "Selenia Rom"
+      },
+      {
+        "subject": "Fenice",
+        "predicate": "使用",
+        "object": "RAN 10S"
+      }
+    ]
+  }
+}

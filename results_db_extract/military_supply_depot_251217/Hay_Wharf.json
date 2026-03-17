@@ -1,0 +1,137 @@
+{
+  "dealStatus": 1,
+  "task_id": "ee070b49-1249-48ad-846a-2dbe88b4b4b2",
+  "text_id": "Hay_Wharf",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "马尔萨姆塞特港",
+        "type": "港口",
+        "attributes": [
+          {
+            "ID": "7183a47c51d8308cdb7ac0e7bb3eed48",
+            "Name": "马尔萨姆塞特港",
+            "e_name": "",
+            "c_name": "",
+            "alt_name": "",
+            "country_code": "",
+            "country_name": "马耳他",
+            "continent_e_name": "",
+            "continent_c_name": "",
+            "locode": "",
+            "longitude": "",
+            "latitude": "",
+            "port_type": "",
+            "port_type_name": "",
+            "port_type_c_name": "",
+            "related_anch_id": "",
+            "related_anch_name": "",
+            "related_anch_c_name": "",
+            "area_code_name": "",
+            "area_name": "",
+            "area_c_name": "",
+            "anchorages": "",
+            "ports": "",
+            "terminals_cnt": "",
+            "berths_cnt": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "马耳他境内",
+              "数据来源": "military_supply_depot_251217/Hay_Wharf"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Xatt itTiben",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "af2f8f84e0355d2c0decfcde9f3a9f83",
+            "Name": "Xatt itTiben",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "马耳他武装部队海上中队",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "Xatt itTiben",
+              "类型": "海军基地",
+              "所有者": "马耳他政府",
+              "现状": "正在运营中",
+              "地理位置": "海码头(Hay Wharf)",
+              "数据来源": "military_supply_depot_251217/Hay_Wharf"
+            }
+          }
+        ]
+      },
+      {
+        "name": "马耳他武装部队海上中队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "a3975b7b8eebaa9b74aa7b3aa96a8b1e",
+            "Name": "马耳他武装部队海上中队",
+            "ServiceBranch": "海军",
+            "Country": "马耳他",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Hay_Wharf"
+            }
+          }
+        ]
+      },
+      {
+        "name": "马耳他",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "db59e42db44927329d58cec907a20a37",
+            "Name": "马耳他",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Hay_Wharf"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Xatt itTiben",
+        "predicate": "位于",
+        "object": "马尔萨姆塞特港"
+      },
+      {
+        "subject": "马耳他武装部队海上中队",
+        "predicate": "驻扎",
+        "object": "Xatt itTiben"
+      }
+    ]
+  }
+}

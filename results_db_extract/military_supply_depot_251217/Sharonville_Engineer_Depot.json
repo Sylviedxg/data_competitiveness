@@ -1,0 +1,65 @@
+{
+  "dealStatus": 1,
+  "task_id": "14a13c79-a807-4f25-a248-516e8b30130c",
+  "text_id": "Sharonville_Engineer_Depot",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "沙伦维尔军需仓库",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "6149c3e565cc7c4f135e8d2d6238e94b",
+            "Name": "沙伦维尔军需仓库",
+            "Location": "美国俄亥俄州的汉密尔顿县",
+            "Description": "主要用于储存战略物资(尤其是金属制品)",
+            "FacilityType": "曾用于军事目的的设施",
+            "image_url": "",
+            "ExtendInfo": {
+              "建造时间": "1942年",
+              "移交时间": "1949年",
+              "移交机构": "美国总务管理局",
+              "现状": "1998年被租给了国防后勤局",
+              "数据来源": "military_supply_depot_251217/Sharonville_Engineer_Depot"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "沙伦维尔军需仓库",
+        "predicate": "位于",
+        "object": "美国俄亥俄州的汉密尔顿县"
+      },
+      {
+        "subject": "沙伦维尔军需仓库",
+        "predicate": "制造",
+        "object": "美国陆军"
+      },
+      {
+        "subject": "沙伦维尔军需仓库",
+        "predicate": "交付",
+        "object": "美国总务管理局"
+      },
+      {
+        "subject": "美国总务管理局",
+        "predicate": "租借",
+        "object": "国防后勤局"
+      },
+      {
+        "subject": "美国陆军工程兵团",
+        "predicate": "委托",
+        "object": "相关承包商"
+      },
+      {
+        "subject": "布莱顿公司",
+        "predicate": "涉嫌",
+        "object": "污染地下水"
+      }
+    ]
+  }
+}

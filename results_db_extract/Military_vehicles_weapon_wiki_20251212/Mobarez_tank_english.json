@@ -1,0 +1,90 @@
+{
+  "dealStatus": 1,
+  "task_id": "ff6f526d-8f1a-4a32-b6c3-1377b1c6705a",
+  "text_id": "Mobarez_tank_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Mobarez主战坦克",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "c75a804f0c95d6507193d50f2b648894",
+            "Name": "Mobarez主战坦克",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "伊朗",
+            "manufacturer": "伊朗",
+            "length": "7.5米",
+            "weight": "55长吨(或62短吨/56公吨)",
+            "image_url": "",
+            "ExtendInfo": {
+              "宽度": "3.5米",
+              "高度": "2.9米",
+              "乘员人数": "4人",
+              "主要武器": "1门120毫米L11A5火炮",
+              "辅助武器": "2挺L7机枪",
+              "发动机": "柴油发动机,功率为850马力",
+              "备注": "Mobarez属于伊朗自主研发的坦克型号,基于英国Chieftain主战坦克进行本土化改进。其名称Mobarez在波斯语中意为战士。",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Mobarez_tank_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "伊朗伊斯兰共和国武装部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "8972f99a447f144b951d5d08f51df869",
+            "Name": "伊朗伊斯兰共和国武装部队",
+            "ServiceBranch": "陆军",
+            "Country": "伊朗",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Mobarez_tank_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Shahid Kolahduz工业综合体",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "71c54778a0f2aad0f0d17d29a028ab25",
+            "Name": "Shahid Kolahduz工业综合体",
+            "Location": "伊朗",
+            "Description": "对Chieftain主战坦克及T72坦克进行升级改造",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Mobarez_tank_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Mobarez主战坦克",
+        "predicate": "制造",
+        "object": "伊朗伊斯兰共和国武装部队"
+      },
+      {
+        "subject": "Chieftain主战坦克",
+        "predicate": "升级改造",
+        "object": "Shahid Kolahduz工业综合体"
+      },
+      {
+        "subject": "T72坦克",
+        "predicate": "升级改造",
+        "object": "Shahid Kolahduz工业综合体"
+      }
+    ]
+  }
+}

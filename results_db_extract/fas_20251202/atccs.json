@@ -1,0 +1,145 @@
+{
+  "dealStatus": 1,
+  "task_id": "bad50e8d-2b35-46b1-91c7-366c8005a54f",
+  "text_id": "atccs",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "陆军战术指挥与控制系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "a92e2a0f42a790b98b0d9e4102403cae",
+            "Name": "陆军战术指挥与控制系统",
+            "c_name": "陆军战术指挥与控制系统",
+            "e_name": "ATCCS",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "更新日期": "1998年9月12日星期六,上午6:35:55",
+              "数据来源": "fas_20251202/atccs"
+            }
+          }
+        ]
+      },
+      {
+        "name": "陆军全球指挥与控制系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "9d1db6b85a58ce196e33b92e26340e83",
+            "Name": "陆军全球指挥与控制系统",
+            "c_name": "陆军全球指挥与控制系统",
+            "e_name": "AGCCS",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/atccs"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第21部队战斗指挥旅",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "8be78b35a3c6d05df9890fbf7291704e",
+            "Name": "第21部队战斗指挥旅",
+            "ServiceBranch": "",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "第21部队战斗指挥旅",
+              "英文名称": "FBCB2",
+              "数据来源": "fas_20251202/atccs"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Robert Sherman",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "ff15081e63899cf68e3d77ef99c67cc2",
+            "Name": "Robert Sherman",
+            "FullName": "Robert Sherman",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "维护者",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/atccs"
+            }
+          }
+        ]
+      },
+      {
+        "name": "John Pike",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "7d1c36ede95126006625cd44a260e5ce",
+            "Name": "John Pike",
+            "FullName": "John Pike",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "最初创建者",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/atccs"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "陆军战术指挥与控制系统",
+        "predicate": "连接",
+        "object": "陆军全球指挥与控制系统"
+      },
+      {
+        "subject": "陆军战术指挥与控制系统",
+        "predicate": "连接",
+        "object": "第21部队战斗指挥旅"
+      },
+      {
+        "subject": "Robert Sherman",
+        "predicate": "保障",
+        "object": "陆军战术指挥与控制系统"
+      },
+      {
+        "subject": "John Pike",
+        "predicate": "创建",
+        "object": "陆军战术指挥与控制系统"
+      }
+    ]
+  }
+}

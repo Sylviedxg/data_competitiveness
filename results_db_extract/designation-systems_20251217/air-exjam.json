@@ -1,0 +1,193 @@
+{
+  "dealStatus": 1,
+  "task_id": "8073da38-b26d-4049-8ba0-000a1785f263",
+  "text_id": "air-exjam",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AirExjam",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "70792e136ec2adb31236c82db6324f0f",
+            "Name": "AirExjam",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "AirExjam",
+              "翼展": "2.03米(6英尺8英寸)",
+              "重量": "18.1千克(40磅)",
+              "最大飞行速度": "177公里/小时(110英里/小时)",
+              "续航时间": "3小时",
+              "推进系统": "双缸活塞发动机,输出功率2.2千瓦(3马力)",
+              "描述": "一种可携带式干扰装置无人机，由APL与美国海军水面武器中心联合开发，用于验证低成本一次性使用的微型无人机在干扰信号或执行电子战任务方面的可行性。",
+              "数据来源": "designation-systems_20251217/air-exjam"
+            }
+          }
+        ]
+      },
+      {
+        "name": "BQM147 Exdrone",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "ca489fbc7ead7ac8552990e4b3f7785f",
+            "Name": "BQM147 Exdrone",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "美国海军陆战队的无人机，其研发受到AirExjam的技术基础影响。",
+              "数据来源": "designation-systems_20251217/air-exjam"
+            }
+          }
+        ]
+      },
+      {
+        "name": "应用物理实验室",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "09a4e750148127cad95ca72c23001000",
+            "Name": "应用物理实验室",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "应用物理实验室",
+              "英文名称": "Applied Physics Laboratory",
+              "数据来源": "designation-systems_20251217/air-exjam"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军水面武器中心",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "6b07c4a1ef297220092231fe0e9ed42d",
+            "Name": "美国海军水面武器中心",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "美国海军水面武器中心",
+              "英文名称": "U.S. Naval Surface Weapons Center",
+              "数据来源": "designation-systems_20251217/air-exjam"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Kenneth Munson",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "a5f7b207d87ff7f5f00f5656a097b963",
+            "Name": "Kenneth Munson",
+            "FullName": "Kenneth Munson",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "著作": "World Unmanned Aircraft",
+              "数据来源": "designation-systems_20251217/air-exjam"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Janes Publishing Company",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e21c74a6066c8d7287d6edb3eedcb761",
+            "Name": "Janes Publishing Company",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "Janes Publishing Company",
+              "数据来源": "designation-systems_20251217/air-exjam"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AirExjam",
+        "predicate": "制造",
+        "object": "应用物理实验室"
+      },
+      {
+        "subject": "AirExjam",
+        "predicate": "制造",
+        "object": "美国海军水面武器中心"
+      },
+      {
+        "subject": "BQM147 Exdrone",
+        "predicate": "受技术影响",
+        "object": "AirExjam"
+      },
+      {
+        "subject": "Kenneth Munson",
+        "predicate": "著作",
+        "object": "World Unmanned Aircraft"
+      },
+      {
+        "subject": "World Unmanned Aircraft",
+        "predicate": "出版商",
+        "object": "Janes Publishing Company"
+      }
+    ]
+  }
+}

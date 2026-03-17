@@ -1,0 +1,109 @@
+{
+  "dealStatus": 1,
+  "task_id": "2d83fdbd-1417-41ca-9402-8f59682cf721",
+  "text_id": "Naglo_D.I_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Naglo D.I",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "2882437cbe3f94bfe5cb4fa83d08d313",
+            "Name": "Naglo D.I",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "单座战斗机(四翼机结构)",
+            "country_code": "",
+            "country_name": "德国",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Naglo Bootswerft",
+              "设计特点": "三片上层机翼结构相同(弦长翼尖形状一致,无后掠角,翼展相同);最下层机翼直接固定在机身下方,中间层机翼通过连接件与上层机身相连(便于向下观察);外侧每对机翼之间各有一根支撑杆,共四根;第四层机翼结构独特(较短,独立安装于机身背部,并通过V形支撑杆固定)",
+              "动力装置": "梅赛德斯-奔驰D.III型六缸水冷活塞发动机(120千瓦)",
+              "螺旋桨": "双叶木质螺旋桨",
+              "武器配置": "2挺LMG 0815机枪",
+              "翼展": "9.00米",
+              "翼面积": "22.40平方米",
+              "空重": "724千克",
+              "总重": "914千克",
+              "制造数量": "1架",
+              "首飞时间": "1918年5月之前",
+              "用途": "参与第一次世界大战期间的战斗机竞赛",
+              "备注": "Naglo D.I是第一次世界大战期间为数不多的采用四翼机结构的战斗机之一;其设计理念部分继承了Albatros Flugzeugwerke的技术传统",
+              "数据来源": "aircraft_weapon_wiki_20251212/Naglo_D.I_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "梅赛德斯-奔驰",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a021dbd4788b82d81df7be308c3a8d6d",
+            "Name": "梅赛德斯-奔驰",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "发动机制造",
+            "KeyProducts": "梅赛德斯-奔驰D.III型六缸水冷活塞发动机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Naglo_D.I_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Albatros Flugzeugwerke",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "19385ed8a3ff3e487f0f64be779c6927",
+            "Name": "Albatros Flugzeugwerke",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "Albatros D.V机型",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Naglo_D.I_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Naglo D.I",
+        "predicate": "制造",
+        "object": "Naglo Bootswerft"
+      },
+      {
+        "subject": "Naglo D.I",
+        "predicate": "使用",
+        "object": "梅赛德斯-奔驰D.III型六缸水冷活塞发动机"
+      },
+      {
+        "subject": "Naglo D.I",
+        "predicate": "设计继承",
+        "object": "Albatros Flugzeugwerke"
+      }
+    ]
+  }
+}

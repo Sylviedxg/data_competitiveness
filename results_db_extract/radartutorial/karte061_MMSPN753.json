@@ -1,0 +1,173 @@
+{
+  "dealStatus": 1,
+  "task_id": "7793d0a1-a0b2-4ed5-9f64-fe37c67a1dae",
+  "text_id": "karte061_MMSPN753",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "MMSPN753",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "d18cecc574d9005eda32a1547dc21f96",
+            "Name": "MMSPN753",
+            "Model": "MMSPN753",
+            "Alias": "",
+            "Category": "军用地面搜索与导航雷达",
+            "Role": "",
+            "Manufacturer": "LD1825",
+            "Comments": "",
+            "Country": "意大利",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "25 kW 或 50 kW",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "Bigliani Corrubia Zara级巡逻舰艇",
+            "Time": "",
+            "Status": "",
+            "image_url": "l.print.png",
+            "ExtendInfo": {
+              "频率": "3050 MHz(F波段), 9410 MHz(I波段)",
+              "探测距离": "40海里(约74公里)",
+              "波束宽度": "21.1",
+              "天线旋转速度": "22转/分钟(22 r.p.m.)",
+              "支持波段": "F波段或I波段",
+              "功能": "自动雷达绘图功能(ARPA)",
+              "运营者": "意大利财政警察(Guardia di Finanza)",
+              "替代型号": "MMSPN748",
+              "数据来源": "radartutorial/karte061_MMSPN753"
+            }
+          }
+        ]
+      },
+      {
+        "name": "LD1825",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "6799277cc55f7d607dc1a6bb533d7dd5",
+            "Name": "LD1825",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "MMSPN753雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "LD1825",
+              "数据来源": "radartutorial/karte061_MMSPN753"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Bigliani Corrubia Zara级",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "3139ded76923473bd270984c672973c5",
+            "Name": "Bigliani Corrubia Zara级",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "巡逻舰艇",
+              "搭载设备": "MMSPN753雷达",
+              "运营者": "意大利财政警察(Guardia di Finanza)",
+              "国家": "意大利",
+              "数据来源": "radartutorial/karte061_MMSPN753"
+            }
+          }
+        ]
+      },
+      {
+        "name": "意大利财政警察",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "b63c92b560e91de43ea46369c62caae4",
+            "Name": "意大利财政警察",
+            "ServiceBranch": "海军",
+            "Country": "意大利",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte061_MMSPN753"
+            }
+          }
+        ]
+      },
+      {
+        "name": "意大利",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "f76a93bec64680cdd71399c1ec6de8c0",
+            "Name": "意大利",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "LD1825",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte061_MMSPN753"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "MMSPN753",
+        "predicate": "制造",
+        "object": "LD1825"
+      },
+      {
+        "subject": "MMSPN753",
+        "predicate": "驻扎",
+        "object": "Bigliani Corrubia Zara级"
+      },
+      {
+        "subject": "Bigliani Corrubia Zara级",
+        "predicate": "运营",
+        "object": "意大利财政警察"
+      },
+      {
+        "subject": "意大利财政警察",
+        "predicate": "隶属",
+        "object": "意大利"
+      }
+    ]
+  }
+}

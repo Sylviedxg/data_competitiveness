@@ -1,0 +1,118 @@
+{
+  "dealStatus": 1,
+  "task_id": "4187bf71-0e60-4b41-a797-91cd1cf7c14e",
+  "text_id": "AN_APS-130_1",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AN/APS-130",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "5d8d4fb66acb819c701ec1f79f337ccf",
+            "Name": "AN/APS-130",
+            "Model": "AN/APS-130",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "Ku 波段(12.5~18GHz)",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "目前正在美国海军 EA-6B “徘徊者”电子战飞机上服役",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "机载多功能雷达",
+              "生产厂商": "诺斯罗普·格鲁曼电子系统分部",
+              "研制年代": "2001年开始装备",
+              "功能": "搜索、地形测绘、对固定目标或动目标进行跟踪和测距、地形回避或地形跟随、信标探测与跟踪",
+              "边扫边跟能力": "为武器投放连续提供距离、方位和俯仰数据",
+              "主阵面宽度": "1m",
+              "稳定度": "±35°(俯仰)：±65°(横摇)",
+              "数据来源": "世界航母雷达与电子战系统手册/AN_APS-130_1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "EA-6B “徘徊者”电子战飞机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "42e5651a68a33f7e5e754d638f0874dc",
+            "Name": "EA-6B “徘徊者”电子战飞机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "EA-6B “徘徊者”",
+              "装备": "AN/APS-130 雷达",
+              "现状": "正在服役",
+              "数据来源": "世界航母雷达与电子战系统手册/AN_APS-130_1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "诺斯罗普·格鲁曼电子系统分部",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "b6d22c1ad40fcb6ce55ea852e195c6f0",
+            "Name": "诺斯罗普·格鲁曼电子系统分部",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "雷达和电子战系统研制",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "诺斯罗普·格鲁曼电子系统分部",
+              "数据来源": "世界航母雷达与电子战系统手册/AN_APS-130_1"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AN/APS-130",
+        "predicate": "使用",
+        "object": "EA-6B “徘徊者”电子战飞机"
+      },
+      {
+        "subject": "诺斯罗普·格鲁曼电子系统分部",
+        "predicate": "制造",
+        "object": "AN/APS-130"
+      }
+    ]
+  }
+}

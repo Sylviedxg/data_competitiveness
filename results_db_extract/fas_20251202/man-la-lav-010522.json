@@ -1,0 +1,153 @@
+{
+  "dealStatus": 1,
+  "task_id": "6ced15fa-0f9e-419f-ad23-7ca76e967c4e",
+  "text_id": "man-la-lav-010522",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "新型轻型装甲车辆",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "9c3fd579937bc4101c738d36aefd6817",
+            "Name": "新型轻型装甲车辆",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "37,000磅",
+            "image_url": "",
+            "ExtendInfo": {
+              "发动机功率": "350马力",
+              "最高时速": "60英里",
+              "装甲厚度": "14.5毫米",
+              "可装载人员": "9名士兵及两名乘员",
+              "可装载运输机": "C-130",
+              "可安装武器": "40毫米榴弹发射器、.50口径机枪、M240 7.62毫米机枪、105毫米火炮",
+              "后续改装型号": "工程车、迫击炮运输车、医疗救援车、化学武器检测车、反坦克车辆",
+              "数据来源": "fas_20251202/man-la-lav-010522"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第20步兵师第5营",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "4ae123665cb5cfcba08c045324150839",
+            "Name": "第20步兵师第5营",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/man-la-lav-010522"
+            }
+          }
+        ]
+      },
+      {
+        "name": "刘易斯堡",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "0854dd600460f8d1217e2cb92b6f4fa5",
+            "Name": "刘易斯堡",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "美国",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "US",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/man-la-lav-010522"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第20步兵师第1营",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "5155fe92a46857b76c802f27ea7dd351",
+            "Name": "第20步兵师第1营",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/man-la-lav-010522"
+            }
+          }
+        ]
+      },
+      {
+        "name": "加拿大军队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "a707b6871f9118428c473e3b67b014fe",
+            "Name": "加拿大军队",
+            "ServiceBranch": "",
+            "Country": "加拿大",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/man-la-lav-010522"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "第20步兵师第5营",
+        "predicate": "隶属",
+        "object": "刘易斯堡"
+      },
+      {
+        "subject": "第20步兵师第1营",
+        "predicate": "隶属",
+        "object": "刘易斯堡"
+      },
+      {
+        "subject": "第20步兵师第5营",
+        "predicate": "使用",
+        "object": "新型轻型装甲车辆"
+      },
+      {
+        "subject": "第20步兵师第1营",
+        "predicate": "使用",
+        "object": "新型轻型装甲车辆"
+      },
+      {
+        "subject": "陆军",
+        "predicate": "采购",
+        "object": "新型轻型装甲车辆"
+      },
+      {
+        "subject": "陆军",
+        "predicate": "租借",
+        "object": "加拿大军队"
+      }
+    ]
+  }
+}

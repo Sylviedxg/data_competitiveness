@@ -1,0 +1,167 @@
+{
+  "dealStatus": 1,
+  "task_id": "3753d623-81c4-4b0c-a576-00c6d2cc351f",
+  "text_id": "未识别型号_18",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Podberyzovik-E",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "7be8489a8fe167f57158c01613a3efe5",
+            "Name": "Podberyzovik-E",
+            "Model": "Podberyzovik-E",
+            "Alias": "",
+            "Category": "对空警戒和目标探测3D雷达",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "5km~500km(ET1, ET2)",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "6r/min 或 12r/min(ET1, ET2)",
+            "Platform": "",
+            "Time": "",
+            "Status": "服役",
+            "image_url": "",
+            "ExtendInfo": {
+              "探测距离": "75km(导弹), 400km(战斗机)",
+              "覆盖范围": "方位：500km, 仰角：30°, 高度：40km",
+              "测量精度": "距离：150m, 方位：24mrad, 仰角：30mrad",
+              "数据率": "5s 或 10s(ET1, ET2)",
+              "发射功率": "110kW",
+              "处理目标数": "5 个(ET1, ET2)",
+              "天馈线": "天线类别：平面阵列, 天线转速：6r/min 或 12r/min(ET1, ET2), 扫描率：55s 或 10s, 接收机通道数：2个(ET1, ET2 各 1 个)",
+              "电源及功耗": "75kW 45kW (ET1, ET2)",
+              "质量": "ET1：4.7t(天线), 3.2t(甲板下); ET2：2.9t(天线), 3.2t(甲板下)",
+              "研制厂商": "State Unitary Enterprise-State Moscow Plant “Salyut”",
+              "装备情况": "1988 年 4 月到 1989 年期间，安装在俄罗斯“喀拉”级导弹巡洋舰 Kerch 号上",
+              "装备舰型": "导弹巡洋舰",
+              "频段及频率": "G/H(4GHz~8GHz)",
+              "英文名称": "Podberyzovik-E",
+              "中文名称": "平网屏",
+              "敌我识别": "敌我识别询问天线与主天线安装在一起",
+              "数据来源": "世界海用雷达手册/wsb_18"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Kerch",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "8648b5d7774a4fe0000ef7517177e131",
+            "Name": "Kerch",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "Kerch",
+              "类型": "导弹巡洋舰",
+              "装备雷达": "Podberyzovik-E",
+              "所属国家": "俄罗斯",
+              "装备时间": "1988 年 4 月到 1989 年",
+              "现状": "服役",
+              "数据来源": "世界海用雷达手册/wsb_18"
+            }
+          }
+        ]
+      },
+      {
+        "name": "State Unitary Enterprise-State Moscow Plant “Salyut”",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "4cef5259a816f90664ea85474e3d5d1d",
+            "Name": "State Unitary Enterprise-State Moscow Plant “Salyut”",
+            "Country": "俄罗斯",
+            "FoundedYear": "",
+            "BusinessScope": "雷达研制",
+            "KeyProducts": "Podberyzovik-E",
+            "MajorCustomers": "俄罗斯海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "State Unitary Enterprise-State Moscow Plant “Salyut”",
+              "数据来源": "世界海用雷达手册/wsb_18"
+            }
+          }
+        ]
+      },
+      {
+        "name": "俄罗斯",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "7798e32ac8e6ef22b7e6b347748ab0e1",
+            "Name": "俄罗斯",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "State Unitary Enterprise-State Moscow Plant “Salyut”",
+            "ExtendInfo": {
+              "数据来源": "世界海用雷达手册/wsb_18"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Podberyzovik-E",
+        "predicate": "使用",
+        "object": "Kerch"
+      },
+      {
+        "subject": "State Unitary Enterprise-State Moscow Plant “Salyut”",
+        "predicate": "制造",
+        "object": "Podberyzovik-E"
+      },
+      {
+        "subject": "Kerch",
+        "predicate": "位于",
+        "object": "俄罗斯"
+      },
+      {
+        "subject": "State Unitary Enterprise-State Moscow Plant “Salyut”",
+        "predicate": "位于",
+        "object": "俄罗斯"
+      }
+    ]
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "dealStatus": 1,
+  "task_id": "d6b43f2b-09eb-4d00-a919-df97694bd946",
+  "text_id": "Antonov_A-40_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "A40 Krylya Tanka",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "30a90569123b1ec7b519b9b506516fee",
+            "Name": "A40 Krylya Tanka",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "滑翔机",
+              "设计者": "奥列格安东诺夫",
+              "主要使用者": "苏联空军",
+              "制造数量": "1架",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Antonov_A-40_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "T60轻型坦克",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "a3f81ca085a88352f682f391dfe38615",
+            "Name": "T60轻型坦克",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "轻型坦克",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Antonov_A-40_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "苏联空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "9eaf7dfbd34a58de51679a9f9193b1f5",
+            "Name": "苏联空军",
+            "ServiceBranch": "空军",
+            "Country": "苏联",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Antonov_A-40_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "TB3轰炸机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "2893c0683b91254e1740ef10b6093763",
+            "Name": "TB3轰炸机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "主要使用者": "苏联空军",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/Antonov_A-40_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "A40 Krylya Tanka",
+        "predicate": "基于",
+        "object": "T60轻型坦克"
+      },
+      {
+        "subject": "苏联空军",
+        "predicate": "使用",
+        "object": "A40 Krylya Tanka"
+      },
+      {
+        "subject": "苏联空军",
+        "predicate": "使用",
+        "object": "TB3轰炸机"
+      }
+    ]
+  }
+}

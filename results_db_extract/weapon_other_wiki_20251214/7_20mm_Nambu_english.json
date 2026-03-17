@@ -1,0 +1,132 @@
+{
+  "dealStatus": 1,
+  "task_id": "8ee1b966-07e1-4aa3-b3e0-13aeb48926d8",
+  "text_id": "7_20mm_Nambu_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "南武手枪",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "8c3e9ff1232989095acfc941693472ea",
+            "Name": "南武手枪",
+            "c_name": "",
+            "e_name": "",
+            "category": "手枪",
+            "origin_country": "日本",
+            "manufacturer": "东京炮兵工厂, 东京煤气电力公司",
+            "length": "26.80毫米",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/7_20mm_Nambu_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "东京炮兵工厂",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e1c7f462d33caf6c92c25fa610ebd2ee",
+            "Name": "东京炮兵工厂",
+            "Country": "日本",
+            "FoundedYear": "",
+            "BusinessScope": "制造南武手枪",
+            "KeyProducts": "南武手枪",
+            "MajorCustomers": "日本军队",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/7_20mm_Nambu_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "东京煤气电力公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "b3518ecacf51a5a4b4bac2fe7d5a9d53",
+            "Name": "东京煤气电力公司",
+            "Country": "日本",
+            "FoundedYear": "",
+            "BusinessScope": "制造南武手枪",
+            "KeyProducts": "南武手枪",
+            "MajorCustomers": "日本军队",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/7_20mm_Nambu_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "日本军队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "53b2f36f6cf563f3ee3b95862272da7c",
+            "Name": "日本军队",
+            "ServiceBranch": "",
+            "Country": "日本",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/7_20mm_Nambu_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "日本",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "2dee3a352ab52ec1733a09b5d7cd4ef5",
+            "Name": "日本",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "东京炮兵工厂, 东京煤气电力公司",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/7_20mm_Nambu_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "南武手枪",
+        "predicate": "制造",
+        "object": "东京炮兵工厂"
+      },
+      {
+        "subject": "南武手枪",
+        "predicate": "制造",
+        "object": "东京煤气电力公司"
+      },
+      {
+        "subject": "南武手枪",
+        "predicate": "使用",
+        "object": "日本军队"
+      },
+      {
+        "subject": "东京炮兵工厂",
+        "predicate": "位于",
+        "object": "东京小石川"
+      },
+      {
+        "subject": "东京煤气电力公司",
+        "predicate": "位于",
+        "object": "东京"
+      }
+    ]
+  },
+  "error_msg": ""
+}

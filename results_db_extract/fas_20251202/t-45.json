@@ -1,0 +1,101 @@
+{
+  "dealStatus": 1,
+  "task_id": "2b38958f-ade2-4018-b19d-d0c18c6cf272",
+  "text_id": "t-45",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "T45Goshawk战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "5dc0e5d1fe4227bbe828e8ca2d3bf42e",
+            "Name": "T45Goshawk战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "波音公司(Boeing/McDonnell Douglas)",
+              "发动机": "罗尔斯罗伊斯公司(Rolls-Royce)提供的F405.RR401 Adour Mk.871涡轮风扇发动机",
+              "翼展": "30英尺8英寸(约9.3米)",
+              "长度": "38英尺9英寸(约11.7米)",
+              "高度": "13英尺1英寸(约4.0米)",
+              "最大起飞重量": "约13,000磅(5,897公斤)",
+              "内部燃油容量": "2,893磅(1,312公斤)",
+              "推力": "5,845磅(26.0千牛顿)",
+              "最大飞行速度": "560节(约968公里/小时)",
+              "最大升限": "50,000英尺(约15,240米)",
+              "最大航程": "1,400海里(约2,253公里)",
+              "机组人员": "1名教练员 1名学员",
+              "设计寿命": "在航空母舰环境下每年飞行720小时的条件下,可使用14,400小时(总计约20年)",
+              "数据来源": "fas_20251202/t-45"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国航空航天公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "80a87636cbea8e2e57d251f202da1c17",
+            "Name": "英国航空航天公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "制造战斗机",
+            "KeyProducts": "T45Goshawk战斗机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/t-45"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国皇家空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "21da041e6fbdef826b55babd573b820a",
+            "Name": "英国皇家空军",
+            "ServiceBranch": "空军",
+            "Country": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/t-45"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "T45Goshawk战斗机",
+        "predicate": "制造",
+        "object": "英国航空航天公司"
+      },
+      {
+        "subject": "T45Goshawk战斗机",
+        "predicate": "使用",
+        "object": "英国皇家空军"
+      }
+    ]
+  }
+}

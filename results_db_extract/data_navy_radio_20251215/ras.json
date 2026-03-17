@@ -1,0 +1,95 @@
+{
+  "dealStatus": 1,
+  "task_id": "8bc0b67f-035f-4857-81ec-f679ea9406a4",
+  "text_id": "ras",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "RAS 噪声峰值限制器 CKB-50142",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "7b93b93f3087e3b13773172087104675",
+            "Name": "RAS 噪声峰值限制器 CKB-50142",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Hoffman Radio Corporation",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "CKB-50142",
+              "用途": "降低通信接收器中的噪声峰值",
+              "工作原理": "通过特定的电路配置,接收器能够仅响应纯正弦波信号(即正常的通信信号);而噪声则是随机波形(非纯正弦波)",
+              "降噪效果": "120 分贝",
+              "备注": "噪声强度必须比所需信号强一百万倍才能被检测到;实际上,这种噪声几乎无法被人类耳朵察觉",
+              "数据来源": "data_navy_radio_20251215/ras"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Hoffman Radio Corporation",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e2ecb7b12ebb84ec641cc67f093d41c7",
+            "Name": "Hoffman Radio Corporation",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "无线电设备开发与生产",
+            "KeyProducts": "RAS 噪声峰值限制器 CKB-50142",
+            "MajorCustomers": "海军部门",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "data_navy_radio_20251215/ras"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Walter S. Harmon",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "7612f6a219068941a3f0c3c4b700a580",
+            "Name": "Walter S. Harmon",
+            "FullName": "Walter S. Harmon",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "Hoffman Radio Corporation 首席工程师",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "开发了噪声峰值限制器",
+            "ExtendInfo": {
+              "数据来源": "data_navy_radio_20251215/ras"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Hoffman Radio Corporation",
+        "predicate": "制造",
+        "object": "RAS 噪声峰值限制器 CKB-50142"
+      },
+      {
+        "subject": "Walter S. Harmon",
+        "predicate": "制造",
+        "object": "RAS 噪声峰值限制器 CKB-50142"
+      }
+    ]
+  },
+  "error_msg": ""
+}

@@ -1,0 +1,145 @@
+{
+  "dealStatus": 1,
+  "task_id": "80ec8ae6-9786-4ff6-ac7f-04932706a963",
+  "text_id": "Jane_36",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Sky Watch",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "8d99facd887508bd034cc0e0f8e8011a",
+            "Name": "Sky Watch",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "每个阵面覆盖 90°，4个阵面完成 360° 范围覆盖",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "1988 年",
+            "Status": "服役",
+            "image_url": "https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl//526ab4d7-fe67-4db5-9ff0-37520593c598/markdown_99/imgs/img_in_image_box_645_319_1103_618.jpg?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2025-11-20T07%3A36%3A31Z%2F-1%2F%2Fb6217eb38aa034ebc54c6f0879237882c31112b206022725fa376cbf2b70d28a",
+            "ExtendInfo": {
+              "功能": "搜索、识别、跟踪和制导",
+              "体制": "相控阵",
+              "频段及频率": "E/F(2GHz~4GHz)",
+              "装备情况": "俄罗斯“库兹涅佐夫”(Admiral Kuznetsov)号航空母舰，取代了基辅级舰上早期的“顶对”(Top Pair)雷达",
+              "装备舰型": "航空母舰",
+              "技术特点": "“天空哨兵”雷达也译作“望天”雷达，俄罗斯名称为Mars-Passat雷达，是一种对空监视雷达，具有目标探测、截获、分类和跟踪等功能，并能向舰载导弹提供制导和对空中拦截进行指挥和控制。主要装备40000t~60000t的航空母舰。它的出现标志着苏联海军舰载雷达已经成功地完成了由机扫阵列向全电扫相控阵的转变，是其雷达发展史上的一个重要里程碑。",
+              "组成": "平面阵天线、发射机、信号处理器、6部数字式计算机、控制台和其他辅助设备",
+              "天线结构": "6m×6m 的矩形固定平面阵结构(顶上装有Sky Guard敌我识别天线)",
+              "阵面数量": "4面阵系统",
+              "安装位置": "舰船上层建筑的四壁上，成 15° 倾斜",
+              "阵面尺寸": "比美国AN/SPY-1A的大",
+              "辐射单元数量": "每个阵面有5100个独立的辐射单元",
+              "计算机特性": "可编程的，可处理飞机或导弹的威胁，并能向任何目标迅速发射笔形波束",
+              "目标跟踪能力": "可同时跟踪几十个甚至上百个目标",
+              "数据来源": "世界海用雷达手册/Jane_36"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Sky Guard",
+        "type": "敌我识别系统",
+        "attributes": [
+          {
+            "ID": "873b6f1ea81350b3b13fb35d7fe9d9ca",
+            "Name": "Sky Guard",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Mode": "",
+            "Crypto": "",
+            "ReplyDelay": "",
+            "Sensitivity": "",
+            "PeakPower": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "安装位置": "Sky Watch雷达天线顶上",
+              "数据来源": "世界海用雷达手册/Jane_36"
+            }
+          }
+        ]
+      },
+      {
+        "name": "库兹涅佐夫号航空母舰",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "bc84ce438b5c63cd738e0ac5b7913846",
+            "Name": "库兹涅佐夫号航空母舰",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "装备情况": "装备Sky Watch雷达",
+              "数据来源": "世界海用雷达手册/Jane_36"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Sky Watch",
+        "predicate": "使用",
+        "object": "库兹涅佐夫号航空母舰"
+      },
+      {
+        "subject": "Sky Guard",
+        "predicate": "位于",
+        "object": "Sky Watch"
+      }
+    ]
+  }
+}

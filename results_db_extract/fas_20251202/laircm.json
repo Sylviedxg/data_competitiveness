@@ -1,0 +1,126 @@
+{
+  "dealStatus": 1,
+  "task_id": "a1f33fb9-ce15-42f4-9f26-311993581742",
+  "text_id": "laircm",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "大型飞机红外对抗系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "5eb7763c9b1e578aaf28a718d3f3535e",
+            "Name": "大型飞机红外对抗系统",
+            "c_name": "大型飞机红外对抗系统",
+            "e_name": "LAIRCM",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "该系统的宗旨是保护大型飞机免受便携式导弹的攻击。LAIRCM系统能够延长机组人员的预警时间降低误报率,并自动拦截先进的红外制导导弹。其中,导弹预警子系统会利用多个传感器实现全方位的空间覆盖;而对抗措施子系统则通过安装在跟踪炮塔中的激光装置来实施有效的拦截行动。",
+              "数据来源": "fas_20251202/laircm"
+            }
+          }
+        ]
+      },
+      {
+        "name": "C-17",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "d932c710e8cbe9eb4c9d62fdb9203d09",
+            "Name": "C-17",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "C-17",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/laircm"
+            }
+          }
+        ]
+      },
+      {
+        "name": "C-130",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "2fa8145d8a0fe75c92aa7cdf4447da79",
+            "Name": "C-130",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "C-130",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/laircm"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "cd7918479467f4601e989a4b5ad3faad",
+            "Name": "美国空军",
+            "ServiceBranch": "",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/laircm"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "大型飞机红外对抗系统",
+        "predicate": "驻扎",
+        "object": "C-17"
+      },
+      {
+        "subject": "大型飞机红外对抗系统",
+        "predicate": "驻扎",
+        "object": "C-130"
+      },
+      {
+        "subject": "美国空军",
+        "predicate": "使用",
+        "object": "大型飞机红外对抗系统"
+      }
+    ]
+  },
+  "error_msg": ""
+}

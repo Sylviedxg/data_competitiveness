@@ -1,0 +1,130 @@
+{
+  "dealStatus": 1,
+  "task_id": "cbd8f7c2-4fd8-4bb0-9142-64040be14f1f",
+  "text_id": "Titan_II_ICBM_Launch_Complex_3735_Site",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "泰坦II型洲际弹道导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "8ffda395972709607d2222890ce2355e",
+            "Name": "泰坦II型洲际弹道导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Titan_II_ICBM_Launch_Complex_3735_Site"
+            }
+          }
+        ]
+      },
+      {
+        "name": "3735号基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "8d54b96bade0e98629ffa9387e182ab5",
+            "Name": "3735号基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "美国空军的第373战略导弹中队",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "阿肯色州35号州道与320号州道的交汇处以西",
+              "建设时间": "1963年",
+              "所属国家": "美国",
+              "占地面积": "23英亩(9.3公顷)",
+              "装备时间": "1962年",
+              "现状": "退役后,其控制设备被拆除,大部分地面建筑(包括发射口及人员通道)也被拆除并覆盖上了土堆",
+              "列入国家历史遗迹名录的时间": "2000年3月6日",
+              "数据来源": "military_supply_depot_251217/Titan_II_ICBM_Launch_Complex_3735_Site"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Parsons公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "42e4633a3dcbe64e27391a86a9aa30be",
+            "Name": "Parsons公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "负责建造军事设施",
+            "KeyProducts": "泰坦II型洲际弹道导弹发射设施",
+            "MajorCustomers": "美国陆军工程兵团",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Titan_II_ICBM_Launch_Complex_3735_Site"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第373战略导弹中队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "78ca81f83c034347925dea7feb960849",
+            "Name": "第373战略导弹中队",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Titan_II_ICBM_Launch_Complex_3735_Site"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "3735号基地",
+        "predicate": "隶属",
+        "object": "第373战略导弹中队"
+      },
+      {
+        "subject": "3735号基地",
+        "predicate": "位于",
+        "object": "阿肯色州"
+      },
+      {
+        "subject": "3735号基地",
+        "predicate": "制造",
+        "object": "Parsons公司"
+      },
+      {
+        "subject": "泰坦II型洲际弹道导弹",
+        "predicate": "驻扎",
+        "object": "3735号基地"
+      }
+    ]
+  }
+}

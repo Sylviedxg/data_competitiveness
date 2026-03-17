@@ -1,0 +1,137 @@
+{
+  "dealStatus": 1,
+  "task_id": "8964ceb7-f9ad-46d7-9766-a6dbd80cd5fb",
+  "text_id": "未识别型号_142",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Nettuno-2100",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "0917901f320d816202dcd9d661be19f8",
+            "Name": "Nettuno-2100",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "https：//pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl//1b1ee6dd-c3e0-43da-91f6-4cbdf5d7b5b7/markdown_54/imgs/img_in_image_box_238_300_948_723.jpg?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2025-11-20T07%3A48%3A49Z%2F-1%2F%2Fddc5cd7f8cc98603e4404476fd4e9a34d5388c8b133bb8c8a3c59f4540595475",
+            "ExtendInfo": {
+              "型号": "Nettuno-2100",
+              "类别": "电子支援设备",
+              "组成": "单脉冲测向天线阵、全向天线组件、接收机、操作显控台",
+              "功能": "自动实时监视密集电磁环境，探测低截获概率威胁辐射源，精确测量信号参数，自动进行辐射源分析、识别与电子情报收集",
+              "数据来源": "世界航母雷达与电子战系统手册/wsb_142"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Nettuno-4100",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "f8508e7cbff5b4af0a7a69d1b8d1741c",
+            "Name": "Nettuno-4100",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "意大利电子公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "Nettuno-4100",
+              "类别": "电子干扰系统",
+              "技术体制": "第二代“海王星”系统",
+              "天线阵面": "由数百个有源固态发射/接收组件构成",
+              "特点": "采用T/R组件，取消行波管，能辐射高有效功率，实现方位-仰角自动瞄准，配合快速波束开关，实现多威胁方式工作，有效功率管理",
+              "数据来源": "世界航母雷达与电子战系统手册/wsb_142"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Nettuno-4000",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "df52c3c345df957b2b2e6abb3a17bf23",
+            "Name": "Nettuno-4000",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "电子公司和意大利海军",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "Nettuno-4000",
+              "类别": "电子干扰系统",
+              "技术体制": "第二代“海王星”系统",
+              "天线阵面": "由数百个有源固态发射/接收组件构成",
+              "特点": "采用T/R组件，取消行波管，能辐射高有效功率，实现方位-仰角自动瞄准，配合快速波束开关，实现多威胁方式工作，有效功率管理",
+              "研制时间": "20世纪90年代中期",
+              "试验计划": "1995年进行试验",
+              "数据来源": "世界航母雷达与电子战系统手册/wsb_142"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Nettuno-2100/4100系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "20bfd9662b1144dd140544ea6242eb55",
+            "Name": "Nettuno-2100/4100系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "Nettuno-2100/4100",
+              "组成": "Nettuno-2100电子支援系统与Nettuno-4100电子干扰系统组合",
+              "类型": "舰用电子战系统",
+              "数据来源": "世界航母雷达与电子战系统手册/wsb_142"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Nettuno-2100",
+        "predicate": "组合",
+        "object": "Nettuno-4100"
+      },
+      {
+        "subject": "Nettuno-2100/4100系统",
+        "predicate": "包含",
+        "object": "Nettuno-2100"
+      },
+      {
+        "subject": "Nettuno-2100/4100系统",
+        "predicate": "包含",
+        "object": "Nettuno-4100"
+      },
+      {
+        "subject": "Nettuno-4100",
+        "predicate": "基于",
+        "object": "Nettuno-4000"
+      }
+    ]
+  }
+}

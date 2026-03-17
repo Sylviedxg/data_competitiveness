@@ -1,0 +1,164 @@
+{
+  "dealStatus": 1,
+  "task_id": "24ff507b-ae38-4074-96d9-10740bbf6418",
+  "text_id": "具有几种",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "阿格里昂”海上监视雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "811c1dcc7328af8f91aae50a2c6f87a5",
+            "Name": "阿格里昂”海上监视雷达",
+            "Model": "“阿格里昂”海上监视雷达",
+            "Alias": "Agrion Maritime Surveillance Radar",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "I/J(8~20GHz)",
+            "Range": "19~24km(潜望镜)，56km(排气孔)，56km(救生船)，111km(巡逻艇)",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "目前，“阿格里昂”雷达仍在法国、沙特等多个国家服役",
+            "image_url": "",
+            "ExtendInfo": {
+              "生产厂商": "泰利斯宇航公司(Thales Aerospace Inc.)",
+              "研制年代": "1975年开始研制，1980年服役",
+              "工作方式": "海战、反潜战、导航、气象探测与回避、导弹制导",
+              "ECCM": "频率捷变、脉宽和波束宽度可变",
+              "体积": "0.6m(长)×0.47m(直径)",
+              "重量": "65kg",
+              "应用": "海战、反潜战、对舰载面对面导弹进行超视距定位、搜索与营救、海上环境保护、导航和气象回避",
+              "所属系列": "“大蜥蜴”系列雷达",
+              "技术特点": "脉冲压缩技术、频率捷变技术",
+              "数据来源": "世界航母雷达与电子战系统手册/具有几种"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AS 565SA “黑豹”直升机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "b47fdc4119a5af3044eaf8b378f9703c",
+            "Name": "AS 565SA “黑豹”直升机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "AS 565SA “黑豹”直升机",
+              "装备雷达": "“阿格里昂”15 雷达",
+              "数据来源": "世界航母雷达与电子战系统手册/具有几种"
+            }
+          }
+        ]
+      },
+      {
+        "name": "泰利斯宇航公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "363414cd2a1e4df436c464791dca3081",
+            "Name": "泰利斯宇航公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "雷达系统研制",
+            "KeyProducts": "“阿格里昂”海上监视雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "泰利斯宇航公司",
+              "英文名称": "Thales Aerospace Inc.",
+              "数据来源": "世界航母雷达与电子战系统手册/具有几种"
+            }
+          }
+        ]
+      },
+      {
+        "name": "法国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "1f00dba73069d8b8025016b136eefafc",
+            "Name": "法国",
+            "Code": "FR",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "世界航母雷达与电子战系统手册/具有几种"
+            }
+          }
+        ]
+      },
+      {
+        "name": "沙特",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "b2421a24d21d3f2e8e4cd23e00d3f127",
+            "Name": "沙特",
+            "Code": "SA",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "世界航母雷达与电子战系统手册/具有几种"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "阿格里昂”海上监视雷达",
+        "predicate": "使用",
+        "object": "AS 565SA “黑豹”直升机"
+      },
+      {
+        "subject": "泰利斯宇航公司",
+        "predicate": "制造",
+        "object": "阿格里昂”海上监视雷达"
+      },
+      {
+        "subject": "阿格里昂”海上监视雷达",
+        "predicate": "驻扎",
+        "object": "法国"
+      },
+      {
+        "subject": "阿格里昂”海上监视雷达",
+        "predicate": "驻扎",
+        "object": "沙特"
+      }
+    ]
+  }
+}

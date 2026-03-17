@@ -1,0 +1,156 @@
+{
+  "dealStatus": 1,
+  "task_id": "06a56f79-e523-451a-9f8a-b33e10cb74c6",
+  "text_id": "Type_901_radar",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "901型雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "b54a0c8d745fb282022399ee08844e22",
+            "Name": "901型雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "Marconi Electronic Systems公司",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "X波段",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "600千瓦",
+            "AveragePower": "50千瓦",
+            "RPM": "",
+            "Platform": "Seaslug导弹系统",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "设计单位": "海军信号与雷达研究所(Admiralty Signals and Radar Establishment)",
+              "制导精度": "目标跟踪误差仅为20角秒(相当于25码的距离)",
+              "升级版本": "Seaslug Mk2导弹系统使用的901型雷达采用了恒波制导(Constant Wave, CW)技术,目标识别精度进一步提高至18角秒",
+              "数据来源": "radar_wikipedia_20251210/Type_901_radar"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Seaslug导弹系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "53ae4ecc2b87ed734681c9765112d3e3",
+            "Name": "Seaslug导弹系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制导系统": "901型雷达",
+              "使用国家": "英国",
+              "升级版本": "Seaslug Mk2导弹系统",
+              "数据来源": "radar_wikipedia_20251210/Type_901_radar"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Marconi Electronic Systems公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "7ffaeb8b69598846a1698d8e6a56a733",
+            "Name": "Marconi Electronic Systems公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "制造雷达系统",
+            "KeyProducts": "901型雷达",
+            "MajorCustomers": "英国皇家海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radar_wikipedia_20251210/Type_901_radar"
+            }
+          }
+        ]
+      },
+      {
+        "name": "海军信号与雷达研究所(Admiralty Signals and Radar Establishment)",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e2ba9fb1f7c697d7bc360065a6c671dd",
+            "Name": "海军信号与雷达研究所(Admiralty Signals and Radar Establishment)",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "雷达设计",
+            "KeyProducts": "901型雷达",
+            "MajorCustomers": "英国皇家海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radar_wikipedia_20251210/Type_901_radar"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国皇家海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "c042df499e4f1090d8780d3efec66161",
+            "Name": "英国皇家海军",
+            "ServiceBranch": "海军",
+            "Country": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radar_wikipedia_20251210/Type_901_radar"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "901型雷达",
+        "predicate": "制造",
+        "object": "Marconi Electronic Systems公司"
+      },
+      {
+        "subject": "901型雷达",
+        "predicate": "设计",
+        "object": "海军信号与雷达研究所(Admiralty Signals and Radar Establishment)"
+      },
+      {
+        "subject": "901型雷达",
+        "predicate": "使用",
+        "object": "Seaslug导弹系统"
+      },
+      {
+        "subject": "英国皇家海军",
+        "predicate": "使用",
+        "object": "901型雷达"
+      },
+      {
+        "subject": "英国皇家海军",
+        "predicate": "使用",
+        "object": "Seaslug导弹系统"
+      }
+    ]
+  },
+  "error_msg": ""
+}

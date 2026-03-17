@@ -1,0 +1,129 @@
+{
+  "dealStatus": 1,
+  "task_id": "77c41e9d-b820-441f-bda4-a6ba2cc5186d",
+  "text_id": "Focke_Rochen_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "福克罗亨",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "b423a2ad92178e5ef91218c58ac218a0",
+            "Name": "福克罗亨",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "战斗机",
+              "制造商": "福克-沃尔夫公司",
+              "开发状态": "该项目最初在战争结束时被终止,但后来又重新启动",
+              "主要使用者": "德国空军",
+              "建造情况": "该飞机从未真正完成制造",
+              "英文名称": "Focke Rochen",
+              "数据来源": "aircraft_weapon_wiki_20251212/Focke_Rochen_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "福克-沃尔夫公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "888c71e4e1b1ce6dd721f96640195753",
+            "Name": "福克-沃尔夫公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "福克罗亨",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Focke_Rochen_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "b9704067ec0de99feb7de7bc0149ab3d",
+            "Name": "德国空军",
+            "ServiceBranch": "空军",
+            "Country": "德国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Focke_Rochen_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "海因里希福克",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "02ed6ee39a39f04d04e9305745be7021",
+            "Name": "海因里希福克",
+            "FullName": "海因里希福克",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Focke_Rochen_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "福克罗亨",
+        "predicate": "制造",
+        "object": "福克-沃尔夫公司"
+      },
+      {
+        "subject": "福克罗亨",
+        "predicate": "使用",
+        "object": "德国空军"
+      },
+      {
+        "subject": "海因里希福克",
+        "predicate": "设计",
+        "object": "福克罗亨"
+      },
+      {
+        "subject": "福克罗亨",
+        "predicate": "位于",
+        "object": "不来梅市"
+      }
+    ]
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "dealStatus": 1,
+  "task_id": "11bcbee2-c660-4230-a3d9-72e28bcaa7b0",
+  "text_id": "0603763e",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Arsenal Ship",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "a2d443a1685e5d68ecddf83dca0e8103",
+            "Name": "Arsenal Ship",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "项目编号": "MRN01",
+              "描述": "Arsenal Ship项目旨在研发能够大幅提升作战效能的技术，并改进相关装备，以支持未来的水面舰艇（尤其是执行近海任务的水面舰艇）。该项目对美国海军未来水面舰艇的发展具有重大意义。该项目目前分为两个阶段：1. 第一阶段：DARPA与海军联合开展这项高优先级项目，旨在开发能够大规模输送弹药（约500个垂直发射系统VLS单元）的技术，以支持陆地和近海作战任务。该项目的关键在于实现除最基本的信息通信系统外所有系统的远程集成；这些舰艇将在联合指挥官的统一指挥下执行任务，并从其他作战平台接收目标信息及指挥指令。在项目初期，这些舰艇将通过Aegis系统进行控制；随着其他相关技术的成熟，控制权将逐步转移至AWACS等空中平台或具备协同作战能力的地面部队。因此，Arsenal Ship不会配备远程监视或火控系统，而是通过可靠的数据链路进行远程操控。这些数据链路需具备高度安全性冗余性及抗干扰能力，以确保在高干扰环境下仍能保持稳定的通信连接。 2. 第二阶段：继续推进Arsenal Ship的详细设计与建造工作，最终形成可实际部署的作战单元。",
+              "项目成果与计划": "- 1997财年:从第一阶段的候选团队中选出三个团队，启动第二阶段的功能设计工作（预算:1,860万美元）。- 1998财年:三个团队完成Arsenal Ship的功能设计，最终选定一个团队负责详细设计与建造（预算:4,720万美元）。- 1999财年:继续推进Arsenal Ship模型的建造工作（预算:5,000万美元）。",
+              "数据来源": "fas_20251202/0603763e"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DARPA",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "56356e3905a01ed39e8aea6e896142bd",
+            "Name": "DARPA",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "研发先进技术",
+            "KeyProducts": "Arsenal Ship项目",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/0603763e"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Aegis系统",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "375088dc90d83ca975f80d4366eb90e3",
+            "Name": "Aegis系统",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "在项目初期，这些舰艇将通过Aegis系统进行控制",
+              "数据来源": "fas_20251202/0603763e"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AWACS",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "899ef0720b915ebbd287bb446b36a2d8",
+            "Name": "AWACS",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "控制权将逐步转移至AWACS等空中平台",
+              "数据来源": "fas_20251202/0603763e"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Arsenal Ship",
+        "predicate": "使用",
+        "object": "Aegis系统"
+      },
+      {
+        "subject": "Arsenal Ship",
+        "predicate": "使用",
+        "object": "AWACS"
+      },
+      {
+        "subject": "DARPA",
+        "predicate": "制造",
+        "object": "Arsenal Ship"
+      }
+    ]
+  },
+  "error_msg": ""
+}

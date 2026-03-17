@@ -1,0 +1,163 @@
+{
+  "dealStatus": 1,
+  "task_id": "39c6cee5-b1c9-415d-b28a-38124fd55aaa",
+  "text_id": "Boulton_Paul_Bugle_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "布格尔轰炸机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "6bf409d23f1e0431634a45f1633b3bfc",
+            "Name": "布格尔轰炸机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "博尔顿保罗公司",
+              "生产数量": "共7架",
+              "首飞时间": "1923年6月30日",
+              "机组人员": "3人",
+              "长度": "39英尺9英寸(12.12米)",
+              "翼展": "62英尺6英寸(19.05米)",
+              "高度": "15英尺8英寸(4.78米)",
+              "翼面积": "925平方英尺(85.9平方米)",
+              "总重量": "8,914磅(4,043千克)",
+              "动力装置": "2台Napier Lion水冷W12发动机(每台功率为450马力/340千瓦)",
+              "最大速度": "海平面上112英里/小时(180公里/小时,97节)",
+              "武器配置": "机头和尾部各装有一门0.303英寸(7.7毫米)的Lewis火炮",
+              "载弹量": "可携带690磅(310千克)的外部炸弹",
+              "数据来源": "aircraft_weapon_wiki_20251212/Boulton_Paul_Bugle_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "博尔顿保罗公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e05f64e9c39340f49175069ff21a87fe",
+            "Name": "博尔顿保罗公司",
+            "Country": "英国",
+            "FoundedYear": "",
+            "BusinessScope": "飞机设计与制造",
+            "KeyProducts": "布格尔轰炸机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Boulton_Paul_Bugle_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "博尔顿保罗博尔顿",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "a63af56b28928a89558f91edfc3a6f05",
+            "Name": "博尔顿保罗博尔顿",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "博尔顿保罗公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Boulton_Paul_Bugle_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "博尔顿保罗布尔热",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "62fddff810edbae43c6f23e397a5072a",
+            "Name": "博尔顿保罗布尔热",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "博尔顿保罗公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Boulton_Paul_Bugle_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "皇家空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "78d1b683ee70cd31752bdf0a1ea2c1a0",
+            "Name": "皇家空军",
+            "ServiceBranch": "空军",
+            "Country": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Boulton_Paul_Bugle_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "布格尔轰炸机",
+        "predicate": "制造",
+        "object": "博尔顿保罗公司"
+      },
+      {
+        "subject": "布格尔轰炸机",
+        "predicate": "隶属",
+        "object": "皇家空军"
+      },
+      {
+        "subject": "博尔顿保罗公司",
+        "predicate": "制造",
+        "object": "博尔顿保罗博尔顿"
+      },
+      {
+        "subject": "博尔顿保罗公司",
+        "predicate": "制造",
+        "object": "博尔顿保罗布尔热"
+      },
+      {
+        "subject": "英国航空部",
+        "predicate": "发起者",
+        "object": "规格书3022"
+      },
+      {
+        "subject": "英国航空部",
+        "predicate": "驻扎",
+        "object": "布格尔轰炸机"
+      }
+    ]
+  }
+}

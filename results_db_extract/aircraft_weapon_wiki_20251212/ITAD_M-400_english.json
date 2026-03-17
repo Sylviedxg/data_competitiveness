@@ -1,0 +1,74 @@
+{
+  "dealStatus": 1,
+  "task_id": "2c8177e8-b6ee-4451-b3b9-5ba60decdb69",
+  "text_id": "ITAD_M-400_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "M400无人机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "69e9ee620515c967c019c4265e205243",
+            "Name": "M400无人机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "无人驾驶飞行器(Unmanned Aerial Vehicle, UAV)",
+              "产地": "越南(Vietnam)",
+              "服役历史": "- 2005年开始服役\n- 由越南国防部(Vietnam Ministry of Defence)下属的防空技术研究所(Institute of Technology Air Defense)设计并制造\n- 经过四年的研发与多次试飞后,两架M400无人机于2005年9月成功完成首飞",
+              "技术特点": "M400是一款小型螺旋桨驱动的无人机,主要用于侦察任务。由于缺乏用于导航的GPS系统及其他关键部件,该无人机从未正式投入越南人民空军(Vietnamese Peoples Air Force)的正式作战序列(原计划制造12架)",
+              "备注": "相关数据来源需进一步验证([Wikipedia: Citation needed]",
+              "数据来源": "aircraft_weapon_wiki_20251212/ITAD_M-400_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "越南人民空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "76586176cb44017506fece8af45daef1",
+            "Name": "越南人民空军",
+            "ServiceBranch": "空军",
+            "Country": "越南",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/ITAD_M-400_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "M400无人机",
+        "predicate": "制造",
+        "object": "越南国防部"
+      },
+      {
+        "subject": "越南国防部",
+        "predicate": "隶属",
+        "object": "越南人民空军"
+      }
+    ]
+  }
+}

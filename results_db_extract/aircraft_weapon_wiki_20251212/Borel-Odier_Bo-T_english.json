@@ -1,0 +1,139 @@
+{
+  "dealStatus": 1,
+  "task_id": "d9907bff-dc86-4f4f-bda7-019474c6e482",
+  "text_id": "Borel-Odier_Bo-T_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Bo.T",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "2243645eb50d083521bdcfc523fc4b62",
+            "Name": "Bo.T",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "鱼雷侦察浮筒飞机",
+              "国籍": "法国",
+              "制造商": "Antoine Odier",
+              "设计单位": "Etablissements Borel",
+              "主要使用者": "法国海军",
+              "生产数量": "92架",
+              "型号分类": "Bo.T:标准鱼雷侦察浮筒飞机; BoC:Bo.T的十人运输型; Bo.19:三座浮筒飞机,配备400马力的Liberty发动机(未实际生产)",
+              "机组人员": "4人",
+              "长度": "11.23米",
+              "翼展": "20米",
+              "高度": "3.93米",
+              "翼面积": "80平方米",
+              "空重": "1,200千克",
+              "总重": "2,400千克",
+              "动力系统": "2台HispanoSuiza 8Ba V8水冷活塞发动机(每台160马力)",
+              "推进装置": "双叶固定螺距螺旋桨",
+              "最大速度": "海平面时速124公里(77英里/小时)",
+              "航程": "520公里",
+              "武器配置": "前后驾驶舱各装有一挺7.7毫米Lewis机枪; 可携带一枚650公斤重的鱼雷",
+              "运营商": "法国海军",
+              "数据来源": "aircraft_weapon_wiki_20251212/Borel-Odier_Bo-T_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "法国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "3b09930ff00f555b7b88149c6d5e8c6b",
+            "Name": "法国海军",
+            "ServiceBranch": "海军",
+            "Country": "法国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Borel-Odier_Bo-T_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Antoine Odier",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "c2af584a0e279a3dce381ef7a0929882",
+            "Name": "Antoine Odier",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "Bo.T",
+            "MajorCustomers": "法国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Antoine Odier",
+              "数据来源": "aircraft_weapon_wiki_20251212/Borel-Odier_Bo-T_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Etablissements Borel",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "ec45798bccb40c1f50745f109d9fa062",
+            "Name": "Etablissements Borel",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机设计",
+            "KeyProducts": "Bo.T",
+            "MajorCustomers": "法国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Etablissements Borel",
+              "数据来源": "aircraft_weapon_wiki_20251212/Borel-Odier_Bo-T_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Bo.T",
+        "predicate": "制造",
+        "object": "Antoine Odier"
+      },
+      {
+        "subject": "Bo.T",
+        "predicate": "设计",
+        "object": "Etablissements Borel"
+      },
+      {
+        "subject": "Bo.T",
+        "predicate": "使用",
+        "object": "法国海军"
+      },
+      {
+        "subject": "法国海军",
+        "predicate": "隶属",
+        "object": "法国"
+      }
+    ]
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "dealStatus": 1,
+  "task_id": "21b3f4dd-604e-41c6-be3c-8bfdab310e1a",
+  "text_id": "m11171999_m177-99",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "联合直接攻击弹药",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "f6fa350a21cf82bac47cc76cbed3d57a",
+            "Name": "联合直接攻击弹药",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "波音公司",
+            "length": "",
+            "weight": "",
+            "image_url": "http://(..jdam.html)",
+            "ExtendInfo": {
+              "型号": "177M",
+              "数据来源": "fas_20251202/m11171999_m177-99"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波音公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "b96f8b1558ddd9190ff672812df2f141",
+            "Name": "波音公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "武器装备制造",
+            "KeyProducts": "联合直接攻击弹药",
+            "MajorCustomers": "以色列政府",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/m11171999_m177-99"
+            }
+          }
+        ]
+      },
+      {
+        "name": "以色列",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "efee7a6b47e67d7cb2c39ba0d87c24c4",
+            "Name": "以色列",
+            "Code": "IL",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "无明确提及",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/m11171999_m177-99"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "以色列",
+        "predicate": "采购",
+        "object": "联合直接攻击弹药"
+      },
+      {
+        "subject": "波音公司",
+        "predicate": "制造",
+        "object": "联合直接攻击弹药"
+      }
+    ]
+  },
+  "error_msg": ""
+}

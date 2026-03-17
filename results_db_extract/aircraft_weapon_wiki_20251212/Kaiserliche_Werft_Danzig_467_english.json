@@ -1,0 +1,146 @@
+{
+  "dealStatus": 1,
+  "task_id": "f27370fb-8566-479a-80dd-4f1b2160153a",
+  "text_id": "Kaiserliche_Werft_Danzig_467_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Kaiserliche Werft Danzig",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "fa60c7be0ffc8c2dc977eaae0f0243bf",
+            "Name": "Kaiserliche Werft Danzig",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Kaiserliche Werft Danzig",
+              "数据来源": "aircraft_weapon_wiki_20251212/Kaiserliche_Werft_Danzig_467_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Benz Bz.III",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "fd10c2f35c482cd0f617b56e98fd6049",
+            "Name": "Benz Bz.III",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Benz Bz.III",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功率": "110千瓦/150马力",
+              "数据来源": "aircraft_weapon_wiki_20251212/Kaiserliche_Werft_Danzig_467_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Putzig基地",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "579c8f9ec40947e2bc4ab72dfce09ebf",
+            "Name": "Putzig基地",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "用于普茨希格(Putzig)基地的训练任务",
+              "数据来源": "aircraft_weapon_wiki_20251212/Kaiserliche_Werft_Danzig_467_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "教练型水上飞机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "03bb6421b4deafd68ed858d0c2ce9cbb",
+            "Name": "教练型水上飞机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "教练型水上飞机",
+            "country_code": "",
+            "country_name": "德国",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Kaiserliche Werft Danzig",
+              "生产数量": "4架",
+              "长度": "9.10米(29英尺10英寸)",
+              "翼展": "15.68米(51英尺5英寸)",
+              "高度": "3.67米(12英尺1英寸)",
+              "翼面积": "52.0平方米(562平方英尺)",
+              "空重": "1,063千克(2,339磅)",
+              "总重": "1,632千克(3,690磅)",
+              "动力系统": "1台[Benz Bz.III]发动机(功率:110千瓦/150马力)",
+              "最大速度": "128公里/小时(80英里/小时)",
+              "爬升率": "1.1米/秒(220英尺/分钟)",
+              "机组人员": "2人(飞行员和教练员)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Kaiserliche_Werft_Danzig_467_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "教练型水上飞机",
+        "predicate": "制造",
+        "object": "Kaiserliche Werft Danzig"
+      },
+      {
+        "subject": "教练型水上飞机",
+        "predicate": "驻扎",
+        "object": "Putzig基地"
+      },
+      {
+        "subject": "教练型水上飞机",
+        "predicate": "使用",
+        "object": "Benz Bz.III"
+      }
+    ]
+  }
+}

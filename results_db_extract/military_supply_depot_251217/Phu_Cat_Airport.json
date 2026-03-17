@@ -1,0 +1,163 @@
+{
+  "dealStatus": 1,
+  "task_id": "11136c8f-1b7a-466e-9ae2-a74ce1ad98a5",
+  "text_id": "Phu_Cat_Airport",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "富卡特机场",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "86a109b91a5b9c697ec9451b090cba5c",
+            "Name": "富卡特机场",
+            "acquire_time": "",
+            "icao": "",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "",
+            "apttype_name": "",
+            "country_code": "",
+            "country_name": "",
+            "state": "",
+            "city": "",
+            "full_name": "",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "",
+            "taf_elevation_m": "24米",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "airport_use": "",
+            "runways_count": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "名称": "富卡特机场",
+              "位置": "位于富卡特区(Phu Cat district),距离奎尼恩市约30公里,地处越南中南部海岸线(South Central Coast)",
+              "所属机构": "中部机场管理局(Middle Airport Authority)",
+              "服务城市": "奎尼恩(Quy Nhon)",
+              "跑道信息": "长度:1533米(3,051英尺),材质:混凝土(Concrete)",
+              "总乘客量": "630,935人",
+              "飞机起降次数": "4,346次",
+              "备注": "如果乘客需要飞往国际目的地,必须通过内拜国际机场或胡志明市中转。富卡特机场同时也是越南人民航空军的训练基地,驻扎有苏霍伊Su-27(Sukhoi Su-27)和雅科夫列夫Yak-130(Yakovlev Yak-130)战机。该机场是Bamboo Airways的主要枢纽机场。",
+              "新建航站楼情况": "2003年,机场开始建设新的客运大楼,耗资2200万美元,建筑面积为3,000平方米,可容纳每年150万名乘客,并预留扩展空间至240万人次。新航站楼于2018年5月正式投入使用,完全取代了原有的旧航站楼。",
+              "客运量": "2017年,富卡特机场的客运量达到150万人次",
+              "数据来源": "military_supply_depot_251217/Phu_Cat_Airport"
+            }
+          }
+        ]
+      },
+      {
+        "name": "苏霍伊Su-27",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "097b44d060c8bb33b35605f299d2c686",
+            "Name": "苏霍伊Su-27",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "苏霍伊Su-27",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家名称": "越南",
+              "数据来源": "military_supply_depot_251217/Phu_Cat_Airport"
+            }
+          }
+        ]
+      },
+      {
+        "name": "雅科夫列夫Yak-130",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "6dc238aa1a11e739a6261bf56cd64dce",
+            "Name": "雅科夫列夫Yak-130",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "雅科夫列夫Yak-130",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家名称": "越南",
+              "数据来源": "military_supply_depot_251217/Phu_Cat_Airport"
+            }
+          }
+        ]
+      },
+      {
+        "name": "越南人民航空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "006f57ecae21e58b8970f668fec7c4e9",
+            "Name": "越南人民航空军",
+            "ServiceBranch": "空军",
+            "Country": "越南",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Phu_Cat_Airport"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "富卡特机场",
+        "predicate": "驻扎",
+        "object": "苏霍伊Su-27"
+      },
+      {
+        "subject": "富卡特机场",
+        "predicate": "驻扎",
+        "object": "雅科夫列夫Yak-130"
+      },
+      {
+        "subject": "富卡特机场",
+        "predicate": "隶属",
+        "object": "中部机场管理局(Middle Airport Authority)"
+      },
+      {
+        "subject": "Bamboo Airways",
+        "predicate": "主要枢纽机场",
+        "object": "富卡特机场"
+      },
+      {
+        "subject": "越南人民航空军",
+        "predicate": "训练基地",
+        "object": "富卡特机场"
+      }
+    ]
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "dealStatus": 1,
+  "task_id": "4f5f26b5-7d4e-412e-a5c8-971ed68e0fc1",
+  "text_id": "未识别型号_65",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "MM/UPX-718 信标系统",
+        "type": "敌我识别系统",
+        "attributes": [
+          {
+            "ID": "bf28f928308b833073b18b84c97e9739",
+            "Name": "MM/UPX-718 信标系统",
+            "Model": "MM/UPX-718 信标系统",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "超过100km",
+            "Mode": "二次雷达系统",
+            "Crypto": "",
+            "ReplyDelay": "",
+            "Sensitivity": "",
+            "PeakPower": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "生产厂商": "阿莱尼亚·迪费塞航空电子系统与设备分公司：奥菲西尼·伽利略",
+              "研制年代": "20世纪80年代",
+              "高度覆盖范围": "457m",
+              "描述": "这是一种用于舰载直升机识别与定位的二次雷达系统，它包括两个部分：安装在舰上的询问器 MM/UPX-718(发射编码信号进行询问，接收解码信号)和安装在直升机上的应答器 MM/UPX-719(以解码信号询问，以编码信号回复)。其工作任务是实现 1 艘或多艘舰艇全天候地对 1 架或多架直升机进行联络、识别与精确定位。该信标系统能够适合许多国家海军的普遍要求，例如：控制直升机安全地超低空飞行、悬停或在密集的海杂波或雨杂波情况下机动飞行。而且，它还能够使直升机执行包括反潜作战、侦察以及为导弹发射进行超视距瞄准等在内的更多任务。系统舰载询问器MM/UPX-718对机载应答器MM/UPX-719的信号发射，可以与主雷达结合起来。根据编码装置的工作特性，舰艇可以最多识别10架直升机，反之亦然。",
+              "数据来源": "世界航母雷达与电子战系统手册/wsb_65"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MM/UPX-719",
+        "type": "敌我识别系统",
+        "attributes": [
+          {
+            "ID": "5c65902b55b8ec8b5087856e060fb8e0",
+            "Name": "MM/UPX-719",
+            "Model": "MM/UPX-719",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Mode": "",
+            "Crypto": "",
+            "ReplyDelay": "",
+            "Sensitivity": "",
+            "PeakPower": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "安装在直升机上的应答器，以解码信号询问，以编码信号回复",
+              "数据来源": "世界航母雷达与电子战系统手册/wsb_65"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "MM/UPX-718 信标系统",
+        "predicate": "使用",
+        "object": "舰艇"
+      },
+      {
+        "subject": "MM/UPX-718 信标系统",
+        "predicate": "驻扎",
+        "object": "舰艇"
+      },
+      {
+        "subject": "MM/UPX-719",
+        "predicate": "使用",
+        "object": "直升机"
+      },
+      {
+        "subject": "MM/UPX-719",
+        "predicate": "驻扎",
+        "object": "直升机"
+      }
+    ]
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "dealStatus": 1,
+  "task_id": "45710aa5-f66a-4e51-aee7-8aa41af45c83",
+  "text_id": "SLAM-ER",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "SLAMER",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "6d7d4cadb7ff488bfd8fe8668043e1a4",
+            "Name": "SLAMER",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "波音公司(Boeing Co.)",
+            "length": "",
+            "weight": "1,488磅(674.5千克)",
+            "image_url": "",
+            "ExtendInfo": {
+              "部署时间": "2000年6月",
+              "推进系统": "Teledyne涡轮喷气发动机(推力超过600磅)",
+              "尺寸": "长度172英寸(4.4米),直径13.5英寸(34.3厘米),翼展7.2英尺(2.2米)",
+              "飞行速度": "高亚音速",
+              "弹头类型": "500磅重的战斧(Tomahawk)型导弹",
+              "制导方式": "环形激光陀螺惯性导航系统(INS)结合多通道GPS;红外寻的器用于终端制导,同时支持控制飞机的双向数据通信",
+              "升级版本": "新增自动目标识别(ATA)功能",
+              "数据来源": "weapon_equipment_navair_20251210/SLAM-ER"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Harpoon",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "5be05770f9a8d5ad13b494ff270656a1",
+            "Name": "Harpoon",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "技术起源": "20世纪70年代末投入海军服役",
+              "数据来源": "weapon_equipment_navair_20251210/SLAM-ER"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波音公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "a1a7530e9a57f6cda9b83e6318d4670f",
+            "Name": "波音公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "导弹制造",
+            "KeyProducts": "SLAMER",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_equipment_navair_20251210/SLAM-ER"
+            }
+          }
+        ]
+      },
+      {
+        "name": "FA18C/D EF战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "e187439d6a47488135823075b62263ed",
+            "Name": "FA18C/D EF战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载平台": "SLAMER",
+              "数据来源": "weapon_equipment_navair_20251210/SLAM-ER"
+            }
+          }
+        ]
+      },
+      {
+        "name": "P-3侦察机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "46a5abcac68adf9db8e07389c2c33a1e",
+            "Name": "P-3侦察机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载平台": "SLAMER",
+              "数据来源": "weapon_equipment_navair_20251210/SLAM-ER"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "SLAMER",
+        "predicate": "制造",
+        "object": "波音公司"
+      },
+      {
+        "subject": "SLAMER",
+        "predicate": "使用",
+        "object": "FA18C/D EF战斗机"
+      },
+      {
+        "subject": "SLAMER",
+        "predicate": "使用",
+        "object": "P-3侦察机"
+      },
+      {
+        "subject": "SLAMER",
+        "predicate": "基于",
+        "object": "Harpoon"
+      }
+    ]
+  }
+}

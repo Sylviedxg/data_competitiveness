@@ -1,0 +1,138 @@
+{
+  "dealStatus": 1,
+  "task_id": "eb483c67-b4fb-4818-8423-dd92fce7622d",
+  "text_id": "Glomb_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Glomb",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "56066a86886a5ec803a7d10dc0802ee2",
+            "Name": "Glomb",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "Pratt Read Piper Aircraft, Taylorcraft Aircraft",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "服役历史": "1944-1945年期间投入使用",
+              "使用者": "美国海军(United States Navy)",
+              "应用战场": "第二次世界大战(仅用于测试)",
+              "载荷能力": "4,000公斤",
+              "航程": "350海里",
+              "制导系统": "电视制导系统",
+              "生产情况": "LBT型号生产25架, LBP型号生产85架, XLNT型号生产35架, 最终仅交付4架成品",
+              "项目终止原因": "制导系统的持续问题、能源难题、战争局势变化、作战效能低",
+              "数据来源": "aircraft_weapon_wiki_20251212/Glomb_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "434e6372b99142747ac35c6bead5f21a",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Glomb_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "海军飞机工厂",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "e0ab2ab663478f8ef435536a972115f9",
+            "Name": "海军飞机工厂",
+            "Location": "",
+            "Description": "美国海军航空局设立的项目团队所在地",
+            "FacilityType": "工厂",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Glomb_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "LBD Gargoyle导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "f82dce87a04f24ba9a55f0e7c6b5c18a",
+            "Name": "LBD Gargoyle导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "项目状态": "研发工作仍在继续",
+              "数据来源": "aircraft_weapon_wiki_20251212/Glomb_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Glomb",
+        "predicate": "制造",
+        "object": "Pratt Read Piper Aircraft"
+      },
+      {
+        "subject": "Glomb",
+        "predicate": "制造",
+        "object": "Taylorcraft Aircraft"
+      },
+      {
+        "subject": "美国海军",
+        "predicate": "使用",
+        "object": "Glomb"
+      },
+      {
+        "subject": "美国海军",
+        "predicate": "制造",
+        "object": "Glomb"
+      },
+      {
+        "subject": "联合航空咨询委员会",
+        "predicate": "批准",
+        "object": "Glomb项目"
+      },
+      {
+        "subject": "美国陆军部",
+        "predicate": "参与",
+        "object": "Glomb项目"
+      },
+      {
+        "subject": "美国海军部",
+        "predicate": "参与",
+        "object": "Glomb项目"
+      },
+      {
+        "subject": "LBD Gargoyle导弹",
+        "predicate": "基于",
+        "object": "Glomb"
+      }
+    ]
+  }
+}

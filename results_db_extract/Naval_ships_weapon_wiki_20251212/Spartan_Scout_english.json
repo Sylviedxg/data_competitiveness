@@ -1,0 +1,161 @@
+{
+  "dealStatus": 1,
+  "task_id": "91ca7cd2-e3a2-491d-a86b-9e02f0b42c87",
+  "text_id": "Spartan_Scout_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "斯巴达侦察艇",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "cb94aa5f39d4b6439ee5fd6dc787e8f7",
+            "Name": "斯巴达侦察艇",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "7米(23英尺)",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "刚性结构(wikiHull)或充气式结构",
+              "吨位": "2吨",
+              "载荷能力": "最大可承载3,000磅(1,400公斤)的货物",
+              "武器": "配备了一挺.50口径机枪",
+              "所属国家": "美国",
+              "制造国家": "美国",
+              "装备时间": "2002年左右",
+              "描述": "斯巴达侦察艇是一种由美国自主研发的无人水面航行器(Unmanned Surface Vehicle, USV)。作为先进概念技术的验证平台,该艇首次公开亮相是在2003年末。其设计兼具刚性结构与充气式结构的优点,重量为2吨,全长7米(23英尺),配备了.50口径机枪以及多种传感器(包括光电探测和红外探测设备),具备出色的水面监视与导航能力。根据美国海军的官方声明,该艇还计划推出11米(36英尺)版本的型号,载荷能力将提升至5,000磅(2,300公斤)。虽然部署时需要两名船员进行操作,但该艇在完成任务后能够实现自主或半自主运行。在实际应用中,它主要被用于水面监视与安全防护任务,不过也可根据需求执行更复杂的作战任务",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Spartan_Scout_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "光电探测系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "4acef853bcba7df485acefcfb9f41eb4",
+            "Name": "光电探测系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "用于目标识别与监视",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Spartan_Scout_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "红外探测系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "6044a84fd278d8f398e7a9ac396f10aa",
+            "Name": "红外探测系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "用于夜间或恶劣环境下的目标探测",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Spartan_Scout_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "雷达系统",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "326b4f85d8543cde7b20dbef4b5e2cb5",
+            "Name": "雷达系统",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "用于水面目标的搜索与定位",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/Spartan_Scout_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "斯巴达侦察艇",
+        "predicate": "使用",
+        "object": "光电探测系统"
+      },
+      {
+        "subject": "斯巴达侦察艇",
+        "predicate": "使用",
+        "object": "红外探测系统"
+      },
+      {
+        "subject": "斯巴达侦察艇",
+        "predicate": "使用",
+        "object": "雷达系统"
+      },
+      {
+        "subject": "斯巴达侦察艇",
+        "predicate": "使用",
+        "object": ".50口径机枪"
+      }
+    ]
+  }
+}

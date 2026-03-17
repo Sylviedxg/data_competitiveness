@@ -1,0 +1,135 @@
+{
+  "dealStatus": 1,
+  "task_id": "c1e7d36b-220c-4af4-8cef-6c91fe27c407",
+  "text_id": "Aichi_H9A_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "H9A",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "349e196a82f7ddacf4e4d86684c8292a",
+            "Name": "H9A",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "飞艇教练机",
+              "制造商": "Aichi Kokuki",
+              "主要使用者": "日本帝国海军航空队(Imperial Japanese Navy Air Service)",
+              "生产数量": "31架",
+              "首次亮相": "1942年",
+              "首飞": "1940年9月",
+              "退役时间": "1945年",
+              "发动机": "双引擎伞翼结构(parasol-wing design);采用Nakajima Ha1 Kotobuki 42型活塞发动机,每台发动机功率为530千瓦(起飞时),3000米高度时功率降至450千瓦",
+              "航程": "2148公里",
+              "最大升限": "6780米",
+              "爬升率": "4.5米/秒",
+              "载客量": "正常机组人员5人,可额外搭载3名学员",
+              "作战用途": "二战初期,该飞机主要用于日本沿海地区的反潜作战军事运输以及伞兵训练任务",
+              "变体": "H9A1: Aichi公司制造的原型机(3架);H9A2: 系列量产型号,由Aichi公司制造24架,Nippon Hikoki公司再追加制造4架",
+              "操作单位": "日本帝国海军航空队(Imperial Japanese Navy Air Service)",
+              "长度": "16.95米",
+              "翼展": "24米",
+              "高度": "5.25米",
+              "翼面积": "63.3平方米",
+              "空重": "4900千克",
+              "总重": "7000千克",
+              "最大起飞重量": "7500千克",
+              "武器装备": "前后舱门各装有一挺7.7毫米Type 92机枪;可携带2枚250公斤炸弹或深水炸弹",
+              "数据来源": "aircraft_weapon_wiki_20251212/Aichi_H9A_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "日本帝国海军航空队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "458f6cfef5660b095c7711888c86f54b",
+            "Name": "日本帝国海军航空队",
+            "ServiceBranch": "海军",
+            "Country": "日本",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Aichi_H9A_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Aichi Kokuki",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "eff6d413a4d3736e09ae5c24cf07cc9d",
+            "Name": "Aichi Kokuki",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "H9A, H9A1, H9A2",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Aichi_H9A_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Nippon Hikoki",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "7f35a464a3bab4f4f85d6f0bab8725a7",
+            "Name": "Nippon Hikoki",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "H9A2",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Aichi_H9A_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "H9A",
+        "predicate": "制造",
+        "object": "Aichi Kokuki"
+      },
+      {
+        "subject": "H9A",
+        "predicate": "制造",
+        "object": "Nippon Hikoki"
+      },
+      {
+        "subject": "H9A",
+        "predicate": "驻扎",
+        "object": "日本帝国海军航空队"
+      }
+    ]
+  }
+}

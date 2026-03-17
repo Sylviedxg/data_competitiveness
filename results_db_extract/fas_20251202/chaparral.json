@@ -1,0 +1,176 @@
+{
+  "dealStatus": 1,
+  "task_id": "28d35668-f547-428b-bd1a-47eb917f5690",
+  "text_id": "chaparral",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "MIM72 M48 Chaparral移动式防空系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "18e4779ba39d643eaef921cf96cc9bab",
+            "Name": "MIM72 M48 Chaparral移动式防空系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "Loral Aerospace公司",
+            "length": "114.5英寸(2.91米)",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "直径": "5.0英寸(12.7厘米)",
+              "翼展": "25英寸(64厘米)",
+              "发射重量": "185磅(84千克)",
+              "推进系统": "Rocketdyne MK36 Mod 5型单级固体火箭发动机",
+              "制导方式": "初始阶段采用光学瞄准系统,后续通过红外制导锁定目标",
+              "最大射程": "约5,250码(4,800米)",
+              "最大有效飞行高度": "约8,200英尺(2,500米)",
+              "飞行速度": "约2.5马赫",
+              "弹头重量": "28磅(12.7千克,采用连续杆状高爆弹头)",
+              "单枚导弹的成本": "约8万美元",
+              "整个防空系统的总成本": "约150万美元",
+              "部署数量": "596套",
+              "配备导弹总数": "5,358枚",
+              "淘汰时间": "1997财年",
+              "数据来源": "fas_20251202/chaparral"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Forward Area Alerting Radar(FAAR)",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "f15194ee9f2cef85edb250caaed6b042",
+            "Name": "Forward Area Alerting Radar(FAAR)",
+            "Model": "FAAR",
+            "Alias": "",
+            "Category": "脉冲多普勒雷达",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "D波段",
+            "Range": "约20公里",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "Chaparral防空系统",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "敌我识别": "Mark XII敌我识别(IFF)系统",
+              "数据来源": "fas_20251202/chaparral"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Mark XII敌我识别(IFF)系统",
+        "type": "敌我识别系统",
+        "attributes": [
+          {
+            "ID": "90ee9d280d89c4ddcf400cf7f1dbc60c",
+            "Name": "Mark XII敌我识别(IFF)系统",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Mode": "",
+            "Crypto": "",
+            "ReplyDelay": "",
+            "Sensitivity": "",
+            "PeakPower": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/chaparral"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Sidewinder防空导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "5ab0e89bf891d60907f9d91b8b36bb25",
+            "Name": "Sidewinder防空导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/chaparral"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Loral Aerospace公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "bf976f7f6416750f0ae877b1910c25f2",
+            "Name": "Loral Aerospace公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "制造防空系统及导弹",
+            "KeyProducts": "MIM72 M48 Chaparral移动式防空系统",
+            "MajorCustomers": "美国陆军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/chaparral"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "MIM72 M48 Chaparral移动式防空系统",
+        "predicate": "使用",
+        "object": "Sidewinder防空导弹"
+      },
+      {
+        "subject": "MIM72 M48 Chaparral移动式防空系统",
+        "predicate": "使用",
+        "object": "Forward Area Alerting Radar(FAAR)"
+      },
+      {
+        "subject": "Forward Area Alerting Radar(FAAR)",
+        "predicate": "使用",
+        "object": "Mark XII敌我识别(IFF)系统"
+      },
+      {
+        "subject": "MIM72 M48 Chaparral移动式防空系统",
+        "predicate": "制造",
+        "object": "Loral Aerospace公司"
+      }
+    ]
+  }
+}

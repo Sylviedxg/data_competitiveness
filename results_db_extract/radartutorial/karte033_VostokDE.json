@@ -1,0 +1,140 @@
+{
+  "dealStatus": 1,
+  "task_id": "7dcee456-618b-43b0-b344-57c5b40ff98a",
+  "text_id": "karte033_VostokDE",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Vostok E",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "8fcbcd79a05943f294a26052df20700a",
+            "Name": "Vostok E",
+            "Model": "Vostok E",
+            "Alias": "Vostok D",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "KB Radar Design Bureau",
+            "Comments": "",
+            "Country": "白俄罗斯",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "2013年11月",
+            "Status": "",
+            "image_url": "logosKBradarlogo.png",
+            "ExtendInfo": {
+              "频率": "175 MHz(属于VHF频段)",
+              "探测范围": "360公里",
+              "距离分辨率": "150200米",
+              "精度": "25米(相对误差为0.8)",
+              "波束宽度": "5.5度",
+              "描述": "Vostok E是高度便携式的Vostok D雷达的出口版本。Vostok D是一款安装在66卡车上的二维VHF雷达系统,采用双四极管(biquad)作为辐射元件,具有较宽的波束宽度,旨在提升雷达的频率响应能力(即能够更快速地切换不同工作频率)。该雷达支持在175 MHz中心频率附近使用50种不同的发射频率,并且这些频率可以在每次脉冲之间进行动态切换。其主要功能包括:探测空中目标测量目标的距离与方位角实现自动目标跟踪与分类,以及将雷达数据传输至集成控制系统。该雷达采用了先进的固态数字技术,仅需两名操作人员即可完成6分钟内的组装与部署。",
+              "英文名称": "Vostok E",
+              "中文名称": "Vostok E",
+              "所属国家": "白俄罗斯",
+              "更新日期": "2013年11月",
+              "信息来源": "KB Radar Design Bureau官网:[www.mil.by](http://www.mil.by) Army Recognition官网:[www.armyrecognition.com](http://www.armyrecognition.com)",
+              "作者": "Christian Wolff",
+              "发布平台": "YouTube频道",
+              "版权声明": "本文内容遵循GNU自由文档许可证(GNU Free Documentation License)及Creative Commons Attribution-Share Alike 3.0 Unported许可证。如需更多详细信息,请参阅相关许可协议",
+              "数据来源": "radartutorial/karte033_VostokDE"
+            }
+          }
+        ]
+      },
+      {
+        "name": "KB Radar Design Bureau",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "62723cb94bc56c0718644c077514f778",
+            "Name": "KB Radar Design Bureau",
+            "Country": "白俄罗斯",
+            "FoundedYear": "",
+            "BusinessScope": "雷达系统设计与制造",
+            "KeyProducts": "Vostok E雷达系统",
+            "MajorCustomers": "白俄罗斯信号情报部队(SIGINT troops), 越南",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte033_VostokDE"
+            }
+          }
+        ]
+      },
+      {
+        "name": "白俄罗斯信号情报部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "bac3214687d660c25364d43b5e7a56a4",
+            "Name": "白俄罗斯信号情报部队",
+            "ServiceBranch": "信号情报",
+            "Country": "白俄罗斯",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte033_VostokDE"
+            }
+          }
+        ]
+      },
+      {
+        "name": "越南",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "6a5f9cfe123bb53d91c87a7ce206f3a9",
+            "Name": "越南",
+            "Code": "VNM",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte033_VostokDE"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Vostok E",
+        "predicate": "制造",
+        "object": "KB Radar Design Bureau"
+      },
+      {
+        "subject": "Vostok D",
+        "predicate": "驻扎",
+        "object": "白俄罗斯信号情报部队"
+      },
+      {
+        "subject": "KB Radar Design Bureau",
+        "predicate": "提供",
+        "object": "Vostok E"
+      },
+      {
+        "subject": "白俄罗斯",
+        "predicate": "出口",
+        "object": "Vostok E"
+      },
+      {
+        "subject": "白俄罗斯",
+        "predicate": "驻扎",
+        "object": "Vostok D"
+      }
+    ]
+  }
+}

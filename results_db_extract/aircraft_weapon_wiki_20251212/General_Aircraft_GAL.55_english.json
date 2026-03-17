@@ -1,0 +1,203 @@
+{
+  "dealStatus": 1,
+  "task_id": "cfaafcf4-18a0-4a3d-a213-3053ba46ca54",
+  "text_id": "General_Aircraft_GAL.55_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "GAL.55",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "31f1d993ef232ea1b545bab2d6ff9c3f",
+            "Name": "GAL.55",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "教练滑翔机",
+              "国籍": "英国",
+              "制造商": "General Aircraft Limited",
+              "生产数量": "2架",
+              "机组人员": "2人",
+              "长度": "25英尺612英寸(7.79米)",
+              "翼展": "35英尺112英寸(10.71米)",
+              "翼面积": "182平方英尺(16.9平方米)",
+              "展弦比": "6.8",
+              "空重": "1,650磅(748千克)",
+              "最大速度": "225英里/小时(362公里/小时)",
+              "失速速度": "54英里/小时(87公里/小时)",
+              "数据来源": "aircraft_weapon_wiki_20251212/General_Aircraft_GAL.55_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "General Aircraft Limited",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "6d71c89c5c9bdb65a2f251ab922b472f",
+            "Name": "General Aircraft Limited",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "设计并制造军用教练滑翔机",
+            "KeyProducts": "GAL.55",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/General_Aircraft_GAL.55_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Airspeed Ltd.",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "650177b0fbdbfe21b7bd0b0740d821f7",
+            "Name": "Airspeed Ltd.",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "AS.54",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/General_Aircraft_GAL.55_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Airspeed Horsa",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "8edf918e0aa646bced038de20b6875c5",
+            "Name": "Airspeed Horsa",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "滑翔机",
+              "数据来源": "aircraft_weapon_wiki_20251212/General_Aircraft_GAL.55_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "RAF Beaulieu",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "985422297d4c11b601637bed8e365acf",
+            "Name": "RAF Beaulieu",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "英国",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/General_Aircraft_GAL.55_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Airborne Forces Experimental Establishment (AAEE)",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "545ff26be1989ba28846e7761849bc37",
+            "Name": "Airborne Forces Experimental Establishment (AAEE)",
+            "Location": "RAF Beaulieu",
+            "Description": "",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/General_Aircraft_GAL.55_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "GAL.55",
+        "predicate": "制造",
+        "object": "General Aircraft Limited"
+      },
+      {
+        "subject": "Air Ministry",
+        "predicate": "采购",
+        "object": "GAL.55"
+      },
+      {
+        "subject": "General Aircraft Limited",
+        "predicate": "竞争",
+        "object": "Airspeed Ltd."
+      },
+      {
+        "subject": "GAL.55",
+        "predicate": "测试",
+        "object": "Airborne Forces Experimental Establishment (AAEE)"
+      },
+      {
+        "subject": "Airspeed Horsa",
+        "predicate": "对比",
+        "object": "GAL.55"
+      },
+      {
+        "subject": "Airborne Forces Experimental Establishment (AAEE)",
+        "predicate": "位于",
+        "object": "RAF Beaulieu"
+      }
+    ]
+  }
+}

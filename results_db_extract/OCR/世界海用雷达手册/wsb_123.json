@@ -1,0 +1,188 @@
+{
+  "dealStatus": 1,
+  "task_id": "22933325-fb32-4690-9f5a-4abf24050ef2",
+  "text_id": "未识别型号_123",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "RN 293P/Q",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "813939a83f33db4dbe631600c3f99196",
+            "Name": "RN 293P/Q",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "对空和对海搜索",
+              "频段": "E/F",
+              "研制厂商": "Plessey Radar Ltd.",
+              "装备舰型": "尼日利亚海军舰艇",
+              "数据来源": "世界海用雷达手册/wsb_123"
+            }
+          }
+        ]
+      },
+      {
+        "name": "RN 294",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "4e80b4648249db1405a45b87d495b1a9",
+            "Name": "RN 294",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "对空搜索",
+              "技术特点": "保留了 RN 293 雷达的盒形抛物面天线，甲板下的设备采用 AWS-4 雷达的新发射机/接收机，设备在雷达室中易于更换，装有类似于 RN 994 雷达中的接口设备，可靠性获得改进，易于维修",
+              "数据来源": "世界海用雷达手册/wsb_123"
+            }
+          }
+        ]
+      },
+      {
+        "name": "RN 994",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "7f337dc5099e4a20965bd7931570f140",
+            "Name": "RN 994",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "技术特点": "被 RN 294 雷达采用类似的接口设备",
+              "数据来源": "世界海用雷达手册/wsb_123"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Plessey Radar Ltd.",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "ab3e370b3e622e07a25a3724092e3dc3",
+            "Name": "Plessey Radar Ltd.",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "雷达研制",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "研制厂商": "Plessey Radar Ltd.",
+              "数据来源": "世界海用雷达手册/wsb_123"
+            }
+          }
+        ]
+      },
+      {
+        "name": "尼日利亚海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "a124786fb857c72e5a6891719e6ddfd5",
+            "Name": "尼日利亚海军",
+            "ServiceBranch": "",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "装备舰型": "尼日利亚海军舰艇",
+              "数据来源": "世界海用雷达手册/wsb_123"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "RN 294",
+        "predicate": "升级",
+        "object": "RN 293"
+      },
+      {
+        "subject": "RN 294",
+        "predicate": "使用",
+        "object": "AWS-4 雷达"
+      },
+      {
+        "subject": "RN 294",
+        "predicate": "使用",
+        "object": "RN 994 雷达"
+      },
+      {
+        "subject": "Plessey Radar Ltd.",
+        "predicate": "制造",
+        "object": "RN 293P/Q"
+      },
+      {
+        "subject": "尼日利亚海军舰艇",
+        "predicate": "使用",
+        "object": "RN 293P/Q"
+      }
+    ]
+  }
+}

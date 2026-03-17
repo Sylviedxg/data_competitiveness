@@ -1,0 +1,111 @@
+{
+  "dealStatus": 1,
+  "task_id": "6396ef86-50e3-47b8-931f-329357b26d98",
+  "text_id": "Nihon_L7P_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "L7P",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "78ad88c20fce5ae4ee95b6de3cf8b1cc",
+            "Name": "L7P",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "军用运输水上飞机",
+              "制造商": "Nihon Hikoki KK",
+              "主要使用者": "日本帝国海军航空队(Imperial Japanese Navy Air Service)",
+              "生产数量": "1架(其中1架未完成)",
+              "首飞时间": "1942年",
+              "长度": "14米(45英尺11英寸)",
+              "翼展": "19.6米(64英尺4英寸)",
+              "高度": "4.7米(15英尺5英寸)",
+              "翼面积": "50.10平方米",
+              "空重": "3,705千克",
+              "总重": "5,899千克",
+              "动力系统": "两台Nakajima Kotobuki 41星形发动机(正常工作时输出功率510千瓦,起飞时输出功率530千瓦)",
+              "螺旋桨": "三叶恒速螺旋桨",
+              "最大飞行速度": "海平面332公里/小时(206英里/小时,179节)",
+              "巡航速度": "278公里/小时(173英里/小时,150节)",
+              "着陆速度": "111公里/小时(69英里/小时)",
+              "航程": "1,600公里(990英里,860海里)",
+              "续航时间": "以278公里/小时的速度飞行时可持续6小时",
+              "实用升限": "7,100米(23,300英尺)",
+              "爬升率": "每分钟6米",
+              "达到3,000米高度所需时间": "6分51秒",
+              "翼载荷": "117.7千克/平方米",
+              "功率重量比": "6.5千克/千瓦(10.7磅/马力)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Nihon_L7P_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Nihon Hikoki KK",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "426e8f550772deec8efb011596891b3c",
+            "Name": "Nihon Hikoki KK",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机设计与制造",
+            "KeyProducts": "L7P水上飞机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Nihon_L7P_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "日本帝国海军航空队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "a76b855eca176690fcb614bb2834ef15",
+            "Name": "日本帝国海军航空队",
+            "ServiceBranch": "海军",
+            "Country": "日本",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Nihon_L7P_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "L7P",
+        "predicate": "制造",
+        "object": "Nihon Hikoki KK"
+      },
+      {
+        "subject": "L7P",
+        "predicate": "隶属",
+        "object": "日本帝国海军航空队"
+      }
+    ]
+  }
+}

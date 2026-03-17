@@ -1,0 +1,124 @@
+{
+  "dealStatus": 1,
+  "task_id": "82c83f32-404e-4544-ab45-d8f70a388185",
+  "text_id": "Consolidated_XA-44_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "XB53",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "5cf3312c52d167291a9ba6d03dd4a39e",
+            "Name": "XB53",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "攻击机",
+              "制造商": "康维尔(Convair)",
+              "状态": "该项目于1949年被取消",
+              "主要使用者": "美国空军(United States Air Force)",
+              "生产数量": "0架",
+              "设计特点": "采用无尾布局和前掠翼设计",
+              "开发过程": "该项目最初被命名为XA44,属于攻击机类别。该飞机配备三台艾利森J35(Allison J35)涡轮喷气发动机,采用前掠翼设计。1946年,当美国陆军航空队的需求从攻击机转变为轻型轰炸机时,该项目的名称被改为XB53,同时对其设计进行了调整:机翼的前掠角度增加到30度;机头部分采用了德国战时研究中的双曲面结构(dihedral shape),并配备了玻璃材质的机头盖。",
+              "技术参数(估算值)": "机组人员:4人; 长度:24.2米(79英尺5英寸); 翼展:24.6米(80英尺9英寸); 高度:7.22米(23英尺8英寸); 翼面积:127平方米(1,370平方英尺); 空重:14,406千克(31,760磅); 最大起飞重量:27,216千克(60,000磅); 动力系统:3台艾利森J35涡轮喷气发动机(每台推力为18千牛顿); 性能指标:最大速度:580英里/小时(500节,930公里/小时); 航程:2,000英里(1,700海里); 实用升限:13,000米(44,000英尺); 武器配置:可携带最多12,000磅炸弹,以及40枚高速空对空火箭(HVAR),这些武器安装在机翼下方的挂架上。",
+              "项目结局": "尽管XB53在设计上颇具潜力,但由于资金不足,美国空军最终决定放弃XB46项目,转而继续开发XB53。不过,该项目仅短暂恢复过一次(1949年2月),随后再次被终止。",
+              "总结": "XB53作为一款中型轰炸机,本可携带大量炸弹和高速空对空导弹,但其开发过程充满了波折,最终未能投入实际使用。",
+              "数据来源": "aircraft_weapon_wiki_20251212/Consolidated_XA-44_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "康维尔(Convair)",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e26b656736bea4b2e9d17066b1c6ca9b",
+            "Name": "康维尔(Convair)",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "XB53",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Consolidated_XA-44_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国空军(United States Air Force)",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "fc7957df2bb1d948626bc71c83095e96",
+            "Name": "美国空军(United States Air Force)",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Consolidated_XA-44_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "艾利森J35(Allison J35)",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "fa1830c85b0cb3a4c1a4e843a9d8b1be",
+            "Name": "艾利森J35(Allison J35)",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "艾利森",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Consolidated_XA-44_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "XB53",
+        "predicate": "制造",
+        "object": "康维尔(Convair)"
+      },
+      {
+        "subject": "XB53",
+        "predicate": "使用",
+        "object": "美国空军(United States Air Force)"
+      },
+      {
+        "subject": "XB53",
+        "predicate": "使用",
+        "object": "艾利森J35(Allison J35)"
+      }
+    ]
+  }
+}

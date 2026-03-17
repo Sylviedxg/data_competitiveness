@@ -1,0 +1,89 @@
+{
+  "dealStatus": 1,
+  "task_id": "37deee13-dafa-480c-b4ad-cff11f020bc2",
+  "text_id": "m-18",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "MGM18/Lacrosse导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "7a6273f70ecba873cfc924d9306a2f7e",
+            "Name": "MGM18/Lacrosse导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "马丁公司(Martin)",
+            "length": "5.85米",
+            "weight": "1040公斤",
+            "image_url": "",
+            "ExtendInfo": {
+              "最大射程": "19公里",
+              "推进系统": "Thiokol XM10/XM10E1固体燃料火箭",
+              "弹头类型": "245公斤T34成型装药弹头或W40核裂变弹头(当量分别为1.7千吨10千吨)",
+              "装备时间": "1957年1月",
+              "现状": "已退役",
+              "使用情况": "曾被美国陆军短暂部署，用于为地面部队提供近距离火力支援",
+              "技术缺陷": "制导系统易受干扰，夜间或恶劣天气作战能力有限，可靠性差，需频繁维护",
+              "数据来源": "designation-systems_20251217/m-18"
+            }
+          }
+        ]
+      },
+      {
+        "name": "马丁公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "fde2e666689d2150591bfbb4347f3c65",
+            "Name": "马丁公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "导弹生产",
+            "KeyProducts": "MGM18/Lacrosse导弹",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "马丁公司",
+              "数据来源": "designation-systems_20251217/m-18"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "6fda4dd60c13379761d1d7a171548b3b",
+            "Name": "美国",
+            "Code": "US",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-18"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "马丁公司",
+        "predicate": "制造",
+        "object": "MGM18/Lacrosse导弹"
+      },
+      {
+        "subject": "MGM18/Lacrosse导弹",
+        "predicate": "驻扎",
+        "object": "美国"
+      }
+    ]
+  }
+}

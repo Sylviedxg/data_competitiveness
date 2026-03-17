@@ -1,0 +1,87 @@
+{
+  "dealStatus": 1,
+  "task_id": "7ffd0aad-6ef3-4b7f-b475-1559b6b306a4",
+  "text_id": "C12A1_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "C12A1目标步枪",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "1be8932dccb23d6bbd688cfd41493015",
+            "Name": "C12A1目标步枪",
+            "c_name": "",
+            "e_name": "",
+            "category": "竞赛用枪",
+            "origin_country": "英国",
+            "manufacturer": "Rangemaster Precision Arms公司",
+            "length": "124.5厘米(49英寸)",
+            "weight": "6.3公斤(13.9磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "使用的弹药": "7.6251毫米NATO弹或.308温彻斯特弹",
+              "初速": "832米/秒(2,730英尺/秒)",
+              "供弹方式": "单发,手动装填",
+              "用途": "用于高级训练和射击比赛的竞赛用枪,主要由加拿大皇家陆军学员使用",
+              "数据来源": "weapon_other_wiki_20251214/C12A1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "加拿大皇家陆军学员",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "8fffb157d574d9044229596940b1c709",
+            "Name": "加拿大皇家陆军学员",
+            "ServiceBranch": "陆军",
+            "Country": "加拿大",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/C12A1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国皇家陆军学员队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "7de0d74f341ca0c0409eff5ffeecf408",
+            "Name": "英国皇家陆军学员队",
+            "ServiceBranch": "陆军",
+            "Country": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/C12A1_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "C12A1目标步枪",
+        "predicate": "使用",
+        "object": "加拿大皇家陆军学员"
+      },
+      {
+        "subject": "C12A1目标步枪",
+        "predicate": "使用",
+        "object": "英国皇家陆军学员队"
+      },
+      {
+        "subject": "C12A1目标步枪",
+        "predicate": "制造",
+        "object": "Rangemaster Precision Arms公司"
+      }
+    ]
+  },
+  "error_msg": ""
+}

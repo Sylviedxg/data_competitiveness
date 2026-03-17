@@ -1,0 +1,173 @@
+{
+  "dealStatus": 1,
+  "task_id": "e38126b6-bb14-4012-bd56-617ac0b429ac",
+  "text_id": "AEG_PE_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AEG PE",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "e8546bcc38ebee3a7649c61173cc1e6a",
+            "Name": "AEG PE",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "战斗机",
+              "国籍": "德意志帝国",
+              "制造商": "AEG(Allgemeine Elektricitts-Gesellschaft)",
+              "生产数量": "1架",
+              "首飞时间": "1917年",
+              "机身材料": "前部采用铝合金制造,后部采用钢制结构",
+              "发动机": "配备1台145千瓦(195马力)的Benz Bz.IIIb水冷V8发动机",
+              "武器配置": "2挺7.92毫米LMG 08机枪;可携带4枚小型炸弹",
+              "飞行性能": "最大时速166公里(103英里/小时),升空至1000米需5.8分钟,升至4000米需48分钟",
+              "飞行特性": "因飞行稳定性较差而被军方淘汰",
+              "数据来源": "aircraft_weapon_wiki_20251212/AEG_PE_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AEG公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "1b70aa94a1c76f6e48059ffdafbde21e",
+            "Name": "AEG公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "研制战斗机",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "AEG(Allgemeine Elektricitts-Gesellschaft)",
+              "数据来源": "aircraft_weapon_wiki_20251212/AEG_PE_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AEG DJ.I",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "88e5584f76a2641190116278c8647fd8",
+            "Name": "AEG DJ.I",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "机身设计": "采用了类似的机身设计",
+              "数据来源": "aircraft_weapon_wiki_20251212/AEG_PE_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Jack Herris",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "90dfdff9fabb6d36dd972b14d0db4f8f",
+            "Name": "Jack Herris",
+            "FullName": "Jack Herris",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "航空历史学家",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/AEG_PE_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Wilhelm Siegert",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "128fcde5ed3c145c322d411c41d79e53",
+            "Name": "Wilhelm Siegert",
+            "FullName": "Wilhelm Siegert",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "德国空军军官",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/AEG_PE_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AEG PE",
+        "predicate": "制造",
+        "object": "AEG公司"
+      },
+      {
+        "subject": "AEG公司",
+        "predicate": "制造",
+        "object": "AEG PE"
+      },
+      {
+        "subject": "AEG公司",
+        "predicate": "制造",
+        "object": "AEG DJ.I"
+      },
+      {
+        "subject": "Jack Herris",
+        "predicate": "认为",
+        "object": "Wilhelm Siegert的观点"
+      }
+    ]
+  }
+}

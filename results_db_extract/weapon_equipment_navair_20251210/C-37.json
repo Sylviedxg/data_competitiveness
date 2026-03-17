@@ -1,0 +1,180 @@
+{
+  "dealStatus": 1,
+  "task_id": "239b3078-07fc-4334-b833-36df90e56a76",
+  "text_id": "C-37",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "C37A",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "9daea7732f07dd2d1b497cf5eac05270",
+            "Name": "C37A",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "主要功能": "客运运输",
+              "部署时间": "2002年",
+              "推进系统": "两台带推力反向装置的Rolls-Royce BR700710A110涡轮风扇发动机",
+              "尺寸": "长度96英尺5英寸(29.38米),翼展93英尺6英寸(28.48米),高度25英尺11英寸(7.89米)",
+              "最大起飞重量": "90,500磅(41,050公斤)",
+              "机组人员": "飞行员副驾驶乘务员(根据需要可增加货物管理员)",
+              "客舱容量": "行政舱6席,工作人员舱8席",
+              "数据来源": "weapon_equipment_navair_20251210/C-37"
+            }
+          }
+        ]
+      },
+      {
+        "name": "C37B",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "816be40eeaf7c07e4a5946f54f86f3de",
+            "Name": "C37B",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "主要功能": "远程作战支援",
+              "部署时间": "2005年",
+              "推进系统": "两台带推力反向装置的Rolls-Royce BR700710C411涡轮风扇发动机",
+              "尺寸": "同C37A",
+              "最大起飞重量": "91,000磅(41,276公斤)",
+              "机组人员": "飞行员副驾驶及六名操作人员",
+              "数据来源": "weapon_equipment_navair_20251210/C-37"
+            }
+          }
+        ]
+      },
+      {
+        "name": "NC37B",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "d66c3fab58667d54d5c1096888f63a93",
+            "Name": "NC37B",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "主要功能": "支持海军的远程作战或后勤保障任务",
+              "数据来源": "weapon_equipment_navair_20251210/C-37"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Gulfstream Aerospace",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "af18f7d0df0159e80c307700c4494767",
+            "Name": "Gulfstream Aerospace",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "制造军用飞机",
+            "KeyProducts": "C37A, C37B, NC37B",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_equipment_navair_20251210/C-37"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "1dc1eb96568953843c82be8c34283bdf",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_equipment_navair_20251210/C-37"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "C37A",
+        "predicate": "隶属",
+        "object": "美国海军"
+      },
+      {
+        "subject": "C37B",
+        "predicate": "隶属",
+        "object": "美国海军"
+      },
+      {
+        "subject": "NC37B",
+        "predicate": "隶属",
+        "object": "美国海军"
+      },
+      {
+        "subject": "C37A",
+        "predicate": "制造",
+        "object": "Gulfstream Aerospace"
+      },
+      {
+        "subject": "C37B",
+        "predicate": "制造",
+        "object": "Gulfstream Aerospace"
+      },
+      {
+        "subject": "NC37B",
+        "predicate": "制造",
+        "object": "Gulfstream Aerospace"
+      }
+    ]
+  }
+}

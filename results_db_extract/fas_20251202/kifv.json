@@ -1,0 +1,101 @@
+{
+  "dealStatus": 1,
+  "task_id": "a054dfdb-f134-4fba-93bd-5f710fe7d9ed",
+  "text_id": "kifv",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "K200步兵战车",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "87e9c67e7c899107a14ecac373bd090b",
+            "Name": "K200步兵战车",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "韩国",
+            "manufacturer": "大宇工业公司",
+            "length": "",
+            "weight": "13.2吨",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/kifv"
+            }
+          }
+        ]
+      },
+      {
+        "name": "K200A1改进版",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "e7ac1a9935d6c06e0119643adaf590d1",
+            "Name": "K200A1改进版",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "韩国",
+            "manufacturer": "大宇工业公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "最大载员": "12名士兵",
+              "最高时速": "70公里/小时",
+              "0-32公里/小时加速时间": "6.5秒",
+              "战斗重量": "13.2吨",
+              "发动机功率": "350马力",
+              "动力重量比": "26.5马力/吨",
+              "两栖能力": "具备完全两栖能力",
+              "水中行驶速度": "约7公里/小时",
+              "防护能力": "具备装甲防护功能",
+              "射击窗口": "车内设有射击窗口",
+              "火力支援": "车上的50口径和30口径机枪可为下车的步兵提供火力支援",
+              "数据来源": "fas_20251202/kifv"
+            }
+          }
+        ]
+      },
+      {
+        "name": "大宇工业公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "465b192ebd6806a6f34b2b5341541e81",
+            "Name": "大宇工业公司",
+            "Country": "韩国",
+            "FoundedYear": "",
+            "BusinessScope": "装甲履带车辆研发与制造",
+            "KeyProducts": "K200步兵战车、K200A1改进版、履带式核生化侦察车、指挥所车辆",
+            "MajorCustomers": "韩国陆军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/kifv"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "K200步兵战车",
+        "predicate": "制造",
+        "object": "大宇工业公司"
+      },
+      {
+        "subject": "K200A1改进版",
+        "predicate": "制造",
+        "object": "大宇工业公司"
+      },
+      {
+        "subject": "大宇工业公司",
+        "predicate": "驻扎",
+        "object": "韩国陆军"
+      }
+    ]
+  }
+}

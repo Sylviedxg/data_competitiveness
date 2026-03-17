@@ -1,0 +1,147 @@
+{
+  "dealStatus": 1,
+  "task_id": "47a1b01f-2b1c-46de-a51f-5ad2aae7f674",
+  "text_id": "A1-CM_Furia_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "A1CM Furia",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "fc64f53f8117565963060b8b93c063a5",
+            "Name": "A1CM Furia",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Athlon Avia",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "侦察无人机(Reconnaissance UAV)",
+              "国籍": "乌克兰(Ukraine)",
+              "主要使用者": "乌克兰武装部队(Armed Forces of Ukraine)",
+              "首次亮相": "2020年",
+              "首飞时间": "2014年",
+              "起飞重量": "5.5公斤(A1CM型号)/ 6公斤(A1CMX型号)",
+              "最大作战半径": "70公里",
+              "生产数量": "A1CM型号:400架;A1CMX型号:数量未知",
+              "数据来源": "weapon_other_wiki_20251214/A1-CM_Furia_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "A1CMX",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "0f21dc014c4220b048206e89a7b980b8",
+            "Name": "A1CMX",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Athlon Avia",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "侦察无人机(Reconnaissance UAV)",
+              "国籍": "乌克兰(Ukraine)",
+              "主要使用者": "乌克兰武装部队(Armed Forces of Ukraine)",
+              "性能特点": "能够实时将视觉地图数据与全球定位系统(GPS/Glonass)坐标进行匹配;即使在恶劣天气条件下,也能将激光制导信号精确地投射到22米的范围内(最远距离达7公里);被用于2022年的俄罗斯对乌克兰的入侵行动中",
+              "设计细节": "机体结构基于RangeVideo公司开发的RC飞机设计;内部使用了定制的现场可编程门阵列(Field Programmable Gate Array, FPGA)芯片及Nvidia Jetson处理器;配备高性能工业级轴承多台830905纳米激光测距仪及激光制导装置;电动机和步进电机来自Northrop GrummanHoneywell InternationalL3 Technologies及ABB等公司",
+              "附加功能": "支持多频段数字无线电通信;配备备用陀螺仪及专用卫星接收芯片组;搭载高分辨率红外摄像头;几乎所有电子部件均安装在防震外壳中,并采用了Mumetal材料进行电磁干扰(EMI)和射频干扰(RFI)防护",
+              "评价": "俄罗斯黑客组织Killnet的成员对该无人机的性能给予了高度评价,认为其质量卓越且具有明显的技术优势;在反攻行动中,A1CMX协助执行了多次精确打击任务,摧毁了超过43辆俄罗斯坦克以及181辆各类装甲车辆",
+              "数据来源": "weapon_other_wiki_20251214/A1-CM_Furia_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "乌克兰武装部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "915268f44a9d8abe981e53420fdb1165",
+            "Name": "乌克兰武装部队",
+            "ServiceBranch": "武装部队",
+            "Country": "乌克兰",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/A1-CM_Furia_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "乌克兰",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "65a827aafa30f73f24fc539ef2737be3",
+            "Name": "乌克兰",
+            "Code": "Ukraine",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "Athlon Avia",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/A1-CM_Furia_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "俄罗斯",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "71215ee27fbb15a053ad3f1c7bfedbe0",
+            "Name": "俄罗斯",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/A1-CM_Furia_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "A1CM Furia",
+        "predicate": "使用",
+        "object": "乌克兰武装部队"
+      },
+      {
+        "subject": "A1CMX",
+        "predicate": "使用",
+        "object": "乌克兰武装部队"
+      },
+      {
+        "subject": "A1CMX",
+        "predicate": "打击",
+        "object": "俄罗斯坦克"
+      },
+      {
+        "subject": "A1CMX",
+        "predicate": "打击",
+        "object": "装甲车辆"
+      },
+      {
+        "subject": "Killnet",
+        "predicate": "评价",
+        "object": "A1CMX"
+      }
+    ]
+  },
+  "error_msg": ""
+}

@@ -1,0 +1,169 @@
+{
+  "dealStatus": 1,
+  "task_id": "f66eeacd-6900-4df5-8a74-a727278a6668",
+  "text_id": "CSL-TV_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "CSLTV",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "d452de2a1ae30ed0f8276d501da15c66",
+            "Name": "CSLTV",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "成立时间": "1954年",
+              "停止时间": "2011年",
+              "使用频段": "VHF频段第8频道",
+              "发射功率": "30瓦(部分资料记载为50瓦)",
+              "信号覆盖范围": "3.5英里(从发射塔到海岸线)",
+              "每日播出时间": "平均每天7小时",
+              "技术升级时间": "1983年11月",
+              "技术升级内容": "接入SATNET卫星通信系统",
+              "现状": "仅保留一套仅供内部人员使用的闭路电视系统、一个广播电台以及一个社区频道",
+              "数据来源": "Communication-Target_wiki_20251211/CSL-TV_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "拉热斯机场",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "7acd1316343f9d8a4ae0f7c1a8e4b367",
+            "Name": "拉热斯机场",
+            "acquire_time": "",
+            "icao": "",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "",
+            "apttype_name": "",
+            "country_code": "",
+            "country_name": "",
+            "state": "",
+            "city": "",
+            "full_name": "",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "",
+            "taf_elevation_m": "",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "airport_use": "",
+            "runways_count": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "亚速尔群岛",
+              "所属国家": "葡萄牙",
+              "描述": "CSLTV位于该机场内",
+              "数据来源": "Communication-Target_wiki_20251211/CSL-TV_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DAGE公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e41053fbfaed47e523f50eb26f0cac56",
+            "Name": "DAGE公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "提供电视接收设备",
+            "KeyProducts": "电视接收器",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Communication-Target_wiki_20251211/CSL-TV_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SATNET",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "44f5287188043457b45a1701df409edc",
+            "Name": "SATNET",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属组织": "AFRTS",
+              "接入时间": "1983年11月",
+              "数据来源": "Communication-Target_wiki_20251211/CSL-TV_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "CSLTV",
+        "predicate": "位于",
+        "object": "拉热斯机场"
+      },
+      {
+        "subject": "CSLTV",
+        "predicate": "使用",
+        "object": "VHF频段第8频道"
+      },
+      {
+        "subject": "CSLTV",
+        "predicate": "隶属",
+        "object": "AFRTS"
+      },
+      {
+        "subject": "AFRTS",
+        "predicate": "更名自",
+        "object": "美国武装部队网络"
+      },
+      {
+        "subject": "DAGE公司",
+        "predicate": "提供",
+        "object": "电视接收器"
+      },
+      {
+        "subject": "CSLTV",
+        "predicate": "接入",
+        "object": "SATNET"
+      },
+      {
+        "subject": "SATNET",
+        "predicate": "隶属",
+        "object": "AFRTS"
+      }
+    ]
+  }
+}

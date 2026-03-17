@@ -1,0 +1,104 @@
+{
+  "dealStatus": 1,
+  "task_id": "3bcc4501-87eb-4f4a-ab81-dc638e6d24d5",
+  "text_id": "bdr",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "BDR",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "ff69be0266afe551bd19f2c1892e7764",
+            "Name": "BDR",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "4900 千克(10,800 磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "翼展": "15.75 米(51 英尺 8 英寸)",
+              "推进系统": "2 台吸气式喷气发动机",
+              "数据来源": "designation-systems_20251217/bdr"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Interstate Aircraft and Engineering Corp.",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "8edab7ff43c1919799d4f5c0dfb38c4e",
+            "Name": "Interstate Aircraft and Engineering Corp.",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "设计无人机",
+            "KeyProducts": "BDR",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/bdr"
+            }
+          }
+        ]
+      },
+      {
+        "name": "XBDR1",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "5dd841d656fe15f4a0472c54ced2227c",
+            "Name": "XBDR1",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "推进系统": "2 台吸气式喷气发动机",
+              "数据来源": "designation-systems_20251217/bdr"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "2ca9e88e7274ea35d048130ce467c19e",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/bdr"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Interstate Aircraft and Engineering Corp.",
+        "predicate": "设计",
+        "object": "BDR"
+      },
+      {
+        "subject": "美国海军",
+        "predicate": "命名",
+        "object": "BDR"
+      }
+    ]
+  }
+}

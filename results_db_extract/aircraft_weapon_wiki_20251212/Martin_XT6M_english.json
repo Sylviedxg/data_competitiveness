@@ -1,0 +1,97 @@
+{
+  "dealStatus": 1,
+  "task_id": "70acc4c1-7c13-4004-8f65-e347fb57f343",
+  "text_id": "Martin_XT6M_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "马丁 XT6M",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "4d657aaecf673ec539560664946a7d59",
+            "Name": "马丁 XT6M",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "鱼雷轰炸机",
+              "国籍": "美国",
+              "制造商": "格伦L马丁公司(Glenn L. Martin Company)",
+              "主要使用者": "美国海军(United States Navy)",
+              "生产数量": "1架",
+              "首飞时间": "1930年",
+              "发动机": "普拉特惠特尼 R1860(Pratt Whitney R1860)径向发动机",
+              "发动机功率": "575马力(429千瓦)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Martin_XT6M_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "格伦L马丁公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "ce65d1e2f1f4b7f9d81f00ca751a31d2",
+            "Name": "格伦L马丁公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "格伦L马丁公司",
+              "数据来源": "aircraft_weapon_wiki_20251212/Martin_XT6M_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "2a664238f8f60080e166bf6a0b8c5aef",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Martin_XT6M_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "马丁 XT6M",
+        "predicate": "制造",
+        "object": "格伦L马丁公司"
+      },
+      {
+        "subject": "马丁 XT6M",
+        "predicate": "使用",
+        "object": "美国海军"
+      }
+    ]
+  }
+}

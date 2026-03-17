@@ -1,0 +1,173 @@
+{
+  "dealStatus": 1,
+  "task_id": "9ced70da-0f34-4118-8422-65e3d5c1bfd1",
+  "text_id": "AN_VRC-5_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "SCR-508",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "3882d4c54994d0696bc4408444a1f97c",
+            "Name": "SCR-508",
+            "Model": "SCR-508",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "美国",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "调频(FM)和晶体振荡(crystal oscillation)",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "服役时间": "1941-1958年",
+              "使用单位": "美国陆军",
+              "作战经历": "参与第二次世界大战和朝鲜战争",
+              "设计时间": "1940年",
+              "开始生产时间": "1941年7月",
+              "用途": "坦克部队的指挥与控制任务",
+              "安装平台": "M5 Stuart轻型坦克及M4 Sherman中型坦克",
+              "频道数量": "80个",
+              "频道间隔": "100 kHz",
+              "频道选择": "10个频道中的任意一个",
+              "功能": "内部通话功能(intercom system), 支持坦克与其他配备FM无线电设备的车辆或部队之间的语音通信",
+              "数据来源": "weapon_other_wiki_20251214/AN_VRC-5_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "M29 Weasel型装甲车",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "25b605f527ba73cd9adcdb0da683fc81",
+            "Name": "M29 Weasel型装甲车",
+            "c_name": "",
+            "e_name": "",
+            "category": "装甲车",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载设备": "SCR-508",
+              "数据来源": "weapon_other_wiki_20251214/AN_VRC-5_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "M5 Stuart轻型坦克",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "fde7ae90e1bc17bc785e728a90ef5de1",
+            "Name": "M5 Stuart轻型坦克",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载设备": "SCR-508",
+              "数据来源": "weapon_other_wiki_20251214/AN_VRC-5_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "M4 Sherman中型坦克",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "815604bc4bf57c866f1833feb3232ff2",
+            "Name": "M4 Sherman中型坦克",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载设备": "SCR-508",
+              "数据来源": "weapon_other_wiki_20251214/AN_VRC-5_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "5b476410a5f28e8fd1111eee4b06ac5b",
+            "Name": "美国陆军",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/AN_VRC-5_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "047e1c69ef5d96a9b83d5aae64b02716",
+            "Name": "美国",
+            "Code": "US",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/AN_VRC-5_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "SCR-508",
+        "predicate": "搭载",
+        "object": "M29 Weasel型装甲车"
+      },
+      {
+        "subject": "SCR-508",
+        "predicate": "搭载",
+        "object": "M5 Stuart轻型坦克"
+      },
+      {
+        "subject": "SCR-508",
+        "predicate": "搭载",
+        "object": "M4 Sherman中型坦克"
+      },
+      {
+        "subject": "美国陆军",
+        "predicate": "使用",
+        "object": "SCR-508"
+      }
+    ]
+  },
+  "error_msg": ""
+}

@@ -1,0 +1,148 @@
+{
+  "dealStatus": 1,
+  "task_id": "2e8cbcac-5025-4e14-934b-ad0d46c45054",
+  "text_id": "man-sh-ddg51-001016c",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "科尔号",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "634292818b2bb148e644ba1d99bdc67c",
+            "Name": "科尔号",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "受损",
+            "service_status_name": "受损",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "美国",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "军用",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/man-sh-ddg51-001016c"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Blue Marlin",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "764ecbbd3481479e9c529dcee8b3e6ac",
+            "Name": "Blue Marlin",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "民用",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/man-sh-ddg51-001016c"
+            }
+          }
+        ]
+      },
+      {
+        "name": "亚丁港",
+        "type": "港口",
+        "attributes": [
+          {
+            "ID": "54396f2306931f899d9035445e12229d",
+            "Name": "亚丁港",
+            "e_name": "",
+            "c_name": "",
+            "alt_name": "",
+            "country_code": "",
+            "country_name": "也门",
+            "continent_e_name": "",
+            "continent_c_name": "",
+            "locode": "",
+            "longitude": "",
+            "latitude": "",
+            "port_type": "",
+            "port_type_name": "",
+            "port_type_c_name": "",
+            "related_anch_id": "",
+            "related_anch_name": "",
+            "related_anch_c_name": "",
+            "area_code_name": "",
+            "area_name": "",
+            "area_c_name": "",
+            "anchorages": "",
+            "ports": "",
+            "terminals_cnt": "",
+            "berths_cnt": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/man-sh-ddg51-001016c"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "科尔号",
+        "predicate": "位于",
+        "object": "亚丁港"
+      },
+      {
+        "subject": "Blue Marlin",
+        "predicate": "位于",
+        "object": "迪拜"
+      },
+      {
+        "subject": "科尔号",
+        "predicate": "转移",
+        "object": "Blue Marlin"
+      }
+    ]
+  }
+}

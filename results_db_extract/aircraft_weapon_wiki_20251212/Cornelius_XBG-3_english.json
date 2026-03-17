@@ -1,0 +1,116 @@
+{
+  "dealStatus": 1,
+  "task_id": "421abcee-af17-497d-a350-a51509bf12fe",
+  "text_id": "Cornelius_XBG-3_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Cornelius XBG3",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "f253aba093cff6976acf4418f3346ac1",
+            "Name": "Cornelius XBG3",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Cornelius Aircraft Corporation",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "主要使用者": "美国陆军航空队(United States Army Air Forces)",
+              "制造数量": "0架",
+              "序列号": "4246911",
+              "数据来源": "aircraft_weapon_wiki_20251212/Cornelius_XBG-3_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Cornelius Aircraft Corporation",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "b79a4b255f57edd4d8138e61adb2ea86",
+            "Name": "Cornelius Aircraft Corporation",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "研制炸弹滑翔机",
+            "KeyProducts": "Cornelius XBG3",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Cornelius_XBG-3_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军航空队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "48b5a5d56ed3a655e4264f91684d257d",
+            "Name": "美国陆军航空队",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Cornelius_XBG-3_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "XFG1",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "b95cad5450ae71dce3f2f8d91b462dc4",
+            "Name": "XFG1",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "Cornelius Aircraft Corporation",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "主要使用者": "远程轰炸机",
+              "描述": "没有尾部结构,机翼仍采用前掠式设计",
+              "数据来源": "aircraft_weapon_wiki_20251212/Cornelius_XBG-3_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Cornelius XBG3",
+        "predicate": "制造",
+        "object": "Cornelius Aircraft Corporation"
+      },
+      {
+        "subject": "Cornelius XBG3",
+        "predicate": "使用",
+        "object": "美国陆军航空队"
+      },
+      {
+        "subject": "XFG1",
+        "predicate": "制造",
+        "object": "Cornelius Aircraft Corporation"
+      },
+      {
+        "subject": "XFG1",
+        "predicate": "使用",
+        "object": "远程轰炸机"
+      }
+    ]
+  }
+}

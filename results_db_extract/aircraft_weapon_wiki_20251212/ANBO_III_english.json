@@ -1,0 +1,117 @@
+{
+  "dealStatus": 1,
+  "task_id": "de3293a6-3dde-416f-ae53-21a7ac94e754",
+  "text_id": "ANBO_III_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANBO III",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "afb51141ccbbad7fb21e9d51103f4aeb",
+            "Name": "ANBO III",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "军用高级教练机",
+              "制造商": "Karo Aviacijos Tiekimo Skyrius(立陶宛航空航天制造商)",
+              "设计师": "Antanas Gustaitis",
+              "生产数量": "9架",
+              "首飞时间": "1929年",
+              "基于型号": "ANBO II",
+              "后续型号": "ANBO IV",
+              "长度": "6.90米",
+              "翼展": "10.55米",
+              "高度": "2.64米",
+              "翼面积": "18.20平方米",
+              "空重": "580千克",
+              "总重": "880千克",
+              "最大速度": "185公里/小时(115英里/小时)",
+              "续航时间": "4小时",
+              "实用升限": "4,800米",
+              "上升到2,000米的高度所需时间": "12分钟",
+              "使用单位": "立陶宛空军",
+              "备注": "捷克制造的Walter Mars I发动机在运行不到200小时后出现故障,因此后来改用了英国制造的Armstrong Siddeley Mongoose发动机;共订购了6台此类发动机用于ANBO V型号。",
+              "数据来源": "aircraft_weapon_wiki_20251212/ANBO_III_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Walter Mars I",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "e593bec7f4073a2e87a00cb4258f1b7b",
+            "Name": "Walter Mars I",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "9缸径向发动机",
+              "功率": "108千瓦/145马力",
+              "数据来源": "aircraft_weapon_wiki_20251212/ANBO_III_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Armstrong Siddeley Mongoose",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "a83c9a84184a062516bd25c9e3f66c10",
+            "Name": "Armstrong Siddeley Mongoose",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "共订购了6台此类发动机用于ANBO V型号",
+              "数据来源": "aircraft_weapon_wiki_20251212/ANBO_III_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANBO III",
+        "predicate": "使用",
+        "object": "Walter Mars I"
+      },
+      {
+        "subject": "ANBO III",
+        "predicate": "使用",
+        "object": "Armstrong Siddeley Mongoose"
+      }
+    ]
+  }
+}

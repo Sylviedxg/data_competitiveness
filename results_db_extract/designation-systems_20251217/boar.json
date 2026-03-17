@@ -1,0 +1,80 @@
+{
+  "dealStatus": 1,
+  "task_id": "5ab952de-4b80-41b1-8d6e-c03b0894be07",
+  "text_id": "boar",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "BOAR",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "a415dd0e12e7e111b9179597b497ca52",
+            "Name": "BOAR",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "4.65米(15英尺3英寸)",
+            "weight": "900公斤(2000磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "30.5英寸火箭MK 1型MOD 0",
+              "动力系统": "固体燃料火箭发动机",
+              "弹头类型": "W7核裂变弹头",
+              "爆炸当量": "20千吨",
+              "最大射程": "约12公里(7.5英里)",
+              "主要搭载平台": "AD Skyraider攻击机",
+              "翼展": "1.37米(54英寸)",
+              "直径": "77.5厘米(30.5英寸)",
+              "飞行速度": "770公里/小时(480英里/小时)",
+              "备注": "部分技术参数可能因不同资料来源而存在细微差异,因此以下数据仅供参考。",
+              "数据来源": "designation-systems_20251217/boar"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AD Skyraider攻击机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "9fa00c851aa0dab26154ad6b66c4fc74",
+            "Name": "AD Skyraider攻击机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "主要搭载武器": "BOAR",
+              "数据来源": "designation-systems_20251217/boar"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "BOAR",
+        "predicate": "使用",
+        "object": "AD Skyraider攻击机"
+      }
+    ]
+  }
+}

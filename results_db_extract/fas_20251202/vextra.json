@@ -1,0 +1,60 @@
+{
+  "dealStatus": 1,
+  "task_id": "b5c4fdc3-77f7-421a-9b12-a09f7d5ec8b1",
+  "text_id": "vextra",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Vextra",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "d645a5d8fe6e856e272f3bb680ef4f80",
+            "Name": "Vextra",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "法国",
+            "manufacturer": "Giat Industries",
+            "length": "",
+            "weight": "",
+            "image_url": "!(vextras.jpg), !(vextragiat3s.jpg), !(vextragiat4s.jpg)",
+            "ExtendInfo": {
+              "武器配置": "105毫米火炮",
+              "数据来源": "fas_20251202/vextra"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Giat Industries",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "0c1e3884536044e5764f999d03be810b",
+            "Name": "Giat Industries",
+            "Country": "法国",
+            "FoundedYear": "",
+            "BusinessScope": "装甲车开发",
+            "KeyProducts": "Vextra",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/vextra"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Vextra",
+        "predicate": "制造",
+        "object": "Giat Industries"
+      }
+    ]
+  }
+}

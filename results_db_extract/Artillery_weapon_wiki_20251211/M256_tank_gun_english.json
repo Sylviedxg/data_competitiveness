@@ -1,0 +1,81 @@
+{
+  "dealStatus": 1,
+  "task_id": "ca6920fa-0b0f-4816-a30b-c2b46a14dd74",
+  "text_id": "M256_tank_gun_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "M256坦克炮",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "057b7fd158a6c05a8c264b7370b41b17",
+            "Name": "M256坦克炮",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "5,593毫米(整体长度);枪管长度:5,300毫米",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "坦克炮(Tank Gun)",
+              "产地": "美国",
+              "服役历史": "自1985年起一直在服役中",
+              "生产情况": "由瓦特维尔兵工厂(Watervliet Arsenal)负责制造,至今仍在生产中",
+              "型号变体": "XM256KM256M256E1",
+              "质量": "1,175公斤(枪管部分);1,905公斤(包含整个炮体)",
+              "口径": "120毫米",
+              "弹药类型": "可燃式弹药",
+              "发射方式": "半自动垂直滑动式后坐装置",
+              "背景说明": "M256是一款美国制造的120毫米坦克炮,其炮管采用德国莱茵金属公司设计的Rh120 L44型号,并配备了美国自行开发的支架安装结构及后坐控制系统。该炮主要装备在M1艾布拉姆斯主战坦克上",
+              "使用情况": "M256广泛用于M1艾布拉姆斯M60坦克以及韩国军队的K1/A2系列主战坦克",
+              "数据来源": "Artillery_weapon_wiki_20251211/M256_tank_gun_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "瓦特维尔兵工厂",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "38a26ee0878a44e360a9860db20613b3",
+            "Name": "瓦特维尔兵工厂",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "制造M256坦克炮",
+            "KeyProducts": "M256坦克炮",
+            "MajorCustomers": "美国陆军",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "瓦特维尔兵工厂(Watervliet Arsenal)",
+              "数据来源": "Artillery_weapon_wiki_20251211/M256_tank_gun_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "M256坦克炮",
+        "predicate": "制造",
+        "object": "瓦特维尔兵工厂"
+      },
+      {
+        "subject": "M256坦克炮",
+        "predicate": "使用",
+        "object": "M1艾布拉姆斯主战坦克"
+      },
+      {
+        "subject": "M256坦克炮",
+        "predicate": "使用",
+        "object": "K1/A2系列主战坦克"
+      }
+    ]
+  }
+}

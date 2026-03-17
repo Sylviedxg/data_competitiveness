@@ -1,0 +1,182 @@
+{
+  "dealStatus": 1,
+  "task_id": "d856857c-9b47-47c3-bd30-bda4081174be",
+  "text_id": "Don2N_radar",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Don2N雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "ef1b63012c5e88c43057c87f03cd9ce9",
+            "Name": "Don2N雷达",
+            "Model": "Don2N",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "原产国": "苏联(Soviet Union)",
+              "设计单位": "Mints Radiotechnical Institute",
+              "服役时间": "1996年",
+              "建造开始时间": "1978年",
+              "投入使用时间": "1989年",
+              "制造数量": "1台",
+              "功能": "早期预警(Early Warning), 导弹防御(Missile Defense), 太空监视(Space Surveillance)",
+              "工作频率": "超高频(Super High Frequency, 频率范围:7.5 GHz)",
+              "探测范围": "1,5002,000公里",
+              "目标尺寸要求": "最小5厘米",
+              "雷达直径": "18米",
+              "扫描角度": "360度",
+              "北约代号": "Pill Box",
+              "技术特点": "采用主动电子扫描阵列(Active Electronically Scanned Array, AESA)技术, 具有出色的探测能力和覆盖范围。其超高频雷达波段可实现对目标的精确跟踪与识别。雷达周围设有垂直防护结构, 用于隔离不同功能的天线阵列(圆形搜索/跟踪阵列与方形制导天线阵列)。整个系统由一台名为Elbrus 2的超级计算机控制。",
+              "地理位置": "莫斯科境内",
+              "数据来源": "military_supply_depot_251217/Don2N_radar"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Elbrus 2",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "f0366739f337c8059c7d1cf6f99e46c9",
+            "Name": "Elbrus 2",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "超级计算机，用于控制Don2N雷达系统",
+              "数据来源": "military_supply_depot_251217/Don2N_radar"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Don2NP雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "0f00e75a3104a21d2d679edeb9dd6458",
+            "Name": "Don2NP雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "原型": "Don2N雷达",
+              "地理位置": "哈萨克斯坦的萨雷沙甘(Sary Shagan)试验场",
+              "数据来源": "military_supply_depot_251217/Don2N_radar"
+            }
+          }
+        ]
+      },
+      {
+        "name": "俄罗斯",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "0d35b2ae9e163a2aa715e190f94f56fd",
+            "Name": "俄罗斯",
+            "Code": "RU",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Don2N_radar"
+            }
+          }
+        ]
+      },
+      {
+        "name": "哈萨克斯坦",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "d014ef228d1ce31868ac2443a6d514cf",
+            "Name": "哈萨克斯坦",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Don2N_radar"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Don2N雷达",
+        "predicate": "位于",
+        "object": "莫斯科"
+      },
+      {
+        "subject": "Don2N雷达",
+        "predicate": "制造",
+        "object": "苏联(Soviet Union)"
+      },
+      {
+        "subject": "Don2N雷达",
+        "predicate": "使用",
+        "object": "Elbrus 2"
+      },
+      {
+        "subject": "Don2NP雷达",
+        "predicate": "位于",
+        "object": "萨雷沙甘"
+      },
+      {
+        "subject": "Don2NP雷达",
+        "predicate": "原型",
+        "object": "Don2N雷达"
+      }
+    ]
+  }
+}

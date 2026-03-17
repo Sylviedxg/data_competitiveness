@@ -1,0 +1,155 @@
+{
+  "dealStatus": 1,
+  "task_id": "b5dad9d0-38d2-46bd-ac65-0f46410c3384",
+  "text_id": "Mitsubishi_Ki-33_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "三菱Ki33",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "22add630fcca100307d81236b2484e3c",
+            "Name": "三菱Ki33",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "实验性战斗机",
+              "制造商": "三菱重工业株式会社(Mitsubishi Heavy Industries, Ltd.)",
+              "设计师": "堀越二郎(Jiro Horikoshi)",
+              "主要使用者": "日本帝国陆军航空队(Imperial Japanese Army Air Service)",
+              "生产数量": "2架",
+              "发动机": "Nakajima Ha1Ko 发动机",
+              "功率": "555 千瓦(744 马力)",
+              "工作高度": "3,700 米",
+              "机体结构": "加装了可向后滑动的座舱盖,机身尾部结构经过改良",
+              "飞行性能": "最大飞行速度为 474 公里/小时(295 英里/小时),爬升率为 14.04 米/秒",
+              "服役情况": "该战斗机主要部署在日本帝国陆军航空队中",
+              "数据来源": "aircraft_weapon_wiki_20251212/Mitsubishi_Ki-33_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "日本帝国陆军航空队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "22554d04283b24120c36e4423b4e07cb",
+            "Name": "日本帝国陆军航空队",
+            "ServiceBranch": "陆军",
+            "Country": "日本帝国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Mitsubishi_Ki-33_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "三菱重工业株式会社",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "1a40b1b53a32518637f63985cdc9da7a",
+            "Name": "三菱重工业株式会社",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "三菱Ki33",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Mitsubishi_Ki-33_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Nakajima Ha1Ko",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "916a7b5eac37d5345288cd40a1151616",
+            "Name": "Nakajima Ha1Ko",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "中岛飞机公司(Nakajima Aircraft Company)",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功率": "555 千瓦(744 马力)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Mitsubishi_Ki-33_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "海军学院出版社",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e03010a2dc9c30193f22b26a1b43c798",
+            "Name": "海军学院出版社",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "出版",
+            "KeyProducts": "Famous Airplanes of the World 系列",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Mitsubishi_Ki-33_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "三菱Ki33",
+        "predicate": "制造",
+        "object": "三菱重工业株式会社"
+      },
+      {
+        "subject": "三菱Ki33",
+        "predicate": "驻扎",
+        "object": "日本帝国陆军航空队"
+      },
+      {
+        "subject": "三菱Ki33",
+        "predicate": "使用",
+        "object": "Nakajima Ha1Ko"
+      },
+      {
+        "subject": "Famous Airplanes of the World 76: Army Experimental Fighters",
+        "predicate": "出版",
+        "object": "海军学院出版社"
+      },
+      {
+        "subject": "Famous Airplanes of the World, Second Series, 24: Army Experimental Fighters",
+        "predicate": "出版",
+        "object": "BunrinDo出版社"
+      }
+    ]
+  }
+}

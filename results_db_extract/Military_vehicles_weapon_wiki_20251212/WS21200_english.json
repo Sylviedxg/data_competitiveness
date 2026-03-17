@@ -1,0 +1,149 @@
+{
+  "dealStatus": 1,
+  "task_id": "4dd15573-5c61-432a-b317-7e72824f3dc8",
+  "text_id": "WS21200_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "WS21200",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "a575b69b21e1b966348e8ab915764b72",
+            "Name": "WS21200",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "中国",
+            "manufacturer": "万山特种车辆公司",
+            "length": "20米",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "质量": "42吨(空载)",
+              "宽度": "3.3米",
+              "高度": "3.3米",
+              "乘员人数": "14人",
+              "发动机": "康明斯KTTA19C700涡轮增压柴油发动机",
+              "功率": "700马力(520千瓦)",
+              "载荷能力": "80吨",
+              "底盘配置": "1616轮式",
+              "行驶里程": "满载状态下可达1000公里",
+              "最高时速": "60公里/小时",
+              "用途": "运输/发射车",
+              "搭载平台": "可搭载洲际弹道导弹",
+              "当前使用者": "巴基斯坦陆军及其战略部队",
+              "备注": "该车型并未被中国人民解放军火箭军采用，主要用户为巴基斯坦陆军及其战略部队。由于巴基斯坦在核武器及弹道导弹技术方面的限制，实际使用时WS21200主要装备的是中程弹道导弹(如Shaheen III型)。",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/WS21200_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "巴基斯坦",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "33764cf9472fe8a60dbba5f5082e5509",
+            "Name": "巴基斯坦",
+            "Code": "PK",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "巴基斯坦陆军及其战略部队",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/WS21200_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "中国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "da64e7a3401985351dc50fceb1ebfe24",
+            "Name": "中国",
+            "Code": "CN",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "万山特种车辆公司",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/WS21200_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "万山特种车辆公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "64fa816e76605265eb6258677e857cdc",
+            "Name": "万山特种车辆公司",
+            "Country": "中国",
+            "FoundedYear": "",
+            "BusinessScope": "特种车辆制造",
+            "KeyProducts": "WS21200",
+            "MajorCustomers": "巴基斯坦陆军及其战略部队",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/WS21200_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Shaheen III型",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "1230ea6644e04caf8d984b4779a3bdf1",
+            "Name": "Shaheen III型",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "巴基斯坦",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载平台": "WS21200",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/WS21200_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "WS21200",
+        "predicate": "制造",
+        "object": "万山特种车辆公司"
+      },
+      {
+        "subject": "WS21200",
+        "predicate": "驻扎",
+        "object": "巴基斯坦陆军及其战略部队"
+      },
+      {
+        "subject": "WS21200",
+        "predicate": "使用",
+        "object": "Shaheen III型"
+      },
+      {
+        "subject": "万山特种车辆公司",
+        "predicate": "位于",
+        "object": "中国"
+      },
+      {
+        "subject": "巴基斯坦陆军及其战略部队",
+        "predicate": "位于",
+        "object": "巴基斯坦"
+      }
+    ]
+  }
+}

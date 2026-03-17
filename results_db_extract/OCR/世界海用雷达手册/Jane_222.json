@@ -1,0 +1,118 @@
+{
+  "dealStatus": 1,
+  "task_id": "b35b9928-3baa-4c47-8c74-2361470e06e0",
+  "text_id": "Jane_222",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Decca",
+        "type": "导航系统",
+        "attributes": [
+          {
+            "ID": "18b5150a603ade581b6980bbec727c57",
+            "Name": "Decca",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "AidType": "",
+            "Frequency": "",
+            "Channel": "",
+            "Range": "",
+            "Modulation": "",
+            "Azimuth": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "频段": "I",
+              "数据来源": "世界海用雷达手册/Jane_222"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Racal Decca Co.",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "3f8e2507564dc361e366139dbb949b5e",
+            "Name": "Racal Decca Co.",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "功能导航系统研制",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "世界海用雷达手册/Jane_222"
+            }
+          }
+        ]
+      },
+      {
+        "name": "克罗地亚海军 TYPE 21级两栖作战舰",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "606facf31870832fc3e12e739ae0a591",
+            "Name": "克罗地亚海军 TYPE 21级两栖作战舰",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "装备时间": "2005—2006",
+              "数据来源": "世界海用雷达手册/Jane_222"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Racal Decca Co.",
+        "predicate": "制造",
+        "object": "Decca"
+      },
+      {
+        "subject": "克罗地亚海军 TYPE 21级两栖作战舰",
+        "predicate": "使用",
+        "object": "Decca"
+      }
+    ]
+  }
+}

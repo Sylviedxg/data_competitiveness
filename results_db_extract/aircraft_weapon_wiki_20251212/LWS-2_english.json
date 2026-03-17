@@ -1,0 +1,116 @@
+{
+  "dealStatus": 1,
+  "task_id": "157da507-1321-449e-8555-35ee50a65a5c",
+  "text_id": "LWS-2_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "LWS2",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "01865e4ae8cd4b1e0b928f9c2268efb2",
+            "Name": "LWS2",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "空中救护机",
+              "国籍": "波兰",
+              "制造商": "LWS(波兰飞机制造商)",
+              "状态": "原型机",
+              "主要用户": "波兰红十字会",
+              "生产数量": "1架",
+              "机体结构": "混合材料(钢与木材)构造的单翼飞机;机身采用钢制框架并覆盖帆布,发动机部分使用硬铝材料",
+              "机翼": "双翼结构,采用木质材料制成,配备前缘缝翼和襟翼,表面覆盖帆布及胶合板;机翼可向后折叠",
+              "起落架": "传统固定式起落架,配有后部滑橇",
+              "动力系统": "配备一台9缸风冷式Wright Whirlwind J5发动机,输出功率为220马力(164千瓦)(起飞时可达240马力)",
+              "航程与燃油消耗": "巡航油耗为每小时48升",
+              "最大速度": "海平面上为 206 公里/小时(128 英里/小时,111 节)",
+              "巡航速度": "185 公里/小时(115 英里/小时,100 节)",
+              "失速速度": "75 公里/小时(47 英里/小时,40 节)",
+              "航程": "500 公里(310 英里,270 海里)",
+              "实用升限": "4,000 米(13,000 英尺)",
+              "爬升率": "3.8 米/秒(750 英尺/分钟)",
+              "翼载荷": "76.3 千克/平方米(15.6 磅/平方英尺)",
+              "动力重量比": "0.105 千瓦/千克(0.064 马力/磅)",
+              "备注": "上述数据来源于相关飞行手册或技术资料。动力重量比(Power-to-Weight Ratio)反映了飞机发动机输出功率与其自身重量的比例,是评估飞机性能的重要指标",
+              "数据来源": "aircraft_weapon_wiki_20251212/LWS-2_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "LWS",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "dbfbc4cf42b5273577bea56acde385a9",
+            "Name": "LWS",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "LWS2",
+              "数据来源": "aircraft_weapon_wiki_20251212/LWS-2_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波兰",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "d0fb818ca70d1ad106064ac94020aee1",
+            "Name": "波兰",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "国籍": "LWS2",
+              "数据来源": "aircraft_weapon_wiki_20251212/LWS-2_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "LWS2",
+        "predicate": "制造",
+        "object": "LWS"
+      },
+      {
+        "subject": "LWS2",
+        "predicate": "隶属",
+        "object": "波兰红十字会"
+      },
+      {
+        "subject": "LWS2",
+        "predicate": "国籍",
+        "object": "波兰"
+      }
+    ]
+  }
+}

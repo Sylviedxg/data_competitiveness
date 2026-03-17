@@ -1,0 +1,115 @@
+{
+  "dealStatus": 1,
+  "task_id": "eefe1a50-36ad-4f28-ad9c-59c6db1433b5",
+  "text_id": "an-tyq-82",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANTYQ82战术数据通信处理器",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "7171a84da25cc18ce6915b1f6155f79f",
+            "Name": "ANTYQ82战术数据通信处理器",
+            "Model": "ANTYQ82",
+            "Alias": "",
+            "Category": "战术数据通信处理器",
+            "Role": "",
+            "Manufacturer": "Sun Ultra 2",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "软件技术": "基于DII COE技术",
+              "运行平台": "操作员工作站",
+              "数据来源": "fas_20251202/an-tyq-82"
+            }
+          }
+        ]
+      },
+      {
+        "name": "JTIDS Class 2H终端",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "5a8adb1024fc818ead0a1374a815c095",
+            "Name": "JTIDS Class 2H终端",
+            "Model": "JTIDS Class 2H",
+            "Alias": "",
+            "Category": "终端",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/an-tyq-82"
+            }
+          }
+        ]
+      },
+      {
+        "name": "多通道接口单元",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "8bbc2a2b81c7184e90d0675e4a8a8fcf",
+            "Name": "多通道接口单元",
+            "Model": "",
+            "Alias": "",
+            "Category": "多通道接口单元",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/an-tyq-82"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANTYQ82战术数据通信处理器",
+        "predicate": "使用",
+        "object": "JTIDS Class 2H终端"
+      },
+      {
+        "subject": "ANTYQ82战术数据通信处理器",
+        "predicate": "使用",
+        "object": "多通道接口单元"
+      },
+      {
+        "subject": "ANTYQ82战术数据通信处理器",
+        "predicate": "运行",
+        "object": "基于DII COE技术的软件"
+      }
+    ]
+  }
+}

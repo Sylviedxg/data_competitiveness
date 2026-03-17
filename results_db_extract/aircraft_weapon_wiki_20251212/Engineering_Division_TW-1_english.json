@@ -1,0 +1,148 @@
+{
+  "dealStatus": 1,
+  "task_id": "e25708e7-a546-4174-a469-f89029c3c164",
+  "text_id": "Engineering_Division_TW-1_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "TW1",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "ee3df3c51c154b1a3f747dbbbd47484d",
+            "Name": "TW1",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "双翼教练机",
+            "category_name": "",
+            "country_code": "美国",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "[Aerospace Manufacturer]",
+              "生产数量": "2架",
+              "首飞时间": "1920年",
+              "设计背景": "TW1是一款由美国陆军工程部门设计的双座教练机。虽然仅生产了2架,但该机型并未投入批量生产。",
+              "动力系统": "1台Liberty 6发动机,功率230马力(172千瓦)",
+              "长度": "28英尺10英寸(8.79米)",
+              "翼展": "41英尺0英寸(12.5米)",
+              "机组人员": "2人",
+              "数据来源": "aircraft_weapon_wiki_20251212/Engineering_Division_TW-1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Liberty 6",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "2047b6b3af99678a4343195db003b33f",
+            "Name": "Liberty 6",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功率": "230马力(172千瓦)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Engineering_Division_TW-1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Packard 1A1237",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "f21b7b11442d13f473b6b26505ad72f3",
+            "Name": "Packard 1A1237",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功率": "350马力(261千瓦)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Engineering_Division_TW-1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "McCook机场",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "a5cad1755389efe19f83962e3f85e35f",
+            "Name": "McCook机场",
+            "acquire_time": "1920年",
+            "icao": "P200",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "",
+            "apttype_name": "",
+            "country_code": "",
+            "country_name": "",
+            "state": "",
+            "city": "",
+            "full_name": "",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "",
+            "taf_elevation_m": "",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "airport_use": "",
+            "runways_count": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Engineering_Division_TW-1_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "TW1",
+        "predicate": "使用",
+        "object": "Liberty 6"
+      },
+      {
+        "subject": "TW1",
+        "predicate": "测试",
+        "object": "McCook机场"
+      },
+      {
+        "subject": "TW1",
+        "predicate": "使用",
+        "object": "Packard 1A1237"
+      }
+    ]
+  }
+}

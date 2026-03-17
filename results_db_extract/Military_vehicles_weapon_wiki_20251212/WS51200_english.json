@@ -1,0 +1,186 @@
+{
+  "dealStatus": 1,
+  "task_id": "4abba7a6-f646-4639-b66d-fe0bf5990757",
+  "text_id": "WS51200_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "WS51200",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "7e06fb1fe49f8ac59824ec0a6b302853",
+            "Name": "WS51200",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "中国",
+            "manufacturer": "万山特种车辆公司",
+            "length": "20.11米",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "质量": "42吨(空载状态)",
+              "宽度": "3.35米",
+              "高度": "3.35米",
+              "乘员人数": "14人",
+              "发动机": "康明斯(Cummins)KTTA19C700涡轮增压柴油发动机",
+              "输出功率": "700马力(520千瓦)",
+              "载荷能力": "80吨",
+              "悬挂系统": "1612轮式结构",
+              "行驶里程": "装载状态下可达1000公里",
+              "最高时速": "60公里/小时",
+              "用途": "运输重型货物及发射洲际弹道导弹(ICBM)",
+              "改装国家": "朝鲜",
+              "改装后用途": "专用导弹运输及发射系统(TEL)",
+              "改装特点": "前三轴和后三轴均具有转向功能",
+              "争议": "被朝鲜非法改装为导弹发射系统",
+              "现状": "用于发射Hwasong-13和Hwasong-14洲际弹道导弹",
+              "制裁情况": "美国财政部制裁万山特种车辆公司",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/WS51200_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "万山特种车辆公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "4bc7df44fa71f2224cbe569221749b2f",
+            "Name": "万山特种车辆公司",
+            "Country": "中国",
+            "FoundedYear": "",
+            "BusinessScope": "特种车辆制造",
+            "KeyProducts": "WS系列运输车辆",
+            "MajorCustomers": "朝鲜",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/WS51200_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "朝鲜",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "cedf3fe0cdfa0b8b74e86396a57fdf20",
+            "Name": "朝鲜",
+            "Code": "KP",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "万山特种车辆公司",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/WS51200_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "康明斯公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "3c926c4c30829805f4d4123935159b16",
+            "Name": "康明斯公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "发动机制造",
+            "KeyProducts": "KTTA19C700涡轮增压柴油发动机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/WS51200_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Hwasong-13",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "b84dd5fc8ceee8b7f3e73873cad3fc51",
+            "Name": "Hwasong-13",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "使用平台": "WS51200",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/WS51200_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Hwasong-14",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "c3b040ee7f0b5d2dc3c7a94d99fbe308",
+            "Name": "Hwasong-14",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "使用平台": "WS51200",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/WS51200_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "WS51200",
+        "predicate": "制造",
+        "object": "万山特种车辆公司"
+      },
+      {
+        "subject": "WS51200",
+        "predicate": "改装",
+        "object": "朝鲜"
+      },
+      {
+        "subject": "朝鲜",
+        "predicate": "使用",
+        "object": "WS51200"
+      },
+      {
+        "subject": "WS51200",
+        "predicate": "使用",
+        "object": "Hwasong-13"
+      },
+      {
+        "subject": "WS51200",
+        "predicate": "使用",
+        "object": "Hwasong-14"
+      },
+      {
+        "subject": "万山特种车辆公司",
+        "predicate": "被制裁",
+        "object": "美国财政部"
+      },
+      {
+        "subject": "康明斯公司",
+        "predicate": "提供",
+        "object": "KTTA19C700涡轮增压柴油发动机"
+      }
+    ]
+  }
+}

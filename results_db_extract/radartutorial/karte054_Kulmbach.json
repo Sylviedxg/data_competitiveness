@@ -1,0 +1,163 @@
+{
+  "dealStatus": 1,
+  "task_id": "a33008d8-33ba-4140-b788-f3e1f9e4d474",
+  "text_id": "karte054_Kulmbach",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "FuG 74 Kulmbach雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "e8514730bd1eb631a02c10bc3aab81e0",
+            "Name": "FuG 74 Kulmbach雷达",
+            "Model": "FuG 74 Kulmbach",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "S波段",
+            "Range": "50 km",
+            "Altitude": "",
+            "Diameter": "6米",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "100 kW",
+            "AveragePower": "",
+            "RPM": "20",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "logostelefunken.png",
+            "ExtendInfo": {
+              "频率": "3.3 GHz(S波段)",
+              "探测距离": "50 km",
+              "天线旋转速度": "20 rpm",
+              "数据来源": "radartutorial/karte054_Kulmbach"
+            }
+          }
+        ]
+      },
+      {
+        "name": "FuG 77 Marbach雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "c5801069fc8d5cbc798ebe9c342717ac",
+            "Name": "FuG 77 Marbach雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "logostelefunken.png",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte054_Kulmbach"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Egerland Anlage",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "ee97d1e7ddef3e9d893ded0bb2241158",
+            "Name": "Egerland Anlage",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "由FuG 74 Kulmbach雷达与FuG 77 Marbach雷达组成的组合系统",
+              "数据来源": "radartutorial/karte054_Kulmbach"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "793204ac87c1f2c21891c90e751d02ff",
+            "Name": "Christian Wolff",
+            "FullName": "Christian Wolff",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte054_Kulmbach"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "FuG 74 Kulmbach雷达",
+        "predicate": "协同",
+        "object": "FuG 77 Marbach雷达"
+      },
+      {
+        "subject": "FuG 74 Kulmbach雷达",
+        "predicate": "组成",
+        "object": "Egerland Anlage"
+      },
+      {
+        "subject": "FuG 77 Marbach雷达",
+        "predicate": "组成",
+        "object": "Egerland Anlage"
+      }
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "dealStatus": 1,
+  "task_id": "ecfeef98-5746-405b-9197-8be7fb96e488",
+  "text_id": "bnI038AA",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Stingray",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "ae3c39cde647a6ee6a9ae5ad1abba3f2",
+            "Name": "Stingray",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "45吨",
+            "image_url": "",
+            "ExtendInfo": {
+              "电源需求": "标准的24伏车载电源",
+              "部署方式": "安装在布拉德利战车(M2M3型)",
+              "配备标准": "步兵部队(M2M3型):每个机枪排配备1套该系统;每个侦察排配备3套该系统;装甲骑兵部队(M3型):每个侦察小组配备1套该系统;每个侦察排最多配备3套该系统",
+              "维护支持": "由常规维护团队负责,并配备专门的激光设备进行技术支持",
+              "培训需求": "所有在布拉德利战车上使用该系统的部队成员均需接受相关培训,包括指挥官炮手及高级炮手的操作技能培训;其他小组成员也需要接受辅助培训",
+              "人员编制": "每个操作班(包含3名士兵)负责系统的日常维护工作;步兵部队:每支机枪排需配备3名维护人员;装甲骑兵部队:每支侦察小组需配备3名维护人员",
+              "操作人员编制(MOS)": "11名(类型:11M/19D)",
+              "后勤保障人员编制(DS)": "27名",
+              "特殊说明": "该系统符合AR 7113相关标准,可被正式纳入军队装备体系",
+              "数据来源": "fas_20251202/bnI038AA"
+            }
+          }
+        ]
+      },
+      {
+        "name": "布拉德利战车",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "751f2e0d2b4dc279c7fdb74edc286954",
+            "Name": "布拉德利战车",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "M2M3型",
+              "部署方式": "Stingray系统将安装在布拉德利战车(M2M3型)上",
+              "数据来源": "fas_20251202/bnI038AA"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Stingray",
+        "predicate": "驻扎",
+        "object": "布拉德利战车"
+      },
+      {
+        "subject": "Stingray",
+        "predicate": "使用",
+        "object": "24伏车载电源"
+      },
+      {
+        "subject": "Stingray",
+        "predicate": "使用",
+        "object": "步兵部队"
+      },
+      {
+        "subject": "Stingray",
+        "predicate": "使用",
+        "object": "装甲骑兵部队"
+      }
+    ]
+  },
+  "error_msg": ""
+}

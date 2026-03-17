@@ -1,0 +1,109 @@
+{
+  "dealStatus": 1,
+  "task_id": "289d56b0-fe4b-4bbd-8321-e094f3a57c3a",
+  "text_id": "Saab_SHARC_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "SHARC",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "79a767aa0c3fee38e1606fd7f572f11f",
+            "Name": "SHARC",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "隐形无人机",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "萨博集团",
+              "英文名称": "Swedish Highly Advanced Research Configuration",
+              "数据来源": "aircraft_weapon_wiki_20251212/Saab_SHARC_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "萨博集团",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "25dfbe8d514d2a7844f52c4b3c29cc59",
+            "Name": "萨博集团",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "无人机研发",
+            "KeyProducts": "SHARC, Filur",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Saab_SHARC_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Filur",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "c180dee1e1a8f2b876f7130f511bddab",
+            "Name": "Filur",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "萨博公司",
+              "数据来源": "aircraft_weapon_wiki_20251212/Saab_SHARC_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "SHARC",
+        "predicate": "制造",
+        "object": "萨博集团"
+      },
+      {
+        "subject": "萨博集团",
+        "predicate": "制造",
+        "object": "SHARC"
+      },
+      {
+        "subject": "萨博集团",
+        "predicate": "制造",
+        "object": "Filur"
+      }
+    ]
+  }
+}

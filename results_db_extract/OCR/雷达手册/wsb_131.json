@@ -1,0 +1,202 @@
+{
+  "dealStatus": 1,
+  "task_id": "cf72b71e-4033-4a08-946f-3c4d79cb111b",
+  "text_id": "未识别型号_131",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "TRMM卫星",
+        "type": "卫星",
+        "attributes": [
+          {
+            "ID": "6f268b360af3489c9ee236aa56ba8bc9",
+            "Name": "TRMM卫星",
+            "acquire_time": "1997年",
+            "satellite_no": "",
+            "intl_code": "",
+            "e_name": "",
+            "satellite_altname": "",
+            "type_code": "",
+            "type_name": "卫星",
+            "usage_code": "",
+            "usage_name": "降雨测量",
+            "constellation": "",
+            "country_code": "",
+            "country_name": "",
+            "object_type_code": "",
+            "object_type_name": "",
+            "object_status_code": "",
+            "object_status_name": "",
+            "classification": "",
+            "owner_code": "",
+            "owner_name": "",
+            "dry_mass": "",
+            "total_mass": "",
+            "length": "",
+            "diamet": "",
+            "span": "",
+            "shape": "",
+            "rcs_size": "",
+            "launch_date": "1997年",
+            "lauch_site_code": "",
+            "lauch_site_name": "",
+            "decay_date": "",
+            "period": "",
+            "inclination": "",
+            "apogee": "",
+            "perigee": "",
+            "sat_desc": "",
+            "vehicle": "",
+            "application": "",
+            "operator": "",
+            "contractors": "",
+            "equipment": "",
+            "configuration": "",
+            "propulsion": "",
+            "sat_power": "",
+            "lifetime": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "天线直径": "2.4m",
+              "波段及频率": "Ku波段",
+              "扫描角度范围": "航天飞机轨迹两侧17°内",
+              "高度": "350km",
+              "距离精度": "250m",
+              "数据来源": "雷达手册/wsb_131"
+            }
+          }
+        ]
+      },
+      {
+        "name": "CloudSat",
+        "type": "卫星",
+        "attributes": [
+          {
+            "ID": "51e6a3ab72f9baeea9d144f46c7dce69",
+            "Name": "CloudSat",
+            "acquire_time": "2006年",
+            "satellite_no": "",
+            "intl_code": "",
+            "e_name": "",
+            "satellite_altname": "",
+            "type_code": "",
+            "type_name": "卫星",
+            "usage_code": "",
+            "usage_name": "云廓线测量",
+            "constellation": "",
+            "country_code": "",
+            "country_name": "",
+            "object_type_code": "",
+            "object_type_name": "",
+            "object_status_code": "",
+            "object_status_name": "",
+            "classification": "",
+            "owner_code": "",
+            "owner_name": "",
+            "dry_mass": "",
+            "total_mass": "",
+            "length": "",
+            "diamet": "",
+            "span": "",
+            "shape": "",
+            "rcs_size": "",
+            "launch_date": "2006年",
+            "lauch_site_code": "",
+            "lauch_site_name": "",
+            "decay_date": "",
+            "period": "",
+            "inclination": "",
+            "apogee": "",
+            "perigee": "",
+            "sat_desc": "",
+            "vehicle": "",
+            "application": "",
+            "operator": "",
+            "contractors": "",
+            "equipment": "",
+            "configuration": "",
+            "propulsion": "",
+            "sat_power": "",
+            "lifetime": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "天线直径": "1.85m",
+              "波段及频率": "W波段(3mm)",
+              "峰值功率": "1.7kW",
+              "高度": "700km",
+              "距离精度": "500m",
+              "灵敏度(最小信号功率)": "-26dBZ",
+              "数据来源": "雷达手册/wsb_131"
+            }
+          }
+        ]
+      },
+      {
+        "name": "CPR",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "31d1781ff9e6f6cc2a9eb9102259ef6e",
+            "Name": "CPR",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "W波段",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "500m",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "垂直分辨率": "500m",
+              "足迹": "1.4km",
+              "数据来源": "雷达手册/wsb_131"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "TRMM卫星",
+        "predicate": "使用",
+        "object": "Ku波段单频率降雨雷达"
+      },
+      {
+        "subject": "TRMM卫星",
+        "predicate": "使用",
+        "object": "2.4m的单波束阵列天线"
+      },
+      {
+        "subject": "CloudSat",
+        "predicate": "使用",
+        "object": "W波段(3mm)云廓线雷达"
+      },
+      {
+        "subject": "CloudSat",
+        "predicate": "使用",
+        "object": "CPR"
+      }
+    ]
+  }
+}

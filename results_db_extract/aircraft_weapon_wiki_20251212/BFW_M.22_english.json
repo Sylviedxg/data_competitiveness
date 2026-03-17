@@ -1,0 +1,137 @@
+{
+  "dealStatus": 1,
+  "task_id": "e29e303f-8145-44a5-8610-bb4d9a109f3a",
+  "text_id": "BFW_M.22_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "M.22",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "fad6b1a82d1a72493c2c7b63c4abbdc8",
+            "Name": "M.22",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "中型轰炸机",
+              "国籍": "德国",
+              "制造商": "巴伐利亚飞机制造厂(Bayerische Flugzeugwerke)",
+              "设计师": "威利梅塞施密特(Willy Messerschmitt)",
+              "生产数量": "1架",
+              "首飞时间": "1928年",
+              "所属国家": "德国",
+              "长度": "13.60米",
+              "翼展": "17.00米",
+              "高度": "4.80米",
+              "空重": "2,900千克",
+              "总重": "3,800千克",
+              "动力系统": "2台西门子Halske Sh20发动机(每台功率373千瓦/500马力)",
+              "最大速度": "220公里/小时(137英里/小时,119节)",
+              "航程": "500公里",
+              "武器配置": "机头和背部均装有机枪",
+              "机组人员": "3人",
+              "数据来源": "aircraft_weapon_wiki_20251212/BFW_M.22_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "巴伐利亚飞机制造厂",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "755fb71daa9136fdf56a1d022c8dad11",
+            "Name": "巴伐利亚飞机制造厂",
+            "Country": "德国",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "M.22轰炸机",
+            "MajorCustomers": "德国交通部",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "巴伐利亚飞机制造厂(Bayerische Flugzeugwerke)",
+              "数据来源": "aircraft_weapon_wiki_20251212/BFW_M.22_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "梅塞施密特公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "273afb7f405fdd8a3422d7b431ec0f7d",
+            "Name": "梅塞施密特公司",
+            "Country": "德国",
+            "FoundedYear": "",
+            "BusinessScope": "飞机设计与制造",
+            "KeyProducts": "M.18客机, M.22轰炸机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "梅塞施密特公司",
+              "数据来源": "aircraft_weapon_wiki_20251212/BFW_M.22_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "西门子Halske Sh20",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "27c3a7ab1061a9e40f27f2ff6f9e3a85",
+            "Name": "西门子Halske Sh20",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "西门子",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功率": "373千瓦/500马力",
+              "数据来源": "aircraft_weapon_wiki_20251212/BFW_M.22_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "M.22",
+        "predicate": "制造",
+        "object": "巴伐利亚飞机制造厂"
+      },
+      {
+        "subject": "巴伐利亚飞机制造厂",
+        "predicate": "隶属",
+        "object": "梅塞施密特公司"
+      },
+      {
+        "subject": "M.22",
+        "predicate": "使用",
+        "object": "西门子Halske Sh20"
+      }
+    ]
+  }
+}

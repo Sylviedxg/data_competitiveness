@@ -1,0 +1,181 @@
+{
+  "dealStatus": 1,
+  "task_id": "1584e12c-6670-4229-9afb-49fbb691d1b2",
+  "text_id": "Oregon_Iron_Works_Sea_Scout_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Oregon Iron Works Sea Scout",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "e8c596142bfe65612d26a7423126a821",
+            "Name": "Oregon Iron Works Sea Scout",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "2006年5月30日",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "Oregon Iron Works Sea Scout",
+              "所属国家": "美国",
+              "描述": "一款无人驾驶水上飞机，由Oregon Iron Works公司与Geneva Aerospace公司联合为美国海军开发，设计基于Dakota无人机，是美国历史上首架实现自动着陆的水上飞机",
+              "数据来源": "aircraft_weapon_wiki_20251212/Oregon_Iron_Works_Sea_Scout_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Oregon Iron Works",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "016884d21f60db1052a78b7d91a0ae34",
+            "Name": "Oregon Iron Works",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "无人机开发",
+            "KeyProducts": "Oregon Iron Works Sea Scout",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Oregon_Iron_Works_Sea_Scout_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Geneva Aerospace",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "c1404cb342f5a5dd7e7e88299130241e",
+            "Name": "Geneva Aerospace",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "无人机生产",
+            "KeyProducts": "Dakota无人机",
+            "MajorCustomers": "Oregon Iron Works",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Oregon_Iron_Works_Sea_Scout_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Dakota",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "7b7c558792e85dccfd9c4ea017f5aa7e",
+            "Name": "Dakota",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "Dakota",
+              "所属国家": "美国",
+              "描述": "由Geneva Aerospace公司生产，被改造为适用于水上环境使用的飞行器",
+              "数据来源": "aircraft_weapon_wiki_20251212/Oregon_Iron_Works_Sea_Scout_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Vought Aircraft Industries",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "64a0eb3b99f5745fe7aa60c19bc00d8b",
+            "Name": "Vought Aircraft Industries",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "航空研究与开发",
+            "KeyProducts": "2005年研究计划",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Oregon_Iron_Works_Sea_Scout_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "878887df7c1402969135cfe59d3f30e6",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Oregon_Iron_Works_Sea_Scout_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Oregon Iron Works Sea Scout",
+        "predicate": "制造",
+        "object": "Oregon Iron Works"
+      },
+      {
+        "subject": "Oregon Iron Works Sea Scout",
+        "predicate": "制造",
+        "object": "Geneva Aerospace"
+      },
+      {
+        "subject": "Oregon Iron Works Sea Scout",
+        "predicate": "基于",
+        "object": "Dakota"
+      },
+      {
+        "subject": "Vought Aircraft Industries",
+        "predicate": "开展",
+        "object": "2005年研究计划"
+      },
+      {
+        "subject": "2005年研究计划",
+        "predicate": "获得资助",
+        "object": "DARPA"
+      },
+      {
+        "subject": "Oregon Iron Works Sea Scout",
+        "predicate": "驻扎",
+        "object": "美国海军"
+      }
+    ]
+  }
+}

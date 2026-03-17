@@ -1,0 +1,98 @@
+{
+  "dealStatus": 1,
+  "task_id": "1dfb4134-1490-46a7-9881-039f2d1b3aad",
+  "text_id": "未识别型号_245",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "日本三菱电机公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "773988bf864f4434ee31baf822bc855d",
+            "Name": "日本三菱电机公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "研制雷达",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "世界地面雷达手册/wsb_245"
+            }
+          }
+        ]
+      },
+      {
+        "name": "东京管区气象台",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "9d46cd5945bcb4a6fda9b04570534e34",
+            "Name": "东京管区气象台",
+            "Location": "东京",
+            "Description": "1955年架设气象雷达",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "世界地面雷达手册/wsb_245"
+            }
+          }
+        ]
+      },
+      {
+        "name": "气象雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "25be26994451991cd3c68c4d725385a4",
+            "Name": "气象雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "气象探测",
+            "Role": "",
+            "Manufacturer": "日本三菱电机公司",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "300公里",
+            "Altitude": "",
+            "Diameter": "3米",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "300千瓦",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "1955年",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "脉冲宽度": "1微秒",
+              "工作频率": "5300兆赫",
+              "体制": "脉冲",
+              "数据来源": "世界地面雷达手册/wsb_245"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "日本三菱电机公司",
+        "predicate": "制造",
+        "object": "气象雷达"
+      },
+      {
+        "subject": "气象雷达",
+        "predicate": "位于",
+        "object": "东京管区气象台"
+      }
+    ]
+  }
+}

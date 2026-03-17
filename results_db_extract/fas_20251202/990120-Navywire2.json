@@ -1,0 +1,140 @@
+{
+  "dealStatus": 1,
+  "task_id": "dd8b75aa-5a3e-45bd-8b2e-c72f7d7892bf",
+  "text_id": "990120-Navywire2",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "USS Safeguard",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "889cc52cf6e24a59083ceeb135ac83e5",
+            "Name": "USS Safeguard",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "部署中",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "救援与打捞舰",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "ARS 50",
+              "所属国家": "美国",
+              "所属军种": "海军",
+              "船员数量": "103名船员",
+              "军官数量": "7名军官",
+              "主要任务": "为海上的舰队提供打捞维修及救援服务",
+              "数据来源": "fas_20251202/990120-Navywire2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "日本佐世保",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "d7ed42bd670a70be83c73d411f8addde",
+            "Name": "日本佐世保",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "第七舰队",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "日本佐世保",
+              "数据来源": "fas_20251202/990120-Navywire2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第七舰队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "090df5c343d004c645c089fb1ab17980",
+            "Name": "第七舰队",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/990120-Navywire2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "d6289620ab8139d6426ebf7c8b7463c1",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/990120-Navywire2"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "USS Safeguard",
+        "predicate": "驻扎",
+        "object": "日本佐世保"
+      },
+      {
+        "subject": "第七舰队",
+        "predicate": "位于",
+        "object": "日本佐世保"
+      },
+      {
+        "subject": "USS Safeguard",
+        "predicate": "隶属",
+        "object": "美国海军"
+      }
+    ]
+  }
+}

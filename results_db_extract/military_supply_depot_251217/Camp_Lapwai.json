@@ -1,0 +1,161 @@
+{
+  "dealStatus": 1,
+  "task_id": "2a362229-ed9a-4d17-9830-ae43ad999b54",
+  "text_id": "Camp_Lapwai",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "美国陆军营地:拉普韦军营",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "70dfdba45ca01f68de46ac2be5e74a83",
+            "Name": "美国陆军营地:拉普韦军营",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "华盛顿领地志愿步兵团E连,俄勒冈志愿骑兵团F连",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "华盛顿领地(Washington Territory,即今天的爱达荷州)",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "爱达荷州(Idaho)",
+              "名称": "拉普韦军营(Camp Lapwai)",
+              "更名后名称": "拉普韦堡(Fort Lapwai)",
+              "驻扎时间": "1862年10月至1864年6月,1862年11月至1865年5月",
+              "数据来源": "military_supply_depot_251217/Camp_Lapwai"
+            }
+          }
+        ]
+      },
+      {
+        "name": "华盛顿领地志愿步兵团E连",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "93fb7078dd3756bef85fc19faf0a5dac",
+            "Name": "华盛顿领地志愿步兵团E连",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "驻扎时间": "1862年10月至1864年6月",
+              "数据来源": "military_supply_depot_251217/Camp_Lapwai"
+            }
+          }
+        ]
+      },
+      {
+        "name": "俄勒冈志愿骑兵团F连",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "01257a856db0d7475d1d56c04df112ac",
+            "Name": "俄勒冈志愿骑兵团F连",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "驻扎时间": "1862年11月至1865年5月",
+              "数据来源": "military_supply_depot_251217/Camp_Lapwai"
+            }
+          }
+        ]
+      },
+      {
+        "name": "爱达荷州",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "64a8716a82884fb50a2e0d4cdf519131",
+            "Name": "爱达荷州",
+            "Code": "ID",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Camp_Lapwai"
+            }
+          }
+        ]
+      },
+      {
+        "name": "华盛顿领地",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "4d71902a63de3a82fba407799be1e0d3",
+            "Name": "华盛顿领地",
+            "Code": "WA",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Camp_Lapwai"
+            }
+          }
+        ]
+      },
+      {
+        "name": "尼兹珀斯印第安人保留地",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "cb38f1e5dc99b1b48c7e144f27c5b3c6",
+            "Name": "尼兹珀斯印第安人保留地",
+            "Location": "拉普韦军营附近",
+            "Description": "",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Camp_Lapwai"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "美国陆军营地:拉普韦军营",
+        "predicate": "位于",
+        "object": "爱达荷州"
+      },
+      {
+        "subject": "美国陆军营地:拉普韦军营",
+        "predicate": "隶属",
+        "object": "华盛顿领地"
+      },
+      {
+        "subject": "华盛顿领地志愿步兵团E连",
+        "predicate": "驻扎",
+        "object": "美国陆军营地:拉普韦军营"
+      },
+      {
+        "subject": "俄勒冈志愿骑兵团F连",
+        "predicate": "驻扎",
+        "object": "美国陆军营地:拉普韦军营"
+      },
+      {
+        "subject": "美国陆军营地:拉普韦军营",
+        "predicate": "位于",
+        "object": "尼兹珀斯印第安人保留地"
+      }
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "dealStatus": 1,
+  "task_id": "fa88327d-e5b2-4905-ad4e-20325f5ae9ea",
+  "text_id": "spider",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Spider",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "d3480bb3bc1814a6621edd0c05a99932",
+            "Name": "Spider",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "美国海军研究实验室",
+            "length": "未公开",
+            "weight": "未公开",
+            "image_url": "",
+            "ExtendInfo": {
+              "动力系统": "电动机",
+              "控制系统": "配备带有神经网络自适应飞行控制系统的自动驾驶系统",
+              "任务能力": "能够完成完全自主的任务,包括垂直起降利用GPS导航飞往指定目标在精确位置悬停以及自动返航",
+              "载荷能力": "机身内部可携带重1.8公斤(4磅)的科学设备或相关对抗性装置",
+              "续航时间": "最大续航时间为30分钟",
+              "通信能力": "配备铱星卫星数据链路,支持超出无线电信号覆盖范围的通信",
+              "备注": "不同来源提供的数据可能存在细微差异,因此以下参数仅供参考。具体尺寸数据(如旋翼直径重量等)尚未公开",
+              "数据来源": "designation-systems_20251217/spider"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军研究实验室",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "daa58e895cdf78ce39a56138204fe780",
+            "Name": "美国海军研究实验室",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "研制无人机",
+            "KeyProducts": "Spider无人机",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/spider"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Spider",
+        "predicate": "制造",
+        "object": "美国海军研究实验室"
+      },
+      {
+        "subject": "Spider",
+        "predicate": "使用",
+        "object": "铱星卫星数据链路"
+      }
+    ]
+  }
+}

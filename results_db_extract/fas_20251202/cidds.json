@@ -1,0 +1,153 @@
+{
+  "dealStatus": 1,
+  "task_id": "22204f38-2018-4d23-8db4-2941bd542cd7",
+  "text_id": "cidds",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "战斗识别系统",
+        "type": "敌我识别系统",
+        "attributes": [
+          {
+            "ID": "7c0c3c9a3829da73266b30f6625db6c0",
+            "Name": "战斗识别系统",
+            "Model": "CIDDS",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "摩托罗拉、休斯、洛克希德马丁联合团队",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Mode": "",
+            "Crypto": "",
+            "ReplyDelay": "",
+            "Sensitivity": "",
+            "PeakPower": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "战斗识别系统",
+              "英文名称": "CIDDS",
+              "描述": "用于识别下车的士兵，可被陆军、海军、空军和海军陆战队的下车部队使用，分为独立型和集成到Land Warrior系统中的模块型",
+              "数据来源": "fas_20251202/cidds"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Land Warrior",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "92bc8d8a56996b172359f6e5332cccd2",
+            "Name": "Land Warrior",
+            "c_name": "Land Warrior",
+            "e_name": "Land Warrior",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "第一代专为下车士兵设计的集成作战系统，包含计算机、无线电子系统、全球定位系统接收器、VHF/UHF无线电设备、视频捕捉功能、头盔显示器、图像增强装置、热成像瞄准镜、近距离战斗光学设备、视频摄像头、激光测距仪、数字指南针、红外激光瞄准光源、防护服、负重装备、防弹衣、化学/生物防护面具及激光探测器等配件",
+              "数据来源": "fas_20251202/cidds"
+            }
+          }
+        ]
+      },
+      {
+        "name": "摩托罗拉",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "569faebfbff7ba0534f7ae2ca5dd0df3",
+            "Name": "摩托罗拉",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "CIDDS系统",
+            "MajorCustomers": "美国国防部",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "摩托罗拉",
+              "英文名称": "Motorola",
+              "数据来源": "fas_20251202/cidds"
+            }
+          }
+        ]
+      },
+      {
+        "name": "休斯",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "9cf695e283f0b815cd01591a02658800",
+            "Name": "休斯",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "CIDDS系统",
+            "MajorCustomers": "美国国防部",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "休斯",
+              "英文名称": "Hughes",
+              "数据来源": "fas_20251202/cidds"
+            }
+          }
+        ]
+      },
+      {
+        "name": "洛克希德马丁",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "3ca5805240c8c8fc43cd985c5f2b79f6",
+            "Name": "洛克希德马丁",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "CIDDS系统",
+            "MajorCustomers": "美国国防部",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "洛克希德马丁",
+              "英文名称": "Lockheed Martin",
+              "数据来源": "fas_20251202/cidds"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "战斗识别系统",
+        "predicate": "制造",
+        "object": "摩托罗拉"
+      },
+      {
+        "subject": "战斗识别系统",
+        "predicate": "制造",
+        "object": "休斯"
+      },
+      {
+        "subject": "战斗识别系统",
+        "predicate": "制造",
+        "object": "洛克希德马丁"
+      },
+      {
+        "subject": "战斗识别系统",
+        "predicate": "集成",
+        "object": "Land Warrior"
+      }
+    ]
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "dealStatus": 1,
+  "task_id": "35fe243f-1f9c-412a-8d8a-eb9a0ac0945a",
+  "text_id": "PALSAR",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "PALSAR",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "4951d4f158a4af9bb8f164436ff3cebe",
+            "Name": "PALSAR",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "工作模式": "标准单极化成像模式、一个 ScanSAR 模式、几种双极化和正交极化模式，以及试验模式——包括 SpotSAR",
+              "数据来源": "雷达手册/PALSAR"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ALOS",
+        "type": "卫星",
+        "attributes": [
+          {
+            "ID": "973a0951ec015fbab7a4c24af734edee",
+            "Name": "ALOS",
+            "acquire_time": "",
+            "satellite_no": "",
+            "intl_code": "",
+            "e_name": "",
+            "satellite_altname": "",
+            "type_code": "",
+            "type_name": "",
+            "usage_code": "",
+            "usage_name": "",
+            "constellation": "",
+            "country_code": "",
+            "country_name": "",
+            "object_type_code": "",
+            "object_type_name": "",
+            "object_status_code": "",
+            "object_status_name": "",
+            "classification": "",
+            "owner_code": "",
+            "owner_name": "",
+            "dry_mass": "",
+            "total_mass": "",
+            "length": "",
+            "diamet": "",
+            "span": "",
+            "shape": "",
+            "rcs_size": "",
+            "launch_date": "2006 年 1 月",
+            "lauch_site_code": "",
+            "lauch_site_name": "",
+            "decay_date": "",
+            "period": "",
+            "inclination": "",
+            "apogee": "",
+            "perigee": "",
+            "sat_desc": "",
+            "vehicle": "",
+            "application": "",
+            "operator": "",
+            "contractors": "",
+            "equipment": "",
+            "configuration": "",
+            "propulsion": "",
+            "sat_power": "",
+            "lifetime": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载设备": "有源阵列 L 波段合成孔径雷达",
+              "数据来源": "雷达手册/PALSAR"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ALOS",
+        "predicate": "使用",
+        "object": "有源阵列 L 波段合成孔径雷达"
+      },
+      {
+        "subject": "有源阵列 L 波段合成孔径雷达",
+        "predicate": "隶属",
+        "object": "PALSAR"
+      }
+    ]
+  }
+}

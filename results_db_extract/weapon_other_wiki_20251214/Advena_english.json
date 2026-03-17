@@ -1,0 +1,171 @@
+{
+  "dealStatus": 1,
+  "task_id": "025c95ce-9eb5-4665-9c81-f28787264357",
+  "text_id": "Advena_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Advena Central Laboratories",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "10ce3ee09bb5a07b1f5bc8323daf4fe0",
+            "Name": "Advena Central Laboratories",
+            "Location": "比勒陀利亚以西20公里处",
+            "Description": "曾是南非的一个核武器生产设施，后更名为Advena，用于扩展核武器生产能力，包括洲际弹道导弹研制和先进弹头设计",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "建造年份": "1980年",
+              "名称变更": "Kentron Circle, Advena",
+              "所属国家": "南非",
+              "数据来源": "weapon_other_wiki_20251214/Advena_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Pelindaba核研究中心",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "ef0f81ee14856cd2c22ef9d673b9b17c",
+            "Name": "Pelindaba核研究中心",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "南非",
+              "描述": "南非核武器研发工作的原所在地，研究人员主要开发枪式裂变核武器",
+              "数据来源": "weapon_other_wiki_20251214/Advena_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Armscor",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "d5c39c250dda607592c11392be3e900a",
+            "Name": "Armscor",
+            "Country": "南非",
+            "FoundedYear": "",
+            "BusinessScope": "军火生产",
+            "KeyProducts": "核武器生产线",
+            "MajorCustomers": "南非政府",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Advena_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Jericho II",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "45662a985a0ad9d49f028ac87fe00e15",
+            "Name": "Jericho II",
+            "c_name": "",
+            "e_name": "",
+            "category": "洲际弹道导弹",
+            "origin_country": "以色列",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "Advena实验室基于其技术设计并测试了一种射程达2000公里的制导导弹",
+              "数据来源": "weapon_other_wiki_20251214/Advena_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "纳尔逊曼德拉",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "671791239055dd459199e51b5c9b2172",
+            "Name": "纳尔逊曼德拉",
+            "FullName": "纳尔逊曼德拉",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "南非",
+            "BirthPlace": "",
+            "CurrentPosition": "南非总统",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "1994年南非大选当选总统，标志着南非核计划的终止",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Advena_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Advena Central Laboratories",
+        "predicate": "位于",
+        "object": "比勒陀利亚以西20公里处"
+      },
+      {
+        "subject": "Advena Central Laboratories",
+        "predicate": "隶属",
+        "object": "南非"
+      },
+      {
+        "subject": "Advena Central Laboratories",
+        "predicate": "制造",
+        "object": "核武器"
+      },
+      {
+        "subject": "Advena Central Laboratories",
+        "predicate": "使用",
+        "object": "Jericho II"
+      },
+      {
+        "subject": "Armscor",
+        "predicate": "制造",
+        "object": "Advena Central Laboratories"
+      },
+      {
+        "subject": "Pelindaba核研究中心",
+        "predicate": "转移",
+        "object": "Armscor"
+      },
+      {
+        "subject": "纳尔逊曼德拉",
+        "predicate": "终止",
+        "object": "南非核计划"
+      }
+    ]
+  },
+  "error_msg": ""
+}

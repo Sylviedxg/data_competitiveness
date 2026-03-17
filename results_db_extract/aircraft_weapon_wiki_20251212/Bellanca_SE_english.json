@@ -1,0 +1,103 @@
+{
+  "dealStatus": 1,
+  "task_id": "5e7c8b70-5e23-47d0-b47c-a9f880e06ae0",
+  "text_id": "Bellanca_SE_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "贝尔兰卡 SE",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "808e616960c687e84b047ae7d843748c",
+            "Name": "贝尔兰卡 SE",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "舰载侦察单翼机",
+              "国籍": "美国",
+              "制造商": "贝尔兰卡飞机公司",
+              "生产数量": "2架",
+              "设计目的": "专为美国海军设计并制造",
+              "型号演变": "XSE1, XSE2",
+              "首飞时间": "1932年",
+              "机组人员": "2人",
+              "长度": "29英尺11英寸(9.12米)",
+              "翼展": "49英尺9英寸(15.16米)",
+              "动力系统": "1台莱特R1820径向发动机,功率650马力(480千瓦)",
+              "最大速度": "172英里/小时(277公里/小时)",
+              "实用升限": "21,200英尺(6,500米)",
+              "技术参数来源": "aerofiles.com",
+              "数据来源": "aircraft_weapon_wiki_20251212/Bellanca_SE_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "贝尔兰卡飞机公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "b751ca952fedaeebd84c01f94cadbc15",
+            "Name": "贝尔兰卡飞机公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "贝尔兰卡飞机公司",
+              "数据来源": "aircraft_weapon_wiki_20251212/Bellanca_SE_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "16610445bdf90b11be14b4c556e7e6f4",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Bellanca_SE_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "贝尔兰卡 SE",
+        "predicate": "制造",
+        "object": "贝尔兰卡飞机公司"
+      },
+      {
+        "subject": "贝尔兰卡 SE",
+        "predicate": "设计目的",
+        "object": "美国海军"
+      }
+    ]
+  }
+}

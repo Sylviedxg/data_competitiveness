@@ -1,0 +1,187 @@
+{
+  "dealStatus": 1,
+  "task_id": "6b6ebdb9-2ca8-4da1-9011-0ae17d6f0b3b",
+  "text_id": "an-uys-1",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANUYS1高级信号处理器(ASP)",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "553aad1ee6d40a5ed8ec6461a0bf057b",
+            "Name": "ANUYS1高级信号处理器(ASP)",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "ANUYS1",
+              "特点": "首款专为高速模块化信号处理应用设计的可编程信号处理器",
+              "软件": "SPL1高级语言及SPL汇编器",
+              "技术封装": "4PI技术",
+              "外壳类型": "风冷型、水冷型",
+              "最终型号": "ASP 1900",
+              "服役数量": "约1700台",
+              "维护单位": "加州康科德市的NUWC分部",
+              "仓库位置": "佛罗里达州杰克逊维尔的NADEP基地",
+              "软件支持": "洛克希德马丁公司",
+              "数据来源": "fas_20251202/an-uys-1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "IBM",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "9aaaf7cf70c8ed0dc8dccca7f55b1564",
+            "Name": "IBM",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "高级信号处理器开发与生产",
+            "KeyProducts": "ANUYS1高级信号处理器",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/an-uys-1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "洛克希德马丁公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "dab3fe6ddd8175e111f370c243ab0621",
+            "Name": "洛克希德马丁公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "信号处理器技术开发与软件支持",
+            "KeyProducts": "4PI技术封装",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/an-uys-1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "霍尼韦尔公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "261d13631803d64db8707eb0caf9dff4",
+            "Name": "霍尼韦尔公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "高产量模块生产",
+            "KeyProducts": "高产量模块",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/an-uys-1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "NADEP基地",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "da5b9717c292943c3f34a2e420adac09",
+            "Name": "NADEP基地",
+            "Location": "佛罗里达州杰克逊维尔",
+            "Description": "ANUYS1相关仓库所在地",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/an-uys-1"
+            }
+          }
+        ]
+      },
+      {
+        "name": "NUWC分部",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "146c61c4d40c81601c85171888aa1b33",
+            "Name": "NUWC分部",
+            "Location": "加州康科德市",
+            "Description": "负责ANUYS1日常维护",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/an-uys-1"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANUYS1高级信号处理器(ASP)",
+        "predicate": "制造",
+        "object": "IBM"
+      },
+      {
+        "subject": "IBM",
+        "predicate": "隶属",
+        "object": "洛克希德马丁公司"
+      },
+      {
+        "subject": "ANUYS1高级信号处理器(ASP)",
+        "predicate": "保障",
+        "object": "NUWC分部"
+      },
+      {
+        "subject": "ANUYS1高级信号处理器(ASP)",
+        "predicate": "位于",
+        "object": "NADEP基地"
+      },
+      {
+        "subject": "海军航空发展中心(NADC)",
+        "predicate": "隶属",
+        "object": "NAVAIR"
+      },
+      {
+        "subject": "NAVAIR",
+        "predicate": "转移职责",
+        "object": "NAVSEA"
+      },
+      {
+        "subject": "PMS428",
+        "predicate": "规定",
+        "object": "高产量模块采购"
+      },
+      {
+        "subject": "霍尼韦尔公司",
+        "predicate": "中标",
+        "object": "高产量模块"
+      },
+      {
+        "subject": "IBM",
+        "predicate": "中标",
+        "object": "高产量模块"
+      },
+      {
+        "subject": "洛克希德马丁公司",
+        "predicate": "提供",
+        "object": "软件支持"
+      }
+    ]
+  },
+  "error_msg": ""
+}

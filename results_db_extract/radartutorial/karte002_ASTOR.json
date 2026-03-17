@@ -1,0 +1,163 @@
+{
+  "dealStatus": 1,
+  "task_id": "a32c80ad-8a80-4dfe-9505-fc7b2e62b939",
+  "text_id": "karte002_ASTOR",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ASTOR",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "f3b8f2561fea959c5417b8d8416ce480",
+            "Name": "ASTOR",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "雷神公司",
+            "Comments": "",
+            "Country": "英国",
+            "Frequency": "X波段",
+            "Range": "250300公里",
+            "Altitude": "",
+            "Diameter": "4.6米",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "1.18米",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "2008年12月",
+            "Status": "最迟在2021年前全部退役",
+            "image_url": "picpic6021.jpg",
+            "ExtendInfo": {
+              "探测范围": "250300公里",
+              "工作模式": "宽区域扫描模式(低分辨率),定点扫描模式(高分辨率)",
+              "分辨率": "30厘米",
+              "英文名称": "Airborne Standoff Radar",
+              "中文名称": "机载远程雷达",
+              "技术基础": "ASARS2(Advanced Synthetic Aperture Radar Type 23)",
+              "应用平台": "Bombardier Global Express 飞机",
+              "信息来源": "www.vectorsite.net,www.globaldefence.com",
+              "数据来源": "radartutorial/karte002_ASTOR"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Bombardier Global Express",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "3aba0ff517f3d4c3b6bb608a6d49981e",
+            "Name": "Bombardier Global Express",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "picpic6021.jpg",
+            "ExtendInfo": {
+              "搭载平台": "ASTOR雷达系统",
+              "数据来源": "radartutorial/karte002_ASTOR"
+            }
+          }
+        ]
+      },
+      {
+        "name": "雷神公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "3d1b44a8a87a2aa3abedd65259106095",
+            "Name": "雷神公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "雷达系统制造",
+            "KeyProducts": "ASTOR雷达系统",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "雷神公司",
+              "数据来源": "radartutorial/karte002_ASTOR"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Marconi Radar Countermeasures",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "2cbcacc2b8f5037d769bdf8aed9031a0",
+            "Name": "Marconi Radar Countermeasures",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "ASTOR雷达天线",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Marconi Radar Countermeasures",
+              "数据来源": "radartutorial/karte002_ASTOR"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国皇家空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "055b4db2bfe541b14b8dbcafefd6c78b",
+            "Name": "英国皇家空军",
+            "ServiceBranch": "空军",
+            "Country": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte002_ASTOR"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ASTOR",
+        "predicate": "使用",
+        "object": "Bombardier Global Express"
+      },
+      {
+        "subject": "雷神公司",
+        "predicate": "制造",
+        "object": "ASTOR"
+      },
+      {
+        "subject": "Marconi Radar Countermeasures",
+        "predicate": "制造",
+        "object": "ASTOR"
+      },
+      {
+        "subject": "英国皇家空军",
+        "predicate": "使用",
+        "object": "ASTOR"
+      }
+    ]
+  }
+}

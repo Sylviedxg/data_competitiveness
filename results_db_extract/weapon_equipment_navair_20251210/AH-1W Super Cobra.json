@@ -1,0 +1,100 @@
+{
+  "dealStatus": 1,
+  "task_id": "f41d0081-4269-41a6-9e8e-eaebcf50f05a",
+  "text_id": "AH-1W Super Cobra",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AH1W超级眼镜蛇直升机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "e7ce058eecf43a7fb20e2c880285ece6",
+            "Name": "AH1W超级眼镜蛇直升机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "2023年2月",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造国家": "美国",
+              "制造商": "贝尔直升机公司",
+              "长度": "44英尺10英寸",
+              "总长度": "58英尺",
+              "高度": "14英尺7英寸",
+              "重量": "空重10,800磅,最大起飞重量14,750磅",
+              "动力装置": "2台通用电气T700GE401涡轮轴发动机",
+              "传感器": "Kollsman夜视瞄准系统(NTS)",
+              "机组人员": "2人",
+              "现状": "维护与升级阶段",
+              "数量": "87架",
+              "数据来源": "weapon_equipment_navair_20251210/AH-1W Super Cobra"
+            }
+          }
+        ]
+      },
+      {
+        "name": "贝尔直升机公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "1d01f670eeba7f782a2c2293d49e1fe7",
+            "Name": "贝尔直升机公司",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "直升机制造",
+            "KeyProducts": "AH1W超级眼镜蛇直升机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "贝尔直升机公司",
+              "数据来源": "weapon_equipment_navair_20251210/AH-1W Super Cobra"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军陆战队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "c219c9fc4b192397ad439fa7aa56e692",
+            "Name": "美国海军陆战队",
+            "ServiceBranch": "海军陆战队",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_equipment_navair_20251210/AH-1W Super Cobra"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AH1W超级眼镜蛇直升机",
+        "predicate": "制造",
+        "object": "贝尔直升机公司"
+      },
+      {
+        "subject": "AH1W超级眼镜蛇直升机",
+        "predicate": "驻扎",
+        "object": "美国海军陆战队"
+      }
+    ]
+  }
+}

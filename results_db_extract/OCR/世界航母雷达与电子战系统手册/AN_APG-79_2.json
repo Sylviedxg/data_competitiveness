@@ -1,0 +1,114 @@
+{
+  "dealStatus": 1,
+  "task_id": "abf388d1-4798-4d8a-b394-e1a48065452b",
+  "text_id": "AN_APG-79_2",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AN/APG-79",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "00ec7633e7030102abb71b57a871543b",
+            "Name": "AN/APG-79",
+            "Model": "AN/APG-79",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "8km(动目标)：6km(静止目标)",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "有源电扫阵列雷达",
+              "生产厂商": "雷声宇航和机载系统公司",
+              "研制年代": "2000年",
+              "扫描范围": "方位： 360^{°} ， 180^{°} ， 90^{°} ， 30^{°}",
+              "发射机": "固态发射机，输出功率 16W",
+              "信号处理": "阵列处理模块，能对履带车、轮式车、防空设施、直升机、固定翼飞机分类",
+              "数据融合": "与 AN/APR-48A 无线电干涉仪数据融合进行三维定位和精确识别",
+              "目标容量": "128个静止或动目标，1min内与16个目标交战",
+              "LRU": "5 个",
+              "BIT": "异常检测率 99%，故障隔离率 97%",
+              "重量": "罩内部件98.5kg",
+              "工作方式": "与空中目标交战，与地面目标交战，地形剖面",
+              "工作频率": "Ka 波段(中心频率为 35GHz)",
+              "数据来源": "世界航母雷达与电子战系统手册/AN_APG-79_2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "雷声宇航和机载系统公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "768e86fe63d10da3b8008127fa52fae5",
+            "Name": "雷声宇航和机载系统公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "雷达和电子战系统",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "中文名称": "雷声宇航和机载系统公司",
+              "数据来源": "世界航母雷达与电子战系统手册/AN_APG-79_2"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AN/APR-48A",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "f30e38bcfb8db6af4f7192bbc8826ddb",
+            "Name": "AN/APR-48A",
+            "c_name": "无线电干涉仪",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "AN/APR-48A",
+              "数据来源": "世界航母雷达与电子战系统手册/AN_APG-79_2"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AN/APG-79",
+        "predicate": "制造",
+        "object": "雷声宇航和机载系统公司"
+      },
+      {
+        "subject": "AN/APG-79",
+        "predicate": "数据融合",
+        "object": "AN/APR-48A"
+      }
+    ]
+  }
+}

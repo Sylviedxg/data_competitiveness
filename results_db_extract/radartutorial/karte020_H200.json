@@ -1,0 +1,124 @@
+{
+  "dealStatus": 1,
+  "task_id": "f41debd0-f627-4ee8-8ae7-453eae6ebc2f",
+  "text_id": "karte020_H200",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "H200 雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "7622d893a812c407c9385773d6c8a908",
+            "Name": "H200 雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "logosceieclogo.png",
+            "ExtendInfo": {
+              "频率": "5.25 GHz9 GHz(属于 C 波段)",
+              "探测距离": "120 公里",
+              "工作频段": "C 波段(IEEE 标准)或 G 波段(NATO 标准)",
+              "设计基础": "用于爱国者(Patriot)导弹系统的 ANMPQ53 雷达",
+              "天线类型": "空间馈电式相控阵天线(Space-Fed Phased Array Antenna)",
+              "用途": "与 KS1A 地对空导弹系统配合使用",
+              "功能": "同时跟踪多达六枚导弹，并对三到六个目标进行攻击",
+              "数据来源": "radartutorial/karte020_H200"
+            }
+          }
+        ]
+      },
+      {
+        "name": "KS1A 地对空导弹系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "17f420a754d2bae31e7f7060014d5522",
+            "Name": "KS1A 地对空导弹系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "配合设备": "H200 雷达",
+              "数据来源": "radartutorial/karte020_H200"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ANMPQ53 雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "9dc5185e9ad725b8a053ef413425b2a8",
+            "Name": "ANMPQ53 雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "应用系统": "爱国者(Patriot)导弹系统",
+              "数据来源": "radartutorial/karte020_H200"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "H200 雷达",
+        "predicate": "协同",
+        "object": "KS1A 地对空导弹系统"
+      },
+      {
+        "subject": "H200 雷达",
+        "predicate": "基于设计",
+        "object": "ANMPQ53 雷达"
+      }
+    ]
+  }
+}

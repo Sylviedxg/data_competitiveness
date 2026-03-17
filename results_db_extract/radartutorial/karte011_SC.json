@@ -1,0 +1,129 @@
+{
+  "dealStatus": 1,
+  "task_id": "87e656ea-8ffa-4dad-a7e9-42f806661b97",
+  "text_id": "karte011_SC",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "SC雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "0f727197758898eb0dbddec874b50e11",
+            "Name": "SC雷达",
+            "Model": "SCSC1SC2SC3",
+            "Alias": "",
+            "Category": "监视型雷达",
+            "Role": "",
+            "Manufacturer": "通用电气(General Electric)",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "100 kW 或 200 kW",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "s.svg",
+            "ExtendInfo": {
+              "频率": "220 MHz(VHF频段), 200 MHz(VHF频段)",
+              "脉冲重复频率(PRF)": "60 Hz",
+              "脉冲宽度": "5 ms 或 4 ms",
+              "探测范围": "30 英里(48 公里), 75 英里(120 公里)",
+              "范围分辨率": "550 米 或 460 米",
+              "精度": "180 米(SC1/SC2);90 米(SC3)",
+              "波束宽度": "25 至 10",
+              "天线旋转速度": "5 转/分钟",
+              "描述": "SC系列雷达属于监视型雷达,主要用于第二次世界大战期间的太平洋战场。这些雷达被安装在驱逐舰等大型军舰上,用于探测飞机和水面舰艇,并协助执行拦截任务。",
+              "敌我识别": "通过主天线顶部的小型垂直极化天线实现,采用IFF标准Mark IV协议",
+              "数据来源": "radartutorial/karte011_SC"
+            }
+          }
+        ]
+      },
+      {
+        "name": "通用电气",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "bb14888b33f399df6966228a57a2fec8",
+            "Name": "通用电气",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "SC系列雷达",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "通用电气(General Electric)",
+              "数据来源": "radartutorial/karte011_SC"
+            }
+          }
+        ]
+      },
+      {
+        "name": "USS Niobrara(AO72)",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "487169d611f0d58d3d3cbecf388e89c1",
+            "Name": "USS Niobrara(AO72)",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "USS Niobrara(AO72)上的SC2雷达",
+              "数据来源": "radartutorial/karte011_SC"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "SC雷达",
+        "predicate": "制造",
+        "object": "通用电气"
+      },
+      {
+        "subject": "SC雷达",
+        "predicate": "驻扎",
+        "object": "USS Niobrara(AO72)"
+      }
+    ]
+  }
+}

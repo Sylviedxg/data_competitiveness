@@ -1,0 +1,134 @@
+{
+  "dealStatus": 1,
+  "task_id": "e8d0d7b4-232d-4928-88a4-c48df37a6464",
+  "text_id": "Hispano_HA-100_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "HA100 Triana",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "a82af362a9e21d36008a2357616ba441",
+            "Name": "HA100 Triana",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "军用教练机",
+              "国籍": "西班牙",
+              "制造商": "Hispano Aviacn",
+              "设计师": "Willy Messerschmitt",
+              "主要使用者": "西班牙空军",
+              "生产数量": "2架",
+              "首飞时间": "1954年12月10日",
+              "名称由来": "该机型以塞维利亚的Triana区命名(Hispano Aviacn的工厂所在地)",
+              "长度": "8.98米",
+              "翼展": "10.40米",
+              "高度": "2.90米",
+              "翼面积": "17.35平方米",
+              "空重": "1,970千克",
+              "总重": "2,930千克",
+              "燃油容量": "600升",
+              "最大速度": "444公里/小时",
+              "巡航速度": "381公里/小时",
+              "实用升限": "10,250米",
+              "爬升率": "10.83米/秒",
+              "数据来源": "aircraft_weapon_wiki_20251212/Hispano_HA-100_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Hispano Aviacn",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "9edcea2085b36057809bac4bdcbf90b9",
+            "Name": "Hispano Aviacn",
+            "Country": "西班牙",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "HA100 Triana",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Hispano_HA-100_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "西班牙",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "bc2387428cf0d48b12fb72106f6729df",
+            "Name": "西班牙",
+            "Code": "ESP",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Hispano_HA-100_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "西班牙空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "727701175eb2ee95b7e98aa27c09ff4b",
+            "Name": "西班牙空军",
+            "ServiceBranch": "空军",
+            "Country": "西班牙",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Hispano_HA-100_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "HA100 Triana",
+        "predicate": "制造",
+        "object": "Hispano Aviacn"
+      },
+      {
+        "subject": "HA100 Triana",
+        "predicate": "隶属",
+        "object": "西班牙空军"
+      },
+      {
+        "subject": "Hispano Aviacn",
+        "predicate": "位于",
+        "object": "西班牙"
+      },
+      {
+        "subject": "西班牙空军",
+        "predicate": "隶属",
+        "object": "西班牙"
+      }
+    ]
+  }
+}

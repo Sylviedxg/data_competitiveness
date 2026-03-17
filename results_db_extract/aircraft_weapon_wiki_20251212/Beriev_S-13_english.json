@@ -1,0 +1,145 @@
+{
+  "dealStatus": 1,
+  "task_id": "df441174-0a01-46d3-b913-c3e7f6bbe758",
+  "text_id": "Beriev_S-13_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "S13",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "7a032971304c84c96bde46e834648f7c",
+            "Name": "S13",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "高空侦察机",
+              "国籍": "苏联",
+              "设计单位": "别里耶夫设计局(Beriev Design Bureau)",
+              "研发状态": "研发已终止",
+              "制造数量": "0架(仅有一架未完成的原型机)",
+              "机组人员": "1人",
+              "长度": "15.7米",
+              "翼展": "24.38米",
+              "空重": "5,900千克",
+              "总重": "11,000千克",
+              "动力系统": "1台Zubets RD1615涡轮喷气发动机(推力:110.853千牛)",
+              "最大飞行速度": "约850公里/小时",
+              "航程": "6,400公里",
+              "最大升限": "24,000米",
+              "数据来源": "aircraft_weapon_wiki_20251212/Beriev_S-13_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "洛克希德U2",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "0c2ff0dd0922f4d145c6533ad80c05b0",
+            "Name": "洛克希德U2",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "高空侦察机",
+              "国籍": "美国",
+              "数据来源": "aircraft_weapon_wiki_20251212/Beriev_S-13_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "弗朗西斯加里鲍尔斯",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "a666c744477bb8916f46b74222229cbc",
+            "Name": "弗朗西斯加里鲍尔斯",
+            "FullName": "弗朗西斯加里鲍尔斯",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "美国",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Beriev_S-13_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "中央武装部队博物馆",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "e0b2cb627d3f88a63512468265853252",
+            "Name": "中央武装部队博物馆",
+            "Location": "莫斯科",
+            "Description": "",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Beriev_S-13_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "S13",
+        "predicate": "基于",
+        "object": "洛克希德U2"
+      },
+      {
+        "subject": "弗朗西斯加里鲍尔斯",
+        "predicate": "驾驶",
+        "object": "洛克希德U2"
+      },
+      {
+        "subject": "U2的部分部件",
+        "predicate": "位于",
+        "object": "中央武装部队博物馆"
+      }
+    ]
+  }
+}

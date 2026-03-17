@@ -1,0 +1,162 @@
+{
+  "dealStatus": 1,
+  "task_id": "486d5258-022f-4870-8ede-bc08c85b4a24",
+  "text_id": "Aichi_AB-2_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Aichi AB2",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "7a2141e83159243585f0614af7d6852a",
+            "Name": "Aichi AB2",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "Aichi AB2",
+            "category_code": "",
+            "category_name": "侦察浮筒飞机",
+            "country_code": "",
+            "country_name": "日本",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "爱知航空工业株式会社",
+              "设计师": "三木哲夫",
+              "生产数量": "2架",
+              "首飞时间": "1930年",
+              "长度": "8.24米",
+              "翼展": "11米",
+              "高度": "3.446米",
+              "翼面积": "36平方米",
+              "空重": "1,115千克",
+              "总重": "1,656千克",
+              "动力系统": "1台Aichi AC1(9缸风冷径向发动机,功率250千瓦/330马力)",
+              "最大速度": "180.4公里/小时",
+              "巡航速度": "130公里/小时",
+              "失速速度": "71.9公里/小时",
+              "续航时间": "5.9小时",
+              "升到3,000米高度所需时间": "20分钟",
+              "武器配置": "前部安装1挺7.7毫米机枪,后部驾驶舱另装1挺机枪,可携带2枚30公斤炸弹",
+              "备注": "Aichi AB2虽未实现大规模量产,但其设计对后来的Aichi AB3系列浮筒飞机产生了重要影响",
+              "数据来源": "aircraft_weapon_wiki_20251212/Aichi_AB-2_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Aichi AC1",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "c58f42a933507ed2189c0b916edecba8",
+            "Name": "Aichi AC1",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "爱知航空工业株式会社",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功率": "250千瓦/330马力",
+              "数据来源": "aircraft_weapon_wiki_20251212/Aichi_AB-2_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Aichi AB3",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "1d66102d9653fd3bafe5665a2dced257",
+            "Name": "Aichi AB3",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "生产数量": "1架",
+              "制造国家": "日本",
+              "制造商": "爱知航空工业株式会社",
+              "备注": "专为中国市场生产(1932年)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Aichi_AB-2_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "中岛E2N",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "6bb2756726e6b6bc3ce3725ef18523f9",
+            "Name": "中岛E2N",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "日本",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "中岛飞机公司",
+              "备注": "被Aichi AB2所替代",
+              "数据来源": "aircraft_weapon_wiki_20251212/Aichi_AB-2_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Aichi AB2",
+        "predicate": "替代",
+        "object": "中岛E2N"
+      },
+      {
+        "subject": "Aichi AB2",
+        "predicate": "影响",
+        "object": "Aichi AB3"
+      },
+      {
+        "subject": "Aichi AC1",
+        "predicate": "使用",
+        "object": "Aichi AB2"
+      }
+    ]
+  }
+}

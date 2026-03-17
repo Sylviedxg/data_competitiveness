@@ -1,0 +1,130 @@
+{
+  "dealStatus": 1,
+  "task_id": "7677b510-ce48-42fc-af3c-b6c7ef8e8c63",
+  "text_id": "karte083_S_264",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "S264",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "64ccff08c575d0b1e7af14d9954685f0",
+            "Name": "S264",
+            "Model": "S264 / S264A",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "Marconi",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "UHF频段",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "50 kW 或 500 kW",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "1954年",
+            "Status": "部分雷达设备一直运行至1990年代",
+            "image_url": "s.svg",
+            "ExtendInfo": {
+              "频率": "5860 MHz(UHF频段)",
+              "脉冲重复频率(PRF)": "500800 Hz 或 260550 Hz",
+              "脉冲宽度": "2或4微秒;3或4微秒",
+              "探测范围": "110海里(约200公里) - 216海里(约400公里)",
+              "天线旋转速度": "5或10转/分钟",
+              "功能与应用": "主要用于终端区域及飞行途中的监视任务",
+              "英文名称": "S264",
+              "中文名称": "S264",
+              "描述": "S264/S264A属于UHF频段的雷达系统,主要用于终端区域及飞行途中的监视任务。该雷达是基于Marconi S234型号进一步开发的产物。型号S264A与S264的基本结构相同,但配备了多腔体结构的基于速调管(klystron)的高功率功率放大器,这使得其峰值功率从50 kW提升至约500 kW。两种版本均采用交错式的脉冲重复频率(staggered pulse repetition frequency)工作模式。由于采用了晶体控制技术,该雷达具备高效且稳定的运动目标显示(MTI, Motion Target Indication)功能。天线采用单曲面(圆柱形)抛物面反射器,并配以带偏移槽的线性波导辐射器;仰角波束的形成依赖于地面反射的信号。",
+              "来源": "制造商数据手册",
+              "出版商": "Christian Wolff YouTube频道",
+              "数据来源": "radartutorial/karte083_S_264"
+            }
+          }
+        ]
+      },
+      {
+        "name": "伦敦希思罗机场",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "c4b9c01ffad3bf6314a18e9939dbe233",
+            "Name": "伦敦希思罗机场",
+            "acquire_time": "",
+            "icao": "",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "",
+            "apttype_name": "",
+            "country_code": "",
+            "country_name": "",
+            "state": "",
+            "city": "",
+            "full_name": "",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "",
+            "taf_elevation_m": "",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "airport_use": "",
+            "runways_count": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "伦敦希思罗机场",
+              "描述": "S264雷达于1954年开始在伦敦希思罗机场投入使用",
+              "数据来源": "radartutorial/karte083_S_264"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Marconi",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "13eac75efd2ddc1cc527cce323acc1b4",
+            "Name": "Marconi",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "S234, S264",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Marconi",
+              "数据来源": "radartutorial/karte083_S_264"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "S264",
+        "predicate": "驻扎",
+        "object": "伦敦希思罗机场"
+      },
+      {
+        "subject": "S264",
+        "predicate": "制造",
+        "object": "Marconi"
+      }
+    ]
+  }
+}

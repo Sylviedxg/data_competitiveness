@@ -1,0 +1,135 @@
+{
+  "dealStatus": 1,
+  "task_id": "498703fd-ba6a-44e0-909f-7ca42b654ee8",
+  "text_id": "Bomb_Power_Indicator_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "BPI",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "4a9a15d38bca54bde78c4d47c8937b45",
+            "Name": "BPI",
+            "c_name": "",
+            "e_name": "",
+            "category": "核爆炸检测仪器",
+            "origin_country": "",
+            "manufacturer": "原子武器研究机构（奥尔德马斯顿）",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "使用场景": "核爆炸检测",
+              "测量范围": "0.1至5磅/平方英寸的冲击波峰值压力",
+              "记录阈值": "0.3磅/平方英寸",
+              "操作流程": "检测到0.3磅/平方英寸或更高压力时，操作人员需等待10秒后按下复位按钮，并向指挥中心报告测量结果",
+              "结构描述": "由一对圆形金属挡板组成，通过钢管与地下的指示盘相连",
+              "存储方式": "非使用状态下，钢管用螺帽密封，挡板存放在地下",
+              "排水功能": "仪器底部装有排水阀，用于排出多余的雨水",
+              "测试地点": "基里蒂马蒂岛（1957年核试验）",
+              "应用地点": "英国境内的25个皇家观察团指挥中心及近1500个地下监测站",
+              "相关系统": "AWDREY系统",
+              "报告代码": "Tocsin",
+              "数据来源": "weapon_other_wiki_20251214/Bomb_Power_Indicator_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "皇家观察团",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "ee1493db0d4a1b02649c94f3971e799e",
+            "Name": "皇家观察团",
+            "ServiceBranch": "观察与监测",
+            "Country": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "操作人员": "志愿者",
+              "任务": "核爆炸监测与数据收集",
+              "报告格式": "Tocsin Shrewsbury 56 Post 时间:05:55 压力:2.6磅/平方英寸",
+              "数据来源": "weapon_other_wiki_20251214/Bomb_Power_Indicator_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AWDREY系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "28e8ee1e0fafd5d51dc833c968796a81",
+            "Name": "AWDREY系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "验证BPI仪器的详细测量结果",
+              "类型": "自动化验证系统",
+              "数据来源": "weapon_other_wiki_20251214/Bomb_Power_Indicator_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Buffalo系列核试验",
+        "type": "事件",
+        "attributes": [
+          {
+            "ID": "9095a29455df06b8c7aec7ad18ebf5ac",
+            "Name": "Buffalo系列核试验",
+            "event_name": "",
+            "event_type": "",
+            "occurrence_time": "",
+            "location": "",
+            "initiator": "",
+            "participant": "",
+            "ExtendInfo": {
+              "地点": "澳大利亚",
+              "应用设备": "BPI仪器",
+              "数据来源": "weapon_other_wiki_20251214/Bomb_Power_Indicator_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "BPI",
+        "predicate": "驻扎",
+        "object": "皇家观察团"
+      },
+      {
+        "subject": "BPI",
+        "predicate": "使用",
+        "object": "AWDREY系统"
+      },
+      {
+        "subject": "BPI",
+        "predicate": "测试",
+        "object": "基里蒂马蒂岛"
+      },
+      {
+        "subject": "BPI",
+        "predicate": "使用",
+        "object": "Buffalo系列核试验"
+      },
+      {
+        "subject": "皇家观察团",
+        "predicate": "操作",
+        "object": "BPI"
+      }
+    ]
+  },
+  "error_msg": ""
+}

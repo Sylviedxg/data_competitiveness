@@ -1,0 +1,192 @@
+{
+  "dealStatus": 1,
+  "task_id": "bd8f2fad-24cf-47b9-a574-54e96157696d",
+  "text_id": "m-124",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AGM124A导弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "9e94bcb4fb6c8a5415cf22df85ea6d26",
+            "Name": "AGM124A导弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "休斯公司",
+            "length": "1.52米(5英尺)",
+            "weight": "57千克(125磅)",
+            "image_url": "",
+            "ExtendInfo": {
+              "直径": "20厘米(8英寸)",
+              "射程": "10公里(6.2英里)",
+              "推进方式": "固体燃料火箭发动机",
+              "弹头类型": "成型装药",
+              "更新日期": "2003年6月12日",
+              "数据来源": "designation-systems_20251217/m-124"
+            }
+          }
+        ]
+      },
+      {
+        "name": "CBU90B反装甲集束弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "7ab6320641a11facaa8aab203ee0f513",
+            "Name": "CBU90B反装甲集束弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "更新日期": "2003年6月12日",
+              "数据来源": "designation-systems_20251217/m-124"
+            }
+          }
+        ]
+      },
+      {
+        "name": "CBU92B远程反装甲弹",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "c476cfd615132b66958903d75e4900d3",
+            "Name": "CBU92B远程反装甲弹",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "更新日期": "2003年6月12日",
+              "数据来源": "designation-systems_20251217/m-124"
+            }
+          }
+        ]
+      },
+      {
+        "name": "休斯公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "f599c98879ca47626ae4b4698a836b46",
+            "Name": "休斯公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "导弹研发与制造",
+            "KeyProducts": "AGM124A导弹",
+            "MajorCustomers": "美国空军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-124"
+            }
+          }
+        ]
+      },
+      {
+        "name": "波音公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "888a940b87c22a588825fe38b35c2961",
+            "Name": "波音公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "导弹研发与制造",
+            "KeyProducts": "AGM124导弹",
+            "MajorCustomers": "美国空军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-124"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "c4c3208579a9bb2389baa41e804647c2",
+            "Name": "美国空军",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-124"
+            }
+          }
+        ]
+      },
+      {
+        "name": "WAAM计划",
+        "type": "事件",
+        "attributes": [
+          {
+            "ID": "737ab36b3b7b7710d9af9e7d825fa991",
+            "Name": "WAAM计划",
+            "event_name": "WAAM计划",
+            "event_type": "武器研发计划",
+            "occurrence_time": "1975年",
+            "location": "",
+            "initiator": "美国空军",
+            "participant": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/m-124"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AGM124A导弹",
+        "predicate": "制造",
+        "object": "休斯公司"
+      },
+      {
+        "subject": "AGM124A导弹",
+        "predicate": "使用",
+        "object": "美国空军"
+      },
+      {
+        "subject": "WAAM计划",
+        "predicate": "催生",
+        "object": "AGM124A导弹"
+      },
+      {
+        "subject": "WAAM计划",
+        "predicate": "催生",
+        "object": "CBU90B反装甲集束弹"
+      },
+      {
+        "subject": "WAAM计划",
+        "predicate": "催生",
+        "object": "CBU92B远程反装甲弹"
+      },
+      {
+        "subject": "波音公司",
+        "predicate": "参与",
+        "object": "WAAM计划"
+      },
+      {
+        "subject": "休斯公司",
+        "predicate": "参与",
+        "object": "WAAM计划"
+      }
+    ]
+  }
+}

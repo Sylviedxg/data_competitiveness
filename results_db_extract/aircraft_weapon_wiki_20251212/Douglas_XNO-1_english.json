@@ -1,0 +1,95 @@
+{
+  "dealStatus": 1,
+  "task_id": "653c9246-3797-44b8-99f1-1f3960322faa",
+  "text_id": "Douglas_XNO-1_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "道格拉斯NO1",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "f73e7b617fd2662758efc8556defa817",
+            "Name": "道格拉斯NO1",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "夜间观测飞机",
+              "制造商": "道格拉斯飞机公司(Douglas Aircraft Company)",
+              "现状": "仅处于设计研究阶段",
+              "主要用户": "美国陆军航空队(US Army Air Corps)",
+              "生产数量": "0架",
+              "设计背景": "道格拉斯NO1是道格拉斯公司在20世纪20年代提出的一款侦察机方案。该机型采用推进式发动机布局,配备了一台功率为500马力的柯蒂斯V1400型V型缸发动机",
+              "数据来源": "aircraft_weapon_wiki_20251212/Douglas_XNO-1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "道格拉斯飞机公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "5e3defc0051bbb877be31b2a0c841a82",
+            "Name": "道格拉斯飞机公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "道格拉斯飞机公司",
+              "数据来源": "aircraft_weapon_wiki_20251212/Douglas_XNO-1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国陆军航空队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "6e31f656d5fd704b8edfedf58f32dd5d",
+            "Name": "美国陆军航空队",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Douglas_XNO-1_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "道格拉斯NO1",
+        "predicate": "制造",
+        "object": "道格拉斯飞机公司"
+      },
+      {
+        "subject": "道格拉斯NO1",
+        "predicate": "隶属",
+        "object": "美国陆军航空队"
+      }
+    ]
+  }
+}

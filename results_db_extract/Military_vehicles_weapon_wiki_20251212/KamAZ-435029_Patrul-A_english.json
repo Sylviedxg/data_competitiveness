@@ -1,0 +1,119 @@
+{
+  "dealStatus": 1,
+  "task_id": "9c8469cf-3bff-44ae-b604-3e04bb82f750",
+  "text_id": "KamAZ-435029_Patrul-A_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "PatrolA",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "cf1b825bacc347f32cf545217f4bd86a",
+            "Name": "PatrolA",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "俄罗斯",
+            "manufacturer": "",
+            "length": "7.4米",
+            "weight": "12.7吨",
+            "image_url": "",
+            "ExtendInfo": {
+              "最大行驶速度": "100公里/小时",
+              "续航里程": "1000公里",
+              "装甲防护能力": "可抵御5.45毫米和7.62毫米子弹的攻击",
+              "最大爬坡能力": "380毫米",
+              "涉水深度": "1700毫米",
+              "车轮距": "4180毫米",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/KamAZ-435029_Patrul-A_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "俄罗斯国家卫队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "71a5875685cd323affa7370a4c5a91c7",
+            "Name": "俄罗斯国家卫队",
+            "ServiceBranch": "国家卫队",
+            "Country": "俄罗斯",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/KamAZ-435029_Patrul-A_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "俄罗斯武装部队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "a1bb09a24a98187742abf86fe5df5cc0",
+            "Name": "俄罗斯武装部队",
+            "ServiceBranch": "武装部队",
+            "Country": "俄罗斯",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/KamAZ-435029_Patrul-A_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "KamAZ-43500",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "90536cfd52b73c98364a662b1c87c72a",
+            "Name": "KamAZ-43500",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/KamAZ-435029_Patrul-A_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "PatrolA",
+        "predicate": "制造",
+        "object": "KamAZ-43500"
+      },
+      {
+        "subject": "PatrolA",
+        "predicate": "驻扎",
+        "object": "俄罗斯国家卫队"
+      },
+      {
+        "subject": "PatrolA",
+        "predicate": "驻扎",
+        "object": "俄罗斯武装部队"
+      },
+      {
+        "subject": "PatrolA",
+        "predicate": "使用",
+        "object": "俄罗斯国家卫队"
+      },
+      {
+        "subject": "PatrolA",
+        "predicate": "使用",
+        "object": "俄罗斯武装部队"
+      }
+    ]
+  }
+}

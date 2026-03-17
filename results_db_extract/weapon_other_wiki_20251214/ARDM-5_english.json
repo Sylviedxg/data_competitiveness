@@ -1,0 +1,151 @@
+{
+  "dealStatus": 1,
+  "task_id": "175496d9-1f04-4b0e-a45b-7e49ad6e0c4c",
+  "text_id": "ARDM-5_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "USS Asheville(SSN-758)",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "4bb1957ced1f00dbb55e64e4032946fc",
+            "Name": "USS Asheville(SSN-758)",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "492英尺(150米)",
+            "width": "96英尺(29米)",
+            "height": "61英尺(19米)",
+            "gross_tonnage": "",
+            "deadweight": "5,400吨",
+            "build_year": "1983年5月9日",
+            "service_status_code": "正式服役",
+            "service_status_name": "正式服役",
+            "registry_port": "加利福尼亚州的圣地亚哥市",
+            "country_code": "",
+            "country_name": "美国",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属类别": "核动力潜艇",
+              "船员编制": "5名军官125名士兵",
+              "数据来源": "weapon_other_wiki_20251214/ARDM-5_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Arco",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "d377f7af6e89828f7f8ff10f6ef3398d",
+            "Name": "Arco",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "1983年5月9日",
+            "service_status_code": "正式投入使用",
+            "service_status_name": "正式投入使用",
+            "registry_port": "圣地亚哥海军基地",
+            "country_code": "",
+            "country_name": "美国",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属类别": "浮动干船坞",
+              "数据来源": "weapon_other_wiki_20251214/ARDM-5_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Todd Pacific Shipyards",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "32c7c7454d5ae6d99f406213e43f0d52",
+            "Name": "Todd Pacific Shipyards",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "船舶建造",
+            "KeyProducts": "USS Asheville(SSN-758), Arco",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/ARDM-5_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "第十一潜艇中队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "1a7635d82cb529dc802489002e84ceab",
+            "Name": "第十一潜艇中队",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/ARDM-5_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "USS Asheville(SSN-758)",
+        "predicate": "制造",
+        "object": "Todd Pacific Shipyards"
+      },
+      {
+        "subject": "Arco",
+        "predicate": "制造",
+        "object": "Todd Pacific Shipyards"
+      },
+      {
+        "subject": "Arco",
+        "predicate": "驻扎",
+        "object": "圣地亚哥海军基地"
+      },
+      {
+        "subject": "Arco",
+        "predicate": "使用",
+        "object": "第十一潜艇中队"
+      }
+    ]
+  },
+  "error_msg": ""
+}

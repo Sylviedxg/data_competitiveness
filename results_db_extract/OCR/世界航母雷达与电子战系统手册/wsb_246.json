@@ -1,0 +1,138 @@
+{
+  "dealStatus": 1,
+  "task_id": "61df9a40-6080-477a-a59a-106f27ccf2f2",
+  "text_id": "未识别型号_246",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "蓝雌狐雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "a2546f48d1cd7832361f115e9fec0076",
+            "Name": "蓝雌狐雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "工作方式": "空空：空中格斗、上视、下视、速度搜索、边扫边跟、单目标跟踪、导弹制导。 空地：地图测绘、图像冻结、空地测距、信标寻的。 空海：海面搜索",
+              "工作频率": "Ⅰ波段(8~10GHz)",
+              "天线型式": "平板缝阵",
+              "驱动方式": "2.5 马力钐钻力矩电机",
+              "扫描方式": "机械扫描",
+              "发射管": "耦合腔行波管",
+              "扫描范围": "360°(方位)",
+              "LRU": "5 个(天线、接收机、发射机、电源、信号处理机)",
+              "数据总线": "MIL-STD-1553B",
+              "重量": "145kg",
+              "数据来源": "世界航母雷达与电子战系统手册/wsb_246"
+            }
+          }
+        ]
+      },
+      {
+        "name": "海鹞",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "1db143f7255cf95fe121ebe5b1d0ca1b",
+            "Name": "海鹞",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "F/A MK2",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "军用",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "世界航母雷达与电子战系统手册/wsb_246"
+            }
+          }
+        ]
+      },
+      {
+        "name": "费伦蒂公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e9ae322d959b25ab49c12269b2e8ccfb",
+            "Name": "费伦蒂公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "雷达、通信系统、雷达告警接收机等电子战系统研发与改进",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "世界航母雷达与电子战系统手册/wsb_246"
+            }
+          }
+        ]
+      },
+      {
+        "name": "英国皇家海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "effe575d5972f447b6cd0345ff548c0e",
+            "Name": "英国皇家海军",
+            "ServiceBranch": "海军",
+            "Country": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "世界航母雷达与电子战系统手册/wsb_246"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "蓝雌狐雷达",
+        "predicate": "驻扎",
+        "object": "海鹞 F/A MK2 飞机"
+      },
+      {
+        "subject": "费伦蒂公司",
+        "predicate": "制造",
+        "object": "蓝雌狐雷达"
+      },
+      {
+        "subject": "蓝雌狐雷达",
+        "predicate": "使用",
+        "object": "英国皇家海军"
+      }
+    ]
+  }
+}

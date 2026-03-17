@@ -1,0 +1,151 @@
+{
+  "dealStatus": 1,
+  "task_id": "2739cac1-1cef-426c-8bc8-67b6e9108928",
+  "text_id": "th-6",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "TH6B直升机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "78b8d8be6aa5070b2e0dfa81e3a9c06c",
+            "Name": "TH6B直升机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "th6bac.jpg",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/th-6"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军试飞员学校(USNTPS)",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "713f204b6a0c4366da422e8fca6fb249",
+            "Name": "美国海军试飞员学校(USNTPS)",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/th-6"
+            }
+          }
+        ]
+      },
+      {
+        "name": "麦道直升机系统公司(McDonnell Douglas Helicopter Systems, MDHS)",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "bbd7ade8860e35d64f2046c1e8a11d32",
+            "Name": "麦道直升机系统公司(McDonnell Douglas Helicopter Systems, MDHS)",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "直升机制造与维护",
+            "KeyProducts": "TH6B直升机",
+            "MajorCustomers": "美国海军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/th-6"
+            }
+          }
+        ]
+      },
+      {
+        "name": "PMA207部门",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "826ad97b571158878e6a354de0bd9d93",
+            "Name": "PMA207部门",
+            "ServiceBranch": "海军",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/th-6"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AIR 3.0部门",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "7638e8c563f788e9ead172d7ed0f47ee",
+            "Name": "AIR 3.0部门",
+            "ServiceBranch": "海军",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/th-6"
+            }
+          }
+        ]
+      },
+      {
+        "name": "AIR 4.0部门",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "fc9b01a566a3c4bf3b472dc14a6e2f80",
+            "Name": "AIR 4.0部门",
+            "ServiceBranch": "海军",
+            "Country": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/th-6"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "TH6B直升机",
+        "predicate": "使用",
+        "object": "美国海军试飞员学校(USNTPS)"
+      },
+      {
+        "subject": "麦道直升机系统公司(McDonnell Douglas Helicopter Systems, MDHS)",
+        "predicate": "制造",
+        "object": "TH6B直升机"
+      },
+      {
+        "subject": "麦道直升机系统公司(McDonnell Douglas Helicopter Systems, MDHS)",
+        "predicate": "支援",
+        "object": "TH6B直升机"
+      },
+      {
+        "subject": "PMA207部门",
+        "predicate": "支援",
+        "object": "TH6B直升机"
+      },
+      {
+        "subject": "FAA(联邦航空管理局)",
+        "predicate": "制定标准",
+        "object": "TH6B直升机"
+      }
+    ]
+  }
+}

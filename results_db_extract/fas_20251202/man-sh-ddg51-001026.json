@@ -1,0 +1,198 @@
+{
+  "dealStatus": 1,
+  "task_id": "a9094b7c-697c-4c03-9e75-17ec74456b6c",
+  "text_id": "man-sh-ddg51-001026",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Blue Marlin",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "3cb30c234aa2fc3cdbb97fbf67b2c904",
+            "Name": "Blue Marlin",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "217米",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "载重": "5.6万吨",
+              "所属公司": "Offshore Heavy Transport",
+              "备注": "属于挪威公司Offshore Heavy Transport旗下的双胞胎姊妹船之一(另一艘名为Black Marlin)",
+              "数据来源": "fas_20251202/man-sh-ddg51-001026"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Cole号",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "cdd330d0f8fda32d35dc7ee1682ea8e4",
+            "Name": "Cole号",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "损坏情况": "船体侧面炸出一个直径约13米深度约15米的洞",
+              "现状": "状况稳定，仍能保持漂浮状态",
+              "数据来源": "fas_20251202/man-sh-ddg51-001026"
+            }
+          }
+        ]
+      },
+      {
+        "name": "亚丁港",
+        "type": "港口",
+        "attributes": [
+          {
+            "ID": "ca6ededd1d2eeb1196dbb2a8175172b7",
+            "Name": "亚丁港",
+            "e_name": "",
+            "c_name": "",
+            "alt_name": "",
+            "country_code": "",
+            "country_name": "也门",
+            "continent_e_name": "",
+            "continent_c_name": "",
+            "locode": "",
+            "longitude": "",
+            "latitude": "",
+            "port_type": "",
+            "port_type_name": "",
+            "port_type_c_name": "",
+            "related_anch_id": "",
+            "related_anch_name": "",
+            "related_anch_c_name": "",
+            "area_code_name": "",
+            "area_name": "",
+            "area_c_name": "",
+            "anchorages": "",
+            "ports": "",
+            "terminals_cnt": "",
+            "berths_cnt": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/man-sh-ddg51-001026"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "c5c4913adef0624c5dcbcff40b2f11f2",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/man-sh-ddg51-001026"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Offshore Heavy Transport",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "190046597cec6e88d68da0ed7ba8ee32",
+            "Name": "Offshore Heavy Transport",
+            "Country": "挪威",
+            "FoundedYear": "",
+            "BusinessScope": "运输扫雷舰、海军舰艇、石油钻井平台及浮动干船坞",
+            "KeyProducts": "Blue Marlin、Black Marlin",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "fas_20251202/man-sh-ddg51-001026"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Blue Marlin",
+        "predicate": "运输",
+        "object": "Cole号"
+      },
+      {
+        "subject": "Blue Marlin",
+        "predicate": "位于",
+        "object": "亚丁港"
+      },
+      {
+        "subject": "Blue Marlin",
+        "predicate": "隶属",
+        "object": "Offshore Heavy Transport"
+      },
+      {
+        "subject": "Cole号",
+        "predicate": "受损于",
+        "object": "恐怖袭击"
+      },
+      {
+        "subject": "美国海军",
+        "predicate": "使用",
+        "object": "Blue Marlin"
+      }
+    ]
+  }
+}

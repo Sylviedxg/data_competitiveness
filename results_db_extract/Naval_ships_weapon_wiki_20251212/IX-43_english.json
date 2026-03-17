@@ -1,0 +1,173 @@
+{
+  "dealStatus": 1,
+  "task_id": "6c5a8762-3e7e-4629-a673-e983a3469173",
+  "text_id": "IX-43_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "USS Freedom",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "b889549a8daca18f665e1b429c19f8c9",
+            "Name": "USS Freedom",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "88英尺8英寸(88 feet 8 inches)",
+            "width": "20英尺(20 feet)",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "1940年9月10日",
+            "service_status_code": "退役",
+            "service_status_name": "退役",
+            "registry_port": "美国",
+            "country_code": "US",
+            "country_name": "美国",
+            "ais_type_code": "IX",
+            "ais_type_name": "未分类类别的舰艇",
+            "vessel_class_code": "IX",
+            "vessel_class_name": "未分类类别的舰艇",
+            "vessel_type_code": "IX",
+            "vessel_type_name": "未分类类别的舰艇",
+            "owner": "美国政府",
+            "friend_foe": "友方",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "注册编号": "IX43",
+              "运营商": "美国海军",
+              "建造商": "Great Lakes Boat Building Co.",
+              "服役时间": "1940年9月10日",
+              "退役时间": "1962年",
+              "船舶无线电呼号": "NACY",
+              "类型": "双桅辅助帆船",
+              "排水量": "60轻吨(light tons),72总吨(gross tons)",
+              "推进系统": "Scott型汽油发动机,单螺旋桨,输出功率175马力(175 shp)",
+              "装甲": "无(Armor: none)",
+              "搭载飞机": "无(Aircraft carried: none)",
+              "航空设施": "无(Aviation facilities: none)",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/IX-43_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军学院",
+        "type": "军事基地",
+        "attributes": [
+          {
+            "ID": "d2f5e34692166d08b07bf513c0ae7852",
+            "Name": "美国海军学院",
+            "acquire_time": "",
+            "e_name": "",
+            "c_name": "",
+            "longitude": "",
+            "latitude": "",
+            "country_code": "",
+            "country_name": "",
+            "phone": "",
+            "website": "",
+            "operating_unit": "",
+            "stationed_troops": "",
+            "weaponrys": "",
+            "runway_cnt": "",
+            "main_task": "非正式任务",
+            "army_type": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "美国",
+              "描述": "执行非正式任务的海军基地",
+              "数据来源": "Naval_ships_weapon_wiki_20251212/IX-43_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Harry Lundeberg航海学校",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "9dbeb2354cb6d3be34e85cacf128ecb8",
+            "Name": "Harry Lundeberg航海学校",
+            "Location": "马里兰州安纳波利斯",
+            "Description": "接收USS Freedom用于训练用途",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/IX-43_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Great Lakes Boat Building Co.",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "3045891698d8dfbea1d7243351a6c941",
+            "Name": "Great Lakes Boat Building Co.",
+            "Country": "美国",
+            "FoundedYear": "",
+            "BusinessScope": "船舶建造",
+            "KeyProducts": "USS Freedom",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/IX-43_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "8c602df7123cefc150bbbd70f0296b02",
+            "Name": "美国",
+            "Code": "US",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "Naval_ships_weapon_wiki_20251212/IX-43_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "USS Freedom",
+        "predicate": "位于",
+        "object": "美国海军学院"
+      },
+      {
+        "subject": "USS Freedom",
+        "predicate": "驻扎",
+        "object": "美国海军学院"
+      },
+      {
+        "subject": "USS Freedom",
+        "predicate": "停靠",
+        "object": "Harry Lundeberg航海学校"
+      },
+      {
+        "subject": "Great Lakes Boat Building Co.",
+        "predicate": "制造",
+        "object": "USS Freedom"
+      }
+    ]
+  }
+}

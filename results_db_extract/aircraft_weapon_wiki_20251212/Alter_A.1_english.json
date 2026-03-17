@@ -1,0 +1,129 @@
+{
+  "dealStatus": 1,
+  "task_id": "9c03d640-7444-45b0-b0a6-a0bfd378e795",
+  "text_id": "Alter_A.1_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "Alter A.I",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "c02305c48459e402181b40abe2b4cf53",
+            "Name": "Alter A.I",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "国籍": "德国",
+              "制造商": "Ludwig Alter Werke",
+              "设计师": "Kallweit 和 Ketterer",
+              "生产数量": "1架",
+              "首飞时间": "1917年2月",
+              "类型": "侦察机",
+              "动力系统": "Goebel Goe II 7 缸风冷旋转活塞发动机,输出功率 82 千瓦(110 马力)",
+              "武器配置": "装备两挺同步式 7.92 毫米 LMG 0815 机枪",
+              "机组人员": "1人",
+              "总重量": "510 公斤(1,124 磅)",
+              "最大速度": "117 公里/小时(73 英里/小时,63 节)",
+              "爬升率": "3.91 米/秒(770 英尺/分钟)",
+              "达到 3,000 米高度所需时间": "12.8 分钟",
+              "数据来源": "aircraft_weapon_wiki_20251212/Alter_A.1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Ludwig Alter Werke",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "0d4a928ad0ae965cefc6b0c0283a4978",
+            "Name": "Ludwig Alter Werke",
+            "Country": "德国",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "Alter A.I",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Alter_A.1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Goebel Goe II",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "d7654a9459b7c2568f9dc0ea8ea2ffdb",
+            "Name": "Goebel Goe II",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "德国",
+            "manufacturer": "Goebel",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "输出功率": "82 千瓦(110 马力)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Alter_A.1_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "德国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "92533ab921d1466feb8b1f63a0a9defc",
+            "Name": "德国",
+            "Code": "DE",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Alter_A.1_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Alter A.I",
+        "predicate": "制造",
+        "object": "Ludwig Alter Werke"
+      },
+      {
+        "subject": "Alter A.I",
+        "predicate": "使用",
+        "object": "Goebel Goe II"
+      },
+      {
+        "subject": "Ludwig Alter Werke",
+        "predicate": "位于",
+        "object": "德国"
+      }
+    ]
+  }
+}

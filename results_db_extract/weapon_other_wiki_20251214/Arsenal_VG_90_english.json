@@ -1,0 +1,140 @@
+{
+  "dealStatus": 1,
+  "task_id": "435a16e3-de85-4a33-9d55-62f857c63282",
+  "text_id": "Arsenal_VG_90_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "VG 90",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "32a5d95e70f2b3cef768a5d4a0f99027",
+            "Name": "VG 90",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "舰载喷气式截击机(原型机)",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造商": "Aronautique兵工厂(法国航空武器制造公司)",
+              "状态": "项目已被取消",
+              "生产数量": "2架",
+              "首飞时间": "1949年9月27日",
+              "所属国家": "法国",
+              "数据来源": "weapon_other_wiki_20251214/Arsenal_VG_90_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Aronautique兵工厂",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "e4ce352f28a6199955333bcd21354fb4",
+            "Name": "Aronautique兵工厂",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "航空武器制造",
+            "KeyProducts": "VG 90",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Arsenal_VG_90_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "法国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "9b556499726cb48b1fedc46e4893a057",
+            "Name": "法国海军",
+            "ServiceBranch": "海军",
+            "Country": "法国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Arsenal_VG_90_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "罗尔斯-罗伊斯公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "6fa75226d8443dff366d45503ce05dc0",
+            "Name": "罗尔斯-罗伊斯公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "喷气发动机制造",
+            "KeyProducts": "Nene喷气发动机",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Arsenal_VG_90_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Nene喷气发动机",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "37e0094f6af3a2f5a57fcc38f6897886",
+            "Name": "Nene喷气发动机",
+            "c_name": "",
+            "e_name": "",
+            "category": "喷气发动机",
+            "origin_country": "",
+            "manufacturer": "罗尔斯-罗伊斯公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "最大推力": "22.2千牛顿(5,000磅力)",
+              "数据来源": "weapon_other_wiki_20251214/Arsenal_VG_90_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "VG 90",
+        "predicate": "制造",
+        "object": "Aronautique兵工厂"
+      },
+      {
+        "subject": "VG 90",
+        "predicate": "使用",
+        "object": "Nene喷气发动机"
+      },
+      {
+        "subject": "法国海军",
+        "predicate": "采购",
+        "object": "VG 90"
+      }
+    ]
+  },
+  "error_msg": ""
+}

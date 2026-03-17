@@ -1,0 +1,131 @@
+{
+  "dealStatus": 1,
+  "task_id": "81341acf-cabb-442d-8645-b5dbeefcd43f",
+  "text_id": "hasp",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "LokiWasp",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "830e03dc28dfb56595775972e0b15506",
+            "Name": "LokiWasp",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "2.63米(8英尺7.5英寸)",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "探测弹头长度": "1.02米(40英寸)",
+              "发动机直径": "7.62厘米(3英寸)",
+              "探测弹头直径": "3.49厘米(1.375英寸)",
+              "发动机重量": "11千克(24磅)",
+              "探测弹头重量": "13千克(29磅)",
+              "飞行速度": "4800公里/小时(3000英里/小时), 5950公里/小时(3700英里/小时)",
+              "最大飞行高度": "35公里(22英里), 56公里(35英里)",
+              "推进系统": "固体燃料火箭",
+              "所属国家": "美国",
+              "数据来源": "designation-systems_20251217/hasp"
+            }
+          }
+        ]
+      },
+      {
+        "name": "HASP",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "02d640423a0724ccf469fd0ff66c14b4",
+            "Name": "HASP",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "推进系统": "固体燃料火箭",
+              "所属国家": "美国",
+              "数据来源": "designation-systems_20251217/hasp"
+            }
+          }
+        ]
+      },
+      {
+        "name": "LokiDart",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "eed6978896a4ee93603db5ec5f32963d",
+            "Name": "LokiDart",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "美国",
+              "数据来源": "designation-systems_20251217/hasp"
+            }
+          }
+        ]
+      },
+      {
+        "name": "XRM82PWN1A",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "4a2a299b01dcbb5899e91ec9c6f98fb0",
+            "Name": "XRM82PWN1A",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "美国",
+              "数据来源": "designation-systems_20251217/hasp"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "LokiWasp",
+        "predicate": "升级",
+        "object": "LokiDart"
+      },
+      {
+        "subject": "LokiWasp",
+        "predicate": "使用",
+        "object": "Loki II"
+      },
+      {
+        "subject": "LokiWasp",
+        "predicate": "使用",
+        "object": "XRM82PWN1A"
+      },
+      {
+        "subject": "HASP",
+        "predicate": "升级",
+        "object": "LokiWasp"
+      }
+    ]
+  }
+}

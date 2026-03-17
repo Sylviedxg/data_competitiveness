@@ -1,0 +1,126 @@
+{
+  "dealStatus": 1,
+  "task_id": "a5abefbb-06a9-4fa0-b529-e60628982edf",
+  "text_id": "hobos",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "洛克威尔HOBOS系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "2af86a6659d150c3b7f675c22d7382ad",
+            "Name": "洛克威尔HOBOS系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "洛克威尔公司",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "型号": "GBU8BGBU9B",
+              "技术特点": "电光制导系统",
+              "详细配置": "KMU353B和KMU390B型号采用基于图像对比度的制导方式;KMU359B型号则配备了红外成像(IIR, Imaging Infrared)制导系统",
+              "备注": "专为夜间攻击设计",
+              "尺寸参数": "长度 3.63米(11英尺11英寸) 3.66米(12英尺);直径 46厘米(18英寸) 63.5厘米(25英寸);尾翼展 1.12米(3英尺8英寸) 1.35米(4英尺5英寸);重量 1027千克(2264磅)",
+              "技术特点与局限性": "高昂的成本对轰炸机结构的特殊要求以及对目标对比度的依赖性使其在实际应用中存在明显局限",
+              "使用情况": "在越南战场上由F-4幻影战斗机进行了实战测试",
+              "采购数量": "约4000套KMU353B制导系统",
+              "投掷数量": "约700枚HOBOS炸弹",
+              "型号与配置": "GBU8B MK-84 KMU353B;GBU9B M118 KMU390B;GBU8AB (可能指配备KMU359B的MK-84炸弹)",
+              "参考资料": "R.T. Pretty:Janes Weapon Systems 1977;美国空军国家博物馆官网;ORDATA在线数据库",
+              "数据来源": "designation-systems_20251217/hobos"
+            }
+          }
+        ]
+      },
+      {
+        "name": "F-4幻影战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "47fec994435c8ac3208543a0d816efa6",
+            "Name": "F-4幻影战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "使用情况": "在越南战场上使用HOBOS系统进行实战测试",
+              "数据来源": "designation-systems_20251217/hobos"
+            }
+          }
+        ]
+      },
+      {
+        "name": "洛克威尔公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "644fee98dba609ded15808416e0105dd",
+            "Name": "洛克威尔公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "开发制导系统",
+            "KeyProducts": "HOBOS系统",
+            "MajorCustomers": "美国空军",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/hobos"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国空军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "faeec6002dee943b4bec16abdc3cf42b",
+            "Name": "美国空军",
+            "ServiceBranch": "空军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "designation-systems_20251217/hobos"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "洛克威尔公司",
+        "predicate": "制造",
+        "object": "洛克威尔HOBOS系统"
+      },
+      {
+        "subject": "美国空军",
+        "predicate": "使用",
+        "object": "洛克威尔HOBOS系统"
+      },
+      {
+        "subject": "F-4幻影战斗机",
+        "predicate": "使用",
+        "object": "洛克威尔HOBOS系统"
+      }
+    ]
+  }
+}

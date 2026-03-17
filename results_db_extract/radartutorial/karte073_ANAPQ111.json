@@ -1,0 +1,165 @@
+{
+  "dealStatus": 1,
+  "task_id": "b563319b-a8df-4619-8a9a-a641ab1c1286",
+  "text_id": "karte073_ANAPQ111",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANAPQ111雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "54b657d0f0678073e6f2a5dcf2228a19",
+            "Name": "ANAPQ111雷达",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "美国",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "810.5 kW",
+            "AveragePower": "2 W",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "logosus.png",
+            "ExtendInfo": {
+              "频率": "9.599.6 GHz(X波段)",
+              "测量范围": "数百米(NM)",
+              "工作频段": "X波段(IEEE标准)或I波段(北约标准)",
+              "功能": "雷达高度计,可与PhotoMapping系统ANASQ92配合使用(主要用于KC-135型飞机),测量自身与地面之间的垂直距离,具备海平面校正功能,记录测得的高度数据",
+              "数据来源": "radartutorial/karte073_ANAPQ111"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ANASQ92",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "1c9be0cecfc48da5231898294e3844e5",
+            "Name": "ANASQ92",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "与ANAPQ111雷达配合使用,主要用于KC-135型飞机的PhotoMapping系统",
+              "数据来源": "radartutorial/karte073_ANAPQ111"
+            }
+          }
+        ]
+      },
+      {
+        "name": "KC-135型飞机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "cb72adf32671f57dafc1dbe5f82cc492",
+            "Name": "KC-135型飞机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "功能": "搭载ANAPQ111雷达和ANASQ92系统",
+              "数据来源": "radartutorial/karte073_ANAPQ111"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "fdb27f31185a96caf9f26c89589a62ec",
+            "Name": "Christian Wolff",
+            "FullName": "Christian Wolff",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "职业": "作者",
+              "数据来源": "radartutorial/karte073_ANAPQ111"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANAPQ111雷达",
+        "predicate": "协同",
+        "object": "ANASQ92"
+      },
+      {
+        "subject": "ANAPQ111雷达",
+        "predicate": "使用",
+        "object": "KC-135型飞机"
+      },
+      {
+        "subject": "ANASQ92",
+        "predicate": "使用",
+        "object": "KC-135型飞机"
+      },
+      {
+        "subject": "Christian Wolff",
+        "predicate": "撰写",
+        "object": "ANAPQ111雷达教程"
+      }
+    ]
+  }
+}

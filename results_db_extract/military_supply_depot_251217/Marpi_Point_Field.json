@@ -1,0 +1,135 @@
+{
+  "dealStatus": 1,
+  "task_id": "8c21e84b-883f-4471-99a7-9c16ba3ca455",
+  "text_id": "Marpi_Point_Field",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "马皮角机场",
+        "type": "机场",
+        "attributes": [
+          {
+            "ID": "ff4684d5a32c5ddfa0393f7b2fc13d50",
+            "Name": "马皮角机场",
+            "acquire_time": "",
+            "icao": "",
+            "e_name": "",
+            "c_name": "",
+            "iata": "",
+            "apttype": "",
+            "apttype_name": "",
+            "country_code": "",
+            "country_name": "",
+            "state": "",
+            "city": "",
+            "full_name": "",
+            "fltcat": "",
+            "fltcat_name": "",
+            "elevation": "",
+            "taf_elevation_m": "",
+            "longitude": "",
+            "latitude": "",
+            "position_country_code2": "",
+            "position_country_name": "",
+            "friend_foe": "",
+            "airport_use": "",
+            "runways_count": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "地理位置": "北马里亚纳群岛",
+              "所属机构": "美国海军",
+              "历史背景": "该机场建于1944年,由日本帝国海军航空队建造,主要用于二战期间的军事用途。1944年6月美军入侵塞班岛时,机场仍在建设中;跑道尚未完工,但美军仍继续施工以支持日军的增援行动。1944年7月9日,美军第24陆战队占领了该机场。战后,美国海军将其扩建为标准尺寸的跑道,并将其命名为NAB Marpi Point。1945年至1946年间,VMF512战斗机曾在此驻扎并执行作战任务。",
+              "现状": "如今该机场已被植被覆盖,几乎看不出昔日的军事设施痕迹。遗址内设有纪念碑,用以纪念在塞班岛战役中自杀的日军士兵和平民。",
+              "相关事件": "- 战役期间:数百名日军士兵和平民选择从万岁崖和拉德兰悬崖跳海自杀。\n- 战后:该地区曾被美国海军用作反共间谍及游击队的训练基地,后于1962年交还给当地政府管理。",
+              "备注": "马皮角机场是北马里亚纳群岛重要的历史遗迹,被列为国家级历史地标。",
+              "数据来源": "military_supply_depot_251217/Marpi_Point_Field"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "286183d8a0bc7a0bfe3caaacd59fa99b",
+            "Name": "美国海军",
+            "ServiceBranch": "海军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Marpi_Point_Field"
+            }
+          }
+        ]
+      },
+      {
+        "name": "日本帝国海军航空队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "2c35c7230c63fea24caf730a97ebe920",
+            "Name": "日本帝国海军航空队",
+            "ServiceBranch": "海军航空队",
+            "Country": "日本",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Marpi_Point_Field"
+            }
+          }
+        ]
+      },
+      {
+        "name": "VMF512战斗机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "0edd94184d0f3f6b47572b1287590972",
+            "Name": "VMF512战斗机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "制造国家": "美国",
+              "数据来源": "military_supply_depot_251217/Marpi_Point_Field"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "马皮角机场",
+        "predicate": "驻扎",
+        "object": "VMF512战斗机"
+      },
+      {
+        "subject": "美国海军",
+        "predicate": "位于",
+        "object": "马皮角机场"
+      },
+      {
+        "subject": "日本帝国海军航空队",
+        "predicate": "制造",
+        "object": "马皮角机场"
+      }
+    ]
+  }
+}

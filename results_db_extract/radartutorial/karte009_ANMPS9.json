@@ -1,0 +1,176 @@
+{
+  "dealStatus": 1,
+  "task_id": "ec9dabb9-88fc-4a2d-8ed5-cc5f290250a3",
+  "text_id": "karte009_ANMPS9",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANMPS9雷达",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "b7d26274dc5ae5e90a7d439c76c1b055",
+            "Name": "ANMPS9雷达",
+            "Model": "ANMPS9",
+            "Alias": "",
+            "Category": "目标跟踪雷达",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "后来被与OA215数据记录系统集成,并重新命名为ANMSQ2",
+            "Country": "",
+            "Frequency": "27002900 MHz(S波段)",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "250 kW",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "picimg11700903s.jpg",
+            "ExtendInfo": {
+              "脉冲重复频率(PRF)": "410 Hz",
+              "脉冲宽度": "0.8 s",
+              "探测范围": "180海里(约330公里)",
+              "每次扫描可检测到的目标数量": "0至20个",
+              "天线类型": "卡塞格林型天线",
+              "扫描功能": "圆锥形扫描",
+              "发射机配置": "Type 5586型可调谐磁控管",
+              "工作频段": "S波段(IEEE标准)或E波段(北约标准)",
+              "数据来源": "radartutorial/karte009_ANMPS9"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Type 5586型磁控管",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "386d77af0ac5a0bd92a767624b67ac5a",
+            "Name": "Type 5586型磁控管",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "picimg11700903s.jpg",
+            "ExtendInfo": {
+              "备注": "用于ANMPS9雷达的发射机",
+              "数据来源": "radartutorial/karte009_ANMPS9"
+            }
+          }
+        ]
+      },
+      {
+        "name": "OA215数据记录系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "a2c2928b505d895dae043cd74fb44193",
+            "Name": "OA215数据记录系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "与ANMPS9雷达集成后,雷达被重新命名为ANMSQ2",
+              "数据来源": "radartutorial/karte009_ANMPS9"
+            }
+          }
+        ]
+      },
+      {
+        "name": "ANMSQ2",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "408e85dfed407c9e8d64345af30f9986",
+            "Name": "ANMSQ2",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "ANMPS9雷达与OA215数据记录系统集成后的名称",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "radartutorial/karte009_ANMPS9"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "b7a90138409a4d87d4307be4c214523c",
+            "Name": "Christian Wolff",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "",
+            "KeyProducts": "",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "备注": "YouTube频道的出版商",
+              "数据来源": "radartutorial/karte009_ANMPS9"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANMPS9雷达",
+        "predicate": "使用",
+        "object": "Type 5586型磁控管"
+      },
+      {
+        "subject": "ANMPS9雷达",
+        "predicate": "集成",
+        "object": "OA215数据记录系统"
+      },
+      {
+        "subject": "ANMPS9雷达",
+        "predicate": "更名",
+        "object": "ANMSQ2"
+      },
+      {
+        "subject": "Christian Wolff",
+        "predicate": "发布",
+        "object": "ANMPS9雷达教程"
+      }
+    ]
+  }
+}

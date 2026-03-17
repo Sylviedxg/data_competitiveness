@@ -1,0 +1,154 @@
+{
+  "dealStatus": 1,
+  "task_id": "e8573032-6197-433a-94ec-b262216ed8d8",
+  "text_id": "Corsham_Computer_Centre_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "科舍姆计算机中心",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "34a37e270c73a26f092a76602651fe1d",
+            "Name": "科舍姆计算机中心",
+            "Location": "哈兹韦尔采石场附近，靠近科舍姆地区的隧道与采石场网络，毗邻中央弹药库，位于国防部科舍姆办公场所东北方向几百米处",
+            "Description": "英国国防部在威尔特郡科舍姆市设立的一座地下设施，建于20世纪80年代，主要职能是处理数据以支持英国皇家海军的作战行动，同时负责维护英国核威慑计划相关的软件",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "隶属": "布里斯托尔-巴斯综合设施管理项目",
+              "数据来源": "weapon_other_wiki_20251214/Corsham_Computer_Centre_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "布里斯托尔-巴斯综合设施管理项目",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "f9c2aa9866bae3c5d1e6ff131c893e64",
+            "Name": "布里斯托尔-巴斯综合设施管理项目",
+            "Location": "",
+            "Description": "负责管辖科舍姆计算机中心的项目，于2007年9月被授予Debut Services公司运营，合同期限为三年，双方另有权利将合同延长三年",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Corsham_Computer_Centre_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Debut Services公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "0e61645af47bbbcfc455fd47fa5e10ad",
+            "Name": "Debut Services公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "综合设施管理",
+            "KeyProducts": "布里斯托尔-巴斯综合设施管理项目",
+            "MajorCustomers": "英国国防部",
+            "image_url": "",
+            "ExtendInfo": {
+              "所属国家": "英国",
+              "数据来源": "weapon_other_wiki_20251214/Corsham_Computer_Centre_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "皇家海军",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "7491cebfdabe28208f988a13fbe6ce80",
+            "Name": "皇家海军",
+            "ServiceBranch": "海军",
+            "Country": "英国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Corsham_Computer_Centre_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "三叉戟核武器系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "dd48e70fc8153ee22caea69ae35e0bf4",
+            "Name": "三叉戟核武器系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "英国",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Corsham_Computer_Centre_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "中央弹药库",
+        "type": "军事后勤设施",
+        "attributes": [
+          {
+            "ID": "e3e89ad1a26db4d4d34428f41a7f16b4",
+            "Name": "中央弹药库",
+            "Location": "科舍姆地区，二战前建造",
+            "Description": "",
+            "FacilityType": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_other_wiki_20251214/Corsham_Computer_Centre_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "科舍姆计算机中心",
+        "predicate": "位于",
+        "object": "哈兹韦尔采石场"
+      },
+      {
+        "subject": "科舍姆计算机中心",
+        "predicate": "隶属",
+        "object": "布里斯托尔-巴斯综合设施管理项目"
+      },
+      {
+        "subject": "布里斯托尔-巴斯综合设施管理项目",
+        "predicate": "运营",
+        "object": "Debut Services公司"
+      },
+      {
+        "subject": "科舍姆计算机中心",
+        "predicate": "支援",
+        "object": "皇家海军"
+      },
+      {
+        "subject": "科舍姆计算机中心",
+        "predicate": "保障",
+        "object": "三叉戟核武器系统"
+      },
+      {
+        "subject": "科舍姆计算机中心",
+        "predicate": "毗邻",
+        "object": "中央弹药库"
+      }
+    ]
+  },
+  "error_msg": ""
+}

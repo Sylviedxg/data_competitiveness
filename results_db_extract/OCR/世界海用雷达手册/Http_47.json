@@ -1,0 +1,74 @@
+{
+  "dealStatus": 1,
+  "task_id": "f09c7a08-6dce-4cfe-89ed-c58fcacccf0c",
+  "text_id": "Http_47",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "CS/UPS-60",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "d740e2a3f8e7afe5502dbc61f252415e",
+            "Name": "CS/UPS-60",
+            "Model": "CS/UPS-60",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "已装备",
+            "Status": "服役",
+            "image_url": "",
+            "ExtendInfo": {
+              "体制": "固态脉冲",
+              "频段及频率": "E/F(2GHz~4GHz), I/J(8GHz~12GHz)",
+              "技术特点": "中国台湾自行研制的舰载双频固态近程脉冲雷达，主要担负海上目标搜索、预警和舰艇导航任务，同时也兼负海上防空搜索任务，并与空军协同提供空情信息",
+              "数据来源": "世界海用雷达手册/Http_47"
+            }
+          }
+        ]
+      },
+      {
+        "name": "烟墩山雷达站",
+        "type": "雷达站",
+        "attributes": [
+          {
+            "ID": "9b9ba1e4257114bff3403b452689ae31",
+            "Name": "烟墩山雷达站",
+            "Location": "中国台湾澎湖县烟墩山",
+            "Operator": "",
+            "Description": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "世界海用雷达手册/Http_47"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "CS/UPS-60",
+        "predicate": "位于",
+        "object": "烟墩山雷达站"
+      }
+    ]
+  }
+}

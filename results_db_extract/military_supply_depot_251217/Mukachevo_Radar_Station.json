@@ -1,0 +1,166 @@
+{
+  "dealStatus": 1,
+  "task_id": "9115aaf6-adf3-4536-a5b7-2e339fd8b8d5",
+  "text_id": "Mukachevo_Radar_Station",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "穆卡切沃雷达站",
+        "type": "雷达站",
+        "attributes": [
+          {
+            "ID": "2d7abd7ec7afd926f161a70c2a07c75a",
+            "Name": "穆卡切沃雷达站",
+            "Location": "乌克兰西南部穆卡切沃",
+            "Operator": "",
+            "Description": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "代码": "RO5",
+              "建设历史": "建于20世纪70年代,由苏联建造,主要用于早期预警弹道导弹攻击",
+              "所有权": "目前归乌克兰国家航天局所有",
+              "技术规格": "该雷达属于相控阵雷达(NATO代号:HEN HOUSE),是苏联制造的最后一型此类雷达。雷达系统由中央控制建筑及两座长翼结构组成(每座翼结构长度超过250米);其中一座雷达的覆盖方向为西南方向(196度),另一座为西方向(260度)。其探测范围可达3000公里(1864英里)",
+              "现状": "乌克兰政府宣布这两座雷达站将关闭一个月进行维护,并计划将其用于太空监测任务(隶属于SKAKO自动太空监控系统)",
+              "数据来源": "military_supply_depot_251217/Mukachevo_Radar_Station"
+            }
+          }
+        ]
+      },
+      {
+        "name": "俄罗斯",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "685c76a57e8b6d8dc16ec5c146030b27",
+            "Name": "俄罗斯",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Mukachevo_Radar_Station"
+            }
+          }
+        ]
+      },
+      {
+        "name": "乌克兰",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "45aa02a7913329d300f23ed40ad76005",
+            "Name": "乌克兰",
+            "Code": "",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "military_supply_depot_251217/Mukachevo_Radar_Station"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Voronezh雷达站",
+        "type": "雷达站",
+        "attributes": [
+          {
+            "ID": "c10d96c885960ef6d60b14ad278146a8",
+            "Name": "Voronezh雷达站",
+            "Location": "阿尔马维尔市",
+            "Operator": "",
+            "Description": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "用途": "替代原有雷达站的功能",
+              "数据来源": "military_supply_depot_251217/Mukachevo_Radar_Station"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SKAKO自动太空监控系统",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "8b1302111134d3b3695209696865ffc1",
+            "Name": "SKAKO自动太空监控系统",
+            "c_name": "",
+            "e_name": "",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "乌克兰政府计划将穆卡切沃雷达站用于太空监测任务",
+              "数据来源": "military_supply_depot_251217/Mukachevo_Radar_Station"
+            }
+          }
+        ]
+      },
+      {
+        "name": "弗拉基米尔波波夫金",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "3ad80960e2b662c233ee806a11953e6c",
+            "Name": "弗拉基米尔波波夫金",
+            "FullName": "弗拉基米尔波波夫金",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "所属国家": "俄罗斯",
+              "数据来源": "military_supply_depot_251217/Mukachevo_Radar_Station"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "穆卡切沃雷达站",
+        "predicate": "位于",
+        "object": "乌克兰西南部穆卡切沃"
+      },
+      {
+        "subject": "穆卡切沃雷达站",
+        "predicate": "所有权",
+        "object": "乌克兰国家航天局"
+      },
+      {
+        "subject": "俄罗斯",
+        "predicate": "租借",
+        "object": "穆卡切沃雷达站"
+      },
+      {
+        "subject": "乌克兰国家航天局",
+        "predicate": "管理",
+        "object": "穆卡切沃雷达站"
+      },
+      {
+        "subject": "俄罗斯",
+        "predicate": "驻扎",
+        "object": "Voronezh雷达站"
+      },
+      {
+        "subject": "乌克兰政府",
+        "predicate": "使用",
+        "object": "SKAKO自动太空监控系统"
+      }
+    ]
+  }
+}

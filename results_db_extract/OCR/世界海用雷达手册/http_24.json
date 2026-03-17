@@ -1,0 +1,95 @@
+{
+  "dealStatus": 1,
+  "task_id": "00b7bb30-a408-469b-9e6d-5cdd965d8825",
+  "text_id": "http_24",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "CAPRI",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "a9a05fe1b054424fe4cdaf6d3a713971",
+            "Name": "CAPRI",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Range": "457km~7488km ( P_{d}=99.5% )",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "服役",
+            "image_url": "https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl//07223d89-cf93-4afc-9dcf-58bc42675d88/markdown_22/imgs/img_in_image_box_705_1221_1064_1529.jpg?authorization=bce-auth-v1%2F5cfe9a5e1454405eb2a975c43eace6ec%2F2025-11-20T08%3A16%3A23Z%2F-1%2F%2Fb08856e5096c2669056ba391bff641cf08af29796e105065345dd4c3717a8d6d",
+            "ExtendInfo": {
+              "功能": "远程跟踪测量",
+              "体制": "单脉冲",
+              "频段及频率": "G/H(5400MHz~5900MHz)",
+              "研制厂商": "Radio Corporation of America",
+              "装备舰型": "美国 “亨茨维尔” 号测量船",
+              "技术特点": "先进 “卡普里” 跟踪捕获雷达是一种高精度比幅单脉冲远程雷达，是 CAPRI 的改进型雷达。能够人工或自动捕获、跟踪导弹和卫星等飞行目标或轨道目标，不间断地提供精确的 3D 信息。雷达具有选择反射式跟踪的单个脉冲输出或信标式跟踪的编码脉冲组输出的设备。",
+              "覆盖范围": "方位： 360^{°} 仰角： -10^{°} − +190^{°}",
+              "测量精度": "距离：0.92m，极限值6.4m 方位：0.069mil，极限值0.1mil 仰角：0.073mil，极限值0.1mil",
+              "分辨力": "距离：1.83m",
+              "跟踪能力": "能跟踪速度为 0~18.3 km/s 的目标",
+              "天馈线": "天线类别：卡塞格伦型 天线尺寸：4.88m(直径) 船摇隔离：座架陀螺 17dB 前馈稳定 13dB 极化形式：垂直极化(收发) 左旋圆极化(发射) 右旋圆极化(接收) 天线增益：45.6dB 波束宽度：0.75° (标称值) 副瓣电平：-14dB~-22dB",
+              "发射机": "峰值功率：3.2MW 占空因素：0.196% 脉冲宽度：12μs，2.4μs，1μs，0.5μs，0.25μs 重复频率：160Hz，640Hz",
+              "接收机": "中频频率： 30 ± 0.1 MHz 中频带宽：0.08MHz，0.4MHz，2MHz，6MHz 噪声系数：0.75dB(参考通道) 5dB(误差通道)",
+              "数据处理": "数据读出速率：取样 10 次/s，20 次/s 或 40 次/s",
+              "数据来源": "世界海用雷达手册/http_24"
+            }
+          }
+        ]
+      },
+      {
+        "name": "美国",
+        "type": "国家",
+        "attributes": [
+          {
+            "ID": "d09b9258a0ea3def3ac30fdb31db9af4",
+            "Name": "美国",
+            "Code": "USA",
+            "Area": "",
+            "Capital": "",
+            "DefenceContractor": "",
+            "ExtendInfo": {
+              "数据来源": "世界海用雷达手册/http_24"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "CAPRI",
+        "predicate": "使用",
+        "object": "美国 “亨茨维尔” 号测量船"
+      },
+      {
+        "subject": "CAPRI",
+        "predicate": "研制厂商",
+        "object": "Radio Corporation of America"
+      },
+      {
+        "subject": "Radio Corporation of America",
+        "predicate": "位于",
+        "object": "美国"
+      }
+    ]
+  }
+}

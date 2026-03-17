@@ -1,0 +1,138 @@
+{
+  "dealStatus": 1,
+  "task_id": "3802ce64-5819-4f4f-82ef-c54d2c0f1ddb",
+  "text_id": "karte086_AFRAD",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "afrad",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "aff0e0a720608ac0dc2139b69e83a64e",
+            "Name": "afrad",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "Aselsan公司",
+            "Comments": "",
+            "Country": "土耳其",
+            "Frequency": "",
+            "Range": "",
+            "Altitude": "",
+            "Diameter": "",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "logosaselsan.png",
+            "ExtendInfo": {
+              "工作频率": "S波段X波段",
+              "探测范围": "450公里至150公里",
+              "类型": "多功能相控阵雷达",
+              "技术": "氮化镓(Gallium Nitride, GaN)技术的相控阵天线",
+              "发射/接收模块数量": "10,000个",
+              "系统组成": "1. S波段多功能雷达(UMR):用于空中和海上侦察; 2. X波段多功能目标跟踪雷达(FR); 3. X波段连续波目标照射雷达(AYR):用于半主动导弹控制系统",
+              "天线阵列数量": "四个",
+              "每个天线阵列覆盖方位角范围": "90度",
+              "规划时间": "2013至2014年",
+              "正式亮相时间": "2015年",
+              "进入开发与生产阶段时间": "2016年",
+              "应用": "可安装在卡车上,用于构建陆基防空系统",
+              "测试舰船": "护卫舰 F-497(属于 G 级或 Gabya 级)",
+              "测试环境": "海洋环境",
+              "预计生产结束时间": "2021年",
+              "资料来源": "制造商宣传手册",
+              "发布者": "Christian Wolff YouTube 频道",
+              "许可证": "GNU 自由文档许可证(GNU Free Documentation License)及 Creative Commons Attribution-Share Alike 3.0 Unported 许可协议",
+              "数据来源": "radartutorial/karte086_AFRAD"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Aselsan公司",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "6a0b637f41e77d14c02733702db5e506",
+            "Name": "Aselsan公司",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "雷达系统开发",
+            "KeyProducts": "afrad雷达系统",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "国家": "土耳其",
+              "数据来源": "radartutorial/karte086_AFRAD"
+            }
+          }
+        ]
+      },
+      {
+        "name": "护卫舰 F-497",
+        "type": "舰船",
+        "attributes": [
+          {
+            "ID": "6ce971dce146c86828ae216697cce6a5",
+            "Name": "护卫舰 F-497",
+            "vessel_name": "",
+            "vessel_c_name": "",
+            "mmsi": "",
+            "imo": "",
+            "callsign": "",
+            "length": "",
+            "width": "",
+            "height": "",
+            "gross_tonnage": "",
+            "deadweight": "",
+            "build_year": "",
+            "service_status_code": "",
+            "service_status_name": "",
+            "registry_port": "",
+            "country_code": "",
+            "country_name": "",
+            "ais_type_code": "",
+            "ais_type_name": "",
+            "vessel_class_code": "",
+            "vessel_class_name": "",
+            "vessel_type_code": "",
+            "vessel_type_name": "",
+            "owner": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "G 级或 Gabya 级",
+              "测试设备": "afrad雷达系统",
+              "数据来源": "radartutorial/karte086_AFRAD"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "afrad",
+        "predicate": "制造",
+        "object": "Aselsan公司"
+      },
+      {
+        "subject": "afrad",
+        "predicate": "驻扎",
+        "object": "护卫舰 F-497"
+      }
+    ]
+  }
+}

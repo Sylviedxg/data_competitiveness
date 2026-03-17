@@ -1,0 +1,102 @@
+{
+  "dealStatus": 1,
+  "task_id": "d85fff16-a122-4cf7-93e4-6cf61201ce41",
+  "text_id": "Republic_AP-100_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "AP100",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "57c48d7f47736a88ff369d725b29e527",
+            "Name": "AP100",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "是",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "类型": "可垂直起降(VTOL)攻击机",
+              "制造商": "Republic Aviation",
+              "项目状态": "已取消",
+              "长度": "68 英尺(21 米)",
+              "翼展": "36 英尺(11 米)",
+              "高度": "14 英尺(4.3 米)",
+              "翼面积": "401 平方英尺(37.2 平方米)",
+              "总重量": "38,000 磅(17,237 公斤)",
+              "动力系统": "6 台 General Electric J85 涡轮喷气发动机",
+              "最大飞行速度": "2.3 马赫",
+              "机组人员": "1 名飞行员(A 型款)/ 2 名飞行员(B 型款)",
+              "数据来源": "aircraft_weapon_wiki_20251212/Republic_AP-100_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Republic Aviation",
+        "type": "国防供应商",
+        "attributes": [
+          {
+            "ID": "26cbc3a8bc3aba7b6c19e8c0c8d69045",
+            "Name": "Republic Aviation",
+            "Country": "",
+            "FoundedYear": "",
+            "BusinessScope": "飞机制造",
+            "KeyProducts": "AP100",
+            "MajorCustomers": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Republic_AP-100_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "TFX 计划",
+        "type": "事件",
+        "attributes": [
+          {
+            "ID": "904344577e4915a362df23cf1a2afe35",
+            "Name": "TFX 计划",
+            "event_name": "TFX 计划",
+            "event_type": "军事项目",
+            "occurrence_time": "",
+            "location": "",
+            "initiator": "美国国防部",
+            "participant": "",
+            "ExtendInfo": {
+              "数据来源": "aircraft_weapon_wiki_20251212/Republic_AP-100_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "AP100",
+        "predicate": "制造",
+        "object": "Republic Aviation"
+      },
+      {
+        "subject": "AP100",
+        "predicate": "隶属",
+        "object": "TFX 计划"
+      }
+    ]
+  }
+}

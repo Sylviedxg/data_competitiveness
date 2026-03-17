@@ -1,0 +1,125 @@
+{
+  "dealStatus": 1,
+  "task_id": "31970e7f-6d7b-4336-a935-3b8256f715b8",
+  "text_id": "VH-3D",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "VH3D",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "c10e6665b66fb69421af6bd00efc2c92",
+            "Name": "VH3D",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "机身长度": "54 英尺 9 英寸",
+              "总长度": "72 英尺 8 英寸",
+              "高度": "16 英尺 10 英寸",
+              "最大起飞重量": "21,500 磅",
+              "动力装置": "2 台通用电气(General Electric)T58GE400B 涡轴发动机",
+              "机组人员": "2 名飞行员 1 名机务长",
+              "制造商": "西科斯基飞机公司(Sikorsky Aircraft)",
+              "生产阶段": "维护与升级阶段",
+              "现存数量": "11 架",
+              "数据来源": "weapon_equipment_navair_20251210/VH-3D"
+            }
+          }
+        ]
+      },
+      {
+        "name": "导航系统",
+        "type": "导航系统",
+        "attributes": [
+          {
+            "ID": "82162c1d920a2a6beb3f998992a14611",
+            "Name": "导航系统",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "AidType": "包括 GPS 和 TCAS",
+            "Frequency": "",
+            "Channel": "",
+            "Range": "",
+            "Modulation": "",
+            "Azimuth": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "",
+            "AveragePower": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "weapon_equipment_navair_20251210/VH-3D"
+            }
+          }
+        ]
+      },
+      {
+        "name": "通信系统",
+        "type": "通信系统",
+        "attributes": [
+          {
+            "ID": "ea62db7a12f69e5ac005081f7529e9eb",
+            "Name": "通信系统",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "",
+            "Channel": "",
+            "Modulation": "支持多种安全与非安全的通信方式",
+            "Power": "",
+            "Platform": "",
+            "Time": "",
+            "Status": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "抗电磁脉冲(EMP)攻击能力": "具备抗电磁脉冲(EMP)攻击的能力",
+              "数据来源": "weapon_equipment_navair_20251210/VH-3D"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "VH3D",
+        "predicate": "使用",
+        "object": "导航系统"
+      },
+      {
+        "subject": "VH3D",
+        "predicate": "使用",
+        "object": "通信系统"
+      }
+    ]
+  }
+}

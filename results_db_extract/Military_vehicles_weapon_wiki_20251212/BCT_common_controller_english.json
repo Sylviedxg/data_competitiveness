@@ -1,0 +1,178 @@
+{
+  "dealStatus": 1,
+  "task_id": "001b2c83-5884-4c72-9523-d93bb432bd63",
+  "text_id": "BCT_common_controller_english",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "BCT通用控制器",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "742fa5376ed80cb5fcb2a93eafa10d55",
+            "Name": "BCT通用控制器",
+            "c_name": "BCT通用控制器",
+            "e_name": "BCT Common Controller",
+            "category": "",
+            "origin_country": "美国",
+            "manufacturer": "美国陆军",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "一种专为美国陆军开发的集成控制系统,用于指挥和操控旅战斗队(Brigade Combat Team, BCT)内的各种无人车辆及设备",
+              "功能": "用一台类似军用级平板电脑的手持设备取代现有的多个独立控制系统,从而减轻装备的重量降低其复杂性,并提升士兵收集情报进行监视与侦察的能力",
+              "支持任务": "训练,维护,医疗支援",
+              "研发阶段": "研发阶段",
+              "计划部署时间": "相关技术进一步完善后逐步推广至各部队",
+              "现状": "截至2012年12月,美国陆军尚未将该统一控制系统正式部署到实际作战中",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/BCT_common_controller_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "旅战斗队",
+        "type": "部队",
+        "attributes": [
+          {
+            "ID": "a04fde61362d014b1e620cd27a466238",
+            "Name": "旅战斗队",
+            "ServiceBranch": "陆军",
+            "Country": "美国",
+            "image_url": "",
+            "ExtendInfo": {
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/BCT_common_controller_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "小型侦察无人机",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "97bc5902e6792e8eaf46bc80b82a5bbc",
+            "Name": "小型侦察无人机",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "用于侦察任务的无人机",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/BCT_common_controller_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "多功能后勤运输车辆",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "17c66cab3a0984ae5d88bbf5abc3e0c4",
+            "Name": "多功能后勤运输车辆",
+            "c_name": "多功能后勤运输车辆",
+            "e_name": "MULE",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "一种无人地面运输工具",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/BCT_common_controller_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "XM1216小型无人地面车辆",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "d4830e2437318e8c45bad22b33060a08",
+            "Name": "XM1216小型无人地面车辆",
+            "c_name": "XM1216小型无人地面车辆",
+            "e_name": "SUGV",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "适用于危险环境的便携式机器人",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/BCT_common_controller_english"
+            }
+          }
+        ]
+      },
+      {
+        "name": "无人地面传感器",
+        "type": "武器装备",
+        "attributes": [
+          {
+            "ID": "4a1d5446cc383b96ba5fd4661a452ef9",
+            "Name": "无人地面传感器",
+            "c_name": "无人地面传感器",
+            "e_name": "UUGS",
+            "category": "",
+            "origin_country": "",
+            "manufacturer": "",
+            "length": "",
+            "weight": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "描述": "用于固定位置的监控设备",
+              "数据来源": "Military_vehicles_weapon_wiki_20251212/BCT_common_controller_english"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "BCT通用控制器",
+        "predicate": "控制",
+        "object": "小型侦察无人机"
+      },
+      {
+        "subject": "BCT通用控制器",
+        "predicate": "控制",
+        "object": "多功能后勤运输车辆"
+      },
+      {
+        "subject": "BCT通用控制器",
+        "predicate": "控制",
+        "object": "XM1216小型无人地面车辆"
+      },
+      {
+        "subject": "BCT通用控制器",
+        "predicate": "控制",
+        "object": "无人地面传感器"
+      },
+      {
+        "subject": "BCT通用控制器",
+        "predicate": "驻扎",
+        "object": "旅战斗队"
+      }
+    ]
+  }
+}

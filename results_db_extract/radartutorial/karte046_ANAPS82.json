@@ -1,0 +1,124 @@
+{
+  "dealStatus": 1,
+  "task_id": "a0ab21ca-2f5e-47d6-b6a8-252ecc263139",
+  "text_id": "karte046_ANAPS82",
+  "extraInfo": "批量测试",
+  "task_type": 0,
+  "task_type_name": "军事领域",
+  "results": {
+    "entities": [
+      {
+        "name": "ANAPS82",
+        "type": "雷达",
+        "attributes": [
+          {
+            "ID": "caf757e113f08ab65137718a9b722d26",
+            "Name": "ANAPS82",
+            "Model": "",
+            "Alias": "",
+            "Category": "",
+            "Role": "",
+            "Manufacturer": "",
+            "Comments": "",
+            "Country": "",
+            "Frequency": "S波段(IEEE命名方式)或E波段(北约命名方式)",
+            "Range": "180海里(约330公里)",
+            "Altitude": "",
+            "Diameter": "174英尺(约53米)",
+            "Azimuth": "",
+            "Elevation": "",
+            "RangeAccuracy": "",
+            "AzimuthAccuracy": "",
+            "PeakPower": "1 MW",
+            "AveragePower": "",
+            "RPM": "",
+            "Platform": "格鲁曼E1 Tracer侦察机",
+            "Time": "",
+            "Status": "",
+            "image_url": "logoshazeltine.png",
+            "ExtendInfo": {
+              "频率": "28502910 MHz(S波段)",
+              "脉冲重复频率(PRF)": "300 Hz",
+              "脉冲宽度": "2 s",
+              "探测范围": "180海里(约330公里)",
+              "天线旋转速度": "1转/分钟或6转/分钟",
+              "波束宽度": "1.5",
+              "仰角测量精度": "1.25",
+              "垂直波束宽度": "6",
+              "技术规格": "频率: 28502910 MHz(S波段); 脉冲重复频率(PRF): 300 Hz; 脉冲宽度: 2 s; 峰值功率: 1 MW; 探测范围: 180海里(约330公里); 天线旋转速度: 1转/分钟或6转/分钟; 波束宽度: 1.5; 垂直波束宽度: 6; 仰角测量精度: 1.25",
+              "数据来源": "radartutorial/karte046_ANAPS82"
+            }
+          }
+        ]
+      },
+      {
+        "name": "格鲁曼E1 Tracer",
+        "type": "飞机",
+        "attributes": [
+          {
+            "ID": "2ebf1ebf87a11bf2f811be02c7eaf95a",
+            "Name": "格鲁曼E1 Tracer",
+            "acquire_time": "",
+            "src_code": "",
+            "icao_code": "",
+            "registration": "",
+            "flight_type": "",
+            "category_code": "",
+            "category_name": "",
+            "country_code": "",
+            "country_name": "",
+            "airlines_icao": "",
+            "airlines_e_name": "",
+            "airlines_c_name": "",
+            "is_military": "",
+            "friend_foe": "",
+            "update_time": "",
+            "image_url": "",
+            "ExtendInfo": {
+              "搭载平台": "ANAPS82雷达",
+              "数据来源": "radartutorial/karte046_ANAPS82"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Christian Wolff",
+        "type": "人物",
+        "attributes": [
+          {
+            "ID": "580db9c59e2874a01ddd9ec77357bcd0",
+            "Name": "Christian Wolff",
+            "FullName": "",
+            "Gender": "",
+            "BirthDate": "",
+            "Nationality": "",
+            "BirthPlace": "",
+            "CurrentPosition": "",
+            "Organization": "",
+            "PoliticalParty": "",
+            "CareerHistory": "",
+            "EducationLevel": "",
+            "MajorField": "",
+            "Achievements": "",
+            "ExtendInfo": {
+              "作者": "Christian Wolff",
+              "数据来源": "radartutorial/karte046_ANAPS82"
+            }
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "subject": "ANAPS82",
+        "predicate": "使用",
+        "object": "格鲁曼E1 Tracer"
+      },
+      {
+        "subject": "Christian Wolff",
+        "predicate": "作者",
+        "object": "ANAPS82"
+      }
+    ]
+  }
+}
