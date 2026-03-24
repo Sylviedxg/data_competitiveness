@@ -63,6 +63,7 @@ class Dimension(Base):
     id = Column(Integer, primary_key=True)
     code = Column(String(10), nullable=False)
     name = Column(String(50), nullable=False)
+    description = Column(Text, default="")
     weight = Column(Float, nullable=False)
     industry_profile_id = Column(Integer, ForeignKey("industry_profiles.id"), nullable=False)
     sort_order = Column(Integer, default=0)
@@ -101,11 +102,19 @@ class Indicator(Base):
     code = Column(String(20), nullable=False, unique=True)
     name = Column(String(100), nullable=False)
     description = Column(Text, default="")
-    direction = Column(String(10), nullable=False, default="正向")
+    direction = Column(String(10), nullable=False, default="正向")  # 正向 / 逆向
     weight = Column(Float, nullable=False)
     measurement_method = Column(Text, default="")
     owner = Column(String(50), default="")
     sort_order = Column(Integer, default=0)
+    # 新增：归一化方式 A=绝对值归一化(有天花板) B=相对排名归一化(无天花板)
+    normalization_method = Column(String(1), default="A")
+    # 新增：天花板值(方式A使用)，如D1-1-1的天花板是23
+    ceiling_value = Column(Float, nullable=True)
+    # 新增：天花板单位说明，如"类"、"年"、"小时"
+    ceiling_unit = Column(String(20), default="")
+    # 新增：反向指标的基准值(用于反向计算)，如D3-2-1的72小时、D4-1-1的0.05
+    reverse_base = Column(Float, nullable=True)
     created_at = Column(DateTime, default=datetime.utcnow)
     updated_at = Column(DateTime, default=datetime.utcnow, onupdate=datetime.utcnow)
 

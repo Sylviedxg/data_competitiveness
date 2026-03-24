@@ -43,6 +43,11 @@ def _serialize_indicator(ind) -> dict:
         "owner": ind.owner or "",
         "sortOrder": ind.sort_order,
         "baseline": baseline,
+        # 新增计算相关字段
+        "normalizationMethod": ind.normalization_method or "A",
+        "ceilingValue": ind.ceiling_value,
+        "ceilingUnit": ind.ceiling_unit or "",
+        "reverseBase": ind.reverse_base,
     }
 
 

@@ -48,8 +48,8 @@ async def get_matrix(
                     mv = mv_map.get((ind.id, pid))
                     measured = mv.measured_value if mv and mv.data_status != "unavailable" else None
                     score = None
-                    if measured is not None and baseline_val and baseline_val > 0:
-                        score = round(calc_indicator_score(measured, baseline_val, ind.direction), 2)
+                    if measured is not None:
+                        score = round(calc_indicator_score(measured, ind, None), 2) if calc_indicator_score(measured, ind, None) is not None else None
                     values.append({
                         "v": mv.measured_value if mv else None,
                         "s": mv.data_status if mv else "pending",

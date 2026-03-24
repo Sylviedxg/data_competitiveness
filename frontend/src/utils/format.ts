@@ -24,6 +24,7 @@ export function getScoreColor(score: number | null | undefined): string {
 export function getStatusLabel(status: string): string {
   const map: Record<string, string> = {
     collected: '已采集',
+    confirmed: '已确认',
     outdated: '待更新',
     unavailable: '不可获取',
     pending: '待填',
@@ -34,6 +35,7 @@ export function getStatusLabel(status: string): string {
 export function getStatusType(status: string): 'success' | 'warning' | 'error' | 'default' {
   const map: Record<string, 'success' | 'warning' | 'error' | 'default'> = {
     collected: 'success',
+    confirmed: 'success',
     outdated: 'warning',
     unavailable: 'error',
     pending: 'default',

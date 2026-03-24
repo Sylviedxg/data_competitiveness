@@ -129,7 +129,8 @@ const statusCounts = computed(() => {
     matrixData.value.groups.forEach((g: any) => {
       g.rows.forEach((r: any) => {
         r.values.forEach((v: any) => {
-          if (v.s === 'collected') collected++
+          // collected 和 confirmed 都算作已采集
+          if (v.s === 'collected' || v.s === 'confirmed') collected++
           else if (v.s === 'outdated') outdated++
           else if (v.s === 'unavailable') unavailable++
           else pending++

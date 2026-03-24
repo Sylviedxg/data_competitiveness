@@ -201,9 +201,20 @@ async function handleEditSubDimSubmit() {
 // ---- 编辑指标弹窗 ----
 const showEditModal = ref(false)
 const editForm = ref({
-  name: '', description: '', direction: '正向' as '正向' | '反向',
+  name: '', description: '', direction: '正向' as '正向' | '逆向',
   weight: 0, measurementMethod: '', owner: '',
+  // 新增计算相关字段
+  normalizationMethod: 'A' as 'A' | 'B',
+  ceilingValue: null as number | null,
+  ceilingUnit: '',
+  reverseBase: null as number | null,
 })
+
+// 归一化方式选项
+const normMethodOptions = [
+  { label: 'A - 绝对值归一化（有天花板）', value: 'A' },
+  { label: 'B - 相对排名归一化（无天花板）', value: 'B' },
+]
 
 function openEditIndicator() {
   const node = selectedNode.value
@@ -211,10 +222,15 @@ function openEditIndicator() {
   editForm.value = {
     name: node.data.name,
     description: node.data.description || '',
-    direction: node.data.direction as '正向' | '反向',
+    direction: node.data.direction as '正向' | '逆向',
     weight: node.data.weight,
     measurementMethod: node.data.measurementMethod || '',
     owner: node.data.owner || '',
+    // 新增字段
+    normalizationMethod: node.data.normalizationMethod || 'A',
+    ceilingValue: node.data.ceilingValue ?? null,
+    ceilingUnit: node.data.ceilingUnit || '',
+    reverseBase: node.data.reverseBase ?? null,
   }
   showEditModal.value = true
 }
@@ -232,9 +248,74 @@ async function handleEditSubmit() {
       weight: editForm.value.weight,
       measurement_method: editForm.value.measurementMethod,
       owner: editForm.value.owner,
+      // 新增字段
+      normalization_method: editForm.value.normalizationMethod,
+      ceiling_value: editForm.value.ceilingValue,
+      ceiling_unit: editForm.value.ceilingUnit,
+      reverse_base: editForm.value.reverseBase,
     })
     showEditModal.value = false
     message.success('指标已更新')
+    await loadTree()
+  } catch { message.error('更新失败') }
+}
+
+// ---- 编辑基线弹窗 ----
+const showBaselineModal = ref(false)
+const baselineForm = ref({
+  baselineValue: 0,
+  sourceName: '',
+  sourceUrl: '',
+  updateCycle: '年度',
+  ceilingValue: null as number | null,
+  dynamicBestValue: null as number | null,
+  dynamicBestProductName: '',
+  isDynamicBestActive: false,
+})
+
+const updateCycleOptions = [
+  { label: '实时', value: '实时' },
+  { label: '日度', value: '日度' },
+  { label: '周度', value: '周度' },
+  { label: '月度', value: '月度' },
+  { label: '季度', value: '季度' },
+  { label: '年度', value: '年度' },
+]
+
+function openEditBaseline() {
+  const node = selectedNode.value
+  if (!node || node.type !== 'indicator' || !node.data?.baseline) return
+  const bl = node.data.baseline
+  baselineForm.value = {
+    baselineValue: bl.baselineValue ?? 0,
+    sourceName: bl.sourceName || '',
+    sourceUrl: bl.sourceUrl || '',
+    updateCycle: bl.updateCycle || '年度',
+    ceilingValue: bl.ceilingValue ?? null,
+    dynamicBestValue: bl.dynamicBestValue ?? null,
+    dynamicBestProductName: bl.dynamicBestProductName || '',
+    isDynamicBestActive: bl.isDynamicBestActive ?? false,
+  }
+  showBaselineModal.value = true
+}
+
+async function handleBaselineSubmit() {
+  const node = selectedNode.value
+  if (!node) return
+  const indId = parseInt(node.key.replace('ind-', ''))
+  try {
+    await http.put(`/api/v1/indicators/${indId}/baseline`, {
+      baseline_value: baselineForm.value.baselineValue,
+      source_name: baselineForm.value.sourceName,
+      source_url: baselineForm.value.sourceUrl,
+      update_cycle: baselineForm.value.updateCycle,
+      ceiling_value: baselineForm.value.ceilingValue,
+      dynamic_best_value: baselineForm.value.dynamicBestValue,
+      dynamic_best_product_name: baselineForm.value.dynamicBestProductName,
+      is_dynamic_best_active: baselineForm.value.isDynamicBestActive,
+    })
+    showBaselineModal.value = false
+    message.success('基线配置已更新')
     await loadTree()
   } catch { message.error('更新失败') }
 }
@@ -326,6 +407,17 @@ async function openHistory() {
               <n-descriptions-item label="方向">
                 <n-tag :type="selectedNode.data.direction === '正向' ? 'success' : 'warning'" size="tiny">{{ selectedNode.data.direction }}</n-tag>
               </n-descriptions-item>
+              <n-descriptions-item label="归一化方式">
+                <n-tag :type="selectedNode.data.normalizationMethod === 'A' ? 'info' : 'default'" size="tiny">
+                  {{ selectedNode.data.normalizationMethod === 'A' ? '绝对值归一化' : '相对排名归一化' }}
+                </n-tag>
+              </n-descriptions-item>
+              <n-descriptions-item v-if="selectedNode.data.normalizationMethod === 'A' && selectedNode.data.direction === '正向' && selectedNode.data.ceilingValue" label="天花板值">
+                <span class="font-data">{{ selectedNode.data.ceilingValue }} {{ selectedNode.data.ceilingUnit }}</span>
+              </n-descriptions-item>
+              <n-descriptions-item v-if="selectedNode.data.normalizationMethod === 'A' && selectedNode.data.direction === '逆向' && selectedNode.data.reverseBase" label="反向基准值">
+                <span class="font-data">{{ selectedNode.data.reverseBase }} {{ selectedNode.data.ceilingUnit }}</span>
+              </n-descriptions-item>
               <n-descriptions-item label="负责人">{{ selectedNode.data.owner }}</n-descriptions-item>
               <n-descriptions-item label="度量方式" :span="2">{{ selectedNode.data.measurementMethod }}</n-descriptions-item>
               <n-descriptions-item label="描述" :span="2">{{ selectedNode.data.description }}</n-descriptions-item>
@@ -335,7 +427,10 @@ async function openHistory() {
           <!-- 基线配置（仅指标） -->
           <template v-if="selectedNode.data?.baseline">
             <n-divider style="margin: 12px 0" />
-            <div class="card-title">基线配置</div>
+            <div class="card-title" style="display: flex; justify-content: space-between; align-items: center;">
+              <span>基线配置</span>
+              <n-button size="tiny" @click="openEditBaseline">编辑基线</n-button>
+            </div>
             <n-descriptions :column="2" label-placement="left" bordered size="small">
               <n-descriptions-item label="行业基线值">
                 <span class="font-data">{{ selectedNode.data.baseline.baselineValue }}</span>
@@ -491,7 +586,7 @@ async function openHistory() {
     </n-modal>
 
     <!-- 编辑指标弹窗 -->
-    <n-modal v-model:show="showEditModal" preset="card" title="编辑指标" style="width: 560px" :mask-closable="false">
+    <n-modal v-model:show="showEditModal" preset="card" title="编辑指标" style="width: 640px" :mask-closable="false">
       <n-form label-placement="left" label-width="100" :model="editForm">
         <n-form-item label="指标名称" required>
           <n-input v-model:value="editForm.name" />
@@ -505,9 +600,31 @@ async function openHistory() {
         <n-form-item label="方向">
           <n-radio-group v-model:value="editForm.direction">
             <n-radio value="正向">正向</n-radio>
-            <n-radio value="反向">反向</n-radio>
+            <n-radio value="逆向">逆向</n-radio>
           </n-radio-group>
         </n-form-item>
+        <n-divider style="margin: 12px 0">
+          <span style="font-size: 12px; color: var(--text-muted)">计算配置</span>
+        </n-divider>
+        <n-form-item label="归一化方式">
+          <n-select v-model:value="editForm.normalizationMethod" :options="normMethodOptions" />
+        </n-form-item>
+        <n-form-item v-if="editForm.normalizationMethod === 'A' && editForm.direction === '正向'" label="天花板值">
+          <n-space>
+            <n-input-number v-model:value="editForm.ceilingValue" :min="0" placeholder="满分对应的原始值" style="width: 180px" />
+            <n-input v-model:value="editForm.ceilingUnit" placeholder="单位" style="width: 80px" />
+          </n-space>
+        </n-form-item>
+        <n-form-item v-if="editForm.normalizationMethod === 'A' && editForm.direction === '逆向'" label="反向基准值">
+          <n-space>
+            <n-input-number v-model:value="editForm.reverseBase" :min="0" placeholder="得分为0的原始值" style="width: 180px" />
+            <n-input v-model:value="editForm.ceilingUnit" placeholder="单位" style="width: 80px" />
+          </n-space>
+        </n-form-item>
+        <n-alert v-if="editForm.normalizationMethod === 'B'" type="info" :show-icon="false" style="font-size: 12px">
+          方式B：相对排名归一化，得分 = 实测值 / 组内最大值 × 100（正向）或 组内最小值 / 实测值 × 100（逆向）
+        </n-alert>
+        <n-divider style="margin: 12px 0" />
         <n-form-item label="说明">
           <n-input v-model:value="editForm.description" type="textarea" :rows="2" />
         </n-form-item>
@@ -519,6 +636,45 @@ async function openHistory() {
         <n-space justify="end">
           <n-button @click="showEditModal = false">取消</n-button>
           <n-button type="primary" @click="handleEditSubmit">保存</n-button>
+        </n-space>
+      </template>
+    </n-modal>
+
+    <!-- 编辑基线弹窗 -->
+    <n-modal v-model:show="showBaselineModal" preset="card" title="编辑基线配置" style="width: 560px" :mask-closable="false">
+      <n-form label-placement="left" label-width="100" :model="baselineForm">
+        <n-form-item label="行业基线值" required>
+          <n-input-number v-model:value="baselineForm.baselineValue" :min="0" style="width: 100%" />
+        </n-form-item>
+        <n-form-item label="基线来源">
+          <n-input v-model:value="baselineForm.sourceName" placeholder="如：行业报告、权威机构" />
+        </n-form-item>
+        <n-form-item label="来源链接">
+          <n-input v-model:value="baselineForm.sourceUrl" placeholder="可选，填写来源URL" />
+        </n-form-item>
+        <n-form-item label="更新周期">
+          <n-select v-model:value="baselineForm.updateCycle" :options="updateCycleOptions" />
+        </n-form-item>
+        <n-divider style="margin: 12px 0">
+          <span style="font-size: 12px; color: var(--text-muted)">动态最优配置</span>
+        </n-divider>
+        <n-form-item label="动态最优值">
+          <n-input-number v-model:value="baselineForm.dynamicBestValue" :min="0" placeholder="评估组内最优值" style="width: 100%" />
+        </n-form-item>
+        <n-form-item label="最优产品">
+          <n-input v-model:value="baselineForm.dynamicBestProductName" placeholder="取得最优值的产品名称" />
+        </n-form-item>
+        <n-form-item label="启用动态最优">
+          <n-radio-group v-model:value="baselineForm.isDynamicBestActive">
+            <n-radio :value="true">是</n-radio>
+            <n-radio :value="false">否</n-radio>
+          </n-radio-group>
+        </n-form-item>
+      </n-form>
+      <template #footer>
+        <n-space justify="end">
+          <n-button @click="showBaselineModal = false">取消</n-button>
+          <n-button type="primary" @click="handleBaselineSubmit">保存</n-button>
         </n-space>
       </template>
     </n-modal>

@@ -21,6 +21,11 @@ class IndicatorCreate(BaseModel):
     measurement_method: str = ""
     owner: str = ""
     sort_order: int = 0
+    # 新增计算相关字段
+    normalization_method: str = "A"  # A=绝对值归一化, B=相对排名归一化
+    ceiling_value: Optional[float] = None  # 天花板值(方式A使用)
+    ceiling_unit: str = ""  # 天花板单位
+    reverse_base: Optional[float] = None  # 反向基准值(反向指标使用)
 
 
 class SubDimensionUpdate(BaseModel):
@@ -37,6 +42,11 @@ class IndicatorUpdate(BaseModel):
     measurement_method: Optional[str] = None
     owner: Optional[str] = None
     sort_order: Optional[int] = None
+    # 新增计算相关字段
+    normalization_method: Optional[str] = None  # A=绝对值归一化, B=相对排名归一化
+    ceiling_value: Optional[float] = None  # 天花板值(方式A使用)
+    ceiling_unit: Optional[str] = None  # 天花板单位
+    reverse_base: Optional[float] = None  # 反向基准值(反向指标使用)
 
 
 class BaselineUpdate(BaseModel):

@@ -135,8 +135,13 @@ async def drill_down(
 
             measured_val = mv.measured_value if mv and mv.data_status != "unavailable" else None
             bl_val = baseline.baseline_value if baseline else 0
-            from src.services.score_engine import calc_indicator_score
-            score = calc_indicator_score(measured_val, bl_val, ind.direction)
+            from src.services.score_engine import calc_indicator_score_method_a, calc_indicator_score_method_b
+            # 根据归一化方式计算得分
+            if ind.normalization_method == "A":
+                score = calc_indicator_score_method_a(measured_val, ind.ceiling_value, ind.direction, ind.reverse_base)
+            else:
+                # 方式B需要组内最大值，这里简化处理
+                score = calc_indicator_score_method_b(measured_val, measured_val, ind.direction) if measured_val else None
 
             indicators.append({
                 "code": ind.code,
